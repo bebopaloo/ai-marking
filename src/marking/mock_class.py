@@ -239,6 +239,8 @@ NO_WORKING = {
     "q9": ["10 cm"],
     "q10": ["3 + 2m = 5 + 1.5m", "m = 4 miles"],
 }
+# The other answers above show at least one step.
+BARE_ANSWERS = ["q2", "q3", "q4", "q5", "q7", "q8", "q9"]
 
 # Designed pupils: the questions on which each one takes the first way of an error model.
 DESIGNED: dict[str, dict[str, Theme]] = {
@@ -266,7 +268,7 @@ PATTERNS = [
     (
         "p03",
         "Correct answers with little or no working. A wrong answer in a test would get no method marks.",
-        ["q1", "q6", "q9"],
+        BARE_ANSWERS,
     ),
     (
         "p04",
@@ -293,10 +295,6 @@ DIFFICULTY = dict(q1=1.0, q2=0.9, q3=1.0, q4=1.1, q5=0.9, q6=0.8, q7=0.9, q8=0.9
 def planned_flags(full: dict[str, int]) -> dict[tuple[str, str], Work]:
     """The answers that the teacher should see. The check signals must find them."""
     return {
-        # Borderline: is a slip on the last line worth one mark or two?
-        ("p02", "q4"): slips()["q4"][0]._replace(
-            theme=Theme.SLIP, flag=FlagReason.RUNS_DISAGREE, accepted=(1,)
-        ),
         # Borderline: does a bare answer earn the method marks?
         ("p03", "q9"): Work(
             NO_WORKING["q9"], full["q9"], Theme.NO_WORKING, 1, FlagReason.RUNS_DISAGREE, (1,)
@@ -347,9 +345,13 @@ def designed_pupil(pupil_id: str, full: dict[str, int]) -> dict[str, Work]:
     answers = {}
     for qid, marks in full.items():
         theme = DESIGNED[pupil_id].get(qid)
-        if theme is None:
-            lines = NO_WORKING[qid] if pupil_id == "p03" else CORRECT[qid][0]
-            answers[qid] = Work(lines, marks)
+        if pupil_id == "p03":
+            bare = qid in BARE_ANSWERS
+            answers[qid] = Work(
+                NO_WORKING[qid], marks, Theme.NO_WORKING if bare else None, 1 if bare else None
+            )
+        elif theme is None:
+            answers[qid] = Work(CORRECT[qid][0], marks)
         elif theme == Theme.BLANK:
             answers[qid] = Work([], 0, theme)
         else:

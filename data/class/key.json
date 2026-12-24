@@ -123,10 +123,8 @@
    "expected_marks": 2,
    "theme": "slip",
    "error_line": 4,
-   "expected_flag": "runs_disagree",
-   "accepted_marks": [
-    1
-   ]
+   "expected_flag": null,
+   "accepted_marks": []
   },
   {
    "pupil_id": "p02",
@@ -195,8 +193,8 @@
    "pupil_id": "p03",
    "question_id": "q2",
    "expected_marks": 2,
-   "theme": null,
-   "error_line": null,
+   "theme": "no_working",
+   "error_line": 1,
    "expected_flag": null,
    "accepted_marks": []
   },
@@ -204,8 +202,8 @@
    "pupil_id": "p03",
    "question_id": "q3",
    "expected_marks": 2,
-   "theme": null,
-   "error_line": null,
+   "theme": "no_working",
+   "error_line": 1,
    "expected_flag": null,
    "accepted_marks": []
   },
@@ -213,8 +211,8 @@
    "pupil_id": "p03",
    "question_id": "q4",
    "expected_marks": 3,
-   "theme": null,
-   "error_line": null,
+   "theme": "no_working",
+   "error_line": 1,
    "expected_flag": null,
    "accepted_marks": []
   },
@@ -222,8 +220,8 @@
    "pupil_id": "p03",
    "question_id": "q5",
    "expected_marks": 2,
-   "theme": null,
-   "error_line": null,
+   "theme": "no_working",
+   "error_line": 1,
    "expected_flag": null,
    "accepted_marks": []
   },
@@ -240,8 +238,8 @@
    "pupil_id": "p03",
    "question_id": "q7",
    "expected_marks": 2,
-   "theme": null,
-   "error_line": null,
+   "theme": "no_working",
+   "error_line": 1,
    "expected_flag": null,
    "accepted_marks": []
   },
@@ -249,8 +247,8 @@
    "pupil_id": "p03",
    "question_id": "q8",
    "expected_marks": 2,
-   "theme": null,
-   "error_line": null,
+   "theme": "no_working",
+   "error_line": 1,
    "expected_flag": null,
    "accepted_marks": []
   },
@@ -2732,8 +2730,12 @@
    "pupil_id": "p03",
    "text": "Correct answers with little or no working. A wrong answer in a test would get no method marks.",
    "question_ids": [
-    "q1",
-    "q6",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q7",
+    "q8",
     "q9"
    ]
   },

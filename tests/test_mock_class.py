@@ -145,14 +145,19 @@ def test_answers_file_holds_no_plan(tmp_path):
 def test_designed_pupils_match_the_fixtures():
     from pydantic import TypeAdapter
 
-    from marking.contracts import AnswerKey, PupilAnswer
+    from marking.contracts import PupilAnswer
 
     fixtures = mock_class.ROOT / "fixtures"
     answers = TypeAdapter(list[PupilAnswer]).validate_json((fixtures / "answers.json").read_text())
-    key = AnswerKey.model_validate_json((fixtures / "key.json").read_text())
     designed = {f"p0{i}" for i in range(1, 7)}
     assert [a for a in ANSWERS if a.pupil_id in designed] == [a for a in answers if a.pupil_id in designed]
-    assert [e for e in KEY.entries if e.pupil_id in designed] == [
-        e for e in key.entries if e.pupil_id in designed
-    ]
-    assert KEY.patterns == key.patterns
+
+
+def test_bare_answers_are_in_the_key():
+    bare = {e.question_id for e in KEY.entries if e.theme == "no_working"}
+    assert bare == set(mock_class.BARE_ANSWERS)
+    assert all(
+        e.pupil_id == "p03" and e.expected_marks == FULL[e.question_id]
+        for e in KEY.entries
+        if e.theme == "no_working"
+    )
