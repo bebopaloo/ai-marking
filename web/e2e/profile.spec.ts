@@ -57,6 +57,21 @@ test('a claim goes away when a new mark removes its evidence', async ({ page }) 
   await expect(page.getByRole('article', { name: claim.title })).toHaveCount(0);
 });
 
+test('the profile shows what went well in each homework, with its source', async ({ page }) => {
+  const didWell = (r: Results, id: string) => r.pupils.find((p) => p.pupil.id === id)!.summary.did_well;
+  await open(page, 'profile/p04');
+  for (const [subject, results] of [['maths', maths], ['science', science]] as const) {
+    await expect(page.getByRole('region', { name: `What went well in ${subject}` })).toContainText(didWell(results, 'p04'));
+  }
+  // p01 has a maths paper without marks, so only the science text may show.
+  await open(page, 'profile/p01');
+  await expect(page.getByRole('region', { name: 'What went well in maths' })).toContainText('too messy to mark');
+  await expect(page.getByText(didWell(maths, 'p01'))).toHaveCount(0);
+  await expect(page.getByRole('region', { name: 'What went well in science' })).toContainText(didWell(science, 'p01'));
+  await page.getByRole('region', { name: 'What went well in science' }).getByRole('link').click();
+  await expect(page).toHaveURL(/#\/science\/teacher\/pupils\/p01$/);
+});
+
 test('a pupil has no way to a profile', async ({ page }) => {
   await reviewAndRelease(page);
   for (const route of ['pupil/p04/homework', 'pupil/p04/plans']) {
