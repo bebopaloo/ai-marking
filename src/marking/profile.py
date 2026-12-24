@@ -288,8 +288,8 @@ def collect(
         if wrong := word_faults(written, homeworks, answers_of(homeworks, record), chosen[record.code]):
             faults += [f"{record.code}: {w}" for w in wrong]
             continue
-        # An agent may write its own name as "Claude Sonnet 5.6" or as the model id.
-        written.model = re.sub(r"[ .]", "-", written.model.lower())
+        # An agent may write its own name as "Sonnet 5.6", as "Claude Sonnet 5.6" or as the model id.
+        written.model = "claude-" + re.sub(r"[ .]", "-", written.model.lower()).removeprefix("claude-")
         out.mkdir(parents=True, exist_ok=True)
         (out / f"{record.code}.json").write_text(written.model_dump_json(indent=1) + "\n", encoding="utf-8")
     return faults

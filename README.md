@@ -9,7 +9,7 @@ The aim is to illustrate a possible solution and a route to build it. It does no
 
 - The class, the pupils and their work are invented. Code draws the handwriting.
 - There are two homeworks, and only one long written question.
-- A claim in a profile can be chance. A quarter of the mixed records also get one.
+- A claim in a profile can be chance: 5% of the mixed pairs also get one. The rule also misses many habits.
 - No teacher or pupil has used it.
 - The app has no server. Its data file holds the correct answers and the teacher's information.
 
@@ -115,18 +115,18 @@ uv run python -m marking.evals --key data/science/key.json --answers data/scienc
   --out-md docs/science-report.md --out-json docs/science-report.json
 ```
 
-**Profiles.** Join both homeworks. First make the records, then prepare the jobs for each run:
+**Profiles.** Join both homeworks. Code picks the claims against the class, and an agent writes the words. The limit of the rule
+comes from `docs/year-group-report.json`. First make the records, then prepare the jobs:
 
 ```sh
 uv run python -m marking.profile records
-uv run python -m marking.profile prepare --run 1 --jobs <folder>
+uv run python -m marking.profile prepare --jobs <folder>
 ```
 
-An agent follows `PROMPT.md` in each set folder. Do the same for run 2, with another folder. Then collect both runs,
-build the file for the app, and measure the claims:
+An agent follows `PROMPT.md` in each set folder. Then collect the words, build the file for the app, and measure the claims:
 
 ```sh
-uv run python -m marking.profile collect --run 1 --jobs <folder>
+uv run python -m marking.profile collect --jobs <folder>
 uv run python -m marking.profile build
 uv run python -m marking.profile_eval
 ```
@@ -216,7 +216,7 @@ The build fails until the two agree.
 | `skills/check-tidiness/` | the instructions for the check before the marking |
 | `data/science/` | the science homework: its questions, answers, key, pages and marking runs |
 | `skills/build-profile/` | the instructions for the profiles |
-| `data/profile/` | the profiles across both subjects: records, runs and the separate check |
+| `data/profile/` | the profiles across both subjects: records, words and the separate check |
 | `data/hard/` | the hard test: its scripts, key, pages and marking runs |
 | `skills/verify-marks/`, `skills/settle-dispute/` | the instructions for the test of a second AI |
 | `data/verify/` | the planted marks, the checks and the settled disputes |

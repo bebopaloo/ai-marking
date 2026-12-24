@@ -1,0 +1,75 @@
+{
+ "record": "r724",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "mistake": "blank",
+   "title": "Leaves some longer questions blank",
+   "text": "Maths q4 and q10 and science q8 and q9 have no written answer. Each of these questions is worth three or more marks.",
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "No lines: the equation is not attempted.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "No lines: the taxi question is not attempted.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "No lines: the resultant force question is not attempted.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "No lines: the six-mark race explanation is not attempted.",
+     "shows": true
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Answered. Different mistake: 3 × −2 is written as 6."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Completes Pythagoras and gets 10 cm."
+    },
+    {
+     "subject": "science",
+     "question_id": "q2",
+     "note": "Says water fleas increase and explains why."
+    },
+    {
+     "subject": "science",
+     "question_id": "q3",
+     "note": "Names sodium chloride and water."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Gives all three steps: dissolve, filter and evaporate."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Subtracts correctly to get 1.6 g."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Explains that particles gain energy and escape as a gas."
+    }
+   ],
+   "try_next": "On one longer question, ask the pupil to write or say just the first step, then see what follows."
+  }
+ ]
+}

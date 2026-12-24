@@ -11,22 +11,30 @@ export const claimKey = (pupilId: string, index: number) => `${pupilId}/${index}
 
 export const MIN_EVIDENCE = 3;
 
-/** An answer stays evidence only while its mark, after the teacher's decisions, still fits the claim. */
-export function supports(models: Models, pupilId: string, claim: Claim, cited: Cited) {
+/** An answer stays evidence only while it still has a mistake, after the teacher's decisions. */
+export function supports(models: Models, pupilId: string, cited: Cited) {
   const model = models[cited.subject];
-  const answer = model.answer(pupilId, cited.question_id);
-  if (model.handBack(pupilId)) return false;
-  return claim.kind === 'strength' ? model.isFull(answer) : model.themeOf(answer) !== null;
+  return !model.handBack(pupilId) && model.themeOf(model.answer(pupilId, cited.question_id)) !== null;
 }
-export const liveEvidence = (models: Models, pupilId: string, claim: Claim) => claim.evidence.filter((c) => supports(models, pupilId, claim, c));
-/** The same limit as in src/marking/profile.py: three answers, and both subjects. */
-export const enough = (evidence: Cited[]) => evidence.length >= MIN_EVIDENCE && new Set(evidence.map((c) => c.subject)).size === 2;
+/** Minus the log of the chance to see this many or more, if the pupil is like the class. */
+export function surprise(seen: number, expected: number) {
+  let term = Math.exp(-expected), below = 0;
+  for (let k = 0; k < seen; k++) { below += term; term *= expected / (k + 1); }
+  return -Math.log(Math.max(1e-12, 1 - below));
+}
+/** The same rule as in src/marking/class_rule.py: three answers, and more than the class in each subject. */
+export function holds(evidence: Cited[], expected: Claim['expected'], limit: number) {
+  return evidence.length >= MIN_EVIDENCE && (['maths', 'science'] as const).every((s) => {
+    const seen = evidence.filter((c) => c.subject === s).length;
+    return seen > expected[s] && surprise(seen, expected[s]) > limit;
+  });
+}
 
-export function claimsOf(models: Models, session: ProfileSession, pupilId: string, claims: Claim[]) {
+export function claimsOf(models: Models, session: ProfileSession, pupilId: string, claims: Claim[], limit: number) {
   return claims.map((claim, index) => {
     const key = claimKey(pupilId, index);
-    const evidence = liveEvidence(models, pupilId, claim);
-    const state = session.deleted.includes(key) ? 'deleted' as const : enough(evidence) ? 'shown' as const : 'unproven' as const;
+    const evidence = claim.evidence.filter((c) => supports(models, pupilId, c));
+    const state = session.deleted.includes(key) ? 'deleted' as const : holds(evidence, claim.expected, limit) ? 'shown' as const : 'unproven' as const;
     return { key, index, claim, evidence, state, changed: key in session.words, ...(session.words[key] ?? { title: claim.title, text: claim.text }) };
   });
 }

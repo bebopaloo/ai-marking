@@ -30,13 +30,12 @@ export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<
   const [session, setSession] = useState(load);
   const update = (next: ProfileSession) => { setSession(next); try { sessionStorage.setItem(PROFILE_SAVE, JSON.stringify(next)); } catch { /* the app still works without storage */ } };
 
-  const claims = new Map(data.profiles.map((p) => [p.pupil_id, claimsOf(models, session, p.pupil_id, p.claims)]));
+  const claims = new Map(data.profiles.map((p) => [p.pupil_id, claimsOf(models, session, p.pupil_id, p.claims, data.limit)]));
   const live = (id: string) => (claims.get(id) ?? []).filter((c) => c.state === 'shown').length;
   const { pupils } = models.maths;
   const pupil = pupils.find((p) => p.id === asked) ?? pupils.find((p) => live(p.id) > 0) ?? pupils[0]!;
   const list = useShowCurrent(pupil.id);
   const mine = claims.get(pupil.id);
-  const counts = data.profiles.find((p) => p.pupil_id === pupil.id)?.class_count ?? [];
   const { test } = data;
   const teachers = [homeworks.maths, homeworks.science].map((r) => r.assignment.teacher).join(' and ');
 
@@ -46,10 +45,13 @@ export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<
       <div className="card tint p-care">
         <h2>Read each claim as a question</h2>
         <p>
-          Two homeworks are little evidence. To test the AI, we also joined the maths of one pupil with the science of a different pupil, {test.mixed} times.
-          {' '}{data.can_be_chance
-            ? <>The AI still found something to work on in <strong>{test.mixed_with_need} of these {test.mixed} mixed records</strong>, and in {test.real_with_need} of the {test.real} real ones. So a claim can be chance.</>
-            : <>The AI found something to work on in {test.mixed_with_need} of these {test.mixed} mixed records, and in {test.real_with_need} of the {test.real} real ones.</>}
+          A claim means that a pupil makes one kind of mistake more often than the class, in maths and also in science.
+          The app compares the marks and picks the claims. The AI only checks the answers and writes the words.
+        </p>
+        <p>
+          <strong>Two homeworks are little evidence.</strong> We also joined the maths of each pupil with the science of every other pupil.
+          The same rule makes a claim about {Math.round((100 * test.mixed_with_claim) / test.mixed)}% of these {test.mixed} mixed pairs, so a claim can be chance.
+          The rule also misses most habits, so no claim does not mean no habit.
         </p>
       </div>
       <div className="columns">
@@ -65,10 +67,10 @@ export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<
         </nav>
         <section className="t-detail" aria-label="Profile">
           <h2 className="t-name">{pupil.name}</h2>
-          {!mine && <p className="card">The AI made no profile, because one of the papers was too messy to mark. A profile needs marks in both subjects.</p>}
-          {mine?.length === 0 && <p className="card">The AI makes no claim about this pupil. It needs at least three answers that show the same thing, from both subjects, in two separate runs.</p>}
+          {!mine && <p className="card">There is no profile, because one of the papers was too messy to mark. A profile needs marks in both subjects.</p>}
+          {mine?.length === 0 && <p className="card">There is no claim about this pupil. No kind of mistake stands out from the class in both subjects. With two homeworks, a habit can stay hidden.</p>}
           {mine?.map((c) => (
-            <ClaimCard key={c.key} shown={c} models={models} pupilId={pupil.id} classCount={counts[c.index] ?? null} classSize={data.profiles.length} chance={data.can_be_chance}
+            <ClaimCard key={c.key} shown={c} models={models} pupilId={pupil.id}
               onWords={(words) => update({ ...session, words: { ...session.words, [c.key]: words } })}
               onDelete={() => update({ ...session, deleted: [...session.deleted, c.key] })}
               onRestore={() => update({ ...session, deleted: session.deleted.filter((k) => k !== c.key) })} />
@@ -80,25 +82,24 @@ export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<
 }
 
 interface CardProps {
-  shown: ShownClaim; models: Models; pupilId: string; classCount: number | null; classSize: number; chance: boolean;
+  shown: ShownClaim; models: Models; pupilId: string;
   onWords: (words: { title: string; text: string }) => void; onDelete: () => void; onRestore: () => void;
 }
 
-function ClaimCard({ shown, models, pupilId, classCount, classSize, chance, onWords, onDelete, onRestore }: CardProps) {
+function ClaimCard({ shown, models, pupilId, onWords, onDelete, onRestore }: CardProps) {
   const [draft, setDraft] = useState<{ title: string; text: string } | null>(null);
   const { claim, evidence, state, title, text, changed } = shown;
-  const need = claim.kind === 'need';
 
   if (state === 'deleted') {
     return <div className="card row between"><p className="muted">You deleted the claim “{title}”.</p><button className="btn" onClick={onRestore}>Bring it back</button></div>;
   }
   if (state === 'unproven') {
-    return <div className="card"><p className="muted">The app took away the claim “{title}”. After your changes to the marks, fewer than three answers show it, or only one subject does.</p></div>;
+    return <div className="card"><p className="muted">The app took away the claim “{title}”. After your changes to the marks, the answers no longer stand out from the class in both subjects.</p></div>;
   }
   return (
     <article className="card p-claim" aria-label={title}>
       <div className="row between">
-        <span className={need ? 'p-kind p-need' : 'p-kind'}>{need ? 'To work on' : 'Strength'}</span>
+        <span className="p-kind">To work on</span>
         {changed && <span className="muted">You changed the words</span>}
       </div>
       {draft ? (
@@ -108,21 +109,23 @@ function ClaimCard({ shown, models, pupilId, classCount, classSize, chance, onWo
           <div className="row"><button className="btn btn-primary" type="submit">Save</button><button className="btn" type="button" onClick={() => setDraft(null)}>Cancel</button></div>
         </form>
       ) : <div><h3 className="p-title">{title}</h3><p>{text}</p></div>}
-      {need && chance && <p className="p-chance"><strong>This can be chance.</strong> Look for it in the next homework before you act on it.</p>}
+      <p className="p-chance"><strong>This can be chance.</strong> Look for it in the next homework before you act on it.</p>
 
       <div className="p-sides">
         {(['maths', 'science'] as const).map((subject) => (
           <section key={subject} aria-label={`Evidence in ${subject}`}>
-            <h4>{NAMES[subject]}: {count(evidence.filter((c) => c.subject === subject).length, 'answer')}</h4>
-            {evidence.filter((c) => c.subject === subject).map((c) => <Evidence key={c.question_id} cited={c} models={models} pupilId={pupilId} ring={need} />)}
+            <div>
+              <h4>{NAMES[subject]}: {count(evidence.filter((c) => c.subject === subject).length, 'answer')}</h4>
+              <p className="muted">Usual in this class: about {claim.expected[subject].toFixed(1)} answers</p>
+            </div>
+            {evidence.filter((c) => c.subject === subject).map((c) => <Evidence key={c.question_id} cited={c} models={models} pupilId={pupilId} />)}
           </section>
         ))}
       </div>
-      {claim.against.length === 0 ? <p>The AI found no answer that speaks against it.</p> : <details className="p-against">
+      {claim.against.length === 0 ? <p>No other question in these homeworks speaks against it.</p> : <details className="p-against">
         <summary>What speaks against it: {count(claim.against.length, 'answer')}</summary>
         <ul>{claim.against.map((c) => <li key={c.subject + c.question_id}><AnswerLink cited={c} models={models} pupilId={pupilId} /> {c.note}</li>)}</ul>
       </details>}
-      {classCount !== null && <p className="muted">{classCount} of {classSize} pupils make {claim.mistakes.length === 1 ? 'this kind of mistake' : 'these kinds of mistakes'} at least three times across both subjects.</p>}
       <div className="p-try"><h4>Try next</h4><p>{claim.try_next}</p></div>
       {!draft && <div className="row"><button className="btn" onClick={() => setDraft({ title, text })}>Change the words</button><button className="btn" onClick={onDelete}>Delete this claim</button></div>}
     </article>
@@ -135,13 +138,13 @@ function AnswerLink({ cited, models, pupilId }: { cited: Cited; models: Models; 
   return <a href={hrefIn(cited.subject, 'teacher', 'answer', pupilId, q.id, 'profile')}>{NAMES[cited.subject]} Q{q.number}, {model.marks(model.answer(pupilId, q.id))} of {q.marks}</a>;
 }
 
-function Evidence({ cited, models, pupilId, ring }: { cited: Cited; models: Models; pupilId: string; ring: boolean }) {
+function Evidence({ cited, models, pupilId }: { cited: Cited; models: Models; pupilId: string }) {
   const model = models[cited.subject];
   const answer = model.answer(pupilId, cited.question_id);
   return (
     <div className="p-evidence">
       <p><AnswerLink cited={cited} models={models} pupilId={pupilId} /> {cited.note}</p>
-      <AnswerPage question={model.question(cited.question_id)} pupil={model.pupil(pupilId)} answer={ring ? answer : { ...answer, error_line: null }} small />
+      <AnswerPage question={model.question(cited.question_id)} pupil={model.pupil(pupilId)} answer={answer} small />
     </div>
   );
 }

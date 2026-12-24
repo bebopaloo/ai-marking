@@ -9,7 +9,7 @@ const science = read<Results>('science.json');
 const nameOf = (id: string) => maths.pupils.find((p) => p.pupil.id === id)!.pupil.name;
 const own = (id: string) => profiles.profiles.find((p) => p.pupil_id === id)!;
 // The main case: no single homework shows this habit.
-const claim = own('p04').claims.find((c) => c.kind === 'need')!;
+const claim = own('p04').claims.find((c) => c.mistake === 'blank')!;
 
 test('a claim links to each answer that supports it, and back', async ({ page }) => {
   await open(page, 'teacher/pupils/p04');
@@ -19,7 +19,7 @@ test('a claim links to each answer that supports it, and back', async ({ page })
   for (const subject of ['maths', 'science'] as const) {
     await expect(card.getByRole('region', { name: `Evidence in ${subject}` }).getByRole('link')).toHaveCount(claim.evidence.filter((e) => e.subject === subject).length);
   }
-  await expect(card.getByText('This can be chance.')).toHaveCount(profiles.can_be_chance ? 1 : 0);
+  await expect(card.getByText('This can be chance.')).toBeVisible();
   await card.getByRole('region', { name: 'Evidence in science' }).getByRole('link').first().click();
   await expect(page).toHaveURL(/#\/science\/teacher\/answer\/p04\/q\d+\/profile$/);
   await page.getByRole('link', { name: 'Back to the profile' }).click();
@@ -69,9 +69,9 @@ test('a pupil has no way to a profile', async ({ page }) => {
 
 test('the screen says why a pupil has no claim or no profile', async ({ page }) => {
   await open(page, `profile/${profiles.no_profile[0]}`);
-  await expect(page.getByText('The AI made no profile')).toBeVisible();
+  await expect(page.getByText('There is no profile')).toBeVisible();
   await open(page, `profile/${profiles.profiles.find((p) => p.claims.length === 0)!.pupil_id}`);
-  await expect(page.getByText('The AI makes no claim about this pupil')).toBeVisible();
+  await expect(page.getByText('There is no claim about this pupil')).toBeVisible();
 });
 
 for (const width of [375, 1360]) {

@@ -1,21 +1,24 @@
 import json
 
 from marking.contracts import AnswerKey, CitedCheck, ClaimCheck, Subject
-from marking.profile import DATA, keep_claims, load_homeworks, load_profiles, load_records
+from marking.profile import keep_claims, load_homeworks, load_limit, load_records, load_words
 from marking.profile_eval import KEYS, evaluate, render, write_check_job
 
-HOMEWORKS, RECORDS, RUNS = load_homeworks(), load_records(), load_profiles(DATA / "runs")
-CLAIMS = keep_claims(HOMEWORKS, RECORDS, RUNS)
+HOMEWORKS, RECORDS, WORDS, LIMIT = load_homeworks(), load_records(), load_words(), load_limit()
+CLAIMS = keep_claims(HOMEWORKS, RECORDS, WORDS, LIMIT)
 KEY = {s: AnswerKey.model_validate_json(path.read_bytes()) for s, path in KEYS.items()}
 
 
-def test_without_claims_nothing_is_found():
-    empty = {code: p.model_copy(update={"claims": []}) for code, p in RUNS[0].items()}
-    report = evaluate(HOMEWORKS, RECORDS, [empty, empty], KEY)
+def test_a_claim_falls_when_no_answer_shows_the_mistake():
+    empty = {code: w.model_copy(deep=True) for code, w in WORDS.items()}
+    for written in empty.values():
+        for cited in [e for c in written.claims for e in c.evidence]:
+            cited.shows = False
+    report = evaluate(HOMEWORKS, RECORDS, empty, LIMIT, KEY)
     assert not any(report.planned.values())
-    assert (report.mixed_with_need.hit, report.mixed_with_need.of) == (0, 28)
-    assert report.ordinary_with_need.of == 23
-    assert report.mixed_ordinary_with_need.of == 19
+    assert report.removed == report.written == sum(len(w.claims) for w in WORDS.values())
+    assert (report.ordinary_with_claim.of, report.pairs_with_claim.of) == (23, 756)
+    assert report.ordinary_pairs_with_claim.of == 23 * 22
 
 
 def test_the_report_counts_the_separate_check():
@@ -24,7 +27,7 @@ def test_the_report_counts_the_separate_check():
         CitedCheck(subject=Subject.MATHS, question_id=q, shows=q == "q1", reason="") for q in ("q1", "q2")
     ]
     check = ClaimCheck(record=code, claim=0, evidence=seen, general=True, reason="")
-    report = evaluate(HOMEWORKS, RECORDS, RUNS, KEY, [check])
+    report = evaluate(HOMEWORKS, RECORDS, WORDS, LIMIT, KEY, [check])
     assert report.checked_evidence.hit + report.checked_evidence_mixed.hit == 1
     assert report.checked_evidence.of + report.checked_evidence_mixed.of == 2
     assert "1 of 1 (100%)" in render(report)

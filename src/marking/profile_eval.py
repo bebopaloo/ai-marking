@@ -177,7 +177,8 @@ def render(r: Report) -> str:
     table = "\n".join(f"| {name} | {value} |" for name, value in rows)
     return f"""# Report on the profiles
 
-Made by `python -m marking.profile_eval`. Code picks the claims, with limit {r.limit}. {r.model} writes the words.
+Made by `python -m marking.profile_eval`.
+Code picks the claims, with limit {r.limit}. {r.model} writes the words.
 
 A mixed pair joins the maths of one pupil with the science of another pupil. A claim there is chance.
 Code tests all the pairs. Claude also writes words for saved mixed records, and does not know it.
