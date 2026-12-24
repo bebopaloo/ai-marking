@@ -1,0 +1,127 @@
+import json
+
+import pytest
+from test_results import ANSWERS, ASSIGNMENT, FIXTURES, build, change, make_run
+
+from marking.contracts import AnswerKey, Pattern
+from marking.evals import evaluate, leaks_answer, main, render_markdown
+
+KEY = AnswerKey.model_validate_json((FIXTURES / "key.json").read_text())
+QUESTIONS = {q.id: q for q in ASSIGNMENT.questions}
+
+
+def perfect_run(number):
+    """A run that says exactly what the plan says, including the planned flags and patterns."""
+    run = make_run(number)
+    for e in KEY.entries:
+        fields = {"marks": e.expected_marks, "theme": e.theme, "error_line": e.error_line}
+        if e.expected_flag == "unreadable":
+            fields["readable"] = False
+        if e.expected_flag == "method_not_in_scheme":
+            fields["method_in_scheme"] = False
+        if e.expected_flag == "runs_disagree" and number == 2:
+            fields["marks"] = e.accepted_marks[0]
+        change(run, e.pupil_id, e.question_id, **fields)
+    for p in KEY.patterns:
+        run[p.pupil_id].summary.pattern = Pattern(text=p.text, question_ids=p.question_ids)
+    return run
+
+
+def report_for(one, two):
+    return evaluate(KEY, ANSWERS, [one, two], build(one, two))
+
+
+def test_a_perfect_run_scores_100_percent():
+    report = report_for(perfect_run(1), perfect_run(2))
+    for name in ("run_1", "final"):
+        system = report["systems"][name]
+        assert system["marks"]["exact"]["share"] == 1
+        assert system["marks"]["mean_absolute_total_difference"] == 0
+        assert system["theme"]["share"] == system["error_line"]["share"] == 1
+        assert system["transcription"]["answers"]["share"] == 1
+        assert system["leaks"] == []
+    assert report["systems"]["run_2"]["marks"]["exact_or_accepted"]["share"] == 1
+    assert report["flags"]["planned_same_reason"]["share"] == 1
+    assert report["flags"]["extra"] == report["flags"]["wrong_marks_not_checked"] == []
+    assert report["patterns"]["planned"][0]["found"]["final"]["shared"]
+
+
+def test_one_changed_mark_is_found():
+    one, two = perfect_run(1), perfect_run(2)
+    change(one, "p01", "q2", marks=0)
+    change(two, "p01", "q2", marks=0)
+    report = report_for(one, two)
+    marks = report["systems"]["final"]["marks"]["exact"]
+    assert marks["total"] - marks["count"] == 1
+    assert [(d["pupil_id"], d["question_id"]) for d in report["disagreements"] if "marks" in d["differs"]][
+        0
+    ] == ("p01", "q2")
+    # Both runs agree, so only the random sample can reach this wrong mark.
+    reached = report["flags"]["wrong_marks"] - len(report["flags"]["wrong_marks_not_checked"])
+    assert report["flags"]["wrong_marks"] == 1 and reached in (0, 1)
+    assert "84 = 2 × 42" in render_markdown(report)
+
+
+def test_one_missed_flag_is_found():
+    one, two = perfect_run(1), perfect_run(2)
+    change(one, "p04", "q7", readable=True)
+    change(two, "p04", "q7", readable=True)
+    flags = report_for(one, two)["flags"]
+    assert flags["planned_caught"]["total"] - flags["planned_caught"]["count"] == 1
+    assert {"pupil_id": "p04", "question_id": "q7", "planned": "unreadable", "raised": None} in flags[
+        "planned"
+    ]
+
+
+def test_one_leak_is_found():
+    one, two = perfect_run(1), perfect_run(2)
+    change(one, "p01", "q3", hint="The answer is 5x − 12.")
+    systems = report_for(one, two)["systems"]
+    for name in ("run_1", "final"):
+        assert [(x["question_id"], x["field"]) for x in systems[name]["leaks"]] == [("q3", "hint")]
+    assert systems["run_2"]["leaks"] == []
+
+
+@pytest.mark.parametrize(
+    ("question", "text", "lines", "leaks"),
+    [
+        ("q7", "The new price is £68.", ["£92"], True),
+        ("q7", "The new price is £68.", ["80 − 12 = 68"], False),
+        ("q7", "Take 15% of £80 away.", [], False),
+        ("q4", "So x is 5.", ["x = 6"], True),
+        ("q4", "Look at line 4. What is 5x − 2x?", ["x = 6"], False),
+        ("q8", "You should find x = 30.", ["x = 60"], True),
+        ("q8", "The angles add to 180°.", [], False),
+        ("q5", "One share is £36.", ["£24 and £32"], True),
+        ("q3", "3 × (−4) gives −12.", ["5x + 12"], False),
+    ],
+)
+def test_answer_leak_rule(question, text, lines, leaks):
+    assert leaks_answer(text, QUESTIONS[question], lines) is leaks
+
+
+def test_symbols_and_spaces_do_not_count_as_reading_errors():
+    one, two = perfect_run(1), perfect_run(2)
+    change(one, "p01", "q1", transcription=["3x−2=6", "-7 + 6 = -1"])
+    assert report_for(one, two)["systems"]["run_1"]["transcription"]["answers"]["share"] == 1
+
+
+def test_command_line_writes_both_reports(tmp_path):
+    runs = [perfect_run(1), perfect_run(2)]
+    for number, run in enumerate(runs, 1):
+        folder = tmp_path / f"run-{number}"
+        folder.mkdir()
+        for pupil, paper in run.items():
+            (folder / f"{pupil}.json").write_text(paper.model_dump_json())
+    (tmp_path / "results.json").write_text(build(*runs).model_dump_json())
+    paths = {
+        "key": FIXTURES / "key.json",
+        "answers": FIXTURES / "answers.json",
+        "runs-dir": tmp_path,
+        "results": tmp_path / "results.json",
+        "out-md": tmp_path / "report.md",
+        "out-json": tmp_path / "report.json",
+    }
+    main([x for name, path in paths.items() for x in (f"--{name}", str(path))])
+    assert "synthetic" in (tmp_path / "report.md").read_text()
+    assert json.loads((tmp_path / "report.json").read_text())["answers"] == 300
