@@ -1,0 +1,42 @@
+{
+ "record": "r109",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Carries multi-step answers through fully",
+   "text": "In both subjects the multi-part and multi-step answers cover every stage in a clear order, including the long written science answer.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part, both shares, then states them."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Writes both costs, equates them and solves."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Gives three separation steps in order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Links energy, respiration, breathing and heart in full marks."
+    }
+   ],
+   "against": [
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Stops at 12, with no unit."
+    }
+   ],
+   "try_next": "Ask the pupil to say what each final number measures, and to check any fact used to start a method."
+  }
+ ]
+}

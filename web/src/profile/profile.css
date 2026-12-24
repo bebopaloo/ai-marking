@@ -1,0 +1,18 @@
+/* The profile across both subjects. It uses the lists and controls of the teacher screens. */
+.p-care { display: flex; flex-direction: column; gap: 6px; }
+.p-care p { max-width: 90ch; }
+.p-count { font-weight: 700; color: var(--cover); }
+.p-claim { display: flex; flex-direction: column; gap: 16px; }
+.p-kind { border-radius: 6px; padding: 2px 10px; font-weight: 700; font-size: 14px; background: var(--tint); color: var(--cover); }
+.p-need { background: var(--pen-pale); color: var(--pen-dark); }
+.p-title { font: 600 21px/1.25 Lexend, Verdana, sans-serif; margin-bottom: 6px; }
+.p-claim h4 { margin: 0 0 6px; font-size: 16px; }
+.p-chance { border-left: 4px solid var(--pen); padding-left: 12px; }
+.p-sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px; align-items: start; }
+.p-sides section { display: flex; flex-direction: column; gap: 14px; }
+.p-sides h4 { margin: 0; }
+.p-evidence { display: flex; flex-direction: column; gap: 6px; }
+.p-claim a { color: var(--cover); font-weight: 700; }
+.p-against summary { min-height: 44px; display: list-item; align-content: center; cursor: pointer; font-weight: 700; color: var(--cover); }
+.p-against li { margin-bottom: 6px; }
+.p-try { border-top: 1px solid var(--line); padding-top: 14px; }

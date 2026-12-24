@@ -1,0 +1,92 @@
+{
+ "record": "r670",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Adds or subtracts numbers without matching the situation",
+   "text": "In several word problems in both subjects, the given numbers are added or subtracted where the situation needs a different relationship.",
+   "mistakes": [
+    "additive",
+    "formula",
+    "idea"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Adds the difference in people to the flour, instead of scaling."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Adds the two sides without squaring them."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Adds the two masses to find the oxygen."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Subtracts time from distance to get speed."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Adds two forces that act in opposite directions."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Finds 15% and correctly subtracts it from £80."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Builds both cost expressions with multiplying and adding, then solves."
+    }
+   ],
+   "try_next": "Before calculating, ask the pupil to say or sketch how the quantities are related."
+  },
+  {
+   "kind": "strength",
+   "title": "Carries written sequences through to the end",
+   "text": "Equation solving, a practical method and a particle explanation are each set out in linked steps with full marks.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Solves line by line to x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Sets the costs equal, simplifies and reaches 4 miles."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Gives dissolve, filter and evaporate in order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Links energy gain, escape from the surface and gas."
+    }
+   ],
+   "against": [
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "The longer explanation leaves out parts about respiration."
+    }
+   ],
+   "try_next": "Ask the pupil to explain aloud why each step of one method follows."
+  }
+ ]
+}

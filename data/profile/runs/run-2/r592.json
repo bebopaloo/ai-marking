@@ -1,0 +1,42 @@
+{
+ "record": "r592",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Carries out calculations in clear written steps",
+   "text": "In both subjects, several calculation answers write out each step or the rule first and reach the correct result.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Solves the equation in ordered lines to x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Adds the angles, forms 6x = 180 and solves it."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes s = d ÷ t, substitutes and gives 12 m/s."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Writes the subtraction, then direction and effect."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q3",
+     "note": "Reaches 5x − 12, then wrongly joins it into −7x."
+    }
+   ],
+   "try_next": "Ask for the same numbered steps when planning a written method, such as separating a mixture."
+  }
+ ]
+}

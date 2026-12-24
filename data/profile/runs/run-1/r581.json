@@ -1,0 +1,42 @@
+{
+ "record": "r581",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out complete, linked steps",
+   "text": "Calculations and longer explanations move step by step from what is given to a full answer, in both subjects.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Squares, adds and roots in separate lines."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Forms the angle equation, then solves it."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Gives formula, substitution and unit."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Links respiration, breathing and heart rate to the muscles."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "A sign error when rearranging leads to 16 miles."
+    }
+   ],
+   "try_next": "Ask for the finished answer to be put back into the question, such as both taxi costs at 16 miles."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "record": "r661",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Right method, then the final arithmetic goes wrong",
+   "text": "Several maths calculations and the science speed question use the right method but give a wrong value. Most of these errors are in the last line.",
+   "mistakes": [
+    "slip"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Adds −7 and −6 to get −14."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Goes from 3x = 15 to x = 3."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part is 12, then writes £34."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Goes from 6x = 180 to x = 35."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Goes from 0.5m = 2 to m = 5."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes 240 ÷ 20 = 11."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Divides and multiplies correctly to 750 g."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Subtracts correctly to 1.6 g."
+    }
+   ],
+   "try_next": "Ask the pupil to put each final value back into the line above."
+  }
+ ]
+}

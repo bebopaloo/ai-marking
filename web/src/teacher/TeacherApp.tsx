@@ -12,7 +12,7 @@ import './teacher.css';
 
 export function TeacherApp() {
   const { model } = useStore();
-  const [, section = '', first, second] = useRoute();
+  const [, section = '', first, second, from] = useRoute();
   const path = [section, first, second].join('/');
   const root = useRef<HTMLDivElement>(null);
   const lastPath = useRef(path);
@@ -68,7 +68,7 @@ export function TeacherApp() {
       screen = <HandBackScreen key={paper.pupil.id} paper={paper} />;
     } else if (answer) {
       tab = null; // One answer belongs to no tab.
-      screen = <AnswerScreen key={answerName(model, answer)} answer={answer} back={cameFrom.current} />;
+      screen = <AnswerScreen key={answerName(model, answer)} answer={answer} back={from === 'profile' && first ? { href: href('profile', first), label: 'Back to the profile' } : cameFrom.current} />;
     }
   }
 

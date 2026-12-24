@@ -1,0 +1,57 @@
+{
+ "record": "r238",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Writes each calculation step before the answer",
+   "text": "In maths and science, many calculation answers show the line that sets up the sum and then carry it through correctly.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Moves the x terms, then the numbers, one line at a time."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Shows the squares, their total and the square root."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part, then each share."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Writes the mass equation, rearranges it and solves."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Writes the subtraction, then the direction and effect."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Steps are shown, but the addition is done first."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Lines do not set up the cost with a number of miles."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Subtracts time from distance to find speed."
+    }
+   ],
+   "try_next": "Before calculating, ask for one sentence saying how the quantities are linked."
+  }
+ ]
+}

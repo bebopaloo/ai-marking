@@ -1,0 +1,57 @@
+{
+ "record": "r649",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out routine methods in clear order",
+   "text": "Many calculations and the separation task are laid out step by step and reach correct results.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Solves the equation one step per line."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Unit amount, then scales to ten."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Forms the equation, then solves it."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Three numbered steps in a working order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Formula, substitution and unit."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Stops after finding one part."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Adds the side lengths without squaring."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Moving terms goes wrong and the answer is unfinished."
+    }
+   ],
+   "try_next": "Before the last line, ask what the question wants and whether that line gives it."
+  }
+ ]
+}

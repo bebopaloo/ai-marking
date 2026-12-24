@@ -1,0 +1,60 @@
+{
+ "record": "r891",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Writes the end result and leaves out steps",
+   "text": "Many maths answers give only the result, even when it is right. In some science answers, steps between the start and the end result are missing.",
+   "mistakes": [
+    "no_working",
+    "missing_idea"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Gives the prime factors with no factor splits shown."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Writes x = 5 with no solving steps."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Writes 10 cm with no squares or square root."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Goes from dissolving to heating, with no filtering step."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Says particles turn into gas, not how they gain energy first."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Shows the multiplication 75 × 10 before the answer."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Writes the equation before the answer."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "A short answer that covers all three parts."
+    }
+   ],
+   "try_next": "Ask for one middle step, aloud or written, before the final answer. See whether the pupil can supply it."
+  }
+ ]
+}

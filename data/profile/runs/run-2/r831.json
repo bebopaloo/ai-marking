@@ -1,0 +1,52 @@
+{
+ "record": "r831",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Carries multi-step methods through in order",
+   "text": "Several maths calculations and the science separation task show each step in a workable order and reach a full answer.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Finds flour for one person, then multiplies by ten."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Finds 85%, then applies it to £80."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Squares, adds and takes the square root in order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Dissolves, filters and then evaporates, one line each."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Stops after writing the two cost expressions."
+    },
+    {
+     "subject": "science",
+     "question_id": "q3",
+     "note": "Gives one of the two products asked for."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Explanation brings oxygen to muscles but stops before energy release."
+    }
+   ],
+   "try_next": "Before a longer question, ask for a short list of the steps, then tick each one."
+  }
+ ]
+}

@@ -1,0 +1,753 @@
+{
+ "model": "claude-sonnet-5-6",
+ "runs": 2,
+ "profiles": [
+  {
+   "pupil_id": "p02",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Correct method, then a wrong calculated value",
+     "text": "In both subjects, the answers set up a suitable method and then write a wrong value at a simple calculation step. This happens in multiplying, dividing, subtracting and splitting factors.",
+     "mistakes": [
+      "slip"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q2",
+       "note": "Splits 21 into 3 × 9."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q4",
+       "note": "Reaches 3x = 15, then writes x = 6."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q5",
+       "note": "Finds one part is 12, then writes shares £24 and £32."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q6",
+       "note": "Writes 75 × 10 = 705."
+      },
+      {
+       "subject": "science",
+       "question_id": "q5",
+       "note": "Writes 4.0 − 2.4 = 1.4."
+      },
+      {
+       "subject": "science",
+       "question_id": "q7",
+       "note": "Writes 240 ÷ 20 = 14."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Writes 500 − 300 = 100."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q1",
+       "note": "Both calculation steps are correct."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q9",
+       "note": "Squares, sum and root are all correct."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Every step to 4 miles is correct."
+      }
+     ],
+     "try_next": "After one calculation, ask for a quick reverse check of each step, for example 3 × 6 against 15."
+    }
+   ],
+   "class_count": [
+    4
+   ]
+  },
+  {
+   "pupil_id": "p03",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Gives the result without how or why",
+     "text": "Many maths answers are a final value with no working, and the science explanations state what happens without the reason. Science calculations do show the steps.",
+     "mistakes": [
+      "no_working",
+      "no_reason"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q4",
+       "note": "Writes only x = 5 for a three-mark equation."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q8",
+       "note": "Writes only x = 30, with no angle equation."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q9",
+       "note": "Writes only 10 cm, with no squares."
+      },
+      {
+       "subject": "science",
+       "question_id": "q2",
+       "note": "Says the number goes up, with no reason."
+      },
+      {
+       "subject": "science",
+       "question_id": "q9",
+       "note": "Lists body changes but not how they help the muscles."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q6",
+       "note": "Shows the multiplication that gives 750 g."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Writes the equation before the answer."
+      },
+      {
+       "subject": "science",
+       "question_id": "q7",
+       "note": "Writes the formula, the division and the unit."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Shows the subtraction before the answer."
+      }
+     ],
+     "try_next": "After one answer, ask 'How do you know?' and have the pupil write one line of working or a 'because'."
+    },
+    {
+     "kind": "strength",
+     "title": "Reaches correct values in calculations",
+     "text": "The calculation answers in both subjects have the correct value, including multi-step questions in maths.",
+     "mistakes": [],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q9",
+       "note": "Gets the longest side, 10 cm."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Gets 4 miles from the two taxi costs."
+      },
+      {
+       "subject": "science",
+       "question_id": "q7",
+       "note": "Gets 12 m/s with the correct method."
+      }
+     ],
+     "against": [],
+     "try_next": "Ask the pupil to explain aloud one method behind a correct answer, then write it down."
+    }
+   ],
+   "class_count": [
+    1,
+    null
+   ]
+  },
+  {
+   "pupil_id": "p04",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Leaves the last questions blank",
+     "text": "In both subjects the last two questions have no writing at all. The earlier questions are answered.",
+     "mistakes": [
+      "blank"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q9",
+       "note": "Second from last question, blank."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Last question, blank."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Second from last question, blank."
+      },
+      {
+       "subject": "science",
+       "question_id": "q9",
+       "note": "Last question, the long written one, blank."
+      }
+     ],
+     "against": [],
+     "try_next": "Ask the pupil to start with one of the last two questions, and see whether it gets an attempt."
+    },
+    {
+     "kind": "strength",
+     "title": "Answered questions are complete and correct",
+     "text": "Every marked answer with writing earns full marks in both subjects, including multi-step ones.",
+     "mistakes": [],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q4",
+       "note": "Solves the equation step by step."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q2",
+       "note": "Breaks 84 fully into prime factors."
+      },
+      {
+       "subject": "science",
+       "question_id": "q4",
+       "note": "Gives all three separation steps."
+      },
+      {
+       "subject": "science",
+       "question_id": "q6",
+       "note": "Explains both energy gain and escape as gas."
+      }
+     ],
+     "against": [],
+     "try_next": "Show the pupil these complete answers, then ask for a first line on one blank question."
+    }
+   ],
+   "class_count": [
+    4,
+    null
+   ]
+  },
+  {
+   "pupil_id": "p05",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Adds or subtracts where another relationship applies",
+     "text": "In several calculations in both subjects, the work adds or subtracts the given numbers. The situation needs scaling, squaring, dividing or a different one of these operations.",
+     "mistakes": [
+      "additive",
+      "formula",
+      "idea"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q6",
+       "note": "Adds the difference in people to the flour instead of scaling."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q9",
+       "note": "Adds the two sides without squaring them."
+      },
+      {
+       "subject": "science",
+       "question_id": "q5",
+       "note": "Adds the two masses where the difference is needed."
+      },
+      {
+       "subject": "science",
+       "question_id": "q7",
+       "note": "Subtracts time from distance instead of dividing."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Adds two forces that act in opposite directions."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q7",
+       "note": "Finds 15% first, then subtracts correctly."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Builds both cost expressions and solves correctly."
+      }
+     ],
+     "try_next": "Before any numbers, ask the pupil to say or sketch how the quantities are linked, then choose the operation."
+    }
+   ],
+   "class_count": [
+    3
+   ]
+  },
+  {
+   "pupil_id": "p06",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p07",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p08",
+   "claims": [
+    {
+     "kind": "strength",
+     "title": "Carries calculations through correctly in both subjects",
+     "text": "The settled maths and science calculations are mostly set up and finished correctly, including equations, speed and resultant force.",
+     "mistakes": [],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q4",
+       "note": "Collects terms in order and solves to x = 5."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q8",
+       "note": "Forms 6x = 180 and solves it."
+      },
+      {
+       "subject": "science",
+       "question_id": "q7",
+       "note": "Writes the formula, substitutes and gives the unit."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Shows 500 − 300 and reaches 200 N."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q3",
+       "note": "Correct 5x − 12 is then merged into −7x."
+      }
+     ],
+     "try_next": "Offer a longer multi-step calculation and see whether the same clear steps hold."
+    }
+   ],
+   "class_count": [
+    null
+   ]
+  },
+  {
+   "pupil_id": "p09",
+   "claims": [
+    {
+     "kind": "strength",
+     "title": "Sets out each step of a method",
+     "text": "In both subjects the answers write the steps in order, from the starting rule or formula to the result, and earn full marks.",
+     "mistakes": [],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Equates both costs, then solves line by line."
+      },
+      {
+       "subject": "science",
+       "question_id": "q4",
+       "note": "Numbers the three separation steps in order."
+      },
+      {
+       "subject": "science",
+       "question_id": "q7",
+       "note": "Writes the formula, the division and the unit."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q3",
+       "note": "Two short lines; the bracket is not expanded correctly."
+      }
+     ],
+     "try_next": "For a bracket such as 3(x − 4), ask for each multiplication on its own line before simplifying."
+    }
+   ],
+   "class_count": [
+    null
+   ]
+  },
+  {
+   "pupil_id": "p10",
+   "claims": [
+    {
+     "kind": "strength",
+     "title": "Carries multi-step answers through fully",
+     "text": "In both subjects the multi-part and multi-step answers cover every stage in a clear order, including the long written science answer.",
+     "mistakes": [],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q5",
+       "note": "Finds one part, both shares, then states them."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Writes both costs, equates them and solves."
+      },
+      {
+       "subject": "science",
+       "question_id": "q4",
+       "note": "Gives three separation steps in order."
+      },
+      {
+       "subject": "science",
+       "question_id": "q9",
+       "note": "Links energy, respiration, breathing and heart in full marks."
+      }
+     ],
+     "against": [
+      {
+       "subject": "science",
+       "question_id": "q7",
+       "note": "Stops at 12, with no unit."
+      }
+     ],
+     "try_next": "Ask the pupil to say what each final number measures, and to check any fact used to start a method."
+    }
+   ],
+   "class_count": [
+    null
+   ]
+  },
+  {
+   "pupil_id": "p11",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p12",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Stops before the last step or part",
+     "text": "In both subjects, some answers start correctly but end before the last thing the question needs.",
+     "mistakes": [
+      "stopped_early",
+      "no_reason",
+      "idea"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q2",
+       "note": "Ends at 2² × 21, with 21 not split into primes."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q5",
+       "note": "Finds one part, 12, but not the two shares."
+      },
+      {
+       "subject": "science",
+       "question_id": "q2",
+       "note": "Says the number goes up, but gives no reason."
+      },
+      {
+       "subject": "science",
+       "question_id": "q4",
+       "note": "Ends with the salt still dissolved, with no step to dry it."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q4",
+       "note": "Carries the equation through to x = 5."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q6",
+       "note": "Completes both steps to 750 g."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Gives size, direction and the effect on speed."
+      }
+     ],
+     "try_next": "Before the pupil moves on, ask them to reread the question and point to where each part is answered."
+    }
+   ],
+   "class_count": [
+    3
+   ]
+  },
+  {
+   "pupil_id": "p14",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p15",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p16",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p17",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p18",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p19",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p20",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Sound method, then a calculation goes wrong",
+     "text": "In both subjects the answers often set up the right method and then lose a mark on the arithmetic or combining step. This appears in four maths answers and one science answer.",
+     "mistakes": [
+      "slip"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q3",
+       "note": "Bracket expanded correctly, then 3x and 2x combined to x."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q6",
+       "note": "Finds 75 g per person, then writes 75 × 10 = 850."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q7",
+       "note": "Finds £12, then writes 80 − 12 = 78."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q8",
+       "note": "Forms 6x = 180, then writes x = 35."
+      },
+      {
+       "subject": "science",
+       "question_id": "q5",
+       "note": "Sets out 4.0 − 2.4, then writes 1.4."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q1",
+       "note": "Every calculation step is correct."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q2",
+       "note": "All factor splits are correct."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q5",
+       "note": "Division and both shares are correct."
+      }
+     ],
+     "try_next": "Ask for a quick check of each final calculation, for example by reversing it, and see whether errors are caught."
+    }
+   ],
+   "class_count": [
+    4
+   ]
+  },
+  {
+   "pupil_id": "p21",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p22",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p23",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Leaves some questions with no attempt",
+     "text": "Two questions in each subject have nothing written. They are spread through the homework, not only at the end.",
+     "mistakes": [
+      "blank"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q4",
+       "note": "Equation question in the middle, blank."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q10",
+       "note": "Last question, blank."
+      },
+      {
+       "subject": "science",
+       "question_id": "q3",
+       "note": "Two-product question, blank."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Resultant force question, blank."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q9",
+       "note": "Completes a three-mark question near the end."
+      },
+      {
+       "subject": "science",
+       "question_id": "q9",
+       "note": "Attempts the six-mark written question."
+      }
+     ],
+     "try_next": "For one question that would be left blank, ask for just the first step or one fact."
+    }
+   ],
+   "class_count": [
+    4
+   ]
+  },
+  {
+   "pupil_id": "p24",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p25",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p26",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p27",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p28",
+   "claims": [],
+   "class_count": []
+  },
+  {
+   "pupil_id": "p29",
+   "claims": [
+    {
+     "kind": "need",
+     "title": "Right method, then a calculation slip",
+     "text": "In maths and science, the method is set up correctly and then one add, subtract, multiply or divide step gives a wrong value. This happens in five answers.",
+     "mistakes": [
+      "slip"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q4",
+       "note": "Reaches 3x = 15, then writes x = 4."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q6",
+       "note": "Writes 75 × 10 = 7500."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q7",
+       "note": "Writes 80 − 12 = 78."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q8",
+       "note": "Reaches 6x = 180, then writes x = 35."
+      },
+      {
+       "subject": "science",
+       "question_id": "q5",
+       "note": "Writes 4.0 − 2.4 = 1.4."
+      }
+     ],
+     "against": [
+      {
+       "subject": "maths",
+       "question_id": "q5",
+       "note": "Divides and shares the £60 correctly."
+      },
+      {
+       "subject": "maths",
+       "question_id": "q9",
+       "note": "Squares, adds and takes the root correctly."
+      },
+      {
+       "subject": "science",
+       "question_id": "q8",
+       "note": "Subtracts 300 from 500 correctly."
+      }
+     ],
+     "try_next": "Before moving on, ask for a check of the last line by working backwards, such as 5 × 4 + 3."
+    }
+   ],
+   "class_count": [
+    4
+   ]
+  },
+  {
+   "pupil_id": "p30",
+   "claims": [],
+   "class_count": []
+  }
+ ],
+ "no_profile": [
+  "p01",
+  "p13"
+ ],
+ "test": {
+  "mixed": 28,
+  "mixed_with_need": 7,
+  "real": 28,
+  "real_with_need": 8
+ },
+ "can_be_chance": true
+}

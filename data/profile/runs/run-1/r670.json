@@ -1,0 +1,56 @@
+{
+ "record": "r670",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Adds or subtracts where another relationship applies",
+   "text": "In several calculations in both subjects, the work adds or subtracts the given numbers. The situation needs scaling, squaring, dividing or a different one of these operations.",
+   "mistakes": [
+    "additive",
+    "formula",
+    "idea"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Adds the difference in people to the flour instead of scaling."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Adds the two sides without squaring them."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Adds the two masses where the difference is needed."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Subtracts time from distance instead of dividing."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Adds two forces that act in opposite directions."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Finds 15% first, then subtracts correctly."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Builds both cost expressions and solves correctly."
+    }
+   ],
+   "try_next": "Before any numbers, ask the pupil to say or sketch how the quantities are linked, then choose the operation."
+  }
+ ]
+}

@@ -50,6 +50,7 @@ export function PupilsScreen({ pupilId }: { pupilId?: string }) {
               </div>
             </div>
           )}
+          <div className="row"><a className="btn" href={href('profile', pupil.id)}>See both subjects together</a></div>
           <div>
             <h3>Answers</h3>
             <div className="t-answers">

@@ -1,0 +1,90 @@
+{
+ "record": "r818",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Gives results without the working or reason",
+   "text": "Many maths answers give only the result, and some science answers state what happens without saying why or how.",
+   "mistakes": [
+    "no_working",
+    "no_reason"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Gives x = 5 with no steps."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Gives x = 30 without an equation."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Gives 10 cm with no method."
+    },
+    {
+     "subject": "science",
+     "question_id": "q2",
+     "note": "Says the number goes up with no reason."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Lists body changes without saying how they help muscles."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Writes the equation before the answer."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes the formula and substitution."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Writes the subtraction before direction and effect."
+    }
+   ],
+   "try_next": "After a correct result, ask the pupil, \"How do you know?\" and have them write one line."
+  },
+  {
+   "kind": "strength",
+   "title": "Reaches correct results in calculations",
+   "text": "The calculations in maths and science reach full marks, with or without written working.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Gives the correct longest side, 10 cm."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Reaches 4 miles from the equation."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Finds 1.6 g correctly."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Gets 12 m/s with the unit."
+    }
+   ],
+   "against": [],
+   "try_next": "Ask the pupil to explain the method for one correct result to a partner."
+  }
+ ]
+}

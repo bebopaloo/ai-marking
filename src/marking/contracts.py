@@ -29,6 +29,12 @@ The test of the verifier uses the pages of the hard test:
   data/verify/checks/<set>/     CheckedPaper        one file for each paper, in 'real' and 'planted'
   data/verify/settled.json      list[Settlement]
   web/public/data/verify.json   VerifyTest          the results and the "Catch the AI" exercise
+
+The profile across both subjects:
+  data/profile/records.json     list[ProfileRecord] which homeworks each code joins. Not for the AI.
+  data/profile/runs/run-<n>/    Profile             one file for each record
+  data/profile/checks.json      list[ClaimCheck]    a separate check of the claims, for the report
+  web/public/data/profile.json  Profiles            the claims that the app shows
 """
 
 from __future__ import annotations
@@ -517,3 +523,97 @@ class VerifyTest(Model):
     right_disputed: int
     in_use: bool = Field(description="Whether the results meet the rule for the app")
     items: list[CatchItem]
+
+
+# The profile across subjects
+
+
+class Subject(StrEnum):
+    MATHS = "maths"
+    SCIENCE = "science"
+
+
+class ClaimKind(StrEnum):
+    STRENGTH = "strength"
+    NEED = "need"
+
+
+class Cited(Model):
+    subject: Subject
+    question_id: str
+    note: str = Field(description="What in this answer shows the claim, or speaks against it")
+
+
+class Claim(Model):
+    kind: ClaimKind
+    title: str
+    text: str = Field(description="For the teacher only. About the work, not about the person.")
+    mistakes: list[Theme] = Field(
+        default_factory=list, description="For a need: the names of the mistakes that the evidence carries"
+    )
+    evidence: list[Cited]
+    against: list[Cited] = Field(default_factory=list, description="Answers that do not fit the claim")
+    try_next: str = Field(description="One small thing that a teacher of either subject can do or ask")
+
+
+class Profile(Model):
+    """What one run says about one record."""
+
+    record: str = Field(description="The code of the record")
+    model: str
+    claims: list[Claim]
+
+
+class ProfileRecord(Model):
+    """Which homeworks a record joins. A mixed record joins two pupils, to measure chance."""
+
+    code: str
+    maths: str = Field(description="A pupil id")
+    science: str = Field(description="A pupil id")
+
+    @property
+    def mixed(self) -> bool:
+        return self.maths != self.science
+
+
+class PupilProfile(Model):
+    pupil_id: str
+    claims: list[Claim] = Field(description="Both runs make these claims, and code checked the evidence")
+    class_count: list[int | None] = Field(
+        description="For each need: how many pupils have the same mistakes this often, in both subjects"
+    )
+
+
+class ProfileTest(Model):
+    """The same method on records that join the homeworks of two different pupils."""
+
+    mixed: int
+    mixed_with_need: int
+    real: int
+    real_with_need: int
+
+
+class Profiles(Model):
+    model: str
+    runs: int
+    profiles: list[PupilProfile]
+    no_profile: list[str] = Field(description="Pupils with a paper that has no marks")
+    test: ProfileTest
+    can_be_chance: bool = Field(description="Whether each need must say that it can be chance")
+
+
+class CitedCheck(Model):
+    subject: Subject
+    question_id: str
+    shows: bool = Field(description="Whether what the pupil wrote shows what the claim says")
+    reason: str
+
+
+class ClaimCheck(Model):
+    """What a separate Claude agent says about one claim. It sees what the pupil wrote, not the marks."""
+
+    record: str
+    claim: int = Field(description="The place of the claim in the record, from 0")
+    evidence: list[CitedCheck]
+    general: bool = Field(description="Whether the claim would fit almost any pupil who lost marks")
+    reason: str

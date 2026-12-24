@@ -1,0 +1,47 @@
+{
+ "record": "r103",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Writes the calculation before the answer",
+   "text": "Attempted calculations in both subjects show the operation used, so a teacher can see the method.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Shows the multiplication as −7 + (−6) before −13."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Shows 2 + 3 and 60 ÷ 5 before the two shares."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Writes 4.0 − 2.4 with the result."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Writes 500 − 300 before 200 N and the effect."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Left blank, so no method is shown."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Left blank, so no method is shown."
+    }
+   ],
+   "try_next": "Ask the pupil to check the last arithmetic line of one calculation by working it backwards."
+  }
+ ]
+}

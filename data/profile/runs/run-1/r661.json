@@ -1,0 +1,59 @@
+{
+ "record": "r661",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Sound method, then a calculation goes wrong",
+   "text": "In several maths answers and in the science speed question, the method is right but a calculation near the end goes wrong.",
+   "mistakes": [
+    "slip"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Gets −6, then adds −7 and −6 to −14."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Reaches 3x = 15, then writes x = 3."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Reaches 6x = 180, then writes x = 35."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Reaches 0.5m = 2, then writes m = 5."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Sets up 240 ÷ 20, then writes 11."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q3",
+     "note": "Expands and simplifies correctly."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Both calculation steps are correct."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Subtraction is correct."
+    }
+   ],
+   "try_next": "Ask for the last step to be checked by putting the answer back in, and note what gets caught."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "record": "r882",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Carries out calculations in clear written steps",
+   "text": "In both subjects, the answers to several calculations write out the working line by line and reach the correct result.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Rearranges the equation in three lines to x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Sets the two costs equal and solves step by step."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Finds one person's flour, then scales to ten."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes the speed formula, substitutes, and gives the unit."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Writes the steps but gives 100 cm without the square root."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Writes the steps but adds before multiplying."
+    }
+   ],
+   "try_next": "Ask for the same line-by-line layout to plan a written science method, then check each step."
+  }
+ ]
+}

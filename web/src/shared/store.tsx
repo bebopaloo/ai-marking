@@ -18,15 +18,16 @@ const Ctx = createContext<Store | null>(null);
 const SAVE: Record<Subject, string> = { maths: 'marked-work-session', science: 'marked-work-session-science' };
 
 // The teacher's changes stay in this browser tab. A blocked or damaged store starts a new session.
-const load = (subject: Subject): Session => {
+export const PROFILE_SAVE = 'marked-work-profile';
+export const loadSession = (subject: Subject): Session => {
   try { const raw = sessionStorage.getItem(SAVE[subject]); return raw ? { ...emptySession, ...JSON.parse(raw) } : emptySession; } catch { return emptySession; }
 };
 const save = (subject: Subject, s: Session) => { try { sessionStorage.setItem(SAVE[subject], JSON.stringify(s)); } catch { /* the app still works without storage */ } };
-const clear = () => { try { Object.values(SAVE).forEach((k) => sessionStorage.removeItem(k)); } catch { /* as above */ } };
+const clear = () => { try { [...Object.values(SAVE), PROFILE_SAVE].forEach((k) => sessionStorage.removeItem(k)); } catch { /* as above */ } };
 
 /** Give it the subject as a key too, so that a switch loads the other session. */
 export function StoreProvider({ results, subject = 'maths', initial, children }: { results: Results; subject?: Subject; initial?: Session; children: ReactNode }) {
-  const [session, setSession] = useState<Session>(() => initial ?? load(subject));
+  const [session, setSession] = useState<Session>(() => initial ?? loadSession(subject));
   const update = useCallback((fn: (s: Session) => Session) => setSession((s) => { const next = fn(s); save(subject, next); return next; }), [subject]);
   const store = useMemo<Store>(() => ({
     model: new ClassModel(results, session),

@@ -1,0 +1,42 @@
+{
+ "record": "r127",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out familiar calculations line by line",
+   "text": "Several calculations in maths, and the mass calculation in science, show each operation and reach full marks.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Shows each stage of the equation down to x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Finds one portion first, then multiplies by ten."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Forms the equation, simplifies it and solves."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Writes the subtraction before giving 1.6 g."
+    }
+   ],
+   "against": [
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Shows a line, but subtracts where speed needs division."
+    }
+   ],
+   "try_next": "Before a calculation in a new context, ask the pupil why that operation fits."
+  }
+ ]
+}

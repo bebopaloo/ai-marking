@@ -1,0 +1,60 @@
+{
+ "record": "r891",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Gives the result but not the steps",
+   "text": "Most maths answers show only the result, and some science answers likewise jump over a step that the question asks for.",
+   "mistakes": [
+    "no_working",
+    "missing_idea"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Only x = 5 is written."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Only 10 cm is written for Pythagoras."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Only the new price is written."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Says they become gas, not what happens before that."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Goes from dissolving to heating without removing the sand."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Writes the equation before the answer."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Shows the multiplication used."
+    },
+    {
+     "subject": "science",
+     "question_id": "q1",
+     "note": "Names the part and says what it does."
+    }
+   ],
+   "try_next": "Ask for the step before the answer on one question: what happened, or was calculated, first?"
+  }
+ ]
+}

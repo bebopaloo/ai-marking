@@ -1,0 +1,59 @@
+{
+ "record": "r908",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Right method, then a wrong basic calculation",
+   "text": "In three answers across maths and science, the method is right but one add, subtract or divide step gives a wrong value. Many other calculations in the work are correct.",
+   "mistakes": [
+    "slip"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Multiplies correctly, then writes −7 + −6 = −15."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Sets up 4.0 − 2.4 but writes 1.8 g."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Chooses distance ÷ time, then writes 240 ÷ 20 = 14."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Solves the equation with each step correct."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Divides and multiplies correctly."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Finds 15% and subtracts correctly."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Squares and adds correctly."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Gets 200 N correctly."
+    }
+   ],
+   "try_next": "Ask for a quick reverse check after one calculation, such as 1.8 + 2.4, and see if it catches errors."
+  }
+ ]
+}

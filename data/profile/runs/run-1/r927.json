@@ -1,0 +1,59 @@
+{
+ "record": "r927",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Stops before the last part asked for",
+   "text": "In both subjects, several answers begin correctly and then end before the final step or part of the question. This appears in factors, sharing, separating, subtracting and forces.",
+   "mistakes": [
+    "stopped_early"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Ends at 2² × 21, with 21 not split."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part is 12, but gives no shares."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Ends after filtering, with no evaporation."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Writes 4.0 − 2.4 and gives no result."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Gives the force size only, not direction or speed."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Solves the equation through to x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Carries Pythagoras through to 10 cm."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Completes the speed calculation with its unit."
+    }
+   ],
+   "try_next": "Before moving on, ask for each thing the question wants to be underlined, then ticked in the answer."
+  }
+ ]
+}

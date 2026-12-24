@@ -1,0 +1,52 @@
+{
+ "record": "r109",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out methods and explanations in order",
+   "text": "Calculations and explanations in both subjects move through the needed steps concisely and reach correct results.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Two expressions, set equal, then solved."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "One part first, then each share."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Energy, respiration, gases and transport linked briefly."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Numbered steps in a working order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Names the quantity, subtracts and answers."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Uses the wrong angle total to start."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Calculation is right but has no unit."
+    }
+   ],
+   "try_next": "Before solving, ask what fact or unit the first and last lines depend on."
+  }
+ ]
+}
