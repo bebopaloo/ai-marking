@@ -35,7 +35,7 @@ function Steps() {
   const pupils = count(model.pupils.length, 'pupil');
   const papers = model.suggestedHandBacks;
   const paper = model.openHandBacks[0];
-  const names = papers.map((p) => p.pupil.name).join(', ');
+  const names = papers.map((p) => p.pupil.name).join(', ').replace(/, ([^,]*)$/, ' and $1');
   return (
     <section aria-label="Release steps">
       <ol className="t-steps">
@@ -43,7 +43,7 @@ function Steps() {
           <li className={`card ${paper ? 'alert' : 'tint'}`}>
             <h2>{paper ? `${count(papers.length, 'paper')} too messy to mark` : 'Messy papers decided'}</h2>
             <p>{paper ? `The AI suggests that ${names} ${papers.length === 1 ? 'writes' : 'write'} it again.` : `${papers.length - papers.filter((p) => !model.handBack(p.pupil.id)).length} of ${papers.length} to write again.`}</p>
-            {paper && <a className="btn btn-primary" href={handBackHref(paper.pupil.id)}>Look at the paper</a>}
+            {paper && <a className="btn btn-primary" href={handBackHref(paper.pupil.id)}>{papers.length === 1 ? 'Look at the paper' : 'Look at the papers'}</a>}
           </li>
         )}
         <li className={`card ${nextFlagged ? 'alert' : 'tint'}`}>

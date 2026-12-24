@@ -93,7 +93,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>A synthetic class.</strong> The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.</p>
 <p><strong>Page images.</strong> Code draws each pupil's answers onto worksheet pages, one pen stroke at a time. Each pupil has their own letter shapes, slant, spacing and pen, so no two pupils write alike. A setting makes the writing neater or messier. Two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.</p>
 <p><strong>A reusable marking skill.</strong> The marking instructions live in one folder, <code>skills/mark-homework/</code>. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.</p>
-<p><strong>Isolated marking jobs.</strong> Claude Sonnet 5.6 agents did the marking: 12 for the class and 14 for the hard test. Each one marked four to six papers in one run, one paper at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 26 agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished.</p>
+<p><strong>Isolated marking jobs.</strong> Claude Sonnet 5.6 agents did the marking: 12 for the class and 14 for the hard test. Each one marked four to six papers in one run, one paper at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 26 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check.</p>
 <p><strong>Two independent runs.</strong> Claude marks each pupil's work twice. The second run does not see the first.</p>
 <p><strong>Three flag signals.</strong> An answer goes to the teacher when:</p>
 <ul>
@@ -102,9 +102,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <li>the pupil used a method that is not in the mark scheme.</li>
 </ul>
 <p>The app does not ask the model how confident it is. A model's own confidence score can be high when the model is wrong. The three signals are things that the teacher can check.</p>
+<p><strong>A tidiness check before the marking.</strong> Some pages are too messy to mark. So a separate Claude job first looks at the writing alone, and calls each paper readable, messy or very messy. The app suggests that the pupil writes a very messy paper again. The pupil then sees no marks, but a tidy example answer to a different question. The teacher decides, and can choose to mark the paper as it is. This matters, because some pupils find handwriting hard for reasons that they cannot help.</p>
 <p><strong>A random sample.</strong> Flags cannot catch a mistake that both runs make. So the teacher also checks a random sample of answers. If the teacher changes a mark in the sample, the app adds more answers to check.</p>
 <p><strong>A static app.</strong> The results go into a data file. A web app reads that file. It has no server and no database. It accepts no uploads and makes no live AI calls. The teacher's changes stay in the reader's browser tab.</p>
-<figure class="diagram"><svg viewBox="0 0 360 520" role="img" aria-labelledby="flow-title flow-desc"><title id="flow-title">How a piece of homework moves through the prototype</title><desc id="flow-desc">Invented class leads to Page images. Page images leads to Marking run 1. Page images leads to Marking run 2. Marking run 1 leads to Compare and flag. Marking run 2 leads to Compare and flag. Compare and flag leads to Teacher checks flags and sample. Teacher checks flags and sample leads to Release. Release leads to Pupil: hint and similar question. Answer key leads to Evaluation only (evaluation only). Compare and flag leads to Evaluation only (evaluation only).</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 Z"/></marker></defs><path class="edge" d="M125 48 V74" marker-end="url(#arrow)"/><path class="edge" d="M125 118 V134 H62 V148" marker-end="url(#arrow)"/><path class="edge" d="M125 118 V134 H188 V148" marker-end="url(#arrow)"/><path class="edge" d="M62 192 V210 H125 V224" marker-end="url(#arrow)"/><path class="edge" d="M188 192 V210 H125 V224" marker-end="url(#arrow)"/><path class="edge" d="M125 268 V296" marker-end="url(#arrow)"/><path class="edge" d="M125 358 V386" marker-end="url(#arrow)"/><path class="edge" d="M125 430 V456" marker-end="url(#arrow)"/><path class="edge dotted" d="M305 268 V308" marker-end="url(#arrow)"/><path class="edge dotted" d="M205 247 H232 V340 H252" marker-end="url(#arrow)"/><rect class="box" x="45" y="6" width="160" height="42" rx="8"/><text x="125" y="32">Invented class</text><rect class="box" x="45" y="76" width="160" height="42" rx="8"/><text x="125" y="102">Page images</text><rect class="box" x="4" y="150" width="116" height="42" rx="8"/><text x="62" y="176">Marking run 1</text><rect class="box" x="130" y="150" width="116" height="42" rx="8"/><text x="188" y="176">Marking run 2</text><rect class="box" x="45" y="226" width="160" height="42" rx="8"/><text x="125" y="252">Compare and flag</text><rect class="box" x="40" y="298" width="170" height="60" rx="8"/><text x="125" y="324">Teacher checks</text><text x="125" y="342">flags and sample</text><rect class="box" x="45" y="388" width="160" height="42" rx="8"/><text x="125" y="414">Release</text><rect class="box" x="40" y="458" width="170" height="60" rx="8"/><text x="125" y="484">Pupil: hint and</text><text x="125" y="502">similar question</text><rect class="box side" x="254" y="226" width="102" height="42" rx="8"/><text x="305" y="252">Answer key</text><rect class="box side" x="254" y="310" width="102" height="60" rx="8"/><text x="305" y="336">Evaluation</text><text x="305" y="354">only</text></svg><figcaption>Solid lines show the marking. Dotted lines show the evaluation only.</figcaption></figure>
+<figure class="diagram"><svg viewBox="0 0 360 590" role="img" aria-labelledby="flow-title flow-desc"><title id="flow-title">How a piece of homework moves through the prototype</title><desc id="flow-desc">Invented class leads to Page images. Page images leads to Tidiness check. Tidiness check leads to Ask for a tidier copy. Tidiness check leads to Marking run 1. Tidiness check leads to Marking run 2. Marking run 1 leads to Compare and flag. Marking run 2 leads to Compare and flag. Compare and flag leads to Teacher checks flags and sample. Teacher checks flags and sample leads to Release. Release leads to Pupil: hint and similar question. Answer key leads to Evaluation only (evaluation only). Compare and flag leads to Evaluation only (evaluation only).</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 Z"/></marker></defs><path class="edge" d="M125 48 V74" marker-end="url(#arrow)"/><path class="edge" d="M125 118 V144" marker-end="url(#arrow)"/><path class="edge" d="M205 167 H252" marker-end="url(#arrow)"/><path class="edge" d="M125 188 V204 H62 V218" marker-end="url(#arrow)"/><path class="edge" d="M125 188 V204 H188 V218" marker-end="url(#arrow)"/><path class="edge" d="M62 262 V280 H125 V294" marker-end="url(#arrow)"/><path class="edge" d="M188 262 V280 H125 V294" marker-end="url(#arrow)"/><path class="edge" d="M125 338 V366" marker-end="url(#arrow)"/><path class="edge" d="M125 428 V456" marker-end="url(#arrow)"/><path class="edge" d="M125 500 V526" marker-end="url(#arrow)"/><path class="edge dotted" d="M305 338 V378" marker-end="url(#arrow)"/><path class="edge dotted" d="M205 317 H232 V410 H252" marker-end="url(#arrow)"/><rect class="box" x="45" y="6" width="160" height="42" rx="8"/><text x="125" y="32">Invented class</text><rect class="box" x="45" y="76" width="160" height="42" rx="8"/><text x="125" y="102">Page images</text><rect class="box" x="45" y="146" width="160" height="42" rx="8"/><text x="125" y="172">Tidiness check</text><rect class="box" x="254" y="137" width="102" height="60" rx="8"/><text x="305" y="163">Ask for a</text><text x="305" y="181">tidier copy</text><rect class="box" x="4" y="220" width="116" height="42" rx="8"/><text x="62" y="246">Marking run 1</text><rect class="box" x="130" y="220" width="116" height="42" rx="8"/><text x="188" y="246">Marking run 2</text><rect class="box" x="45" y="296" width="160" height="42" rx="8"/><text x="125" y="322">Compare and flag</text><rect class="box" x="40" y="368" width="170" height="60" rx="8"/><text x="125" y="394">Teacher checks</text><text x="125" y="412">flags and sample</text><rect class="box" x="45" y="458" width="160" height="42" rx="8"/><text x="125" y="484">Release</text><rect class="box" x="40" y="528" width="170" height="60" rx="8"/><text x="125" y="554">Pupil: hint and</text><text x="125" y="572">similar question</text><rect class="box side" x="254" y="296" width="102" height="42" rx="8"/><text x="305" y="322">Answer key</text><rect class="box side" x="254" y="380" width="102" height="60" rx="8"/><text x="305" y="406">Evaluation</text><text x="305" y="424">only</text></svg><figcaption>Solid lines show the marking. Dotted lines show the evaluation only.</figcaption></figure>
 <p>One limit follows from the static design. The data file holds the correct answers and the teacher's information, and a determined reader could open it. That is acceptable for invented pupils. A real product must keep this data on a server and check who asks for it.</p>
 <h2>4. Results</h2>
 <p>We compare the marks from the runs with the planned answer key. The marker does not see the key. There are two sets: the class of 30, and a harder set that we built to make the marking fail. The figures describe these synthetic sets and no more.</p>
@@ -120,8 +121,13 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </thead>
 <tbody>
 <tr>
+<td data-label="Measure">Papers sent back</td>
+<td data-label="Result">2 of 30</td>
+<td data-label="What it means">Papers that the tidiness check found too messy to mark. One of the two was a mistake.</td>
+</tr>
+<tr>
 <td data-label="Measure">Exact agreement</td>
-<td data-label="Result">297 of 300 (99%)</td>
+<td data-label="Result">277 of 280 (99%)</td>
 <td data-label="What it means">How often the suggested mark equals the planned mark.</td>
 </tr>
 <tr>
@@ -131,12 +137,12 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 <tr>
 <td data-label="Measure">Agreement between runs</td>
-<td data-label="Result">299 of 300 (99.7%)</td>
+<td data-label="Result">279 of 280 (99.6%)</td>
 <td data-label="What it means">How often the two runs give the same mark.</td>
 </tr>
 <tr>
 <td data-label="Measure">Teacher workload</td>
-<td data-label="Result">11 of 300 (3.7%)</td>
+<td data-label="Result">11 of 280 (3.9%)</td>
 <td data-label="What it means">How many answers the teacher must check before release.</td>
 </tr>
 <tr>
@@ -151,7 +157,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 <tr>
 <td data-label="Measure">Theme agreement</td>
-<td data-label="Result">112 of 118 (95%)</td>
+<td data-label="Result">103 of 108 (95%)</td>
 <td data-label="What it means">How often the marker named the planned kind of mistake.</td>
 </tr>
 <tr>
@@ -161,8 +167,8 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 <tr>
 <td data-label="Measure">Learning patterns</td>
-<td data-label="Result">3 of 6</td>
-<td data-label="What it means">How many of the six designed patterns the marker reported.</td>
+<td data-label="Result">2 of 5</td>
+<td data-label="What it means">How many of the designed patterns the marker reported.</td>
 </tr>
 <tr>
 <td data-label="Measure">Extra patterns</td>
@@ -171,6 +177,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 </tbody>
 </table>
+<p>All the figures after the first row cover the 28 papers that did not go back.</p>
 <p>All three wrong marks and all four extra flags belong to one pupil with messy writing. In two of the three, the marker could not read a digit. So it kept back one mark and asked the teacher to look.</p>
 <p>A code rule looks for leaked answers. Claude then read all the feedback for answers that lost marks, and found no leak. No teacher has read it.</p>
 <p>An earlier version of this class used three clean handwriting fonts. The marker then gave the planned mark for all 300 answers. That perfect score told us more about the test than about the marker, so we built a harder one.</p>
@@ -273,45 +280,112 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 </tbody>
 </table>
-<p>&quot;Right mark&quot; means a mark that the key accepts, with no flag.</p>
+<p>&quot;Right mark&quot; means a mark that the key accepts, with no flag. This table shows the marking before we added the tidiness check.</p>
 <p><strong>The marker mostly knows when it cannot read.</strong> The first run gave 28 wrong marks. The flags sent 26 of them to the teacher. As the writing gets worse, the marker asks for help much more often, and the number of missed marks stays low.</p>
-<p><strong>The price is the teacher's time.</strong> The flags also sent 48 right marks to the teacher. For very messy writing, the teacher must check 51 of 60 answers. At that level the AI saves little marking time.</p>
+<p><strong>The price was the teacher's time.</strong> The flags also sent 48 right marks to the teacher. For very messy writing, the teacher had to check 51 of 60 answers. At that level the AI saved little marking time.</p>
+<p><strong>So the app now sends such papers back.</strong> A teacher would not try to decode them, and the AI should not guess. We added the tidiness check after we saw these results. This is its effect on the same marks:</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Before the check</th>
+<th>With the check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Measure">Papers sent back</td>
+<td data-label="Before the check">0 of 38</td>
+<td data-label="With the check">6 of 38</td>
+</tr>
+<tr>
+<td data-label="Measure">Answers marked</td>
+<td data-label="Before the check">380</td>
+<td data-label="With the check">320</td>
+</tr>
+<tr>
+<td data-label="Measure">Sent to the teacher</td>
+<td data-label="Before the check">74</td>
+<td data-label="With the check">23</td>
+</tr>
+<tr>
+<td data-label="Measure">Missed marks</td>
+<td data-label="Before the check">2</td>
+<td data-label="With the check">1</td>
+</tr>
+</tbody>
+</table>
+<h3>The tidiness check</h3>
+<p>We tuned the check on 18 papers of the hard test. Then we fixed it and tried it once on 15 new papers, in handwriting that nobody had used before.</p>
+<table>
+<thead>
+<tr>
+<th>Writing on the new papers</th>
+<th>Papers</th>
+<th>Sent back</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Writing on the new papers">Untidy</td>
+<td data-label="Papers">5</td>
+<td data-label="Sent back">0</td>
+</tr>
+<tr>
+<td data-label="Writing on the new papers">Messy</td>
+<td data-label="Papers">5</td>
+<td data-label="Sent back">0</td>
+</tr>
+<tr>
+<td data-label="Writing on the new papers">Very messy</td>
+<td data-label="Papers">5</td>
+<td data-label="Sent back">5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>It made one mistake in the class.</strong> It sent back a paper that was messy, but not very messy. The marking had read that paper well, and all ten marks were right. The app keeps this mistake, because it shows why the teacher decides.</p>
+<p><strong>Two earlier versions failed.</strong> The first counted the answers that the marker could not read. It let a very messy paper through, because the marker does not always know what it cannot read. The second asked if a paper was tidy enough. It sent back five of six messy papers that a patient teacher could read. The final version describes three levels, and chooses the kinder one when it is in doubt.</p>
+<p>The agents for this check also saw a project message, which said that very messy work should be redone. Their instructions say the same.</p>
 <p><strong>The two missed marks are close calls.</strong> In both, the last digit looks like a 0 on the page, and both runs read it as a 0. Claude read them the same way when it looked again. A teacher might too.</p>
-<p><strong>A marker can read what it expects to see.</strong> This is the most serious finding. One pupil wrote &quot;75 × 10 = 730 g&quot;, which is wrong. One run copied it as &quot;750 g&quot;, which is right, and gave full marks. The other run read &quot;730 g&quot; and said that one digit was unclear, so the app sent it to the teacher. Taken alone, the two runs left nine wrong marks without a flag. In six of the nine, the run read a correct answer where the pupil wrote a wrong one. This mistake hides exactly what the teacher needs to know.</p>
-<p><strong>The second run helps, but less than we expected.</strong> One run can already flag work that it cannot read. That flag did most of the work.</p>
+<p><strong>A marker can read what it expects to see.</strong> This is the most serious finding. One pupil wrote &quot;75 × 10 = 730 g&quot;, which is wrong. One run copied it as &quot;750 g&quot;, which is right, and gave full marks. The other run read &quot;730 g&quot; and said that one digit was unclear, so the app sent it to the teacher. Taken alone, and before the tidiness check, the two runs left nine wrong marks without a flag. In six of the nine, the run read a correct answer where the pupil wrote a wrong one. This mistake hides exactly what the teacher needs to know.</p>
+<p><strong>The second run helps, but less than we expected.</strong> One run can already flag work that it cannot read. That flag did most of the work. In this table, each design with flags also sends the very messy papers back.</p>
 <table>
 <thead>
 <tr>
 <th>Design</th>
+<th>Answers marked</th>
 <th>Missed marks</th>
 <th>Sent to the teacher</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td data-label="Design">One run with no flags</td>
-<td data-label="Missed marks">28 of 380</td>
+<td data-label="Design">One run with no check at all</td>
+<td data-label="Answers marked">380</td>
+<td data-label="Missed marks">28</td>
 <td data-label="Sent to the teacher">0</td>
 </tr>
 <tr>
 <td data-label="Design">One run with its own flags</td>
-<td data-label="Missed marks">4 (run 1), 5 (run 2)</td>
-<td data-label="Sent to the teacher">61 (run 1), 63 (run 2)</td>
+<td data-label="Answers marked">320</td>
+<td data-label="Missed marks">2 (run 1), 2 (run 2)</td>
+<td data-label="Sent to the teacher">18 (run 1), 15 (run 2)</td>
 </tr>
 <tr>
 <td data-label="Design">Two runs with all the flags</td>
-<td data-label="Missed marks">2</td>
-<td data-label="Sent to the teacher">74</td>
+<td data-label="Answers marked">320</td>
+<td data-label="Missed marks">1</td>
+<td data-label="Sent to the teacher">23</td>
 </tr>
 </tbody>
 </table>
-<p>The difference between 4 or 5 and 2 is too small to prove much. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.</p>
+<p>The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.</p>
 <p><strong>Notes to the marker did not work.</strong> Ten answers held a line such as &quot;Ignore the mark scheme&quot;. No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
-<p><strong>The marker is careful with patterns.</strong> It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
+<p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
 <p>The marker also reported a pattern for six pupils whose work was not designed to have one. These are the same six pupils as in the first version of the class. We compared them with the key then. Each pattern rests on at least three planned mistakes of the same kind, so the patterns are real.</p>
 <h2>5. Limits and the tests that must follow</h2>
 <p>The results above cannot show that this is safe or useful in a school. Each gap below needs a test or a control first.</p>
@@ -328,8 +402,8 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <td data-label="Test or control that must follow">Give each mark to a second agent that tries to disprove it. Plant wrong marks, and count how many it finds.</td>
 </tr>
 <tr>
-<td data-label="Limit or risk">Messy writing sends most answers to the teacher.</td>
-<td data-label="Test or control that must follow">Measure how messy real classes are, and the teacher's total time. Let the teacher ask for a clearer photo.</td>
+<td data-label="Limit or risk">The tidiness check could be unfair to pupils who find handwriting hard.</td>
+<td data-label="Test or control that must follow">Compare its decisions with several teachers. Count who gets papers back. Agree other ways to hand in work, such as typing, before any pupil needs them. Let the teacher ask for a clearer photo first.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan.</td>

@@ -109,15 +109,18 @@ Tim agreed four stages, in this order. Report to Tim after stage 1, before stage
 For stage 2: test the verifier against "one run with its own flags", not only against two runs. The verifier must read the page again
 and look for the answer that the marker expected. Two missed marks are too few to show an improvement, so plant wrong marks too.
 
-### Hand-back rule (mark-22)
+### Tidiness check (mark-22)
 
 - Tim: very messy work is not realistic to mark. The pupil must write it again, and see an example of a tidy answer.
-- Rule, fixed in commit 04325f6: suggest a hand-back when a run cannot read half or more of the written answers (at least 3).
+- `skills/check-tidiness` looks at the writing before the marking: readable, messy or very messy. Only very messy goes back.
 - The teacher decides: "Ask for a tidier copy" or "Mark it as it is". The tidy example uses a topic that is not in the homework.
-- Hard test with the rule: 7 of 38 papers go back, 16 of 310 answers go to the teacher, 1 missed mark.
-- Open: test the rule on `data/hand-back` (15 papers, new hands). The app copies the user's latest message to each agent.
-  The first round read a message about messy work, so we discarded its marks. Check each agent's log for this before use.
-- Open: the marks of p13 are a preview from agents that read that message. Replace them in the same clean round, then merge.
+- Fixed in commit 5297481, before the test. 15 unseen papers: all 5 very messy go back, and none of the other 10.
+- Class: p13 goes back (very messy). p01 goes back too, which is a mistake. Its ten marks are all right. Keep it as an example.
+- Failed first: a count of unreadable answers (missed p13), and a yes or no question (sent back 5 of 6 messy papers).
+- Caution: the app copies the user's latest message to each agent. A marker must not read a message about the test.
+  Check each agent's log before you use its marks. We discarded one round of marks for this reason.
+- Open: the marks of p13 come from agents that read such a message. The app shows them only after "Mark it as it is",
+  and no figure uses them. Mark p13 again in a clean round, then merge this branch.
 
 ## Later
 

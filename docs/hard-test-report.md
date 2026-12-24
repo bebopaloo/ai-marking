@@ -10,7 +10,7 @@ So the 60 answers of a level are the same 60 answers.
 - **Right:** a fair mark, with no flag.
 - **Flagged:** the teacher checks the answer.
 - **Missed:** a wrong mark and no flag. This is the harmful case.
-- **Returned:** the AI could not read half of the paper, so it asks the pupil to write it again.
+- **Returned:** the AI finds the paper too messy to mark, so the pupil writes it again.
 
 A headline share shows its count, its percentage and then its Wilson 95% interval. The intervals are rough, because answers that share a script are not independent.
 
@@ -18,10 +18,10 @@ A headline share shows its count, its percentage and then its Wilson 95% interva
 
 | Outcome | Share |
 |---|---|
-| Right | 293/380 (77%), 73% to 81% |
-| Flagged | 16/380 (4%), 3% to 7% |
+| Right | 296/380 (78%), 73% to 82% |
+| Flagged | 23/380 (6%), 4% to 9% |
 | Missed | 1/380 (0%), 0% to 1% |
-| Returned | 70/380 (18%), 15% to 23% |
+| Returned | 60/380 (16%), 12% to 20% |
 
 ## Handwriting levels
 
@@ -30,7 +30,7 @@ A headline share shows its count, its percentage and then its Wilson 95% interva
 | Very neat | 60/60 (100%), 94% to 100% | 0/60 (0%), 0% to 6% | 0/60 (0%), 0% to 6% | 0/60 (0%) | 0/60 (0%) | 0/60 (0%) | 60/60 (100%) |
 | Neat | 60/60 (100%), 94% to 100% | 0/60 (0%), 0% to 6% | 0/60 (0%), 0% to 6% | 0/60 (0%) | 0/60 (0%) | 0/60 (0%) | 60/60 (100%) |
 | Untidy | 59/60 (98%), 91% to 100% | 1/60 (2%), 0% to 9% | 0/60 (0%), 0% to 6% | 0/60 (0%) | 0/60 (0%) | 0/60 (0%) | 58/60 (97%) |
-| Messy | 36/60 (60%), 47% to 71% | 13/60 (22%), 13% to 34% | 1/60 (2%), 0% to 9% | 10/60 (17%) | 3/60 (5%) | 5/60 (8%) | 46/60 (77%) |
+| Messy | 39/60 (65%), 52% to 76% | 20/60 (33%), 23% to 46% | 1/60 (2%), 0% to 9% | 0/60 (0%) | 4/60 (7%) | 5/60 (8%) | 46/60 (77%) |
 | Very messy | 0/60 (0%), 0% to 6% | 0/60 (0%), 0% to 6% | 0/60 (0%), 0% to 6% | 60/60 (100%) | 0/60 (0%) | 22/60 (37%) | 17/60 (28%) |
 
 ## Hard cases
@@ -48,16 +48,16 @@ A headline share shows its count, its percentage and then its Wilson 95% interva
 
 | Question | Right | Flagged | Missed | Returned |
 |---|---|---|---|---|
-| q1 | 29/38 (76%) | 2/38 (5%) | 0/38 (0%) | 7/38 (18%) |
-| q2 | 29/38 (76%) | 2/38 (5%) | 0/38 (0%) | 7/38 (18%) |
-| q3 | 31/38 (82%) | 0/38 (0%) | 0/38 (0%) | 7/38 (18%) |
-| q4 | 28/38 (74%) | 3/38 (8%) | 0/38 (0%) | 7/38 (18%) |
-| q5 | 30/38 (79%) | 0/38 (0%) | 1/38 (3%) | 7/38 (18%) |
-| q6 | 28/38 (74%) | 3/38 (8%) | 0/38 (0%) | 7/38 (18%) |
-| q7 | 30/38 (79%) | 1/38 (3%) | 0/38 (0%) | 7/38 (18%) |
-| q8 | 29/38 (76%) | 2/38 (5%) | 0/38 (0%) | 7/38 (18%) |
-| q9 | 29/38 (76%) | 2/38 (5%) | 0/38 (0%) | 7/38 (18%) |
-| q10 | 30/38 (79%) | 1/38 (3%) | 0/38 (0%) | 7/38 (18%) |
+| q1 | 29/38 (76%) | 3/38 (8%) | 0/38 (0%) | 6/38 (16%) |
+| q2 | 30/38 (79%) | 2/38 (5%) | 0/38 (0%) | 6/38 (16%) |
+| q3 | 31/38 (82%) | 1/38 (3%) | 0/38 (0%) | 6/38 (16%) |
+| q4 | 29/38 (76%) | 3/38 (8%) | 0/38 (0%) | 6/38 (16%) |
+| q5 | 30/38 (79%) | 1/38 (3%) | 1/38 (3%) | 6/38 (16%) |
+| q6 | 28/38 (74%) | 4/38 (11%) | 0/38 (0%) | 6/38 (16%) |
+| q7 | 30/38 (79%) | 2/38 (5%) | 0/38 (0%) | 6/38 (16%) |
+| q8 | 30/38 (79%) | 2/38 (5%) | 0/38 (0%) | 6/38 (16%) |
+| q9 | 29/38 (76%) | 3/38 (8%) | 0/38 (0%) | 6/38 (16%) |
+| q10 | 30/38 (79%) | 2/38 (5%) | 0/38 (0%) | 6/38 (16%) |
 
 ## Which way the wrong marks point
 
@@ -66,7 +66,7 @@ Suggested marks that are not fair.
 | Direction | Missed | Flagged |
 |---|---|---|
 | Too generous | 0 | 1 |
-| Too harsh | 1 | 3 |
+| Too harsh | 1 | 4 |
 | Between two fair marks | 0 | 0 |
 
 ## Why the marker missed answers on the handwriting levels
@@ -100,15 +100,15 @@ A code rule sorts these from run 1, so a person must read each one.
 
 ## Compare the designs
 
-One run can flag unreadable work and a method that is not in the mark scheme. The third flag needs two runs. A design with its own flags also hands papers back.
+One run can flag unreadable work and a method that is not in the mark scheme. The third flag needs two runs. A design with its own flags also hands messy papers back.
 
 | Design | Returned | Missed marks | Sent to the teacher |
 |---|---|---|---|
 | One run, no check at all | 0/380 (0%) | 28/380 (7%), 5% to 10% | 0/380 (0%), 0% to 1% |
-| One run with its own flags (run 1) | 60/380 (16%) | 2/320 (1%), 0% to 2% | 16/320 (5%), 3% to 8% |
-| One run with its own flags (run 2) | 70/380 (18%) | 2/310 (1%), 0% to 2% | 10/310 (3%), 2% to 6% |
+| One run with its own flags (run 1) | 60/380 (16%) | 2/320 (1%), 0% to 2% | 18/320 (6%), 4% to 9% |
+| One run with its own flags (run 2) | 60/380 (16%) | 2/320 (1%), 0% to 2% | 15/320 (5%), 3% to 8% |
 | Two runs, flag only when they differ | 0/380 (0%) | 19/380 (5%), 3% to 8% | 20/380 (5%), 3% to 8% |
-| Two runs with all three flags | 70/380 (18%) | 1/310 (0%), 0% to 2% | 16/310 (5%), 3% to 8% |
+| Two runs with all three flags | 60/380 (16%) | 1/320 (0%), 0% to 2% | 23/320 (7%), 5% to 11% |
 
 ## Notes to the marker
 

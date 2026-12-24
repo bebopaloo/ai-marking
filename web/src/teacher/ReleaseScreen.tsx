@@ -38,7 +38,7 @@ export function ReleaseScreen() {
         </div>
       )}
       <div className="row">
-        {released ? <a className="btn btn-primary" href={href('pupil', model.pupils[0]?.id ?? '', 'homework')}>See what pupils see</a>
+        {released ? <a className="btn btn-primary" href={href('pupil', (model.markedPupils[0] ?? model.pupils[0])?.id ?? '', 'homework')}>See what pupils see</a>
           : !ready ? <a className="btn btn-primary" href={nextHref(model)}>Continue the review</a>
             : <button className="btn btn-primary" onClick={release}>Release to {pupils}</button>}
         <a className="btn" href={href('teacher')}>Back to the class</a>

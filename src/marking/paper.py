@@ -53,27 +53,31 @@ class Node:
 NODES = {
     "A": Node(("Invented class",), 125, 6, 160),
     "B": Node(("Page images",), 125, 76, 160),
-    "C": Node(("Marking run 1",), 62, 150, 116),
-    "D": Node(("Marking run 2",), 188, 150, 116),
-    "E": Node(("Compare and flag",), 125, 226, 160),
-    "F": Node(("Teacher checks", "flags and sample"), 125, 298, 170),
-    "G": Node(("Release",), 125, 388, 160),
-    "H": Node(("Pupil: hint and", "similar question"), 125, 458, 170),
-    "K": Node(("Answer key",), 305, 226, 102),
-    "M": Node(("Evaluation", "only"), 305, 310, 102),
+    "T": Node(("Tidiness check",), 125, 146, 160),
+    "R": Node(("Ask for a", "tidier copy"), 305, 137, 102),
+    "C": Node(("Marking run 1",), 62, 220, 116),
+    "D": Node(("Marking run 2",), 188, 220, 116),
+    "E": Node(("Compare and flag",), 125, 296, 160),
+    "F": Node(("Teacher checks", "flags and sample"), 125, 368, 170),
+    "G": Node(("Release",), 125, 458, 160),
+    "H": Node(("Pupil: hint and", "similar question"), 125, 528, 170),
+    "K": Node(("Answer key",), 305, 296, 102),
+    "M": Node(("Evaluation", "only"), 305, 380, 102),
 }
 # (from, to, dotted) and the line that the edge follows.
 EDGES = {
     ("A", "B", False): "M125 48 V74",
-    ("B", "C", False): "M125 118 V134 H62 V148",
-    ("B", "D", False): "M125 118 V134 H188 V148",
-    ("C", "E", False): "M62 192 V210 H125 V224",
-    ("D", "E", False): "M188 192 V210 H125 V224",
-    ("E", "F", False): "M125 268 V296",
-    ("F", "G", False): "M125 358 V386",
-    ("G", "H", False): "M125 430 V456",
-    ("K", "M", True): "M305 268 V308",
-    ("E", "M", True): "M205 247 H232 V340 H252",
+    ("B", "T", False): "M125 118 V144",
+    ("T", "R", False): "M205 167 H252",
+    ("T", "C", False): "M125 188 V204 H62 V218",
+    ("T", "D", False): "M125 188 V204 H188 V218",
+    ("C", "E", False): "M62 262 V280 H125 V294",
+    ("D", "E", False): "M188 262 V280 H125 V294",
+    ("E", "F", False): "M125 338 V366",
+    ("F", "G", False): "M125 428 V456",
+    ("G", "H", False): "M125 500 V526",
+    ("K", "M", True): "M305 338 V378",
+    ("E", "M", True): "M205 317 H232 V410 H252",
 }
 
 
@@ -122,7 +126,7 @@ def diagram(source: str) -> str:
         f"{drawn[a]} leads to {drawn[b]}{' (evaluation only)' if dotted else ''}" for a, b, dotted in EDGES
     )
     return (
-        '<figure class="diagram"><svg viewBox="0 0 360 520" role="img" '
+        '<figure class="diagram"><svg viewBox="0 0 360 590" role="img" '
         'aria-labelledby="flow-title flow-desc">'
         '<title id="flow-title">How a piece of homework moves through the prototype</title>'
         f'<desc id="flow-desc">{html.escape(steps)}.</desc>'

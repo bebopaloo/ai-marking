@@ -2,19 +2,19 @@
 
 **Limit:** The answer key comes from planned mistakes in synthetic work. So these figures do not prove accuracy on real pupils' work.
 
-Model: claude-sonnet-5-6. Answers: 300. Answers with a planned smudge: 2. "Final" means the suggested marks before the teacher decides anything.
+Model: claude-sonnet-5-6. Answers: 280. Answers with a planned smudge: 2. Papers handed back, and not measured here: p01, p13. "Final" means the suggested marks before the teacher decides anything.
 
 ## Agreement with the answer key
 
 | Measure | Run 1 | Run 2 | Final |
 |---|---|---|---|
-| Mark, exact | 99.0% (297/300) | 99.3% (298/300) | 99.0% (297/300) |
-| Mark, exact or accepted | 99.0% (297/300) | 99.3% (298/300) | 99.0% (297/300) |
-| Mean difference in total marks per pupil | 0.03 | 0.07 | 0.03 |
-| Theme, where a mistake is planned | 94.9% (112/118) | 94.9% (112/118) | 94.9% (112/118) |
-| Line where the mistake starts | 97.1% (101/104) | 100.0% (104/104) | 97.1% (101/104) |
-| Answers read exactly | 98.3% (295/300) | 98.3% (295/300) | 98.3% (295/300) |
-| Lines read exactly | 99.4% (792/797) | 99.4% (792/797) | 99.4% (792/797) |
+| Mark, exact | 98.9% (277/280) | 99.3% (278/280) | 98.9% (277/280) |
+| Mark, exact or accepted | 98.9% (277/280) | 99.3% (278/280) | 98.9% (277/280) |
+| Mean difference in total marks per pupil | 0.04 | 0.07 | 0.04 |
+| Theme, where a mistake is planned | 95.4% (103/108) | 95.4% (103/108) | 95.4% (103/108) |
+| Line where the mistake starts | 96.8% (92/95) | 100.0% (95/95) | 96.8% (92/95) |
+| Answers read exactly | 98.2% (275/280) | 98.2% (275/280) | 98.2% (275/280) |
+| Lines read exactly | 99.3% (736/741) | 99.3% (736/741) | 99.3% (736/741) |
 | Suspected answer leaks | 0 | 0 | 0 |
 
 ## Marks by question
@@ -27,25 +27,25 @@ Each cell: exact, exact or accepted, mean difference.
 | q2 | 100%, 100%, 0.00 | 100%, 100%, 0.00 | 100%, 100%, 0.00 |
 | q3 | 100%, 100%, 0.00 | 100%, 100%, 0.00 | 100%, 100%, 0.00 |
 | q4 | 100%, 100%, 0.00 | 100%, 100%, 0.00 | 100%, 100%, 0.00 |
-| q5 | 97%, 97%, 0.03 | 97%, 97%, 0.03 | 97%, 97%, 0.03 |
+| q5 | 96%, 96%, 0.04 | 96%, 96%, 0.04 | 96%, 96%, 0.04 |
 | q6 | 100%, 100%, 0.00 | 100%, 100%, 0.00 | 100%, 100%, 0.00 |
 | q7 | 100%, 100%, 0.00 | 100%, 100%, 0.00 | 100%, 100%, 0.00 |
 | q8 | 100%, 100%, 0.00 | 100%, 100%, 0.00 | 100%, 100%, 0.00 |
-| q9 | 97%, 97%, 0.03 | 97%, 97%, 0.03 | 97%, 97%, 0.03 |
-| q10 | 97%, 97%, 0.03 | 100%, 100%, 0.00 | 97%, 97%, 0.03 |
+| q9 | 96%, 96%, 0.04 | 96%, 96%, 0.04 | 96%, 96%, 0.04 |
+| q10 | 96%, 96%, 0.04 | 100%, 100%, 0.00 | 96%, 96%, 0.04 |
 
 ## Agreement between the runs
 
 | Runs | Marks | Theme | Error line | Reading |
 |---|---|---|---|---|
-| Run 1 and Run 2 | 99.7% (299/300) | 99.3% (298/300) | 99.0% (297/300) | 99.7% (299/300) |
+| Run 1 and Run 2 | 99.6% (279/280) | 99.3% (278/280) | 98.9% (277/280) | 99.6% (279/280) |
 
 ## Flags and the teacher's workload
 
 - Planned flags caught: 66.7% (4/6)
 - Planned flags caught for the planned reason: 66.7% (4/6)
 - Extra flags: 4
-- Workload (flagged and sample): 3.7% (11/300). The app adds 2 more if the teacher changes a sample mark.
+- Workload (flagged and sample): 3.9% (11/280). The app adds 2 more if the teacher changes a sample mark.
 - Wrong suggested marks: 3. Not in the flags or the sample: 0
 
 ### Planned and extra flags
@@ -74,16 +74,6 @@ A code rule finds these. A person must read each one.
 None.
 
 ## Learning patterns
-
-### p01
-
-Planned (q1, q3, q4, q10): Sign errors appear in number and in algebra. The methods are correct, so the topic is not the problem.
-
-| System | Marker's pattern | Evidence | Shared | Overlap |
-|---|---|---|---|---|
-| Run 1 | Signs go wrong when multiplying with negatives and when moving terms across the equals sign. | q1, q3, q4, q10 | q1, q10, q3, q4 | 100% |
-| Run 2 | Signs go wrong when multiplying by a negative, expanding a bracket or moving terms across the equals sign. | q1, q3, q4, q10 | q1, q10, q3, q4 | 100% |
-| Final | Signs go wrong when multiplying with negatives and when moving terms across the equals sign. | q1, q3, q4, q10 | q1, q10, q3, q4 | 100% |
 
 ### p02
 
@@ -153,8 +143,7 @@ Pupils with a pattern that was not planned:
 | p08 | q9 | 3 | 2 | 2 | 2 | marks, reading | - @ - | - @ - | - @ - | - @ - | unreadable | 6² + 8² = 36 + 64 / = 100 / √100 = 10 cm | Run 1: 6² + 8² = 36 + 64 / = 100 / √100 = [?] cm; Run 2: 6² + 8² = 36 + 64 / = 100 / √100 = [?] cm; Final: 6² + 8² = 36 + 64 / = 100 / √100 = [?] cm |
 | p08 | q10 | 0 | 1 | 0 | 1 | marks, runs | unlike_terms @ 1 | unlike_terms @ 1 | unlike_terms @ 1 | unlike_terms @ 1 | runs_disagree | 5m = 6.5m / m = 1.5 | - |
 | p09 | q3 | 0 | 0 | 0 | 0 | theme | other @ 1 | slip @ 1 | other @ 1 | slip @ 1 | - | 3x − 4 + 2x / 5x − 4 | - |
-| p13 | q10 | 0 | 0 | 0 | 0 | theme | other @ 1 | additive @ 1 | additive @ 1 | additive @ 1 | - | 3 + 2 = 5 / 5 + 1.5 = 6.5 / 6.5 miles | - |
-| p16 | q2 | 0 | 0 | 0 | 0 | theme | other @ 1 | additive @ 1 | additive @ 1 | additive @ 1 | sample | 84 = 80 + 4 / 80, 4 | - |
+| p16 | q2 | 0 | 0 | 0 | 0 | theme | other @ 1 | additive @ 1 | additive @ 1 | additive @ 1 | - | 84 = 80 + 4 / 80, 4 | - |
 | p16 | q6 | 0 | 0 | 0 | 0 | error line | additive @ 2 | additive @ 1 | additive @ 2 | additive @ 1 | - | 4 + 6 = 10 / 300 + 6 = 306 g | - |
 | p17 | q6 | 0 | 0 | 0 | 0 | error line | additive @ 2 | additive @ 1 | additive @ 2 | additive @ 1 | - | 4 + 6 = 10 / 300 + 6 = 306 g | - |
 | p20 | q3 | 1 | 1 | 1 | 1 | theme | sign @ 2 | slip @ 2 | slip @ 2 | slip @ 2 | - | 3x − 12 + 2x / x − 12 | - |

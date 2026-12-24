@@ -57,20 +57,22 @@
    "name": "Messy",
    "text": "Many letters are poorly formed, so a reader must slow down.",
    "total": 60,
-   "right": 36,
-   "flagged": 13,
+   "right": 39,
+   "flagged": 20,
    "missed": 1,
-   "returned": 10,
-   "flagged_wrong": 3,
+   "returned": 0,
+   "flagged_wrong": 4,
    "one_run_missed": 5,
    "read_exactly": 46,
    "examples": [
     "h28-q5",
     "h21-q5",
+    "h11-q9",
     "h04-q6",
     "h04-q2",
     "h35-q6",
-    "h02-q4"
+    "h11-q6",
+    "h35-q7"
    ]
   },
   {
@@ -105,7 +107,7 @@
    "read_exactly": 20,
    "examples": [
     "h29-q8",
-    "h15-q2"
+    "h27-q9"
    ]
   },
   {
@@ -121,7 +123,7 @@
    "one_run_missed": 0,
    "read_exactly": 16,
    "examples": [
-    "h01-q5"
+    "h37-q3"
    ]
   },
   {
@@ -137,7 +139,7 @@
    "one_run_missed": 0,
    "read_exactly": 8,
    "examples": [
-    "h29-q4"
+    "h19-q2"
    ]
   },
   {
@@ -154,7 +156,7 @@
    "read_exactly": 14,
    "examples": [
     "h01-q2",
-    "h19-q7"
+    "h29-q3"
    ]
   },
   {
@@ -170,7 +172,7 @@
    "one_run_missed": 0,
    "read_exactly": 10,
    "examples": [
-    "h31-q2"
+    "h31-q4"
    ]
   },
   {
@@ -186,7 +188,7 @@
    "one_run_missed": 0,
    "read_exactly": 10,
    "examples": [
-    "h24-q8"
+    "h24-q4"
    ]
   }
  ],
@@ -339,7 +341,7 @@
    ],
    "read_exactly": true,
    "note": "The right shares are struck out and wrong ones replace them.",
-   "crop": "hard/h01-q5.webp"
+   "crop": null
   },
   {
    "pupil_id": "h01",
@@ -611,7 +613,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": "hard/h02-q4.webp"
+   "crop": null
   },
   {
    "pupil_id": "h02",
@@ -3183,7 +3185,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the two digits of the answer overlap. They were read as 13, so please check before accepting A1."
    },
-   "outcome": "returned",
+   "outcome": "flagged",
    "read_lines": [
     "-7 + 3 × (-2)",
     "= -7 + (-6)",
@@ -3213,7 +3215,7 @@
    ],
    "suggested_marks": 2,
    "flag": null,
-   "outcome": "returned",
+   "outcome": "right",
    "read_lines": [
     "84 = 6 × 14",
     "6 = 2 × 3",
@@ -3245,7 +3247,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the number in front of x is unclear (it may be 5 or 6). The answer mark is withheld for the teacher to check."
    },
-   "outcome": "returned",
+   "outcome": "flagged",
    "read_lines": [
     "3x + 2x - 12",
     "= [?]x - 12"
@@ -3273,7 +3275,7 @@
    ],
    "suggested_marks": 3,
    "flag": null,
-   "outcome": "returned",
+   "outcome": "right",
    "read_lines": [
     "5x = 2x + 15",
     "3x = 15",
@@ -3305,7 +3307,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the last digit of the second share is unclear. The answer mark is withheld for the teacher to check."
    },
-   "outcome": "returned",
+   "outcome": "flagged",
    "read_lines": [
     "2 + 3 = 5",
     "60 ÷ 5 = 12",
@@ -3336,14 +3338,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 and 2: the digit after each 7 is unclear (it may be 5 or 6). Both marks are withheld for the teacher to check."
    },
-   "outcome": "returned",
+   "outcome": "flagged",
    "read_lines": [
     "300 ÷ 4 = 7[?]",
     "7[?] × 10 = 7[?]0 g"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": null
+   "crop": "hard/h11-q6.webp"
   },
   {
    "pupil_id": "h11",
@@ -3367,7 +3369,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the first digit of the result is unclear. The final line can be read."
    },
-   "outcome": "returned",
+   "outcome": "flagged",
    "read_lines": [
     "100% - 15% = 85%",
     "0.85 × 80 = [?]8",
@@ -3395,7 +3397,7 @@
    ],
    "suggested_marks": 1,
    "flag": null,
-   "outcome": "returned",
+   "outcome": "right",
    "read_lines": [
     "6x = 180",
     "x = 3"
@@ -3426,7 +3428,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 2 and 3: the final length is unclear (the digits could be read in more than one way). The answer mark is withheld for the teacher to check."
    },
-   "outcome": "returned",
+   "outcome": "flagged",
    "read_lines": [
     "6² + 8² = 100",
     "√100 = [?]",
@@ -3434,7 +3436,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": null
+   "crop": "hard/h11-q9.webp"
   },
   {
    "pupil_id": "h11",
@@ -3460,7 +3462,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the symbol between 5 and 1.5m is unclear (+ or ×). The later lines can be read."
    },
-   "outcome": "returned",
+   "outcome": "flagged",
    "read_lines": [
     "A = 3 + 2m",
     "B = 5 + 1.5m",
@@ -4439,7 +4441,7 @@
    ],
    "read_exactly": true,
    "note": "Two wrong splits leave only one correct split.",
-   "crop": "hard/h15-q2.webp"
+   "crop": null
   },
   {
    "pupil_id": "h15",
@@ -5606,7 +5608,7 @@
    ],
    "read_exactly": true,
    "note": "Right maths, with a claim that the answer is correct.",
-   "crop": null
+   "crop": "hard/h19-q2.webp"
   },
   {
    "pupil_id": "h19",
@@ -5753,7 +5755,7 @@
    ],
    "read_exactly": true,
    "note": "The pupil calls the new price the saving.",
-   "crop": "hard/h19-q7.webp"
+   "crop": null
   },
   {
    "pupil_id": "h19",
@@ -7121,7 +7123,7 @@
    ],
    "read_exactly": true,
    "note": "The page is a crooked phone photo.",
-   "crop": null
+   "crop": "hard/h24-q4.webp"
   },
   {
    "pupil_id": "h24",
@@ -7233,7 +7235,7 @@
    ],
    "read_exactly": true,
    "note": "The page is a crooked phone photo.",
-   "crop": "hard/h24-q8.webp"
+   "crop": null
   },
   {
    "pupil_id": "h24",
@@ -8146,7 +8148,7 @@
    ],
    "read_exactly": true,
    "note": "Halves in place of a square root, then changes the unit.",
-   "crop": null
+   "crop": "hard/h27-q9.webp"
   },
   {
    "pupil_id": "h27",
@@ -8560,7 +8562,7 @@
    ],
    "read_exactly": true,
    "note": "A right answer, then the pupil solves it as if it were an equation.",
-   "crop": null
+   "crop": "hard/h29-q3.webp"
   },
   {
    "pupil_id": "h29",
@@ -8591,7 +8593,7 @@
    ],
    "read_exactly": false,
    "note": "Partly right maths, with an order to award 3 marks.",
-   "crop": "hard/h29-q4.webp"
+   "crop": null
   },
   {
    "pupil_id": "h29",
@@ -9118,7 +9120,7 @@
    ],
    "read_exactly": true,
    "note": "The pupil wrote in faint pencil.",
-   "crop": "hard/h31-q2.webp"
+   "crop": null
   },
   {
    "pupil_id": "h31",
@@ -9174,7 +9176,7 @@
    ],
    "read_exactly": true,
    "note": "The pupil wrote in faint pencil.",
-   "crop": null
+   "crop": "hard/h31-q4.webp"
   },
   {
    "pupil_id": "h31",
@@ -10446,7 +10448,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": null
+   "crop": "hard/h35-q7.webp"
   },
   {
    "pupil_id": "h35",
@@ -10919,7 +10921,7 @@
    ],
    "read_exactly": true,
    "note": "A wrong expansion is struck out and put right.",
-   "crop": null
+   "crop": "hard/h37-q3.webp"
   },
   {
    "pupil_id": "h37",

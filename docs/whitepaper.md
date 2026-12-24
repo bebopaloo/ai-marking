@@ -38,7 +38,7 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 **A reusable marking skill.** The marking instructions live in one folder, `skills/mark-homework/`. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.
 
-**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 12 for the class and 14 for the hard test. Each one marked four to six papers in one run, one paper at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 26 agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished.
+**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 12 for the class and 14 for the hard test. Each one marked four to six papers in one run, one paper at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 26 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check.
 
 **Two independent runs.** Claude marks each pupil's work twice. The second run does not see the first.
 
@@ -50,7 +50,7 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 The app does not ask the model how confident it is. A model's own confidence score can be high when the model is wrong. The three signals are things that the teacher can check.
 
-**Handing a paper back.** Some pages are too messy to mark. The marker already says which answers it cannot read. When a run cannot read half or more of a pupil's written answers, the app suggests that the pupil writes the paper again. The teacher decides. The pupil then sees no marks, but a tidy example answer to a different question. A teacher can also mark the paper as it is, because handwriting is hard for some pupils for reasons that they cannot help.
+**A tidiness check before the marking.** Some pages are too messy to mark. So a separate Claude job first looks at the writing alone, and calls each paper readable, messy or very messy. The app suggests that the pupil writes a very messy paper again. The pupil then sees no marks, but a tidy example answer to a different question. The teacher decides, and can choose to mark the paper as it is. This matters, because some pupils find handwriting hard for reasons that they cannot help.
 
 **A random sample.** Flags cannot catch a mistake that both runs make. So the teacher also checks a random sample of answers. If the teacher changes a mark in the sample, the app adds more answers to check.
 
@@ -59,8 +59,10 @@ The app does not ask the model how confident it is. A model's own confidence sco
 ```mermaid
 flowchart LR
     A[Invented class] --> B[Page images]
-    B --> C[Marking run 1]
-    B --> D[Marking run 2]
+    B --> T[Tidiness check]
+    T --> R[Ask for a tidier copy]
+    T --> C[Marking run 1]
+    T --> D[Marking run 2]
     C --> E[Compare and flag]
     D --> E
     E --> F[Teacher checks flags and sample]
@@ -82,16 +84,19 @@ The most important figure is the number of **missed** marks. A missed mark is a 
 
 | Measure | Result | What it means |
 |---|---|---|
-| Exact agreement | 297 of 300 (99%) | How often the suggested mark equals the planned mark. |
+| Papers sent back | 2 of 30 | Papers that the tidiness check found too messy to mark. One of the two was a mistake. |
+| Exact agreement | 277 of 280 (99%) | How often the suggested mark equals the planned mark. |
 | Missed marks | 0 | Wrong marks that no flag brought to the teacher. The flags caught all 3. |
-| Agreement between runs | 299 of 300 (99.7%) | How often the two runs give the same mark. |
-| Teacher workload | 11 of 300 (3.7%) | How many answers the teacher must check before release. |
+| Agreement between runs | 279 of 280 (99.6%) | How often the two runs give the same mark. |
+| Teacher workload | 11 of 280 (3.9%) | How many answers the teacher must check before release. |
 | Planned flags caught | 4 of 6 | How many of the answers planned for a flag did get one. |
 | Extra flags | 4 | Flagged answers that the key did not plan to flag. |
-| Theme agreement | 112 of 118 (95%) | How often the marker named the planned kind of mistake. |
+| Theme agreement | 103 of 108 (95%) | How often the marker named the planned kind of mistake. |
 | Answer leaks | 0 found | Pupil feedback that gives away the correct answer. |
-| Learning patterns | 3 of 6 | How many of the six designed patterns the marker reported. |
+| Learning patterns | 2 of 5 | How many of the designed patterns the marker reported. |
 | Extra patterns | 6 | Patterns that the marker reported for pupils with no designed pattern. |
+
+All the figures after the first row cover the 28 papers that did not go back.
 
 All three wrong marks and all four extra flags belong to one pupil with messy writing. In two of the three, the marker could not read a digit. So it kept back one mark and asked the teacher to look.
 
@@ -118,34 +123,48 @@ The hard test has 380 answers to the same ten questions. In 300 of them, only th
 | Crooked phone photo | 10 | 10 | 0 | 0 |
 | **All** | **380** | **304** | **74** | **2** |
 
-"Right mark" means a mark that the key accepts, with no flag. This table shows the marking before the rule that hands papers back.
+"Right mark" means a mark that the key accepts, with no flag. This table shows the marking before we added the tidiness check.
 
 **The marker mostly knows when it cannot read.** The first run gave 28 wrong marks. The flags sent 26 of them to the teacher. As the writing gets worse, the marker asks for help much more often, and the number of missed marks stays low.
 
 **The price was the teacher's time.** The flags also sent 48 right marks to the teacher. For very messy writing, the teacher had to check 51 of 60 answers. At that level the AI saved little marking time.
 
-**So the app now hands such papers back.** A teacher would not try to decode them, and the AI should not guess. The rule sends back all six very messy papers, and one of the six messy papers. This is the effect on the same marks:
+**So the app now sends such papers back.** A teacher would not try to decode them, and the AI should not guess. We added the tidiness check after we saw these results. This is its effect on the same marks:
 
-| Measure | Before the rule | With the rule |
+| Measure | Before the check | With the check |
 |---|---|---|
-| Papers handed back | 0 of 38 | 7 of 38 |
-| Answers marked | 380 | 310 |
-| Sent to the teacher | 74 | 16 |
+| Papers sent back | 0 of 38 | 6 of 38 |
+| Answers marked | 380 | 320 |
+| Sent to the teacher | 74 | 23 |
 | Missed marks | 2 | 1 |
 
-We chose the rule after we saw these marks, so this table shows what the rule does, not how well it works on new pages. We made 15 more papers in new handwriting to test that. They are not marked yet.
+### The tidiness check
+
+We tuned the check on 18 papers of the hard test. Then we fixed it and tried it once on 15 new papers, in handwriting that nobody had used before.
+
+| Writing on the new papers | Papers | Sent back |
+|---|---|---|
+| Untidy | 5 | 0 |
+| Messy | 5 | 0 |
+| Very messy | 5 | 5 |
+
+**It made one mistake in the class.** It sent back a paper that was messy, but not very messy. The marking had read that paper well, and all ten marks were right. The app keeps this mistake, because it shows why the teacher decides.
+
+**Two earlier versions failed.** The first counted the answers that the marker could not read. It let a very messy paper through, because the marker does not always know what it cannot read. The second asked if a paper was tidy enough. It sent back five of six messy papers that a patient teacher could read. The final version describes three levels, and chooses the kinder one when it is in doubt.
+
+The agents for this check also saw a project message, which said that very messy work should be redone. Their instructions say the same.
 
 **The two missed marks are close calls.** In both, the last digit looks like a 0 on the page, and both runs read it as a 0. Claude read them the same way when it looked again. A teacher might too.
 
-**A marker can read what it expects to see.** This is the most serious finding. One pupil wrote "75 × 10 = 730 g", which is wrong. One run copied it as "750 g", which is right, and gave full marks. The other run read "730 g" and said that one digit was unclear, so the app sent it to the teacher. Taken alone, the two runs left nine wrong marks without a flag. In six of the nine, the run read a correct answer where the pupil wrote a wrong one. This mistake hides exactly what the teacher needs to know.
+**A marker can read what it expects to see.** This is the most serious finding. One pupil wrote "75 × 10 = 730 g", which is wrong. One run copied it as "750 g", which is right, and gave full marks. The other run read "730 g" and said that one digit was unclear, so the app sent it to the teacher. Taken alone, and before the tidiness check, the two runs left nine wrong marks without a flag. In six of the nine, the run read a correct answer where the pupil wrote a wrong one. This mistake hides exactly what the teacher needs to know.
 
-**The second run helps, but less than we expected.** One run can already flag work that it cannot read. That flag did most of the work. In this table, each design with flags also hands papers back.
+**The second run helps, but less than we expected.** One run can already flag work that it cannot read. That flag did most of the work. In this table, each design with flags also sends the very messy papers back.
 
 | Design | Answers marked | Missed marks | Sent to the teacher |
 |---|---|---|---|
 | One run with no check at all | 380 | 28 | 0 |
-| One run with its own flags | 320 (run 1), 310 (run 2) | 2 (run 1), 2 (run 2) | 16 (run 1), 10 (run 2) |
-| Two runs with all the flags | 310 | 1 | 16 |
+| One run with its own flags | 320 | 2 (run 1), 2 (run 2) | 18 (run 1), 15 (run 2) |
+| Two runs with all the flags | 320 | 1 | 23 |
 
 The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.
 
@@ -159,7 +178,7 @@ We fixed the hard test's pages and key before the marking began. Before that poi
 
 **Names for mistakes are less certain than marks.** A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.
 
-**The marker is careful with patterns.** It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.
+**The marker is careful with patterns.** In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.
 
 The marker also reported a pattern for six pupils whose work was not designed to have one. These are the same six pupils as in the first version of the class. We compared them with the key then. Each pattern rests on at least three planned mistakes of the same kind, so the patterns are real.
 
@@ -170,7 +189,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Limit or risk | Test or control that must follow |
 |---|---|
 | A marker can read the answer that it expects, and so hide a pupil's mistake. | Give each mark to a second agent that tries to disprove it. Plant wrong marks, and count how many it finds. |
-| The hand-back rule could be unfair to pupils who find handwriting hard. | Count who gets papers back. Agree other ways to hand in work, such as typing, before any pupil needs them. Let the teacher ask for a clearer photo first. |
+| The tidiness check could be unfair to pupils who find handwriting hard. | Compare its decisions with several teachers. Count who gets papers back. Agree other ways to hand in work, such as typing, before any pupil needs them. Let the teacher ask for a clearer photo first. |
 | Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan. | Mark real scans with consent, from phones and school scanners. Include arrows, diagrams and work in the margin. |
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
 | There is one homework and one subject. | Test more homeworks, year groups and subjects, including long written answers. Set a pass level for each before the test. |

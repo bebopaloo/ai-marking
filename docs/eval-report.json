@@ -1,175 +1,179 @@
 {
  "note": "The answer key comes from planned mistakes in synthetic work. So these figures do not prove accuracy on real pupils' work.",
  "model": "claude-sonnet-5-6",
- "answers": 300,
+ "answers": 280,
+ "handed_back": [
+  "p01",
+  "p13"
+ ],
  "smudged_answers": 2,
  "systems": {
   "run_1": {
    "marks": {
     "exact": {
-     "count": 297,
-     "total": 300,
-     "share": 0.99
+     "count": 277,
+     "total": 280,
+     "share": 0.9892857142857143
     },
     "exact_or_accepted": {
-     "count": 297,
-     "total": 300,
-     "share": 0.99
+     "count": 277,
+     "total": 280,
+     "share": 0.9892857142857143
     },
-    "mean_absolute_total_difference": 0.03333333333333333
+    "mean_absolute_total_difference": 0.03571428571428571
    },
    "by_question": {
     "q1": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q2": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q3": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q4": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q5": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     },
     "q6": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q7": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q8": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q9": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     },
     "q10": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     }
    },
    "theme": {
-    "count": 112,
-    "total": 118,
-    "share": 0.9491525423728814
+    "count": 103,
+    "total": 108,
+    "share": 0.9537037037037037
    },
    "error_line": {
-    "count": 101,
-    "total": 104,
-    "share": 0.9711538461538461
+    "count": 92,
+    "total": 95,
+    "share": 0.968421052631579
    },
    "transcription": {
     "answers": {
-     "count": 295,
-     "total": 300,
-     "share": 0.9833333333333333
+     "count": 275,
+     "total": 280,
+     "share": 0.9821428571428571
     },
     "lines": {
-     "count": 792,
-     "total": 797,
-     "share": 0.9937264742785445
+     "count": 736,
+     "total": 741,
+     "share": 0.9932523616734144
     }
    },
    "leaks": []
@@ -177,169 +181,169 @@
   "run_2": {
    "marks": {
     "exact": {
-     "count": 298,
-     "total": 300,
-     "share": 0.9933333333333333
+     "count": 278,
+     "total": 280,
+     "share": 0.9928571428571429
     },
     "exact_or_accepted": {
-     "count": 298,
-     "total": 300,
-     "share": 0.9933333333333333
+     "count": 278,
+     "total": 280,
+     "share": 0.9928571428571429
     },
-    "mean_absolute_total_difference": 0.06666666666666667
+    "mean_absolute_total_difference": 0.07142857142857142
    },
    "by_question": {
     "q1": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q2": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q3": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q4": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q5": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     },
     "q6": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q7": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q8": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q9": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     },
     "q10": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     }
    },
    "theme": {
-    "count": 112,
-    "total": 118,
-    "share": 0.9491525423728814
+    "count": 103,
+    "total": 108,
+    "share": 0.9537037037037037
    },
    "error_line": {
-    "count": 104,
-    "total": 104,
+    "count": 95,
+    "total": 95,
     "share": 1.0
    },
    "transcription": {
     "answers": {
-     "count": 295,
-     "total": 300,
-     "share": 0.9833333333333333
+     "count": 275,
+     "total": 280,
+     "share": 0.9821428571428571
     },
     "lines": {
-     "count": 792,
-     "total": 797,
-     "share": 0.9937264742785445
+     "count": 736,
+     "total": 741,
+     "share": 0.9932523616734144
     }
    },
    "leaks": []
@@ -347,169 +351,169 @@
   "final": {
    "marks": {
     "exact": {
-     "count": 297,
-     "total": 300,
-     "share": 0.99
+     "count": 277,
+     "total": 280,
+     "share": 0.9892857142857143
     },
     "exact_or_accepted": {
-     "count": 297,
-     "total": 300,
-     "share": 0.99
+     "count": 277,
+     "total": 280,
+     "share": 0.9892857142857143
     },
-    "mean_absolute_total_difference": 0.03333333333333333
+    "mean_absolute_total_difference": 0.03571428571428571
    },
    "by_question": {
     "q1": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q2": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q3": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q4": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q5": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     },
     "q6": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q7": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q8": {
      "exact": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "exact_or_accepted": {
-      "count": 30,
-      "total": 30,
+      "count": 28,
+      "total": 28,
       "share": 1.0
      },
      "mean_absolute_difference": 0.0
     },
     "q9": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     },
     "q10": {
      "exact": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
      "exact_or_accepted": {
-      "count": 29,
-      "total": 30,
-      "share": 0.9666666666666667
+      "count": 27,
+      "total": 28,
+      "share": 0.9642857142857143
      },
-     "mean_absolute_difference": 0.03333333333333333
+     "mean_absolute_difference": 0.03571428571428571
     }
    },
    "theme": {
-    "count": 112,
-    "total": 118,
-    "share": 0.9491525423728814
+    "count": 103,
+    "total": 108,
+    "share": 0.9537037037037037
    },
    "error_line": {
-    "count": 101,
-    "total": 104,
-    "share": 0.9711538461538461
+    "count": 92,
+    "total": 95,
+    "share": 0.968421052631579
    },
    "transcription": {
     "answers": {
-     "count": 295,
-     "total": 300,
-     "share": 0.9833333333333333
+     "count": 275,
+     "total": 280,
+     "share": 0.9821428571428571
     },
     "lines": {
-     "count": 792,
-     "total": 797,
-     "share": 0.9937264742785445
+     "count": 736,
+     "total": 741,
+     "share": 0.9932523616734144
     }
    },
    "leaks": []
@@ -522,24 +526,24 @@
     "run_2"
    ],
    "marks": {
-    "count": 299,
-    "total": 300,
-    "share": 0.9966666666666667
+    "count": 279,
+    "total": 280,
+    "share": 0.9964285714285714
    },
    "theme": {
-    "count": 298,
-    "total": 300,
-    "share": 0.9933333333333333
+    "count": 278,
+    "total": 280,
+    "share": 0.9928571428571429
    },
    "error_line": {
-    "count": 297,
-    "total": 300,
-    "share": 0.99
+    "count": 277,
+    "total": 280,
+    "share": 0.9892857142857143
    },
    "transcription": {
-    "count": 299,
-    "total": 300,
-    "share": 0.9966666666666667
+    "count": 279,
+    "total": 280,
+    "share": 0.9964285714285714
    }
   }
  ],
@@ -623,74 +627,14 @@
   "extra_sample": 2,
   "workload": {
    "count": 11,
-   "total": 300,
-   "share": 0.03666666666666667
+   "total": 280,
+   "share": 0.039285714285714285
   },
   "wrong_marks": 3,
   "wrong_marks_not_checked": []
  },
  "patterns": {
   "planned": [
-   {
-    "pupil_id": "p01",
-    "planned_text": "Sign errors appear in number and in algebra. The methods are correct, so the topic is not the problem.",
-    "planned_question_ids": [
-     "q1",
-     "q3",
-     "q4",
-     "q10"
-    ],
-    "found": {
-     "run_1": {
-      "text": "Signs go wrong when multiplying with negatives and when moving terms across the equals sign.",
-      "question_ids": [
-       "q1",
-       "q3",
-       "q4",
-       "q10"
-      ],
-      "shared": [
-       "q1",
-       "q10",
-       "q3",
-       "q4"
-      ],
-      "overlap": 1.0
-     },
-     "run_2": {
-      "text": "Signs go wrong when multiplying by a negative, expanding a bracket or moving terms across the equals sign.",
-      "question_ids": [
-       "q1",
-       "q3",
-       "q4",
-       "q10"
-      ],
-      "shared": [
-       "q1",
-       "q10",
-       "q3",
-       "q4"
-      ],
-      "overlap": 1.0
-     },
-     "final": {
-      "text": "Signs go wrong when multiplying with negatives and when moving terms across the equals sign.",
-      "question_ids": [
-       "q1",
-       "q3",
-       "q4",
-       "q10"
-      ],
-      "shared": [
-       "q1",
-       "q10",
-       "q3",
-       "q4"
-      ],
-      "overlap": 1.0
-     }
-    }
-   },
    {
     "pupil_id": "p02",
     "planned_text": "Correct methods with small arithmetic slips. Every lost mark comes from a calculation, not from the method.",
@@ -1270,39 +1214,6 @@
    "read": {}
   },
   {
-   "pupil_id": "p13",
-   "question_id": "q10",
-   "planned_marks": 0,
-   "accepted_marks": [],
-   "marks": {
-    "run_1": 0,
-    "run_2": 0,
-    "final": 0
-   },
-   "planned_theme": "other",
-   "themes": {
-    "run_1": "additive",
-    "run_2": "additive",
-    "final": "additive"
-   },
-   "planned_error_line": 1,
-   "error_lines": {
-    "run_1": 1,
-    "run_2": 1,
-    "final": 1
-   },
-   "differs": [
-    "theme"
-   ],
-   "check": null,
-   "lines": [
-    "3 + 2 = 5",
-    "5 + 1.5 = 6.5",
-    "6.5 miles"
-   ],
-   "read": {}
-  },
-  {
    "pupil_id": "p16",
    "question_id": "q2",
    "planned_marks": 0,
@@ -1327,7 +1238,7 @@
    "differs": [
     "theme"
    ],
-   "check": "sample",
+   "check": null,
    "lines": [
     "84 = 80 + 4",
     "80, 4"

@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[2]
 IMAGE = "tidy-example.webp"
 HEIGHT = 300  # The rest of the answer space is empty.
 EXAMPLE = TidyExample(
-    question="A train travels 180 miles in 3 hours. Work out its average speed.",
+    question="A train goes 180 miles in 3 hours. Find its speed.",
     lines=["speed = distance ÷ time", "= 180 ÷ 3", "= 60 mph"],
     tips=[
         "Start each step on a new line.",

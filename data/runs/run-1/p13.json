@@ -16,7 +16,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which operation in this calculation should you do first?"
+   "hint": "Which operation in this calculation has to be done first?"
   },
   {
    "question_id": "q2",
@@ -37,7 +37,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 step by step until every factor was prime.",
+   "went_well": "You broke 84 down step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -46,22 +46,21 @@
    "transcription": [
     "3(x − 4) = 3x − 12",
     "3x − 12 + 2x",
-    "= 5x − 12"
+    "= [?]x − 12"
    ],
-   "readable": true,
-   "unreadable_note": null,
-   "marks": 2,
+   "readable": false,
+   "unreadable_note": "Line 3: the digit before x is unclear.",
+   "marks": 1,
    "awarded": [
-    "M1",
-    "A1"
+    "M1"
    ],
    "method_in_scheme": true,
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket correctly and then collected the x terms.",
+   "went_well": "You multiplied out the bracket correctly.",
    "what_changed": null,
-   "hint": null
+   "hint": "Could you write your last line again so that the number of x terms is easy to read?"
   },
   {
    "question_id": "q4",
@@ -81,9 +80,9 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 3,
-   "went_well": "You correctly collected the x terms on one side.",
-   "what_changed": "The mistake starts where you moved the number on the left to the other side.",
-   "hint": "What do you need to do to both sides to remove the + 3?"
+   "went_well": "You collected the x terms on one side correctly.",
+   "what_changed": "The number term was dealt with wrongly when it moved to the other side.",
+   "hint": "What do you need to do to both sides to remove the number next to the x term?"
   },
   {
    "question_id": "q5",
@@ -102,14 +101,14 @@
    "theme": "stopped_early",
    "error_line": 2,
    "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "The work stops before the money is shared into the two amounts.",
-   "hint": "What does each side of the ratio 2 : 3 tell you to do with the value of one part?"
+   "what_changed": "Your working stops at one part, before the money is shared.",
+   "hint": "How many of these parts does each share get?"
   },
   {
    "question_id": "q6",
    "transcription": [
     "10 ÷ 4 = 2.5",
-    "300 × 2.5 = 750g"
+    "300 × 2.5 = 750 g"
    ],
    "readable": true,
    "unreadable_note": null,
@@ -122,61 +121,61 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the scale factor from 4 people to 10 people and used it well.",
+   "went_well": "You found how many times bigger the group is and used it to scale the flour.",
    "what_changed": null,
    "hint": null
   },
   {
    "question_id": "q7",
    "transcription": [
-    "15% of 80 = 12",
-    "80 + 12 = 92",
+    "[?]% of [?] = 12",
+    "[?]0 [?] 12 = 92",
     "£92"
    ],
-   "readable": true,
-   "unreadable_note": null,
+   "readable": false,
+   "unreadable_note": "Line 1: the percentage and the amount are scrawled. Line 2: the first digit and the operation sign are unclear. The result 92 suggests that 12 was added.",
    "marks": 1,
    "awarded": [
     "M1"
    ],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "other",
+   "theme": "sign",
    "error_line": 2,
-   "went_well": "You correctly found 15% of £80.",
-   "what_changed": "At the second step, the price went up although the question says it is reduced.",
-   "hint": "Should the new price be more or less than £80?"
+   "went_well": "You worked out the amount of the percentage as a first step.",
+   "what_changed": "The second step moved the price in the wrong direction.",
+   "hint": "Should a reduced price be bigger or smaller than the starting price?"
   },
   {
    "question_id": "q8",
    "transcription": [
     "x + 2x + 3x = 6x",
     "6x = 180",
-    "x = 35"
+    "x = 3[?]"
    ],
-   "readable": true,
-   "unreadable_note": null,
+   "readable": false,
+   "unreadable_note": "Line 3: the last digit of the value of x is unclear.",
    "marks": 1,
    "awarded": [
     "M1"
    ],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "slip",
-   "error_line": 3,
-   "went_well": "You added the angles and set up the right equation with 180.",
-   "what_changed": "The last step, where you find x, has a calculation slip.",
-   "hint": "How could you use your value of x to check that the three angles make 180?"
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the three angles and set up the correct equation.",
+   "what_changed": null,
+   "hint": "Could you write your value of x again, and check it by putting it back into the three angles?"
   },
   {
    "question_id": "q9",
    "transcription": [
-    "6² + 8² = 100",
-    "√100 = 10",
+    "6² + 8[?] = 100",
+    "[?] = 10",
     "10 cm"
    ],
-   "readable": true,
-   "unreadable_note": null,
+   "readable": false,
+   "unreadable_note": "Line 1: the power on the 8 is unclear. Line 2: the left side is scribbled over. The final answer 10 cm is readable.",
    "marks": 3,
    "awarded": [
     "M1",
@@ -187,7 +186,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the squares of the short sides and then took the square root.",
+   "went_well": "You used the squares of the short sides and found the longest side, with its unit.",
    "what_changed": null,
    "hint": null
   },
@@ -204,16 +203,24 @@
    "awarded": [],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "additive",
+   "theme": "other",
    "error_line": 1,
-   "went_well": "You picked out the fixed charge and the charge per mile for each taxi.",
-   "what_changed": "From the first line, each charge per mile is added only once, whatever the distance.",
-   "hint": "What would Taxi A cost for 2 miles, and then for 3 miles?"
+   "went_well": "You found the cost of a one-mile journey in each taxi.",
+   "what_changed": "Your working looks at one mile only, so it does not find when the two costs match.",
+   "hint": "How could you write the cost of each taxi for any number of miles?"
   }
  ],
  "summary": {
-  "did_well": "You showed strong work on prime factors, expanding brackets, scaling a recipe and Pythagoras.",
-  "work_on": "Practise doing the same thing to both sides of an equation. Also practise writing a cost that depends on the number of miles.",
-  "pattern": null
+  "did_well": "Your prime factors, recipe and Pythagoras answers reached correct results, and you set out your steps one under another.",
+  "work_on": "Practise deciding whether to add or subtract when solving equations and reducing prices. Write digits and signs more clearly so they cannot be mistaken.",
+  "pattern": {
+   "text": "Some digits and signs cannot be read with certainty, so these answers need checking on the paper.",
+   "question_ids": [
+    "q3",
+    "q7",
+    "q8",
+    "q9"
+   ]
+  }
  }
 }

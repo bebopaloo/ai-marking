@@ -19,7 +19,9 @@ test('no main screen scrolls sideways on a narrow phone', async ({ page }) => {
 });
 
 // Prefer an answer with a ring, so that the test covers the image and the ring together.
-const cropped = results.answers.find((a) => a.crop && a.error_line && a.line_boxes[a.error_line - 1]) ?? results.answers.find((a) => a.crop);
+// A messy paper has its own screen, with no ring.
+const marked = results.answers.filter((a) => a.crop && !messy.some((p) => p.id === a.pupil_id));
+const cropped = marked.find((a) => a.error_line && a.line_boxes[a.error_line - 1]) ?? marked[0];
 
 for (const width of [1360, 375]) {
   test(`a page image loads and its ring stays inside it at ${width} px`, async ({ page }) => {

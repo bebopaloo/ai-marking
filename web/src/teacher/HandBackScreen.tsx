@@ -40,7 +40,7 @@ export function HandBackScreen({ paper }: { paper: HandBack & { pupil: Pupil } }
             <button className={choice === 'mark' ? 'btn btn-primary' : 'btn'} onClick={() => choose('mark')}>Mark it as it is</button>
           </div>
           <p className="muted">Some pupils find handwriting hard. If you mark this copy, the app asks you to check each answer that the AI could not read.</p>
-          <div>
+          <div className="stack">
             <h2>What the pupil sees after release</h2>
             <div className="card"><Rewrite model={model} pupil={pupil} /></div>
           </div>
