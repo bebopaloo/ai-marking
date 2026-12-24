@@ -224,7 +224,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
   body { font-size: 10.5pt; line-height: 1.45; }
   main { max-width: none; padding: 0; }
   h1 { font-size: 22pt; } h2 { font-size: 14pt; margin-top: 20px; }
-  h1, h2 { break-after: avoid; }
+  h1, h2, h3 { break-after: avoid; }
   p, li { orphans: 3; widows: 3; }
   table { font-size: 9.5pt; }
   th, td { padding: 4px 7px; }
@@ -291,9 +291,18 @@ def print_pdf(source: Path, target: Path) -> None:
         check=True,
         timeout=120,
     )
-    # A fixed date (of the same length) gives the same file for the same paper.
-    fixed = re.sub(rb"(/(?:CreationDate|ModDate) \(D:)\d{14}", rb"\g<1>20000101000000", target.read_bytes())
-    target.write_bytes(fixed)
+    target.write_bytes(steady(target.read_bytes()))
+
+
+def steady(pdf: bytes) -> bytes:
+    """Fix the parts that Chromium changes on each print, so one paper always gives one file.
+
+    Each new value has the length of the old one, so the offsets inside the PDF stay correct.
+    """
+    pdf = re.sub(rb"(/(?:CreationDate|ModDate) \(D:)\d{14}", rb"\g<1>20000101000000", pdf)
+    # Table cells have numbered names. Keep their order, and count from one.
+    names = {name: b"node%08d" % i for i, name in enumerate(sorted(set(re.findall(rb"node\d{8}", pdf))), 1)}
+    return re.sub(rb"node\d{8}", lambda match: names[match[0]], pdf)
 
 
 def build(source: Path = SOURCE, out: Path = OUT) -> None:

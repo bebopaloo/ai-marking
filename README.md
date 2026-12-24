@@ -1,0 +1,137 @@
+# AI marking with the teacher in charge
+
+A prototype. AI marks a maths homework, the teacher decides and releases, and the pupil gets a next step.
+The app is static: it shows saved marks from real Claude runs.
+
+## Aim and limits
+
+The aim is to illustrate a possible solution and a route to build it. It does not prove that the approach works.
+
+- The class, the pupils and their work are invented. The handwriting is a font.
+- There is one homework, in one subject.
+- No teacher or pupil has used it.
+- The app has no server. Its data file holds the correct answers and the teacher's information.
+
+The full list of limits is in [docs/whitepaper.md](docs/whitepaper.md).
+
+## Run the app on your computer
+
+You need [uv](https://docs.astral.sh/uv/), Node and pnpm.
+The tests and the PDF use a Chromium browser that Playwright has already installed.
+
+```sh
+uv sync
+cd web
+pnpm install
+pnpm dev
+```
+
+`./check.sh` runs every check.
+
+## Rebuild each stage
+
+Run these commands from the root of the repository. Each stage uses the output of the stage before it.
+The saved files are already in the repository, so you only run the stages that you change.
+
+**Questions.** Prove the correct answers in `data/assignment.json`:
+
+```sh
+uv run python -m marking.questions
+```
+
+**Class.** Make the 30 invented pupils, their answers and the answer key:
+
+```sh
+uv run python -m marking.mock_class
+```
+
+**Pages.** Draw the worksheet pages and the answer images:
+
+```sh
+uv run python -m marking.pages --assignment data/assignment.json --pupils data/class/pupils.json \
+  --answers data/class/answers.json --out data/pages --crops web/public/data
+```
+
+**Marking jobs.** Make one job folder for each pupil. Do this for run 1 and for run 2.
+Use a folder outside the repository, so that a marker is not near the answer key.
+
+```sh
+uv run python -m marking.runner prepare --run 1 --jobs ~/marking-jobs
+```
+
+Then give each job folder to a Claude agent with the instruction in `PROMPT.md`.
+As an alternative, the `claude` command line can mark the folders:
+
+```sh
+uv run python -m marking.runner mark --run 1 --jobs ~/marking-jobs --model <model>
+```
+
+**Collect.** Check the marked papers and copy them into `data/runs/`:
+
+```sh
+uv run python -m marking.runner collect --run 1 --jobs ~/marking-jobs
+```
+
+**Results.** Join the runs into the data file of the app. Seed 2027 gives the saved random sample.
+
+```sh
+uv run python -m marking.results --assignment data/assignment.json --pupils data/class/pupils.json \
+  --runs-dir data/runs --boxes data/pages/boxes.json --crops web/public/data/crops \
+  --out web/public/data/results.json --seed 2027
+```
+
+**Evals.** Compare the marks with the answer key:
+
+```sh
+uv run python -m marking.evals --key data/class/key.json --answers data/class/answers.json \
+  --runs-dir data/runs --results web/public/data/results.json \
+  --out-md docs/eval-report.md --out-json docs/eval-report.json
+```
+
+**Paper.** Make the web page and the PDF from `docs/whitepaper.md`:
+
+```sh
+uv run python -m marking.paper
+```
+
+If you change the diagram in the paper, change its drawing in `src/marking/paper.py` too.
+The build fails until the two agree.
+
+**Package.** Build the paper, run the checks, build the app, check the built folder and copy it to `dist/`:
+
+```sh
+./package.sh
+```
+
+## Folders
+
+| Path | Holds |
+|---|---|
+| `src/marking/` | the Python code for each stage |
+| `skills/mark-homework/` | the marking instructions, which you can use again |
+| `data/` | the homework, the class, the answer key, the pages and the marking runs |
+| `web/` | the app, its browser tests and its public files |
+| `docs/` | the whitepaper and the evaluation report |
+| `assets/fonts/` | the fonts for the worksheet pages |
+| `tests/`, `fixtures/` | the Python tests and the sample data |
+
+## One rule
+
+**The marker never sees the answer key.** A job folder holds only one pupil's pages, the homework,
+the marking instructions and the output format. Never add the key, the planned answers or the expected
+marks to it, or to any place where the marker can read.
+
+## Upload
+
+`./package.sh` makes `dist/`. Put everything inside it on any static web host. No server code is needed.
+
+**Caution: all of `dist/` is public once you upload it.** This includes the data file with the correct
+answers, the marks and the teacher's information. Never put real pupils' data in this app.
+
+## Credits
+
+- The question topics follow maths units by [Oak National Academy](https://www.thenational.academy/),
+  licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+  The questions are our own.
+- The fonts Lexend, Atkinson Hyperlegible, Caveat, Patrick Hand and Kalam are used under the
+  [SIL Open Font Licence](https://openfontlicense.org/).
