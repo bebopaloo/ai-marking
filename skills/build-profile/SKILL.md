@@ -13,7 +13,7 @@ an empty list is the right answer.
 
 - `homeworks.json`: the homeworks, each with a `subject` and its questions and mark schemes.
 - The record that your instructions name: one pupil's answers in each subject. Each answer has the
-  pupil's `lines`, the `marks` out of `of`, the `awarded` points, the marker's name for the `mistake`, the `mistake_line`
+  pupil's `lines`, the `marks` out of `of`, the marker's name for the `mistake`, the `mistake_line`
   and a `note`. `decided` is `false` when the teacher has not settled the mark yet.
 - `schema.json`: the exact shape of the output.
 - Output: one `Profile` JSON object with `record`, `model` and `claims`.

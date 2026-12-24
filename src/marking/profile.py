@@ -110,7 +110,6 @@ def view(homeworks: Homeworks, record: ProfileRecord) -> dict:
             entry |= {
                 "marks": a.suggested_marks,
                 "of": full[subject, question_id],
-                "awarded": (a.run_awarded or [[]])[0],
                 "mistake": a.theme,
                 "mistake_line": a.error_line,
                 "note": a.feedback.what_changed,
