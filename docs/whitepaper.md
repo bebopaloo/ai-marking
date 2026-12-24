@@ -251,6 +251,34 @@ Two of the 30 pupils have no profile, because one of their papers went back.
 
 **So the app says so.** Before the runs, we set a rule: if more than 10% of the mixed records get something to work on, each such claim must say that it can be chance. The rule applies. The app shows this warning on the claim, and the result of the mixed records at the top of the screen. It also shows how many pupils in the class make the same kind of mistake as often.
 
+### How much homework does a profile need?
+
+Two homeworks are not enough. So we asked how many are, and which rule should decide what the teacher sees. For this test, code invented year groups of 300 pupils and their marked homeworks. No AI took part. Half of the pupils have a habit in both subjects: weak, medium or strong. A medium habit shows in 20% of the questions that allow that mistake.
+
+Each rule read the first homeworks. The last two stayed hidden, to show if the mistake came back. We compared our present limit with a rule that asks: does this pupil make the mistake more often than the class, on the same questions, in each subject alone?
+
+| Four homeworks in each subject | Three answers | More often than the class |
+|---|---|---|
+| Pupils with no habit who still get a claim | 90% | 1% |
+| Claims that are true | 24% | 95% |
+| Medium habits found | 85% | 39% |
+| Strong habits found | 95% | 68% |
+| How often the mistake comes back, against the class | 1.3 times | 3.6 times |
+
+**More homework makes the present limit worse.** With one homework in each subject, three answers give a claim to 34% of the pupils with no habit. With four, they give one to 90%, because almost everybody makes the same mistake three times in the end. Claude is more careful than this limit alone, but nothing in its instructions protects it from this effect.
+
+**The comparison with the class makes few false claims, but it misses many habits.** We set the pass level before the run: a claim for at most 5% of the mixed records, and at least 80% of the medium habits found. No rule passed. After the main result we also tried 12 homeworks in each subject. The best rule then found 60%.
+
+**Blank answers are the exception.** After two homeworks in each subject, the rule found 80% of the medium and strong habits of leaving blanks. After four, it found 92%. Any question can be blank, but only a few science questions can show a slip or a sign error. So the kind of habit matters more than the number of pupils.
+
+**Our own test of chance was too strict.** When 5% of the mixed records got a claim, only 1% to 2% of the pupils with no habit did. A mixed record can join two pupils who both have the same habit. Then the habit in the record looks real. A school can make mixed records without knowing the truth, but it should know that they overstate chance.
+
+So we also set the limits from the pupils with no habit, after we saw the main result. A looser rule, which adds both subjects together, then found 81% of the medium habits after six homeworks in each subject. It gave a claim to 5% of the pupils with no habit. But it also gave one to 25% of the pupils who have a habit in one subject only. That claim is wrong for a profile across subjects. A school also cannot set the limits in this way, because it does not know who has no habit.
+
+**What this cannot show.** The mistakes come from code, at the rates of our own two homeworks. The habits are cleaner than real ones. Real pupils may have no such habits across subjects, or other ones. We also ran the test with twice as many wrong names, and with pupils who each have their own mix of mistakes. The order of the rules stayed the same.
+
+The app still uses the three answers limit, with its warning about chance. A better version would let code choose the claims, start with blank answers, and use Claude only to explain them.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
@@ -278,7 +306,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan. | Mark real scans with consent, from phones and school scanners. Include arrows, diagrams and work in the margin. |
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
 | There are two homeworks, and only one long written question. Its invented answers are clearer than real ones. | Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test. |
-| A profile can present chance as a habit, as the mixed records show. | Repeat the test with more homeworks for each pupil. Show a claim only if it appears again in new work. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
+| A profile can present chance as a habit, as the mixed records show. More homework alone makes this worse. | Compare each pupil with the class, and not with a fixed number of answers. Test this on real pupils' work, with later homework to show if a claim lasts. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
 | Pupils' work is personal data about children, and UK GDPR applies. | Complete a data protection impact assessment before any real data. Set the lawful basis, retention, deletion, processor terms and where data goes. Remove names before marking. |

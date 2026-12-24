@@ -510,6 +510,52 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>It also finds habits that are not there.</strong> A quarter of the mixed records got a claim. In four of the seven, one homework came from a pupil with a planned habit. Without those pupils, the rate is 16% for mixed records and 17% for real ones. So for an ordinary pupil in this class, a claim tells the teacher no more than chance does. These claims are not false statements: the answers are real, and they do share a mistake. But two homeworks hold few answers, so some mistakes repeat by chance.</p>
 <p><strong>Evidence alone does not protect the pupil.</strong> We asked a larger Claude model to check every claim against what the pupils wrote. It accepted all 40 cited answers in the mixed records, and it called no claim too general. The second run did not help much either: the first run alone also gave 7 mixed records a claim. A person who reads such a claim would see true evidence and a clear sentence. They could not see that it is chance.</p>
 <p><strong>So the app says so.</strong> Before the runs, we set a rule: if more than 10% of the mixed records get something to work on, each such claim must say that it can be chance. The rule applies. The app shows this warning on the claim, and the result of the mixed records at the top of the screen. It also shows how many pupils in the class make the same kind of mistake as often.</p>
+<h3>How much homework does a profile need?</h3>
+<p>Two homeworks are not enough. So we asked how many are, and which rule should decide what the teacher sees. For this test, code invented year groups of 300 pupils and their marked homeworks. No AI took part. Half of the pupils have a habit in both subjects: weak, medium or strong. A medium habit shows in 20% of the questions that allow that mistake.</p>
+<p>Each rule read the first homeworks. The last two stayed hidden, to show if the mistake came back. We compared our present limit with a rule that asks: does this pupil make the mistake more often than the class, on the same questions, in each subject alone?</p>
+<table>
+<thead>
+<tr>
+<th>Four homeworks in each subject</th>
+<th>Three answers</th>
+<th>More often than the class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Four homeworks in each subject">Pupils with no habit who still get a claim</td>
+<td data-label="Three answers">90%</td>
+<td data-label="More often than the class">1%</td>
+</tr>
+<tr>
+<td data-label="Four homeworks in each subject">Claims that are true</td>
+<td data-label="Three answers">24%</td>
+<td data-label="More often than the class">95%</td>
+</tr>
+<tr>
+<td data-label="Four homeworks in each subject">Medium habits found</td>
+<td data-label="Three answers">85%</td>
+<td data-label="More often than the class">39%</td>
+</tr>
+<tr>
+<td data-label="Four homeworks in each subject">Strong habits found</td>
+<td data-label="Three answers">95%</td>
+<td data-label="More often than the class">68%</td>
+</tr>
+<tr>
+<td data-label="Four homeworks in each subject">How often the mistake comes back, against the class</td>
+<td data-label="Three answers">1.3 times</td>
+<td data-label="More often than the class">3.6 times</td>
+</tr>
+</tbody>
+</table>
+<p><strong>More homework makes the present limit worse.</strong> With one homework in each subject, three answers give a claim to 34% of the pupils with no habit. With four, they give one to 90%, because almost everybody makes the same mistake three times in the end. Claude is more careful than this limit alone, but nothing in its instructions protects it from this effect.</p>
+<p><strong>The comparison with the class makes few false claims, but it misses many habits.</strong> We set the pass level before the run: a claim for at most 5% of the mixed records, and at least 80% of the medium habits found. No rule passed. After the main result we also tried 12 homeworks in each subject. The best rule then found 60%.</p>
+<p><strong>Blank answers are the exception.</strong> After two homeworks in each subject, the rule found 80% of the medium and strong habits of leaving blanks. After four, it found 92%. Any question can be blank, but only a few science questions can show a slip or a sign error. So the kind of habit matters more than the number of pupils.</p>
+<p><strong>Our own test of chance was too strict.</strong> When 5% of the mixed records got a claim, only 1% to 2% of the pupils with no habit did. A mixed record can join two pupils who both have the same habit. Then the habit in the record looks real. A school can make mixed records without knowing the truth, but it should know that they overstate chance.</p>
+<p>So we also set the limits from the pupils with no habit, after we saw the main result. A looser rule, which adds both subjects together, then found 81% of the medium habits after six homeworks in each subject. It gave a claim to 5% of the pupils with no habit. But it also gave one to 25% of the pupils who have a habit in one subject only. That claim is wrong for a profile across subjects. A school also cannot set the limits in this way, because it does not know who has no habit.</p>
+<p><strong>What this cannot show.</strong> The mistakes come from code, at the rates of our own two homeworks. The habits are cleaner than real ones. Real pupils may have no such habits across subjects, or other ones. We also ran the test with twice as many wrong names, and with pupils who each have their own mix of mistakes. The order of the rules stayed the same.</p>
+<p>The app still uses the three answers limit, with its warning about chance. A better version would let code choose the claims, start with blank answers, and use Claude only to explain them.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
@@ -549,8 +595,8 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <td data-label="Test or control that must follow">Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test.</td>
 </tr>
 <tr>
-<td data-label="Limit or risk">A profile can present chance as a habit, as the mixed records show.</td>
-<td data-label="Test or control that must follow">Repeat the test with more homeworks for each pupil. Show a claim only if it appears again in new work. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them.</td>
+<td data-label="Limit or risk">A profile can present chance as a habit, as the mixed records show. More homework alone makes this worse.</td>
+<td data-label="Test or control that must follow">Compare each pupil with the class, and not with a fixed number of answers. Test this on real pupils' work, with later homework to show if a claim lasts. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">No pupil or teacher has used it.</td>

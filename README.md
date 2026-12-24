@@ -134,6 +134,12 @@ uv run python -m marking.profile_eval
 For the separate check, `marking.profile_eval --check-job <folder>` writes a job for another agent. Put its `checks.json` in
 `data/profile/`.
 
+**How much homework does a profile need?** This test is code only. It writes `docs/year-group-report.md`:
+
+```sh
+uv run python -m marking.year_group
+```
+
 **Hard test.** Make the 38 hard scripts and their key, then draw their pages:
 
 ```sh
