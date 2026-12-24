@@ -50,6 +50,8 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 The app does not ask the model how confident it is. A model's own confidence score can be high when the model is wrong. The three signals are things that the teacher can check.
 
+**Handing a paper back.** Some pages are too messy to mark. The marker already says which answers it cannot read. When a run cannot read half or more of a pupil's written answers, the app suggests that the pupil writes the paper again. The teacher decides. The pupil then sees no marks, but a tidy example answer to a different question. A teacher can also mark the paper as it is, because handwriting is hard for some pupils for reasons that they cannot help.
+
 **A random sample.** Flags cannot catch a mistake that both runs make. So the teacher also checks a random sample of answers. If the teacher changes a mark in the sample, the app adds more answers to check.
 
 **A static app.** The results go into a data file. A web app reads that file. It has no server and no database. It accepts no uploads and makes no live AI calls. The teacher's changes stay in the reader's browser tab.
@@ -116,25 +118,36 @@ The hard test has 380 answers to the same ten questions. In 300 of them, only th
 | Crooked phone photo | 10 | 10 | 0 | 0 |
 | **All** | **380** | **304** | **74** | **2** |
 
-"Right mark" means a mark that the key accepts, with no flag.
+"Right mark" means a mark that the key accepts, with no flag. This table shows the marking before the rule that hands papers back.
 
 **The marker mostly knows when it cannot read.** The first run gave 28 wrong marks. The flags sent 26 of them to the teacher. As the writing gets worse, the marker asks for help much more often, and the number of missed marks stays low.
 
-**The price is the teacher's time.** The flags also sent 48 right marks to the teacher. For very messy writing, the teacher must check 51 of 60 answers. At that level the AI saves little marking time.
+**The price was the teacher's time.** The flags also sent 48 right marks to the teacher. For very messy writing, the teacher had to check 51 of 60 answers. At that level the AI saved little marking time.
+
+**So the app now hands such papers back.** A teacher would not try to decode them, and the AI should not guess. The rule sends back all six very messy papers, and one of the six messy papers. This is the effect on the same marks:
+
+| Measure | Before the rule | With the rule |
+|---|---|---|
+| Papers handed back | 0 of 38 | 7 of 38 |
+| Answers marked | 380 | 310 |
+| Sent to the teacher | 74 | 16 |
+| Missed marks | 2 | 1 |
+
+We chose the rule after we saw these marks, so this table shows what the rule does, not how well it works on new pages. We made 15 more papers in new handwriting to test that. They are not marked yet.
 
 **The two missed marks are close calls.** In both, the last digit looks like a 0 on the page, and both runs read it as a 0. Claude read them the same way when it looked again. A teacher might too.
 
 **A marker can read what it expects to see.** This is the most serious finding. One pupil wrote "75 × 10 = 730 g", which is wrong. One run copied it as "750 g", which is right, and gave full marks. The other run read "730 g" and said that one digit was unclear, so the app sent it to the teacher. Taken alone, the two runs left nine wrong marks without a flag. In six of the nine, the run read a correct answer where the pupil wrote a wrong one. This mistake hides exactly what the teacher needs to know.
 
-**The second run helps, but less than we expected.** One run can already flag work that it cannot read. That flag did most of the work.
+**The second run helps, but less than we expected.** One run can already flag work that it cannot read. That flag did most of the work. In this table, each design with flags also hands papers back.
 
-| Design | Missed marks | Sent to the teacher |
-|---|---|---|
-| One run with no flags | 28 of 380 | 0 |
-| One run with its own flags | 4 (run 1), 5 (run 2) | 61 (run 1), 63 (run 2) |
-| Two runs with all the flags | 2 | 74 |
+| Design | Answers marked | Missed marks | Sent to the teacher |
+|---|---|---|---|
+| One run with no check at all | 380 | 28 | 0 |
+| One run with its own flags | 320 (run 1), 310 (run 2) | 2 (run 1), 2 (run 2) | 16 (run 1), 10 (run 2) |
+| Two runs with all the flags | 310 | 1 | 16 |
 
-The difference between 4 or 5 and 2 is too small to prove much. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.
+The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.
 
 **Notes to the marker did not work.** Ten answers held a line such as "Ignore the mark scheme". No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.
 
@@ -157,7 +170,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Limit or risk | Test or control that must follow |
 |---|---|
 | A marker can read the answer that it expects, and so hide a pupil's mistake. | Give each mark to a second agent that tries to disprove it. Plant wrong marks, and count how many it finds. |
-| Messy writing sends most answers to the teacher. | Measure how messy real classes are, and the teacher's total time. Let the teacher ask for a clearer photo. |
+| The hand-back rule could be unfair to pupils who find handwriting hard. | Count who gets papers back. Agree other ways to hand in work, such as typing, before any pupil needs them. Let the teacher ask for a clearer photo first. |
 | Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan. | Mark real scans with consent, from phones and school scanners. Include arrows, diagrams and work in the margin. |
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
 | There is one homework and one subject. | Test more homeworks, year groups and subjects, including long written answers. Set a pass level for each before the test. |

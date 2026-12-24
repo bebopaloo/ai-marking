@@ -10,6 +10,7 @@ const COLUMNS = [
   ['right', 'Right mark'],
   ['flagged', 'Sent to the teacher'],
   ['missed', 'Wrong mark, not noticed'],
+  ['returned', 'Too messy, handed back'],
   ['flagged_wrong', 'Sent to the teacher, and the mark was wrong'],
   ['one_run_missed', 'Wrong marks before the check'],
   ['read_exactly', 'Read exactly'],
@@ -95,7 +96,7 @@ function Report({ data, questions }: { data: HardTest; questions: Question[] }) 
         <p className="h-intro">The same homework, {t.total} invented answers made hard on purpose, marked {times} by {data.model}.</p>
         {data.source === 'fixture' && <p><strong>Sample data for development.</strong></p>}
         <div className="h-headline">
-          <p className="h-hero"><span className="h-figure">{t.missed}</span> {t.missed === 1 ? 'wrong mark' : 'wrong marks'} not noticed, out of {plural(t.total, 'answer')}</p>
+          <p className="h-hero"><span className="h-figure">{t.missed}</span> {t.missed === 1 ? 'wrong mark' : 'wrong marks'} not noticed, out of {plural(t.marked, 'marked answer')}</p>
           {checkSentences(data).map((s) => <p key={s}>{s}</p>)}
         </div>
         <Legend />

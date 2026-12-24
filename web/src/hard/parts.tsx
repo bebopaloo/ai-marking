@@ -5,6 +5,7 @@ export const OUTCOMES = [
   { key: 'right', name: 'Right mark' },
   { key: 'flagged', name: 'Sent to the teacher' },
   { key: 'missed', name: 'Wrong mark, not noticed' },
+  { key: 'returned', name: 'Too messy, so the pupil writes it again' },
 ] as const;
 
 export function Legend() {
@@ -23,7 +24,7 @@ export function Bar({ group }: { group: HardGroup }) {
         {OUTCOMES.map((o) => group[o.key] > 0 && <span key={o.key} className={`h-${o.key}`} style={{ flexGrow: group[o.key] }} />)}
       </div>
       <ul className="h-counts" aria-label={`${group.name}: ${plural(group.total, 'answer')}`}>
-        {OUTCOMES.map((o) => (
+        {OUTCOMES.filter((o) => o.key !== 'returned' || group.returned > 0).map((o) => (
           <li key={o.key} className={o.key === 'missed' && group.missed > 0 ? 'h-alarm' : undefined}>
             <span aria-hidden="true" className={`h-swatch h-${o.key}`} />{o.name}: {group[o.key]}
           </li>

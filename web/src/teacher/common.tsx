@@ -6,12 +6,20 @@ import type { ResultAnswer } from '../shared/types';
 export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 export const reviewHref = (a: ResultAnswer) => href('teacher', 'review', a.pupil_id, a.question_id);
 export const answerHref = (pupilId: string, questionId: string) => href('teacher', 'answer', pupilId, questionId);
+export const handBackHref = (pupilId: string) => href('teacher', 'hand-back', pupilId);
+/** The next thing that blocks the release: a paper to hand back, then a mark to check. */
+export function nextHref(model: ClassModel) {
+  const paper = model.openHandBacks[0];
+  const answer = model.nextToCheck;
+  return paper ? handBackHref(paper.pupil.id) : answer ? reviewHref(answer) : href('teacher', 'release');
+}
 export const answerName = (model: ClassModel, a: ResultAnswer) => `${model.pupil(a.pupil_id).name}, Q${model.question(a.question_id).number}`;
 export const findAnswer = (model: ClassModel, pupilId = '', questionId = '') =>
   model.results.answers.find((a) => keyOf(a.pupil_id, a.question_id) === keyOf(pupilId, questionId));
 
 /** How one answer looks in the grid and in the pupil's list. */
 export function look(model: ClassModel, a: ResultAnswer) {
+  if (model.handBack(a.pupil_id)) return { kind: 't-back', text: '↩', score: 'Rewrite', spoken: 'too messy to mark' };
   const max = model.question(a.question_id).marks;
   if (model.needsDecision(a)) return { kind: 't-open', text: '?', score: 'Decide', spoken: 'needs your decision' };
   const got = model.marks(a);

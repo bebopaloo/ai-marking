@@ -5,7 +5,7 @@ import pytest
 from pydantic import TypeAdapter
 from test_results import ANSWERS, ASSIGNMENT, FIXTURES, build, change, make_run
 
-from marking.contracts import AnswerKey, Assignment, Pattern, Pupil, PupilAnswer
+from marking.contracts import AnswerKey, Assignment, HandBack, Pattern, Pupil, PupilAnswer
 from marking.evals import evaluate, leaks_answer, main, render_markdown
 from marking.results import build_results, load_runs
 
@@ -148,3 +148,18 @@ def test_command_line_writes_both_reports(tmp_path):
     main([x for name, path in paths.items() for x in (f"--{name}", str(path))])
     assert "synthetic" in (tmp_path / "report.md").read_text()
     assert json.loads((tmp_path / "report.json").read_text())["answers"] == 300
+
+
+def test_a_paper_that_goes_back_is_not_measured():
+    one, two = perfect_run(1), perfect_run(2)
+    results = build(one, two)
+    assert not any(p.hand_back for p in results.pupils)
+    paper = results.pupils[0]
+    paper.hand_back = HandBack(reason="The digits look the same.")
+    before = evaluate(KEY, ANSWERS, [one, two], build(one, two))
+    next(a for a in results.answers if a.pupil_id == paper.pupil.id).suggested_marks = 9
+    report = evaluate(KEY, ANSWERS, [one, two], results)
+    assert report["handed_back"] == [paper.pupil.id]
+    assert report["answers"] == before["answers"] - len(QUESTIONS)
+    assert report["flags"]["wrong_marks"] == 0
+    assert paper.pupil.id in render_markdown(report).split("## Agreement")[0]

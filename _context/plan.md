@@ -109,6 +109,16 @@ Tim agreed four stages, in this order. Report to Tim after stage 1, before stage
 For stage 2: test the verifier against "one run with its own flags", not only against two runs. The verifier must read the page again
 and look for the answer that the marker expected. Two missed marks are too few to show an improvement, so plant wrong marks too.
 
+### Hand-back rule (mark-22)
+
+- Tim: very messy work is not realistic to mark. The pupil must write it again, and see an example of a tidy answer.
+- Rule, fixed in commit 04325f6: suggest a hand-back when a run cannot read half or more of the written answers (at least 3).
+- The teacher decides: "Ask for a tidier copy" or "Mark it as it is". The tidy example uses a topic that is not in the homework.
+- Hard test with the rule: 7 of 38 papers go back, 16 of 310 answers go to the teacher, 1 missed mark.
+- Open: test the rule on `data/hand-back` (15 papers, new hands). The app copies the user's latest message to each agent.
+  The first round read a message about messy work, so we discarded its marks. Check each agent's log for this before use.
+- Open: the marks of p13 are a preview from agents that read that message. Replace them in the same clean round, then merge.
+
 ## Later
 
 - The pupil profile across subjects.

@@ -25,13 +25,13 @@ from marking.contracts import (
     ResultsMeta,
     Theme,
     ThemeInfo,
+    Tidiness,
+    TidinessLevel,
     TidyExample,
 )
 
 SAMPLE_SIZE = 3
 EXTRA_SAMPLE_SIZE = 2
-HAND_BACK_SHARE = 0.5
-HAND_BACK_MINIMUM = 3  # So that one smudge on a paper with two answers does not send it back.
 
 THEMES = [
     ThemeInfo(code=code, name=name, plan=plan)
@@ -124,19 +124,6 @@ def _feedback(answers: list[MarkedAnswer], question: Question) -> Feedback:
     return Feedback(went_well=source.went_well, what_changed=source.what_changed, hint=source.hint)
 
 
-def hand_back(papers: list[MarkedPaper]) -> HandBack | None:
-    """Suggests a rewrite when any run could not read half or more of the answers that are not blank."""
-    counts = []
-    for paper in papers:
-        unreadable = sum(not a.readable for a in paper.answers)
-        written = sum(bool(a.transcription) or not a.readable for a in paper.answers)
-        counts.append(HandBack(unreadable=unreadable, written=written))
-    worst = max(counts, key=lambda c: c.unreadable / max(1, c.written))
-    if worst.unreadable >= max(HAND_BACK_MINIMUM, HAND_BACK_SHARE * worst.written):
-        return worst
-    return None
-
-
 def _choose_sample(answers: list[ResultAnswer], handed_back: set[str], seed: int) -> None:
     """Marks unflagged answers from different pupils, with work on the page first."""
     rng = random.Random(seed)
@@ -163,6 +150,7 @@ def build_results(
     crops_dir: Path | None = None,
     seed: int = 0,
     tidy_example: TidyExample | None = None,
+    tidiness: list[Tidiness] | None = None,
 ) -> Results:
     """Run 1 gives the suggested marks. With crops_dir, a crop path is set only if the image is there."""
     if not runs:
@@ -171,13 +159,16 @@ def build_results(
         for pupil in pupils:
             if pupil.id not in run:
                 raise ValueError(f"Run {number} has no paper for {pupil.id}")
+    messy = {
+        t.pupil_id: HandBack(reason=t.reason) for t in tidiness or [] if t.level == TidinessLevel.VERY_MESSY
+    }
     box_of = {(b.pupil_id, b.question_id): b for b in boxes or []}
     results: list[ResultAnswer] = []
     summaries: list[PupilResult] = []
     for pupil in pupils:
         papers = [run[pupil.id] for run in runs]
         by_question = [{a.question_id: a for a in paper.answers} for paper in papers]
-        summaries.append(PupilResult(pupil=pupil, summary=papers[0].summary, hand_back=hand_back(papers)))
+        summaries.append(PupilResult(pupil=pupil, summary=papers[0].summary, hand_back=messy.get(pupil.id)))
         for question in assignment.questions:
             answers = []
             for number, marked in enumerate(by_question, 1):
@@ -247,6 +238,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--runs-dir", type=Path, required=True)
     parser.add_argument("--boxes", type=Path)
     parser.add_argument("--crops", type=Path)
+    parser.add_argument("--tidiness", type=Path, help="the decisions of the check before marking")
     parser.add_argument("--tidy-example", type=Path, help="the file that marking.tidy writes")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=0)
@@ -259,6 +251,7 @@ def main(argv: list[str] | None = None) -> None:
         args.crops,
         args.seed,
         TidyExample.model_validate_json(args.tidy_example.read_text()) if args.tidy_example else None,
+        TypeAdapter(list[Tidiness]).validate_json(args.tidiness.read_text()) if args.tidiness else None,
     )
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(results.model_dump_json(indent=1) + "\n")

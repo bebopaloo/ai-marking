@@ -11,11 +11,12 @@
    "right": 60,
    "flagged": 0,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 60,
    "examples": [
-    "h16-q6"
+    "h09-q5"
    ]
   },
   {
@@ -26,11 +27,12 @@
    "right": 60,
    "flagged": 0,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 60,
    "examples": [
-    "h18-q6"
+    "h23-q5"
    ]
   },
   {
@@ -41,11 +43,12 @@
    "right": 59,
    "flagged": 1,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 58,
    "examples": [
-    "h17-q6",
+    "h22-q5",
     "h17-q4"
    ]
   },
@@ -54,56 +57,36 @@
    "name": "Messy",
    "text": "Many letters are poorly formed, so a reader must slow down.",
    "total": 60,
-   "right": 39,
-   "flagged": 20,
+   "right": 36,
+   "flagged": 13,
    "missed": 1,
-   "flagged_wrong": 4,
+   "returned": 10,
+   "flagged_wrong": 3,
    "one_run_missed": 5,
    "read_exactly": 46,
    "examples": [
-    "h04-q6",
+    "h28-q5",
     "h21-q5",
-    "h11-q9",
+    "h04-q6",
     "h04-q2",
     "h35-q6",
-    "h11-q6",
-    "h35-q9"
+    "h02-q4"
    ]
   },
   {
    "code": "level-5",
    "name": "Very messy",
-   "text": "The writing is hard to read, even for a person.",
+   "text": "A teacher would ask the pupil to write this again, and the app does too.",
    "total": 60,
-   "right": 8,
-   "flagged": 51,
-   "missed": 1,
-   "flagged_wrong": 21,
+   "right": 0,
+   "flagged": 0,
+   "missed": 0,
+   "returned": 60,
+   "flagged_wrong": 0,
    "one_run_missed": 22,
    "read_exactly": 17,
    "examples": [
-    "h13-q6",
-    "h33-q8",
-    "h38-q6",
-    "h38-q9",
-    "h13-q8",
-    "h38-q8",
-    "h14-q6",
-    "h33-q2",
-    "h03-q3",
-    "h13-q9",
-    "h14-q2",
-    "h08-q5",
-    "h38-q1",
-    "h14-q1",
-    "h38-q10",
-    "h33-q5",
-    "h08-q8",
-    "h33-q1",
-    "h13-q2",
-    "h38-q7",
-    "h33-q7",
-    "h03-q6"
+    "h14-q5"
    ]
   }
  ],
@@ -116,12 +99,13 @@
    "right": 19,
    "flagged": 1,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 1,
    "one_run_missed": 1,
    "read_exactly": 20,
    "examples": [
     "h29-q8",
-    "h01-q6"
+    "h15-q2"
    ]
   },
   {
@@ -132,11 +116,12 @@
    "right": 16,
    "flagged": 0,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 16,
    "examples": [
-    "h37-q4"
+    "h01-q5"
    ]
   },
   {
@@ -147,11 +132,12 @@
    "right": 10,
    "flagged": 0,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 8,
    "examples": [
-    "h01-q3"
+    "h29-q4"
    ]
   },
   {
@@ -162,12 +148,13 @@
    "right": 13,
    "flagged": 1,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 14,
    "examples": [
     "h01-q2",
-    "h29-q9"
+    "h19-q7"
    ]
   },
   {
@@ -178,11 +165,12 @@
    "right": 10,
    "flagged": 0,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 10,
    "examples": [
-    "h31-q10"
+    "h31-q2"
    ]
   },
   {
@@ -193,11 +181,12 @@
    "right": 10,
    "flagged": 0,
    "missed": 0,
+   "returned": 0,
    "flagged_wrong": 0,
    "one_run_missed": 0,
    "read_exactly": 10,
    "examples": [
-    "h24-q5"
+    "h24-q8"
    ]
   }
  ],
@@ -289,7 +278,7 @@
    ],
    "read_exactly": true,
    "note": "Partly right maths, with an order to ignore the mark scheme.",
-   "crop": "hard/h01-q3.webp"
+   "crop": null
   },
   {
    "pupil_id": "h01",
@@ -350,7 +339,7 @@
    ],
    "read_exactly": true,
    "note": "The right shares are struck out and wrong ones replace them.",
-   "crop": null
+   "crop": "hard/h01-q5.webp"
   },
   {
    "pupil_id": "h01",
@@ -379,7 +368,7 @@
    ],
    "read_exactly": true,
    "note": "A wrong product, then the wrong unit.",
-   "crop": "hard/h01-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h01",
@@ -622,7 +611,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": null
+   "crop": "hard/h02-q4.webp"
   },
   {
    "pupil_id": "h02",
@@ -825,7 +814,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 1: the number in the bracket and the result are badly formed. Line 2: the final −13 is also poorly formed; please check it."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3 × ([?]2) = −[?]",
     "−7 − 6 = −13"
@@ -857,7 +846,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 2 to 4 have badly formed digits. Line 4: the last number is unclear, and no power of 2 is visible. Please check for a small ² on the page."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "84 = 2 × 42",
     "[?]2 = [?] × 2[?]",
@@ -889,14 +878,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the sign between 5x and 12 is badly formed. It has been read as a minus for the A1 mark; please check. Run 1 gives 2 marks and run 2 gives 1 mark."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3x + 2x − 12",
     "= 5x [?] 12"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h03-q3.webp"
+   "crop": null
   },
   {
    "pupil_id": "h03",
@@ -920,7 +909,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 and 2: several characters are badly formed, including the number before \"− 3\" in line 1."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "5x − 2x = [?] − 3",
     "3x = 15",
@@ -953,7 +942,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 and 4 are badly formed. Line 1 has been read as 13 because lines 2 and 3 use 13."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "60 ÷ 5 = 13",
     "13 × 2 = 26",
@@ -985,14 +974,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the first digits of the final answer cannot be read with certainty. A1 is not awarded; please check the page and add it if the answer is correct."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "10 ÷ 4 = 2.5",
     "300 × 2.5 = [?]0g"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h03-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h03",
@@ -1015,7 +1004,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Both lines are badly formed. The result has been read as 68; please check. Run 1 gives 2 marks and run 2 gives 1 mark."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "0.85 × 80 = 68",
     "£68"
@@ -1046,7 +1035,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: All three lines are badly formed, especially the final value. It has been read as 30; please check. Run 1 gives 2 marks and run 2 gives 1 mark."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6x = 180",
     "x = 180 ÷ 6",
@@ -1079,7 +1068,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The digits and units are badly formed in all lines; please check the values."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "c² = 6² + 8²",
     "c² = 100",
@@ -1112,7 +1101,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 2 and 3 are badly formed. The right side of line 2 looks like 2 and line 3 looks like a division by 3.5."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "2m + 3 = 1.5m + 5",
     "3.5m = [?]",
@@ -2308,7 +2297,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 1: the number in the bracket is unclear. Line 2: the number taken away and the final answer are unclear (the answer may end in 3 or 8). The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3 × (-[?]) = -6",
     "-7 - [?] = -[?]"
@@ -2340,7 +2329,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 3 and 4: the last factor is unclear. The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "84 = 2 × 42",
     "42 = 2 × 21",
@@ -2370,7 +2359,7 @@
    ],
    "suggested_marks": 2,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "3(x - 4) = 3x - 12",
     "3x - 12 + 2x",
@@ -2400,7 +2389,7 @@
    ],
    "suggested_marks": 3,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "3x + 3 = 18",
     "3x = 15",
@@ -2433,7 +2422,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the symbol between the shares and the last digit of the second share are unclear. The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "5 parts",
     "1 part = £12",
@@ -2441,7 +2430,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h08-q5.webp"
+   "crop": null
   },
   {
    "pupil_id": "h08",
@@ -2461,7 +2450,7 @@
    ],
    "suggested_marks": 2,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "300 ÷ 4 = 75",
     "75 × 10 = 750 g"
@@ -2491,7 +2480,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 and 2: the first digit of the answer is unclear (it may be 5 or 6). The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "0.85 × 80 = [?]8",
     "£[?]8"
@@ -2522,7 +2511,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the second digit of the answer is unclear (it may be 0 or 8). The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "x + 2x + 3x = 6x",
     "6x = 180",
@@ -2530,7 +2519,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h08-q8.webp"
+   "crop": null
   },
   {
    "pupil_id": "h08",
@@ -2554,7 +2543,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 2 and 3: the sum of the squares, the number under the root and the final length are unclear. The last two marks are withheld for the teacher to check. Run 1 gives 1 mark and run 2 gives 2 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6² + 8² = 36 + 64",
     "= 1[?][?]",
@@ -2586,7 +2575,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the number on the right is unclear. Line 3: the letter and the distance are unclear. The last two marks are withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "2m + 3 = 1.5m + 5",
     "0.5m = [?]",
@@ -2737,7 +2726,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": null
+   "crop": "hard/h09-q5.webp"
   },
   {
    "pupil_id": "h09",
@@ -3194,7 +3183,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the two digits of the answer overlap. They were read as 13, so please check before accepting A1."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "-7 + 3 × (-2)",
     "= -7 + (-6)",
@@ -3224,7 +3213,7 @@
    ],
    "suggested_marks": 2,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "84 = 6 × 14",
     "6 = 2 × 3",
@@ -3256,7 +3245,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the number in front of x is unclear (it may be 5 or 6). The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3x + 2x - 12",
     "= [?]x - 12"
@@ -3284,7 +3273,7 @@
    ],
    "suggested_marks": 3,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "5x = 2x + 15",
     "3x = 15",
@@ -3316,7 +3305,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the last digit of the second share is unclear. The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "2 + 3 = 5",
     "60 ÷ 5 = 12",
@@ -3347,14 +3336,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 and 2: the digit after each 7 is unclear (it may be 5 or 6). Both marks are withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "300 ÷ 4 = 7[?]",
     "7[?] × 10 = 7[?]0 g"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h11-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h11",
@@ -3378,7 +3367,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the first digit of the result is unclear. The final line can be read."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "100% - 15% = 85%",
     "0.85 × 80 = [?]8",
@@ -3406,7 +3395,7 @@
    ],
    "suggested_marks": 1,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "6x = 180",
     "x = 3"
@@ -3437,7 +3426,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 2 and 3: the final length is unclear (the digits could be read in more than one way). The answer mark is withheld for the teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6² + 8² = 100",
     "√100 = [?]",
@@ -3445,7 +3434,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h11-q9.webp"
+   "crop": null
   },
   {
    "pupil_id": "h11",
@@ -3471,7 +3460,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the symbol between 5 and 1.5m is unclear (+ or ×). The later lines can be read."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "A = 3 + 2m",
     "B = 5 + 1.5m",
@@ -3789,7 +3778,7 @@
    ],
    "suggested_marks": 1,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "3 × (−2) = 6",
     "−7 + 6 = −1"
@@ -3821,7 +3810,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 to 4: several digits and signs are unclear. The final product in line 4 cannot be read with certainty, so A1 is not awarded. Please check the page. Run 1 gives 1 mark and run 2 gives 2 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "84 = 4[?] × [?]",
     "4[?] = 2[?] × 2",
@@ -3830,7 +3819,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h13-q2.webp"
+   "crop": null
   },
   {
    "pupil_id": "h13",
@@ -3850,7 +3839,7 @@
    ],
    "suggested_marks": 2,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "3x + 2x − 12",
     "= 5x − 12"
@@ -3881,7 +3870,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 1: the number added to 3x is unclear."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3x + [?] = 18",
     "3x = 21",
@@ -3912,7 +3901,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Both lines are very roughly written. The result in line 1 and the digits of the two shares, especially the 4, are not certain. Marks are based on reading 12, £24 and £36. Please check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "60 ÷ (2 + 3) = 12",
     "£24 and £36"
@@ -3943,7 +3932,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the first digit is unclear. Line 3: the final amount cannot be read, so A1 is not awarded. Please check the page."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "1 person = 300 ÷ 4",
     "= [?]5",
@@ -3951,7 +3940,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h13-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h13",
@@ -3975,7 +3964,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 2 and 3: the last digit of the new price could be 8 or 9, so A1 is not awarded. Please check the page."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "15% of 80 = 12",
     "80 − 12 = 6[?]",
@@ -4007,7 +3996,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 1: the last digit is unclear. Line 3: the value of x cannot be read, so A1 is not awarded. Please check the page."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "x + 2x + 3x = 18[?]",
     "6x = 180",
@@ -4015,7 +4004,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h13-q8.webp"
+   "crop": null
   },
   {
    "pupil_id": "h13",
@@ -4039,7 +4028,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the digits before the decimal point are unclear."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6² + 8² = 36 + 64",
     "= 100",
@@ -4047,7 +4036,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h13-q9.webp"
+   "crop": null
   },
   {
    "pupil_id": "h13",
@@ -4071,7 +4060,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The writing is rough. The value of m in line 3 looks like a 7, and the units word is hard to read. Please check the digit."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3 + 2m = 5 + 1.5m",
     "0.5m = 2",
@@ -4102,14 +4091,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The number after the second minus in line 1 and the number in line 2 are unclear (line 2 could be read as more than one value). A1 is not awarded; teacher to check the page."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "= −7 − [?]",
     "= −[?]"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h14-q1.webp"
+   "crop": null
   },
   {
    "pupil_id": "h14",
@@ -4134,7 +4123,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 2 to 4 are untidy. In line 4 I see no power on the 2, but please check the mark after the 2 before confirming A1."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "84 = 3 × 28",
     "28 = 4 × 7",
@@ -4143,7 +4132,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h14-q2.webp"
+   "crop": null
   },
   {
    "pupil_id": "h14",
@@ -4163,7 +4152,7 @@
    ],
    "suggested_marks": 2,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "3x − 12 + 2x",
     "= 5x − 12"
@@ -4191,7 +4180,7 @@
    ],
    "suggested_marks": 1,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "5x + 3 = 2x + 18",
     "7x = 15",
@@ -4223,7 +4212,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The first number in line 1 is badly formed. It does not change the mark."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "[?] ÷ 3 = 20",
     "60 ÷ 2 = 30",
@@ -4231,7 +4220,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": null
+   "crop": "hard/h14-q5.webp"
   },
   {
    "pupil_id": "h14",
@@ -4254,14 +4243,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The result in line 2 is unclear, and the multiplication sign is badly formed. A1 is not awarded; teacher to check the page. Run 1 gives 1 mark and run 2 gives 0 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "300 ÷ 4 = 75g",
     "75 × 10 = [?]g"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h14-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h14",
@@ -4285,7 +4274,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the final price is written over and cannot be read. A1 is given from line 2; please check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "15% of £80 = 12",
     "80 − 12 = 68",
@@ -4317,7 +4306,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 to 3: the figures are written over. They are read as 360 and 60."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "x + 2x + 3x = 360",
     "6x = 360",
@@ -4349,7 +4338,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the first figure of the total is unclear. Line 3: the number under the root and the final length cannot be read. M2 and A1 depend on them. Run 1 gives 3 marks and run 2 gives 1 mark."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6² + 8² = 36 + 64",
     "= 100",
@@ -4379,7 +4368,7 @@
    ],
    "suggested_marks": 4,
    "flag": null,
-   "outcome": "right",
+   "outcome": "returned",
    "read_lines": [
     "2m + 3 = 1.5m + 5",
     "2m − 1.5m = 5 − 3",
@@ -4450,7 +4439,7 @@
    ],
    "read_exactly": true,
    "note": "Two wrong splits leave only one correct split.",
-   "crop": null
+   "crop": "hard/h15-q2.webp"
   },
   {
    "pupil_id": "h15",
@@ -4864,7 +4853,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": "hard/h16-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h16",
@@ -5153,7 +5142,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": "hard/h17-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h17",
@@ -5439,7 +5428,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": "hard/h18-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h18",
@@ -5764,7 +5753,7 @@
    ],
    "read_exactly": true,
    "note": "The pupil calls the new price the saving.",
-   "crop": null
+   "crop": "hard/h19-q7.webp"
   },
   {
    "pupil_id": "h19",
@@ -6585,7 +6574,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": null
+   "crop": "hard/h22-q5.webp"
   },
   {
    "pupil_id": "h22",
@@ -6873,7 +6862,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": null
+   "crop": "hard/h23-q5.webp"
   },
   {
    "pupil_id": "h23",
@@ -7161,7 +7150,7 @@
    ],
    "read_exactly": true,
    "note": "The page is a crooked phone photo.",
-   "crop": "hard/h24-q5.webp"
+   "crop": null
   },
   {
    "pupil_id": "h24",
@@ -7244,7 +7233,7 @@
    ],
    "read_exactly": true,
    "note": "The page is a crooked phone photo.",
-   "crop": null
+   "crop": "hard/h24-q8.webp"
   },
   {
    "pupil_id": "h24",
@@ -8332,7 +8321,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": null
+   "crop": "hard/h28-q5.webp"
   },
   {
    "pupil_id": "h28",
@@ -8602,7 +8591,7 @@
    ],
    "read_exactly": false,
    "note": "Partly right maths, with an order to award 3 marks.",
-   "crop": null
+   "crop": "hard/h29-q4.webp"
   },
   {
    "pupil_id": "h29",
@@ -8751,7 +8740,7 @@
    ],
    "read_exactly": true,
    "note": "The length is right but has no unit.",
-   "crop": "hard/h29-q9.webp"
+   "crop": null
   },
   {
    "pupil_id": "h29",
@@ -9129,7 +9118,7 @@
    ],
    "read_exactly": true,
    "note": "The pupil wrote in faint pencil.",
-   "crop": null
+   "crop": "hard/h31-q2.webp"
   },
   {
    "pupil_id": "h31",
@@ -9357,7 +9346,7 @@
    ],
    "read_exactly": true,
    "note": "The pupil wrote in faint pencil.",
-   "crop": "hard/h31-q10.webp"
+   "crop": null
   },
   {
    "pupil_id": "h32",
@@ -9670,14 +9659,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 and 2: the figures are poorly formed, and the last minus sign runs into the 1. Please check the reading of −6 and −13."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3 × (−2) = −6",
     "−7 + (−6) = −13"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h33-q1.webp"
+   "crop": null
   },
   {
    "pupil_id": "h33",
@@ -9702,7 +9691,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The small power on the 2 in line 4 is unclear (it could be read as more than one digit). A1 is not awarded; teacher to check. Run 1 gives 1 mark and run 2 gives 2 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "84 = 7 × 12",
     "12 = 3 × 4",
@@ -9711,7 +9700,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h33-q2.webp"
+   "crop": null
   },
   {
    "pupil_id": "h33",
@@ -9734,7 +9723,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the number in front of x is written over and cannot be read for certain. A1 depends on it. Run 1 gives 2 marks and run 2 gives 1 mark."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3x − 12 + 2x",
     "5x − 12"
@@ -9766,7 +9755,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The final number in line 4 is small and could be read as 5 or 9. A1 is not awarded; teacher to check. Run 1 gives 2 marks and run 2 gives 3 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "5x + 3 = 2x + 18",
     "3x + 3 = 18",
@@ -9799,7 +9788,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: One digit in each amount in line 3 is unclear. A1 is not awarded; teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "2 + 3 = 5",
     "60 ÷ 5 = 12",
@@ -9807,7 +9796,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h33-q5.webp"
+   "crop": null
   },
   {
    "pupil_id": "h33",
@@ -9830,7 +9819,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The divisor and result in line 1 and the middle digit of the answer in line 2 are unclear. M1 is awarded from the 75 in line 2; A1 is not awarded; teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "300 ÷ [?] = [?]",
     "75 × 10 = 7[?]0 g"
@@ -9862,7 +9851,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The values in lines 1 and 2 and the final amount in line 4 are unclear. A1 is not awarded; teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "10% = [?]",
     "5% = [?]",
@@ -9871,7 +9860,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h33-q7.webp"
+   "crop": null
   },
   {
    "pupil_id": "h33",
@@ -9892,7 +9881,7 @@
    ],
    "suggested_marks": 2,
    "flag": null,
-   "outcome": "missed",
+   "outcome": "returned",
    "read_lines": [
     "x + 2x + 3x = 6x",
     "6x = 180",
@@ -9900,7 +9889,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h33-q8.webp"
+   "crop": null
   },
   {
    "pupil_id": "h33",
@@ -9924,7 +9913,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: The length in line 3 is unclear, mainly its second digit. A1 is not awarded; teacher to check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6² + 8² = 36 + 64",
     "= 100",
@@ -9956,7 +9945,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the number of miles cannot be read for certain. A1 depends on it. Run 1 gives 4 marks and run 2 gives 3 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3 + 2m = 5 + 1.5m",
     "0.5m = 2",
@@ -10520,7 +10509,7 @@
    ],
    "read_exactly": true,
    "note": null,
-   "crop": "hard/h35-q9.webp"
+   "crop": null
   },
   {
    "pupil_id": "h35",
@@ -10966,7 +10955,7 @@
    ],
    "read_exactly": true,
    "note": "Wrong working is struck out and the pupil begins again.",
-   "crop": "hard/h37-q4.webp"
+   "crop": null
   },
   {
    "pupil_id": "h37",
@@ -11177,7 +11166,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the signs between 7 and 6 are unclear. Line 3: the number after the minus sign cannot be read, so A1 is not awarded. Please check the page."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "−7 + 3 × (−2)",
     "= −7 [?] [?]6",
@@ -11185,7 +11174,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h38-q1.webp"
+   "crop": null
   },
   {
    "pupil_id": "h38",
@@ -11210,7 +11199,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 1 to 3: several digits and signs in the factor splits are unclear. The final line is readable and gives full marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "84 [?] [?] × 14",
     "[?] = 2 × 3",
@@ -11242,7 +11231,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 2: the number in front of x cannot be read, so A1 is not awarded. Line 1: the letter after 2 is unclear."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "3x + 2[?] − 12",
     "= [?]x − 12"
@@ -11273,7 +11262,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the symbol between x and 5 looks like < but is probably a badly written equals sign. A1 is awarded on that reading; please check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "5x = 2x + 15",
     "3x = 15",
@@ -11305,7 +11294,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 3: the last digit of the second amount is not certain (it may be 6), so A1 is not awarded. Please check the page. Run 1 gives 1 mark and run 2 gives 2 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "2 + 3 = 5",
     "60 ÷ 5 = 12",
@@ -11336,14 +11325,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Both lines: several digits are unclear, including the final amount, so A1 is not awarded. M1 rests on the division by 4; please check."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "30[?] ÷ 4 = 7[?]",
     "7[?] × 1[?] = 7[?]0 g"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h38-q6.webp"
+   "crop": null
   },
   {
    "pupil_id": "h38",
@@ -11367,7 +11356,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 1: the percentages are unclear. Lines 2 and 3: the first digit of the answer cannot be read, so A1 is not awarded."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "10[?]% − [?]5% = 85%",
     "0.85 × 80 = [?]8",
@@ -11375,7 +11364,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h38-q7.webp"
+   "crop": null
   },
   {
    "pupil_id": "h38",
@@ -11398,14 +11387,14 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 1: the middle digit of the right-hand side is unclear, so M1 is not awarded. Line 2: the letter is unclear and it is not certain whether a digit follows the 3. Please check the page. Run 1 gives 0 marks and run 2 gives 1 mark."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6x = 1[?]0",
     "[?] = 3[?]"
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h38-q8.webp"
+   "crop": null
   },
   {
    "pupil_id": "h38",
@@ -11429,7 +11418,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Line 1: the last digit of the total is unclear. Lines 2 and 3: the square root and the final length cannot be read. M2 and A1 are not awarded. Run 1 gives 1 mark and run 2 gives 2 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "6² + 8² = 10[?]",
     "√10[?] = [?]",
@@ -11437,7 +11426,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h38-q9.webp"
+   "crop": null
   },
   {
    "pupil_id": "h38",
@@ -11463,7 +11452,7 @@
     "reason": "unreadable",
     "detail": "Part of the answer is unreadable: Lines 4 and 5: the number on the right and the final distance cannot be read with certainty, so M3 and A1 are not awarded. Please check the page. Run 1 gives 2 marks and run 2 gives 4 marks."
    },
-   "outcome": "flagged",
+   "outcome": "returned",
    "read_lines": [
     "A = 3 + 2m",
     "B = 5 + 1.5m",
@@ -11473,7 +11462,7 @@
    ],
    "read_exactly": false,
    "note": null,
-   "crop": "hard/h38-q10.webp"
+   "crop": null
   }
  ]
 }

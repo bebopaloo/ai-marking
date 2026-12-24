@@ -1,5 +1,5 @@
 import { expect, type Page } from '@playwright/test';
-import { flagged, open, results, reviewAndRelease, sample, test } from './app';
+import { flagged, messy, open, results, reviewAndRelease, sample, test } from './app';
 
 const noSidewaysScroll = async (page: Page, route: string) => {
   await open(page, route);
@@ -11,11 +11,11 @@ test('no main screen scrolls sideways on a narrow phone', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   const a = flagged[0] ?? sample[0] ?? results.answers[0]!;
   const id = results.pupils[0]!.pupil.id;
-  for (const route of ['teacher', `teacher/review/${a.pupil_id}/${a.question_id}`, `teacher/answer/${a.pupil_id}/${a.question_id}`, 'teacher/questions', 'teacher/pupils', 'teacher/release', `pupil/${id}/homework`]) {
+  for (const route of ['teacher', `teacher/review/${a.pupil_id}/${a.question_id}`, `teacher/answer/${a.pupil_id}/${a.question_id}`, 'teacher/questions', 'teacher/pupils', 'teacher/release', `pupil/${id}/homework`, ...messy.map((p) => `teacher/hand-back/${p.id}`)]) {
     await noSidewaysScroll(page, route);
   }
   await reviewAndRelease(page);
-  for (const route of ['teacher/release', `pupil/${id}/homework`, `pupil/${id}/plans`]) await noSidewaysScroll(page, route);
+  for (const route of ['teacher/release', `pupil/${id}/homework`, `pupil/${id}/plans`, ...messy.map((p) => `pupil/${p.id}/homework`)]) await noSidewaysScroll(page, route);
 });
 
 // Prefer an answer with a ring, so that the test covers the image and the ring together.

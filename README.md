@@ -78,7 +78,7 @@ uv run python -m marking.runner collect --run 1 --jobs ~/marking-jobs
 ```sh
 uv run python -m marking.results --assignment data/assignment.json --pupils data/class/pupils.json \
   --runs-dir data/runs --boxes data/pages/boxes.json --crops web/public/data/crops \
-  --out web/public/data/results.json --seed 2027
+  --tidy-example data/tidy-example.json --out web/public/data/results.json --seed 2027
 ```
 
 **Evals.** Compare the marks with the answer key:
@@ -103,6 +103,19 @@ Then measure the marks. This writes the app's data file, its images and `docs/ha
 
 ```sh
 uv run python -m marking.hard_eval
+```
+
+**Hand-back rule.** Draw the tidy example. Then make 15 papers in new handwriting that test the rule:
+
+```sh
+uv run python -m marking.tidy
+uv run python -m marking.hand_back_check write
+```
+
+Draw and mark the papers as for the hard test, with `data/hand-back` in place of `data/hard`. Then write the report:
+
+```sh
+uv run python -m marking.hand_back_check report
 ```
 
 **Paper.** Make the web page and the PDF from `docs/whitepaper.md`:

@@ -230,11 +230,25 @@ class ResultAnswer(Model):
     line_boxes: list[Box] = Field(default_factory=list)
 
 
-class HandBack(Model):
-    """The AI could not read enough of the paper, so it suggests that the pupil writes it again."""
+class TidinessLevel(StrEnum):
+    READABLE = "readable"
+    MESSY = "messy"  # The AI marks it, and asks the teacher about the unclear places.
+    VERY_MESSY = "very_messy"  # The pupil writes it again.
 
-    unreadable: int = Field(description="Answers with a part that the AI could not read, in its worse run")
-    written: int = Field(description="Answers that are not blank")
+
+class Tidiness(Model):
+    """The AI looks at a paper before marking. Only the writing counts, not the maths."""
+
+    pupil_id: str
+    model: str
+    level: TidinessLevel
+    reason: str = Field(description="One sentence for the teacher")
+
+
+class HandBack(Model):
+    """The writing is too messy to mark, so the AI suggests that the pupil writes the paper again."""
+
+    reason: str
 
 
 class PupilResult(Model):

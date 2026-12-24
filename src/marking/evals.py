@@ -348,6 +348,21 @@ def evaluate(
     final = {(a.pupil_id, a.question_id): a for a in results.answers}
     if set(final) != set(entries) or set(planned) != set(entries):
         raise ValueError("The key, the planned answers and the results do not cover the same answers")
+    # A paper that goes back to the pupil has no marks to measure.
+    back = {p.pupil.id for p in results.pupils if p.hand_back}
+    if back:
+        entries = {i: e for i, e in entries.items() if i[0] not in back}
+        planned = {i: lines for i, lines in planned.items() if i[0] not in back}
+        final = {i: a for i, a in final.items() if i[0] not in back}
+        answers = [a for a in answers if a.pupil_id not in back]
+        runs = [{p: paper for p, paper in run.items() if p not in back} for run in runs]
+        results = results.model_copy(
+            update={
+                "pupils": [p for p in results.pupils if p.pupil.id not in back],
+                "answers": list(final.values()),
+            }
+        )
+        key = key.model_copy(update={"patterns": [p for p in key.patterns if p.pupil_id not in back]})
 
     systems: dict[str, dict[Id, Marked]] = {}
     summaries: dict[str, dict[str, Summary]] = {}
@@ -382,6 +397,7 @@ def evaluate(
         "note": LIMITS,
         "model": results.meta.model,
         "answers": len(entries),
+        "handed_back": sorted(back),
         "smudged_answers": sum(a.smudge_line is not None for a in answers),
         "systems": {
             name: _measure(marked, entries, planned, list(questions))
@@ -432,6 +448,7 @@ def render_markdown(report: dict) -> str:
         "",
         f"Model: {report['model']}. Answers: {report['answers']}. "
         f"Answers with a planned smudge: {report['smudged_answers']}. "
+        f"Papers handed back, and not measured here: {', '.join(report['handed_back']) or 'none'}. "
         '"Final" means the suggested marks before the teacher decides anything.',
         "",
         "## Agreement with the answer key",

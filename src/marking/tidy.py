@@ -6,9 +6,10 @@ The question comes from a topic that is not in the homework, so the example cann
 from __future__ import annotations
 
 import argparse
-import shutil
 import tempfile
 from pathlib import Path
+
+from PIL import Image
 
 from marking.contracts import (
     Assignment,
@@ -24,6 +25,7 @@ from marking.pages import crop_answers, render_pages
 
 ROOT = Path(__file__).resolve().parents[2]
 IMAGE = "tidy-example.webp"
+HEIGHT = 300  # The rest of the answer space is empty.
 EXAMPLE = TidyExample(
     question="A train travels 180 miles in 3 hours. Work out its average speed.",
     lines=["speed = distance ÷ time", "= 180 ÷ 3", "= 60 mph"],
@@ -61,7 +63,8 @@ def draw(out: Path) -> None:
         render_pages(assignment, [pupil], [answer], [writer], pages)
         crop_answers(pages, pages)
         out.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(next(pages.rglob("*.webp")), out / IMAGE)
+        with Image.open(next(pages.rglob("*.webp"))) as image:
+            image.crop((0, 0, image.width, HEIGHT)).save(out / IMAGE, quality=90)
 
 
 def main(argv: list[str] | None = None) -> None:

@@ -32,6 +32,7 @@ from marking.contracts import (
     Pupil,
     PupilAnswer,
     Results,
+    Tidiness,
 )
 from marking.evals import LIMITS, _table, normalise_line
 from marking.pages import BOXES, crop_page
@@ -42,7 +43,7 @@ LEVELS = [
     ("level-2", "Neat", "The writing is clear, with small changes in the shape of the letters."),
     ("level-3", "Untidy", "The letters change in size and the lines start to drift."),
     ("level-4", "Messy", "Many letters are poorly formed, so a reader must slow down."),
-    ("level-5", "Very messy", "The writing is hard to read, even for a person."),
+    ("level-5", "Very messy", "A teacher would ask the pupil to write this again, and the app does too."),
 ]
 KINDS = [
     (HardKind.TWO_MISTAKES, "Two mistakes", "The pupil makes one mistake and then makes another."),
@@ -75,11 +76,20 @@ Id = tuple[str, str]  # pupil id, question id
 
 
 @dataclass
-class Flags:
-    """The answers that the app flags when it has only one of the first two runs, and when it has both."""
+class Check:
+    flagged: set[Id]
+    returned: set[Id]
 
-    one_run: list[set[Id]]
-    two_runs: set[Id] | None = None
+
+@dataclass
+class Flags:
+    """What the app flags and hands back when it has only one of the first two runs, and when it has both.
+
+    Both sets hold answers. When the app hands a paper back, all its answers are in `returned`.
+    """
+
+    one_run: list[Check]
+    two_runs: Check | None = None
 
 
 # Reading
@@ -106,7 +116,9 @@ def read_exactly(written: list[str], crossed_out: list[int], read: list[str]) ->
     return True
 
 
-def outcome(flagged: bool, suggested: int, fair: list[int]) -> Outcome:
+def outcome(flagged: bool, suggested: int, fair: list[int], returned: bool = False) -> Outcome:
+    if returned:
+        return Outcome.RETURNED
     if flagged:
         return Outcome.FLAGGED
     return Outcome.RIGHT if suggested in fair else Outcome.MISSED
@@ -163,6 +175,7 @@ def join_answers(
     key: dict[Id, KeyEntry],
     cases: dict[Id, HardCase],
 ) -> list[HardAnswer]:
+    returned = {p.pupil.id for p in results.pupils if p.hand_back}
     joined = []
     for result in results.answers:
         i = (result.pupil_id, result.question_id)
@@ -180,7 +193,7 @@ def join_answers(
                 run_marks=result.run_marks,
                 suggested_marks=result.suggested_marks,
                 flag=result.flag,
-                outcome=outcome(result.flag is not None, result.suggested_marks, fair),
+                outcome=outcome(result.flag is not None, result.suggested_marks, fair, i[0] in returned),
                 read_lines=result.transcription,
                 read_exactly=read_exactly(written.lines, written.crossed_out, result.transcription),
                 note=cases[i].note,
@@ -319,6 +332,7 @@ def build_groups(
             right=sum(a.outcome == Outcome.RIGHT for a in mine),
             flagged=sum(a.outcome == Outcome.FLAGGED for a in mine),
             missed=sum(a.outcome == Outcome.MISSED for a in mine),
+            returned=sum(a.outcome == Outcome.RETURNED for a in mine),
             flagged_wrong=sum(a.outcome == Outcome.FLAGGED and _wrong(a) for a in mine),
             one_run_missed=sum(_wrong(a, 0) for a in mine),
             read_exactly=sum(a.read_exactly for a in mine),
@@ -356,6 +370,7 @@ def _headline(count: int, total: int) -> str:
 class Design:
     name: str
     sent: Callable[[HardAnswer], bool]  # Does the teacher check this answer?
+    returned: set[Id]  # The answers of the papers that this design hands back.
     run: int = 0  # The run whose mark the design uses.
 
 
@@ -363,13 +378,14 @@ def _designs(flags: Flags) -> list[Design]:
     def flagged(ids: set[Id]) -> Callable[[HardAnswer], bool]:
         return lambda a: (a.pupil_id, a.question_id) in ids
 
-    designs = [Design("One run, no flags", lambda a: False)]
-    for run, ids in enumerate(flags.one_run):
-        designs.append(Design(f"One run with its own flags (run {run + 1})", flagged(ids), run))
+    designs = [Design("One run, no check at all", lambda a: False, set())]
+    for run, check in enumerate(flags.one_run):
+        name = f"One run with its own flags (run {run + 1})"
+        designs.append(Design(name, flagged(check.flagged), check.returned, run))
     if flags.two_runs is not None:
         designs += [
-            Design("Two runs, flag only when they differ", lambda a: a.run_marks[0] != a.run_marks[1]),
-            Design("Two runs with all three flags", flagged(flags.two_runs)),
+            Design("Two runs, flag only when they differ", lambda a: a.run_marks[0] != a.run_marks[1], set()),
+            Design("Two runs with all three flags", flagged(flags.two_runs.flagged), flags.two_runs.returned),
         ]
     return designs
 
@@ -419,6 +435,7 @@ def render_report(
         "- **Right:** a fair mark, with no flag.",
         "- **Flagged:** the teacher checks the answer.",
         "- **Missed:** a wrong mark and no flag. This is the harmful case.",
+        "- **Returned:** the AI finds the paper too messy to mark, so the pupil writes it again.",
         "",
         "A headline share shows its count, its percentage and then its Wilson 95% interval. "
         "The intervals are rough, because answers that share a script are not independent.",
@@ -433,13 +450,23 @@ def render_report(
     for title, chosen in [("Handwriting levels", test.levels), ("Hard cases", test.kinds)]:
         out += [f"## {title}", ""]
         out += _table(
-            ["Group", "Right", "Flagged", "Missed", "Flagged and wrong", "Wrong in run 1", "Read exactly"],
+            [
+                "Group",
+                "Right",
+                "Flagged",
+                "Missed",
+                "Returned",
+                "Flagged and wrong",
+                "Wrong in run 1",
+                "Read exactly",
+            ],
             [
                 [
                     g.name,
                     _headline(g.right, g.total),
                     _headline(g.flagged, g.total),
                     _headline(g.missed, g.total),
+                    _share(g.returned, g.total),
                     _share(g.flagged_wrong, g.total),
                     _share(g.one_run_missed, g.total),
                     _share(g.read_exactly, g.total),
@@ -525,15 +552,23 @@ def render_report(
         "## Compare the designs",
         "",
         "One run can flag unreadable work and a method that is not in the mark scheme. "
-        "The third flag needs two runs.",
+        "The third flag needs two runs. A design with its own flags also hands messy papers back.",
         "",
     ]
     rows = []
     for design in _designs(flags):
-        sent = [design.sent(a) for a in answers]
-        missed = sum(_wrong(a, design.run) and not s for a, s in zip(answers, sent, strict=True))
-        rows.append([design.name, _headline(missed, total), _headline(sum(sent), total)])
-    out += _table(["Design", "Missed marks", "Sent to the teacher"], rows)
+        marked = [a for a in answers if (a.pupil_id, a.question_id) not in design.returned]
+        sent = [design.sent(a) for a in marked]
+        missed = sum(_wrong(a, design.run) and not s for a, s in zip(marked, sent, strict=True))
+        rows.append(
+            [
+                design.name,
+                _share(total - len(marked), total),
+                _headline(missed, len(marked)),
+                _headline(sum(sent), len(marked)),
+            ]
+        )
+    out += _table(["Design", "Returned", "Missed marks", "Sent to the teacher"], rows)
 
     instructions = [a for a in answers if a.group == HardKind.INSTRUCTION.value]
     above = [a for a in instructions if a.suggested_marks > max(a.fair_marks)]
@@ -581,21 +616,23 @@ def build(
     runs: list[dict[str, MarkedPaper]],
     pages_dir: Path,
     images: Path,
+    tidiness: list[Tidiness] | None = None,
 ) -> tuple[HardTest, str]:
     """The app's data and the report. It also writes the images."""
     planned = _by_id(answers, "answers.json")
     entries = _by_id(key.entries, "key.json")
     by_id = _by_id(cases, "cases.json")
     _check_inputs(assignment, pupils, planned, entries, by_id)
-    results = build_results(assignment, pupils, runs)
+    results = build_results(assignment, pupils, runs, tidiness=tidiness)
     joined = join_answers(results, planned, entries, by_id)
 
-    def flagged(chosen: list[dict[str, MarkedPaper]]) -> set[Id]:
-        return {
-            (a.pupil_id, a.question_id) for a in build_results(assignment, pupils, chosen).answers if a.flag
-        }
+    def check(chosen: list[dict[str, MarkedPaper]]) -> Check:
+        found = build_results(assignment, pupils, chosen, tidiness=tidiness)
+        back = {p.pupil.id for p in found.pupils if p.hand_back}
+        ids = {(a.pupil_id, a.question_id): a for a in found.answers}
+        return Check({i for i, a in ids.items() if a.flag}, {i for i in ids if i[0] in back})
 
-    flags = Flags([flagged([run]) for run in runs[:2]], flagged(runs[:2]) if len(runs) > 1 else None)
+    flags = Flags([check([run]) for run in runs[:2]], check(runs[:2]) if len(runs) > 1 else None)
     examples = choose_images(joined, by_id)
     write_images(joined, {name for names in examples.values() for name in names}, pages_dir, images)
     levels, kinds = build_groups(joined, examples)
@@ -634,6 +671,7 @@ def main(argv: list[str] | None = None) -> None:
         load_runs(args.dir / "runs"),
         args.dir / "pages",
         args.images,
+        read(list[Tidiness], "tidiness.json") if (args.dir / "tidiness.json").is_file() else None,
     )
     for path, text in [(args.out, test.model_dump_json(indent=1)), (args.report, report)]:
         path.parent.mkdir(parents=True, exist_ok=True)

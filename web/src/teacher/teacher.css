@@ -104,3 +104,8 @@
   .t-theme > button { flex-wrap: wrap; }
   .t-bar-theme { flex-basis: 70px; }
 }
+
+/* A paper with no marks. The arrow and the stripes show it without colour. */
+.t-back { background: repeating-linear-gradient(135deg, var(--white) 0 5px, #e3e7f2 5px 10px); color: var(--ink); border: 1px solid #7d89a8; }
+.t-sheets { max-height: 760px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+.t-sheets img { display: block; width: 100%; border: 1px solid var(--line-strong); border-radius: 6px; }

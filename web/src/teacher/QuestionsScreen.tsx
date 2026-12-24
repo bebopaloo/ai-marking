@@ -7,7 +7,7 @@ export function QuestionsScreen({ questionId }: { questionId?: string }) {
   const { model } = useStore();
   const question = model.questions.find((q) => q.id === questionId) ?? model.questions[0];
   if (!question) return <Heading>Work by question</Heading>;
-  const full = model.pupils.filter((p) => model.isFull(model.answer(p.id, question.id))).length;
+  const full = model.markedPupils.filter((p) => model.isFull(model.answer(p.id, question.id))).length;
   const groups = model.themes
     .map((t) => ({ ...t, pupils: t.pupils.filter((x) => x.questionIds.includes(question.id)).map((x) => x.pupil) }))
     .filter((t) => t.pupils.length > 0)
@@ -31,8 +31,8 @@ export function QuestionsScreen({ questionId }: { questionId?: string }) {
         </nav>
         <section className="t-detail">
           <h2 className="t-question"><strong>Q{question.number}</strong> {question.text}</h2>
-          <p className="muted">Correct answer: {question.answer}. {full} of {count(model.pupils.length, 'pupil')} got full marks.</p>
-          {groups.length === 0 && <p>{full === model.pupils.length ? 'No pupil lost marks on this question.' : 'No common mistake is recorded for this question.'}</p>}
+          <p className="muted">Correct answer: {question.answer}. {full} of {count(model.markedPupils.length, 'marked paper')} got full marks.</p>
+          {groups.length === 0 && <p>{full === model.markedPupils.length ? 'No pupil lost marks on this question.' : 'No common mistake is recorded for this question.'}</p>}
           {groups.map((g) => {
             const example = model.answer(g.pupils[0]!.id, question.id);
             const change = model.feedback(example).what_changed;

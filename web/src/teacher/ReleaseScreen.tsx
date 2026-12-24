@@ -1,17 +1,21 @@
 import { href } from '../shared/route';
 import { useStore } from '../shared/store';
-import { answerName, count, Heading, reviewHref } from './common';
+import { answerName, count, Heading, nextHref } from './common';
 
 export function ReleaseScreen() {
   const { model, release } = useStore();
   const { released } = model.session;
   const ready = model.readyToRelease;
-  const next = model.nextToCheck;
   const { teacher } = model.results.assignment;
   const pupils = count(model.pupils.length, 'pupil');
   // On a runs_disagree answer there was no single AI mark, so the decision is not a change.
   const changes = model.changed.filter((a) => a.flag?.reason !== 'runs_disagree');
+  const again = model.pupils.length - model.markedPupils.length;
+  const suggested = model.suggestedHandBacks.length;
+  const seen = count(model.markedPupils.length, 'pupil');
+  const rewrite = again ? ` ${count(again, 'pupil')} ${released ? (again === 1 ? 'sees' : 'see') : 'will see'} a request to write the homework again.` : '';
   const facts = [
+    ...(suggested ? [['Messy papers decided', `${suggested - model.openHandBacks.length} of ${suggested}`], ['Papers to write again', String(again)]] : []),
     ['Flagged answers decided', `${model.doneCount(model.flagged)} of ${model.flagged.length}`],
     ['Sample answers checked', `${model.doneCount(model.sample)} of ${model.sample.length}`],
     ['AI marks changed by you', String(changes.length)],
@@ -22,7 +26,7 @@ export function ReleaseScreen() {
     <div className="t-release">
       <Heading>{released ? 'Feedback released' : ready ? 'Ready to release' : 'Not ready to release'}</Heading>
       <p role="status">
-        {released ? `${pupils} can now see their marks, hints and next steps.` : ready ? 'You checked every flagged answer and the sample. Pupils will see marks, hints and next steps. They will not see the correct answers.' : 'Finish the flagged answers and the sample first.'}
+        {released ? `${seen} can now see their marks, hints and next steps.${rewrite}` : ready ? `You checked every flagged answer and the sample. Pupils will see marks, hints and next steps. They will not see the correct answers.${rewrite}` : `Finish ${model.openHandBacks.length ? 'the messy papers, ' : ''}the flagged answers and the sample first.`}
       </p>
       <dl className="card t-facts">
         {facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
@@ -35,7 +39,7 @@ export function ReleaseScreen() {
       )}
       <div className="row">
         {released ? <a className="btn btn-primary" href={href('pupil', model.pupils[0]?.id ?? '', 'homework')}>See what pupils see</a>
-          : next ? <a className="btn btn-primary" href={reviewHref(next)}>Continue the review</a>
+          : !ready ? <a className="btn btn-primary" href={nextHref(model)}>Continue the review</a>
             : <button className="btn btn-primary" onClick={release}>Release to {pupils}</button>}
         <a className="btn" href={href('teacher')}>Back to the class</a>
       </div>

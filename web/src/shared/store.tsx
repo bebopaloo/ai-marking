@@ -6,6 +6,7 @@ interface Store {
   model: ClassModel;
   decide: (a: ResultAnswer, marks: number) => void;
   edit: (a: ResultAnswer, change: Partial<Feedback>) => void;
+  handBack: (pupilId: string, choice: 'rewrite' | 'mark') => void;
   release: () => void;
   typePractice: (a: ResultAnswer, value: string) => void;
   checkPracticeAnswer: (a: ResultAnswer) => void;
@@ -27,6 +28,7 @@ export function StoreProvider({ results, initial, children }: { results: Results
     model: new ClassModel(results, session),
     decide: (a, marks) => update((s) => ({ ...s, decisions: { ...s.decisions, [keyOf(a.pupil_id, a.question_id)]: marks } })),
     edit: (a, change) => update((s) => { const k = keyOf(a.pupil_id, a.question_id); return { ...s, edits: { ...s.edits, [k]: { ...s.edits[k], ...change } } }; }),
+    handBack: (pupilId, choice) => update((s) => ({ ...s, handBacks: { ...s.handBacks, [pupilId]: choice } })),
     release: () => update((s) => (new ClassModel(results, s).readyToRelease ? { ...s, released: true } : s)),
     typePractice: (a, value) => update((s) => ({ ...s, practice: { ...s.practice, [keyOf(a.pupil_id, a.question_id)]: { value, status: null } } })),
     checkPracticeAnswer: (a) => update((s) => {

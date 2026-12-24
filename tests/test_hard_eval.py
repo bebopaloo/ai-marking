@@ -217,20 +217,22 @@ def test_designs_use_the_flags_and_the_mark_of_their_own_run():
     # Run 1 is wrong and flags it. Run 2 is right and flags nothing.
     a = answer("h01", "q1", "level-5", Outcome.FLAGGED).model_copy(update={"run_marks": [0, 1]})
     b = answer("h02", "q1", "level-5", Outcome.MISSED).model_copy(update={"run_marks": [0, 0]})
-    ids = [{("h01", "q1")}, set()]
+    check = hard_eval.Check
+    one_run = [check({("h01", "q1")}, set()), check(set(), {("h02", "q1")})]
     found = {
         d.name: (
             sum(hard_eval._wrong(x, d.run) and not d.sent(x) for x in (a, b)),
             sum(d.sent(x) for x in (a, b)),
+            len(d.returned),
         )
-        for d in hard_eval._designs(hard_eval.Flags(ids, {("h01", "q1")}))
+        for d in hard_eval._designs(hard_eval.Flags(one_run, check({("h01", "q1")}, set())))
     }
     assert found == {
-        "One run, no flags": (2, 0),
-        "One run with its own flags (run 1)": (1, 1),
-        "One run with its own flags (run 2)": (1, 0),
-        "Two runs, flag only when they differ": (1, 1),
-        "Two runs with all three flags": (1, 1),
+        "One run, no check at all": (2, 0, 0),
+        "One run with its own flags (run 1)": (1, 1, 0),
+        "One run with its own flags (run 2)": (1, 0, 1),
+        "Two runs, flag only when they differ": (1, 1, 0),
+        "Two runs with all three flags": (1, 1, 0),
     }
 
 
@@ -249,3 +251,10 @@ def test_an_image_shows_only_the_writing():
     assert part.x >= 60 and part.y >= 200 and part.y + part.h <= 600
     blank = box.model_copy(update={"lines": []})
     assert hard_eval.writing_only(blank) == blank
+
+
+def test_a_returned_paper_counts_as_neither_right_nor_wrong():
+    assert hard_eval.outcome(True, 0, [2], returned=True) == Outcome.RETURNED
+    levels, _ = hard_eval.build_groups([answer("h01", "q1", "level-5", Outcome.RETURNED)], {})
+    group = levels[-1]
+    assert (group.total, group.right, group.flagged, group.missed, group.returned) == (1, 0, 0, 0, 1)

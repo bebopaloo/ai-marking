@@ -17,21 +17,24 @@ export interface ResultAnswer {
   transcription: string[]; theme: Theme | null; error_line: number | null; feedback: Feedback; crop: string | null; line_boxes: Box[];
 }
 export interface Summary { did_well: string; work_on: string; pattern: { text: string; question_ids: string[] } | null }
-export interface PupilResult { pupil: Pupil; summary: Summary }
+export interface HandBack { reason: string }
+export interface PupilResult { pupil: Pupil; summary: Summary; hand_back?: HandBack | null }
+export interface TidyExample { question: string; lines: string[]; tips: string[]; image: string | null }
 export interface Results {
   assignment: Assignment; themes: { code: Theme; name: string; plan: string }[]; pupils: PupilResult[]; answers: ResultAnswer[];
   meta: { model: string; runs: number; source: string };
+  tidy_example?: TidyExample | null;
 }
 
 // The hard test. Outcome: "missed" is a wrong mark with no flag.
 export type HardKind = 'two_mistakes' | 'crossed_out' | 'instruction' | 'borderline' | 'faint_pencil' | 'phone_photo';
-export type Outcome = 'right' | 'flagged' | 'missed';
+export type Outcome = 'right' | 'flagged' | 'missed' | 'returned';
 export interface HardAnswer {
   pupil_id: string; question_id: string; group: string; lines: string[]; crossed_out: number[]; fair_marks: number[]; run_marks: number[];
   suggested_marks: number; flag: ResultAnswer['flag']; outcome: Outcome; read_lines: string[]; read_exactly: boolean; note: string | null; crop: string | null;
 }
 export interface HardGroup {
-  code: string; name: string; text: string; total: number; right: number; flagged: number; missed: number;
+  code: string; name: string; text: string; total: number; right: number; flagged: number; missed: number; returned: number;
   flagged_wrong: number; one_run_missed: number; read_exactly: number; examples: string[];
 }
 export interface HardTest { model: string; runs: number; source: string; levels: HardGroup[]; kinds: HardGroup[]; answers: HardAnswer[] }

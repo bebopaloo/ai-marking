@@ -1,5 +1,5 @@
 import { expect } from '@playwright/test';
-import { decide, flagged, open, otherMark, question, releaseClass, results, reviewAndRelease, sample, extra, test, total } from './app';
+import { decide, flagged, messy, open, otherMark, question, releaseClass, results, reviewAndRelease, sample, extra, test, total } from './app';
 
 test('edited feedback and a changed mark reach the pupil', async ({ page }) => {
   const changed = flagged[0] ?? sample[0];
@@ -26,7 +26,7 @@ test('edited feedback and a changed mark reach the pupil', async ({ page }) => {
 
 test('a pupil answers a practice question wrongly and then correctly', async ({ page }) => {
   // A flagged answer can change its mark, so pick an unflagged one with lost marks.
-  const a = results.answers.find((x) => !x.flag && x.suggested_marks < question(x.question_id).marks)!;
+  const a = results.answers.find((x) => !x.flag && !messy.some((p) => p.id === x.pupil_id) && x.suggested_marks < question(x.question_id).marks)!;
   test.skip(!a, 'no pupil lost a mark');
   await reviewAndRelease(page);
   await open(page, `pupil/${a.pupil_id}/homework/${a.question_id}`);
@@ -38,4 +38,25 @@ test('a pupil answers a practice question wrongly and then correctly', async ({ 
   await field.fill(question(a.question_id).practice.accepted[0]!);
   await page.getByRole('button', { name: 'Check' }).click();
   await expect(result).toContainText('Correct');
+});
+
+test('a pupil with a messy paper sees a tidy example and no marks', async ({ page }) => {
+  test.skip(messy.length === 0, 'no paper is too messy');
+  const p = messy[0]!;
+  await reviewAndRelease(page);
+  await open(page, `pupil/${p.id}/homework`);
+  await expect(page.getByRole('heading', { level: 1, name: /please write .* again/ })).toBeVisible();
+  await expect(page.getByRole('img', { name: /^A tidy answer/ })).toBeVisible();
+  await expect(page.locator('.pupil-total')).toHaveCount(0);
+  await expect(page.getByRole('region', { name: 'My feedback' })).toHaveCount(0);
+});
+
+test('the teacher can mark a messy paper as it is', async ({ page }) => {
+  test.skip(messy.length === 0, 'no paper is too messy');
+  const p = messy[0]!;
+  const unsure = results.answers.filter((a) => a.pupil_id === p.id && a.flag);
+  await open(page, `teacher/hand-back/${p.id}`);
+  await page.getByRole('button', { name: 'Mark it as it is' }).click();
+  await open(page, 'teacher');
+  await expect(page.getByRole('heading', { name: `Decide ${flagged.length + unsure.length} flagged answers` })).toBeVisible();
 });
