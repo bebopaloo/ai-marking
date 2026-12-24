@@ -1,0 +1,227 @@
+{
+ "pupil_id": "p21",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The cell wall. It makes the cell strong"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a plant cell part and said what it does for the cell.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The number of water fleas goes up",
+    "because there are less fish to eat them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what happens and then gave a clear reason with 'because'.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sodium chloride"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You gave the full chemical name of one product.",
+   "what_changed": "The question asks for two products, and your answer gives one.",
+   "hint": "Which atoms from the acid and the alkali are not yet used in your product?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Put the mixture in water and stir it",
+    "The salt dissolves but the sand does not",
+    "Pour it through filter paper",
+    "Leave the salty water to evaporate"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the steps in order and explained why the sand and salt can be separated.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "4.0 − 2.4 = 1.[?] g"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the digit after the decimal point in the result is covered by a blot, so the accuracy point cannot be checked.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the subtraction you used and gave a unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The particles move faster because",
+    "they are warmer"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You linked the warmth to the particles moving faster.",
+   "what_changed": "Your answer explains how the particles move, but not how the puddle disappears.",
+   "hint": "Where do the fast-moving particles at the top of the puddle end up?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "240 ÷ 20 = 12 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your division and gave the unit of speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which way does each force act, and what happens when two forces pull against each other?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "Her muscles contract more, so they need more",
+    "energy. This energy is released by respiration.",
+    "Respiration uses oxygen and glucose and it makes",
+    "carbon dioxide. She breathes faster to take in more",
+    "oxygen and to get rid of the extra carbon dioxide.",
+    "Her heart pumps faster, so oxygen and glucose get",
+    "to the muscles quicker."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "E3",
+     "line": 3
+    },
+    {
+     "code": "E4",
+     "line": 4
+    },
+    {
+     "code": "E5",
+     "line": 6
+    },
+    {
+     "code": "E6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how respiration, breathing and the heart work together to help the muscles.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You write clear explanations and put the steps of a process in a sensible order.",
+  "work_on": "Check that you have answered every part of each question, and have a go at every question.",
+  "pattern": null
+ }
+}

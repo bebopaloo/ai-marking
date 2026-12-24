@@ -9,7 +9,6 @@ from pathlib import Path
 from pydantic import TypeAdapter
 
 from marking.contracts import (
-    LONG_MARKS,
     AnswerBox,
     Assignment,
     Feedback,
@@ -33,9 +32,6 @@ from marking.contracts import (
 
 SAMPLE_SIZE = 3
 EXTRA_SAMPLE_SIZE = 2
-LONG_DETAIL = (
-    "The two runs agree, but the AI is less reliable on long written answers. Please check this one."
-)
 
 THEMES = [
     ThemeInfo(code=code, name=name, plan=plan)
@@ -165,7 +161,6 @@ def build_results(
     tidy_example: TidyExample | None = None,
     tidiness: list[Tidiness] | None = None,
     crop_folder: str = "crops",
-    check_long: bool = False,
 ) -> Results:
     """Run 1 gives the suggested marks. With crops_dir, a crop path is set only if the image is there."""
     if not runs:
@@ -194,9 +189,6 @@ def build_results(
                     raise ValueError(f"Run {number} gives {answer.marks} marks to {pupil.id} {question.id}")
                 answers.append(answer)
             first = answers[0]
-            flag = _flag(answers)
-            if check_long and flag is None and question.marks >= LONG_MARKS and first.transcription:
-                flag = Flag(reason=FlagReason.LONG_ANSWER, detail=LONG_DETAIL)
             box = box_of.get((pupil.id, question.id))
             name = f"{pupil.id}-{question.id}.webp"
             has_crop = box is not None and (crops_dir is None or (crops_dir / name).is_file())
@@ -210,7 +202,7 @@ def build_results(
                     suggested_marks=first.marks,
                     run_awarded=[a.awarded for a in answers],
                     evidence=first.evidence,
-                    flag=flag,
+                    flag=_flag(answers),
                     transcription=first.transcription,
                     theme=first.theme,
                     error_line=first.error_line,
@@ -263,7 +255,6 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--crop-folder", default="crops", help="the name of the image folder in the app")
-    parser.add_argument("--check-long", action="store_true", help="flag every long written answer")
     args = parser.parse_args(argv)
     results = build_results(
         Assignment.model_validate_json(args.assignment.read_text()),
@@ -275,7 +266,6 @@ def main(argv: list[str] | None = None) -> None:
         TidyExample.model_validate_json(args.tidy_example.read_text()) if args.tidy_example else None,
         TypeAdapter(list[Tidiness]).validate_json(args.tidiness.read_text()) if args.tidiness else None,
         args.crop_folder,
-        args.check_long,
     )
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(results.model_dump_json(indent=1) + "\n")

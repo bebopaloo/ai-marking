@@ -1,0 +1,189 @@
+{
+ "pupil_id": "p14",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "chlaroplasts"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You named a part that plant cells have and animal cells do not.",
+   "what_changed": "Your answer stops after the name, before the second thing the question asks for.",
+   "hint": "What job does the part you named do for the plant?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "More water fleas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You said clearly what happens to the number of water fleas.",
+   "what_changed": "Your answer says what happens, but not why.",
+   "hint": "What has changed for the water fleas now that the disease has spread?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You named one of the two products correctly.",
+   "what_changed": "The question asks for two products, and your answer names one.",
+   "hint": "What happens to the other parts of the acid and the alkali after they react?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which of the two solids will dissolve in water, and how could that help you?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "0 g because oxygen is a gas",
+    "and gas has no mass"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave a reason for your answer and included a unit.",
+   "what_changed": "The idea about the mass of a gas is where your thinking went wrong.",
+   "hint": "If the solid after burning is heavier than the metal at the start, where could the extra mass come from?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The water soaks into the ground"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": null,
+   "what_changed": "The idea of where the water goes on a warm day is where this went wrong.",
+   "hint": "What does the warmth do to the water particles at the top of the puddle?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "s = d ÷ t",
+    "= 240 ÷ 20",
+    "= 12 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the rule first, showed each step and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "200 N forwards"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You gave the size of the resultant force with its unit and its direction.",
+   "what_changed": "Your answer stops before the last part of the question.",
+   "hint": "What does the last sentence of the question ask you to say about the car?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "She is nervous at the start of the race.",
+    "When you are nervous your heart goes",
+    "faster and you breathe faster."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You wrote in full sentences and linked the start of the race to her heart and breathing.",
+   "what_changed": "Your answer explains why the rates might go up, but the question asks how this helps her muscles.",
+   "hint": "What do her muscles need when she runs, and how does it get to them?"
+  }
+ ],
+ "summary": {
+  "did_well": "You set out your speed calculation clearly, with the rule, the steps and the unit.",
+  "work_on": "Read each question again when you finish, and check that you have answered every part of it. Practise how mass and particles behave when substances change.",
+  "pattern": {
+   "text": "Several answers give one correct part and leave out the other part the question asks for.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q3",
+    "q8"
+   ]
+  }
+ }
+}

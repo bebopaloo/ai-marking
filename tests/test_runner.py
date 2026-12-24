@@ -7,6 +7,8 @@ import pytest
 from PIL import Image
 
 from marking import runner
+from marking.contracts import Assignment, MarkedPaper
+from marking.runner import _faults
 
 FIXTURES = Path(__file__).parent.parent / "fixtures"
 PAPER = json.loads((FIXTURES / "marked-paper.json").read_text())
@@ -179,3 +181,39 @@ def test_command_line_prepares_and_collects(tmp_path, pages, capsys):
     assert runner.main(["prepare", *args, "--pages", str(pages), "--assignment", assignment]) == 0
     assert runner.main(["collect", *args, "--runs", str(tmp_path / "runs")]) == 1
     assert "p02: no marked.json" in capsys.readouterr().out
+
+
+def long_paper():
+    """A paper whose last question is a long written answer with two scheme points."""
+    assignment = json.loads((FIXTURES / "assignment.json").read_text())
+    question = assignment["questions"][-1]
+    question["marks"] = 6
+    question["scheme"] = [{"code": f"E{n}", "marks": 1, "text": f"idea {n}"} for n in range(1, 7)]
+    paper = json.loads(json.dumps(PAPER))
+    answer = next(a for a in paper["answers"] if a["question_id"] == question["id"])
+    answer |= {"transcription": ["one", "two"], "awarded": ["E1", "E4"], "marks": 2, "error_line": None}
+    answer["evidence"] = [{"code": "E1", "line": 1}, {"code": "E4", "line": 2}]
+    return Assignment.model_validate(assignment), paper, answer
+
+
+@pytest.mark.parametrize(
+    ("evidence", "fault"),
+    [
+        (None, None),
+        ([{"code": "E1", "line": 1}], "one entry for each awarded point"),
+        ([{"code": "E1", "line": 1}, {"code": "E4", "line": 3}], "not in the transcription"),
+    ],
+)
+def test_a_long_answer_needs_a_line_for_each_point(evidence, fault):
+    assignment, paper, answer = long_paper()
+    if evidence is not None:
+        answer["evidence"] = evidence
+    faults = _faults(MarkedPaper.model_validate(paper), assignment, paper["pupil_id"], paper["run"])
+    assert (faults == []) if fault is None else (len(faults) == 1 and fault in faults[0])
+
+
+def test_a_short_answer_has_no_evidence_lines():
+    assignment, paper, _ = long_paper()
+    paper["answers"][0]["evidence"] = [{"code": "x", "line": 1}]
+    faults = _faults(MarkedPaper.model_validate(paper), assignment, paper["pupil_id"], paper["run"])
+    assert any("only for a long written answer" in f for f in faults)

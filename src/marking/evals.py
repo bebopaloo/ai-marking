@@ -14,7 +14,6 @@ from pydantic import TypeAdapter
 
 from marking.contracts import (
     AnswerKey,
-    FlagReason,
     KeyEntry,
     MarkedPaper,
     PupilAnswer,
@@ -241,7 +240,7 @@ def _long(
         i[0]
         for i in ids
         if checks[i].suggested_marks not in {key[i].expected_marks, *key[i].accepted_marks}
-        and (checks[i].flag is None or checks[i].flag.reason == FlagReason.LONG_ANSWER)
+        and checks[i].flag is None
     ]
     same_marks = sum(len({run[i].marks for run in marked}) == 1 for i in ids)
     same_points = sum(len({c in run[i].awarded for run in marked}) == 1 for i in ids for c in codes)

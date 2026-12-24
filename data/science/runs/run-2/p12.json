@@ -1,0 +1,214 @@
+{
+ "pupil_id": "p12",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Large vacuole, it is full of cell sap",
+    "and keeps the cell firm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a suitable part and explained clearly what it does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The number of water fleas goes up"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You said clearly what happens to the number of water fleas.",
+   "what_changed": "You said what happens, but the question also asks you to explain why.",
+   "hint": "How does the disease change what happens to a water flea in the pond?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sodium chloride",
+    "water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both products precisely.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Pick out the sand with a magnet",
+    "Then add water and dissolve the salt"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You used water to dissolve the salt.",
+   "what_changed": "The first step relies on a property that sand does not have, and the method stops while the salt is not dry.",
+   "hint": "Which of the two solids dissolves in water, and how could that difference help you separate them?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "4.0 − 2.4 = 1.6 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your calculation clearly and included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The sun gives the particles energy.",
+    "Some leave the puddle and turn into gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both the energy the particles gain and what happens to them next.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "speed = distance ÷ time",
+    "240 ÷ 20 = 12",
+    "12 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the formula, showed your calculation and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "Resultant = 500 − 300",
+    "= 200 N",
+    "It is forwards so the car accelerates"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your working and covered the size, the direction and the effect on the car.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "She needs a lot of oxygen in the race.",
+    "She breathes faster so more oxygen goes",
+    "in her lungs. Her heart beats faster so",
+    "the blood moves the oxygen to her",
+    "muscles faster."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E4",
+    "E5"
+   ],
+   "evidence": [
+    {
+     "code": "E4",
+     "line": 2
+    },
+    {
+     "code": "E5",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You explained clearly how faster breathing and a faster heart help to get oxygen to her muscles.",
+   "what_changed": "The explanation follows the oxygen to her muscles but does not yet say what happens to it there.",
+   "hint": "What process in her muscle cells uses the oxygen, and why do they need it to happen more in a race?"
+  }
+ ],
+ "summary": {
+  "did_well": "You set out your calculations clearly and gave strong answers about cells, evaporation and forces.",
+  "work_on": "Practise choosing how to separate mixtures, and check that your explanations include why something happens.",
+  "pattern": null
+ }
+}

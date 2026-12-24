@@ -1,0 +1,206 @@
+{
+ "pupil_id": "p16",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Chloroplasts",
+    "They hold the plant up"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named a part that plant cells have and animal cells do not.",
+   "what_changed": "The idea changed when you described the job of the part you named.",
+   "hint": "What do you know about the green colour in leaves and what happens there in sunlight?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It will increase as hardly any fish",
+    "are eating them now"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what happens and explained it using the fish that eat the fleas.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Water and sodium chloride"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both products and used the full chemical name.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Pick out the sand with a magnet",
+    "Then add water and dissolve the salt"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You used water to dissolve the salt.",
+   "what_changed": "The idea changed at the step with the magnet. Your method also ends while the salt is still in the water.",
+   "hint": "Which kinds of material does a magnet attract, and what else could you use to separate a solid from a liquid?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "4.0 − 2.4 = 1.6 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your calculation clearly and included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The sun gives the particles energy.",
+    "Some leave the puddle and turn into gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the particles get energy and that some leave as a gas.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "s = d ÷ t",
+    "= 240 ÷ 20",
+    "= 12 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the formula first, showed your working and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "If you drew the car with an arrow for each push, which way would each arrow point and which would be longer?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "Her muscles need more energy to keep",
+    "running. She breathes faster so that she",
+    "gets more oxygen into her body. Her",
+    "heart rate goes up as well because she",
+    "is running fast."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E4"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E4",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You said that her muscles need more energy and that faster breathing gets more oxygen in.",
+   "what_changed": "Your answer does not yet connect the energy to respiration, or say how a faster heart helps the muscles.",
+   "hint": "What process in the muscle cells uses oxygen, and what carries things to those cells?"
+  }
+ ],
+ "summary": {
+  "did_well": "You set out calculations clearly with units, and your explanations of the food chain and the puddle are well linked.",
+  "work_on": "Practise separating mixtures, thinking about the properties of each material. In longer answers, explain how each change helps, using ideas about respiration.",
+  "pattern": null
+ }
+}

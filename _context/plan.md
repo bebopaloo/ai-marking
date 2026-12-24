@@ -177,6 +177,20 @@ and look for the answer that the marker expected. Two missed marks are too few t
   must check every long answer, and the app adds a flag to each. If there is one or none, the flags stay as they are.
 - **The app:** a switch between maths and science. Each homework has its own teacher, checks and release.
 
+### Stage 3 results
+
+- Science class: 259 of 261 marks match the key. The other two are the two blots, and both carry a flag. No missed marks. The two runs agree on every mark.
+- Long answer: 29 of 29 marks and 174 of 174 points are right, in both runs. A word check finds the right idea at all 178 evidence lines.
+- **The rule for the app does not apply** (no long answer has a wrong mark with no flag). So we removed the code for the extra flag.
+- **The test is too clean.** Each invented answer states an idea or leaves it out. The next test needs real answers that teachers have marked.
+- Themes: 87 of 113 match the key, against 103 of 108 in maths. "Stops early", "leaves out an idea" and "gives no reason" overlap.
+- Tidiness: only p13 goes back. p01 goes back in maths, but not in science.
+- Patterns for stage 4: p02, p03 and p05 show in science. p01 (2 examples), p04 (2) and p06 (1) do not. Nine other pupils show one.
+- Leaks: the code rule finds none. Claude read all the feedback for lost marks and found none. No teacher has read it.
+- The logs of 12 marking agents and 5 tidiness agents are clean. One saved enlarged parts of its own pages in another folder.
+- Code: `src/marking/science_class.py`. Report: `docs/science-report.md`. App: a switch between maths and science, at `#/science/...`.
+- Next: stage 4, the profile across both subjects. Start only after Tim says yes.
+
 ## Later
 
 - The pupil profile across subjects.

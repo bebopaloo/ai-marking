@@ -109,3 +109,6 @@
 .t-back { background: repeating-linear-gradient(135deg, var(--white) 0 5px, #e3e7f2 5px 10px); color: var(--ink); border: 1px solid #7d89a8; }
 .t-sheets { max-height: 760px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
 .t-sheets img { display: block; width: 100%; border: 1px solid var(--line-strong); border-radius: 6px; }
+.t-points { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.t-points li { display: flex; gap: 10px; align-items: flex-start; } .t-points b { flex: none; min-width: 34px; text-align: center; border: 1px solid var(--line-strong); border-radius: 6px; }
+.t-points .got b { background: var(--cover); border-color: var(--cover); color: var(--white); } .t-split { color: var(--pen-dark); font-weight: 700; }

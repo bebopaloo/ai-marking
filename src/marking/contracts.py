@@ -67,7 +67,6 @@ class FlagReason(StrEnum):
     RUNS_DISAGREE = "runs_disagree"
     UNREADABLE = "unreadable"
     METHOD_NOT_IN_SCHEME = "method_not_in_scheme"
-    LONG_ANSWER = "long_answer"
 
 
 LONG_MARKS = 5  # A question with this many marks or more is a long written answer.

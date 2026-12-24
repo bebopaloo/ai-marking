@@ -60,7 +60,7 @@ def test_class_average_and_spread():
 def test_flags():
     flagged = [e for e in KEY.entries if e.expected_flag]
     assert 5 <= len(flagged) <= 7
-    assert {e.expected_flag for e in flagged} == set(FlagReason) - {FlagReason.LONG_ANSWER}
+    assert {e.expected_flag for e in flagged} == set(FlagReason)
     for e in flagged:
         if e.expected_flag == FlagReason.RUNS_DISAGREE:
             assert e.accepted_marks

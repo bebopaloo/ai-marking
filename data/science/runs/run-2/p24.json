@@ -1,0 +1,212 @@
+{
+ "pupil_id": "p24",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Chloroplasts. They absorb light",
+    "for photosynthesis"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a part and clearly linked it to the job it does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "More water fleas. Not many fish are",
+    "left to eat them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what happens to the water fleas and gave a clear reason for it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "salt and water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You correctly named water as one of the products.",
+   "what_changed": "One of your products is a general family name, and the question needs the exact substance.",
+   "hint": "Which particular substance is made from this acid and this alkali?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "1. Dissolve the salt in hot water",
+    "2. Filter out the sand",
+    "3. Boil off the water, salt is left"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out your steps in a clear, sensible order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "4.0 − 2.4 = 1.6 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your calculation and included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The sun gives the particles energy.",
+    "Some leave the puddle and turn into gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the particles get energy and that some leave the puddle.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "240 ÷ 20",
+    "= 12 mph"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 2,
+   "went_well": "You chose the right calculation and worked out the number correctly.",
+   "what_changed": "The unit you wrote does not match the measurements in the question.",
+   "hint": "Which units are used for the distance and the time in this question?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "500 − 300 = 200 N forwards",
+    "The car speeds up"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your working, gave a direction and said what happens to the speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "This is because when you run in a race your body",
+    "is doing a lot more than when you are just sitting",
+    "down. Her muscles are working much harder than",
+    "normal. You can feel your heart going and you can",
+    "feel your breathing going, and both of them go up",
+    "a lot. The faster you run the more they go up.",
+    "After the race they go back down again when you",
+    "have had a rest."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You pointed out that her muscles are working much harder than normal.",
+   "what_changed": "Your answer describes the changes in heart and breathing, but does not yet explain how they help the muscles.",
+   "hint": "What do working muscles need, and how might it reach them?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear answers with good working in several biology, chemistry and physics questions.",
+  "work_on": "Practise using exact scientific names and matching units to the question. In longer answers, explain how each change helps, using the science topic named in the question.",
+  "pattern": null
+ }
+}
