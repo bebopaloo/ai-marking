@@ -89,7 +89,9 @@ We compare the marks from the runs with the planned answer key. The marker does 
 | Learning patterns | 3 of 6 | How many of the six designed patterns the marker reported. |
 | Mean total difference | 0 marks | The average gap between a pupil's suggested total and planned total. |
 
-A code rule looks for leaked answers, and we also read the feedback of the first run ourselves.
+A code rule looks for leaked answers. Claude then read all the feedback that the app shows, and found no leak. No teacher has read it.
+
+A review before the marking found two kinds of fault in the answer key: one wrong flag, and missing themes for the pupil who shows no working. We corrected them before the first run. We did not change the key or the marking instructions after we saw the marks.
 
 ### Why a perfect score is not proof
 
@@ -98,7 +100,7 @@ Both runs gave the planned mark for every answer. That tells us more about the t
 - The writing is a clean font. The marker read 795 of 797 lines exactly, and the other two lines were the smudges.
 - Each wrong answer holds one planned mistake of a known kind. Real work is less tidy.
 - The questions are short, and most marks depend on one clear step.
-- The same team wrote the marking instructions and the answer key, so both follow the same view of what is fair.
+- Claude wrote the answers, the answer key and the marking instructions, and Claude did the marking. All of them can share the same blind spots.
 
 We checked that the measurement itself works. When we spoiled 12 marks on purpose, the evaluation found all 12.
 
@@ -118,7 +120,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 |---|---|
 | The test was too easy to separate a good marker from an excellent one. | Build a harder set: several mistakes in one answer, crossings out, and questions where teachers themselves disagree. Report where the marker fails. |
 | Font handwriting is cleaner and more regular than real scans. | Mark real scans with consent, from phones and school scanners. Include crossings out, arrows and faint pencil. |
-| The same team planned the mistakes and built the marker. The key may share its blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
+| Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
 | There is one homework and one subject. | Test more homeworks, year groups and subjects, including long written answers. Set a pass level for each before the test. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
