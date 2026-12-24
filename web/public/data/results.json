@@ -650,17 +650,9 @@
     "name": "Mason Price"
    },
    "summary": {
-    "did_well": "Your prime factors, recipe and Pythagoras answers reached correct results, and you set out your steps one under another.",
-    "work_on": "Practise deciding whether to add or subtract when solving equations and reducing prices. Write digits and signs more clearly so they cannot be mistaken.",
-    "pattern": {
-     "text": "Some digits and signs cannot be read with certainty, so these answers need checking on the paper.",
-     "question_ids": [
-      "q3",
-      "q7",
-      "q8",
-      "q9"
-     ]
-    }
+    "did_well": "You showed clear working, and you did well with prime factors, expanding brackets, scaling a recipe and Pythagoras.",
+    "work_on": "Practise checking that each step does what the question asks, such as whether an amount should go up or down. Practise writing expressions with a letter for word problems.",
+    "pattern": null
    },
    "hand_back": {
     "reason": "In questions 3, 7 and 9 and in many other lines, strokes run into each other or do not form digits or symbols, so whole lines stay a guess."
@@ -5999,7 +5991,7 @@
    "feedback": {
     "went_well": null,
     "what_changed": null,
-    "hint": "Which operation in this calculation has to be done first?"
+    "hint": "Which operation in this calculation do you need to do first?"
    },
    "crop": "crops/p13-q1.webp",
    "line_boxes": []
@@ -6024,7 +6016,7 @@
    "theme": null,
    "error_line": null,
    "feedback": {
-    "went_well": "You broke 84 down step by step until every factor was prime.",
+    "went_well": "You split the number into factors one step at a time until only primes were left.",
     "what_changed": null,
     "hint": null
    },
@@ -6060,27 +6052,24 @@
    "pupil_id": "p13",
    "question_id": "q3",
    "run_marks": [
-    1,
-    1
+    2,
+    2
    ],
-   "suggested_marks": 1,
-   "flag": {
-    "reason": "unreadable",
-    "detail": "Part of the answer is unreadable: Line 3: the digit before x is unclear."
-   },
+   "suggested_marks": 2,
+   "flag": null,
    "sample": false,
    "extra_sample": false,
    "transcription": [
     "3(x − 4) = 3x − 12",
     "3x − 12 + 2x",
-    "= [?]x − 12"
+    "= 5x − 12"
    ],
    "theme": null,
    "error_line": null,
    "feedback": {
-    "went_well": "You multiplied out the bracket correctly.",
+    "went_well": "You expanded the bracket first and then collected the like terms.",
     "what_changed": null,
-    "hint": "Could you write your last line again so that the number of x terms is easy to read?"
+    "hint": null
    },
    "crop": "crops/p13-q3.webp",
    "line_boxes": [
@@ -6125,8 +6114,8 @@
    "error_line": 3,
    "feedback": {
     "went_well": "You collected the x terms on one side correctly.",
-    "what_changed": "The number term was dealt with wrongly when it moved to the other side.",
-    "hint": "What do you need to do to both sides to remove the number next to the x term?"
+    "what_changed": "The mistake starts when you moved the number away from the x term: it went the wrong way.",
+    "hint": "What can you do to both sides so that only the x term is left on the left?"
    },
    "crop": "crops/p13-q4.webp",
    "line_boxes": [
@@ -6174,9 +6163,9 @@
    "theme": "stopped_early",
    "error_line": 2,
    "feedback": {
-    "went_well": "You found the total number of parts and the value of one part.",
-    "what_changed": "Your working stops at one part, before the money is shared.",
-    "hint": "How many of these parts does each share get?"
+    "went_well": "You found the total number of parts and then the value of one part.",
+    "what_changed": "Your working ends after finding one part, so the money has not been shared yet.",
+    "hint": "How many parts does each side of the ratio get?"
    },
    "crop": "crops/p13-q5.webp",
    "line_boxes": [
@@ -6207,12 +6196,12 @@
    "extra_sample": false,
    "transcription": [
     "10 ÷ 4 = 2.5",
-    "300 × 2.5 = 750 g"
+    "300 × 2.5 = 750g"
    ],
    "theme": null,
    "error_line": null,
    "feedback": {
-    "went_well": "You found how many times bigger the group is and used it to scale the flour.",
+    "went_well": "You found how many times bigger the group is and scaled the flour by it.",
     "what_changed": null,
     "hint": null
    },
@@ -6242,21 +6231,21 @@
    "suggested_marks": 1,
    "flag": {
     "reason": "unreadable",
-    "detail": "Part of the answer is unreadable: Line 1: the percentage and the amount are scrawled. Line 2: the first digit and the operation sign are unclear. The result 92 suggests that 12 was added."
+    "detail": "Part of the answer is unreadable: Line 2: the operation sign looks like ×, but the result written fits +. Please check which sign the pupil wrote. The mark does not change."
    },
    "sample": false,
    "extra_sample": false,
    "transcription": [
-    "[?]% of [?] = 12",
-    "[?]0 [?] 12 = 92",
+    "15% of 80 = 12",
+    "80 [?] 12 = 92",
     "£92"
    ],
-   "theme": "sign",
+   "theme": "other",
    "error_line": 2,
    "feedback": {
-    "went_well": "You worked out the amount of the percentage as a first step.",
-    "what_changed": "The second step moved the price in the wrong direction.",
-    "hint": "Should a reduced price be bigger or smaller than the starting price?"
+    "went_well": "You found 15% of £80 correctly.",
+    "what_changed": "After finding the percentage, your next step made the price go up instead of down.",
+    "hint": "When a price is reduced, should the new price be more or less than the old one, and what does that tell you about your next step?"
    },
    "crop": "crops/p13-q7.webp",
    "line_boxes": [
@@ -6288,23 +6277,20 @@
     1
    ],
    "suggested_marks": 1,
-   "flag": {
-    "reason": "unreadable",
-    "detail": "Part of the answer is unreadable: Line 3: the last digit of the value of x is unclear."
-   },
+   "flag": null,
    "sample": false,
    "extra_sample": false,
    "transcription": [
     "x + 2x + 3x = 6x",
     "6x = 180",
-    "x = 3[?]"
+    "x = 35"
    ],
-   "theme": null,
-   "error_line": null,
+   "theme": "slip",
+   "error_line": 3,
    "feedback": {
-    "went_well": "You added the three angles and set up the correct equation.",
-    "what_changed": null,
-    "hint": "Could you write your value of x again, and check it by putting it back into the three angles?"
+    "went_well": "You added the three angles and used the angle total of a triangle to make an equation.",
+    "what_changed": "Your equation is set up well. The mistake is in the division at the last step.",
+    "hint": "How could you check your value of x by putting it back into your equation?"
    },
    "crop": "crops/p13-q8.webp",
    "line_boxes": [
@@ -6338,19 +6324,19 @@
    "suggested_marks": 3,
    "flag": {
     "reason": "unreadable",
-    "detail": "Part of the answer is unreadable: Line 1: the power on the 8 is unclear. Line 2: the left side is scribbled over. The final answer 10 cm is readable."
+    "detail": "Part of the answer is unreadable: Line 1: the small mark after the 8 is unclear. It may be a squared sign. The total of 100 shows that the squares were added."
    },
    "sample": false,
    "extra_sample": false,
    "transcription": [
     "6² + 8[?] = 100",
-    "[?] = 10",
+    "√100 = 10",
     "10 cm"
    ],
    "theme": null,
    "error_line": null,
    "feedback": {
-    "went_well": "You used the squares of the short sides and found the longest side, with its unit.",
+    "went_well": "You used Pythagoras, took the square root and gave the unit.",
     "what_changed": null,
     "hint": null
    },
@@ -6395,9 +6381,9 @@
    "theme": "other",
    "error_line": 1,
    "feedback": {
-    "went_well": "You found the cost of a one-mile journey in each taxi.",
-    "what_changed": "Your working looks at one mile only, so it does not find when the two costs match.",
-    "hint": "How could you write the cost of each taxi for any number of miles?"
+    "went_well": "You worked out what each taxi charges for a journey of one mile.",
+    "what_changed": "From the first line, the working looks at one mile only, so it does not find when the two costs match.",
+    "hint": "How could you write the cost of each taxi for any number of miles, m?"
    },
    "crop": "crops/p13-q10.webp",
    "line_boxes": [

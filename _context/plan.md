@@ -119,8 +119,9 @@ and look for the answer that the marker expected. Two missed marks are too few t
 - Failed first: a count of unreadable answers (missed p13), and a yes or no question (sent back 5 of 6 messy papers).
 - Caution: the app copies the user's latest message to each agent. A marker must not read a message about the test.
   Check each agent's log before you use its marks. We discarded one round of marks for this reason.
-- Open: the marks of p13 come from agents that read such a message. The app shows them only after "Mark it as it is",
-  and no figure uses them. Mark p13 again in a clean round, then merge this branch.
+- Two new agents marked the new page of p13. Their logs are clean. All ten marks match the key, and two carry a flag.
+  No figure uses these marks, because the paper goes back. The app shows them after "Mark it as it is".
+- Done, and merged into local `main`. Next: stage 2, the verifier.
 
 ## Later
 

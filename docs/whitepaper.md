@@ -38,7 +38,7 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 **A reusable marking skill.** The marking instructions live in one folder, `skills/mark-homework/`. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.
 
-**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 12 for the class and 14 for the hard test. Each one marked four to six papers in one run, one paper at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 26 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check.
+**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 14 for the class and 14 for the hard test. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 28 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check.
 
 **Two independent runs.** Claude marks each pupil's work twice. The second run does not see the first.
 
@@ -149,6 +149,8 @@ We tuned the check on 18 papers of the hard test. Then we fixed it and tried it 
 | Very messy | 5 | 5 |
 
 **It made one mistake in the class.** It sent back a paper that was messy, but not very messy. The marking had read that paper well, and all ten marks were right. The app keeps this mistake, because it shows why the teacher decides.
+
+**The check has a cost.** We also marked the very messy paper in the class. All ten marks were right, and two carried a flag. So the check can send back a paper that the AI could mark. We accept this cost, because a teacher could not easily check those marks.
 
 **Two earlier versions failed.** The first counted the answers that the marker could not read. It let a very messy paper through, because the marker does not always know what it cannot read. The second asked if a paper was tidy enough. It sent back five of six messy papers that a patient teacher could read. The final version describes three levels, and chooses the kinder one when it is in doubt.
 
