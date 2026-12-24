@@ -15,6 +15,8 @@ button, a.button { cursor: pointer; }
 .roles { display: flex; gap: 4px; background: var(--cover-dark); border-radius: 8px; padding: 4px; }
 .roles a { min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 6px; font-weight: 700; color: var(--white); text-decoration: none; }
 .roles a[aria-current='true'] { background: var(--white); color: var(--cover); }
+.how { min-height: 44px; display: inline-flex; align-items: center; color: var(--white); font-weight: 700; }
+.credit { overflow-wrap: anywhere; } .credit a { color: var(--cover); }
 .tabs { display: flex; flex-wrap: wrap; gap: 4px; }
 .tabs a { min-height: 44px; padding: 0 14px; display: inline-flex; align-items: center; color: var(--cover); text-decoration: none; border-bottom: 3px solid transparent; font-weight: 700; }
 .tabs a[aria-current='page'] { border-color: var(--cover); }
@@ -34,8 +36,11 @@ button, a.button { cursor: pointer; }
 .hand { font-size: 30px; line-height: 48px; color: var(--hand); }
 .font-caveat { font-family: Caveat, cursive; } .font-patrick-hand { font-family: 'Patrick Hand', cursive; } .font-kalam { font-family: Kalam, cursive; }
 .line { display: inline-block; padding: 0 18px; border: 3px solid transparent; line-height: 1.35; } .ring-line { border-color: var(--pen); border-radius: 50% / 46%; }
-.ring { position: absolute; border: 3px solid var(--pen); border-radius: 50% / 46%; }
-.note, .ring b { font: 700 15px/1.3 'Atkinson Hyperlegible', Verdana, sans-serif; color: var(--pen-dark); background: var(--white); padding: 2px 6px; }
-.ring b { position: absolute; left: calc(100% + 6px); top: 50%; transform: translateY(-50%); white-space: nowrap; }
+/* The ring sits just outside the writing, and never leaves the image. */
+.paper-shot { position: relative; }
+.ring { position: absolute; left: max(0px, var(--x) - 12px); right: max(0px, 100% - var(--x) - var(--w) - 12px); top: max(0px, var(--y) - 6px); bottom: max(0px, 100% - var(--y) - var(--h) - 6px); border: 3px solid var(--pen); border-radius: 16px / 45%; }
+.note, .paper .ring-note { font: 700 15px/1.3 'Atkinson Hyperlegible', Verdana, sans-serif; color: var(--pen-dark); background: var(--white); padding: 2px 6px; }
+.paper .ring-note { display: flex; align-items: center; gap: 8px; margin: 0; border: 0; border-top: 1px solid var(--line-strong); padding: 8px 12px; }
+.ring-note span { width: 28px; height: 16px; border: 3px solid var(--pen); border-radius: 50%; flex: none; }
 .blank { font: 16px/1.5 'Atkinson Hyperlegible', Verdana, sans-serif; color: var(--muted); background: var(--white); display: inline-block; padding: 0 10px; }
-@media (max-width: 600px) { h1 { font-size: 26px; } .paper { padding: 14px; } .hand { font-size: 25px; } }
+@media (max-width: 600px) { h1 { font-size: 26px; } .paper:not(.paper-image) { padding: 14px; } .ring { border-width: 2px; } .hand { font-size: 25px; } }

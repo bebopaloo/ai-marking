@@ -5,6 +5,8 @@
 .t-heading { align-items: flex-end; }
 .t-big { font-size: 30px; }
 .t-small { font-size: 16px; }
+.t-skip { position: absolute; left: -9999px; }
+.t-skip:focus { position: static; align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; margin-bottom: -16px; color: var(--cover); font-weight: 700; }
 
 .t-root ol.t-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
 .t-steps li { display: flex; flex-direction: column; gap: 10px; }
@@ -83,6 +85,8 @@
 .t-question { font: 400 22px/1.4 'Atkinson Hyperlegible', Verdana, sans-serif; }
 .t-group { display: flex; flex-wrap: wrap; gap: 18px; }
 .t-example { flex: 1 1 240px; }
+/* A page image needs more width than text to stay readable, and a limit so that it does not grow too tall. */
+.t-example:has(.paper-image) { flex-basis: 420px; max-width: 560px; }
 .t-name { font-size: 28px; }
 .t-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px; }
 .t-answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 8px; margin-top: 8px; }

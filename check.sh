@@ -3,7 +3,7 @@
 cd "$(dirname "$0")" || exit 1
 log=$(mktemp -d)
 ( uv run ruff check . && uv run ruff format --check . && uv run pytest -q ) >"$log/py" 2>&1 & py=$!
-( cd web && pnpm exec tsc -b && pnpm exec vitest run && pnpm exec vite build ) >"$log/web" 2>&1 & web=$!
+( cd web && pnpm exec tsc -b && pnpm exec vitest run && pnpm exec vite build && pnpm exec playwright test ) >"$log/web" 2>&1 & web=$!
 wait $py; a=$?
 wait $web; b=$?
 cat "$log/py" "$log/web"; rm -r "$log"

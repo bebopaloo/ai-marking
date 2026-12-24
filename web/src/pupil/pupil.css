@@ -19,7 +19,7 @@
 .pupil-strip a:focus-visible { outline: 3px solid var(--pen); }
 
 .pupil-page { flex: 3 1 300px; }
-.pupil-page .paper { min-height: 300px; }
+.pupil-page .paper:not(.paper-image) { min-height: 300px; }
 .pupil-page .line { padding-inline: 12px; }
 .pupil-page .note { display: inline-block; margin-left: 8px; vertical-align: middle; }
 .pupil-feedback { flex: 2 1 300px; font-size: 18px; overflow-wrap: anywhere; }
@@ -38,5 +38,3 @@
 .pupil-item ul { margin: 0; padding: 0; list-style: none; }
 .pupil-item li a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 0; color: var(--ink); text-decoration: none; }
 .pupil-item li a strong { color: var(--cover); flex: none; text-decoration: underline; }
-/* On a page image, the label goes under the ring, so that a narrow screen does not cut it off. */
-.pupil-page .ring b { left: 0; top: 100%; transform: none; }

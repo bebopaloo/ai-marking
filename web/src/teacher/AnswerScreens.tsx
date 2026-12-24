@@ -84,7 +84,6 @@ function Page({ answer }: { answer: ResultAnswer }) {
   const note = answer.flag?.reason === 'unreadable' ? 'Could not read' : answer.theme === 'no_working' ? 'No working' : 'Error starts here';
   return (
     <section aria-label="Pupil's page" className="t-page">
-      {answer.crop && <p><strong>Q{q.number}</strong> {q.text}</p>}
       <AnswerPage question={q} pupil={model.pupil(answer.pupil_id)} answer={answer} note={note} />
     </section>
   );
