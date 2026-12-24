@@ -144,6 +144,11 @@ and look for the answer that the marker expected. Two missed marks are too few t
   It also accepted one mark that the key does not give (p08 question 10). So real mistakes can be harder to find than planted ones.
 - **"Catch the AI":** an exercise with real hard test answers. The reader says which marks are wrong, then sees the truth and what the verifier said.
 
+**State of stage 2 (branch `mark-23-verifier`):** the code, the instructions and the planted marks are committed (f37d05f). The test run has started.
+The job folders are `check-b` (real) and `check-c` (planted) in the session's scratchpad. A folder is complete when it holds `check.json`.
+Next: check each agent's log, run `marking.verify collect` for each set, settle the disputes, measure, build "Catch the AI", then update the documents.
+Do not change the instructions or the rule for the app now, because the test has started.
+
 ## Later
 
 - The pupil profile across subjects.
