@@ -8,8 +8,8 @@ PAPER = SOURCE.read_text(encoding="utf-8")
 def test_the_real_paper_builds_with_its_diagram_drafts_and_links():
     html = page(PAPER, "")
     assert "<svg" in html and "mermaid" not in html
-    assert html.count('class="draft"') == 2
-    assert html.count("DRAFT: Tim to rewrite in his own words.") == 2
+    # Each draft note in the paper shows as a note. The author removes the notes when the text is final.
+    assert html.count('class="draft"') == PAPER.count("> DRAFT:")
     assert 'href="./index.html"' in html and 'href="./whitepaper.pdf"' in html
 
 
