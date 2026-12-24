@@ -16,7 +16,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which operation in this calculation should you do first?"
+   "hint": "Which operation in this calculation do you need to do first?"
   },
   {
    "question_id": "q2",
@@ -37,7 +37,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 step by step until every factor was prime.",
+   "went_well": "You split the number into factors one step at a time until only primes were left.",
    "what_changed": null,
    "hint": null
   },
@@ -59,7 +59,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket correctly and then collected the x terms.",
+   "went_well": "You expanded the bracket first and then collected the like terms.",
    "what_changed": null,
    "hint": null
   },
@@ -81,9 +81,9 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 3,
-   "went_well": "You correctly collected the x terms on one side.",
-   "what_changed": "The mistake starts where you moved the number on the left to the other side.",
-   "hint": "What do you need to do to both sides to remove the + 3?"
+   "went_well": "You collected the x terms on one side correctly.",
+   "what_changed": "The mistake starts when you moved the number away from the x term: it went the wrong way.",
+   "hint": "What can you do to both sides so that only the x term is left on the left?"
   },
   {
    "question_id": "q5",
@@ -101,9 +101,9 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "The work stops before the money is shared into the two amounts.",
-   "hint": "What does each side of the ratio 2 : 3 tell you to do with the value of one part?"
+   "went_well": "You found the total number of parts and then the value of one part.",
+   "what_changed": "Your working ends after finding one part, so the money has not been shared yet.",
+   "hint": "How many parts does each side of the ratio get?"
   },
   {
    "question_id": "q6",
@@ -122,7 +122,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the scale factor from 4 people to 10 people and used it well.",
+   "went_well": "You found how many times bigger the group is and scaled the flour by it.",
    "what_changed": null,
    "hint": null
   },
@@ -130,11 +130,11 @@
    "question_id": "q7",
    "transcription": [
     "15% of 80 = 12",
-    "80 + 12 = 92",
+    "80 [?] 12 = 92",
     "£92"
    ],
-   "readable": true,
-   "unreadable_note": null,
+   "readable": false,
+   "unreadable_note": "Line 2: the operation sign looks like ×, but the result written fits +. Please check which sign the pupil wrote. The mark does not change.",
    "marks": 1,
    "awarded": [
     "M1"
@@ -143,9 +143,9 @@
    "method_note": null,
    "theme": "other",
    "error_line": 2,
-   "went_well": "You correctly found 15% of £80.",
-   "what_changed": "At the second step, the price went up although the question says it is reduced.",
-   "hint": "Should the new price be more or less than £80?"
+   "went_well": "You found 15% of £80 correctly.",
+   "what_changed": "After finding the percentage, your next step made the price go up instead of down.",
+   "hint": "When a price is reduced, should the new price be more or less than the old one, and what does that tell you about your next step?"
   },
   {
    "question_id": "q8",
@@ -164,19 +164,19 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set up the right equation with 180.",
-   "what_changed": "The last step, where you find x, has a calculation slip.",
-   "hint": "How could you use your value of x to check that the three angles make 180?"
+   "went_well": "You added the three angles and used the angle total of a triangle to make an equation.",
+   "what_changed": "Your equation is set up well. The mistake is in the division at the last step.",
+   "hint": "How could you check your value of x by putting it back into your equation?"
   },
   {
    "question_id": "q9",
    "transcription": [
-    "6² + 8² = 100",
+    "6² + 8[?] = 100",
     "√100 = 10",
     "10 cm"
    ],
-   "readable": true,
-   "unreadable_note": null,
+   "readable": false,
+   "unreadable_note": "Line 1: the small mark after the 8 is unclear. It may be a squared sign. The total of 100 shows that the squares were added.",
    "marks": 3,
    "awarded": [
     "M1",
@@ -187,7 +187,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the squares of the short sides and then took the square root.",
+   "went_well": "You used Pythagoras, took the square root and gave the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -204,16 +204,16 @@
    "awarded": [],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "additive",
+   "theme": "other",
    "error_line": 1,
-   "went_well": "You picked out the fixed charge and the charge per mile for each taxi.",
-   "what_changed": "From the first line, each charge per mile is added only once, whatever the distance.",
-   "hint": "What would Taxi A cost for 2 miles, and then for 3 miles?"
+   "went_well": "You worked out what each taxi charges for a journey of one mile.",
+   "what_changed": "From the first line, the working looks at one mile only, so it does not find when the two costs match.",
+   "hint": "How could you write the cost of each taxi for any number of miles, m?"
   }
  ],
  "summary": {
-  "did_well": "You showed strong work on prime factors, expanding brackets, scaling a recipe and Pythagoras.",
-  "work_on": "Practise doing the same thing to both sides of an equation. Also practise writing a cost that depends on the number of miles.",
+  "did_well": "You showed clear working, and you did well with prime factors, expanding brackets, scaling a recipe and Pythagoras.",
+  "work_on": "Practise checking that each step does what the question asks, such as whether an amount should go up or down. Practise writing expressions with a letter for word problems.",
   "pattern": null
  }
 }

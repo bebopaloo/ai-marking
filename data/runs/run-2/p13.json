@@ -16,7 +16,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which operation in this calculation would you do first?"
+   "hint": "Which operation in this calculation do you need to do first?"
   },
   {
    "question_id": "q2",
@@ -37,7 +37,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 step by step and used a power for the repeated factor.",
+   "went_well": "You split the number step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -59,7 +59,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied both terms in the bracket by 3 and then collected the x terms.",
+   "went_well": "You expanded the bracket first and then collected the like terms.",
    "what_changed": null,
    "hint": null
   },
@@ -82,8 +82,8 @@
    "theme": "sign",
    "error_line": 3,
    "went_well": "You collected the x terms on one side correctly.",
-   "what_changed": "The sign went wrong when you moved the number to the other side.",
-   "hint": "What can you do to both sides so that only the x term is left on the left?"
+   "what_changed": "The change happened when you moved the number on the left over to the other side.",
+   "hint": "What must you do to both sides so that only the x term is left on the left?"
   },
   {
    "question_id": "q5",
@@ -101,15 +101,15 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You added the parts and found the value of one part.",
-   "what_changed": "Your working stops at one part, before the money is shared.",
-   "hint": "What does the question ask you to give for each side of the ratio?"
+   "went_well": "You added the parts of the ratio and then found the value of one part.",
+   "what_changed": "Your work is right so far, but it stops before the money is shared out.",
+   "hint": "How many of your parts does each side of the ratio get?"
   },
   {
    "question_id": "q6",
    "transcription": [
     "10 ÷ 4 = 2.5",
-    "300 × 2.5 = 750 g"
+    "300 × 2.5 = 750g"
    ],
    "readable": true,
    "unreadable_note": null,
@@ -122,7 +122,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found how many times bigger the group is and used it to scale the flour.",
+   "went_well": "You found how many times bigger the group is and used that to scale the flour.",
    "what_changed": null,
    "hint": null
   },
@@ -130,22 +130,22 @@
    "question_id": "q7",
    "transcription": [
     "15% of 80 = 12",
-    "80 + 12 = 92",
+    "80 [?] 12 = 92",
     "£92"
    ],
-   "readable": true,
-   "unreadable_note": null,
+   "readable": false,
+   "unreadable_note": "Line 2: the symbol between 80 and 12 is a small tilted cross. It could be + or ×. The result written is 92.",
    "marks": 1,
    "awarded": [
     "M1"
    ],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "other",
+   "theme": "sign",
    "error_line": 2,
-   "went_well": "You found 15% of £80 correctly.",
-   "what_changed": "In the second step the price went up, but the question says it is reduced.",
-   "hint": "Should the new price be more or less than £80?"
+   "went_well": "You correctly worked out how much 15% of the price is.",
+   "what_changed": "The change happened when you used that amount to make the new price.",
+   "hint": "Should a reduced price be more or less than the price at the start?"
   },
   {
    "question_id": "q8",
@@ -164,9 +164,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You formed a correct equation for the angles.",
-   "what_changed": "A calculation slip came in when you divided to find x.",
-   "hint": "How could you check your value of x by putting it back into your equation?"
+   "went_well": "You added the three angles and formed a correct equation.",
+   "what_changed": "The change happened in your last step, when you divided to find x.",
+   "hint": "What do you get if you multiply your value of x by 6, and does it match your equation?"
   },
   {
    "question_id": "q9",
@@ -187,7 +187,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You squared, added and then square rooted, and you included the unit.",
+   "went_well": "You used the squares of the short sides, took the square root and gave the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -206,14 +206,14 @@
    "method_note": null,
    "theme": "additive",
    "error_line": 1,
-   "went_well": "You picked out the prices for both taxis from the question.",
-   "what_changed": "You added the two prices for each taxi once, so the number of miles was not part of your working.",
+   "went_well": "You picked out the two prices that belong to each taxi.",
+   "what_changed": "The change happened at the start, where the price for each mile was added only once, with no distance in the working.",
    "hint": "How could you write the cost of each taxi if you do not yet know the number of miles?"
   }
  ],
  "summary": {
-  "did_well": "You show good methods for prime factors, expanding brackets, recipes and Pythagoras.",
-  "work_on": "Check each answer against the question before you move on, and practise writing expressions with a letter for an unknown amount.",
+  "did_well": "You showed clear working, and your prime factors, expanding, recipe scaling and Pythagoras answers were strong.",
+  "work_on": "Practise checking whether each step should add or take away. Also practise writing an expression when a quantity is unknown.",
   "pattern": null
  }
 }

@@ -7,7 +7,9 @@ export const results = JSON.parse(readFileSync(new URL('../public/data/results.j
 export const questions = results.assignment.questions;
 export const question = (id: string) => questions.find((q) => q.id === id)!;
 export const pupil = (id: string) => results.pupils.find((p) => p.pupil.id === id)!.pupil;
-export const flagged = results.answers.filter((a) => a.flag);
+/** Papers that the AI suggests the pupil writes again. Their answers are not in the queue. */
+export const messy = results.pupils.filter((p) => p.hand_back).map((p) => p.pupil);
+export const flagged = results.answers.filter((a) => a.flag && !messy.some((p) => p.id === a.pupil_id));
 export const sample = results.answers.filter((a) => a.sample);
 export const extra = results.answers.filter((a) => a.extra_sample);
 export const release = `Release to ${results.pupils.length} pupil${results.pupils.length === 1 ? '' : 's'}`;
@@ -40,7 +42,17 @@ export async function decide(page: Page, a: ResultAnswer, marks = a.suggested_ma
   await expect(page).not.toHaveURL(new RegExp(`review/${a.pupil_id}/${a.question_id}$`));
 }
 
+/** Asks for a tidier copy of each messy paper. */
+export async function handBack(page: Page) {
+  for (const p of messy) {
+    await open(page, `teacher/hand-back/${p.id}`);
+    await page.getByRole('button', { name: 'Ask for a tidier copy' }).click();
+    await expect(page).not.toHaveURL(new RegExp(`hand-back/${p.id}$`));
+  }
+}
+
 export async function releaseClass(page: Page) {
+  await handBack(page);
   await open(page, 'teacher/release');
   await page.getByRole('button', { name: release }).click();
   await expect(page.getByRole('heading', { name: 'Feedback released' })).toBeVisible();

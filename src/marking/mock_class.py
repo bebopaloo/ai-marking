@@ -393,11 +393,17 @@ def build(seed: int = SEED) -> tuple[list[Pupil], list[PupilAnswer], AnswerKey]:
     return pupils, answers, AnswerKey(entries=entries, patterns=patterns)
 
 
+VERY_MESSY = "p13"  # One paper that a teacher would hand back, so that the app can show what happens.
+
+
 def writers(pupils: list[Pupil], seed: int = SEED) -> list[Writer]:
     """One handwriting for each pupil. Most of a class writes neatly enough, and a few do not."""
     levels = [(1, 2, 2, 3, 1, 2, 3, 2, 4, 2)[i % 10] for i in range(len(pupils))]
     random.Random(f"{seed}-hands").shuffle(levels)
-    return [Writer(pupil_id=p.id, hand=p.id, legibility=n) for p, n in zip(pupils, levels, strict=True)]
+    found = {p.id: n for p, n in zip(pupils, levels, strict=True)}
+    if VERY_MESSY in found:
+        found[VERY_MESSY] = 5
+    return [Writer(pupil_id=i, hand=i, legibility=n) for i, n in found.items()]
 
 
 def write(out: Path = ROOT / "data" / "class", seed: int = SEED) -> None:

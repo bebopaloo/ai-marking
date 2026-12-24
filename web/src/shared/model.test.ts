@@ -27,6 +27,15 @@ describe('ClassModel', () => {
     const a = start.answer('p01', 'q3');
     expect(new ClassModel(fixture, { ...emptySession, edits: { 'p01/q3': { hint: 'New' } } }).feedback(a).hint).toBe('New');
   });
+  it('gives a messy paper no marks until the teacher decides to mark it', () => {
+    const messy = { ...fixture, pupils: fixture.pupils.map((p) => (p.pupil.id === 'p01' ? { ...p, hand_back: { reason: 'The digits look the same.' } } : p)) };
+    const m = new ClassModel(messy, { ...emptySession, decisions: decideAll(start) });
+    expect([m.markedPupils.length, m.openHandBacks.length, m.readyToRelease, m.flagged.some((a) => a.pupil_id === 'p01')]).toEqual([29, 1, false, false]);
+    const again = new ClassModel(messy, { ...m.session, handBacks: { p01: 'rewrite' } });
+    expect([again.markedPupils.length, again.readyToRelease, again.themes.some((t) => t.pupils.some((p) => p.pupil.id === 'p01'))]).toEqual([29, true, false]);
+    const mark = new ClassModel(messy, { ...m.session, handBacks: { p01: 'mark' } });
+    expect([mark.markedPupils.length, mark.classAverage]).toEqual([30, start.classAverage]);
+  });
   it('checks practice answers in different forms', () => {
     const q = start.question('q3');
     expect([checkPractice(q, ' 5Y − 12 '), checkPractice(q, '5y+12'), checkPractice(q, ' ')]).toEqual(['correct', 'wrong', 'empty']);

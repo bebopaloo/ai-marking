@@ -13,6 +13,8 @@
 .h-right { background: #6f86dd; }
 .h-flagged { background: var(--cover); }
 .h-missed { background: var(--pen); }
+/* Work with no mark: stripes, so that colour is not the only sign. */
+.h-returned { background: repeating-linear-gradient(135deg, var(--white) 0 3px, #c3cadd 3px 6px); border: 1px solid #7d89a8; }
 .h-root ul.h-legend, .h-root ul.h-counts { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .h-legend li, .h-counts li { display: inline-flex; align-items: center; gap: 6px; }
 .h-counts { font-size: 14px; }

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { href } from '../shared/route';
 import { useStore } from '../shared/store';
 import type { Theme } from '../shared/types';
-import { answerHref, count, Heading, look, reviewHref } from './common';
+import { answerHref, count, handBackHref, Heading, look, reviewHref } from './common';
 
 export function ClassScreen() {
   const { model } = useStore();
@@ -11,7 +11,7 @@ export function ClassScreen() {
     <>
       <Heading
         sub={`${assignment.class_name}, ${assignment.teacher}. ${count(model.pupils.length, 'pupil')}, ${count(model.questions.length, 'question')}, ${count(model.maxTotal, 'mark')}.`}
-        aside={<p><span className="display t-big">{model.classAverage.toFixed(1)}</span><span className="muted"> of {model.maxTotal}, class average</span></p>}
+        aside={<p><span className="display t-big">{model.classAverage.toFixed(1)}</span><span className="muted"> of {model.maxTotal}, {model.markedPupils.length < model.pupils.length ? `average of ${count(model.markedPupils.length, 'marked paper')}` : 'class average'}</span></p>}
       >
         {assignment.title}
       </Heading>
@@ -33,9 +33,19 @@ function Steps() {
   const nextSample = model.sample.find((a) => !model.isDecided(a));
   const extra = model.sample.length - model.baseSample.length;
   const pupils = count(model.pupils.length, 'pupil');
+  const papers = model.suggestedHandBacks;
+  const paper = model.openHandBacks[0];
+  const names = papers.map((p) => p.pupil.name).join(', ').replace(/, ([^,]*)$/, ' and $1');
   return (
     <section aria-label="Release steps">
       <ol className="t-steps">
+        {papers.length > 0 && (
+          <li className={`card ${paper ? 'alert' : 'tint'}`}>
+            <h2>{paper ? `${count(papers.length, 'paper')} too messy to mark` : 'Messy papers decided'}</h2>
+            <p>{paper ? `The AI suggests that ${names} ${papers.length === 1 ? 'writes' : 'write'} it again.` : `${papers.length - papers.filter((p) => !model.handBack(p.pupil.id)).length} of ${papers.length} to write again.`}</p>
+            {paper && <a className="btn btn-primary" href={handBackHref(paper.pupil.id)}>{papers.length === 1 ? 'Look at the paper' : 'Look at the papers'}</a>}
+          </li>
+        )}
         <li className={`card ${nextFlagged ? 'alert' : 'tint'}`}>
           <h2>{nextFlagged ? `Decide ${count(flagged, 'flagged answer')}` : 'Flagged answers decided'}</h2>
           <p>{flaggedDone} of {flagged} done. The AI needs your decision on these marks.</p>
@@ -72,13 +82,16 @@ const LEGEND = [['t-full', 'Full marks'], ['t-some', 'Some marks'], ['t-none', '
 
 function Grid() {
   const { model } = useStore();
-  const sorted = [...model.pupils].sort((a, b) => model.total(a.id) - model.total(b.id));
+  // A paper with no marks has no place in the order, so it goes last.
+  const rank = (id: string) => (model.handBack(id) ? model.maxTotal + 1 : model.total(id));
+  const sorted = [...model.pupils].sort((a, b) => rank(a.id) - rank(b.id));
+  const legend = model.markedPupils.length < model.pupils.length ? [...LEGEND, ['t-back', 'Too messy to mark (↩)'] as const] : LEGEND;
   return (
     <section className="card">
       <div className="row between">
         <h2>Every answer in the class</h2>
         <ul className="t-legend muted">
-          {LEGEND.map(([kind, label]) => <li key={kind}><span aria-hidden="true" className={`t-swatch ${kind}`} />{label}</li>)}
+          {legend.map(([kind, label]) => <li key={kind}><span aria-hidden="true" className={`t-swatch ${kind}`} />{label}</li>)}
         </ul>
       </div>
       <div className="t-scroll" role="region" aria-label="Grid of answers" tabIndex={0}>
@@ -87,7 +100,7 @@ function Grid() {
             <tr>
               <td className="t-rowhead muted">Lowest to highest total</td>
               {sorted.map((p) => {
-                const name = `${p.name}, ${model.total(p.id)} of ${model.maxTotal}`;
+                const name = model.handBack(p.id) ? `${p.name}, too messy to mark` : `${p.name}, ${model.total(p.id)} of ${model.maxTotal}`;
                 return (
                   <th key={p.id} scope="col">
                     <a href={href('teacher', 'pupils', p.id)} aria-label={name} title={name}>{p.name.split(' ').map((w) => w[0]).join('')}</a>

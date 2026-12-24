@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { AnswerPage } from '../shared/AnswerPage';
 import { ClassModel, keyOf } from '../shared/model';
-import { go, href } from '../shared/route';
+import { href } from '../shared/route';
 import { useStore } from '../shared/store';
 import type { Feedback, FlagReason, ResultAnswer } from '../shared/types';
-import { answerName, count, Heading, reviewHref, useShowCurrent } from './common';
+import { count, Heading, nextHref } from './common';
+import { Queue } from './Queue';
 
 const WHY: Record<FlagReason, string> = {
   runs_disagree: 'The two marking runs disagree',
@@ -13,38 +14,14 @@ const WHY: Record<FlagReason, string> = {
 };
 const FIELDS: [keyof Feedback, string][] = [['went_well', 'What went well'], ['what_changed', 'What could be better'], ['hint', 'A hint']];
 
-/** The queue of flagged and sample answers, with the current answer. */
+/** One flagged or sample answer, next to the list of things to check. */
 export function ReviewScreen({ answer }: { answer: ResultAnswer }) {
-  const { model } = useStore();
   const current = keyOf(answer.pupil_id, answer.question_id);
-  const queue = useShowCurrent(current);
-  const extra = model.sample.length - model.baseSample.length;
-  const groups = [['Flagged', model.flagged], ['Sample', model.sample]] as const;
   return (
     <>
       <AnswerHeading answer={answer} back={{ href: href('teacher'), label: 'Back to the class' }} />
       <div className="columns">
-        <nav aria-label="Answers to check" className="t-queue" ref={queue}>
-          {groups.map(([title, list]) => (
-            <div key={title}>
-              <h2 className="t-small">{title}, {model.doneCount(list)} of {list.length}</h2>
-              <ul>
-                {list.map((a) => {
-                  const k = keyOf(a.pupil_id, a.question_id);
-                  return (
-                    <li key={k}>
-                      <a href={reviewHref(a)} aria-current={k === current ? 'true' : undefined}>
-                        {answerName(model, a)}
-                        <span className="muted">{model.isDecided(a) ? `Done: ${model.marks(a)} of ${model.question(a.question_id).marks}` : 'To check'}</span>
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          ))}
-          {extra > 0 && <p role="status">You changed a sample mark, so the app added {count(extra, 'more check')}.</p>}
-        </nav>
+        <Queue current={current} />
         <Page answer={answer} />
         <Panel key={current} answer={answer} inReview />
       </div>
@@ -108,9 +85,7 @@ function Panel({ answer, inReview }: { answer: ResultAnswer; inReview?: boolean 
     if (pick === null) return;
     decide(answer, pick);
     const after = new ClassModel(model.results, { ...model.session, decisions: { ...model.session.decisions, [keyOf(answer.pupil_id, answer.question_id)]: pick } });
-    const next = after.nextToCheck;
-    if (next) go('teacher', 'review', next.pupil_id, next.question_id);
-    else go('teacher', 'release');
+    window.location.hash = nextHref(after);
   };
 
   return (

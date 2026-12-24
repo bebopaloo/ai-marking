@@ -78,7 +78,8 @@ uv run python -m marking.runner collect --run 1 --jobs ~/marking-jobs
 ```sh
 uv run python -m marking.results --assignment data/assignment.json --pupils data/class/pupils.json \
   --runs-dir data/runs --boxes data/pages/boxes.json --crops web/public/data/crops \
-  --out web/public/data/results.json --seed 2027
+  --tidiness data/class/tidiness.json \
+  --tidy-example data/tidy-example.json --out web/public/data/results.json --seed 2027
 ```
 
 **Evals.** Compare the marks with the answer key:
@@ -105,6 +106,22 @@ Then measure the marks. This writes the app's data file, its images and `docs/ha
 uv run python -m marking.hard_eval
 ```
 
+**Tidiness check.** Do this before the marking. For each pupil, make a folder with the pages and `skills/check-tidiness/SKILL.md`.
+An agent writes `tidiness.json` in each folder. Then collect the decisions, and draw the tidy example:
+
+```sh
+uv run python -m marking.tidiness collect --jobs <folder> --dir data/class
+uv run python -m marking.tidy
+```
+
+To test the check, make 15 papers in new handwriting, draw them as for the hard test, and check them.
+Then compare the decisions with the handwriting level:
+
+```sh
+uv run python -m marking.tidiness write
+uv run python -m marking.tidiness report
+```
+
 **Paper.** Make the web page and the PDF from `docs/whitepaper.md`:
 
 ```sh
@@ -127,9 +144,11 @@ The build fails until the two agree.
 | `src/marking/` | the Python code for each stage |
 | `skills/mark-homework/` | the marking instructions, which you can use again |
 | `data/` | the homework, the class, the answer key, the pages and the marking runs |
+| `skills/check-tidiness/` | the instructions for the check before the marking |
 | `data/hard/` | the hard test: its scripts, key, pages and marking runs |
+| `data/hand-back/` | the 15 new papers that test the tidiness check |
 | `web/` | the app, its browser tests and its public files |
-| `docs/` | the whitepaper and the two evaluation reports |
+| `docs/` | the whitepaper and the three evaluation reports |
 | `assets/fonts/` | the font for the printed text on the pages |
 | `tests/`, `fixtures/` | the Python tests and the sample data |
 

@@ -4,8 +4,9 @@ from pathlib import Path
 import pytest
 from pydantic import TypeAdapter
 
-from marking.contracts import AnswerBox, Assignment, Box, MarkedPaper, Pupil, PupilAnswer, Results
+from marking.contracts import AnswerBox, Assignment, Box, MarkedPaper, Pupil, PupilAnswer, Results, Tidiness
 from marking.results import THEMES, build_results, main
+from marking.tidy import EXAMPLE
 
 FIXTURES = Path(__file__).parent.parent / "fixtures"
 ASSIGNMENT = Assignment.model_validate_json((FIXTURES / "assignment.json").read_text())
@@ -158,3 +159,27 @@ def test_command_line_writes_a_valid_results_file(tmp_path):
         ]
     )
     assert Results.model_validate(json.loads(out.read_text())).meta.runs == 2
+
+
+def test_a_messy_paper_is_suggested_for_a_rewrite_and_gives_no_sample():
+    check = [
+        Tidiness(
+            pupil_id=p.id,
+            model="test",
+            level="very_messy" if p.id == "p01" else "messy",
+            reason="The digits look the same.",
+        )
+        for p in PUPILS
+    ]
+    results = build(make_run(1), make_run(2), tidiness=check)
+    assert {p.pupil.id: p.hand_back.reason for p in results.pupils if p.hand_back} == {
+        "p01": "The digits look the same."
+    }
+    assert not any((a.sample or a.extra_sample) and a.pupil_id == "p01" for a in results.answers)
+    assert sum(a.sample for a in results.answers) == 3
+
+
+def test_the_tidy_example_is_not_a_homework_or_practice_question():
+    real = Assignment.model_validate_json((FIXTURES.parent / "data" / "assignment.json").read_text())
+    assert EXAMPLE.question not in {t for q in real.questions for t in (q.text, q.practice.text)}
+    assert not any(q.answer in EXAMPLE.lines or "speed" in q.text for q in real.questions)

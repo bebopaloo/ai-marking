@@ -5,12 +5,14 @@ export const isWrong = (a: HardAnswer) => !a.fair_marks.includes(a.suggested_mar
 
 /** Every wrong mark. Those that no flag caught come first. */
 export const wrongAnswers = (data: HardTest) =>
-  data.answers.filter((a) => a.outcome === 'missed' || isWrong(a)).sort((a, b) => Number(b.outcome === 'missed') - Number(a.outcome === 'missed'));
+  data.answers.filter((a) => a.outcome === 'missed' || (a.outcome === 'flagged' && isWrong(a))).sort((a, b) => Number(b.outcome === 'missed') - Number(a.outcome === 'missed'));
 
 export function totals(data: HardTest) {
   const groups = [...data.levels, ...data.kinds];
-  const sum = (key: 'total' | 'flagged' | 'missed' | 'flagged_wrong') => groups.reduce((n, g) => n + g[key], 0);
-  return { total: sum('total'), flagged: sum('flagged'), missed: sum('missed'), flaggedWrong: sum('flagged_wrong') };
+  const sum = (key: 'total' | 'flagged' | 'missed' | 'returned' | 'flagged_wrong') => groups.reduce((n, g) => n + g[key], 0);
+  const papers = new Set(data.answers.map((a) => a.pupil_id)).size;
+  const returnedPapers = new Set(data.answers.filter((a) => a.outcome === 'returned').map((a) => a.pupil_id)).size;
+  return { total: sum('total'), marked: sum('total') - sum('returned'), papers, returnedPapers, flagged: sum('flagged'), missed: sum('missed'), flaggedWrong: sum('flagged_wrong') };
 }
 
 export const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
@@ -21,8 +23,9 @@ export function checkSentences(data: HardTest): string[] {
   const wrong = t.missed + t.flaggedWrong;
   const spare = t.flagged - t.flaggedWrong;
   return [
+    ...(t.returnedPapers ? [`${t.returnedPapers} of ${plural(t.papers, 'paper')} ${was(t.returnedPapers)} too messy to mark, so the app asks the pupil to write ${t.returnedPapers === 1 ? 'it' : 'them'} again.`] : []),
     wrong === 0
-      ? `The marking gave no wrong marks in ${plural(t.total, 'answer')}.`
+      ? `The marking gave no wrong marks in ${plural(t.marked, 'answer')}.`
       : `The marking gave ${plural(wrong, 'wrong mark')}. The check sent ${t.flaggedWrong} of them to the teacher. ${t.missed} ${was(t.missed)} not noticed.`,
     `The check also sent ${plural(spare, 'right mark')} to the teacher.`,
   ];
@@ -30,19 +33,21 @@ export function checkSentences(data: HardTest): string[] {
 
 /** How the teacher's work grows from the neatest writing to the messiest. */
 export function trendSentence(levels: HardGroup[]): string | null {
-  const first = levels[0];
-  const last = levels[levels.length - 1];
+  // A level that goes back to the pupils gives the teacher no marks to check.
+  const marked = levels.filter((g) => g.returned < g.total);
+  const first = marked[0];
+  const last = marked[marked.length - 1];
   if (!first || !last || last.flagged <= first.flagged) return null;
-  return `${first.name}: the AI sent ${first.flagged} of ${plural(first.total, 'answer')} to the teacher. ${last.name}: it sent ${last.flagged} of ${last.total}.`;
+  return `${first.name}: the AI sent ${first.flagged} of ${plural(first.total, 'answer')} to the teacher. ${last.name}: it sent ${last.flagged} of ${last.total - last.returned}.`;
 }
 
 /** Names the group with the largest share of wrong marks that no flag caught. */
 export function worstSentence(groups: HardGroup[]): string {
-  const share = (g: HardGroup) => (g.total ? g.missed / g.total : 0);
+  const share = (g: HardGroup) => (g.total > g.returned ? g.missed / (g.total - g.returned) : 0);
   const top = Math.max(0, ...groups.map(share));
   if (top === 0) return 'In these groups, every wrong mark went to the teacher, or there was none.';
   return groups.filter((g) => share(g) === top)
-    .map((g) => `${g.name}: ${g.missed} of ${plural(g.total, 'mark')} ${was(g.missed)} wrong and not noticed.`)
+    .map((g) => `${g.name}: ${g.missed} of ${plural(g.total - g.returned, 'mark')} ${was(g.missed)} wrong and not noticed.`)
     .join(' ');
 }
 

@@ -109,6 +109,20 @@ Tim agreed four stages, in this order. Report to Tim after stage 1, before stage
 For stage 2: test the verifier against "one run with its own flags", not only against two runs. The verifier must read the page again
 and look for the answer that the marker expected. Two missed marks are too few to show an improvement, so plant wrong marks too.
 
+### Tidiness check (mark-22)
+
+- Tim: very messy work is not realistic to mark. The pupil must write it again, and see an example of a tidy answer.
+- `skills/check-tidiness` looks at the writing before the marking: readable, messy or very messy. Only very messy goes back.
+- The teacher decides: "Ask for a tidier copy" or "Mark it as it is". The tidy example uses a topic that is not in the homework.
+- Fixed in commit 5297481, before the test. 15 unseen papers: all 5 very messy go back, and none of the other 10.
+- Class: p13 goes back (very messy). p01 goes back too, which is a mistake. Its ten marks are all right. Keep it as an example.
+- Failed first: a count of unreadable answers (missed p13), and a yes or no question (sent back 5 of 6 messy papers).
+- Caution: the app copies the user's latest message to each agent. A marker must not read a message about the test.
+  Check each agent's log before you use its marks. We discarded one round of marks for this reason.
+- Two new agents marked the new page of p13. Their logs are clean. All ten marks match the key, and two carry a flag.
+  No figure uses these marks, because the paper goes back. The app shows them after "Mark it as it is".
+- Done, and merged into local `main`. Next: stage 2, the verifier.
+
 ## Later
 
 - The pupil profile across subjects.

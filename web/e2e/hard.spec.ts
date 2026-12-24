@@ -15,7 +15,7 @@ test('the test screen opens from the top bar, and only then loads its data', asy
   expect(loads).toEqual([]);
   await page.getByRole('link', { name: 'How well does it mark?' }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'How well does it mark?' })).toBeVisible();
-  await expect(page.getByText(`not noticed, out of ${groups.reduce((n, g) => n + g.total, 0)} answers`)).toBeVisible();
+  await expect(page.getByText(`not noticed, out of ${groups.reduce((n, g) => n + g.total - g.returned, 0)} marked answers`)).toBeVisible();
   await expect(page.locator('.h-figure')).toHaveText(String(missed));
   for (const name of ['Teacher', 'Pupil']) await expect(page.getByRole('link', { name, exact: true })).toHaveAttribute('aria-current', 'false');
   for (const g of groups) await expect(page.getByRole('heading', { level: 3, name: new RegExp(`^${g.name}( \\d+ answers?)?$`) })).toBeVisible();

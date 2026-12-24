@@ -32,6 +32,8 @@ results = json.loads(files["data/results.json"].read_text(encoding="utf-8"))
 if results["meta"]["source"] != "claude":
     faults.append("results.json does not come from Claude runs")
 crops = {f"data/{a['crop']}" for a in results["answers"] if a["crop"]}
+if results.get("tidy_example"):
+    crops.add(f"data/{results['tidy_example']['image']}")
 hard = json.loads(files["data/hard-test.json"].read_text(encoding="utf-8"))
 if hard["source"] != "claude":
     faults.append("hard-test.json does not come from Claude runs")

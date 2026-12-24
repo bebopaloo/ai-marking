@@ -8,7 +8,7 @@ import { HardScreen } from './HardScreen';
 import { differing, trendSentence, worstSentence, wrongAnswers } from './model';
 
 const group = (code: string, over: Partial<HardGroup> = {}): HardGroup => ({
-  code, name: code, text: 'A group.', total: 10, right: 10, flagged: 0, missed: 0, flagged_wrong: 0, one_run_missed: 0, read_exactly: 10, examples: [], ...over,
+  code, name: code, text: 'A group.', total: 10, right: 10, flagged: 0, missed: 0, returned: 0, flagged_wrong: 0, one_run_missed: 0, read_exactly: 10, examples: [], ...over,
 });
 const answer = (pupil_id: string, group_: string, over: Partial<HardAnswer> = {}): HardAnswer => ({
   pupil_id, question_id: 'q1', group: group_, lines: ['1 + 1', '2'], crossed_out: [], fair_marks: [1], run_marks: [0, 0], suggested_marks: 0,
@@ -82,4 +82,12 @@ it('says how the work of the teacher grows, and says nothing when it does not gr
 it('does not invent a worst group, and keeps the unnoticed marks first', () => {
   expect(worstSentence([group('a')])).toContain('every wrong mark went to the teacher');
   expect(wrongAnswers(data).map((a) => a.pupil_id)).toEqual(['a2', 'a1']);
+});
+
+it('leaves handed back papers out of the marks', async () => {
+  const back = answer('b1', 'messy', { outcome: 'returned' });
+  show({ ...data, levels: [group('neat'), group('messy', { right: 5, flagged: 2, returned: 3 })], answers: [...data.answers, back] });
+  expect(await screen.findByText('1 of 4 papers was too messy to mark, so the app asks the pupil to write it again.')).toBeTruthy();
+  expect(items()).not.toContain('Question q1, pupil b1');
+  expect(trendSentence([group('neat'), group('messy', { flagged: 2, returned: 3 }), group('worst', { returned: 10 })])).toContain('messy: it sent 2 of 7.');
 });

@@ -1,6 +1,6 @@
 import { href } from '../shared/route';
 import { useStore } from '../shared/store';
-import { answerHref, Heading, look, useShowCurrent } from './common';
+import { answerHref, handBackHref, Heading, look, useShowCurrent } from './common';
 
 export function PupilsScreen({ pupilId }: { pupilId?: string }) {
   const { model } = useStore();
@@ -15,11 +15,20 @@ export function PupilsScreen({ pupilId }: { pupilId?: string }) {
         <nav aria-label="Pupils" className="t-list t-pupils" ref={list}>
           {model.pupils.map((p) => (
             <a key={p.id} href={href('teacher', 'pupils', p.id)} aria-current={p.id === pupil.id ? 'page' : undefined}>
-              <span className="t-grow">{p.name}</span><strong>{model.total(p.id)}</strong>
+              <span className="t-grow">{p.name}</span><strong>{model.handBack(p.id) ? <span role="img" aria-label="too messy to mark">↩</span> : model.total(p.id)}</strong>
             </a>
           ))}
         </nav>
-        <section className="t-detail">
+        {model.handBack(pupil.id) ? (
+          <section className="t-detail">
+            <h2 className="t-name">{pupil.name}</h2>
+            <div className="card alert">
+              <h3>Too messy to mark</h3>
+              <p>This paper has no marks. {model.session.handBacks[pupil.id] ? 'You asked for a tidier copy.' : 'The AI suggests that the pupil writes it again.'}</p>
+            </div>
+            <div className="row"><a className="btn btn-primary" href={handBackHref(pupil.id)}>Look at the paper</a></div>
+          </section>
+        ) : <section className="t-detail">
           <div className="row between">
             <h2 className="t-name">{pupil.name}</h2>
             <p><span className="display t-big">{model.total(pupil.id)}</span> of {model.maxTotal}</p>
@@ -54,7 +63,7 @@ export function PupilsScreen({ pupilId }: { pupilId?: string }) {
               })}
             </div>
           </div>
-        </section>
+        </section>}
       </div>
     </>
   );

@@ -1,3 +1,4 @@
+import { Rewrite } from '../shared/Rewrite';
 import { href, useRoute } from '../shared/route';
 import { useStore } from '../shared/store';
 import { Homework } from './Homework';
@@ -25,6 +26,15 @@ export function PupilApp() {
             <a className="btn" href={model.readyToRelease ? href('teacher', 'release') : href('teacher')}>Go to the teacher view to release it</a>
           </div>
         </div>
+      </>
+    );
+  }
+  if (model.handBack(pupil.id)) {
+    return (
+      <>
+        {viewAs}
+        <h1>{pupil.name.split(' ')[0]}, please write {homework} again</h1>
+        <Rewrite model={model} pupil={pupil} />
       </>
     );
   }

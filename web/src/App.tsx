@@ -13,7 +13,7 @@ export function App() {
   const { model, reset } = useStore();
   const pupil = role === 'pupil';
   const test = role === 'test';
-  const first = model.pupils[0]?.id ?? '';
+  const first = (model.markedPupils[0] ?? model.pupils[0])?.id ?? '';
   return (
     <>
       <header className="topbar">
