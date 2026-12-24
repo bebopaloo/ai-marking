@@ -21,7 +21,9 @@ function installedChromium(): string {
   throw new Error(`No headless Chromium in ${cache}`);
 }
 
-const url = 'http://localhost:5311';
+// Each run takes its own port, so that two runs in different worktrees do not clash. The workers inherit it.
+const port = (process.env.E2E_PORT ??= String(20_000 + Math.floor(Math.random() * 20_000)));
+const url = `http://localhost:${port}`;
 
 // The tests run against the built app, so run "vite build" first. check.sh does this.
 export default defineConfig({
@@ -31,5 +33,5 @@ export default defineConfig({
   timeout: 45_000,
   reporter: 'list',
   use: { baseURL: url, browserName: 'chromium', launchOptions: { executablePath: installedChromium() } },
-  webServer: { command: 'pnpm exec vite preview --port 5311 --strictPort', url, reuseExistingServer: false },
+  webServer: { command: `pnpm exec vite preview --port ${port} --strictPort`, url, reuseExistingServer: false },
 });

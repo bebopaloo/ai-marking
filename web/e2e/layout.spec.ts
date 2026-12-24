@@ -30,8 +30,11 @@ for (const width of [1360, 375]) {
     const image = page.getByRole('region', { name: "Pupil's page" }).locator('img');
     await expect.poll(() => image.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
     if (!a.error_line || !a.line_boxes[a.error_line - 1]) return;
-    const outer = (await image.boundingBox())!;
-    const ring = (await page.getByTestId('error-ring').boundingBox())!;
+    // Measure both in one step: the page can move between two steps while the fonts load.
+    const { outer, ring } = await image.evaluate((el) => {
+      const box = (e: Element) => { const { x, y, width, height } = e.getBoundingClientRect(); return { x, y, width, height }; };
+      return { outer: box(el), ring: box(el.parentElement!.querySelector('[data-testid="error-ring"]')!) };
+    });
     expect(ring.width).toBeGreaterThan(0);
     expect(ring.height).toBeGreaterThan(0);
     expect(ring.x).toBeGreaterThanOrEqual(outer.x - 0.5);
