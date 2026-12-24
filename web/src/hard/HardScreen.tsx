@@ -94,7 +94,7 @@ function Report({ data, questions }: { data: HardTest; questions: Question[] }) 
   return (
     <>
       <div className="h-section">
-        <p className="h-intro">The same homework, {t.total} invented answers made hard on purpose, marked {times} by {data.model}.</p>
+        <p className="h-intro">The maths homework, {t.total} invented answers made hard on purpose, marked {times} by {data.model}.</p>
         {data.source === 'fixture' && <p><strong>Sample data for development.</strong></p>}
         <div className="h-headline">
           <p className="h-hero"><span className="h-figure">{t.missed}</span> {t.missed === 1 ? 'wrong mark' : 'wrong marks'} not noticed, out of {plural(t.marked, 'marked answer')}</p>

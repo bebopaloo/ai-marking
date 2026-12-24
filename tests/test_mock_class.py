@@ -76,7 +76,8 @@ def test_flags():
 
 
 def test_every_theme_appears():
-    assert {e.theme for e in KEY.entries if e.theme} == set(Theme)
+    science = {Theme.IDEA, Theme.NO_REASON, Theme.MISSING_IDEA, Theme.FORMULA, Theme.UNIT}
+    assert {e.theme for e in KEY.entries if e.theme} == set(Theme) - science
 
 
 def correct_values():

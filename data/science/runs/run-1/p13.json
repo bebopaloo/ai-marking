@@ -1,0 +1,184 @@
+{
+ "pupil_id": "p13",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "chloroplasts"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You named a part that plant cells have and animal cells do not.",
+   "what_changed": "Your answer stops after the name, before the second thing the question asks for.",
+   "hint": "What job does the part you named do for the plant?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The number stays the same because",
+    "[?] fish"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2 cannot be read apart from the last word, which looks like 'fish'.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You tried to give a reason for your answer.",
+   "what_changed": "The idea about what happens to the number of water fleas is where this went wrong.",
+   "hint": "If most of the animals that eat water fleas are gone, what does that mean for the fleas?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sodium chloride"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You gave the full chemical name of one product.",
+   "what_changed": "The question asks for two products, and your answer names one.",
+   "hint": "What else is made when an acid reacts with an alkali?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which of the two solids will dissolve in water, and how could that help you?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2.4 − 4.0 = 1.6 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used both masses, showed your working and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "They turn into a gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You said that the water ends up as a gas.",
+   "what_changed": "Your answer gives the result, but not what changes for the particles on a warm day.",
+   "hint": "What does the warmth do to the particles before this happens?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "240 − 20 = 220",
+    "220 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": "You showed your working and gave a unit for speed.",
+   "what_changed": "The choice of calculation in your first line does not give a speed.",
+   "hint": "What does 'metres per second' tell you to do with the distance and the time?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "500 − 300 = 100 N [?]wards",
+    "The car speeds up"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the start of the direction word is unclear, so it could be 'forwards' or 'backwards'. The number is read as 100.",
+   "marks": 1,
+   "awarded": [
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You said what happens to the speed of the car.",
+   "what_changed": "The value of the resultant force changed when you worked out the subtraction.",
+   "hint": "Can you check your subtraction by adding your result back on to the smaller force?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Why might muscles need more of something when she starts to run?"
+  }
+ ],
+ "summary": {
+  "did_well": "You named key substances and parts correctly, and you showed your working in the calculations.",
+  "work_on": "Check how many things each question asks for and answer all of them. Write a little more slowly so that every word can be read.",
+  "pattern": {
+   "text": "Short answers give only one part of what is asked: a name without its job, one product of two, and a result without what happens to the particles first.",
+   "question_ids": [
+    "q1",
+    "q3",
+    "q6"
+   ]
+  }
+ }
+}

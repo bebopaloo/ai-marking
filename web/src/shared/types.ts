@@ -1,5 +1,5 @@
 // Mirrors src/marking/contracts.py. Change both files together.
-export type Theme = 'sign' | 'slip' | 'ratio_parts' | 'additive' | 'stopped_early' | 'angle_fact' | 'blank' | 'order' | 'unlike_terms' | 'no_working' | 'other';
+export type Theme = 'sign' | 'slip' | 'ratio_parts' | 'additive' | 'stopped_early' | 'angle_fact' | 'blank' | 'order' | 'unlike_terms' | 'no_working' | 'idea' | 'no_reason' | 'missing_idea' | 'formula' | 'unit' | 'other';
 export type FlagReason = 'runs_disagree' | 'unreadable' | 'method_not_in_scheme';
 export interface Question {
   id: string; number: number; title: string; text: string; topic: string; marks: number; answer: string; worked: string[];
@@ -15,6 +15,7 @@ export interface ResultAnswer {
   pupil_id: string; question_id: string; run_marks: number[]; suggested_marks: number;
   flag: { reason: FlagReason; detail: string } | null; sample: boolean; extra_sample: boolean;
   transcription: string[]; theme: Theme | null; error_line: number | null; feedback: Feedback; crop: string | null; line_boxes: Box[];
+  run_awarded?: string[][]; evidence?: { code: string; line: number }[];
 }
 export interface Summary { did_well: string; work_on: string; pattern: { text: string; question_ids: string[] } | null }
 export interface HandBack { reason: string }

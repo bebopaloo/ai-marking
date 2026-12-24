@@ -57,9 +57,9 @@ def write(folder: Path) -> None:
         (folder / f"{name}.json").write_bytes(TypeAdapter(type(items)).dump_json(items, indent=1) + b"\n")
 
 
-def collect(jobs: Path, folder: Path) -> list[Tidiness]:
+def collect(jobs: Path, folder: Path, pupils_file: Path | None = None) -> list[Tidiness]:
     """Joins the decisions of the jobs for the pupils of one set."""
-    pupils = TypeAdapter(list[Pupil]).validate_json((folder / "pupils.json").read_bytes())
+    pupils = TypeAdapter(list[Pupil]).validate_json((pupils_file or folder / "pupils.json").read_bytes())
     found = []
     for pupil in pupils:
         decision = Tidiness.model_validate_json((jobs / pupil.id / "tidiness.json").read_bytes())
@@ -119,6 +119,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("command", choices=["write", "collect", "report"])
     parser.add_argument("--dir", type=Path, default=ROOT / "data" / "hand-back", help="the set of papers")
     parser.add_argument("--jobs", type=Path, help="collect: the folder with one folder for each pupil")
+    parser.add_argument("--pupils", type=Path, help="collect: the pupils, if they are not in the set folder")
     parser.add_argument("--out", type=Path, default=ROOT / "docs" / "tidiness-report.md")
     args = parser.parse_args(argv)
     if args.command == "write":
@@ -126,7 +127,11 @@ def main(argv: list[str] | None = None) -> None:
     elif args.command == "collect":
         if not args.jobs:
             parser.error("collect needs --jobs")
-        back = [t.pupil_id for t in collect(args.jobs, args.dir) if t.level == TidinessLevel.VERY_MESSY]
+        back = [
+            t.pupil_id
+            for t in collect(args.jobs, args.dir, args.pupils)
+            if t.level == TidinessLevel.VERY_MESSY
+        ]
         print(f"Sent back: {', '.join(back) or 'none'}")
     else:
         args.out.write_text(report(ROOT / "data") + "\n", encoding="utf-8")

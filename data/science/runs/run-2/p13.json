@@ -1,0 +1,185 @@
+{
+ "pupil_id": "p13",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "chloroplasts"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You named a part that plant cells have and animal cells do not.",
+   "what_changed": "Your answer stops after the name, and the question has a second part.",
+   "hint": "What else does the question ask you to say about the part you chose?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The number stays the same because",
+    "[?] of fish"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the words before 'of fish' cannot be read with certainty. Line 1 is hard to read but says the number stays the same. Please check line 2 for any idea about fewer fish eating the water fleas.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You tried to give a reason as well as saying what happens.",
+   "what_changed": "The change is in your first line, where you decided what happens to the number of water fleas.",
+   "hint": "If most of the animals that eat the water fleas die, how does life change for the water fleas?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sodium chloride"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You gave the full chemical name of the salt that is made.",
+   "what_changed": "The question asks for two products, and your answer gives one.",
+   "hint": "When an acid reacts with an alkali, what else is made besides a salt?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which of the two solids could you make disappear into a liquid, and what could you do next?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2.4 − 4.0 = 1.6 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the mass using the two masses in the question, and you included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "they turn into a gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You said what the water particles change into.",
+   "what_changed": "Your answer gives the change, but not what happens to the particles on a warm day that lets it happen.",
+   "hint": "What does the warmth do to the particles before they leave the puddle?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "240 − 20 = 220",
+    "220 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": "You gave a correct unit for speed.",
+   "what_changed": "The change is in your first line, in the operation you chose to use with the distance and the time.",
+   "hint": "What does a speed in metres per second tell you about each single second?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "500 − 300 = [?]00 N forwards",
+    "The car speeds up"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the first digit of the result is unclear. It looks like a 1 or a 7 rather than a 2, so P1 is not awarded. Please check the page.",
+   "marks": 2,
+   "awarded": [
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You gave the direction of the force and said what happens to the speed of the car.",
+   "what_changed": "Check the number you got from your subtraction in the first line, and write it clearly.",
+   "hint": "How could you use addition to check your subtraction?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "What do muscles need more of when someone runs, and which process in cells provides it?"
+  }
+ ],
+ "summary": {
+  "did_well": "You knew key facts about plant cells and chemical names, and you included units in your calculations.",
+  "work_on": "Check that you answer every part of each question. Write a little more slowly, so that each letter and digit is clear.",
+  "pattern": {
+   "text": "Several answers give only part of what the question asks: the function, the second product, or the change in the particles is missing.",
+   "question_ids": [
+    "q1",
+    "q3",
+    "q6"
+   ]
+  }
+ }
+}

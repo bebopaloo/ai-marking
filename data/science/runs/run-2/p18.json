@@ -1,0 +1,225 @@
+{
+ "pupil_id": "p18",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "chloroplasts"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You named a part that plant cells have and animal cells do not.",
+   "what_changed": "Your answer stops after the name, but the question asks for a second thing.",
+   "hint": "What job does the part you named do for the cell?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "More water fleas. Not many fish are",
+    "left to eat them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what happens to the water fleas and linked it to the fish that eat them.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sodium chloride and water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both products, and you gave the full chemical name of the salt.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Add water and stir so the salt dissolves",
+    "Filter it to get the sand out",
+    "Heat it to evaporate the water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the steps in a clear order and said why you add water.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "mass of oxygen = 4.0 − 2.4",
+    "= 1.6 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your calculation clearly and included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The sun gives the particles energy.",
+    "Some leave the puddle and turn into gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained where the energy comes from and what happens to some of the particles.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "240 ÷ 20 = 12 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your division and gave a unit with your answer.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "200 N forwards"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You found the size of the resultant force and gave its direction.",
+   "what_changed": "Your answer stops before the last part of the question, about the car's speed.",
+   "hint": "What does a resultant force in that direction do to how fast the car moves?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "Her muscles are working harder. They",
+    "need more oxygen, so she breathes",
+    "faster and more oxygen goes into her",
+    "lungs. The heart pumps the blood",
+    "faster to get the oxygen to the",
+    "muscles. The muscles also make more",
+    "carbon dioxide and she has to breathe",
+    "it out."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "E1",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E4",
+     "line": 2
+    },
+    {
+     "code": "E5",
+     "line": 4
+    },
+    {
+     "code": "E6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You clearly linked faster breathing and a faster heart to getting oxygen to the muscles.",
+   "what_changed": "Your explanation follows the oxygen to the muscles, but does not go on to say how the muscles use it in respiration.",
+   "hint": "What happens in respiration, and why do working muscles need it?"
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear, correct steps in your calculations and practical method, and you explain cause and effect well.",
+  "work_on": "Check that you have answered every part of a question. In long answers, use the key science idea that the question names.",
+  "pattern": null
+ }
+}

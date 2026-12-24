@@ -1,0 +1,191 @@
+{
+ "pupil_id": "p30",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Chloroplasts. They absorb light",
+    "for photosynthesis"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a suitable part and explained clearly what it does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which living thing in this pond eats the other, and what changes for the one that gets eaten?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "1. sodium chloride",
+    "2. water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both products precisely and listed them clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Add water and stir to dissolve the salt",
+    "Heat it until the water evaporates"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You dissolved the salt and then used heat to get rid of the water.",
+   "what_changed": "A step is missing between dissolving the salt and heating.",
+   "hint": "What is still in your beaker with the salty water before you start to heat it?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "What goes into this reaction, what comes out, and how do their masses compare?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "They turn into a gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You said what state the water particles change into.",
+   "what_changed": "Your answer gives the result but leaves out what happens to the particles before that.",
+   "hint": "What does the warmth of the day do to the particles?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "240 ÷ 20"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You chose the right calculation using the distance and the time.",
+   "what_changed": "Your work stops before the calculation is finished and the answer is complete.",
+   "hint": "What does your calculation come to, and what is that number measured in?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "200 N forwards. It gets faster"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You gave the size of the force, its direction and what happens to the speed.",
+   "what_changed": null,
+   "hint": "How could you show which numbers you used to find the force?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "Her muscles need more energy when she is",
+    "running. The energy comes from breathing, so",
+    "she breathes more."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You explained that her muscles need more energy when she runs.",
+   "what_changed": "The idea about where the energy comes from is not right.",
+   "hint": "What process inside the muscle cells was the question asking you to use, and what does it need?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave precise names and clear explanations for plant cells and neutralisation, and good facts about the forces on the car.",
+  "work_on": "Practise how respiration and breathing are different, and check that each answer includes every step and your working.",
+  "pattern": null
+ }
+}

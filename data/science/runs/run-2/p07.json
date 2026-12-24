@@ -1,0 +1,216 @@
+{
+ "pupil_id": "p07",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "chloroplast",
+    "makes food for the plant using light"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a plant cell part and clearly said what job it does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The number of water fleas goes up",
+    "because there are less fish to eat them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what happens and gave a clear reason with 'because'.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sodium chloride",
+    "water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both products, using the full chemical name.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Put the mixture in water and stir it",
+    "The salt dissolves but the sand does not",
+    "Pour it through filter paper",
+    "Leave the salty water to evaporate"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described each step in a sensible order and said why the sand can be separated.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2.4 − 4.0 > −1.6 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You saw that the two masses need to be subtracted, and you showed your working.",
+   "what_changed": "Look at how you set up the subtraction, and what that did to your result.",
+   "hint": "Can a mass of a substance be less than zero?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "What might the warmth of the day do to the tiny particles in the puddle?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "speed = distance ÷ time",
+    "240 ÷ 20 = 12",
+    "12 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the formula, showed your working and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "500 − 300 = 200 N forwards",
+    "The car speeds up"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your calculation, gave the direction and said what happens to the speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "Her mussels are working harder so they need more",
+    "oxegen. She has to breath quicker to get more oxegen",
+    "in. Then her hart has to pump quicker to send the blud",
+    "with oxegen to her mussels."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E4",
+    "E5"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E4",
+     "line": 2
+    },
+    {
+     "code": "E5",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You explained how faster breathing and a quicker heart get oxygen to her muscles.",
+   "what_changed": "Your answer follows the oxygen to the muscles, but does not go on to what the muscles do with it.",
+   "hint": "What process happens inside the muscle cells, and what goes into it and comes out of it?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed clear working in speed and forces, and described how to separate a mixture step by step.",
+  "work_on": "Practise explaining what particles do when a liquid dries up. In long answers about the body, follow the science right through to what happens in the cells.",
+  "pattern": null
+ }
+}

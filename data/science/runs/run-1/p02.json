@@ -1,0 +1,243 @@
+{
+ "pupil_id": "p02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Cell wall",
+    "It supports the cell and keeps its shape"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a plant cell part and said clearly what it does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The number of water fleas goes up",
+    "because there are less fish to eat them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what happens and then gave a clear reason with 'because'.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sodium chloride and water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the full chemical names of both products.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Add water and stir so the salt dissolves",
+    "Filter it to get the sand out",
+    "Heat it to evaporate the water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the steps in a sensible order and said what each one is for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "4.0 − 2.4 = 1.4 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You chose to subtract the mass of magnesium from the mass of magnesium oxide.",
+   "what_changed": "The calculation went wrong when you worked out the subtraction.",
+   "hint": "How could you use addition to check your subtraction?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The particles get more energy and move",
+    "faster. They escape from the surface",
+    "and go into the air as a gas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both the energy of the particles and where they go.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "speed = distance ÷ time",
+    "240 ÷ 20 = 14",
+    "14 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You wrote the correct formula and gave the unit of speed.",
+   "what_changed": "The calculation went wrong when you did the division.",
+   "hint": "How could you use multiplication to check your division?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "500 − 300 = 100 N forwards",
+    "The car speeds up"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You gave the direction of the force and said what happens to the speed.",
+   "what_changed": "The calculation went wrong when you worked out the subtraction.",
+   "hint": "What do you get if you add your result back to the backwards force, and does it match the forwards force?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "Her muscles need more energy to run. The energy",
+    "is released by respiration, which uses oxygen and",
+    "glucose. Breathing faster gets more oxygen into",
+    "the blood. The heart beats faster so the blood",
+    "gets the oxygen to the muscles sooner. She also",
+    "breathes out more carbon dioxide."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 1
+    },
+    {
+     "code": "E3",
+     "line": 2
+    },
+    {
+     "code": "E4",
+     "line": 3
+    },
+    {
+     "code": "E5",
+     "line": 4
+    },
+    {
+     "code": "E6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked breathing, the heart and respiration in a clear chain of ideas.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain science ideas fully and clearly, and you choose the right method in calculations.",
+  "work_on": "Practise checking each calculation with the opposite operation before you move on.",
+  "pattern": {
+   "text": "The method is right but the arithmetic result is wrong in three calculations (subtraction, division, subtraction).",
+   "question_ids": [
+    "q5",
+    "q7",
+    "q8"
+   ]
+  }
+ }
+}

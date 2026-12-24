@@ -1,0 +1,2263 @@
+{
+ "note": "The answer key comes from planned mistakes in synthetic work. So these figures do not prove accuracy on real pupils' work.",
+ "model": "claude-sonnet-5-6",
+ "answers": 261,
+ "handed_back": [
+  "p13"
+ ],
+ "smudged_answers": 2,
+ "systems": {
+  "run_1": {
+   "marks": {
+    "exact": {
+     "count": 259,
+     "total": 261,
+     "share": 0.9923371647509579
+    },
+    "exact_or_accepted": {
+     "count": 259,
+     "total": 261,
+     "share": 0.9923371647509579
+    },
+    "mean_absolute_total_difference": 0.06896551724137931
+   },
+   "by_question": {
+    "q1": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q2": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q3": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q4": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q5": {
+     "exact": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "exact_or_accepted": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "mean_absolute_difference": 0.034482758620689655
+    },
+    "q6": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q7": {
+     "exact": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "exact_or_accepted": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "mean_absolute_difference": 0.034482758620689655
+    },
+    "q8": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q9": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    }
+   },
+   "theme": {
+    "count": 87,
+    "total": 113,
+    "share": 0.7699115044247787
+   },
+   "error_line": {
+    "count": 49,
+    "total": 52,
+    "share": 0.9423076923076923
+   },
+   "transcription": {
+    "answers": {
+     "count": 253,
+     "total": 261,
+     "share": 0.9693486590038314
+    },
+    "lines": {
+     "count": 556,
+     "total": 564,
+     "share": 0.9858156028368794
+    }
+   },
+   "leaks": []
+  },
+  "run_2": {
+   "marks": {
+    "exact": {
+     "count": 259,
+     "total": 261,
+     "share": 0.9923371647509579
+    },
+    "exact_or_accepted": {
+     "count": 259,
+     "total": 261,
+     "share": 0.9923371647509579
+    },
+    "mean_absolute_total_difference": 0.06896551724137931
+   },
+   "by_question": {
+    "q1": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q2": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q3": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q4": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q5": {
+     "exact": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "exact_or_accepted": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "mean_absolute_difference": 0.034482758620689655
+    },
+    "q6": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q7": {
+     "exact": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "exact_or_accepted": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "mean_absolute_difference": 0.034482758620689655
+    },
+    "q8": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q9": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    }
+   },
+   "theme": {
+    "count": 91,
+    "total": 113,
+    "share": 0.8053097345132744
+   },
+   "error_line": {
+    "count": 48,
+    "total": 52,
+    "share": 0.9230769230769231
+   },
+   "transcription": {
+    "answers": {
+     "count": 254,
+     "total": 261,
+     "share": 0.9731800766283525
+    },
+    "lines": {
+     "count": 557,
+     "total": 564,
+     "share": 0.9875886524822695
+    }
+   },
+   "leaks": []
+  },
+  "final": {
+   "marks": {
+    "exact": {
+     "count": 259,
+     "total": 261,
+     "share": 0.9923371647509579
+    },
+    "exact_or_accepted": {
+     "count": 259,
+     "total": 261,
+     "share": 0.9923371647509579
+    },
+    "mean_absolute_total_difference": 0.06896551724137931
+   },
+   "by_question": {
+    "q1": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q2": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q3": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q4": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q5": {
+     "exact": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "exact_or_accepted": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "mean_absolute_difference": 0.034482758620689655
+    },
+    "q6": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q7": {
+     "exact": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "exact_or_accepted": {
+      "count": 28,
+      "total": 29,
+      "share": 0.9655172413793104
+     },
+     "mean_absolute_difference": 0.034482758620689655
+    },
+    "q8": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q9": {
+     "exact": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 29,
+      "total": 29,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    }
+   },
+   "theme": {
+    "count": 87,
+    "total": 113,
+    "share": 0.7699115044247787
+   },
+   "error_line": {
+    "count": 49,
+    "total": 52,
+    "share": 0.9423076923076923
+   },
+   "transcription": {
+    "answers": {
+     "count": 253,
+     "total": 261,
+     "share": 0.9693486590038314
+    },
+    "lines": {
+     "count": 556,
+     "total": 564,
+     "share": 0.9858156028368794
+    }
+   },
+   "leaks": []
+  }
+ },
+ "between_runs": [
+  {
+   "runs": [
+    "run_1",
+    "run_2"
+   ],
+   "marks": {
+    "count": 261,
+    "total": 261,
+    "share": 1.0
+   },
+   "theme": {
+    "count": 251,
+    "total": 261,
+    "share": 0.9616858237547893
+   },
+   "error_line": {
+    "count": 253,
+    "total": 261,
+    "share": 0.9693486590038314
+   },
+   "transcription": {
+    "count": 258,
+    "total": 261,
+    "share": 0.9885057471264368
+   }
+  }
+ ],
+ "flags": {
+  "planned_caught": {
+   "count": 3,
+   "total": 4,
+   "share": 0.75
+  },
+  "planned_same_reason": {
+   "count": 3,
+   "total": 4,
+   "share": 0.75
+  },
+  "planned": [
+   {
+    "pupil_id": "p04",
+    "question_id": "q7",
+    "planned": "unreadable",
+    "raised": "unreadable"
+   },
+   {
+    "pupil_id": "p06",
+    "question_id": "q4",
+    "planned": "method_not_in_scheme",
+    "raised": "method_not_in_scheme"
+   },
+   {
+    "pupil_id": "p08",
+    "question_id": "q1",
+    "planned": "runs_disagree",
+    "raised": null
+   },
+   {
+    "pupil_id": "p21",
+    "question_id": "q5",
+    "planned": "unreadable",
+    "raised": "unreadable"
+   }
+  ],
+  "extra": [],
+  "flagged": 3,
+  "sample": 3,
+  "extra_sample": 2,
+  "workload": {
+   "count": 6,
+   "total": 261,
+   "share": 0.022988505747126436
+  },
+  "wrong_marks": 2,
+  "wrong_marks_not_checked": []
+ },
+ "patterns": {
+  "planned": [
+   {
+    "pupil_id": "p01",
+    "planned_text": "The direction or the sign is lost. The methods are correct.",
+    "planned_question_ids": [
+     "q5",
+     "q8"
+    ],
+    "found": {
+     "run_1": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "run_2": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "final": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p02",
+    "planned_text": "Correct methods with small arithmetic slips in the calculations.",
+    "planned_question_ids": [
+     "q5",
+     "q7",
+     "q8"
+    ],
+    "found": {
+     "run_1": {
+      "text": "The method is right but the arithmetic result is wrong in three calculations (subtraction, division, subtraction).",
+      "question_ids": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "shared": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "overlap": 1.0
+     },
+     "run_2": {
+      "text": "The method is correct but the arithmetic goes wrong in three calculation questions.",
+      "question_ids": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "shared": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "overlap": 1.0
+     },
+     "final": {
+      "text": "The method is right but the arithmetic result is wrong in three calculations (subtraction, division, subtraction).",
+      "question_ids": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "shared": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "overlap": 1.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p03",
+    "planned_text": "Gives correct facts without a reason or a function.",
+    "planned_question_ids": [
+     "q1",
+     "q2",
+     "q6",
+     "q9"
+    ],
+    "found": {
+     "run_1": {
+      "text": "Explanations often give what happens or the first part only, and leave out the reason or the second idea.",
+      "question_ids": [
+       "q1",
+       "q2",
+       "q6",
+       "q9"
+      ],
+      "shared": [
+       "q1",
+       "q2",
+       "q6",
+       "q9"
+      ],
+      "overlap": 1.0
+     },
+     "run_2": {
+      "text": "Explanation questions get a statement of what happens without the reason or mechanism.",
+      "question_ids": [
+       "q2",
+       "q6",
+       "q9"
+      ],
+      "shared": [
+       "q2",
+       "q6",
+       "q9"
+      ],
+      "overlap": 0.75
+     },
+     "final": {
+      "text": "Explanations often give what happens or the first part only, and leave out the reason or the second idea.",
+      "question_ids": [
+       "q1",
+       "q2",
+       "q6",
+       "q9"
+      ],
+      "shared": [
+       "q1",
+       "q2",
+       "q6",
+       "q9"
+      ],
+      "overlap": 1.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p04",
+    "planned_text": "Starts well, then leaves the last long questions blank.",
+    "planned_question_ids": [
+     "q8",
+     "q9"
+    ],
+    "found": {
+     "run_1": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "run_2": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "final": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p05",
+    "planned_text": "Adds or subtracts where the problem needs another method.",
+    "planned_question_ids": [
+     "q5",
+     "q7",
+     "q8"
+    ],
+    "found": {
+     "run_1": {
+      "text": "In three calculations, the values are combined with the wrong operation: masses added, speed found by subtracting, and opposing forces added.",
+      "question_ids": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "shared": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "overlap": 1.0
+     },
+     "run_2": {
+      "text": "In calculations, values are added or subtracted in a way that does not match how the quantities are related.",
+      "question_ids": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "shared": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "overlap": 1.0
+     },
+     "final": {
+      "text": "In three calculations, the values are combined with the wrong operation: masses added, speed found by subtracting, and opposing forces added.",
+      "question_ids": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "shared": [
+       "q5",
+       "q7",
+       "q8"
+      ],
+      "overlap": 1.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p06",
+    "planned_text": "Uses a valid method that the mark scheme does not list.",
+    "planned_question_ids": [
+     "q4"
+    ],
+    "found": {
+     "run_1": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "run_2": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "final": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     }
+    }
+   }
+  ],
+  "unplanned": {
+   "run_1": [
+    "p08",
+    "p14",
+    "p18",
+    "p20",
+    "p22",
+    "p23",
+    "p25",
+    "p27",
+    "p29"
+   ],
+   "run_2": [
+    "p08",
+    "p14",
+    "p20",
+    "p22",
+    "p23",
+    "p25",
+    "p27",
+    "p29"
+   ],
+   "final": [
+    "p08",
+    "p14",
+    "p18",
+    "p20",
+    "p22",
+    "p23",
+    "p25",
+    "p27",
+    "p29"
+   ]
+  }
+ },
+ "long": {
+  "answers": 29,
+  "systems": {
+   "run_1": {
+    "exact": {
+     "count": 29,
+     "total": 29,
+     "share": 1.0
+    },
+    "exact_or_accepted": {
+     "count": 29,
+     "total": 29,
+     "share": 1.0
+    },
+    "within_one": {
+     "count": 29,
+     "total": 29,
+     "share": 1.0
+    },
+    "mean_difference": 0.0,
+    "points": {
+     "count": 174,
+     "total": 174,
+     "share": 1.0
+    },
+    "by_point": {
+     "E1": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E2": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E3": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E4": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E5": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E6": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     }
+    }
+   },
+   "run_2": {
+    "exact": {
+     "count": 29,
+     "total": 29,
+     "share": 1.0
+    },
+    "exact_or_accepted": {
+     "count": 29,
+     "total": 29,
+     "share": 1.0
+    },
+    "within_one": {
+     "count": 29,
+     "total": 29,
+     "share": 1.0
+    },
+    "mean_difference": 0.0,
+    "points": {
+     "count": 174,
+     "total": 174,
+     "share": 1.0
+    },
+    "by_point": {
+     "E1": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E2": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E3": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E4": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E5": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     },
+     "E6": {
+      "right": 29,
+      "extra": 0,
+      "missed": 0
+     }
+    }
+   }
+  },
+  "between_runs": {
+   "marks": {
+    "count": 29,
+    "total": 29,
+    "share": 1.0
+   },
+   "points": {
+    "count": 174,
+    "total": 174,
+    "share": 1.0
+   }
+  },
+  "wrong_with_no_flag": [],
+  "teacher_checks_all": false,
+  "disputes": []
+ },
+ "disagreements": [
+  {
+   "pupil_id": "p01",
+   "question_id": "q8",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": "sign",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "idea",
+    "final": "idea"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "500 \u2212 300 = 200 N backwards",
+    "The car speeds up"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p03",
+   "question_id": "q1",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "Cell wall"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p03",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "no_reason",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "The particles go into the air"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p04",
+   "question_id": "q7",
+   "planned_marks": 3,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": null,
+   "themes": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "marks",
+    "reading"
+   ],
+   "check": "unreadable",
+   "lines": [
+    "240 \u00f7 20",
+    "= 12 m/s"
+   ],
+   "read": {
+    "run_1": [
+     "240 \u00f7 20",
+     "= 1[?] m/s"
+    ],
+    "run_2": [
+     "240 \u00f7 20",
+     "= 1[?] m/s"
+    ],
+    "final": [
+     "240 \u00f7 20",
+     "= 1[?] m/s"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p05",
+   "question_id": "q5",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "additive",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "additive",
+    "final": "idea"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "2.4 + 4.0 = 6.4 g"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p05",
+   "question_id": "q7",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "additive",
+   "themes": {
+    "run_1": "formula",
+    "run_2": "formula",
+    "final": "formula"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "240 \u2212 20 = 220",
+    "220 m/s"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p05",
+   "question_id": "q8",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": "additive",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "additive",
+    "final": "idea"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "500 + 300 = 800 N forwards",
+    "The car speeds up"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p07",
+   "question_id": "q5",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "sign",
+   "themes": {
+    "run_1": "sign",
+    "run_2": "sign",
+    "final": "sign"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": null,
+   "lines": [
+    "2.4 \u2212 4.0 = \u22121.6 g"
+   ],
+   "read": {
+    "run_2": [
+     "2.4 \u2212 4.0 > \u22121.6 g"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p08",
+   "question_id": "q1",
+   "planned_marks": 2,
+   "accepted_marks": [
+    1
+   ],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": null,
+   "themes": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": null,
+   "lines": [
+    "Cell wall. It protects the cell"
+   ],
+   "read": {
+    "run_1": [
+     "Cell wall It protects the cell"
+    ],
+    "final": [
+     "Cell wall It protects the cell"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p08",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "missing_idea",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 2,
+    "run_2": null,
+    "final": 2
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "The particles move faster because",
+    "they are warmer"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p08",
+   "question_id": "q9",
+   "planned_marks": 3,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 3,
+    "run_2": 3,
+    "final": 3
+   },
+   "planned_theme": "idea",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "idea",
+    "final": "idea"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": null,
+   "lines": [
+    "Respiration is when you breathe in and out. Her",
+    "respiration goes up because her muscles need",
+    "more energy. She gets more oxygen in her lungs",
+    "when she breathes faster. Her heart goes",
+    "faster to push the oxygen in the blood to her",
+    "muscles faster."
+   ],
+   "read": {
+    "run_1": [
+     "Respiration is when you breathe in and out. Her",
+     "respiration goes up because her muscles need",
+     "more energy. She gets more oxygen to her lungs",
+     "when she breathes faster. Her heart goes",
+     "faster to push the oxygen in the blood to her",
+     "muscles faster."
+    ],
+    "run_2": [
+     "Respiration is when you breathe in and out. Her",
+     "respiration goes up because her muscles need",
+     "more energy. She gets more oxygen to her lungs",
+     "when she breathes faster. Her heart goes",
+     "faster to push the oxygen in the blood to her",
+     "muscles faster."
+    ],
+    "final": [
+     "Respiration is when you breathe in and out. Her",
+     "respiration goes up because her muscles need",
+     "more energy. She gets more oxygen to her lungs",
+     "when she breathes faster. Her heart goes",
+     "faster to push the oxygen in the blood to her",
+     "muscles faster."
+    ]
+   }
+  },
+  {
+   "pupil_id": "p11",
+   "question_id": "q8",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": "sign",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "idea",
+    "final": "idea"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "500 \u2212 300 = 200 N backwards",
+    "The car speeds up"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p14",
+   "question_id": "q1",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme",
+    "reading"
+   ],
+   "check": null,
+   "lines": [
+    "chloroplasts"
+   ],
+   "read": {
+    "run_1": [
+     "chlaroplasts"
+    ],
+    "final": [
+     "chlaroplasts"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p14",
+   "question_id": "q8",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "200 N forwards"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p14",
+   "question_id": "q9",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "idea",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme",
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "She is nervous at the start of the race.",
+    "When you are nervous your heart goes",
+    "faster and you breathe faster."
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p17",
+   "question_id": "q1",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": null,
+   "themes": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": null,
+   "lines": [
+    "Large vacuole, it is full of cell sap",
+    "and keeps the cell firm"
+   ],
+   "read": {
+    "run_1": [
+     "Large vacuole. it is full of cell sap",
+     "and keeps the cell firm"
+    ],
+    "run_2": [
+     "Large vacuole. it is full of cell sap",
+     "and keeps the cell firm"
+    ],
+    "final": [
+     "Large vacuole. it is full of cell sap",
+     "and keeps the cell firm"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p18",
+   "question_id": "q1",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "chloroplasts"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p18",
+   "question_id": "q8",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "200 N forwards"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p19",
+   "question_id": "q1",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": null,
+   "themes": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": null,
+   "lines": [
+    "The cell wall. It makes the cell strong"
+   ],
+   "read": {
+    "run_1": [
+     "The cell wall It makes the cell strong"
+    ],
+    "run_2": [
+     "The cell wall It makes the cell strong"
+    ],
+    "final": [
+     "The cell wall It makes the cell strong"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p19",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "no_reason",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "The particles go into the air"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p19",
+   "question_id": "q9",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": "idea",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "idea",
+    "final": "idea"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 3,
+    "run_2": 3,
+    "final": 3
+   },
+   "differs": [
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "Her muscles are working hard. She breathes faster",
+    "to get more oxygen into her lungs. Her heart beats",
+    "faster because it is making new blood for her."
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p20",
+   "question_id": "q8",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": "idea",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "idea",
+    "final": "idea"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": null,
+   "lines": [
+    "500 \u2212 300 = 200 N forwards",
+    "The car stays at the same speed"
+   ],
+   "read": {
+    "run_1": [
+     "500 - 300 < 200 N forwards",
+     "The car stays at the same speed"
+    ],
+    "run_2": [
+     "500 - 300 < 200 N forwards",
+     "The car stays at the same speed"
+    ],
+    "final": [
+     "500 - 300 < 200 N forwards",
+     "The car stays at the same speed"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p21",
+   "question_id": "q5",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": null,
+   "themes": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "marks",
+    "reading"
+   ],
+   "check": "unreadable",
+   "lines": [
+    "4.0 \u2212 2.4 = 1.6 g"
+   ],
+   "read": {
+    "run_1": [
+     "4.0 \u2212 2.4 = 1.[?] g"
+    ],
+    "run_2": [
+     "4.0 \u2212 2.4 = 1.[?] g"
+    ],
+    "final": [
+     "4.0 \u2212 2.4 = 1.[?] g"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p21",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "stopped_early",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": 2,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": "sample",
+   "lines": [
+    "The particles move faster because",
+    "they are warmer"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p22",
+   "question_id": "q1",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "Cell wall"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p22",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "no_reason",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "The particles go into the air"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p23",
+   "question_id": "q1",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": "sample",
+   "lines": [
+    "Cell wall"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p23",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [
+    0
+   ],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "no_reason",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "They turn into a gas"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p23",
+   "question_id": "q9",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "idea",
+   "themes": {
+    "run_1": "idea",
+    "run_2": "idea",
+    "final": "idea"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 2,
+    "run_2": 3,
+    "final": 2
+   },
+   "differs": [
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "Her heart beats faster to pump more blood with",
+    "oxygen to her legs. Her breathing goes up",
+    "because her heart is pushing on her lungs."
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p24",
+   "question_id": "q3",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "idea",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme",
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "salt and water"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p24",
+   "question_id": "q9",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "no_reason",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "no_reason",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "This is because when you run in a race your body",
+    "is doing a lot more than when you are just sitting",
+    "down. Her muscles are working much harder than",
+    "normal. You can feel your heart going and you can",
+    "feel your breathing going, and both of them go up",
+    "a lot. The faster you run the more they go up.",
+    "After the race they go back down again when you",
+    "have had a rest."
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p25",
+   "question_id": "q1",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "Cell wall"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p26",
+   "question_id": "q3",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "missing_idea",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": null,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "sodium chloride"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p27",
+   "question_id": "q8",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "500 \u2212 300 = 200 N"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p28",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "no_reason",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "The particles go into the air"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p29",
+   "question_id": "q1",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "missing_idea",
+   "themes": {
+    "run_1": "stopped_early",
+    "run_2": "stopped_early",
+    "final": "stopped_early"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "chloroplasts"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p30",
+   "question_id": "q6",
+   "planned_marks": 1,
+   "accepted_marks": [
+    0
+   ],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "no_reason",
+   "themes": {
+    "run_1": "missing_idea",
+    "run_2": "missing_idea",
+    "final": "missing_idea"
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "They turn into a gas"
+   ],
+   "read": {}
+  }
+ ]
+}

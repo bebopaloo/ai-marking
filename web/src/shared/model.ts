@@ -77,7 +77,7 @@ export class ClassModel {
 
 /** Makes typed maths comparable: case, spaces, units and different minus or times signs do not matter. */
 export const normaliseAnswer = (s: string) =>
-  s.toLowerCase().replace(/[−–]/g, '-').replace(/[×*]/g, 'x').replace(/²/g, '^2').replace(/³/g, '^3').replace(/[\s£°]/g, '').replace(/(cm|g|miles|visits)$/, '');
+  s.trim().toLowerCase().replace(/\.$/, '').replace(/[−–]/g, '-').replace(/[×*]/g, 'x').replace(/²/g, '^2').replace(/³/g, '^3').replace(/[\s£°]/g, '').replace(/(cm|g|miles|visits)$/, '');
 export const checkPractice = (q: Question, value: string): 'empty' | 'correct' | 'wrong' => {
   const v = normaliseAnswer(value);
   return !v ? 'empty' : q.practice.accepted.some((a) => normaliseAnswer(a) === v) ? 'correct' : 'wrong';

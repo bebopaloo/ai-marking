@@ -54,6 +54,15 @@ THEMES = [
         (Theme.ORDER, "Works in the wrong order", "Underline the multiplication before you start."),
         (Theme.UNLIKE_TERMS, "Combines unlike terms", "Collect the x terms and the numbers separately."),
         (Theme.NO_WORKING, "Shows no working", "Write one line of working for each step."),
+        (Theme.IDEA, "Has a wrong science idea", "Write the correct idea in one sentence, then use it."),
+        (Theme.NO_REASON, "Gives no reason", "Add the word 'because' and finish the sentence."),
+        (
+            Theme.MISSING_IDEA,
+            "Leaves out an idea",
+            "Count the marks. Then check that you have one idea for each mark.",
+        ),
+        (Theme.FORMULA, "Uses the wrong formula", "Write the formula in words before you use the numbers."),
+        (Theme.UNIT, "Wrong or missing unit", "Write the unit next to every number in your working."),
         (Theme.OTHER, "Other mistakes", "Check each step against the question."),
     ]
 ]
@@ -151,6 +160,7 @@ def build_results(
     seed: int = 0,
     tidy_example: TidyExample | None = None,
     tidiness: list[Tidiness] | None = None,
+    crop_folder: str = "crops",
 ) -> Results:
     """Run 1 gives the suggested marks. With crops_dir, a crop path is set only if the image is there."""
     if not runs:
@@ -190,12 +200,14 @@ def build_results(
                     question_id=question.id,
                     run_marks=[a.marks for a in answers],
                     suggested_marks=first.marks,
+                    run_awarded=[a.awarded for a in answers],
+                    evidence=first.evidence,
                     flag=_flag(answers),
                     transcription=first.transcription,
                     theme=first.theme,
                     error_line=first.error_line,
                     feedback=_feedback(answers, question),
-                    crop=f"crops/{name}" if has_crop else None,
+                    crop=f"{crop_folder}/{name}" if has_crop else None,
                     line_boxes=box.lines if lines_match else [],
                 )
             )
@@ -242,6 +254,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--tidy-example", type=Path, help="the file that marking.tidy writes")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--crop-folder", default="crops", help="the name of the image folder in the app")
     args = parser.parse_args(argv)
     results = build_results(
         Assignment.model_validate_json(args.assignment.read_text()),
@@ -252,6 +265,7 @@ def main(argv: list[str] | None = None) -> None:
         args.seed,
         TidyExample.model_validate_json(args.tidy_example.read_text()) if args.tidy_example else None,
         TypeAdapter(list[Tidiness]).validate_json(args.tidiness.read_text()) if args.tidiness else None,
+        args.crop_folder,
     )
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(results.model_dump_json(indent=1) + "\n")

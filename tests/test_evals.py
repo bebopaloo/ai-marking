@@ -1,11 +1,12 @@
 import json
 import random
+from pathlib import Path
 
 import pytest
 from pydantic import TypeAdapter
 from test_results import ANSWERS, ASSIGNMENT, FIXTURES, build, change, make_run
 
-from marking.contracts import AnswerKey, Assignment, HandBack, Pattern, Pupil, PupilAnswer
+from marking.contracts import AnswerKey, Assignment, HandBack, Pattern, Pupil, PupilAnswer, Results
 from marking.evals import evaluate, leaks_answer, main, render_markdown
 from marking.results import build_results, load_runs
 
@@ -163,3 +164,24 @@ def test_a_paper_that_goes_back_is_not_measured():
     assert report["answers"] == before["answers"] - len(QUESTIONS)
     assert report["flags"]["wrong_marks"] == 0
     assert paper.pupil.id in render_markdown(report).split("## Agreement")[0]
+
+
+def test_the_long_answers_are_measured_point_by_point():
+    root = Path(__file__).parents[1]
+    data = root / "data" / "science"
+    key = AnswerKey.model_validate_json((data / "key.json").read_bytes())
+    answers = TypeAdapter(list[PupilAnswer]).validate_json((data / "answers.json").read_bytes())
+    results = Results.model_validate_json((root / "web" / "public" / "data" / "science.json").read_bytes())
+    runs = load_runs(data / "runs")
+    assert evaluate(key, answers, runs, results)["long"]["wrong_with_no_flag"] == []
+    # One point too many in both runs, for two pupils: nobody would see it.
+    for pupil in ("p03", "p11"):
+        for run in runs:
+            marked = next(a for a in run[pupil].answers if a.question_id == "q9")
+            marked.awarded.append("E6")
+            marked.marks += 1
+        next(a for a in results.answers if (a.pupil_id, a.question_id) == (pupil, "q9")).suggested_marks += 1
+    long = evaluate(key, answers, runs, results)["long"]
+    assert long["wrong_with_no_flag"] == ["p03", "p11"] and long["teacher_checks_all"]
+    assert long["systems"]["run_1"]["by_point"]["E6"] == {"right": 27, "extra": 2, "missed": 0}
+    assert long["systems"]["run_2"]["exact"]["count"] == 27

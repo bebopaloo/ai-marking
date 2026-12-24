@@ -1,0 +1,235 @@
+{
+ "pupil_id": "p22",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Cell wall"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 1,
+   "went_well": "You named a part that plant cells have and animal cells do not.",
+   "what_changed": "Your answer stops after the name, but the question also asks about the part's job.",
+   "hint": "How does this part help the plant cell?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It goes up because fewer fish",
+    "are eating the water fleas"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what happens and gave a clear reason for it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Water and sodium chloride"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both products using precise names.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "1. Dissolve the salt in hot water",
+    "2. Filter out the sand",
+    "3. Boil off the water, salt is left"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your numbered steps are clear and in a sensible order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "4.0 − 2.4 = 1.4 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You chose to subtract the masses, showed your working and gave a unit.",
+   "what_changed": "Your method is right, but the calculation went wrong when you worked out the subtraction.",
+   "hint": "How could you use addition to check your result against the two masses in the question?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The particles go into the air"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You said where the water particles go.",
+   "what_changed": "Your answer says where the particles go, but not what changes for them on a warm day before that.",
+   "hint": "What does warmth do to the particles that lets them get away?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "speed = distance ÷ time",
+    "240 ÷ 20 = 12",
+    "12 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the formula first, then showed your working and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "200 N forwards. It gets faster"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts: the size of the force, its direction and what happens to the speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "When you run your muscles are working",
+    "harder and need more energy. The energy is",
+    "released in respiration, when glucose reacts",
+    "with oxygen. So she breathes quicker to get",
+    "more oxygen into her blood, and her heart",
+    "beats quicker to carry the oxygen to her leg",
+    "muscles faster."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "E3",
+     "line": 3
+    },
+    {
+     "code": "E4",
+     "line": 4
+    },
+    {
+     "code": "E5",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "missing_idea",
+   "error_line": null,
+   "went_well": "You linked the need for energy to respiration, breathing and the heart in a clear chain.",
+   "what_changed": "Your explanation follows what goes to the muscles, but not what respiration produces.",
+   "hint": "Besides releasing energy, what does respiration make, and what happens to it?"
+  }
+ ],
+ "summary": {
+  "did_well": "You set out steps and calculations clearly, and you explain the salt separation and the forces question well.",
+  "work_on": "In explanations, check that you cover every part of the question and every stage of the process. Check subtractions before you move on.",
+  "pattern": {
+   "text": "Explanations are correct as far as they go but leave out a needed part.",
+   "question_ids": [
+    "q1",
+    "q6",
+    "q9"
+   ]
+  }
+ }
+}

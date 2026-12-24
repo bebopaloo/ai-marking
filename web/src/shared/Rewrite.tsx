@@ -10,7 +10,7 @@ export function Rewrite({ model, pupil }: { model: ClassModel; pupil: Pupil }) {
   const page = own.find((a) => a.flag?.reason === 'unreadable') ?? own[0];
   return (
     <div className="rewrite stack">
-      <p>We could not read enough of your page to mark it fairly. This is about the writing, not about your maths.</p>
+      <p>We could not read enough of your page to mark it fairly. This is about the writing, not about your answers.</p>
       <p><strong>Please write your answers again on a new sheet, and give it to {teacher}.</strong></p>
       <div className="rewrite-pair">
         {page && (

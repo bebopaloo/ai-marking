@@ -2,7 +2,7 @@
 
 A short paper about a prototype. The prototype illustrates a possible solution and a route to build it. It does not prove that the approach works with real pupils.
 
-The prototype covers one Year 9 maths homework for an invented class. A second, harder set of answers tests where the marking breaks. No real pupil's work appears in it.
+The prototype covers two Year 9 homeworks for one invented class: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it.
 
 ## 1. The problem
 
@@ -34,11 +34,13 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 **A synthetic class.** The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.
 
-**Page images.** Code draws each pupil's answers onto worksheet pages, one pen stroke at a time. Each pupil has their own letter shapes, slant, spacing and pen, so no two pupils write alike. A setting makes the writing neater or messier. Two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.
+**A second subject.** The same 30 pupils also have a science homework, with another teacher. It has 9 questions worth 25 marks, on key stage 3 units in biology, chemistry and physics. Eight questions are short. The last one asks for a written explanation worth 6 marks: how faster breathing and a faster heart help a runner's muscles. Its mark scheme has six points, one for each idea. The class gave 28 different answers to it, and two pupils left it blank.
 
-**A reusable marking skill.** The marking instructions live in one folder, `skills/mark-homework/`. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.
+**Page images.** Code draws each pupil's answers onto worksheet pages, one pen stroke at a time. Each pupil has their own letter shapes, slant, spacing and pen, so no two pupils write alike. A setting makes the writing neater or messier. In each homework, two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.
 
-**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 14 for the class and 14 for the hard test. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 28 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check and the test of a second AI in section 4. We checked the logs of the second test too, and no agent opened a file outside its own job.
+**A reusable marking skill.** The marking instructions live in one folder, `skills/mark-homework/`. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme. For science we also added five names for mistakes, and a short part on long written answers. For each point that it awards in a long answer, the marker must name the line that earns it.
+
+**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 14 for the maths class, 14 for the hard test and 12 for science. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 40 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Another saved enlarged parts of its own pages in a different folder. Other agents did the tidiness check and the test of a second AI in section 4. We checked the logs of the second test too, and no agent opened a file outside its own job.
 
 **Two independent runs.** Claude marks each pupil's work twice. The second run does not see the first.
 
@@ -76,11 +78,11 @@ One limit follows from the static design. The data file holds the correct answer
 
 ## 4. Results
 
-We compare the marks from the runs with the planned answer key. The marker does not see the key. There are two sets: the class of 30, and a harder set that we built to make the marking fail. The figures describe these synthetic sets and no more.
+We compare the marks from the runs with the planned answer key. The marker does not see the key. There are three sets: the maths homework of the class, a harder set that we built to make the marking fail, and the science homework of the class. The figures describe these synthetic sets and no more.
 
 The most important figure is the number of **missed** marks. A missed mark is a wrong mark that no flag brings to the teacher. A flagged mark can be wrong too, but the teacher sees it before the pupil does.
 
-### The class
+### The class: maths
 
 | Measure | Result | What it means |
 |---|---|---|
@@ -194,9 +196,37 @@ We tested it on two kinds of mistake. Code planted 48 wrong marks among the mark
 
 The app has an exercise, "Catch the AI", with eight of these marks. The reader can try to find the wrong ones, and then compare the result with the verifier's.
 
+### The science homework, with a long written answer
+
+| Measure | Result |
+|---|---|
+| Papers sent back | 1 of 30, the very messy one |
+| Exact agreement | 259 of 261 (99%) |
+| Missed marks | 0. The flags caught both wrong marks |
+| Agreement between runs | 261 of 261 |
+| Teacher workload | 6 of 261 (2.3%) |
+| Planned flags caught | 3 of 4 |
+| Extra flags | 0 |
+| Theme agreement | 87 of 113 (77%) |
+| Answer leaks | 0 found |
+
+All the figures after the first row cover the 29 papers that did not go back. The two wrong marks are the two smudged answers. The marker could not read a digit, so it kept back one mark and asked the teacher to look.
+
+**The long answer got a perfect score.** Both runs gave the planned mark for all 29 long answers, one of them blank. They also agreed with the key on every one of the 174 scheme points. The marker awarded all six ideas in a very short answer, and one idea in a very long one. It accepted an answer with many spelling mistakes. It refused "respiration makes energy", as the scheme asks. It also named a line for every point that it awarded, and the teacher sees these lines on the page. A simple word check found the right idea at each one.
+
+**This score says more about the test than about the marker.** Each invented answer either states an idea clearly or leaves it out. Real pupils write sentences that are half right, and two teachers can fairly disagree about them. Claude wrote these answers and the key, and another Claude agent checked the key. So the marks had few places to go wrong. We learned this lesson once before, when a clean maths class also gave a perfect score. The next test needs real written answers that several teachers have marked.
+
+**The rule for the app did not apply.** Before the runs, we decided that the teacher must check every long answer if more than one had a missed mark. None did, so the app adds no extra check. We would not make that choice for real pupils on this evidence.
+
+**Names for mistakes got worse.** The marker chose the planned name for 77% of the mistakes, against 95% in maths. In 19 of the 26 differences, the cause is three names that overlap: "stops one step early", "leaves out an idea" and "gives no reason". A pupil who writes only "Cell wall" could fit two of them. This is a fault in our list, not only in the marker. The list needs fewer names with clear borders.
+
+**Some patterns need two subjects.** In science, the marker reported three of the six designed patterns. The other three had only one or two examples in this homework, and our instructions ask for three. One pupil leaves the last two questions blank in both subjects, but no single homework holds enough evidence to say so. The marker also reported patterns for nine other pupils. Each one rests on at least three planned mistakes.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
+
+For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.
 
 ### Other lessons
 
@@ -216,7 +246,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | The tidiness check could be unfair to pupils who find handwriting hard. | Compare its decisions with several teachers. Count who gets papers back. Agree other ways to hand in work, such as typing, before any pupil needs them. Let the teacher ask for a clearer photo first. |
 | Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan. | Mark real scans with consent, from phones and school scanners. Include arrows, diagrams and work in the margin. |
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
-| There is one homework and one subject. | Test more homeworks, year groups and subjects, including long written answers. Set a pass level for each before the test. |
+| There are two homeworks, and only one long written question. Its invented answers are clearer than real ones. | Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
 | Pupils' work is personal data about children, and UK GDPR applies. | Complete a data protection impact assessment before any real data. Set the lawful basis, retention, deletion, processor terms and where data goes. Remove names before marking. |
@@ -249,4 +279,4 @@ A person made the decisions on the product and its rules. These include that the
 
 ## Credits
 
-The question topics follow maths units by [Oak National Academy](https://www.thenational.academy/), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The questions are our own. The handwriting is our own code. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
+The question topics follow maths and science units by [Oak National Academy](https://www.thenational.academy/), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The questions are our own. The handwriting is our own code. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).

@@ -4,6 +4,8 @@ import { href } from '../shared/route';
 import type { ResultAnswer } from '../shared/types';
 
 export const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+/** A long correct answer ends with a full stop of its own. */
+export const sentence = (text: string) => (text.endsWith('.') ? text : `${text}.`);
 export const reviewHref = (a: ResultAnswer) => href('teacher', 'review', a.pupil_id, a.question_id);
 export const answerHref = (pupilId: string, questionId: string) => href('teacher', 'answer', pupilId, questionId);
 export const handBackHref = (pupilId: string) => href('teacher', 'hand-back', pupilId);

@@ -1,6 +1,6 @@
 # AI marking with the teacher in charge
 
-A prototype. AI marks a maths homework, the teacher decides and releases, and the pupil gets a next step.
+A prototype. AI marks a maths homework and a science homework, the teacher decides and releases, and the pupil gets a next step.
 The app is static: it shows saved marks from real Claude runs.
 
 ## Aim and limits
@@ -8,7 +8,7 @@ The app is static: it shows saved marks from real Claude runs.
 The aim is to illustrate a possible solution and a route to build it. It does not prove that the approach works.
 
 - The class, the pupils and their work are invented. Code draws the handwriting.
-- There is one homework, in one subject.
+- There are two homeworks, and only one long written question.
 - No teacher or pupil has used it.
 - The app has no server. Its data file holds the correct answers and the teacher's information.
 
@@ -90,6 +90,30 @@ uv run python -m marking.evals --key data/class/key.json --answers data/class/an
   --out-md docs/eval-report.md --out-json docs/eval-report.json
 ```
 
+**Science.** The same pupils write the science homework. Make their answers and the key, then draw the pages:
+
+```sh
+uv run python -m marking.science_class
+uv run python -m marking.pages --assignment data/science/assignment.json --pupils data/class/pupils.json \
+  --answers data/science/answers.json --writers data/class/writers.json \
+  --out data/science/pages --crops web/public/data/science
+```
+
+Mark the pages in two runs, as for maths. To prepare the jobs, use `--pages data/science/pages` and
+`--assignment data/science/assignment.json`. To collect them, use `--runs data/science/runs`.
+Then join the runs and measure the marks:
+
+```sh
+uv run python -m marking.results --assignment data/science/assignment.json --pupils data/class/pupils.json \
+  --runs-dir data/science/runs --boxes data/science/pages/boxes.json \
+  --crops web/public/data/science/crops --crop-folder science/crops \
+  --tidiness data/science/tidiness.json \
+  --tidy-example data/science/tidy-example.json --out web/public/data/science.json --seed 2027
+uv run python -m marking.evals --key data/science/key.json --answers data/science/answers.json \
+  --runs-dir data/science/runs --results web/public/data/science.json \
+  --out-md docs/science-report.md --out-json docs/science-report.json
+```
+
 **Hard test.** Make the 38 hard scripts and their key, then draw their pages:
 
 ```sh
@@ -111,6 +135,7 @@ An agent writes `tidiness.json` in each folder. Then collect the decisions, and 
 
 ```sh
 uv run python -m marking.tidiness collect --jobs <folder> --dir data/class
+uv run python -m marking.tidiness collect --jobs <folder> --dir data/science --pupils data/class/pupils.json
 uv run python -m marking.tidy
 ```
 
@@ -163,6 +188,7 @@ The build fails until the two agree.
 | `skills/mark-homework/` | the marking instructions, which you can use again |
 | `data/` | the homework, the class, the answer key, the pages and the marking runs |
 | `skills/check-tidiness/` | the instructions for the check before the marking |
+| `data/science/` | the science homework: its questions, answers, key, pages and marking runs |
 | `data/hard/` | the hard test: its scripts, key, pages and marking runs |
 | `skills/verify-marks/`, `skills/settle-dispute/` | the instructions for the test of a second AI |
 | `data/verify/` | the planted marks, the checks and the settled disputes |

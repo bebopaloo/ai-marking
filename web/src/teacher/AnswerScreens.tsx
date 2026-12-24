@@ -4,7 +4,7 @@ import { ClassModel, keyOf } from '../shared/model';
 import { href } from '../shared/route';
 import { useStore } from '../shared/store';
 import type { Feedback, FlagReason, ResultAnswer } from '../shared/types';
-import { count, Heading, nextHref } from './common';
+import { count, Heading, nextHref, sentence } from './common';
 import { Queue } from './Queue';
 
 const WHY: Record<FlagReason, string> = {
@@ -47,7 +47,7 @@ function AnswerHeading({ answer, back, showMark }: { answer: ResultAnswer; back:
   const mark = model.needsDecision(answer) ? 'needs your decision' : `${model.marks(answer)} of ${q.marks}`;
   return (
     <Heading
-      sub={`${q.topic}: ${q.title.toLowerCase()}. ${showMark ? `Mark: ${mark}` : count(q.marks, 'mark')}.`}
+      sub={`${q.topic}: ${q.title.toLowerCase().replace(':', '')}. ${showMark ? `Mark: ${mark}` : count(q.marks, 'mark')}.`}
       aside={<a className="btn" href={back.href}>{back.label}</a>}
     >
       {model.pupil(answer.pupil_id).name}, Question {q.number}
@@ -61,8 +61,30 @@ function Page({ answer }: { answer: ResultAnswer }) {
   const note = answer.flag?.reason === 'unreadable' ? 'Could not read' : answer.theme === 'no_working' ? 'No working' : 'Error starts here';
   return (
     <section aria-label="Pupil's page" className="t-page">
-      <AnswerPage question={q} pupil={model.pupil(answer.pupil_id)} answer={answer} note={note} />
+      <AnswerPage question={q} pupil={model.pupil(answer.pupil_id)} answer={answer} note={note} tags />
     </section>
+  );
+}
+
+/** A long answer: what each marking run says about each scheme point, and where the pupil shows it. */
+function PointList({ answer }: { answer: ResultAnswer }) {
+  const { model } = useStore();
+  const runs = answer.run_awarded ?? [];
+  return (
+    <ul className="t-points">
+      {model.question(answer.question_id).scheme.map((s) => {
+        const said = runs.map((r) => r.includes(s.code));
+        const line = answer.evidence?.find((e) => e.code === s.code)?.line;
+        const same = said.every((x) => x === said[0]);
+        const words = same ? `${said[0] ? 'Both AI runs give it' : 'No AI run gives it'}` : said.map((x, i) => `Run ${i + 1}: ${x ? 'yes' : 'no'}`).join('. ');
+        return (
+          <li key={s.code} className={said[0] ? 'got' : undefined}>
+            <b>{s.code}</b>
+            <div>{s.text}<div className={same ? 'muted' : 't-split'}>{words}{line ? `, line ${line}` : ''}.</div></div>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -114,8 +136,8 @@ function Panel({ answer, inReview }: { answer: ResultAnswer; inReview?: boolean 
       </div>
       <div>
         <h2>Mark scheme</h2>
-        <ul>{q.scheme.map((s) => <li key={s.code}>{count(s.marks, 'mark')}: {s.text}</li>)}</ul>
-        <p className="muted">Correct answer: {q.answer}. Pupils do not see this.</p>
+        {answer.evidence?.length ? <PointList answer={answer} /> : <ul>{q.scheme.map((s) => <li key={s.code}>{count(s.marks, 'mark')}: {s.text}</li>)}</ul>}
+        <p className="muted">Correct answer: {sentence(q.answer)} Pupils do not see this.</p>
         <h3>Worked answer</h3>
         <ol className="t-worked">{q.worked.map((line, i) => <li key={i}>{line}</li>)}</ol>
       </div>

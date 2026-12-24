@@ -24,7 +24,7 @@ faults = []
 
 files = {p.relative_to(dist).as_posix(): p for p in dist.rglob("*") if not p.is_dir()}
 needed = {"index.html", "whitepaper.html", "whitepaper.pdf", "data/results.json", "data/hard-test.json",
-          "data/verify.json"}
+          "data/verify.json", "data/science.json"}
 faults += [f"missing: {name}" for name in sorted(needed - set(files))]
 if faults:
     sys.exit("\n".join(faults))
@@ -45,6 +45,14 @@ verify = json.loads(files["data/verify.json"].read_text(encoding="utf-8"))
 catch_crops = {f"data/{i['crop']}" for i in verify["items"]}
 faults += [f"verify.json: crop outside data/catch/: {n}" for n in catch_crops if not n.startswith("data/catch/")]
 crops |= catch_crops
+science = json.loads(files["data/science.json"].read_text(encoding="utf-8"))
+if science["meta"]["source"] != "claude":
+    faults.append("science.json does not come from Claude runs")
+science_crops = {f"data/{a['crop']}" for a in science["answers"] if a["crop"]}
+science_crops.add(f"data/{science['tidy_example']['image']}")
+faults += [f"science.json: image outside data/science/: {n}" for n in science_crops
+           if not n.startswith("data/science/")]
+crops |= science_crops
 faults += [f"missing crop: {name}" for name in sorted(crops - set(files))]
 
 # Only these files may be there. So no key, planned answers, run files or source maps can slip in.
@@ -60,9 +68,10 @@ def git(key):
 
 # Words that only the answer key, the planned answers, a run file or a source map hold.
 banned = ["expected_marks", "expected_flag", "accepted_marks", "smudge_line", "method_in_scheme",
-          "sourceMappingURL"]
-key = json.loads((root / "data" / "class" / "key.json").read_text(encoding="utf-8"))
-banned += [pattern["text"] for pattern in key["patterns"]]
+          "expected_points", "sourceMappingURL"]
+for key_file in ("data/class/key.json", "data/science/key.json"):
+    key = json.loads((root / key_file).read_text(encoding="utf-8"))
+    banned += [pattern["text"] for pattern in key["patterns"]]
 # Paths from this computer and personal details. The paper may use a first name.
 banned += ["/Users/", "file://", str(Path.home()), str(root), git("user.name"), git("user.email")]
 banned = [word.lower().encode() for word in banned if word]
