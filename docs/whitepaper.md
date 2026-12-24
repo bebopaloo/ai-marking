@@ -32,13 +32,13 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 ## 3. How it works
 
-**A synthetic class.** The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.
+**A synthetic class.** The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.
 
-**Page images.** Code draws each pupil's answers onto worksheet pages in one of three handwriting fonts. Some lines are partly covered to imitate a smudge. These images are the marker's only view of the pupil's work.
+**Page images.** Code draws each pupil's answers onto worksheet pages in one of three handwriting fonts. Two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.
 
 **A reusable marking skill.** The marking instructions live in one folder, `skills/mark-homework/`. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.
 
-**Isolated marking jobs.** Claude agents, started from the command line, did the marking. Each agent worked from an isolated job folder that held no answer key, planned mistakes or expected marks.
+**Isolated marking jobs.** Twelve Claude Sonnet 5.6 agents did the marking. Each one marked five pupils in one run, one pupil at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all twelve agents afterwards, and no agent opened a file outside its job folders.
 
 **Two independent runs.** Claude marks each pupil's work twice. The second run does not see the first.
 
@@ -76,21 +76,39 @@ We compare the marks from the runs with the planned answer key. The marker does 
 
 | Measure | Result | What it means |
 |---|---|---|
-| Model | {{result:model}} | The Claude model that did the marking. |
-| Exact agreement | {{result:exact}} | How often the suggested mark equals the planned mark. |
-| Exact or accepted | {{result:exact_or_accepted}} | As above, but a mark that a fair marker could also give counts too. |
-| Agreement between runs | {{result:within_run_agreement}} | How often the two runs give the same mark. |
-| Flags caught | {{result:flags_caught}} | How many of the answers planned for a flag did get one. |
-| Extra flags | {{result:extra_flags}} | Flagged answers that the key did not plan to flag. |
-| Teacher workload | {{result:workload}} | How many answers the teacher must check before release. |
-| Missed errors | {{result:missed_errors}} | Wrong suggested marks that no flag brought to the teacher. |
-| Theme agreement | {{result:theme_agreement}} | How often the marker named the planned kind of mistake. |
-| Answer leaks | {{result:leaks}} | Pupil feedback that gives away the correct answer. |
-| Mean total difference | {{result:mean_total_difference}} | The average gap between a pupil's suggested total and planned total. |
+| Model | Claude Sonnet 5.6 | The Claude model that did the marking. |
+| Exact agreement | 300 of 300 (100%) | How often the suggested mark equals the planned mark. |
+| Exact or accepted | 300 of 300 (100%) | As above, but a mark that a fair marker could also give counts too. |
+| Agreement between runs | 300 of 300 (100%) | How often the two runs give the same mark. |
+| Flags caught | 4 of 6 | How many of the answers planned for a flag did get one. |
+| Extra flags | 0 | Flagged answers that the key did not plan to flag. |
+| Teacher workload | 7 of 300 (2.3%) | How many answers the teacher must check before release. |
+| Missed errors | 0 | Wrong suggested marks that no flag brought to the teacher. |
+| Theme agreement | 114 of 118 (97%) | How often the marker named the planned kind of mistake. |
+| Answer leaks | 0 found | Pupil feedback that gives away the correct answer. |
+| Learning patterns | 3 of 6 | How many of the six designed patterns the marker reported. |
+| Mean total difference | 0 marks | The average gap between a pupil's suggested total and planned total. |
 
-### Where the marker and the key disagreed
+A code rule looks for leaked answers, and we also read the feedback of the first run ourselves.
 
-{{result:examples}}
+### Why a perfect score is not proof
+
+Both runs gave the planned mark for every answer. That tells us more about the test than about the marker. The test was easy in four ways:
+
+- The writing is a clean font. The marker read 795 of 797 lines exactly, and the other two lines were the smudges.
+- Each wrong answer holds one planned mistake of a known kind. Real work is less tidy.
+- The questions are short, and most marks depend on one clear step.
+- The same team wrote the marking instructions and the answer key, so both follow the same view of what is fair.
+
+We checked that the measurement itself works. When we spoiled 12 marks on purpose, the evaluation found all 12.
+
+### What the test did show
+
+**One signal never fired.** We planned two borderline answers on which two markers might disagree. One pupil wrote a correct answer with no working. Another reached the correct answer and then changed it into a wrong one. The marking instructions hold a rule for each case, so both runs agreed. This test therefore does not show that the "runs disagree" signal works. The other two signals caught all four of their planned cases: two smudges and two unusual methods.
+
+**Names for mistakes are less certain than marks.** A mark follows the scheme. The kind of mistake is a judgement. When a pupil added 15% and did not subtract it, one run called it a sign error and the other called it a different kind of mistake. Themes should guide a teacher, not label a pupil.
+
+**The marker is careful with patterns.** It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding in place of scaling in three questions.
 
 ## 5. Limits and the tests that must follow
 
@@ -98,6 +116,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 
 | Limit or risk | Test or control that must follow |
 |---|---|
+| The test was too easy to separate a good marker from an excellent one. | Build a harder set: several mistakes in one answer, crossings out, and questions where teachers themselves disagree. Report where the marker fails. |
 | Font handwriting is cleaner and more regular than real scans. | Mark real scans with consent, from phones and school scanners. Include crossings out, arrows and faint pencil. |
 | The same team planned the mistakes and built the marker. The key may share its blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
 | There is one homework and one subject. | Test more homeworks, year groups and subjects, including long written answers. Set a pass level for each before the test. |
@@ -133,4 +152,4 @@ A person made the decisions on the product and its rules. These include that the
 
 ## Credits
 
-Topics follow Oak National Academy content, used under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
+The question topics follow maths units by [Oak National Academy](https://www.thenational.academy/), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The questions are our own. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
