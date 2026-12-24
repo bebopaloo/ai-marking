@@ -51,14 +51,14 @@ Worktree: `.worktrees/<branch>`. Branch: the issue name.
 | Done | Issue and branch | Wave | Needs | Owns | Done when |
 |---|---|---|---|---|---|
 | [x] | `mark-1-contracts` (on `main`) | 0 | - | root config, `src/marking/contracts.py`, `fixtures/`, `web/` shell | the check command passes |
-| [ ] | `mark-2-questions` | 1 | 1 | `data/assignment.json`, `src/marking/questions.py` | code confirms each correct answer |
+| [x] | `mark-2-questions` | 1 | 1 | `data/assignment.json`, `src/marking/questions.py` | code confirms each correct answer |
 | [ ] | `mark-3-class` | 1 | 1 | `src/marking/mock_class.py`, `data/class/` | 30 pupils have answers and a separate answer key |
 | [ ] | `mark-4-pages` | 1 | 1 | `src/marking/pages.py`, `assets/fonts/` | a worksheet image matches its planned answers |
 | [ ] | `mark-5-skill` | 1 | 1 | `skills/mark-homework/`, `src/marking/runner.py` | the skill marks one page and returns valid data |
 | [ ] | `mark-6-results` | 1 | 1 | `src/marking/results.py`, `src/marking/evals.py` | flags, sample, themes and eval report work on fixtures |
 | [ ] | `mark-7-teacher` | 1 | 1 | `web/src/teacher/` | a reader can decide, sample and release |
-| [ ] | `mark-8-pupil` | 1 | 1 | `web/src/pupil/` | released feedback appears for each pupil |
-| [ ] | `mark-9-whitepaper` | 1 | 1 | `docs/whitepaper.md` | all sections exist, with result fields marked |
+| [x] | `mark-8-pupil` | 1 | 1 | `web/src/pupil/` | released feedback appears for each pupil |
+| [x] | `mark-9-whitepaper` | 1 | 1 | `docs/whitepaper.md` | all sections exist, with result fields marked |
 | [ ] | `mark-10-run` | 2 | 2, 3, 4, 5 | `data/pages/`, `data/runs/` | two marking runs exist for all 30 pupils |
 | [ ] | `mark-11-e2e` | 2 | 7, 8 | `web/e2e/` | browser tests cover the teacher and pupil paths |
 | [ ] | `mark-12-report` | 3 | 6, 9, 10 | `web/public/data/`, `docs/eval-report.md`, whitepaper results | the app and the paper use real results |
