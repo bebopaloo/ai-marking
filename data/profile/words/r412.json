@@ -1,0 +1,54 @@
+{
+ "record": "r412",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "mistake": "additive",
+   "title": "Adds where another method is needed",
+   "text": "The work adds numbers in the recipe question (maths q6), the Pythagoras question (maths q9) and the opposing forces question (science q8).",
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Added the 6 extra people to 300 g to get 306 g.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Added 6 and 8 to get 14 cm, without squaring.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Added 500 N and 300 N, although the forces push opposite ways.",
+     "shows": true
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Split 84 into factors and wrote the correct product."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Set the two costs equal and solved to get 4 miles."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Subtracted 2.4 from 4.0 to get 1.6 g."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Divided the distance by the time and gave 12 m/s."
+    }
+   ],
+   "try_next": "Before any calculation, ask for a sketch or a sentence that says why the numbers combine that way."
+  }
+ ]
+}

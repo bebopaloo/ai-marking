@@ -1,0 +1,76 @@
+{
+ "record": "r927",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "mistake": "stopped_early",
+   "title": "Stops before the question is fully answered",
+   "text": "In maths q2 and q5 and science q4, q5 and q8, the work starts correctly and then ends with a part still to do.",
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Ends at 2² × 21, with 21 not split into 3 × 7.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part is 12, but does not give the two shares.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Ends after filtering out the sand. No step to get dry salt.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Writes 4.0 − 2.4 but gives no result.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Gives 200 N, with no direction or effect on speed.",
+     "shows": true
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Carries Pythagoras through to 10 cm."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Reaches a final answer. Different mistake: 0.5m = 2 gives m = 2."
+    },
+    {
+     "subject": "science",
+     "question_id": "q1",
+     "note": "Names the cell wall and says what it does."
+    },
+    {
+     "subject": "science",
+     "question_id": "q3",
+     "note": "Names two products. Different mistake: gives hydrogen and oxygen."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Says particles gain energy and leave the puddle as gas."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Completes the speed calculation and gives the unit."
+    }
+   ],
+   "try_next": "Before moving on, ask the pupil to reread the question and tick off each thing it asks for."
+  }
+ ]
+}

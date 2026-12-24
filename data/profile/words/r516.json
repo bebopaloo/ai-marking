@@ -1,0 +1,83 @@
+{
+ "record": "r516",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "mistake": "slip",
+   "title": "Arithmetic goes wrong after a correct method",
+   "text": "In maths q4, q6, q7 and q8 and science q5, q7 and q8, the work sets up a correct method. One calculation step then gives a wrong number.",
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "3x = 15 is followed by x = 4, not 5.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "75 × 10 is written as 7500, not 750.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "80 − 12 is written as 78, not 68.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "6x = 180 is followed by x = 35, not 30.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "4.0 − 2.4 is written as 1.4, not 1.6.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "240 ÷ 20 is written as 14, not 12.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "500 − 300 is written as 100, not 200.",
+     "shows": true
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Different mistake: adds before multiplying. Also writes −7 + 3 as 4."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Splits 84 correctly into 2² × 3 × 7."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q3",
+     "note": "Expands and simplifies correctly to 5x − 12."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part is 12 and gives £24 and £36."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Left blank, so there is no arithmetic to check."
+    }
+   ],
+   "try_next": "After one calculation question, ask for a quick check of each step, such as by working it backwards."
+  }
+ ]
+}

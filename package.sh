@@ -55,7 +55,7 @@ faults += [f"science.json: image outside data/science/: {n}" for n in science_cr
 crops |= science_crops
 # A profile may hold only the claims for the app: no mixed record, and no code of a record.
 profiles = json.loads(files["data/profile.json"].read_text(encoding="utf-8"))
-if set(profiles) != {"model", "runs", "profiles", "no_profile", "test", "can_be_chance"}:
+if set(profiles) != {"model", "profiles", "no_profile", "limit", "test"}:
     faults.append("profile.json holds something that the app does not need")
 if "claude" not in profiles["model"]:
     faults.append("profile.json does not come from Claude runs")

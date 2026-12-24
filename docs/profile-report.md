@@ -1,38 +1,32 @@
 # Report on the profiles
 
-Made by `python -m marking.profile_eval`. Model: claude-sonnet-5-6. 56 records, two runs.
+Made by `python -m marking.profile_eval`.
+Code picks the claims, with limit 1.745. claude-sonnet-5-6 writes the words.
 
-A mixed record joins the maths of one pupil with the science of another pupil. A need there is chance.
+A mixed pair joins the maths of one pupil with the science of another pupil. A claim there is chance.
+Code tests all the pairs. Claude also writes words for saved mixed records, and does not know it.
 
 ## Planned habits
 
 | Habit | Result |
 |---|---|
 | Small slips (p02) | found |
-| No working, no reason (p03) | found |
+| No working, no reason (p03) | not found |
 | Last questions blank (p04) | found |
-| Adds (p05) | found |
+| Adds (p05) | not found |
 
 ## Measures
 
 | Measure | Result |
 |---|---|
-| Claims in both runs together | 76 |
-| Claims that code dropped | 0 |
-| Usable claims of run 1 that run 2 also makes | 23 of 30 (77%) |
-| Needs that are left | 15 |
-| Strengths that are left | 8 |
-| Ordinary pupils with a need | 4 of 23 (17%) |
-| Mixed records with a need | 7 of 28 (25%) |
-| Mixed records of two ordinary pupils, with a need | 3 of 19 (16%) |
-| A need for the pupil with too few examples | no |
-| Cited answers of a need with a mistake in the key | 69 of 69 (100%) |
-| Cited answers of a need with the named mistake in the key | 64 of 69 (93%) |
-| Cited answers of a strength with full marks in the key | 28 of 28 (100%) |
-| Separate check, real records: the answer shows the claim | 56 of 57 (98%) |
-| Separate check, mixed records: the answer shows the claim | 40 of 40 (100%) |
-| Separate check: the claim is too general | 0 of 23 (0%) |
-
-## Why code dropped claims
-
-- None
+| Pupils with no planned habit who get a claim | 1 of 23 (4%) |
+| Mixed pairs that get a claim | 36 of 756 (5%) |
+| The same, but only two pupils with no planned habit | 21 of 506 (4%) |
+| Claims that Claude wrote, real and mixed records | 7 |
+| Claims that fell after Claude took answers away | 0 |
+| Real records: chosen answers that show the mistake, says Claude | 15 of 15 (100%) |
+| Mixed records: chosen answers that show the mistake, says Claude | 19 of 19 (100%) |
+| Cited answers with the same mistake in the key | 33 of 34 (97%) |
+| Separate check, real records: the answer shows the claim | 15 of 15 (100%) |
+| Separate check, mixed records: the answer shows the claim | 19 of 19 (100%) |
+| Separate check: the claim is too general | 0 of 7 (0%) |

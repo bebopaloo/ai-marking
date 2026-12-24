@@ -273,7 +273,39 @@ Tim agreed the code part of the hidden homework test (mark-26). No Claude runs. 
   It cannot see p03, because that habit has a different name in each subject.
 - The earlier quick simulation was too optimistic. It let every question show every habit.
 - Code: `src/marking/year_group.py`. Report: `docs/year-group-report.md`. The app did not change.
-- **Next, only if Tim agrees:** code chooses the claims with *class, each subject*, and Claude writes the words.
+
+### The new rule in the app (mark-27)
+
+Tim agreed: code picks the claims against the class, and Claude writes the words. Local app only.
+
+Design, fixed before the build and before Claude writes. We had already seen the four claims of *class, each subject* on the real class.
+
+- **The rule:** *class, each subject*, and also at least three answers from both subjects. One of the four claims rests on two answers,
+  and two answers are too little to show a teacher. The joined rule gets its own row in the year group test, and its own limit from there.
+- **Mistakes:** only the five that both subjects share. So the rule cannot see p03, whose habit has a different name in each subject.
+- **Code gives Claude** the mistake, the cited answers, and the answers against it: the questions where classmates made this mistake
+  and this pupil did not. Claude writes the title, the text, a note for each answer and the next step. One run, because code picks.
+- **Claude can only take away.** It says for each cited answer if the lines show the mistake. Code then applies the rule again
+  without the answers that do not. Claude cannot add an answer or a claim.
+- **No strengths.** We have no tested rule for them. Each homework still shows its own strengths.
+- **Test of chance:** the maths of each pupil with the science of every other pupil, in code. The 28 saved mixed records also go to Claude,
+  so that the agent does not know which claims are real.
+- **The warning stays on every claim.** With two homeworks the rule also misses most habits, and the screen must say so.
+- **In the app** each claim shows the count against the class. After a change of a mark, the app applies the same rule again.
+
+Results:
+
+- **The joined rule** does as well as *class, each subject* in the year group test. With one homework in each subject, 83% of its claims
+  are true, and it finds 16% of the medium habits and 33% of the strong ones. The limit is 1.745.
+- **The class that Claude marked:** three claims, for p02 (slips), p04 (blanks) and p23 (blanks, no planned habit). So 2 of 4 planned habits,
+  against 4 of 4 before. Pupils with no planned habit: 1 of 23, against 4 of 23.
+- **Missed:** p03 (two names for one habit) and p05 (science gives its adding other names).
+- **Chance:** 36 of 756 mixed pairs (5%). Of the 28 saved mixed records, 4 get a claim, against 7 before.
+- **Claude** took no answer away: 34 of 34 show the mistake. A separate check by a larger model agrees on all 34, also the 19 in mixed records.
+  So neither reading can see chance.
+- Seven records needed words. Two agents wrote them, and one larger agent checked them. The logs are clean.
+- The first runs (two runs of 56 records) are in the history of git, before mark-27.
+- Code: `src/marking/class_rule.py` holds the rule, and `web/src/profile/model.ts` holds the same sum.
 
 ## Later
 

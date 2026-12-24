@@ -57,9 +57,9 @@ export interface VerifyTest {
 export type SubjectName = 'maths' | 'science';
 export interface Cited { subject: SubjectName; question_id: string; note: string }
 export interface Claim {
-  kind: 'strength' | 'need'; title: string; text: string; mistakes: Theme[]; evidence: Cited[]; against: Cited[]; try_next: string;
+  mistake: Theme; title: string; text: string; evidence: Cited[]; against: Cited[]; expected: Record<SubjectName, number>; try_next: string;
 }
 export interface Profiles {
-  model: string; runs: number; profiles: { pupil_id: string; claims: Claim[]; class_count: (number | null)[] }[]; no_profile: string[];
-  test: { mixed: number; mixed_with_need: number; real: number; real_with_need: number }; can_be_chance: boolean;
+  model: string; profiles: { pupil_id: string; claims: Claim[] }[]; no_profile: string[]; limit: number;
+  test: { mixed: number; mixed_with_claim: number; real: number; real_with_claim: number };
 }

@@ -3,28 +3,24 @@ from collections import Counter
 
 import pytest
 
+from marking.class_rule import HABITS, claims_of, each_subject, each_with_three, surprise, usual_of
 from marking.contracts import Subject, Theme
+from marking.profile import LIMIT_ROW
 from marking.year_group import (
-    HABITS,
+    APP_RULE,
     MAIN,
     RULES,
-    Learner,
     World,
-    claims_of,
-    each_subject,
     limit_for,
     make_learners,
     make_year,
     mix,
-    real_class,
     render,
     run_world,
     seen_again,
-    surprise,
     templates,
     three_answers,
     together,
-    usual_of,
 )
 
 M, S = Subject.MATHS, Subject.SCIENCE
@@ -109,20 +105,18 @@ def test_the_limit_lets_one_in_twenty_through():
 
 
 def test_the_usual_number_is_the_mean_of_the_class():
-    learners = [Learner(1.0, counts=record([n] * MAIN.homeworks, [0] * MAIN.homeworks)) for n in (1, 3)]
-    assert usual_of(learners)[M][0][SLIP] == 2
+    records = [record([n] * MAIN.homeworks, [0] * MAIN.homeworks) for n in (1, 3)]
+    assert usual_of(records)[M][0][SLIP] == 2
 
 
 def test_a_run_gives_a_row_for_each_rule_and_size():
     rows = run_world(World("small"), groups=2)
-    assert len(rows) == 4 * 4 - 1  # One homework cannot show a mistake again in a second half.
+    assert len(rows) == 5 * 4 - 1  # One homework cannot show a mistake again in a second half.
     assert all(0 <= r.mixed <= 1 and 0 <= r.true_claims <= 1 for r in rows)
     strong = {(r.rule, r.homeworks): r.strong for r in rows}
     assert strong["Class, together", 4] > strong["Class, together", 1]
     assert "Conditions: small" in render(rows)
 
 
-def test_the_best_rule_reads_the_class_that_claude_marked():
-    everyone, nobody = real_class(0.0), real_class(100.0)
-    assert Theme.BLANK in everyone["p04"] and nobody == {}
-    assert not {"p01", "p13"} & set(everyone)  # Their papers have no marks.
+def test_the_app_uses_a_rule_that_this_test_covers():
+    assert LIMIT_ROW["rule"] == APP_RULE and RULES[APP_RULE] is each_with_three

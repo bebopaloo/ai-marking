@@ -1,0 +1,83 @@
+{
+ "record": "r639",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "mistake": "slip",
+   "title": "Makes arithmetic slips inside correct methods",
+   "text": "The answers set up a suitable method, then one calculation goes wrong. This happens in maths (q2, q4, q5, q6) and science (q5, q7, q8).",
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Wrote 21 = 3 × 9.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Reached 3x = 15, then wrote x = 6.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "One part was £12, but the second share was written as £32.",
+     "shows": true
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Wrote 75 × 10 = 705.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Wrote 4.0 − 2.4 = 1.4.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Wrote 240 ÷ 20 = 14.",
+     "shows": true
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Wrote 500 − 300 = 100.",
+     "shows": true
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Multiplied and added correctly to get −13."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q3",
+     "note": "Expanded and simplified correctly to 5x − 12."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Calculated £12 and £68 correctly."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Formed 6x = 180 and got x = 30."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Solved the equation correctly to get 4 miles."
+    }
+   ],
+   "try_next": "Ask for a quick check of each calculation, such as working backwards, before the next step."
+  }
+ ]
+}
