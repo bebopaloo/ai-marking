@@ -108,7 +108,7 @@ We checked that the measurement itself works. When we spoiled 12 marks on purpos
 
 **Names for mistakes are less certain than marks.** A mark follows the scheme. The kind of mistake is a judgement. When a pupil added 15% and did not subtract it, one run called it a sign error and the other called it a different kind of mistake. Themes should guide a teacher, not label a pupil.
 
-**The marker is careful with patterns.** It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding in place of scaling in three questions.
+**The marker is careful with patterns.** It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.
 
 ## 5. Limits and the tests that must follow
 
