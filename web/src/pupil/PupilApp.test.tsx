@@ -37,6 +37,7 @@ describe('after release', () => {
     show('/pupil/p01/homework');
     expect(screen.getByRole('link', { current: 'page', name: /^Q/ }).textContent).toContain('Q1');
     expect(screen.getByText('Error starts here')).toBeTruthy();
+    expect(screen.getByText('What could be better')).toBeTruthy();
     expect(screen.getByRole('heading', { name: 'Your next step' })).toBeTruthy();
   });
 
@@ -47,7 +48,7 @@ describe('after release', () => {
     expect(screen.getByRole('link', { name: 'Q3: 2/2 marks' })).toBeTruthy();
     expect(shown()).toContain(`${before + 2} out of ${model.maxTotal}`);
     expect(screen.getByText('Ms Hart likes your method.')).toBeTruthy();
-    expect(screen.queryByText('Where it changed')).toBeNull();
+    expect(screen.queryByText('What could be better')).toBeNull();
     expect(screen.queryByText('Error starts here')).toBeNull();
     expect(screen.queryByRole('textbox')).toBeNull();
   });

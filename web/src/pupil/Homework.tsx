@@ -15,7 +15,7 @@ export function Homework({ pupil, questionId }: { pupil: Pupil; questionId: stri
   const answer = model.answer(pupil.id, question.id);
   const practise = model.needsPractice(answer);
   const feedback = model.feedback(answer);
-  const parts = [['What went well', feedback.went_well], ['Where it changed', feedback.what_changed], ['A hint', feedback.hint]] as const;
+  const parts = [['What went well', feedback.went_well], ['What could be better', feedback.what_changed], ['A hint', feedback.hint]] as const;
 
   return (
     <>

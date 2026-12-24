@@ -11,7 +11,7 @@ const WHY: Record<FlagReason, string> = {
   unreadable: 'The AI could not read part of the page',
   method_not_in_scheme: 'The method is not in the mark scheme',
 };
-const FIELDS: [keyof Feedback, string][] = [['went_well', 'What went well'], ['what_changed', 'Where it changed'], ['hint', 'A hint']];
+const FIELDS: [keyof Feedback, string][] = [['went_well', 'What went well'], ['what_changed', 'What could be better'], ['hint', 'A hint']];
 
 /** The queue of flagged and sample answers, with the current answer. */
 export function ReviewScreen({ answer }: { answer: ResultAnswer }) {
