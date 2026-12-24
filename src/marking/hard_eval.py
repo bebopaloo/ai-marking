@@ -17,8 +17,10 @@ from pathlib import Path
 from pydantic import TypeAdapter
 
 from marking.contracts import (
+    AnswerBox,
     AnswerKey,
     Assignment,
+    Box,
     HardAnswer,
     HardCase,
     HardGroup,
@@ -59,6 +61,8 @@ GROUPS = LEVELS + [(kind.value, name, text) for kind, name, text in KINDS]
 MAX_MISSED_IMAGES = 24
 MAX_FLAGGED_WRONG_IMAGES = 40
 FLAGGED_IMAGES_PER_GROUP = 2
+WRITING_MARGIN = 24  # page pixels
+MIN_WRITING_WIDTH = 520  # so that short and long answers have a similar scale
 IMAGE_NAME = re.compile(r"h\d\d-q\d+\.webp")
 
 # The marking skill asks for "(crossed out) " at the start of a struck line. Markers vary it a little.
@@ -250,8 +254,28 @@ def choose_images(
     return by_group
 
 
+def writing_only(answer: AnswerBox) -> AnswerBox:
+    """The part of the answer box with the writing, twice as wide as it is high, so that it is easy to read.
+
+    A blank answer keeps its whole box.
+    """
+    if not answer.lines:
+        return answer
+    box = answer.box
+    left = min(line.x for line in answer.lines) * box.w - WRITING_MARGIN
+    right = max(line.x + line.w for line in answer.lines) * box.w + WRITING_MARGIN
+    top = min(line.y for line in answer.lines) * box.h - WRITING_MARGIN
+    bottom = max(line.y + line.h for line in answer.lines) * box.h + WRITING_MARGIN
+    w = min(box.w, max(right - left, 2 * (bottom - top), MIN_WRITING_WIDTH))
+    h = min(box.h, max(bottom - top, w / 2))
+    x = min(max(0, left), box.w - w)
+    y = min(max(0, top), box.h - h)
+    part = Box(x=round(box.x + x), y=round(box.y + y), w=round(w), h=round(h))
+    return answer.model_copy(update={"box": part, "lines": []})
+
+
 def write_images(answers: list[HardAnswer], names: set[str], pages_dir: Path, images: Path) -> None:
-    """Cuts the named answers from their pages, and removes the images of an earlier run."""
+    """Cuts the writing of the named answers from their pages, and removes the images of an earlier run."""
     boxes = {
         f"{b.pupil_id}-{b.question_id}": b
         for b in BOXES.validate_json((pages_dir / "boxes.json").read_bytes())
@@ -263,7 +287,7 @@ def write_images(answers: list[HardAnswer], names: set[str], pages_dir: Path, im
         page = pages_dir / f"{boxes[name].pupil_id}-{boxes[name].page}.png"
         if not page.is_file():
             raise ValueError(f"There is no page image {page}")
-        by_page.setdefault(page, []).append(boxes[name])
+        by_page.setdefault(page, []).append(writing_only(boxes[name]))
     images.mkdir(parents=True, exist_ok=True)
     for old in images.iterdir():
         if IMAGE_NAME.fullmatch(old.name):

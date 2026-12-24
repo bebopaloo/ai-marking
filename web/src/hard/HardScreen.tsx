@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import type { HardGroup, HardTest, Question } from '../shared/types';
+import type { HardTest, Question } from '../shared/types';
 import { Mistakes } from './Mistakes';
-import { answerKey, checkSentences, plural, totals, worstSentence } from './model';
+import { answerKey, checkSentences, plural, totals, trendSentence, worstSentence } from './model';
 import { Bar, Legend, questionName, Shot, Written } from './parts';
 import './hard.css';
 
@@ -18,14 +18,15 @@ const COLUMNS = [
 function Levels({ data, questions }: { data: HardTest; questions: Question[] }) {
   const rows = data.levels.map((g) => ({ g, example: data.answers.find((a) => answerKey(a) === g.examples[0]) }));
   const first = rows[0]?.example;
+  const question = first && questions.find((q) => q.id === first.question_id);
   const same = first && rows.every(({ example: e }) => e && e.question_id === first.question_id && e.lines.join('\n') === first.lines.join('\n'));
   return (
     <section aria-labelledby="h-levels" className="h-section">
       <h2 id="h-levels">Messier handwriting</h2>
       <p className="muted">
-        {same ? `The pictures show the same answer to ${questionName(questions, first.question_id).toLowerCase()} in each handwriting.` : 'Each level has one example answer.'}
+        {same ? `The pictures show the same answer to ${questionName(questions, first.question_id).toLowerCase()} in each handwriting.${question ? ` The question: "${question.text}"` : ''}` : 'Each level has one example answer.'}
       </p>
-      <p><strong>{worstSentence(data.levels)}</strong></p>
+      <p><strong>{trendSentence(data.levels)} {worstSentence(data.levels)}</strong></p>
       <ul className="h-rows">
         {rows.map(({ g, example }) => (
           <li key={g.code} className="h-level">
@@ -46,17 +47,19 @@ function Levels({ data, questions }: { data: HardTest; questions: Question[] }) 
   );
 }
 
-function Kinds({ kinds }: { kinds: HardGroup[] }) {
+function Kinds({ data }: { data: HardTest }) {
+  const kinds = data.kinds.map((g) => ({ g, example: data.answers.find((a) => answerKey(a) === g.examples[0]) }));
   return (
     <section aria-labelledby="h-kinds" className="h-section">
       <h2 id="h-kinds">Other things that make marking hard</h2>
       <p className="muted">Each bar shows shares of its own group. The counts are below it.</p>
-      <p><strong>{worstSentence(kinds)}</strong></p>
+      <p><strong>{worstSentence(data.kinds)}</strong></p>
       <ul className="h-rows h-kinds">
-        {kinds.map((g) => (
+        {kinds.map(({ g, example }) => (
           <li key={g.code}>
             <h3>{g.name} <span className="muted h-total">{plural(g.total, 'answer')}</span></h3>
             <p className="muted">{g.text}</p>
+            {example?.crop && <Shot answer={example} label={`An example: ${g.name.toLowerCase()}`} />}
             <Bar group={g} />
           </li>
         ))}
@@ -98,7 +101,7 @@ function Report({ data, questions }: { data: HardTest; questions: Question[] }) 
         <Legend />
       </div>
       <Levels data={data} questions={questions} />
-      <Kinds kinds={data.kinds} />
+      <Kinds data={data} />
       <Mistakes data={data} questions={questions} />
       <Numbers data={data} />
       <p className="muted">

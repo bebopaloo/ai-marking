@@ -5,6 +5,8 @@ from PIL import Image
 
 from marking import hard_eval
 from marking.contracts import (
+    AnswerBox,
+    Box,
     Flag,
     FlagReason,
     HardAnswer,
@@ -230,3 +232,20 @@ def test_designs_use_the_flags_and_the_mark_of_their_own_run():
         "Two runs, flag only when they differ": (1, 1),
         "Two runs with all three flags": (1, 1),
     }
+
+
+def test_an_image_shows_only_the_writing():
+    box = AnswerBox(
+        pupil_id="h01",
+        question_id="q1",
+        page=1,
+        box=Box(x=60, y=200, w=1100, h=400),
+        lines=[Box(x=0.1, y=0.3, w=0.2, h=0.1), Box(x=0.1, y=0.5, w=0.3, h=0.1)],
+    )
+    part = hard_eval.writing_only(box).box
+    assert part.w == 2 * part.h  # the shape of the picture on the screen
+    assert part.x <= 60 + 110 and part.x + part.w >= 60 + 440
+    assert part.y <= 200 + 120 and part.y + part.h >= 200 + 240
+    assert part.x >= 60 and part.y >= 200 and part.y + part.h <= 600
+    blank = box.model_copy(update={"lines": []})
+    assert hard_eval.writing_only(blank) == blank

@@ -28,6 +28,14 @@ export function checkSentences(data: HardTest): string[] {
   ];
 }
 
+/** How the teacher's work grows from the neatest writing to the messiest. */
+export function trendSentence(levels: HardGroup[]): string | null {
+  const first = levels[0];
+  const last = levels[levels.length - 1];
+  if (!first || !last || last.flagged <= first.flagged) return null;
+  return `${first.name}: the AI sent ${first.flagged} of ${plural(first.total, 'answer')} to the teacher. ${last.name}: it sent ${last.flagged} of ${last.total}.`;
+}
+
 /** Names the group with the largest share of wrong marks that no flag caught. */
 export function worstSentence(groups: HardGroup[]): string {
   const share = (g: HardGroup) => (g.total ? g.missed / g.total : 0);

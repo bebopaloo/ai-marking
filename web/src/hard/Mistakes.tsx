@@ -10,10 +10,12 @@ function Mistake({ answer: a, group, questions }: { answer: HardAnswer; group: s
   const differs = a.read_exactly ? [] : differing(a.lines, a.read_lines);
   const title = `${questionName(questions, a.question_id)}, pupil ${a.pupil_id}`;
   const missed = a.outcome === 'missed';
+  const question = questions.find((q) => q.id === a.question_id);
   return (
     <li className="h-item">
       <h3>{title}</h3>
       <p><strong className={`h-tag ${missed ? 'h-tag-missed' : 'h-tag-flagged'}`}>{missed ? 'Wrong mark, not noticed' : 'Wrong mark, sent to the teacher'}</strong> <span className="muted">{group}</span></p>
+      {question && <p>{question.text}</p>}
       <div className="h-evidence">
         {a.crop && <Shot answer={a} label={`Page image for ${title}`} />}
         <div>

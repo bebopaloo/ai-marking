@@ -5,7 +5,7 @@ import { afterEach, expect, it, vi } from 'vitest';
 import sample from '../../../fixtures/hard-test.json';
 import type { HardAnswer, HardGroup, HardTest } from '../shared/types';
 import { HardScreen } from './HardScreen';
-import { differing, worstSentence, wrongAnswers } from './model';
+import { differing, trendSentence, worstSentence, wrongAnswers } from './model';
 
 const group = (code: string, over: Partial<HardGroup> = {}): HardGroup => ({
   code, name: code, text: 'A group.', total: 10, right: 10, flagged: 0, missed: 0, flagged_wrong: 0, one_run_missed: 0, read_exactly: 10, examples: [], ...over,
@@ -72,6 +72,11 @@ it('shows loading text, then a plain error when the file is missing', async () =
 
 it('marks only the lines that the AI read differently', () => {
   expect(differing(['wrong start', '3 × −2 = −6', '−13'], ['3×-2=-6', '−17'])).toEqual([false, true]);
+});
+
+it('says how the work of the teacher grows, and says nothing when it does not grow', () => {
+  expect(trendSentence([group('Neat'), group('Messy', { flagged: 7 })])).toBe('Neat: the AI sent 0 of 10 answers to the teacher. Messy: it sent 7 of 10.');
+  expect(trendSentence([group('Neat'), group('Messy')])).toBeNull();
 });
 
 it('does not invent a worst group, and keeps the unnoticed marks first', () => {

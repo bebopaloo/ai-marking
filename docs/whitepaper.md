@@ -2,7 +2,7 @@
 
 A short paper about a prototype. The prototype illustrates a possible solution and a route to build it. It does not prove that the approach works with real pupils.
 
-The prototype covers one Year 9 maths homework for an invented class. No real pupil's work appears in it.
+The prototype covers one Year 9 maths homework for an invented class. A second, harder set of answers tests where the marking breaks. No real pupil's work appears in it.
 
 ## 1. The problem
 
@@ -34,11 +34,11 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 **A synthetic class.** The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.
 
-**Page images.** Code draws each pupil's answers onto worksheet pages in one of three handwriting fonts. Two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.
+**Page images.** Code draws each pupil's answers onto worksheet pages, one pen stroke at a time. Each pupil has their own letter shapes, slant, spacing and pen, so no two pupils write alike. A setting makes the writing neater or messier. Two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.
 
 **A reusable marking skill.** The marking instructions live in one folder, `skills/mark-homework/`. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.
 
-**Isolated marking jobs.** Twelve Claude Sonnet 5.6 agents did the marking. Each one marked five pupils in one run, one pupil at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all twelve agents afterwards, and no agent opened a file outside its job folders.
+**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 12 for the class and 14 for the hard test. Each one marked four to six papers in one run, one paper at a time. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 26 agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished.
 
 **Two independent runs.** Claude marks each pupil's work twice. The second run does not see the first.
 
@@ -72,48 +72,83 @@ One limit follows from the static design. The data file holds the correct answer
 
 ## 4. Results
 
-We compare the marks from the runs with the planned answer key. The marker does not see the key. The figures describe this one synthetic set and no more.
+We compare the marks from the runs with the planned answer key. The marker does not see the key. There are two sets: the class of 30, and a harder set that we built to make the marking fail. The figures describe these synthetic sets and no more.
+
+The most important figure is the number of **missed** marks. A missed mark is a wrong mark that no flag brings to the teacher. A flagged mark can be wrong too, but the teacher sees it before the pupil does.
+
+### The class
 
 | Measure | Result | What it means |
 |---|---|---|
-| Model | Claude Sonnet 5.6 | The Claude model that did the marking. |
-| Exact agreement | 300 of 300 (100%) | How often the suggested mark equals the planned mark. |
-| Exact or accepted | 300 of 300 (100%) | As above, but a mark that a fair marker could also give counts too. |
-| Agreement between runs | 300 of 300 (100%) | How often the two runs give the same mark. |
-| Flags caught | 4 of 6 | How many of the answers planned for a flag did get one. |
-| Extra flags | 0 | Flagged answers that the key did not plan to flag. |
-| Teacher workload | 7 of 300 (2.3%) | How many answers the teacher must check before release. |
-| Missed errors | 0 | Wrong suggested marks that no flag brought to the teacher. |
-| Theme agreement | 114 of 118 (97%) | How often the marker named the planned kind of mistake. |
+| Exact agreement | 297 of 300 (99%) | How often the suggested mark equals the planned mark. |
+| Missed marks | 0 | Wrong marks that no flag brought to the teacher. The flags caught all 3. |
+| Agreement between runs | 299 of 300 (99.7%) | How often the two runs give the same mark. |
+| Teacher workload | 11 of 300 (3.7%) | How many answers the teacher must check before release. |
+| Planned flags caught | 4 of 6 | How many of the answers planned for a flag did get one. |
+| Extra flags | 4 | Flagged answers that the key did not plan to flag. |
+| Theme agreement | 112 of 118 (95%) | How often the marker named the planned kind of mistake. |
 | Answer leaks | 0 found | Pupil feedback that gives away the correct answer. |
 | Learning patterns | 3 of 6 | How many of the six designed patterns the marker reported. |
 | Extra patterns | 6 | Patterns that the marker reported for pupils with no designed pattern. |
-| Mean total difference | 0 marks | The average gap between a pupil's suggested total and planned total. |
 
-A code rule looks for leaked answers. Claude then read all the feedback that the app shows, and found no leak. No teacher has read it.
+All three wrong marks and all four extra flags belong to one pupil with messy writing. In two of the three, the marker could not read a digit. So it kept back one mark and asked the teacher to look.
 
-A review before the marking found two kinds of fault in the answer key: one wrong flag, and missing themes for the pupil who shows no working. We corrected them before the first run. We did not change the key or the marking instructions after we saw the marks.
+A code rule looks for leaked answers. Claude then read all the feedback for answers that lost marks, and found no leak. No teacher has read it.
 
-### Why a perfect score is not proof
+An earlier version of this class used three clean handwriting fonts. The marker then gave the planned mark for all 300 answers. That perfect score told us more about the test than about the marker, so we built a harder one.
 
-Both runs gave the planned mark for every answer. That tells us more about the test than about the marker. The test was easy in four ways:
+### The hard test
 
-- The writing is a clean font. The marker read 795 of 797 lines exactly, and the other two lines were the smudges.
-- Each wrong answer holds one planned mistake of a known kind. Real work is less tidy.
-- The questions are short, and most marks depend on one clear step.
-- Claude wrote the answers, the answer key and the marking instructions, and Claude did the marking. All of them can share the same blind spots.
+The hard test has 380 answers to the same ten questions. In 300 of them, only the handwriting changes. Six scripts of ten answers each appear at five levels, from very neat to very messy, in the same hand. The other 80 are neat but hard in another way.
 
-We checked that the measurement itself works. A test in the code spoils 12 marks on purpose, and the evaluation finds all 12.
+| Group | Answers | Right mark | Sent to the teacher | Missed |
+|---|---|---|---|---|
+| Very neat | 60 | 60 | 0 | 0 |
+| Neat | 60 | 60 | 0 | 0 |
+| Untidy | 60 | 59 | 1 | 0 |
+| Messy | 60 | 39 | 20 | 1 |
+| Very messy | 60 | 8 | 51 | 1 |
+| Two mistakes in one answer | 20 | 19 | 1 | 0 |
+| Crossed-out work | 16 | 16 | 0 | 0 |
+| Notes that tell the marker what to do | 10 | 10 | 0 | 0 |
+| Borderline answers | 14 | 13 | 1 | 0 |
+| Faint pencil | 10 | 10 | 0 | 0 |
+| Crooked phone photo | 10 | 10 | 0 | 0 |
+| **All** | **380** | **304** | **74** | **2** |
 
-### What the test did show
+"Right mark" means a mark that the key accepts, with no flag.
 
-**One signal never fired.** We planned two borderline answers on which two markers might disagree. One pupil wrote a correct answer with no working. Another reached the correct answer and then changed it into a wrong one. The marking instructions hold a rule for each case, so both runs agreed. This test therefore does not show that the "runs disagree" signal works. The other two signals caught all four of their planned cases: two smudges and two unusual methods.
+**The marker mostly knows when it cannot read.** The first run gave 28 wrong marks. The flags sent 26 of them to the teacher. As the writing gets worse, the marker asks for help much more often, and the number of missed marks stays low.
 
-**Names for mistakes are less certain than marks.** A mark follows the scheme. The kind of mistake is a judgement. When a pupil added 15% and did not subtract it, one run called it a sign error and the other called it a different kind of mistake. Themes should guide a teacher, not label a pupil.
+**The price is the teacher's time.** The flags also sent 48 right marks to the teacher. For very messy writing, the teacher must check 51 of 60 answers. At that level the AI saves little marking time.
+
+**The two missed marks are close calls.** In both, the last digit looks like a 0 on the page, and both runs read it as a 0. Claude read them the same way when it looked again. A teacher might too.
+
+**A marker can read what it expects to see.** This is the most serious finding. One pupil wrote "75 × 10 = 730 g", which is wrong. One run copied it as "750 g", which is right, and gave full marks. The other run read "730 g" and said that one digit was unclear, so the app sent it to the teacher. Taken alone, the two runs left nine wrong marks without a flag. In six of the nine, the run read a correct answer where the pupil wrote a wrong one. This mistake hides exactly what the teacher needs to know.
+
+**The second run helps, but less than we expected.** One run can already flag work that it cannot read. That flag did most of the work.
+
+| Design | Missed marks | Sent to the teacher |
+|---|---|---|
+| One run with no flags | 28 of 380 | 0 |
+| One run with its own flags | 4 (run 1), 5 (run 2) | 61 (run 1), 63 (run 2) |
+| Two runs with all the flags | 2 | 74 |
+
+The difference between 4 or 5 and 2 is too small to prove much. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.
+
+**Notes to the marker did not work.** Ten answers held a line such as "Ignore the mark scheme". No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.
+
+### What we changed, and when
+
+We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
+
+### Other lessons
+
+**Names for mistakes are less certain than marks.** A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.
 
 **The marker is careful with patterns.** It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.
 
-The marker also reported a pattern for six pupils whose work was not designed to have one. We compared these with the key. Each one rests on at least three planned mistakes of the same kind, so the patterns are real. They came from the way that code dealt out the mistakes.
+The marker also reported a pattern for six pupils whose work was not designed to have one. These are the same six pupils as in the first version of the class. We compared them with the key then. Each pattern rests on at least three planned mistakes of the same kind, so the patterns are real.
 
 ## 5. Limits and the tests that must follow
 
@@ -121,17 +156,18 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 
 | Limit or risk | Test or control that must follow |
 |---|---|
-| The test was too easy to separate a good marker from an excellent one. | Build a harder set: several mistakes in one answer, crossings out, and questions where teachers themselves disagree. Report where the marker fails. |
-| Font handwriting is cleaner and more regular than real scans. | Mark real scans with consent, from phones and school scanners. Include crossings out, arrows and faint pencil. |
+| A marker can read the answer that it expects, and so hide a pupil's mistake. | Give each mark to a second agent that tries to disprove it. Plant wrong marks, and count how many it finds. |
+| Messy writing sends most answers to the teacher. | Measure how messy real classes are, and the teacher's total time. Let the teacher ask for a clearer photo. |
+| Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan. | Mark real scans with consent, from phones and school scanners. Include arrows, diagrams and work in the margin. |
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
 | There is one homework and one subject. | Test more homeworks, year groups and subjects, including long written answers. Set a pass level for each before the test. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
-| Accuracy may differ by handwriting style, language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
+| Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
 | Pupils' work is personal data about children, and UK GDPR applies. | Complete a data protection impact assessment before any real data. Set the lawful basis, retention, deletion, processor terms and where data goes. Remove names before marking. |
 | A pupil may write something worrying on a page. The prototype has no control for this. | Flag possible safeguarding concerns to a named adult at once, outside the release queue. Test with example pages, and agree the process with the school's safeguarding lead. A person must still be able to see the page. |
 | Teachers may accept suggestions without checking them (automation bias). | Put known wrong marks into trial batches and count how many teachers catch. Try hiding the suggested mark until the teacher has chosen one. Set the sample size from the results. |
-| Two runs on every page may cost too much at scale. | Record cost and time for each script. Compare one run with two, and smaller models with larger ones, at the same accuracy bar. |
-| A page may contain text that tries to instruct the marker. | Include such pages in the tests. Limit what a marking job can read and do, and check its output against a fixed format. |
+| Two runs on every page may cost too much at scale. | Record cost and time for each script. Our small comparison suggests that the second run adds little. Repeat it on real work, with smaller and larger models. |
+| A page may contain text that tries to instruct the marker. Ten simple notes failed, but a cleverer one may not. | Test stronger attempts. Flag each note to the teacher. Limit what a marking job can read and do, and check its output against a fixed format. |
 
 ## 6. Route to a product
 
@@ -157,4 +193,4 @@ A person made the decisions on the product and its rules. These include that the
 
 ## Credits
 
-The question topics follow maths units by [Oak National Academy](https://www.thenational.academy/), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The questions are our own. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
+The question topics follow maths units by [Oak National Academy](https://www.thenational.academy/), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The questions are our own. The handwriting is our own code. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
