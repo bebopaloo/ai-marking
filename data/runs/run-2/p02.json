@@ -20,7 +20,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied first and kept the negative signs correct.",
+   "went_well": "You multiplied before adding and kept track of the negative signs.",
    "what_changed": null,
    "hint": null
   },
@@ -42,9 +42,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "Your first two factor splits are correct.",
-   "what_changed": "The mistake started when you split 21 into two factors.",
-   "hint": "Can you check your last split by multiplying the two factors back together?"
+   "went_well": "You split 84 and then 42 correctly, and used a power for the repeated factor.",
+   "what_changed": "A times table fact slipped when you split 21.",
+   "hint": "What do you get if you multiply your two factors of 21 back together?"
   },
   {
    "question_id": "q3",
@@ -63,7 +63,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
+   "went_well": "You expanded the bracket and then collected the x terms correctly.",
    "what_changed": null,
    "hint": null
   },
@@ -86,9 +86,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 4,
-   "went_well": "You collected the x terms and the numbers on opposite sides correctly.",
-   "what_changed": "The mistake is in your last step, when you divided.",
-   "hint": "How could you check your value of x in the first equation?"
+   "went_well": "You collected the x terms and the numbers correctly.",
+   "what_changed": "The calculation slipped in your last line, when you divided.",
+   "hint": "How could you use the first equation to check your value of x?"
   },
   {
    "question_id": "q5",
@@ -107,8 +107,8 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You found the value of one part correctly.",
-   "what_changed": "The mistake is in the last line, when you worked out one of the shares.",
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": "The calculation slipped when you worked out the second share.",
    "hint": "What should your two shares add up to?"
   },
   {
@@ -128,8 +128,8 @@
    "theme": "slip",
    "error_line": 2,
    "went_well": "You found the amount of flour for one person first.",
-   "what_changed": "The mistake is in your multiplication by 10.",
-   "hint": "What happens to each digit when you multiply a number by 10?"
+   "what_changed": "The calculation slipped when you multiplied in your second line.",
+   "hint": "What happens to the place of each digit when you multiply by ten?"
   },
   {
    "question_id": "q7",
@@ -149,7 +149,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and then took it away from the price.",
+   "went_well": "You found the reduction first and then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -171,7 +171,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used the angle total of a triangle to make an equation and solved it.",
+   "went_well": "You formed the equation from the angles and solved it clearly.",
    "what_changed": null,
    "hint": null
   },
@@ -194,7 +194,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You squared both sides, added them and took the square root, with units.",
+   "went_well": "You showed each step of Pythagoras and gave the units.",
    "what_changed": null,
    "hint": null
   },
@@ -218,16 +218,16 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You made an equation from the two taxi costs and solved it, with units.",
+   "went_well": "You set the two costs equal and solved the equation neatly.",
    "what_changed": null,
    "hint": null
   }
  ],
  "summary": {
-  "did_well": "You choose good methods and set out your steps clearly. Your work on negative numbers, brackets, Pythagoras and the taxi equation is correct.",
-  "work_on": "Check each calculation before you move on. Put your answers back into the question to see if they work.",
+  "did_well": "You show your working clearly. Your algebra, Pythagoras and taxi comparison were very strong.",
+  "work_on": "Check times table facts and calculations, for example by working backwards from your answer.",
   "pattern": {
-   "text": "The methods are right, but one calculation or recall step is wrong.",
+   "text": "The method is right but a single calculation or times table fact slips near the end.",
    "question_ids": [
     "q2",
     "q4",

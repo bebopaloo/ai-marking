@@ -1,0 +1,237 @@
+{
+ "pupil_id": "h08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × (-[?]) = -6",
+    "-7 - [?] = -[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the number in the bracket is unclear. Line 2: the number taken away and the final answer are unclear (the answer may end in 3 or 8). The answer mark is withheld for the teacher to check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You did the multiplication first, before dealing with the -7.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × [?]",
+    "2 × 2 × 3 × [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 3 and 4: the last factor is unclear. The answer mark is withheld for the teacher to check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split 84 in steps, starting with two correct factor pairs.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3(x - 4) = 3x - 12",
+    "3x - 12 + 2x",
+    "= 5x - 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket first and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You solved the equation one step at a time and showed each step.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "5 parts",
+    "1 part = £12",
+    "£24 [?] £3[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the symbol between the shares and the last digit of the second share are unclear. The answer mark is withheld for the teacher to check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the total number of parts and then the value of one part.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the flour for one person first and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "0.85 × 80 = [?]8",
+    "£[?]8"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 2: the first digit of the answer is unclear (it may be 5 or 6). The answer mark is withheld for the teacher to check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a single multiplier for the price reduction.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 3[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the second digit of the answer is unclear (it may be 0 or 8). The answer mark is withheld for the teacher to check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the angle terms and wrote a correct equation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 1[?][?]",
+    "√[?] = [?] cm"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 2 and 3: the sum of the squares, the number under the root and the final length are unclear. The last two marks are withheld for the teacher to check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You squared both short sides and added them.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = [?]",
+    "[?] = [?] miles"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the number on the right is unclear. Line 3: the letter and the distance are unclear. The last two marks are withheld for the teacher to check.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote both taxi costs and set them equal.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You chose sensible methods and showed your steps, for example in the equation and recipe questions.",
+  "work_on": "Write each digit clearly and a bit larger, especially in your final answers, so that every step can be read.",
+  "pattern": {
+   "text": "Handwriting makes a key digit unreadable, so marks need a teacher's check.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q5",
+    "q7",
+    "q8",
+    "q9",
+    "q10"
+   ]
+  }
+ }
+}

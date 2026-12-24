@@ -19,8 +19,8 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You multiplied first and got the sign of that product right.",
-   "what_changed": "The method is right, but the addition in your last step went wrong.",
+   "went_well": "You did the multiplication before the addition.",
+   "what_changed": "A calculation slipped when you added the two negative numbers.",
    "hint": "Can you check your last step by counting along a number line?"
   },
   {
@@ -41,9 +41,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You split 84 into factors step by step, starting with the smallest prime.",
-   "what_changed": "One of the factor splits does not multiply back to the number you started with.",
-   "hint": "If you multiply each split back together, do you get the number on the left every time?"
+   "went_well": "You split 84 step by step and made a good start.",
+   "what_changed": "A number fact slipped when you split 21.",
+   "hint": "If you multiply all the numbers in your answer together, do you get 84?"
   },
   {
    "question_id": "q3",
@@ -62,7 +62,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket and put the x terms together before simplifying.",
+   "went_well": "You expanded the bracket and collected the like terms correctly.",
    "what_changed": null,
    "hint": null
   },
@@ -85,9 +85,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 4,
-   "went_well": "You collected the x terms and the numbers correctly, one step at a time.",
-   "what_changed": "The slip happened in the very last step, when you divided.",
-   "hint": "If you put your value of x back into both sides of the equation, do they match?"
+   "went_well": "You moved the x terms and the numbers to opposite sides correctly.",
+   "what_changed": "A calculation slipped in the final division.",
+   "hint": "What happens if you put your value of x back into both sides of the equation?"
   },
   {
    "question_id": "q5",
@@ -108,7 +108,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You divided by the total number of parts and then found each share.",
+   "went_well": "You found the value of one part and then worked out each share.",
    "what_changed": null,
    "hint": null
   },
@@ -126,9 +126,9 @@
    "method_note": null,
    "theme": "additive",
    "error_line": 2,
-   "went_well": "You compared the number of people in the recipe with the number you need.",
-   "what_changed": "You added the extra number of people to the flour, but the flour grows in proportion to the people.",
-   "hint": "How much flour does just one person need?"
+   "went_well": "You noticed that the number of people goes up from 4 to 10.",
+   "what_changed": "The thinking changed when you added the extra people onto the amount of flour.",
+   "hint": "How much flour would just one person need?"
   },
   {
    "question_id": "q7",
@@ -149,7 +149,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You built up the percentage from 10% and 5%, then took it away from the price.",
+   "went_well": "You built 15% from 10% and 5%, then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -171,7 +171,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used the angle total of a triangle and solved your equation clearly.",
+   "went_well": "You formed the equation and showed how you solved it.",
    "what_changed": null,
    "hint": null
   },
@@ -189,9 +189,9 @@
    "method_note": null,
    "theme": "other",
    "error_line": 1,
-   "went_well": "You remembered that a square root is needed at the end.",
-   "what_changed": "In your first line, the sides were doubled, and Pythagoras' theorem needs something else.",
-   "hint": "What does the small 2 mean when a number is squared?"
+   "went_well": "You remembered to use a square root to find the side, and you gave units.",
+   "what_changed": "The thinking changed at the start, when you worked with the two short sides.",
+   "hint": "What does it mean to square a number?"
   },
   {
    "question_id": "q10",
@@ -213,15 +213,15 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "You wrote both costs, set them equal and simplified correctly.",
-   "what_changed": "The slip happened in the last step, when you worked out m from your simpler equation.",
-   "hint": "Does your value of m make both taxis cost the same?"
+   "what_changed": "A calculation slipped when you solved for m in the last step.",
+   "hint": "Do both taxis cost the same if you use your distance in each one?"
   }
  ],
  "summary": {
-  "did_well": "Your methods for equations, ratio and percentages are clear and well set out.",
-  "work_on": "Check each final calculation by working backwards, and practise what squaring a number means.",
+  "did_well": "You show clear working and do well with brackets, sharing in a ratio and percentages.",
+  "work_on": "Check your calculations at the end by putting answers back into the question. Practise what squaring means and how to scale amounts.",
   "pattern": {
-   "text": "The method is sound but a single calculation or recall error loses the accuracy mark.",
+   "text": "The method is right but a number fact or calculation slips once.",
    "question_ids": [
     "q1",
     "q2",

@@ -74,3 +74,13 @@ def test_wrong_input_is_an_error():
         write_line("漢", make_hand("a", 1), 30, random.Random(1))
     with pytest.raises(ValueError, match="1 to 5"):
         make_hand("a", 6)
+
+
+def test_a_decimal_point_does_not_get_crowded():
+    for seed in ["a", "b", "c"]:
+        widths = [
+            line_width("2.5", make_hand(seed, level)) - line_width("25", make_hand(seed, level))
+            for level in LEVELS
+        ]
+        assert widths == pytest.approx([widths[0]] * 5, abs=0.02)
+        assert widths[0] > 0.1

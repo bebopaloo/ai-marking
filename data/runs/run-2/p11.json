@@ -20,7 +20,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You did the multiplication before the addition and showed it clearly.",
+   "went_well": "You did the multiplication first and handled the negative numbers correctly.",
    "what_changed": null,
    "hint": null
   },
@@ -38,9 +38,9 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You found a correct pair of factors for 84.",
-   "what_changed": "You stopped after one split, before every factor was prime.",
-   "hint": "Can any of the numbers in your product be split into smaller factors?"
+   "went_well": "You started well by splitting 84 into a correct pair of factors.",
+   "what_changed": "You stopped while the numbers could still be split further.",
+   "hint": "Are all the numbers in your product prime?"
   },
   {
    "question_id": "q3",
@@ -60,7 +60,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket correctly and then collected the x terms.",
+   "went_well": "You expanded the bracket first and then collected the x terms.",
    "what_changed": null,
    "hint": null
   },
@@ -84,7 +84,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You collected the x terms first and then solved one step at a time.",
+   "went_well": "You collected the x terms and the numbers, and showed the division at the end.",
    "what_changed": null,
    "hint": null
   },
@@ -106,8 +106,8 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "A calculation went wrong when you worked out the shares in your last line.",
-   "hint": "What do you get if you add your two shares together, and what should that total be?"
+   "what_changed": "The slip is in one of your final shares.",
+   "hint": "What do your two shares add up to, and does that match the money you started with?"
   },
   {
    "question_id": "q6",
@@ -127,7 +127,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the flour for one person first and then scaled it up.",
+   "went_well": "You found the amount for one person first and labelled it clearly.",
    "what_changed": null,
    "hint": null
   },
@@ -147,7 +147,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used a single multiplier to take off the percentage in one step.",
+   "went_well": "You used a single multiplier to find the reduced price in one step.",
    "what_changed": null,
    "hint": null
   },
@@ -169,7 +169,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used the angle total for a triangle to form an equation and solved it.",
+   "went_well": "You used the angle total for a triangle to write an equation.",
    "what_changed": null,
    "hint": null
   },
@@ -209,12 +209,12 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "How could you write the cost of Taxi A if you use a letter for the number of miles?"
+   "hint": "How much would each taxi cost for a journey of 1 mile, and then 2 miles?"
   }
  ],
  "summary": {
-  "did_well": "You set out your working clearly in algebra, ratio, percentages and Pythagoras.",
-  "work_on": "Practise carrying prime factor splits all the way through, and check your final values against the question.",
+  "did_well": "Your methods for negative numbers, algebra, ratio, percentages, angles and Pythagoras are clear and accurate in most places.",
+  "work_on": "Carry prime factor work through until every number is prime, and check your final answers. Have a go at starting longer word problems.",
   "pattern": null
  }
 }

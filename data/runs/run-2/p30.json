@@ -19,9 +19,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You multiplied first and got the sign of the product right.",
-   "what_changed": "The slip is in your final addition.",
-   "hint": "Could you use a number line to check your last step?"
+   "went_well": "You did the multiplication before the addition.",
+   "what_changed": "A calculation slipped when you added the two negative numbers.",
+   "hint": "Can you check your last step by counting along a number line?"
   },
   {
    "question_id": "q2",
@@ -37,9 +37,9 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You started well with a correct pair of factors for 84.",
-   "what_changed": "The work stops before all the factors are prime.",
-   "hint": "Can either of your two factors be split into smaller factors?"
+   "went_well": "You found a correct pair of factors to start with.",
+   "what_changed": "The splitting stopped while there were still numbers that are not prime.",
+   "hint": "Are all the numbers in your last line prime?"
   },
   {
    "question_id": "q3",
@@ -58,7 +58,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket and collected the x terms correctly.",
+   "went_well": "You expanded the bracket and collected the like terms correctly.",
    "what_changed": null,
    "hint": null
   },
@@ -81,9 +81,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 4,
-   "went_well": "You collected the x terms and the numbers correctly.",
-   "what_changed": "The slip is in your last step, when you divided.",
-   "hint": "How can you check your value of x in the first equation?"
+   "went_well": "You moved the x terms and the numbers to opposite sides correctly.",
+   "what_changed": "A calculation slipped in the final division.",
+   "hint": "What happens if you put your value of x back into both sides of the equation?"
   },
   {
    "question_id": "q5",
@@ -103,8 +103,8 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "The slip is in one of your final amounts.",
-   "hint": "What do your two amounts add up to, and what should they add up to?"
+   "what_changed": "A calculation slipped when you worked out one of the shares.",
+   "hint": "Do your two shares add up to the amount you started with?"
   },
   {
    "question_id": "q6",
@@ -124,7 +124,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person and then for ten, with units.",
+   "went_well": "You found the amount for one person first, then scaled it up.",
    "what_changed": null,
    "hint": null
   },
@@ -145,9 +145,9 @@
    "method_note": null,
    "theme": "other",
    "error_line": 2,
-   "went_well": "You found 15% of the price correctly.",
-   "what_changed": "Your second step made the price go up, but the question says it is reduced.",
-   "hint": "Should the new price be more or less than £80?"
+   "went_well": "You worked out 15% of 80 correctly.",
+   "what_changed": "The thinking changed when you used the percentage amount to find the new price.",
+   "hint": "Should a reduced price be bigger or smaller than the price you started with?"
   },
   {
    "question_id": "q8",
@@ -166,9 +166,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set up the right equation.",
-   "what_changed": "The slip is in the division in your last step.",
-   "hint": "How can you use multiplication to check your value of x in your second line?"
+   "went_well": "You set up the correct equation using the angle sum of a triangle.",
+   "what_changed": "A calculation slipped when you solved for x.",
+   "hint": "If you multiply your value of x by 6, do you get the total you need?"
   },
   {
    "question_id": "q9",
@@ -183,7 +183,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which rule links the squares of the sides in a right-angled triangle?"
+   "hint": "Which rule links the three sides of a right-angled triangle?"
   },
   {
    "question_id": "q10",
@@ -204,16 +204,16 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You set the two costs equal and simplified the equation correctly.",
-   "what_changed": "The slip is in the last step, when you solved for m.",
-   "hint": "What do you get for each taxi if you put your distance back into the costs?"
+   "went_well": "You wrote both costs as expressions, set them equal and simplified correctly.",
+   "what_changed": "A calculation slipped in the last step.",
+   "hint": "Do both taxis cost the same if you use your distance in each one?"
   }
  ],
  "summary": {
-  "did_well": "You set up your methods well, especially in expanding brackets, proportion and forming equations.",
-  "work_on": "Check your final calculations, and keep splitting factors until they are all prime.",
+  "did_well": "You set out clear steps and choose good methods, especially for equations, ratios and recipes.",
+  "work_on": "Check your final calculation by putting it back into the question. Practise splitting numbers all the way into primes.",
   "pattern": {
-   "text": "The method is right but the arithmetic in a later step is wrong.",
+   "text": "The method is right but a calculation slips, mostly at the final step.",
    "question_ids": [
     "q1",
     "q4",

@@ -18,8 +18,8 @@
    "theme": "order",
    "error_line": 1,
    "went_well": "You multiplied your two negative numbers correctly in your second line.",
-   "what_changed": "The order of the operations changed the calculation: you added first, before multiplying.",
-   "hint": "Which operation in this calculation has to be done first?"
+   "what_changed": "In your first line, the addition was done before the multiplication.",
+   "hint": "Which operation in this calculation needs to be done first?"
   },
   {
    "question_id": "q2",
@@ -40,7 +40,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You kept splitting each factor until only primes were left, and used a power neatly.",
+   "went_well": "You split 84 step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -61,7 +61,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
+   "went_well": "You multiplied both terms in the bracket, then collected the like terms.",
    "what_changed": null,
    "hint": null
   },
@@ -85,7 +85,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You collected the x terms first and showed each step of your solving clearly.",
+   "went_well": "You showed each step of solving the equation clearly.",
    "what_changed": null,
    "hint": null
   },
@@ -106,7 +106,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You divided by the total number of parts to find the value of one part.",
+   "went_well": "You divided by the total number of parts before sharing the money.",
    "what_changed": null,
    "hint": null
   },
@@ -128,7 +128,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You labelled the amount for one person, which makes your method very clear.",
+   "went_well": "You found the amount for one person first and labelled it clearly.",
    "what_changed": null,
    "hint": null
   },
@@ -150,7 +150,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and then took it away from the price.",
+   "went_well": "You found the size of the reduction, then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -168,8 +168,8 @@
    "method_note": null,
    "theme": "angle_fact",
    "error_line": 1,
-   "went_well": "You added the three angles to get 6x and then divided to find x.",
-   "what_changed": "The total you used for the angles in your first line is not the total for a triangle.",
+   "went_well": "You collected the three angles into 6x.",
+   "what_changed": "The total you used for the angles of the triangle changed the result.",
    "hint": "What do the three angles inside any triangle add up to?"
   },
   {
@@ -190,8 +190,8 @@
    "theme": "stopped_early",
    "error_line": 2,
    "went_well": "You squared both short sides and added them correctly.",
-   "what_changed": "Your working stops at the sum of the squares, before you reach the length of the side.",
-   "hint": "Is your last number a length, or the square of a length?"
+   "what_changed": "Your working stops before it reaches the length of the side.",
+   "hint": "Does your last number measure the side itself, or the side squared?"
   },
   {
    "question_id": "q10",
@@ -208,14 +208,14 @@
    "method_note": null,
    "theme": "additive",
    "error_line": 1,
-   "went_well": "You paired each taxi's starting charge with its own price per mile.",
-   "what_changed": "You added the prices once for each taxi, so the number of miles was not part of your working. The total you found is an amount of money, not a distance.",
-   "hint": "How would the cost of each taxi change if the journey were 2 miles, or 3 miles?"
+   "went_well": "You picked out the prices for each taxi from the question.",
+   "what_changed": "From the first line, each taxi's prices were added just once, so the number of miles was not part of your working.",
+   "hint": "How could you write the cost of each taxi if you do not yet know the number of miles?"
   }
  ],
  "summary": {
-  "did_well": "You work confidently with prime factors, brackets, equations, ratio and percentages, and you set your steps out clearly.",
-  "work_on": "Practise choosing which operation to do first. Also check that your last line answers what the question asks for.",
+  "did_well": "Your work on prime factors, expanding brackets, solving equations, ratio, recipes and percentages is clear and well set out.",
+  "work_on": "Practise the order of operations. In longer problems, check that your last line answers what the question asked.",
   "pattern": null
  }
 }

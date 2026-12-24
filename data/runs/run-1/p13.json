@@ -37,7 +37,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 step by step until every factor was prime and used a power neatly.",
+   "went_well": "You split 84 step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -81,9 +81,9 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 3,
-   "went_well": "You collected the x terms on one side correctly.",
-   "what_changed": "When you moved the number to the other side, the operation on it went the wrong way.",
-   "hint": "What do you need to do to both sides to remove the number next to 3x?"
+   "went_well": "You correctly collected the x terms on one side.",
+   "what_changed": "The mistake starts where you moved the number on the left to the other side.",
+   "hint": "What do you need to do to both sides to remove the + 3?"
   },
   {
    "question_id": "q5",
@@ -101,15 +101,15 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You added the parts of the ratio and found the value of one part.",
-   "what_changed": "The working stops before the money is shared between the two sides of the ratio.",
-   "hint": "How many of your parts does each side of the ratio get?"
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": "The work stops before the money is shared into the two amounts.",
+   "hint": "What does each side of the ratio 2 : 3 tell you to do with the value of one part?"
   },
   {
    "question_id": "q6",
    "transcription": [
     "10 ÷ 4 = 2.5",
-    "300 × 2.5 = 750 g"
+    "300 × 2.5 = 750g"
    ],
    "readable": true,
    "unreadable_note": null,
@@ -122,7 +122,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the scale factor and used it to scale the flour, with units.",
+   "went_well": "You found the scale factor from 4 people to 10 people and used it well.",
    "what_changed": null,
    "hint": null
   },
@@ -143,9 +143,9 @@
    "method_note": null,
    "theme": "other",
    "error_line": 2,
-   "went_well": "You found 15% of 80 correctly.",
-   "what_changed": "After finding the percentage, the price was changed in the wrong direction.",
-   "hint": "Should a reduced price be more or less than the price you started with?"
+   "went_well": "You correctly found 15% of £80.",
+   "what_changed": "At the second step, the price went up although the question says it is reduced.",
+   "hint": "Should the new price be more or less than £80?"
   },
   {
    "question_id": "q8",
@@ -164,9 +164,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the x terms and set them equal to the angle total of a triangle.",
-   "what_changed": "The last step, the division to find x, went wrong.",
-   "hint": "If you multiply your value of x by 6, what do you get?"
+   "went_well": "You added the angles and set up the right equation with 180.",
+   "what_changed": "The last step, where you find x, has a calculation slip.",
+   "hint": "How could you use your value of x to check that the three angles make 180?"
   },
   {
    "question_id": "q9",
@@ -187,7 +187,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You squared both sides, added them and took the square root, with units at the end.",
+   "went_well": "You added the squares of the short sides and then took the square root.",
    "what_changed": null,
    "hint": null
   },
@@ -206,14 +206,14 @@
    "method_note": null,
    "theme": "additive",
    "error_line": 1,
-   "went_well": "You picked out the correct prices for each taxi from the question.",
-   "what_changed": "The price for each mile was added only once, so the number of miles was not part of the working.",
-   "hint": "How would the cost of Taxi A change if the journey got longer?"
+   "went_well": "You picked out the fixed charge and the charge per mile for each taxi.",
+   "what_changed": "From the first line, each charge per mile is added only once, whatever the distance.",
+   "hint": "What would Taxi A cost for 2 miles, and then for 3 miles?"
   }
  ],
  "summary": {
-  "did_well": "You work confidently with prime factors, brackets, scaling and Pythagoras.",
-  "work_on": "Practise writing costs that depend on an unknown number, and check each solution by putting it back into the question.",
+  "did_well": "You showed strong work on prime factors, expanding brackets, scaling a recipe and Pythagoras.",
+  "work_on": "Practise doing the same thing to both sides of an equation. Also practise writing a cost that depends on the number of miles.",
   "pattern": null
  }
 }

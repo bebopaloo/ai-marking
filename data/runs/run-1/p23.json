@@ -19,8 +19,8 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 1,
-   "went_well": "You did the multiplication before the addition.",
-   "what_changed": "A sign went wrong when you multiplied the two numbers.",
+   "went_well": "You did the multiplication before the addition, which is the right order.",
+   "what_changed": "The sign went wrong when you multiplied a positive number by a negative number.",
    "hint": "What sign do you get when you multiply a positive number by a negative number?"
   },
   {
@@ -36,9 +36,9 @@
    "method_note": null,
    "theme": "other",
    "error_line": 1,
-   "went_well": "You found several numbers that divide into 84.",
-   "what_changed": "You listed factors, but the question asks for prime numbers multiplied together to make 84.",
-   "hint": "Can you split 84 into two numbers that multiply, and keep splitting until each one is prime?"
+   "went_well": "You spotted some numbers that divide into 84.",
+   "what_changed": "Your answer is a list of factors, but the question asks for a multiplication using only prime numbers.",
+   "hint": "Can you start by splitting 84 into two numbers that multiply together, and then keep splitting?"
   },
   {
    "question_id": "q3",
@@ -56,9 +56,9 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 2,
-   "went_well": "You expanded the bracket correctly.",
-   "what_changed": "When you collected the x terms, the sign in front of one of them was not followed.",
-   "hint": "Which sign sits in front of each x term in your first line?"
+   "went_well": "You multiplied both terms inside the bracket correctly.",
+   "what_changed": "The x terms were combined as if one of the signs was different.",
+   "hint": "What sign is in front of the 2x, and what does it tell you to do?"
   },
   {
    "question_id": "q4",
@@ -73,7 +73,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "What could you do to both sides so that the x terms are on one side only?"
+   "hint": "What could you do to both sides so that the x terms are only on one side?"
   },
   {
    "question_id": "q5",
@@ -92,7 +92,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You divided by the total number of parts before finding each share.",
+   "went_well": "You divided by the total number of parts to find one part.",
    "what_changed": null,
    "hint": null
   },
@@ -113,7 +113,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found how many times bigger the group is and used that to scale the flour.",
+   "went_well": "You found the scale factor first and included the unit in your answer.",
    "what_changed": null,
    "hint": null
   },
@@ -135,7 +135,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and then took it away from the original price.",
+   "went_well": "You found the reduction first and then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -153,8 +153,8 @@
    "method_note": null,
    "theme": "angle_fact",
    "error_line": 1,
-   "went_well": "You added the x terms correctly and divided to find x.",
-   "what_changed": "The total you used for the angles is not the total for a triangle.",
+   "went_well": "You added the three angle terms together correctly to get the number of x's.",
+   "what_changed": "The total you used for the angles is not the one for a triangle.",
    "hint": "What do the three angles inside any triangle add up to?"
   },
   {
@@ -176,7 +176,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the squares, took the square root and included the unit.",
+   "went_well": "You squared, added and then square rooted in clear steps.",
    "what_changed": null,
    "hint": null
   },
@@ -193,12 +193,12 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Can you write the cost of one of the taxis using a letter for the number of miles?"
+   "hint": "How could you write the cost of Taxi A for a journey of m miles?"
   }
  ],
  "summary": {
-  "did_well": "Your ratio, percentage, recipe and Pythagoras work is accurate and clearly set out.",
-  "work_on": "Practise keeping track of plus and minus signs, and have a go at starting every question.",
+  "did_well": "You show clear working in ratio, recipe scaling, percentages and Pythagoras' theorem.",
+  "work_on": "Practise keeping track of positive and negative signs, and have a go at the first step of equation questions.",
   "pattern": null
  }
 }

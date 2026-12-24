@@ -20,7 +20,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied before adding and kept track of the negative signs.",
+   "went_well": "You multiplied first and kept track of the negative signs.",
    "what_changed": null,
    "hint": null
   },
@@ -43,8 +43,8 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "Your first two factor splits are correct.",
-   "what_changed": "One of your factor splits in the third line does not multiply back correctly.",
-   "hint": "Can you multiply each split back together, and check that every factor at the end is prime?"
+   "what_changed": "The change happened when you split 21 into two factors.",
+   "hint": "If you multiply your two factors of 21 back together, do you get 21?"
   },
   {
    "question_id": "q3",
@@ -63,7 +63,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied out the bracket and then collected the x terms.",
+   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
    "what_changed": null,
    "hint": null
   },
@@ -86,9 +86,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 4,
-   "went_well": "You collected the x terms and the numbers on opposite sides correctly.",
-   "what_changed": "The calculation went wrong in your final step.",
-   "hint": "If you put your value of x back into the first equation, do both sides match?"
+   "went_well": "You collected the x terms on one side and the numbers on the other correctly.",
+   "what_changed": "The change happened in your last step, when you divided.",
+   "hint": "How can you use your value of x in the line above to check it?"
   },
   {
    "question_id": "q5",
@@ -107,8 +107,8 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You found the value of one part correctly.",
-   "what_changed": "One of your two shares was miscalculated at the last step.",
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": "The change happened when you worked out the two shares.",
    "hint": "What should your two shares add up to?"
   },
   {
@@ -127,9 +127,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You found the amount of flour for one person correctly.",
-   "what_changed": "The multiplication in your second line went wrong.",
-   "hint": "What happens to each digit when you multiply a number by ten?"
+   "went_well": "You found the amount of flour for one person first.",
+   "what_changed": "The change happened when you multiplied by 10.",
+   "hint": "What happens to the place value of each digit when you multiply by 10?"
   },
   {
    "question_id": "q7",
@@ -149,7 +149,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and then took it away from the price.",
+   "went_well": "You found the reduction and then took it away from the old price.",
    "what_changed": null,
    "hint": null
   },
@@ -171,7 +171,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the angles and set them equal to the total for a triangle.",
+   "went_well": "You used the angle total for a triangle to make an equation.",
    "what_changed": null,
    "hint": null
   },
@@ -194,7 +194,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You squared the short sides, added them and took the square root.",
+   "went_well": "You squared both short sides, added them and then took the square root.",
    "what_changed": null,
    "hint": null
   },
@@ -218,16 +218,16 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You set the two costs equal and solved the equation clearly.",
+   "went_well": "You set the two cost expressions equal and solved the equation clearly.",
    "what_changed": null,
    "hint": null
   }
  ],
  "summary": {
-  "did_well": "You chose good methods and showed your steps. Your work on algebra, angles and Pythagoras was strong.",
-  "work_on": "Practise checking each calculation, for example by working backwards or testing your answer in the question.",
+  "did_well": "You choose good methods and show each step. Your algebra, Pythagoras and percentage work is strong.",
+  "work_on": "Check each calculation before you move on, for example by working backwards from your answer.",
   "pattern": {
-   "text": "The methods are right, but a single calculation or recall goes wrong.",
+   "text": "The method is right but one calculation or recall goes wrong.",
    "question_ids": [
     "q2",
     "q4",

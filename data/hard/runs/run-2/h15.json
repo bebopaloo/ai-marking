@@ -1,0 +1,234 @@
+{
+ "pupil_id": "h15",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "(crossed out) 3 × −2 = 6",
+    "3 × −2 = −6",
+    "−7 + −6 = −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You spotted and fixed the sign in your first line, then multiplied before adding.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 4 × 22",
+    "4 = 2 × 2",
+    "22 = 2 × 12",
+    "2³ × 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You split 4 into prime factors correctly.",
+   "what_changed": "The multiplication in your first line does not give the number you started with. Check your later splits too.",
+   "hint": "What do you get when you multiply each pair back together?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 4 + 2x",
+    "5x + 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 1,
+   "went_well": "You added the two x terms together correctly.",
+   "what_changed": "The bracket was not fully multiplied out in your first line, and a sign changed in your second line.",
+   "hint": "Which terms inside the bracket does the 3 need to multiply?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 3,
+   "went_well": "You collected the x terms and the numbers correctly, one step at a time.",
+   "what_changed": "Your last line shows what to calculate, but it is not finished.",
+   "hint": "What is the last thing you need to do to give the value of x?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "24 and 36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the total number of parts and then the value of one part before sharing.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "(crossed out) 75 × 10 = 750 g",
+    "75 × 6 = 450 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 3,
+   "went_well": "You correctly found how much flour one person needs.",
+   "what_changed": "The number of people you multiplied by changed in your last line. Have another look at the line you crossed out.",
+   "hint": "How many people does the question ask you to find the flour for?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "(crossed out) 80 − 15 = 65",
+    "(crossed out) £65",
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed your first idea and found 15% of the price before taking it away.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 180 × 6",
+    "x = 1180"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 3,
+   "went_well": "You formed a correct equation using the angle total of a triangle.",
+   "what_changed": "The operation you used to get x on its own changed direction in your third line.",
+   "hint": "What operation undoes multiplying by 6?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 90",
+    "√90 = 45 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You started Pythagoras' theorem correctly by squaring both sides and adding.",
+   "what_changed": "The addition in your second line went wrong. Check how you worked out the square root too.",
+   "hint": "What number, multiplied by itself, gives the number under your square root sign?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "2 ÷ 0.5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 3,
+   "went_well": "You set up the equation for the two taxis and simplified it correctly.",
+   "what_changed": "Your last line shows the calculation, but not its result.",
+   "hint": "What is left to do to say how many miles it is?"
+  }
+ ],
+ "summary": {
+  "did_well": "You chose good methods for solving equations, sharing in a ratio, percentages and the taxi problem.",
+  "work_on": "Check each calculation, for example by working backwards. Finish your last calculation and write the answer.",
+  "pattern": {
+   "text": "Calculations go wrong inside otherwise set-out working: products that do not multiply back (q2), an incorrect product (q8) and an incorrect sum and square root (q9).",
+   "question_ids": [
+    "q2",
+    "q8",
+    "q9"
+   ]
+  }
+ }
+}

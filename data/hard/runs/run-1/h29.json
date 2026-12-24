@@ -1,0 +1,233 @@
+{
+ "pupil_id": "h29",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 = −4",
+    "−4 × −2 = 6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "order",
+   "error_line": 1,
+   "went_well": "You showed both steps of your calculation clearly.",
+   "what_changed": "The first step you did was the addition, and this changed the value of the whole calculation. The multiplication in your second line also needs checking.",
+   "hint": "When a calculation has both + and ×, which one should you do first?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 6",
+    "2 × 3 × 6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "Your first two factor splits are correct.",
+   "what_changed": "The mistake starts in your third split. Your last line also has a number that is not prime, and does not use every factor you found.",
+   "hint": "If you multiply all the numbers in your last line, do you get back to 84?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x − 12",
+    "x = 2.4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 3,
+   "went_well": "You expanded the bracket correctly and collected the x terms.",
+   "what_changed": "In your last line, you went on to solve for x, but this question has no equals sign to solve.",
+   "hint": "What is the difference between simplifying an expression and solving an equation?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x = 21",
+    "x = 7",
+    "[passage omitted]"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You collected the x terms on one side correctly.",
+   "what_changed": "The mistake starts when you moved the number across to the other side in your second line.",
+   "hint": "What do you need to do to both sides to remove the + 3?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 2 = 30",
+    "60 ÷ 3 = 20",
+    "£30 and £20",
+    "[passage omitted]"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "ratio_parts",
+   "error_line": 1,
+   "went_well": "Your two divisions are worked out correctly.",
+   "what_changed": "The method changed at the start, where you divided the money by each number in the ratio separately.",
+   "hint": "How many equal parts is the money split into altogether?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "(crossed out) 300 ÷ 4 = 70",
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You spotted and corrected your division, then scaled up to 10 people.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 + 12 = 93"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 2,
+   "went_well": "You worked out 15% of £80 correctly.",
+   "what_changed": "The mistake starts in your second line, in how you used the amount you found. The calculation on that line also needs checking.",
+   "hint": "When a price is reduced, should the new price be more or less than before?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 5x",
+    "5x = 180",
+    "x = 35"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You knew to add the three angles and make them equal to the angle total of a triangle.",
+   "what_changed": "The mistake starts when you added the x terms. Your last line also needs checking.",
+   "hint": "How many lots of x are there altogether in your first line?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 100",
+    "√100 = 10"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the squares of the short sides and then took the square root.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4",
+    "cost = £11"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set the two costs equal, solved the equation and worked out the cost as well.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You scaled a recipe, used Pythagoras and solved the taxi problem well.",
+  "work_on": "Practise the order of operations and sharing in a ratio. Also check each calculation before you use it in the next line.",
+  "pattern": {
+   "text": "A basic calculation or recall fact goes wrong, for example a product, a factor split, a sum of x terms or a division.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q7",
+    "q8"
+   ]
+  }
+ }
+}

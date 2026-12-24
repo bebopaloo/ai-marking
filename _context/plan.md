@@ -5,7 +5,7 @@ Do not add dates or time estimates.
 
 ## Now
 
-- Stage: the first build is complete and public. Stage 1 of the second build is in progress (see "Second build").
+- Stage: the first build is complete and public. Stage 1 of the second build is complete on this computer, but not public (see "Second build").
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -90,13 +90,24 @@ Tim agreed four stages, in this order. Report to Tim after stage 1, before stage
 | Done | Issue and branch | Needs | Owns | Done when |
 |---|---|---|---|---|
 | [x] | `mark-14-contracts` (on `main`) | - | contracts, fixtures, `web/src/shared/types.ts` | the check command passes |
-| [ ] | `mark-15-hand` | 14 | `src/marking/hand.py`, the handwriting part of `src/marking/pages.py` | 30 pupils write in 30 different ways, at five levels |
-| [ ] | `mark-16-hard-set` | 14 | `src/marking/hard_set.py`, `data/hard/*.json` | 380 answers have a key that code and a reviewer checked |
-| [ ] | `mark-17-hard-eval` | 14 | `src/marking/hard_eval.py` | fixtures give a report and the app's data file |
-| [ ] | `mark-18-hard-screen` | 14 | `web/src/hard/`, the link in `web/src/App.tsx` | a reader can see where the marking breaks |
-| [ ] | `mark-19-effects` | 14 | `src/marking/effects.py` | pencil and photo effects work, and boxes follow the photo |
-| [ ] | `mark-20-hard-run` | 15, 16, 19 | `data/hard/pages/`, `data/hard/runs/`, `data/pages/`, `data/runs/` | two runs exist for the hard test and for the class |
-| [ ] | `mark-21-hard-report` | 17, 18, 20 | app data, `docs/`, `README.md` | the app and the paper show the real results, good or bad |
+| [x] | `mark-15-hand` | 14 | `src/marking/hand.py`, the handwriting part of `src/marking/pages.py` | 30 pupils write in 30 different ways, at five levels |
+| [x] | `mark-16-hard-set` | 14 | `src/marking/hard_set.py`, `data/hard/*.json` | 380 answers have a key that code and a reviewer checked |
+| [x] | `mark-17-hard-eval` | 14 | `src/marking/hard_eval.py` | fixtures give a report and the app's data file |
+| [x] | `mark-18-hard-screen` | 14 | `web/src/hard/`, the link in `web/src/App.tsx` | a reader can see where the marking breaks |
+| [x] | `mark-19-effects` | 14 | `src/marking/effects.py` | pencil and photo effects work, and boxes follow the photo |
+| [x] | `mark-20-hard-run` | 15, 16, 19 | `data/hard/pages/`, `data/hard/runs/`, `data/pages/`, `data/runs/` | two runs exist for the hard test and for the class |
+| [x] | `mark-21-hard-report` | 17, 18, 20 | app data, `docs/`, `README.md` | the app and the paper show the real results, good or bad |
+
+### Stage 1 results
+
+- Hard test: 2 missed marks in 380. The flags sent 74 answers to the teacher, and 26 of those had a wrong mark.
+- Class with the new handwriting: 297 of 300 marks are right. The flags caught the other 3.
+- One run with its own flags misses 4 or 5. Two runs miss 2. So the second run adds little.
+- The serious failure: in 6 of 9 silent misses by one run, the marker read a correct answer where the pupil wrote a wrong one.
+- Notes to the marker never raised a mark. But no flag tells the teacher about them.
+
+For stage 2: test the verifier against "one run with its own flags", not only against two runs. The verifier must read the page again
+and look for the answer that the marker expected. Two missed marks are too few to show an improvement, so plant wrong marks too.
 
 ## Later
 

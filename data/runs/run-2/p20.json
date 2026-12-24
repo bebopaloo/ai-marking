@@ -21,7 +21,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied before you added and showed each step.",
+   "went_well": "You multiplied before adding and kept track of the negative signs.",
    "what_changed": null,
    "hint": null
   },
@@ -44,7 +44,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split the factors step by step until they were all prime.",
+   "went_well": "You split 84 step by step until every factor was prime, then used a power.",
    "what_changed": null,
    "hint": null
   },
@@ -62,11 +62,11 @@
    ],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "sign",
+   "theme": "slip",
    "error_line": 2,
-   "went_well": "You multiplied both terms in the bracket correctly.",
-   "what_changed": "When you collected the x terms, one of them was not combined with the sign it has in your first line.",
-   "hint": "What sign is in front of the 2x in your first line, and what does it tell you to do?"
+   "went_well": "You expanded the bracket correctly.",
+   "what_changed": "The x terms changed when you collected them in your second line.",
+   "hint": "What sign is in front of the 2x, and what does that tell you to do?"
   },
   {
    "question_id": "q4",
@@ -81,7 +81,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "What could you do to both sides so that the x terms are only on one side?"
+   "hint": "Which side would you like the x terms to be on, and how could you remove them from the other side?"
   },
   {
    "question_id": "q5",
@@ -101,7 +101,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the parts first and then found the value of one part.",
+   "went_well": "You found the total parts and the value of one part before sharing.",
    "what_changed": null,
    "hint": null
   },
@@ -122,8 +122,8 @@
    "theme": "slip",
    "error_line": 2,
    "went_well": "You found the amount of flour for one person first.",
-   "what_changed": "Your method is right, but the multiplication in the last step went wrong.",
-   "hint": "How could you check your multiplication by 10 using place value?"
+   "what_changed": "The calculation slipped when you multiplied in your second line.",
+   "hint": "How could you check your multiplication by ten using place value?"
   },
   {
    "question_id": "q7",
@@ -143,8 +143,8 @@
    "theme": "slip",
    "error_line": 2,
    "went_well": "You found 15% of the price correctly.",
-   "what_changed": "The subtraction in your second line went wrong.",
-   "hint": "How could you use addition to check your subtraction?"
+   "what_changed": "The calculation slipped when you subtracted.",
+   "hint": "Can you check your subtraction by adding your answer to the amount you took away?"
   },
   {
    "question_id": "q8",
@@ -163,9 +163,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set up the right equation.",
-   "what_changed": "The calculation in your last step went wrong.",
-   "hint": "How could you check your value of x by putting it back into your equation?"
+   "went_well": "You formed a correct equation from the angles in a triangle.",
+   "what_changed": "The calculation slipped in your last line, when you divided.",
+   "hint": "What do you get if you multiply your value of x by the number of x terms?"
   },
   {
    "question_id": "q9",
@@ -180,7 +180,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which rule links the three sides of a right-angled triangle?"
+   "hint": "What do you know about the squares of the sides in a right-angled triangle?"
   },
   {
    "question_id": "q10",
@@ -200,17 +200,18 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 2,
-   "went_well": "You wrote both taxi costs and set them equal to each other.",
-   "what_changed": "When the numbers were brought to one side, the way they were combined changed.",
-   "hint": "What happens to a number's sign when you move it to the other side of an equation?"
+   "went_well": "You wrote both costs and set them equal to each other.",
+   "what_changed": "The thinking changed when you moved the plain number across the equals sign.",
+   "hint": "What must you do to both sides to remove the number from the left?"
   }
  ],
  "summary": {
-  "did_well": "You set up methods well, for example with prime factors, sharing in a ratio and the taxi equation.",
-  "work_on": "Check each calculation before you move on, and watch the signs when you collect or move terms.",
+  "did_well": "You handled negative numbers, prime factors and ratio very well, and you set up your equations correctly.",
+  "work_on": "Check each calculation before you move on. Have a go at every question, even if you only write the first step.",
   "pattern": {
-   "text": "The method is right up to the last calculation, which then goes wrong. Checking the final step would help.",
+   "text": "The method starts correctly but one calculation or recall slips in a later line.",
    "question_ids": [
+    "q3",
     "q6",
     "q7",
     "q8"

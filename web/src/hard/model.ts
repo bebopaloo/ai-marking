@@ -9,8 +9,8 @@ export const wrongAnswers = (data: HardTest) =>
 
 export function totals(data: HardTest) {
   const groups = [...data.levels, ...data.kinds];
-  const sum = (key: 'total' | 'flagged' | 'missed' | 'flagged_wrong' | 'one_run_missed') => groups.reduce((n, g) => n + g[key], 0);
-  return { total: sum('total'), flagged: sum('flagged'), missed: sum('missed'), flaggedWrong: sum('flagged_wrong'), oneRunMissed: sum('one_run_missed') };
+  const sum = (key: 'total' | 'flagged' | 'missed' | 'flagged_wrong') => groups.reduce((n, g) => n + g[key], 0);
+  return { total: sum('total'), flagged: sum('flagged'), missed: sum('missed'), flaggedWrong: sum('flagged_wrong') };
 }
 
 export const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
@@ -25,8 +25,15 @@ export function checkSentences(data: HardTest): string[] {
       ? `The marking gave no wrong marks in ${plural(t.total, 'answer')}.`
       : `The marking gave ${plural(wrong, 'wrong mark')}. The check sent ${t.flaggedWrong} of them to the teacher. ${t.missed} ${was(t.missed)} not noticed.`,
     `The check also sent ${plural(spare, 'right mark')} to the teacher.`,
-    `With one run and no flags, ${plural(t.oneRunMissed, 'wrong mark')} would not be noticed.`,
   ];
+}
+
+/** How the teacher's work grows from the neatest writing to the messiest. */
+export function trendSentence(levels: HardGroup[]): string | null {
+  const first = levels[0];
+  const last = levels[levels.length - 1];
+  if (!first || !last || last.flagged <= first.flagged) return null;
+  return `${first.name}: the AI sent ${first.flagged} of ${plural(first.total, 'answer')} to the teacher. ${last.name}: it sent ${last.flagged} of ${last.total}.`;
 }
 
 /** Names the group with the largest share of wrong marks that no flag caught. */

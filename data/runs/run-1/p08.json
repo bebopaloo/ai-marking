@@ -16,25 +16,25 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which operation in this calculation do you need to do first?"
+   "hint": "Which operation in this calculation needs to be done first?"
   },
   {
    "question_id": "q2",
    "transcription": [
     "84 = 4 × 21",
-    "4 × 21"
+    "4 [?] [?]"
    ],
-   "readable": true,
-   "unreadable_note": null,
+   "readable": false,
+   "unreadable_note": "Line 2: the symbol and the number after the 4 cannot be read. If it is a second correct factor split, consider M1.",
    "marks": 0,
    "awarded": [],
    "method_in_scheme": true,
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You started with a correct pair of factors for 84.",
-   "what_changed": "You stopped splitting after the first step, while some factors could still be broken down.",
-   "hint": "Is each of the numbers in your product a prime number?"
+   "went_well": "You started well by splitting 84 into two factors.",
+   "what_changed": "The working stops before every factor is a prime number.",
+   "hint": "Are all the numbers in your factors prime, or can any be split again?"
   },
   {
    "question_id": "q3",
@@ -53,9 +53,9 @@
    "method_note": null,
    "theme": "unlike_terms",
    "error_line": 3,
-   "went_well": "You expanded the bracket correctly and collected the x terms.",
-   "what_changed": "In your last line, an x term and a number were combined into one term.",
-   "hint": "Are the two terms in your second line the same kind of term?"
+   "went_well": "You multiplied both terms in the bracket correctly.",
+   "what_changed": "In your last line, an x term and a number were joined into one term.",
+   "hint": "Can an x term and a plain number be combined into a single term?"
   },
   {
    "question_id": "q4",
@@ -77,7 +77,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You changed one thing on each line, so your solving is very easy to follow.",
+   "went_well": "You showed each step of solving the equation clearly, one change per line.",
    "what_changed": null,
    "hint": null
   },
@@ -86,20 +86,19 @@
    "transcription": [
     "5 parts",
     "1 part = £12",
-    "£24, £36"
+    "£[?]4, £36"
    ],
-   "readable": true,
-   "unreadable_note": null,
-   "marks": 2,
+   "readable": false,
+   "unreadable_note": "Line 3: the first digit of the first amount is badly formed (it could be a 2 or a 7). If it is £24, award A1 as well.",
+   "marks": 1,
    "awarded": [
-    "M1",
-    "A1"
+    "M1"
    ],
    "method_in_scheme": true,
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the total number of parts and labelled the value of one part clearly.",
+   "went_well": "You found the total number of parts and then the value of one part.",
    "what_changed": null,
    "hint": null
   },
@@ -120,7 +119,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person first and kept the unit in your answer.",
+   "went_well": "You found the amount for one person first and included the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -140,7 +139,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used a single multiplier to find the reduced price, which is a quick method.",
+   "went_well": "You used a single multiplier to find the reduced price in one step.",
    "what_changed": null,
    "hint": null
   },
@@ -162,7 +161,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the three angles and used the angle total of a triangle to make an equation.",
+   "went_well": "You added the three angles and used the angle total for a triangle to make an equation.",
    "what_changed": null,
    "hint": null
   },
@@ -171,21 +170,20 @@
    "transcription": [
     "6² + 8² = 36 + 64",
     "= 100",
-    "√100 = 10 cm"
+    "√100 = [?] cm"
    ],
-   "readable": true,
-   "unreadable_note": null,
-   "marks": 3,
+   "readable": false,
+   "unreadable_note": "Line 3: the final number is one overlapping shape (a circle with a line through it). If it is 10, award A1 as well.",
+   "marks": 2,
    "awarded": [
     "M1",
-    "M2",
-    "A1"
+    "M2"
    ],
    "method_in_scheme": true,
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You squared both short sides, added them and then took the square root.",
+   "went_well": "You squared both short sides, added them and then used a square root.",
    "what_changed": null,
    "hint": null
   },
@@ -197,20 +195,22 @@
    ],
    "readable": true,
    "unreadable_note": null,
-   "marks": 0,
-   "awarded": [],
+   "marks": 1,
+   "awarded": [
+    "M2"
+   ],
    "method_in_scheme": true,
    "method_note": null,
    "theme": "unlike_terms",
    "error_line": 1,
-   "went_well": "You saw that the two taxi costs need to be set equal to each other.",
-   "what_changed": "In your first line, each taxi's starting charge was combined with its price per mile.",
-   "hint": "Which part of each taxi's cost changes when the journey gets longer, and which part stays the same?"
+   "went_well": "You used m for the number of miles and set the two taxis equal to each other.",
+   "what_changed": "In the first line, the one-off charge and the charge for each mile were joined into one m term.",
+   "hint": "In each taxi's cost, which part is paid only once and which part depends on the number of miles?"
   }
  ],
  "summary": {
-  "did_well": "You solve equations clearly and work confidently with ratio, percentages, triangle angles and Pythagoras.",
-  "work_on": "Practise telling apart terms with a letter and plain numbers. Also check that a prime factor answer contains only primes.",
+  "did_well": "Your work on solving equations, scaling a recipe, percentages and triangle angles is clear and logical.",
+  "work_on": "Practise telling apart terms with a letter and plain numbers. Write your digits with a little space between them so they are easy to read.",
   "pattern": null
  }
 }

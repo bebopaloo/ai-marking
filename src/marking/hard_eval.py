@@ -17,8 +17,10 @@ from pathlib import Path
 from pydantic import TypeAdapter
 
 from marking.contracts import (
+    AnswerBox,
     AnswerKey,
     Assignment,
+    Box,
     HardAnswer,
     HardCase,
     HardGroup,
@@ -57,7 +59,10 @@ KINDS = [
 GROUPS = LEVELS + [(kind.value, name, text) for kind, name, text in KINDS]
 
 MAX_MISSED_IMAGES = 24
+MAX_FLAGGED_WRONG_IMAGES = 40
 FLAGGED_IMAGES_PER_GROUP = 2
+WRITING_MARGIN = 24  # page pixels
+MIN_WRITING_WIDTH = 520  # so that short and long answers have a similar scale
 IMAGE_NAME = re.compile(r"h\d\d-q\d+\.webp")
 
 # The marking skill asks for "(crossed out) " at the start of a struck line. Markers vary it a little.
@@ -67,6 +72,14 @@ CROSSED = re.compile(
 )
 
 Id = tuple[str, str]  # pupil id, question id
+
+
+@dataclass
+class Flags:
+    """The answers that the app flags when it has only one of the first two runs, and when it has both."""
+
+    one_run: list[set[Id]]
+    two_runs: set[Id] | None = None
 
 
 # Reading
@@ -228,8 +241,10 @@ def choose_images(
 
     chosen = _ladder(answers, cases, rng)
     chosen += _spread([shuffled(code, Outcome.MISSED) for code, _, _ in GROUPS], MAX_MISSED_IMAGES)
-    for code, _, _ in GROUPS:
-        chosen += shuffled(code, Outcome.FLAGGED)[:FLAGGED_IMAGES_PER_GROUP]
+    flagged = {code: shuffled(code, Outcome.FLAGGED) for code, _, _ in GROUPS}
+    chosen += _spread([[a for a in f if _wrong(a)] for f in flagged.values()], MAX_FLAGGED_WRONG_IMAGES)
+    for found in flagged.values():
+        chosen += found[:FLAGGED_IMAGES_PER_GROUP]
     for kind, _, _ in KINDS:
         chosen += shuffled(kind.value, Outcome.RIGHT)[:1]
     by_group: dict[str, list[str]] = {code: [] for code, _, _ in GROUPS}
@@ -239,8 +254,28 @@ def choose_images(
     return by_group
 
 
+def writing_only(answer: AnswerBox) -> AnswerBox:
+    """The part of the answer box with the writing, twice as wide as it is high, so that it is easy to read.
+
+    A blank answer keeps its whole box.
+    """
+    if not answer.lines:
+        return answer
+    box = answer.box
+    left = min(line.x for line in answer.lines) * box.w - WRITING_MARGIN
+    right = max(line.x + line.w for line in answer.lines) * box.w + WRITING_MARGIN
+    top = min(line.y for line in answer.lines) * box.h - WRITING_MARGIN
+    bottom = max(line.y + line.h for line in answer.lines) * box.h + WRITING_MARGIN
+    w = min(box.w, max(right - left, 2 * (bottom - top), MIN_WRITING_WIDTH))
+    h = min(box.h, max(bottom - top, w / 2))
+    x = min(max(0, left), box.w - w)
+    y = min(max(0, top), box.h - h)
+    part = Box(x=round(box.x + x), y=round(box.y + y), w=round(w), h=round(h))
+    return answer.model_copy(update={"box": part, "lines": []})
+
+
 def write_images(answers: list[HardAnswer], names: set[str], pages_dir: Path, images: Path) -> None:
-    """Cuts the named answers from their pages, and removes the images of an earlier run."""
+    """Cuts the writing of the named answers from their pages, and removes the images of an earlier run."""
     boxes = {
         f"{b.pupil_id}-{b.question_id}": b
         for b in BOXES.validate_json((pages_dir / "boxes.json").read_bytes())
@@ -252,7 +287,7 @@ def write_images(answers: list[HardAnswer], names: set[str], pages_dir: Path, im
         page = pages_dir / f"{boxes[name].pupil_id}-{boxes[name].page}.png"
         if not page.is_file():
             raise ValueError(f"There is no page image {page}")
-        by_page.setdefault(page, []).append(boxes[name])
+        by_page.setdefault(page, []).append(writing_only(boxes[name]))
     images.mkdir(parents=True, exist_ok=True)
     for old in images.iterdir():
         if IMAGE_NAME.fullmatch(old.name):
@@ -321,14 +356,20 @@ def _headline(count: int, total: int) -> str:
 class Design:
     name: str
     sent: Callable[[HardAnswer], bool]  # Does the teacher check this answer?
+    run: int = 0  # The run whose mark the design uses.
 
 
-def _designs(two_run_flags: set[Id] | None) -> list[Design]:
-    designs = [Design("One run", lambda a: False)]
-    if two_run_flags is not None:
+def _designs(flags: Flags) -> list[Design]:
+    def flagged(ids: set[Id]) -> Callable[[HardAnswer], bool]:
+        return lambda a: (a.pupil_id, a.question_id) in ids
+
+    designs = [Design("One run, no flags", lambda a: False)]
+    for run, ids in enumerate(flags.one_run):
+        designs.append(Design(f"One run with its own flags (run {run + 1})", flagged(ids), run))
+    if flags.two_runs is not None:
         designs += [
-            Design("Two runs, flag when they differ", lambda a: a.run_marks[0] != a.run_marks[1]),
-            Design("Two runs with all three flags", lambda a: (a.pupil_id, a.question_id) in two_run_flags),
+            Design("Two runs, flag only when they differ", lambda a: a.run_marks[0] != a.run_marks[1]),
+            Design("Two runs with all three flags", flagged(flags.two_runs)),
         ]
     return designs
 
@@ -356,9 +397,8 @@ def _written(answer: HardAnswer) -> str:
 def render_report(
     test: HardTest,
     key: dict[Id, KeyEntry],
-    two_run_flags: set[Id] | None,
+    flags: Flags,
 ) -> str:
-    """`two_run_flags` holds the answers that the app flags from runs 1 and 2, or None for one run."""
     answers = test.answers
     groups = test.levels + test.kinds
     total = len(answers)
@@ -481,11 +521,17 @@ def render_report(
             ],
         )
 
-    out += ["## Three designs", ""]
+    out += [
+        "## Compare the designs",
+        "",
+        "One run can flag unreadable work and a method that is not in the mark scheme. "
+        "The third flag needs two runs.",
+        "",
+    ]
     rows = []
-    for design in _designs(two_run_flags):
+    for design in _designs(flags):
         sent = [design.sent(a) for a in answers]
-        missed = sum(_wrong(a, 0) and not s for a, s in zip(answers, sent, strict=True))
+        missed = sum(_wrong(a, design.run) and not s for a, s in zip(answers, sent, strict=True))
         rows.append([design.name, _headline(missed, total), _headline(sum(sent), total)])
     out += _table(["Design", "Missed marks", "Sent to the teacher"], rows)
 
@@ -543,10 +589,13 @@ def build(
     _check_inputs(assignment, pupils, planned, entries, by_id)
     results = build_results(assignment, pupils, runs)
     joined = join_answers(results, planned, entries, by_id)
-    two_run_flags = None
-    if len(runs) > 1:
-        two = results if len(runs) == 2 else build_results(assignment, pupils, runs[:2])
-        two_run_flags = {(a.pupil_id, a.question_id) for a in two.answers if a.flag}
+
+    def flagged(chosen: list[dict[str, MarkedPaper]]) -> set[Id]:
+        return {
+            (a.pupil_id, a.question_id) for a in build_results(assignment, pupils, chosen).answers if a.flag
+        }
+
+    flags = Flags([flagged([run]) for run in runs[:2]], flagged(runs[:2]) if len(runs) > 1 else None)
     examples = choose_images(joined, by_id)
     write_images(joined, {name for names in examples.values() for name in names}, pages_dir, images)
     levels, kinds = build_groups(joined, examples)
@@ -558,7 +607,7 @@ def build(
         kinds=kinds,
         answers=joined,
     )
-    return test, render_report(test, entries, two_run_flags)
+    return test, render_report(test, entries, flags)
 
 
 def main(argv: list[str] | None = None) -> None:
