@@ -6,7 +6,9 @@ Do not add dates or time estimates.
 ## Now
 
 - Stage: the build is complete. All 13 issues are merged, and `./package.sh` makes the folder to upload.
-- Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/`.
+- Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
+- Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
+  To update it, drop `dist/` on the project overview page, and stay on that page until Netlify shows "Published". Each upload uses 15 of the 300 monthly credits.
 - Mockup that the screens follow: https://claude.ai/artifact/3qowXjLfuGbafDRrGTAvr2 (private)
 
 ## Aim
