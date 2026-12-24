@@ -5,7 +5,8 @@ import pytest
 from pydantic import TypeAdapter
 
 from marking.contracts import AnswerBox, Assignment, Box, MarkedPaper, Pupil, PupilAnswer, Results
-from marking.results import THEMES, build_results, main
+from marking.results import THEMES, build_results, hand_back, main
+from marking.tidy import EXAMPLE
 
 FIXTURES = Path(__file__).parent.parent / "fixtures"
 ASSIGNMENT = Assignment.model_validate_json((FIXTURES / "assignment.json").read_text())
@@ -158,3 +159,41 @@ def test_command_line_writes_a_valid_results_file(tmp_path):
         ]
     )
     assert Results.model_validate(json.loads(out.read_text())).meta.runs == 2
+
+
+def blur(run, pupil, count):
+    for answer in run[pupil].answers[:count]:
+        answer.readable, answer.unreadable_note = False, "The digits are not clear"
+
+
+@pytest.mark.parametrize(("first", "second", "suggested"), [(4, 4, False), (0, 5, True), (10, 10, True)])
+def test_a_paper_goes_back_when_either_run_cannot_read_half_of_it(first, second, suggested):
+    pupil = next(p.id for p in PUPILS if all(a.lines for a in ANSWERS if a.pupil_id == p.id))
+    one, two = make_run(1), make_run(2)
+    blur(one, pupil, first)
+    blur(two, pupil, second)
+    results = build(one, two)
+    found = {p.pupil.id: p.hand_back for p in results.pupils if p.hand_back}
+    assert list(found) == ([pupil] if suggested else [])
+    if suggested:
+        assert (found[pupil].unreadable, found[pupil].written) == (second, 10)
+        assert not any(a.sample or a.extra_sample for a in results.answers if a.pupil_id == pupil)
+
+
+def test_blank_answers_do_not_count_and_one_smudge_does_not_send_a_short_paper_back():
+    paper = make_run(1)["p01"]
+    for answer in paper.answers:
+        answer.transcription = []
+    for answer in paper.answers[:2]:
+        answer.transcription = ["7"]
+    paper.answers[0].readable = False
+    assert hand_back([paper]) is None
+    for answer in paper.answers[:5]:
+        answer.transcription, answer.readable = ["7"], False
+    assert hand_back([paper]).written == 5
+
+
+def test_the_tidy_example_is_not_a_homework_or_practice_question():
+    real = Assignment.model_validate_json((FIXTURES.parent / "data" / "assignment.json").read_text())
+    assert EXAMPLE.question not in {t for q in real.questions for t in (q.text, q.practice.text)}
+    assert not any(q.answer in EXAMPLE.lines or "speed" in q.text for q in real.questions)

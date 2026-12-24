@@ -230,9 +230,26 @@ class ResultAnswer(Model):
     line_boxes: list[Box] = Field(default_factory=list)
 
 
+class HandBack(Model):
+    """The AI could not read enough of the paper, so it suggests that the pupil writes it again."""
+
+    unreadable: int = Field(description="Answers with a part that the AI could not read, in its worse run")
+    written: int = Field(description="Answers that are not blank")
+
+
 class PupilResult(Model):
     pupil: Pupil
     summary: Summary
+    hand_back: HandBack | None = Field(None, description="Set when the AI suggests that the pupil rewrites")
+
+
+class TidyExample(Model):
+    """A tidy answer for a pupil to copy the layout of. Its question is not in the homework."""
+
+    question: str
+    lines: list[str]
+    tips: list[str]
+    image: str | None = Field(None, description="Path under web/public/data, or null if there is no image")
 
 
 class ThemeInfo(Model):
@@ -253,6 +270,7 @@ class Results(Model):
     pupils: list[PupilResult]
     answers: list[ResultAnswer]
     meta: ResultsMeta
+    tidy_example: TidyExample | None = None
 
 
 # The hard test
@@ -290,6 +308,7 @@ class Outcome(StrEnum):
     RIGHT = "right"  # A fair mark, with no flag.
     FLAGGED = "flagged"  # The teacher checks it, so a wrong mark cannot reach the pupil unseen.
     MISSED = "missed"  # A wrong mark and no flag. This is the harmful case.
+    RETURNED = "returned"  # The pupil writes the paper again, so no mark reaches the pupil.
 
 
 class HardAnswer(Model):
@@ -317,6 +336,7 @@ class HardGroup(Model):
     right: int
     flagged: int
     missed: int
+    returned: int = 0
     flagged_wrong: int = Field(description="Flagged answers whose suggested mark is not fair")
     one_run_missed: int = Field(description="Wrong marks if only run 1 existed and no flag did")
     read_exactly: int
