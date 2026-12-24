@@ -586,7 +586,51 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>The new rule claims less, and it misses more.</strong> It lost two of the four planned habits. One pupil shows no working in maths and gives no reason in science. Those are two names for one habit, and the rule compares only mistakes with the same name in both subjects. The other pupil adds where another method is needed, but the marks from science give that mistake other names. Claude read past the names in the first version, and code cannot.</p>
 <p><strong>Chance is lower, but it is still there.</strong> Code also joined the maths of each pupil with the science of every other pupil. Of these 756 pairs, 36 get a claim (5%). Of the three claims about real pupils, one is about a pupil with no planned habit. So each claim keeps its warning. The app also says that the rule misses most habits, so no claim does not mean no habit.</p>
 <p><strong>A check of the evidence still cannot see chance.</strong> Claude took no answer away. A separate check by a larger model accepted all 34 cited answers, and 19 of them were in mixed records. The protection comes from the comparison with the class, and not from a second reading.</p>
-<p><strong>We lost the strengths.</strong> The first version could also name a strength across both subjects. We have no tested rule for that, so the profile now shows only what to work on. Each homework still shows what went well.</p>
+<p><strong>We lost the strengths.</strong> The first version could also name a strength across both subjects. We had no tested rule for that, so the profile now shows only what to work on. Each homework still shows what went well. The next section tests a rule for strengths.</p>
+<h3>Can a rule find strengths too?</h3>
+<p>A profile with only problems gives a one-sided view of a pupil. So we tested rules for strengths, again in code and on invented year groups of 300 pupils. We fixed the design first.</p>
+<p>A strength needs a definition that can fail. &quot;Shows the steps&quot; fits almost anybody, and that is what most strengths of our first version said. We used this one: the pupil gets a kind of question fully right more often than the class, in both subjects, for how the pupil does on the other questions. Our two homeworks share only two such kinds: long questions, and calculations from words. A medium strength removes 60% of the pupil's mistakes on that kind of question, and a strong one removes 90%.</p>
+<table>
+<thead>
+<tr>
+<th>One homework in each subject</th>
+<th>Three full marks</th>
+<th>Both subjects as one sum</th>
+<th>Each subject alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="One homework in each subject">Pupils with no strength who still get a claim</td>
+<td data-label="Three full marks">72%</td>
+<td data-label="Both subjects as one sum">1%</td>
+<td data-label="Each subject alone">1%</td>
+</tr>
+<tr>
+<td data-label="One homework in each subject">Claims that are true</td>
+<td data-label="Three full marks">36%</td>
+<td data-label="Both subjects as one sum">84%</td>
+<td data-label="Each subject alone">78%</td>
+</tr>
+<tr>
+<td data-label="One homework in each subject">Medium strengths found</td>
+<td data-label="Three full marks">60%</td>
+<td data-label="Both subjects as one sum">7%</td>
+<td data-label="Each subject alone">8%</td>
+</tr>
+<tr>
+<td data-label="One homework in each subject">Strong strengths found</td>
+<td data-label="Three full marks">69%</td>
+<td data-label="Both subjects as one sum">28%</td>
+<td data-label="Each subject alone">26%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three good answers prove nothing.</strong> That is what our first version asked for. In the class that Claude marked, 26 of 28 pupils meet it, and so do 93% of the mixed pairs.</p>
+<p><strong>The careful rules find very little.</strong> Again no rule met the pass level. Most pupils already get full marks on most questions, so one more right answer is no surprise. With 12 homeworks in each subject, the best rule found 36% of the medium strengths.</p>
+<p><strong>Part of this comes from our test.</strong> About 15% of the mixed records join two pupils who have the same strength, so the limits are too strict. After the main result we set the limits from the pupils with no strength. The rule for each subject alone then found 76% of the medium strengths after six homeworks, and 85% after nine. A school cannot set limits in this way.</p>
+<p><strong>The one claim about our class would mislead.</strong> The rule that counts both subjects as one sum was the only one with at least 80% true claims. It makes one claim about the 28 pupils: a strength in calculations from words. But this pupil gets full marks on every maths question, so nothing stands out in maths. The strength is in science only.</p>
+<p>So the profile shows no strengths across subjects. It is more honest to show what went well in each homework, and to say that it comes from one homework.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>

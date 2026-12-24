@@ -140,6 +140,12 @@ For the separate check, `marking.profile_eval --check-job <folder>` writes a job
 uv run python -m marking.year_group
 ```
 
+**Can a rule find strengths?** This test is code only too. The app does not use it. It writes `docs/strengths-report.md`:
+
+```sh
+uv run python -m marking.strengths
+```
+
 **Hard test.** Make the 38 hard scripts and their key, then draw their pages:
 
 ```sh

@@ -307,6 +307,46 @@ Results:
 - The first runs (two runs of 56 records) are in the history of git, before mark-27.
 - Code: `src/marking/class_rule.py` holds the rule, and `web/src/profile/model.ts` holds the same sum.
 
+### Can a rule find strengths? (mark-28)
+
+Tim agreed a test in code. No Claude runs, and no change in the app. Tim decides about the app after the result.
+
+Design, fixed before the first run. We had seen the strengths of the first version: most say only that the work shows its steps.
+
+- **A strength** is a kind of question that a pupil gets fully right more often than the class, in both subjects, *for how the pupil does on the
+  other questions*. So a pupil who gets everything right has no special strength, and a pupil with many mistakes can have one.
+- **Kinds of question that both homeworks have:** only two. *Long questions* have three marks or more (maths 4, 9, 10; science 4, 7, 8, 9).
+  *Calculations from words* start with a situation (maths 5, 6, 7, 9, 10; science 5, 7, 8). They share some questions.
+- **Not tested:** a mistake that a pupil never makes. The class makes less than one blank or slip in each science homework. So no pupil can stand out with
+  zero of them until there are about four or five homeworks in each subject. Simple arithmetic shows this.
+- **A year group:** 300 invented pupils. 150 have a strength in both subjects: 50 weak, 50 medium and 50 strong. It removes 30%, 60% or 90% of
+  their mistakes on that kind of question. One in five stops halfway. Another 30 have a strong strength in one subject only, and 120 have none.
+  The rates of mistakes come from the key, for the 24 ordinary pupils.
+- **Rules to compare**, each with at most one strength for a pupil:
+  1. *Three full marks*: at least three answers with full marks, from both subjects. This is what the first version asked for.
+  2. *Class, together*: both subjects count as one sum. Also at least three full marks, from both subjects.
+  3. *Class, each subject*: each subject alone must stand out, and the weaker one decides. Also at least three full marks.
+- **Limits, mixed records and hidden homeworks** as in the test of the habits. Homeworks read: 1 to 4 in each subject, and also 6, 9 and 12.
+- **Harder conditions:** pupils who are better in one subject, and pupils with a natural mix of good and bad kinds of question in each subject.
+- **Pass level:** as before, a claim for at most 5% of the mixed records and at least 80% of the medium strengths found.
+- **Rule for the app:** I propose strengths for the app only if a rule does as well as the rule for the habits does there, with one homework in each
+  subject. That is at least 80% true claims, with at most 5% of the mixed records. If not, the app stays without them.
+
+Results:
+
+- **No rule meets the pass level.** With one homework in each subject, *class, together* finds 7% of the medium strengths and 28% of the strong ones.
+  *Class, each subject* finds 8% and 26%. With 12 homeworks, *class, each subject* finds 36% and 84%.
+- ***Three full marks* is worthless:** a claim for 72% of the pupils with no strength, and for 26 of the 28 pupils in the class that Claude marked.
+- **The rule for the app:** only *class, together* reaches it, with 84% true claims and 5% of the mixed records. It drops to 79% when pupils are better
+  in one subject. This rule was too weak, because it did not ask how many strengths a rule must find.
+- **The class that Claude marked:** *class, together* makes one claim, about p03: calculations from words. It misleads, because p03 has full marks
+  on every maths question. *Class, each subject* makes three claims, and 7% of the mixed pairs get one.
+- **Fault in the design:** 15% of the mixed records join two pupils with the same strength, because there are only two kinds.
+- **Added after the main result:** limits from pupils with no strength. *Class, each subject* then finds 76% of the medium strengths after six
+  homeworks and 85% after nine. Of its claims, 86% to 87% are true.
+- **Advice:** leave strengths across subjects out of the app. As an option, the profile can show the "did well" text of each homework, with its source.
+- Code: `src/marking/strengths.py`. Report: `docs/strengths-report.md`. The app did not change.
+
 ## Later
 
 - The hidden homework test on real data. Check the terms of TIMSS before any download.

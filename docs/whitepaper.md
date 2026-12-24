@@ -293,7 +293,30 @@ Code now picks each claim. The pupil must make the mistake more often than the c
 
 **A check of the evidence still cannot see chance.** Claude took no answer away. A separate check by a larger model accepted all 34 cited answers, and 19 of them were in mixed records. The protection comes from the comparison with the class, and not from a second reading.
 
-**We lost the strengths.** The first version could also name a strength across both subjects. We have no tested rule for that, so the profile now shows only what to work on. Each homework still shows what went well.
+**We lost the strengths.** The first version could also name a strength across both subjects. We had no tested rule for that, so the profile now shows only what to work on. Each homework still shows what went well. The next section tests a rule for strengths.
+
+### Can a rule find strengths too?
+
+A profile with only problems gives a one-sided view of a pupil. So we tested rules for strengths, again in code and on invented year groups of 300 pupils. We fixed the design first.
+
+A strength needs a definition that can fail. "Shows the steps" fits almost anybody, and that is what most strengths of our first version said. We used this one: the pupil gets a kind of question fully right more often than the class, in both subjects, for how the pupil does on the other questions. Our two homeworks share only two such kinds: long questions, and calculations from words. A medium strength removes 60% of the pupil's mistakes on that kind of question, and a strong one removes 90%.
+
+| One homework in each subject | Three full marks | Both subjects as one sum | Each subject alone |
+|---|---|---|---|
+| Pupils with no strength who still get a claim | 72% | 1% | 1% |
+| Claims that are true | 36% | 84% | 78% |
+| Medium strengths found | 60% | 7% | 8% |
+| Strong strengths found | 69% | 28% | 26% |
+
+**Three good answers prove nothing.** That is what our first version asked for. In the class that Claude marked, 26 of 28 pupils meet it, and so do 93% of the mixed pairs.
+
+**The careful rules find very little.** Again no rule met the pass level. Most pupils already get full marks on most questions, so one more right answer is no surprise. With 12 homeworks in each subject, the best rule found 36% of the medium strengths.
+
+**Part of this comes from our test.** About 15% of the mixed records join two pupils who have the same strength, so the limits are too strict. After the main result we set the limits from the pupils with no strength. The rule for each subject alone then found 76% of the medium strengths after six homeworks, and 85% after nine. A school cannot set limits in this way.
+
+**The one claim about our class would mislead.** The rule that counts both subjects as one sum was the only one with at least 80% true claims. It makes one claim about the 28 pupils: a strength in calculations from words. But this pupil gets full marks on every maths question, so nothing stands out in maths. The strength is in science only.
+
+So the profile shows no strengths across subjects. It is more honest to show what went well in each homework, and to say that it comes from one homework.
 
 ### What we changed, and when
 
