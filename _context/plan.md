@@ -30,7 +30,7 @@ The whitepaper states the limits and the tests that must follow.
 10. **Code:** private and local. No GitHub and no CI.
 11. **Whitepaper:** Claude drafts every section, so that no step waits for Tim. The two sections in Tim's voice (the problem, and the route to a product) are marked as drafts for Tim to rewrite. The paper states how Claude was used.
 12. **Working method:** parallel issues, one worktree and one local branch for each issue, built by Sonnet agents. Claude reviews and merges each branch into `main`.
-13. **Marking runs:** the `claude` command line with Tim's login. No Claude API key and no API spend.
+13. **Marking runs:** Sonnet agents in the Claude session read isolated job folders and write the marks. No Claude API key and no API spend. The runner can also use the `claude` command line, but its login on this computer has expired.
 
 No step waits for Tim. One action stays outside the build: the public link. The build ends with a tested folder that is ready to upload.
 
