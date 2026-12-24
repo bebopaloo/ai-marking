@@ -1,0 +1,224 @@
+{
+ "pupil_id": "p05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × −2 = −6",
+    "−7 + −6 = −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You multiplied before adding and kept track of the negative signs.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 7",
+    "2² × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split 84 step by step until every factor was prime.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You multiplied out the bracket and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You collected the x terms and numbers on opposite sides, one step at a time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 2 = 30",
+    "60 ÷ 3 = 20",
+    "£30 and £20"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "ratio_parts",
+   "error_line": 1,
+   "went_well": "Your two divisions are calculated correctly.",
+   "what_changed": "You divided the money by each number in the ratio separately.",
+   "hint": "How many equal parts is the money split into altogether?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 2,
+   "went_well": "You worked out how many more people need to be fed.",
+   "what_changed": "You added the extra number of people straight on to the amount of flour.",
+   "hint": "How much flour does just one person need?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the reduction and then took it away from the price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the angles and set them equal to the total for a triangle.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6 + 8 = 14",
+    "14 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": "You included the unit with your length.",
+   "what_changed": "You added the two side lengths as they were.",
+   "hint": "Which rule links the squares of the sides in a right-angled triangle?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set the two costs equal and solved the equation clearly.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your work on number, algebra, percentages and angles is accurate and set out clearly.",
+  "work_on": "Practise sharing in a ratio, and check whether a problem needs something other than adding, such as scaling or squaring.",
+  "pattern": null
+ }
+}

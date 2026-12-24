@@ -1,0 +1,221 @@
+{
+ "pupil_id": "p07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 = −4",
+    "−4 × −2 = 8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "order",
+   "error_line": 1,
+   "went_well": "You multiplied your two negative numbers correctly in your second line.",
+   "what_changed": "The order of the operations changed the calculation: you added first, before multiplying.",
+   "hint": "Which operation in this calculation has to be done first?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 7 × 12",
+    "12 = 3 × 4",
+    "4 = 2 × 2",
+    "= 2² × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You kept splitting each factor until only primes were left, and used a power neatly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You collected the x terms first and showed each step of your solving clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ (2 + 3) = 12",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You divided by the total number of parts to find the value of one part.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1 person = 300 ÷ 4",
+    "= 75 g",
+    "10 × 75 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled the amount for one person, which makes your method very clear.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the reduction and then took it away from the price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 90",
+    "x = 15"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "angle_fact",
+   "error_line": 1,
+   "went_well": "You added the three angles to get 6x and then divided to find x.",
+   "what_changed": "The total you used for the angles in your first line is not the total for a triangle.",
+   "hint": "What do the three angles inside any triangle add up to?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 2,
+   "went_well": "You squared both short sides and added them correctly.",
+   "what_changed": "Your working stops at the sum of the squares, before you reach the length of the side.",
+   "hint": "Is your last number a length, or the square of a length?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2 = 5",
+    "5 + 1.5 = 6.5",
+    "6.5 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": "You paired each taxi's starting charge with its own price per mile.",
+   "what_changed": "You added the prices once for each taxi, so the number of miles was not part of your working. The total you found is an amount of money, not a distance.",
+   "hint": "How would the cost of each taxi change if the journey were 2 miles, or 3 miles?"
+  }
+ ],
+ "summary": {
+  "did_well": "You work confidently with prime factors, brackets, equations, ratio and percentages, and you set your steps out clearly.",
+  "work_on": "Practise choosing which operation to do first. Also check that your last line answers what the question asks for.",
+  "pattern": null
+ }
+}

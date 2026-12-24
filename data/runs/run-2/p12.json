@@ -1,0 +1,228 @@
+{
+ "pupil_id": "p12",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × −2 = 6",
+    "−7 + 6 = −1"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You did the multiplication before the addition.",
+   "what_changed": "The sign went wrong when you multiplied by a negative number.",
+   "hint": "What happens to the sign when you multiply a positive number by a negative number?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "2² × 21"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 3,
+   "went_well": "You split 84 correctly two times and used a power.",
+   "what_changed": "You stopped before every factor in your product was prime.",
+   "hint": "Is every number in your last line a prime number?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3(x − 4) = 3x − 12",
+    "3x − 12 + 2x",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket correctly and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x = 2x + 15",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You moved the numbers and then the x terms in clear steps.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 2,
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": "Your working stops before you give the two shares.",
+   "hint": "How many of your parts does each side of the ratio get?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the scale factor and used it to scale the flour.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 + 12 = 92",
+    "£92"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You found 15% of 80 correctly.",
+   "what_changed": "The change went the wrong way when you used the percentage to find the new price.",
+   "hint": "When a price is reduced, should the new price be bigger or smaller than before?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 180",
+    "6x = 180",
+    "x = 30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the angle total for a triangle to form an equation and solved it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 100",
+    "√100 = 10",
+    "10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the squares, took the square root and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 2 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You set the two taxi costs equal and simplified the equation correctly.",
+   "what_changed": "The last step, finding m on its own, went wrong.",
+   "hint": "If you put your value of m back into both taxi costs, do they match?"
+  }
+ ],
+ "summary": {
+  "did_well": "You form and solve equations clearly, and your Pythagoras and ratio scaling work is well set out.",
+  "work_on": "Practise finishing each question to the end, and check that your final answer makes sense.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "pupil_id": "p25",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 = −10",
+    "−10 × −2 = 20"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "order",
+   "error_line": 1,
+   "went_well": "You wrote down each step, and you multiplied your two negative numbers correctly.",
+   "what_changed": "The first step chose which operation to do before the other one.",
+   "hint": "Which operation in this calculation has priority?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 4 × 21",
+    "4 = 2 × 2",
+    "21 = 3 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split 84 into factors and kept going until every factor was prime.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3(x − 4) = 3x − 12",
+    "3x − 12 + 2x",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket carefully and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You solved the equation one clear step at a time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 5 = 12",
+    "12 × 2 = 24",
+    "12 × 3 = 36",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You divided by the total number of parts and then found each share.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1 person = 300 ÷ 4",
+    "= 75 g",
+    "10 × 75 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the amount for one person first, then scaled up.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "10% = 8",
+    "5% = 4",
+    "8 + 4 = 12",
+    "80 − 12 = £68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built up the percentage from 10% and 5%, then took it away from the price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 180",
+    "6x = 180",
+    "x = 30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the angle total of a triangle to write an equation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the squares and remembered to take the square root.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2 = 5",
+    "5 + 1.5 = 6.5",
+    "6.5 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 1,
+   "went_well": "You picked out the prices for the taxis from the question.",
+   "what_changed": "Your first line adds the fixed charge and the price per mile as if the journey were only one mile.",
+   "hint": "How could you write the cost of each taxi for a journey of m miles?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your work on algebra, ratio, percentages and Pythagoras is clear and well set out.",
+  "work_on": "Practise the order of operations, and writing expressions from a word problem.",
+  "pattern": null
+ }
+}

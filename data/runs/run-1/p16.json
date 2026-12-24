@@ -1,0 +1,225 @@
+{
+ "pupil_id": "p16",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 × (−2)",
+    "= −7 + (−6)",
+    "= −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You did the multiplication before the addition and set out each step clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 80 + 4",
+    "80, 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": null,
+   "what_changed": "You split the number into parts that add together, but the question asks for a product.",
+   "hint": "What does the word 'product' tell you about how the numbers should be joined?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x + 2x − 12",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x − 2x = 18 − 3",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You moved the x terms to one side and the numbers to the other with the correct signs.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 out of 5 = 40%",
+    "40% of 60 = 24",
+    "60 − 24 = 36",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": false,
+   "method_note": "Turns the first share into a percentage (2 out of 5 = 40%), takes 40% of £60, then subtracts from £60 for the other share. This is valid; M1 is given for correctly finding a share, which does the job of finding one part.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a percentage to find one share and then used the total to find the other.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": "You noticed that you need flour for more people than the recipe serves.",
+   "what_changed": "You added the same amount to the people and to the flour, but the flour does not grow that way.",
+   "hint": "How much flour does just one person need?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the percentage first and then took it away from the price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 270",
+    "x = 45"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "angle_fact",
+   "error_line": 1,
+   "went_well": "You added the three angles to get the correct number of x's.",
+   "what_changed": "The total you used for the angles in the triangle is not the right one.",
+   "hint": "What do the three angles inside any triangle add up to?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You squared both sides, added them and then took the square root.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m + 5",
+    "2m − 1.5m = 5 − 3",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote a cost for each taxi, set them equal and solved the equation step by step.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You solve equations clearly, including one you set up yourself. Your work with negative numbers, percentages and Pythagoras is well set out.",
+  "work_on": "Practise deciding whether a question needs adding or multiplying. Also check the angle facts for shapes before you start.",
+  "pattern": null
+ }
+}

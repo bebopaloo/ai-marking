@@ -1,0 +1,204 @@
+{
+ "pupil_id": "p23",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × −2 = 6",
+    "−7 + 6 = −1"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You did the multiplication before the addition.",
+   "what_changed": "A sign went wrong when you multiplied the two numbers.",
+   "hint": "What sign do you get when you multiply a positive number by a negative number?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "1, 2, 3, 4, 6, 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 1,
+   "went_well": "You found several numbers that divide into 84.",
+   "what_changed": "You listed factors, but the question asks for prime numbers multiplied together to make 84.",
+   "hint": "Can you split 84 into two numbers that multiply, and keep splitting until each one is prime?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You expanded the bracket correctly.",
+   "what_changed": "When you collected the x terms, the sign in front of one of them was not followed.",
+   "hint": "Which sign sits in front of each x term in your first line?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "What could you do to both sides so that the x terms are on one side only?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ (2 + 3) = 12",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You divided by the total number of parts before finding each share.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found how many times bigger the group is and used that to scale the flour.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the reduction and then took it away from the original price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 270",
+    "x = 45"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "angle_fact",
+   "error_line": 1,
+   "went_well": "You added the x terms correctly and divided to find x.",
+   "what_changed": "The total you used for the angles is not the total for a triangle.",
+   "hint": "What do the three angles inside any triangle add up to?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the squares, took the square root and included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Can you write the cost of one of the taxis using a letter for the number of miles?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your ratio, percentage, recipe and Pythagoras work is accurate and clearly set out.",
+  "work_on": "Practise keeping track of plus and minus signs, and have a go at starting every question.",
+  "pattern": null
+ }
+}

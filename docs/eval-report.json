@@ -1,0 +1,1350 @@
+{
+ "note": "The answer key comes from planned mistakes in synthetic work. So these figures do not prove accuracy on real pupils' work.",
+ "model": "claude-sonnet-5-6",
+ "answers": 300,
+ "smudged_answers": 2,
+ "systems": {
+  "run_1": {
+   "marks": {
+    "exact": {
+     "count": 300,
+     "total": 300,
+     "share": 1.0
+    },
+    "exact_or_accepted": {
+     "count": 300,
+     "total": 300,
+     "share": 1.0
+    },
+    "mean_absolute_total_difference": 0.0
+   },
+   "by_question": {
+    "q1": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q2": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q3": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q4": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q5": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q6": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q7": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q8": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q9": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q10": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    }
+   },
+   "theme": {
+    "count": 114,
+    "total": 118,
+    "share": 0.9661016949152542
+   },
+   "error_line": {
+    "count": 101,
+    "total": 104,
+    "share": 0.9711538461538461
+   },
+   "transcription": {
+    "answers": {
+     "count": 298,
+     "total": 300,
+     "share": 0.9933333333333333
+    },
+    "lines": {
+     "count": 795,
+     "total": 797,
+     "share": 0.9974905897114178
+    }
+   },
+   "leaks": []
+  },
+  "run_2": {
+   "marks": {
+    "exact": {
+     "count": 300,
+     "total": 300,
+     "share": 1.0
+    },
+    "exact_or_accepted": {
+     "count": 300,
+     "total": 300,
+     "share": 1.0
+    },
+    "mean_absolute_total_difference": 0.0
+   },
+   "by_question": {
+    "q1": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q2": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q3": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q4": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q5": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q6": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q7": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q8": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q9": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q10": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    }
+   },
+   "theme": {
+    "count": 113,
+    "total": 118,
+    "share": 0.9576271186440678
+   },
+   "error_line": {
+    "count": 103,
+    "total": 104,
+    "share": 0.9903846153846154
+   },
+   "transcription": {
+    "answers": {
+     "count": 298,
+     "total": 300,
+     "share": 0.9933333333333333
+    },
+    "lines": {
+     "count": 795,
+     "total": 797,
+     "share": 0.9974905897114178
+    }
+   },
+   "leaks": []
+  },
+  "final": {
+   "marks": {
+    "exact": {
+     "count": 300,
+     "total": 300,
+     "share": 1.0
+    },
+    "exact_or_accepted": {
+     "count": 300,
+     "total": 300,
+     "share": 1.0
+    },
+    "mean_absolute_total_difference": 0.0
+   },
+   "by_question": {
+    "q1": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q2": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q3": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q4": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q5": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q6": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q7": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q8": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q9": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    },
+    "q10": {
+     "exact": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "exact_or_accepted": {
+      "count": 30,
+      "total": 30,
+      "share": 1.0
+     },
+     "mean_absolute_difference": 0.0
+    }
+   },
+   "theme": {
+    "count": 114,
+    "total": 118,
+    "share": 0.9661016949152542
+   },
+   "error_line": {
+    "count": 101,
+    "total": 104,
+    "share": 0.9711538461538461
+   },
+   "transcription": {
+    "answers": {
+     "count": 298,
+     "total": 300,
+     "share": 0.9933333333333333
+    },
+    "lines": {
+     "count": 795,
+     "total": 797,
+     "share": 0.9974905897114178
+    }
+   },
+   "leaks": []
+  }
+ },
+ "between_runs": [
+  {
+   "runs": [
+    "run_1",
+    "run_2"
+   ],
+   "marks": {
+    "count": 300,
+    "total": 300,
+    "share": 1.0
+   },
+   "theme": {
+    "count": 297,
+    "total": 300,
+    "share": 0.99
+   },
+   "error_line": {
+    "count": 296,
+    "total": 300,
+    "share": 0.9866666666666667
+   },
+   "transcription": {
+    "count": 300,
+    "total": 300,
+    "share": 1.0
+   }
+  }
+ ],
+ "flags": {
+  "planned_caught": {
+   "count": 4,
+   "total": 6,
+   "share": 0.6666666666666666
+  },
+  "planned_same_reason": {
+   "count": 4,
+   "total": 6,
+   "share": 0.6666666666666666
+  },
+  "planned": [
+   {
+    "pupil_id": "p03",
+    "question_id": "q9",
+    "planned": "runs_disagree",
+    "raised": null
+   },
+   {
+    "pupil_id": "p04",
+    "question_id": "q7",
+    "planned": "unreadable",
+    "raised": "unreadable"
+   },
+   {
+    "pupil_id": "p06",
+    "question_id": "q10",
+    "planned": "method_not_in_scheme",
+    "raised": "method_not_in_scheme"
+   },
+   {
+    "pupil_id": "p08",
+    "question_id": "q3",
+    "planned": "runs_disagree",
+    "raised": null
+   },
+   {
+    "pupil_id": "p16",
+    "question_id": "q5",
+    "planned": "method_not_in_scheme",
+    "raised": "method_not_in_scheme"
+   },
+   {
+    "pupil_id": "p21",
+    "question_id": "q4",
+    "planned": "unreadable",
+    "raised": "unreadable"
+   }
+  ],
+  "extra": [],
+  "flagged": 4,
+  "sample": 3,
+  "extra_sample": 2,
+  "workload": {
+   "count": 7,
+   "total": 300,
+   "share": 0.023333333333333334
+  },
+  "wrong_marks": 0,
+  "wrong_marks_not_checked": []
+ },
+ "patterns": {
+  "planned": [
+   {
+    "pupil_id": "p01",
+    "planned_text": "Sign errors appear in number and in algebra. The methods are correct, so the topic is not the problem.",
+    "planned_question_ids": [
+     "q1",
+     "q3",
+     "q4",
+     "q10"
+    ],
+    "found": {
+     "run_1": {
+      "text": "Signs go wrong when multiplying with negatives and when moving terms across the equals sign.",
+      "question_ids": [
+       "q1",
+       "q3",
+       "q4",
+       "q10"
+      ],
+      "shared": [
+       "q1",
+       "q10",
+       "q3",
+       "q4"
+      ],
+      "overlap": 1.0
+     },
+     "run_2": {
+      "text": "Sign errors: when multiplying by or with a negative number, and when moving terms across an equation.",
+      "question_ids": [
+       "q1",
+       "q3",
+       "q4",
+       "q10"
+      ],
+      "shared": [
+       "q1",
+       "q10",
+       "q3",
+       "q4"
+      ],
+      "overlap": 1.0
+     },
+     "final": {
+      "text": "Signs go wrong when multiplying with negatives and when moving terms across the equals sign.",
+      "question_ids": [
+       "q1",
+       "q3",
+       "q4",
+       "q10"
+      ],
+      "shared": [
+       "q1",
+       "q10",
+       "q3",
+       "q4"
+      ],
+      "overlap": 1.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p02",
+    "planned_text": "Correct methods with small arithmetic slips. Every lost mark comes from a calculation, not from the method.",
+    "planned_question_ids": [
+     "q2",
+     "q4",
+     "q5",
+     "q6"
+    ],
+    "found": {
+     "run_1": {
+      "text": "The methods are right, but a single calculation or recall goes wrong.",
+      "question_ids": [
+       "q2",
+       "q4",
+       "q5",
+       "q6"
+      ],
+      "shared": [
+       "q2",
+       "q4",
+       "q5",
+       "q6"
+      ],
+      "overlap": 1.0
+     },
+     "run_2": {
+      "text": "The methods are right, but one calculation or recall step is wrong.",
+      "question_ids": [
+       "q2",
+       "q4",
+       "q5",
+       "q6"
+      ],
+      "shared": [
+       "q2",
+       "q4",
+       "q5",
+       "q6"
+      ],
+      "overlap": 1.0
+     },
+     "final": {
+      "text": "The methods are right, but a single calculation or recall goes wrong.",
+      "question_ids": [
+       "q2",
+       "q4",
+       "q5",
+       "q6"
+      ],
+      "shared": [
+       "q2",
+       "q4",
+       "q5",
+       "q6"
+      ],
+      "overlap": 1.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p03",
+    "planned_text": "Correct answers with little or no working. A wrong answer in a test would get no method marks.",
+    "planned_question_ids": [
+     "q2",
+     "q3",
+     "q4",
+     "q5",
+     "q7",
+     "q8",
+     "q9"
+    ],
+    "found": {
+     "run_1": {
+      "text": "Answers are correct but are often written with no working.",
+      "question_ids": [
+       "q2",
+       "q3",
+       "q4",
+       "q5",
+       "q7",
+       "q8",
+       "q9"
+      ],
+      "shared": [
+       "q2",
+       "q3",
+       "q4",
+       "q5",
+       "q7",
+       "q8",
+       "q9"
+      ],
+      "overlap": 1.0
+     },
+     "run_2": {
+      "text": "Gives correct final answers with no working shown.",
+      "question_ids": [
+       "q2",
+       "q3",
+       "q4",
+       "q5",
+       "q7",
+       "q8",
+       "q9"
+      ],
+      "shared": [
+       "q2",
+       "q3",
+       "q4",
+       "q5",
+       "q7",
+       "q8",
+       "q9"
+      ],
+      "overlap": 1.0
+     },
+     "final": {
+      "text": "Answers are correct but are often written with no working.",
+      "question_ids": [
+       "q2",
+       "q3",
+       "q4",
+       "q5",
+       "q7",
+       "q8",
+       "q9"
+      ],
+      "shared": [
+       "q2",
+       "q3",
+       "q4",
+       "q5",
+       "q7",
+       "q8",
+       "q9"
+      ],
+      "overlap": 1.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p04",
+    "planned_text": "Starts well, then leaves the last long questions blank. The earlier algebra shows that the skills are there.",
+    "planned_question_ids": [
+     "q9",
+     "q10"
+    ],
+    "found": {
+     "run_1": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "run_2": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "final": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p05",
+    "planned_text": "Uses adding or simple dividing where a problem needs scaling or a different rule.",
+    "planned_question_ids": [
+     "q5",
+     "q6",
+     "q9"
+    ],
+    "found": {
+     "run_1": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "run_2": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "final": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     }
+    }
+   },
+   {
+    "pupil_id": "p06",
+    "planned_text": "Finds valid methods that the mark scheme does not list. Look at the reasoning before the format.",
+    "planned_question_ids": [
+     "q10"
+    ],
+    "found": {
+     "run_1": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "run_2": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     },
+     "final": {
+      "text": null,
+      "question_ids": [],
+      "shared": [],
+      "overlap": 0.0
+     }
+    }
+   }
+  ],
+  "unplanned": {
+   "run_1": [
+    "p14",
+    "p20",
+    "p24",
+    "p26",
+    "p29",
+    "p30"
+   ],
+   "run_2": [
+    "p14",
+    "p20",
+    "p24",
+    "p26",
+    "p29",
+    "p30"
+   ],
+   "final": [
+    "p14",
+    "p20",
+    "p24",
+    "p26",
+    "p29",
+    "p30"
+   ]
+  }
+ },
+ "disagreements": [
+  {
+   "pupil_id": "p04",
+   "question_id": "q7",
+   "planned_marks": 2,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "planned_theme": null,
+   "themes": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": "unreadable",
+   "lines": [
+    "15% of 80 = 12",
+    "80 \u2212 12 = 68",
+    "\u00a368"
+   ],
+   "read": {
+    "run_1": [
+     "15% of 80 = 1[?]",
+     "80 \u2212 12 = 68",
+     "\u00a368"
+    ],
+    "run_2": [
+     "15% of 80 = 1[?]",
+     "80 \u2212 12 = 68",
+     "\u00a368"
+    ],
+    "final": [
+     "15% of 80 = 1[?]",
+     "80 \u2212 12 = 68",
+     "\u00a368"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p05",
+   "question_id": "q6",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "additive",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "additive",
+    "final": "additive"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 2,
+    "run_2": 1,
+    "final": 2
+   },
+   "differs": [
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p07",
+   "question_id": "q10",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "other",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "other",
+    "final": "additive"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "3 + 2 = 5",
+    "5 + 1.5 = 6.5",
+    "6.5 miles"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p12",
+   "question_id": "q7",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "other",
+   "themes": {
+    "run_1": "other",
+    "run_2": "sign",
+    "final": "other"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "15% of 80 = 12",
+    "80 + 12 = 92",
+    "\u00a392"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p13",
+   "question_id": "q7",
+   "planned_marks": 1,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "planned_theme": "other",
+   "themes": {
+    "run_1": "other",
+    "run_2": "sign",
+    "final": "other"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 2,
+    "run_2": 2,
+    "final": 2
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "15% of 80 = 12",
+    "80 + 12 = 92",
+    "\u00a392"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p13",
+   "question_id": "q10",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "other",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "additive",
+    "final": "additive"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "3 + 2 = 5",
+    "5 + 1.5 = 6.5",
+    "6.5 miles"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p16",
+   "question_id": "q2",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "other",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "additive",
+    "final": "additive"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "84 = 80 + 4",
+    "80, 4"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p16",
+   "question_id": "q6",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "additive",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "additive",
+    "final": "additive"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 2,
+    "final": 1
+   },
+   "differs": [
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p17",
+   "question_id": "q6",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "additive",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "additive",
+    "final": "additive"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 2,
+    "final": 1
+   },
+   "differs": [
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p21",
+   "question_id": "q4",
+   "planned_marks": 3,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 3,
+    "run_2": 3,
+    "final": 3
+   },
+   "planned_theme": null,
+   "themes": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "planned_error_line": null,
+   "error_lines": {
+    "run_1": null,
+    "run_2": null,
+    "final": null
+   },
+   "differs": [
+    "reading"
+   ],
+   "check": "unreadable",
+   "lines": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 5"
+   ],
+   "read": {
+    "run_1": [
+     "5x + 3 = 2x + 18",
+     "3x + 3 = 18",
+     "3x = 1[?]",
+     "x = 5"
+    ],
+    "run_2": [
+     "5x + 3 = 2x + 18",
+     "3x + 3 = 18",
+     "3x = 1[?]",
+     "x = 5"
+    ],
+    "final": [
+     "5x + 3 = 2x + 18",
+     "3x + 3 = 18",
+     "3x = 1[?]",
+     "x = 5"
+    ]
+   }
+  },
+  {
+   "pupil_id": "p24",
+   "question_id": "q6",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "additive",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "additive",
+    "final": "additive"
+   },
+   "planned_error_line": 2,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 2,
+    "final": 1
+   },
+   "differs": [
+    "error line"
+   ],
+   "check": null,
+   "lines": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "read": {}
+  },
+  {
+   "pupil_id": "p27",
+   "question_id": "q2",
+   "planned_marks": 0,
+   "accepted_marks": [],
+   "marks": {
+    "run_1": 0,
+    "run_2": 0,
+    "final": 0
+   },
+   "planned_theme": "other",
+   "themes": {
+    "run_1": "additive",
+    "run_2": "additive",
+    "final": "additive"
+   },
+   "planned_error_line": 1,
+   "error_lines": {
+    "run_1": 1,
+    "run_2": 1,
+    "final": 1
+   },
+   "differs": [
+    "theme"
+   ],
+   "check": null,
+   "lines": [
+    "84 = 80 + 4",
+    "80, 4"
+   ],
+   "read": {}
+  }
+ ]
+}

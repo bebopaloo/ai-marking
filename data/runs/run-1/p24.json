@@ -1,0 +1,233 @@
+{
+ "pupil_id": "p24",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × −2 = −6",
+    "−7 + −6 = −15"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You multiplied first and got the sign of that product right.",
+   "what_changed": "A calculation slip came in when you added the two negative numbers.",
+   "hint": "Can you check the last line by counting along a number line?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 8",
+    "2² × 3 × 8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "Your first two factor splits are correct.",
+   "what_changed": "The split of 21 does not multiply back to 21.",
+   "hint": "If you multiply your final factors together, do you get 84?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x + 2x − 12",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket and grouped the x terms together before adding them.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You collected the x terms and the numbers correctly.",
+   "what_changed": "A calculation slip came in at the final division.",
+   "hint": "What happens when you put your value of x back into both sides of the equation?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 5 = 12",
+    "12 × 2 = 24",
+    "12 × 3 = 36",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the value of one part and then worked out each share.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": "You noticed that the number of people goes up from 4 to 10.",
+   "what_changed": "You added the extra people to the flour, but flour grows by multiplying as the group grows.",
+   "hint": "How much flour would just one person need?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "10% = 8",
+    "5% = 4",
+    "8 + 4 = 12",
+    "80 − 12 = £68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built up the percentage from 10% and 5% and then took it away.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 180",
+    "x = 180 ÷ 6",
+    "x = 30°"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You formed the equation and showed the division to find x.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6 × 2 + 8 × 2 = 28",
+    "√28 = 5.3 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 1,
+   "went_well": "You remembered to take a square root at the end and gave a unit.",
+   "what_changed": "In the first line, each side was doubled where Pythagoras needs something else.",
+   "hint": "What does the small 2 in Pythagoras' theorem tell you to do to a number?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 2 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You set up the equation and simplified it correctly.",
+   "what_changed": "A calculation slip came in at the last step, when you found m.",
+   "hint": "Do both taxis cost the same if you use your number of miles?"
+  }
+ ],
+ "summary": {
+  "did_well": "You set up your methods well for equations, ratio, percentages and angles.",
+  "work_on": "Practise checking each calculation by putting your answer back in, and revisit what squaring a number means.",
+  "pattern": {
+   "text": "The method is mostly right, but a single calculation goes wrong.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q4",
+    "q10"
+   ]
+  }
+ }
+}
