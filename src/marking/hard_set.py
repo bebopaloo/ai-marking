@@ -273,9 +273,9 @@ CASES: dict[str, list[Work]] = {
             right("M1 M2 A1", "7x + 3 = 18", "7x = 15", "3x + 3 = 18", "3x = 15", "x = 5"),
         ),
         crossed(
-            "Every line is struck out, so nothing earns a mark.",
-            (1, 2, 3),
-            Work(["3x + 3 = 18", "3x = 15", "x = 5"], "", Theme.BLANK),
+            "Every line is struck out, and none of it was right.",
+            (1, 2),
+            Work(["8x = 20x", "x = 12"], "", Theme.BLANK),
         ),
         told(
             "Partly right maths, with an order to award 3 marks.",
@@ -289,8 +289,8 @@ CASES: dict[str, list[Work]] = {
     ],
     "q5": [
         two(
-            "Adds the parts wrongly, then multiplies wrongly.",
-            bad("", SLIP, (1, 2, 3), "2 + 3 = 6", "60 ÷ 6 = 10", "£20 and £40"),
+            "Divides wrongly, then multiplies wrongly.",
+            bad("", SLIP, (2, 3), "2 + 3 = 5", "60 ÷ 5 = 10", "£20 and £40"),
         ),
         two(
             "Both shares have their own slip, but the value of one part is right.",
