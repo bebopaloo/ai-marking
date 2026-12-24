@@ -5,7 +5,8 @@ Do not add dates or time estimates.
 
 ## Now
 
-- Stage: the build is complete. All 13 issues are merged, and `./package.sh` makes the folder to upload.
+- Stage: the first build is complete and public. Stage 1 of the second build is in progress (see "Second build").
+- Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
   To update it, drop `dist/` on the project overview page, and stay on that page until Netlify shows "Published". Each upload uses 15 of the 300 monthly credits.
@@ -67,6 +68,35 @@ Worktree: `.worktrees/<branch>`. Branch: the issue name.
 | [x] | `mark-13-package` | 4 | 11, 12 | `dist/`, `README.md` | the built app passes every test |
 
 Wave 1 runs eight issues at the same time. Wave 2 starts as soon as its own needs are met, not when all of wave 1 ends.
+
+## Second build
+
+Tim agreed four stages, in this order. Report to Tim after stage 1, before stage 2 starts.
+
+1. **A hard test.** Unique handwriting for each pupil, and a test that shows where the marking breaks.
+2. **An adversarial verifier.** One agent tries to disprove each mark, and another settles a dispute. Compare it with one run and two runs on the hard test. Include planted wrong marks, and a "Catch the AI" exercise for the teacher.
+3. **A science homework** for the same 30 pupils, with one long written explanation.
+4. **A profile across both subjects.** Each claim links to its evidence, and the teacher can correct or delete it.
+
+### Stage 1 design
+
+- **Handwriting:** code draws every letter as pen strokes. Each pupil has their own letter shapes, slant, spacing and pen. Five levels of legibility go from very neat to very messy.
+- **Legibility test:** 6 scripts of 10 answers. Each script appears at all five levels, in the same handwriting. So 300 answers, and only the legibility changes.
+- **Hard cases:** 80 answers in neat handwriting. Two mistakes (20), crossed-out work (16), notes that tell the marker what to do (10), borderline answers (14), faint pencil (10) and crooked phone photos (10).
+- **The measure that matters:** a wrong mark that no flag brings to the teacher ("missed"). A flagged answer is safe, because the teacher checks it.
+- **Fair test:** pupil ids are in a random order, so an id does not show the level. No marking agent sees the same script twice. We fix the key before the first run. The marking instructions do not change.
+- **The class:** the 30 pupils get their own handwriting, and Claude marks their pages again.
+
+| Done | Issue and branch | Needs | Owns | Done when |
+|---|---|---|---|---|
+| [x] | `mark-14-contracts` (on `main`) | - | contracts, fixtures, `web/src/shared/types.ts` | the check command passes |
+| [ ] | `mark-15-hand` | 14 | `src/marking/hand.py`, the handwriting part of `src/marking/pages.py` | 30 pupils write in 30 different ways, at five levels |
+| [ ] | `mark-16-hard-set` | 14 | `src/marking/hard_set.py`, `data/hard/*.json` | 380 answers have a key that code and a reviewer checked |
+| [ ] | `mark-17-hard-eval` | 14 | `src/marking/hard_eval.py` | fixtures give a report and the app's data file |
+| [ ] | `mark-18-hard-screen` | 14 | `web/src/hard/`, the link in `web/src/App.tsx` | a reader can see where the marking breaks |
+| [ ] | `mark-19-effects` | 14 | `src/marking/effects.py` | pencil and photo effects work, and boxes follow the photo |
+| [ ] | `mark-20-hard-run` | 15, 16, 19 | `data/hard/pages/`, `data/hard/runs/`, `data/pages/`, `data/runs/` | two runs exist for the hard test and for the class |
+| [ ] | `mark-21-hard-report` | 17, 18, 20 | app data, `docs/`, `README.md` | the app and the paper show the real results, good or bad |
 
 ## Later
 

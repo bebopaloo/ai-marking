@@ -26,6 +26,7 @@ from marking.contracts import (
     Pupil,
     PupilAnswer,
     Theme,
+    Writer,
 )
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -392,11 +393,19 @@ def build(seed: int = SEED) -> tuple[list[Pupil], list[PupilAnswer], AnswerKey]:
     return pupils, answers, AnswerKey(entries=entries, patterns=patterns)
 
 
+def writers(pupils: list[Pupil], seed: int = SEED) -> list[Writer]:
+    """One handwriting for each pupil. Most of a class writes neatly enough, and a few do not."""
+    levels = [(1, 2, 2, 3, 1, 2, 3, 2, 4, 2)[i % 10] for i in range(len(pupils))]
+    random.Random(f"{seed}-hands").shuffle(levels)
+    return [Writer(pupil_id=p.id, hand=p.id, legibility=n) for p, n in zip(pupils, levels, strict=True)]
+
+
 def write(out: Path = ROOT / "data" / "class", seed: int = SEED) -> None:
     pupils, answers, key = build(seed)
     out.mkdir(parents=True, exist_ok=True)
     files = {
         "pupils": [p.model_dump(mode="json") for p in pupils],
+        "writers": [w.model_dump(mode="json") for w in writers(pupils, seed)],
         "answers": [a.model_dump(mode="json") for a in answers],
         "key": key.model_dump(mode="json"),
     }

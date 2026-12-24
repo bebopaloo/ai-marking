@@ -21,7 +21,7 @@ export function AnswerPage({ question, pupil, answer, note, small }: { question:
   return (
     <figure className={small ? 'paper paper-small' : 'paper'}>
       {!small && <figcaption><strong>Q{question.number}</strong> {question.text}</figcaption>}
-      <div className={`hand font-${pupil.font}`}>
+      <div className="hand">
         {answer.transcription.length === 0 && <p className="blank">This question is blank.</p>}
         {answer.transcription.map((t, i) => (
           <div key={i}><span className={i + 1 === line ? 'line ring-line' : 'line'}>{t}</span>{i + 1 === line && note && <b className="note">{note}</b>}</div>

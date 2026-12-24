@@ -5,7 +5,7 @@ import pytest
 from PIL import Image, ImageChops, ImageDraw
 from pydantic import TypeAdapter
 
-from marking.contracts import Assignment, Pupil, PupilAnswer
+from marking.contracts import Assignment, Pupil, PupilAnswer, Writer
 from marking.pages import (
     BOLD,
     PRINT,
@@ -19,6 +19,7 @@ from marking.pages import (
 FIXTURES = Path(__file__).parent.parent / "fixtures"
 ASSIGNMENT = Assignment.model_validate_json((FIXTURES / "assignment.json").read_bytes())
 PUPILS = TypeAdapter(list[Pupil]).validate_json((FIXTURES / "pupils.json").read_bytes())[:4]
+WRITERS = TypeAdapter(list[Writer]).validate_json((FIXTURES / "writers.json").read_bytes())
 ANSWERS = TypeAdapter(list[PupilAnswer]).validate_json((FIXTURES / "answers.json").read_bytes())
 NEEDED = "0123456789abcxyzABCXYZ+−×÷=√²³£%°().,/π≈"
 
@@ -26,7 +27,7 @@ NEEDED = "0123456789abcxyzABCXYZ+−×÷=√²³£%°().,/π≈"
 @pytest.fixture(scope="module")
 def rendered(tmp_path_factory):
     out = tmp_path_factory.mktemp("pages")
-    boxes = render_pages(ASSIGNMENT, PUPILS, ANSWERS, out)
+    boxes = render_pages(ASSIGNMENT, PUPILS, ANSWERS, WRITERS, out)
     return out, boxes
 
 
@@ -61,7 +62,7 @@ def test_each_written_line_has_a_box_inside_its_answer_box(rendered):
 
 def test_the_same_input_gives_the_same_bytes(rendered, tmp_path):
     out, _ = rendered
-    render_pages(ASSIGNMENT, PUPILS, ANSWERS, tmp_path)
+    render_pages(ASSIGNMENT, PUPILS, ANSWERS, WRITERS, tmp_path)
     for path in out.iterdir():
         assert (tmp_path / path.name).read_bytes() == path.read_bytes(), path.name
 
@@ -70,7 +71,7 @@ def test_a_smudge_changes_pixels_only_near_its_line(rendered, tmp_path):
     out, boxes = rendered
     smudged = next(a for a in ANSWERS if a.smudge_line and a.pupil_id in {p.id for p in PUPILS})
     clean = [a.model_copy(update={"smudge_line": None}) for a in ANSWERS]
-    render_pages(ASSIGNMENT, PUPILS, clean, tmp_path)
+    render_pages(ASSIGNMENT, PUPILS, clean, WRITERS, tmp_path)
     b = next(b for b in boxes if (b.pupil_id, b.question_id) == (smudged.pupil_id, smudged.question_id))
     name = f"{b.pupil_id}-{b.page}.png"
     with Image.open(out / name) as with_blot, Image.open(tmp_path / name) as without:

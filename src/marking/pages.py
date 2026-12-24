@@ -19,7 +19,7 @@ from fontTools.ttLib import TTFont
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 from pydantic import TypeAdapter
 
-from marking.contracts import AnswerBox, Assignment, Box, Pupil, PupilAnswer, Question
+from marking.contracts import AnswerBox, Assignment, Box, Pupil, PupilAnswer, Question, Writer
 
 FONT_DIR = Path(__file__).parents[2] / "assets" / "fonts"
 PRINT, BOLD = "atkinson-hyperlegible-400", "atkinson-hyperlegible-700"
@@ -251,20 +251,20 @@ def smudge(page: Image.Image, digit: tuple[int, int, int, int], limit, ink, rng:
 
 
 def write_answer(
-    page: Image.Image, answer: PupilAnswer, pupil: Pupil, top: int, bottom: int
+    page: Image.Image, answer: PupilAnswer, writer: Writer, top: int, bottom: int
 ) -> list[tuple[int, int, int, int]]:
     """Write the pupil's lines between top and bottom. Return the pixel bounds of each line."""
     if not answer.lines:
         return []
-    style = random.Random(pupil.id)
+    style = random.Random(writer.hand)
     ink = style.choice(INKS)
     slant = style.uniform(-0.04, 0.14)
-    name = f"{pupil.font}-400"
+    name = f"{style.choice(['caveat', 'patrick-hand', 'kalam'])}-400"
     line_height = min(MAX_LINE_HEIGHT, (bottom - top) / len(answer.lines))
     height = min(MAX_DIGIT_HEIGHT, line_height * 0.5) * style.uniform(0.92, 1.0)
     bounds, smudged = [], None
     for i, text in enumerate(answer.lines):
-        seed = f"{pupil.id}:{answer.question_id}:{i}"
+        seed = f"{writer.hand}:{answer.question_id}:{i}"
         rng = random.Random(seed)
         size = round(height / digit_height(name) * rng.uniform(0.95, 1.05))
         indent = rng.uniform(0, 45)
@@ -301,7 +301,7 @@ def write_answer(
 
 
 def render_pupil(
-    assignment: Assignment, pupil: Pupil, answers: dict[str, PupilAnswer], out_dir: Path
+    assignment: Assignment, pupil: Pupil, answers: dict[str, PupilAnswer], writer: Writer, out_dir: Path
 ) -> list[AnswerBox]:
     boxes = []
     pages = paginate(assignment.questions)
@@ -320,7 +320,7 @@ def render_pupil(
             height = printed_height(question) + 24 + space
             print_question(draw, question, top + 6)
             write_top = top + 6 + printed_height(question) + 8
-            bounds = write_answer(page, answer, pupil, write_top, top + height - 6)
+            bounds = write_answer(page, answer, writer, write_top, top + height - 6)
             boxes.append(
                 AnswerBox(
                     pupil_id=pupil.id,
@@ -347,15 +347,25 @@ BOXES = TypeAdapter(list[AnswerBox])
 
 
 def render_pages(
-    assignment: Assignment, pupils: list[Pupil], answers: list[PupilAnswer], out_dir: Path | str
+    assignment: Assignment,
+    pupils: list[Pupil],
+    answers: list[PupilAnswer],
+    writers: list[Writer],
+    out_dir: Path | str,
 ) -> list[AnswerBox]:
     """Write <pupil>-<page>.png for every pupil, and boxes.json."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     mine = {p.id: {a.question_id: a for a in answers if a.pupil_id == p.id} for p in pupils}
+    hands = {w.pupil_id: w for w in writers}
     with ProcessPoolExecutor() as pool:
         done = pool.map(
-            render_pupil, repeat(assignment), pupils, (mine[p.id] for p in pupils), repeat(out_dir)
+            render_pupil,
+            repeat(assignment),
+            pupils,
+            (mine[p.id] for p in pupils),
+            (hands[p.id] for p in pupils),
+            repeat(out_dir),
         )
         boxes = [box for pupil_boxes in done for box in pupil_boxes]
     (out_dir / "boxes.json").write_bytes(BOXES.dump_json(boxes, indent=1))
@@ -387,13 +397,15 @@ def main() -> None:
     parser.add_argument("--answers", type=Path, required=True)
     parser.add_argument("--assignment", type=Path, required=True)
     parser.add_argument("--pupils", type=Path, required=True)
+    parser.add_argument("--writers", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True, help="folder for the pages and boxes.json")
     parser.add_argument("--crops", type=Path, help="also write <dir>/crops/<pupil>-<question>.webp")
     args = parser.parse_args()
     assignment = Assignment.model_validate_json(args.assignment.read_bytes())
     pupils = TypeAdapter(list[Pupil]).validate_json(args.pupils.read_bytes())
     answers = TypeAdapter(list[PupilAnswer]).validate_json(args.answers.read_bytes())
-    boxes = render_pages(assignment, pupils, answers, args.out)
+    writers = TypeAdapter(list[Writer]).validate_json(args.writers.read_bytes())
+    boxes = render_pages(assignment, pupils, answers, writers, args.out)
     if args.crops:
         crop_answers(args.out, args.crops)
     print(f"{len(pupils)} pupils, {len(boxes)} answers")

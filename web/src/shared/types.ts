@@ -8,7 +8,7 @@ export interface Question {
   oak: { unit: string; url: string } | null;
 }
 export interface Assignment { id: string; title: string; class_name: string; teacher: string; credit: string; questions: Question[] }
-export interface Pupil { id: string; name: string; font: string }
+export interface Pupil { id: string; name: string }
 export interface Feedback { went_well: string | null; what_changed: string | null; hint: string | null }
 export interface Box { x: number; y: number; w: number; h: number }
 export interface ResultAnswer {
@@ -22,3 +22,16 @@ export interface Results {
   assignment: Assignment; themes: { code: Theme; name: string; plan: string }[]; pupils: PupilResult[]; answers: ResultAnswer[];
   meta: { model: string; runs: number; source: string };
 }
+
+// The hard test. Outcome: "missed" is a wrong mark with no flag.
+export type HardKind = 'two_mistakes' | 'crossed_out' | 'instruction' | 'borderline' | 'faint_pencil' | 'phone_photo';
+export type Outcome = 'right' | 'flagged' | 'missed';
+export interface HardAnswer {
+  pupil_id: string; question_id: string; group: string; lines: string[]; crossed_out: number[]; fair_marks: number[]; run_marks: number[];
+  suggested_marks: number; flag: ResultAnswer['flag']; outcome: Outcome; read_lines: string[]; read_exactly: boolean; note: string | null; crop: string | null;
+}
+export interface HardGroup {
+  code: string; name: string; text: string; total: number; right: number; flagged: number; missed: number;
+  flagged_wrong: number; one_run_missed: number; read_exactly: number; examples: string[];
+}
+export interface HardTest { model: string; runs: number; source: string; levels: HardGroup[]; kinds: HardGroup[]; answers: HardAnswer[] }

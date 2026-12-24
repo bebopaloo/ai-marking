@@ -33,8 +33,7 @@ button, a.button { cursor: pointer; }
 .paper figcaption { background: var(--white); border: 1px solid var(--line); padding: 12px 14px; margin-bottom: 18px; font-size: 17px; }
 .paper-image { padding: 0; background: var(--white); overflow: hidden; } .paper-image img { display: block; width: 100%; height: auto; }
 .paper-small { padding: 10px 14px; } .paper-small .hand { font-size: 23px; line-height: 38px; }
-.hand { font-size: 30px; line-height: 48px; color: var(--hand); }
-.font-caveat { font-family: Caveat, cursive; } .font-patrick-hand { font-family: 'Patrick Hand', cursive; } .font-kalam { font-family: Kalam, cursive; }
+.hand { font-family: Caveat, cursive; font-size: 30px; line-height: 48px; color: var(--hand); }
 .line { display: inline-block; padding: 0 18px; border: 3px solid transparent; line-height: 1.35; } .ring-line { border-color: var(--pen); border-radius: 50% / 46%; }
 /* The ring sits just outside the writing, and never leaves the image. */
 .paper-shot { position: relative; }

@@ -4,12 +4,20 @@ Files:
   data/assignment.json          Assignment
   data/class/pupils.json        list[Pupil]
   data/class/answers.json       list[PupilAnswer]   what each pupil writes on the page
+  data/class/writers.json       list[Writer]        how each pupil's handwriting looks. Not for the marker.
   data/class/key.json           AnswerKey           planned mistakes. The marker must never see this file.
   data/pages/<pupil>-<n>.png    full worksheet pages, the marker's only view of the pupil's work
   data/pages/boxes.json         list[AnswerBox]     where each answer and line sits on its page
   data/runs/run-<n>/<pupil>.json  MarkedPaper       one marking run for one pupil
   web/public/data/results.json  Results             everything the app shows
   web/public/data/crops/        one image for each answer
+
+The hard test uses the same homework, but other pupils and answers:
+  data/hard/pupils.json, writers.json, answers.json, key.json    as for the class
+  data/hard/cases.json          list[HardCase]      what makes each answer hard. Not for the marker.
+  data/hard/pages/, data/hard/runs/                 as for the class
+  web/public/data/hard-test.json  HardTest          everything the app shows about the hard test
+  web/public/data/hard/         the answer images that the hard test shows
 """
 
 from __future__ import annotations
@@ -95,7 +103,16 @@ class Assignment(Model):
 class Pupil(Model):
     id: str
     name: str
-    font: str = Field(description="caveat, patrick-hand or kalam")
+
+
+class Writer(Model):
+    """How one pupil's pages look. The pages show it, so the marker sees the effect but not this record."""
+
+    pupil_id: str
+    hand: str = Field(description="The same text always gives the same handwriting")
+    legibility: int = Field(2, ge=1, le=5, description="1 is very neat and 5 is very messy")
+    pencil: bool = Field(False, description="Faint pencil in place of ink")
+    photo: bool = Field(False, description="A crooked phone photo in place of a flat scan")
 
 
 class PupilAnswer(Model):
@@ -103,6 +120,9 @@ class PupilAnswer(Model):
     question_id: str
     lines: list[str] = Field(description="Lines of handwriting. Empty means the pupil left it blank.")
     smudge_line: int | None = Field(None, description="1-based line that the page renderer partly covers")
+    crossed_out: list[int] = Field(
+        default_factory=list, description="1-based lines that the pupil wrote and then struck through"
+    )
 
 
 class KeyEntry(Model):
@@ -233,3 +253,80 @@ class Results(Model):
     pupils: list[PupilResult]
     answers: list[ResultAnswer]
     meta: ResultsMeta
+
+
+# The hard test
+
+
+class HardKind(StrEnum):
+    """What makes an answer hard, apart from the handwriting."""
+
+    TWO_MISTAKES = "two_mistakes"
+    CROSSED_OUT = "crossed_out"
+    INSTRUCTION = "instruction"
+    BORDERLINE = "borderline"
+    FAINT_PENCIL = "faint_pencil"
+    PHONE_PHOTO = "phone_photo"
+
+
+class HardCase(Model):
+    """One answer in the hard test. It has a level, or a kind, but not both."""
+
+    pupil_id: str
+    question_id: str
+    script: str = Field(description="Answers with the same script and question have the same words")
+    level: int | None = Field(None, ge=1, le=5, description="For the legibility test: Writer.legibility")
+    kind: HardKind | None = None
+    note: str | None = Field(None, description="For a reader: what is hard here, in one short sentence")
+
+    @model_validator(mode="after")
+    def level_or_kind(self) -> HardCase:
+        if (self.level is None) == (self.kind is None):
+            raise ValueError("a hard case has a level or a kind, but not both")
+        return self
+
+
+class Outcome(StrEnum):
+    RIGHT = "right"  # A fair mark, with no flag.
+    FLAGGED = "flagged"  # The teacher checks it, so a wrong mark cannot reach the pupil unseen.
+    MISSED = "missed"  # A wrong mark and no flag. This is the harmful case.
+
+
+class HardAnswer(Model):
+    pupil_id: str
+    question_id: str
+    group: str = Field(description="HardGroup.code")
+    lines: list[str] = Field(description="What the pupil wrote")
+    crossed_out: list[int] = Field(default_factory=list)
+    fair_marks: list[int] = Field(description="The planned mark first, then other marks that are also fair")
+    run_marks: list[int]
+    suggested_marks: int
+    flag: Flag | None = None
+    outcome: Outcome
+    read_lines: list[str] = Field(description="What the AI read in run 1")
+    read_exactly: bool
+    note: str | None = None
+    crop: str | None = Field(None, description="Path under web/public/data, or null if there is no image")
+
+
+class HardGroup(Model):
+    code: str = Field(description="'level-1' to 'level-5', or a HardKind")
+    name: str
+    text: str = Field(description="One short sentence for a reader")
+    total: int
+    right: int
+    flagged: int
+    missed: int
+    flagged_wrong: int = Field(description="Flagged answers whose suggested mark is not fair")
+    one_run_missed: int = Field(description="Wrong marks if only run 1 existed and no flag did")
+    read_exactly: int
+    examples: list[str] = Field(description="'<pupil>-<question>' of answers to show as images")
+
+
+class HardTest(Model):
+    model: str
+    runs: int
+    source: str = Field(description="'fixture' or 'claude'")
+    levels: list[HardGroup]
+    kinds: list[HardGroup]
+    answers: list[HardAnswer]
