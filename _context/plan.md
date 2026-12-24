@@ -189,7 +189,30 @@ and look for the answer that the marker expected. Two missed marks are too few t
 - Leaks: the code rule finds none. Claude read all the feedback for lost marks and found none. No teacher has read it.
 - The logs of 12 marking agents and 5 tidiness agents are clean. One saved enlarged parts of its own pages in another folder.
 - Code: `src/marking/science_class.py`. Report: `docs/science-report.md`. App: a switch between maths and science, at `#/science/...`.
-- Next: stage 4, the profile across both subjects. Start only after Tim says yes.
+- Next: stage 4, the profile across both subjects. Tim said yes.
+
+### Stage 4 design (mark-25), fixed before the first run
+
+- **What a profile is:** zero to three claims about one pupil's work in maths and science. Up to two needs and one strength.
+  "No claim" is a good answer. Only the teacher sees it.
+- **What the AI gets:** text only. The marks and the notes of the two homeworks, with a random code in place of the pupil's name.
+  It does not get the key, the page images, or the patterns that the marker found in one homework.
+- **Evidence:** each claim cites at least three answers, and at least one from each subject. It also cites the answers that speak against it.
+- **Code checks each claim** and drops it if a cited answer does not exist, has an open flag, or does not fit. A need must cite answers
+  with a mistake. A strength must cite answers with full marks. Code also drops a claim with a label for the person, such as "lazy" or "weak".
+- **Two runs:** the app shows a claim only if both runs make it, with at least three shared answers from both subjects.
+  It shows only the shared evidence.
+- **No profile:** p01 and p13 have a paper with no marks, so they get none. 28 pupils stay.
+- **Test 1, planned habits:** p02, p03, p04 and p05 have a habit in both subjects. Count how many the profile finds.
+  p04 is the main case, because no single homework shows it. p06 has only two examples, so a need there is wrong.
+- **Test 2, chance:** code joins the maths of each pupil with the science of a different pupil. A mixed record has no person behind it,
+  so each claim about it is chance. The AI does not know which records are mixed. The 23 ordinary pupils also have no planned habit.
+- **Test 3, evidence:** compare each cited answer with the key. Then a separate Claude agent reads the claims and the typed answers,
+  and says if each answer shows what the claim says.
+- **Rule for the app, fixed now:** if more than 10% of the mixed records get a need, each need in the app says that it can be chance.
+- **The teacher** can change the words of a claim, or delete it. If the teacher changes a mark and too little evidence is left,
+  the app takes the claim away.
+- **Tuning:** none. We write the instructions once.
 
 ## Later
 
