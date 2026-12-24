@@ -87,6 +87,7 @@ We compare the marks from the runs with the planned answer key. The marker does 
 | Theme agreement | 114 of 118 (97%) | How often the marker named the planned kind of mistake. |
 | Answer leaks | 0 found | Pupil feedback that gives away the correct answer. |
 | Learning patterns | 3 of 6 | How many of the six designed patterns the marker reported. |
+| Extra patterns | 6 | Patterns that the marker reported for pupils with no designed pattern. |
 | Mean total difference | 0 marks | The average gap between a pupil's suggested total and planned total. |
 
 A code rule looks for leaked answers. Claude then read all the feedback that the app shows, and found no leak. No teacher has read it.
@@ -102,7 +103,7 @@ Both runs gave the planned mark for every answer. That tells us more about the t
 - The questions are short, and most marks depend on one clear step.
 - Claude wrote the answers, the answer key and the marking instructions, and Claude did the marking. All of them can share the same blind spots.
 
-We checked that the measurement itself works. When we spoiled 12 marks on purpose, the evaluation found all 12.
+We checked that the measurement itself works. A test in the code spoils 12 marks on purpose, and the evaluation finds all 12.
 
 ### What the test did show
 
@@ -111,6 +112,8 @@ We checked that the measurement itself works. When we spoiled 12 marks on purpos
 **Names for mistakes are less certain than marks.** A mark follows the scheme. The kind of mistake is a judgement. When a pupil added 15% and did not subtract it, one run called it a sign error and the other called it a different kind of mistake. Themes should guide a teacher, not label a pupil.
 
 **The marker is careful with patterns.** It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.
+
+The marker also reported a pattern for six pupils whose work was not designed to have one. We compared these with the key. Each one rests on at least three planned mistakes of the same kind, so the patterns are real. They came from the way that code dealt out the mistakes.
 
 ## 5. Limits and the tests that must follow
 

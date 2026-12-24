@@ -1,10 +1,13 @@
 import json
+import random
 
 import pytest
+from pydantic import TypeAdapter
 from test_results import ANSWERS, ASSIGNMENT, FIXTURES, build, change, make_run
 
-from marking.contracts import AnswerKey, Pattern
+from marking.contracts import AnswerKey, Assignment, Pattern, Pupil, PupilAnswer
 from marking.evals import evaluate, leaks_answer, main, render_markdown
+from marking.results import build_results, load_runs
 
 KEY = AnswerKey.model_validate_json((FIXTURES / "key.json").read_text())
 QUESTIONS = {q.id: q for q in ASSIGNMENT.questions}
@@ -60,6 +63,24 @@ def test_one_changed_mark_is_found():
     reached = report["flags"]["wrong_marks"] - len(report["flags"]["wrong_marks_not_checked"])
     assert report["flags"]["wrong_marks"] == 1 and reached in (0, 1)
     assert "84 = 2 × 42" in render_markdown(report)
+
+
+def test_twelve_spoiled_marks_in_the_real_run_are_found():
+    data = FIXTURES.parent / "data"
+    assignment = Assignment.model_validate_json((data / "assignment.json").read_text())
+    key = AnswerKey.model_validate_json((data / "class" / "key.json").read_text())
+    pupils = TypeAdapter(list[Pupil]).validate_json((data / "class" / "pupils.json").read_text())
+    answers = TypeAdapter(list[PupilAnswer]).validate_json((data / "class" / "answers.json").read_text())
+    runs = load_runs(data / "runs")
+    planned = {(e.pupil_id, e.question_id): e.expected_marks for e in key.entries}
+    spoiled = random.Random(1).sample(sorted(planned), 12)
+    for pupil, question in spoiled:
+        change(runs[0], pupil, question, marks=0 if planned[pupil, question] else 1)
+    report = evaluate(key, answers, runs, build_results(assignment, pupils, runs))
+    exact = report["systems"]["run_1"]["marks"]["exact"]
+    assert exact["total"] - exact["count"] == 12
+    found = {(d["pupil_id"], d["question_id"]) for d in report["disagreements"] if "marks" in d["differs"]}
+    assert found == set(spoiled)
 
 
 def test_one_missed_flag_is_found():
