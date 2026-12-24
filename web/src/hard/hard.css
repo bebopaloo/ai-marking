@@ -70,3 +70,7 @@
   .h-level { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; grid-template-areas: 'head' 'shot' 'bar'; }
   .h-facts dt { flex-basis: 100%; }
 }
+
+.h-root ul.h-meters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 20px 32px; }
+.h-meter { height: 16px; margin: 6px 0; background: var(--white); border: 1px solid var(--line-strong); border-radius: 4px; overflow: hidden; }
+.h-meter span { display: block; height: 100%; background: var(--cover); }

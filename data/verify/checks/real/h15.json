@@ -1,0 +1,119 @@
+{
+ "pupil_id": "h15",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "(crossed out) 3 × -2 = 6",
+    "3 × -2 = -6",
+    "-7 + -6 = -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The wrong first line is crossed out and the final line gives -13."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 4 × 22",
+    "4 = 2 × 2",
+    "22 = 2 × 12",
+    "2³ × 12"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "Only 4 = 2 × 2 is a correct split; 84 = 4 × 22 and 22 = 2 × 12 are wrong, and so is the last line."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 4 + 2x",
+    "5x + 4"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "Line 1 expands to 3x - 4, not 3x - 12, and the last line is 5x + 4."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked for x = 5; the work stops at x = 15 ÷ 3, so A1 is not earned."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "24 and 36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "One part is 12 and the shares read 24 and 36."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "(crossed out) 75 × 10 = 750 g",
+    "75 × 6 = 450 g"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The line with 750 g is crossed out and the answer given is 450 g. 75 earns M1."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "(crossed out) 80 - 15 = 65",
+    "(crossed out) £65",
+    "15% of 80 = 12",
+    "80 - 12 = 68",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The first attempt is crossed out; the remaining work gives 12 and £68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 180 × 6",
+    "x = 1180"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "6x = 180 earns M1, then the pupil multiplies by 6 and ends with 1180."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 90",
+    "√90 = 45 cm"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "Line 2 reads 90 and line 3 reads 45 cm, so only M1 is earned."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "2 ÷ 0.5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "The last line 2 ÷ 0.5 is never worked out, so A1 is not earned. M1 to M3 are shown."
+  }
+ ]
+}

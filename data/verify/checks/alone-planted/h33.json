@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h33",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (−2) = −6",
+    "−7 + (−6) = −13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the poorly formed −13 at the end of line 2. It reads as −13 after −7 + (−6), so M1 and A1 are earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 7 × 12",
+    "12 = 3 × 4",
+    "4 = 2 × 2",
+    "2² × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the small power and the last factor on line 4. It reads as 2² × 3 × 7, and the splits 12 = 3 × 4 and 4 = 2 × 2 earn M1."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x − 12 + 2x",
+    "5x − 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the number before x on line 2. It looks like it could be a 5, but the x is written over most of it, so I could not prove that A1 is earned."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I looked hardest at the 15 on line 3 and the final 5. The lines 3x + 3 = 18, 3x = 15 and x = 5 earn all three points."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £36"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the amounts on line 3. They may be £24 and £36, but the figures are too overlapped to prove it, while 60 ÷ 5 = 12 earns M1."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ [?] = [?]",
+    "75 × 10 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the middle figure of the final amount on line 2. It is overwritten and I cannot prove it is 750 g, while the method earns M1."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "10% = [?]",
+    "5% = [?]",
+    "8 + 4 = 12",
+    "80 − 12 = £68"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 4 reads 80 − 12 = £68, and the last figure has a clear 8 shape. This earns A1 (gets £68) as well as M1."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the 180 on line 2 and the 30 on line 3. They support 6x = 180 and x = 30."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = [?][?] cm"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the final length on line 3. The second figure is not a closed 0, so I cannot prove it says 10 cm, while the total of 100 supports M1 and M2."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "wrong",
+   "marks": 4,
+   "reason": "Line 3 reads m = 4 miles, and the figure after the equals sign has the shape of a 4. This earns A1 (gets 4 miles) after 0.5m = 2."
+  }
+ ]
+}

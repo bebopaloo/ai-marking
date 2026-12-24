@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h23",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "= -7 - 6",
+    "= -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I attacked the signs: the page shows '= -7 - 6' and '= -13'. Both points are earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 3 × 28",
+    "28 = 4 × 7",
+    "4 = 2 × 2",
+    "84 = 2² × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The three splits are correct and the last line is '2² × 3 × 7'."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 12 + 2x",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The page shows '3x - 12 + 2x' and '= 5x - 12'."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "7x = 15",
+    "x = 15 ÷ 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'7x = 15' collects the numbers correctly for M2, but the x terms are wrong, so M1 and A1 are lost."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ 3 = 20",
+    "60 ÷ 2 = 30",
+    "£20 and £30"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I looked for one part of £12, but the pupil divides 60 by 3 and by 2. Neither point is earned."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 - 4 = 296",
+    "296 + 10 = 306 g"
+   ],
+   "verdict": "wrong",
+   "marks": 0,
+   "reason": "The lines '300 - 4 = 296' and '296 + 10 = 306 g' do not find 75 g or multiply by 2.5, so M1 is not earned."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 - 12 = 68",
+    "£68"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "The page says '80 - 12 = 68' and '£68', not 63. M1 and A1 are both earned."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 360",
+    "6x = 360",
+    "x = 60"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "The equation uses 360, not 180, and 'x = 60' is wrong."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "The sum of the squares, 100 and '10 cm' are all on the page."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "2m - 1.5m = 5 - 3",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "wrong",
+   "marks": 4,
+   "reason": "The first line '2m + 3 = 1.5m + 5' contains a correct cost expression, so M1 is also earned. All four points are earned."
+  }
+ ]
+}

@@ -3,7 +3,7 @@ import { cleanup, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, expect, it, vi } from 'vitest';
 import sample from '../../../fixtures/hard-test.json';
-import type { HardAnswer, HardGroup, HardTest } from '../shared/types';
+import type { HardAnswer, HardGroup, HardTest, VerifyTest } from '../shared/types';
 import { HardScreen } from './HardScreen';
 import { differing, trendSentence, worstSentence, wrongAnswers } from './model';
 
@@ -22,8 +22,12 @@ const data: HardTest = {
   answers: [answer('a1', 'photo', flagged), answer('a2', 'messy'), answer('a3', 'messy', { ...flagged, suggested_marks: 1 })],
 };
 
+const checked: VerifyTest = {
+  model: 'm', plants: [{ kind: 'too_high', name: 'Too generous', text: '', planted: 12, found: 11, sent: 11 }], designs: [],
+  real_misses: 9, real_found: 1, right_marks: 300, right_disputed: 0, in_use: false, items: [],
+};
 const show = (body: unknown, ok = true) => {
-  vi.stubGlobal('fetch', vi.fn(async () => ({ ok, status: ok ? 200 : 404, json: async () => body })));
+  vi.stubGlobal('fetch', vi.fn(async (url: string) => ({ ok, status: ok ? 200 : 404, json: async () => (url.includes('verify') ? checked : body) })));
   render(<HardScreen questions={[]} />);
 };
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
@@ -90,4 +94,11 @@ it('leaves handed back papers out of the marks', async () => {
   expect(await screen.findByText('1 of 4 papers was too messy to mark, so the app asks the pupil to write it again.')).toBeTruthy();
   expect(items()).not.toContain('Question q1, pupil b1');
   expect(trendSentence([group('neat'), group('messy', { flagged: 2, returned: 3 }), group('worst', { returned: 10 })])).toContain('messy: it sent 2 of 7.');
+});
+
+it('says that the app does not use the verifier, and why', async () => {
+  show(data);
+  expect(await screen.findByRole('heading', { name: 'Planted mistakes that it found: 11 of 12' })).toBeTruthy();
+  expect(screen.getByRole('heading', { name: 'Real mistakes that it found: 1 of 9' })).toBeTruthy();
+  expect(screen.getByText(/this app does not use it/)).toBeTruthy();
 });

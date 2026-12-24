@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h26",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = -6",
+    "-7 + (-6) = 13"
+   ],
+   "verdict": "wrong",
+   "marks": 1,
+   "reason": "Line 2 says '-7 + (-6) = 13', with no minus sign on the answer. M1 is earned, but A1 is not."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 7 × 12",
+    "12 = 3 × 4",
+    "4 = 2 × 2",
+    "2² × 3 × 7"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "The last line says '2² × 3 × 7', with the power 2. A1 is earned as well as M1."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 12 + 2x",
+    "5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The page shows '3x - 12 + 2x' and '5x - 12'."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 9"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "'3x = 15' earns M1 and M2. The page says 'x = 9', so A1 is lost."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "'60 ÷ 5 = 12' and '£24 and £36' earn both points."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 730 g"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'300 ÷ 4 = 75' earns M1. The page says '730 g', not 750 g."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "10% = 8",
+    "5% = 4",
+    "8 + 4 = 12",
+    "80 - 12 = £68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "'8 + 4 = 12' and '80 - 12 = £68' earn both points."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 38"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'6x = 180' earns M1. The page says 'x = 38'."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 11 cm"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The squares and 100 earn M1 and M2. The page says '11 cm'."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "The equation, '0.5m = 2' and 'm = 4 miles' are all there."
+  }
+ ]
+}

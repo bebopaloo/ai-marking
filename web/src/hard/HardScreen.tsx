@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'react';
 import type { HardTest, Question } from '../shared/types';
+import { useData } from '../shared/useData';
 import { Mistakes } from './Mistakes';
 import { answerKey, checkSentences, plural, totals, trendSentence, worstSentence } from './model';
 import { Bar, Legend, questionName, Shot, Written } from './parts';
+import { Verifier } from './Verifier';
 import './hard.css';
 
 const COLUMNS = [
@@ -104,6 +105,7 @@ function Report({ data, questions }: { data: HardTest; questions: Question[] }) 
       <Levels data={data} questions={questions} />
       <Kinds data={data} />
       <Mistakes data={data} questions={questions} />
+      <Verifier />
       <Numbers data={data} />
       <p className="muted">
         The answers are invented and code draws the handwriting. No real pupil wrote them, so real work can give different results. <a href="./whitepaper.html">Read the limits</a>.
@@ -114,16 +116,7 @@ function Report({ data, questions }: { data: HardTest; questions: Question[] }) 
 
 /** "How well does it mark?" It loads its own data file when it opens. */
 export function HardScreen({ questions }: { questions: Question[] }) {
-  const [data, setData] = useState<HardTest | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  useEffect(() => {
-    let open = true;
-    fetch('./data/hard-test.json')
-      .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<HardTest>; })
-      .then((d) => { if (open) setData(d); })
-      .catch((e: unknown) => { if (open) setError(String(e)); });
-    return () => { open = false; };
-  }, []);
+  const { data, error } = useData<HardTest>('hard-test.json');
   return (
     <div className="h-root">
       <h1>How well does it mark?</h1>

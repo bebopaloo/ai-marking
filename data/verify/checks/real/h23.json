@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h23",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "= -7 - 6",
+    "= -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the signs in both lines. They read -7 - 6 and -13, so both points are earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 3 × 28",
+    "28 = 4 × 7",
+    "4 = 2 × 2",
+    "84 = 2² × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked each split. 84 = 3 × 28, 28 = 4 × 7 and 4 = 2 × 2 are correct and end in 2² × 3 × 7."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 12 + 2x",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the last line for its sign and number. It reads 5x - 12."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "7x = 15",
+    "x = 15 ÷ 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I tested whether 7x = 15 earns M1, but the x terms were added instead of subtracted. The 15 is correct for M2, and x = 15 ÷ 7 loses A1."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ 3 = 20",
+    "60 ÷ 2 = 30",
+    "£20 and £30"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I looked for a part of £12 and found none. The work divides 60 by 3 and by 2 and gives £20 and £30."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 - 4 = 296",
+    "296 + 10 = 306 g"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I looked for 75 g per person or a multiplier of 2.5 and found neither. The work subtracts and adds to get 306 g."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 - 12 = 68",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the final value. The lines give 12 and then 80 - 12 = 68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 360",
+    "6x = 360",
+    "x = 60"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I checked whether 180 appears anywhere. The work uses 360 and gets x = 60, so neither point is earned."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked the root and the unit. The last line reads √100 = 10 cm."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "2m - 1.5m = 5 - 3",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "I checked the decimal in line 3 and the final value. They read 0.5m = 2 and m = 4 miles."
+  }
+ ]
+}

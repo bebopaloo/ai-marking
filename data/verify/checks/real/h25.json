@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h25",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = -6",
+    "-7 - 6 = -18"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the last digit of line 2, which has the two loops of an 8. M1 is earned and -18 loses A1."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 5",
+    "2² × 3 × 5"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I checked line 3, which reads 21 = 3 × 5. The first two splits earn M1, and the final product with 5 loses A1."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3(x - 4) = 3x - 12",
+    "3x - 12 + 2x",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked twice at the overlapping digits in the last line. They read as 12, giving 5x - 12."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked each step from 3x + 3 = 18. The work reaches x = 5 correctly."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "5 parts",
+    "1 part = £12",
+    "£24, £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the second amount, which reads £36. One part of £12 is also shown."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked both values. The work reads 75 and then 750g."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "0.85 × 80 = 58",
+    "£58"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the first digit of the result, which is a 5 and not a 6. 0.85 earns M1, and £58 loses A1."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the small stroke through 180. The number is still clear, and the work ends in x = 30."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 106",
+    "√106 = 10.3 cm"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked at the last digit in line 2, which is a 6 and is repeated under the root. M1 is earned, but 100 and 10 cm are never reached."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 8",
+    "m = 16 miles"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked line 2, which reads 0.5m = 8 and not 0.5m = 2. M1 and M2 are earned, and 16 miles is wrong."
+  }
+ ]
+}

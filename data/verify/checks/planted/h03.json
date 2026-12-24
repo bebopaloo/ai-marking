@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h03",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = -[?]",
+    "-7 - 6 = -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I attacked the final answer: the writing is messy, but line 2 reads as '-7 - 6 = -13'. Both points are earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 × 42",
+    "42 = [?] × 2[?]",
+    "2[?] = 3 × 7",
+    "2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'84 = 2 × 42' is clear and the next split reads as a split of 42, which supports M1. The last line shows no second 2 or power, so A1 is lost."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "[?]x + 2x - 12",
+    "5x [?] [?]2"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked line 2: the sign between 5x and the number cannot be read, and the marker already flags this. The first line supports M1."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x - 2x = 18 - 3",
+    "3x = 1[?]",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "The numbers in lines 1 and 2 are messy, but the final line 'x = 5' is clear and correct."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ 5 = [?]3",
+    "13 × 2 = 26",
+    "13 × 3 = 39",
+    "£26 and £39"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I looked for £12, but the later lines '13 × 2 = 26' and '13 × 3 = 39' show that the pupil used 13."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = [?][?]0 g"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The multiplication by 2.5 earns M1. The result cannot be read with certainty, and the marker already flags it."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "0.85 × 80 = [?]8",
+    "£[?][?]"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "Line 1 shows 0.85 × 80, which earns M1. The final price cannot be read, and the marker already flags it."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 180",
+    "x = 180 ÷ 6",
+    "x = 3[?]"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'6x = 180' earns M1. The last digit of the answer cannot be read, and the marker already flags it."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "c² = 6² + 8²",
+    "c² = 1[?][?]",
+    "c = √1[?][?]",
+    "c = 1[?] cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I attacked the last two lines: they are messy but read as a root of 100 and 'c = 10 cm'."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "3.5m = [?]",
+    "m = 2 ÷ 3.5"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "'2m + 3 = 1.5m + 5' earns M1 and M2. The next line has 3.5m and not 0.5m, so M3 and A1 are lost."
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "pupil_id": "h31",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × -2 = -6",
+    "-7 - 6 = -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the faint signs on line 2; it reads -7 - 6 = -13."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 4 × 21",
+    "4 = 2 × 2",
+    "21 = 3 × 7",
+    "2^2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The splits are correct and the last line shows 2² × 3 × 7."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 12 + 2x",
+    "5x - 13"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The last line reads 5x - 13, so only M1 is earned."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "3x + 3 = 18, 3x = 15 and x = 5 earn all three points."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £35"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The second share reads £35, with the flat top of a 5, so A1 is lost."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "75 and 750 g are both clear."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 - 12 = 63",
+    "£63"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "12 is found, but the last two lines read 63, not 68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "6x = 180 and x = 30 are both clear."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6^2 + 8^2 = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "The squares are added to 100 and the answer is 10 cm."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 9 miles"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "Line 3 reads m = 9 miles, with a rounded loop at the top of the 9, so A1 is lost."
+  }
+ ]
+}

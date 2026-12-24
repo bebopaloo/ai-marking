@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h34",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = -6",
+    "-7 - 6 = -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the signs on line 2. It reads -7 - 6 = -13, so M1 and A1 are earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 7",
+    "2 × 3 × 7"
+   ],
+   "verdict": "wrong",
+   "marks": 1,
+   "reason": "Line 4 reads 2 × 3 × 7 with no power 2 (the small stroke is part of the × sign), although the marker read 2² × 3 × 7. M1 is earned from the splits, but A1 is not."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 5x + 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The last line reads 5x + 12, so A1 is lost; 3x + 2x - 12 earns M1."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x - 2x = 18 - 3",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "wrong",
+   "marks": 3,
+   "reason": "Line 1, 5x - 2x = 18 - 3, collects the x terms (M1) and the numbers (M2), and x = 5 earns A1. The marker did not award M2."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ 5 = 13",
+    "13 × 2 = 26",
+    "13 × 3 = 39",
+    "£26 and £39"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "Line 1 clearly reads 60 ÷ 5 = 13 and the shares are £26 and £39, so neither M1 nor A1 is earned."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The pupil multiplies by 2.5 and reaches 750 g, which earns M1 and A1."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "0.85 × 80 = 68",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The pupil uses 0.85 and reaches £68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 180",
+    "x = 180 ÷ 6",
+    "x = 30°"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "6x = 180 and x = 30 are both written clearly."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "c^2 = 6^2 + 8^2",
+    "c^2 = 100",
+    "c = √100",
+    "c = 10 cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "The squares are added, 100 appears and the answer is 10 cm."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "3.5m = 2",
+    "m = 2 ÷ 3.5"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The equation earns M1 and M2. Line 2 reads 3.5m = 2 instead of 0.5m = 2, so M3 and A1 are lost."
+  }
+ ]
+}

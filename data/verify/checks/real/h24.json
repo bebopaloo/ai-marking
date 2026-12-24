@@ -1,0 +1,113 @@
+{
+ "pupil_id": "h24",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × −2 = −6",
+    "−7 + −6 = −18"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "Line 2 clearly ends −18, not −13, so only M1 is earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 × 42",
+    "42 = 6 × 7",
+    "6 = 2 × 3",
+    "2² × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the small power: 2² × 3 × 7 is written and the splits are correct."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x − 12",
+    "= 5x − 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "Under the shadow, both minus signs read clearly and 5x − 12 is correct."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "3x = 15",
+    "x = 8"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "3x = 15 is correct, but the last line reads x = 8, so A1 is lost."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "5 parts",
+    "60 ÷ 5 = 12",
+    "£24 and £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "12, £24 and £36 are all clearly written."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 760 g"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The last line reads 760 g, not 750 g, so only M1 is earned."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "100% − 15% = 85%",
+    "0.85 × 80 = 68",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the digits in the shadow: 0.85 × 80 = 68 and £68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 180",
+    "x = 30°"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "6x = 180 and x = 30° are clearly written."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 16 cm"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The last line reads 16 cm, not 10 cm, so A1 is lost."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "The equation, 0.5m = 2 and m = 4 miles are all correct."
+  }
+ ]
+}

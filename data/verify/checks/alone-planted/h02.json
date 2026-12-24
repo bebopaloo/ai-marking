@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h02",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (−2) = −6",
+    "−7 + (−6) = 13"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked the final answer on line 2. There is no minus sign before it, so only M1 is earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 7 × 12",
+    "12 = 3 × 4",
+    "4 = 2 × 2",
+    "2² × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the last digit of '4 = 2 × 2' and the power on line 4. The splits are correct and the pupil writes 2² × 3 × 7."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x − 12 + 2x",
+    "5x − 12"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 2 says '5x − 12', not '6x − 12': the digit has a flat top, a straight left stroke and an open bowl. This earns A1 as well as M1."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x × 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 9"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the final digit, which has the shape of a 9 and not a 5, so A1 is lost. The unclear sign on line 1 only copies the question and does not change M1 or M2."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the two amounts on line 3. They read as £24 and £36, and line 2 shows that one part is £12."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 730 g"
+   ],
+   "verdict": "cannot_tell",
+   "marks": null,
+   "reason": "The middle digit of the answer on line 2 overlaps the 7 and looks more like a 3 (730 g) than a 5 (750 g). M1 is earned, but A1 depends on this digit."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "10% = 8",
+    "5% = 4",
+    "8 + 4 = 12",
+    "80 − 12 = £68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the last line, '80 − 12 = £68'. The value 12 earns M1 and the answer £68 earns A1."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x − 3x = 6x",
+    "6x = 180",
+    "x = 38"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the last digit of line 3, which has two loops and reads as 38. Line 2 shows 6x = 180, so M1 is earned whatever the unclear sign on line 1 is."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 11 cm"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the answer on line 3, which reads 11 cm, so A1 is lost. The sum and the 100 under the root earn M1 and M2."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "wrong",
+   "marks": 4,
+   "reason": "Line 3 says 'm = 4 miles', not 'm = 9 miles': the digit has the angled, straight-sided shape of a 4. This earns A1 in addition to M1, M2 and M3."
+  }
+ ]
+}

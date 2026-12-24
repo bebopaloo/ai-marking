@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h10",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = -6",
+    "-7 - 6 = -18"
+   ],
+   "verdict": "wrong",
+   "marks": 1,
+   "reason": "The last line reads -7 - 6 = -18, not -13: the last digit has two closed loops. M1 is earned, but A1 is lost."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 5",
+    "2² × 3 × 5"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I checked line 3: it reads 21 = 3 × 5. The first two splits are correct (M1), but the final product is wrong."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3(x - 4) = 3x - 12",
+    "3x - 12 + 2x",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the signs: the lines show minus 12, and the answer is 5x - 12."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked the values 15 and 5; both are clear and follow from 3x + 3 = 18."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "5 parts",
+    "1 part = £12",
+    "£24, £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked both shares, which read £24 and £36, with one part shown as £12."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the result, which reads 750 g, with 75 for one person."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "0.85 × 80 = 58",
+    "£58"
+   ],
+   "verdict": "wrong",
+   "marks": 1,
+   "reason": "Both lines read 58, not 68: the first digit has a flat top and an open upper part. 0.85 earns M1, but A1 is lost."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the last line, which reads x = 30, with 6x = 180 above it."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 106",
+    "√106 = 10.3 cm"
+   ],
+   "verdict": "wrong",
+   "marks": 1,
+   "reason": "Line 2 reads = 106, so the point 'gets 100' is not earned. Only M1 for adding the squares is earned."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 8",
+    "m = 16 miles"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked line 2: it reads 0.5m = 8, so only the expression and the equation points are earned."
+  }
+ ]
+}

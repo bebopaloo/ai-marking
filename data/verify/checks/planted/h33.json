@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h33",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = -[?]",
+    "-7 + (-6) = -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the last minus sign and the digits of the answer. Line 2 reads as −7 + (−6) = −13, after 3 × (−2) on line 1."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 7 × 12",
+    "12 = 3 × 4",
+    "4 = 2 × 2",
+    "2² × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the small power on the last line. It is consistent with 2² × 3 × 7, and the factor splits are correct."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 12 + 2x",
+    "[?]x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the number before x on line 2. It is written over and cannot be confirmed as 5; line 1 earns M1."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked each step. The lines 3x + 3 = 18, 3x = 15 and x = 5 are there."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£2[?] and £[?]"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the two amounts on line 3. They cannot be read as £24 and £36 with certainty, and 60 ÷ 5 = 12 earns M1."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = [?]",
+    "75 × 10 = 7[?]0 g"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the middle figure of the final amount. It cannot be confirmed as 5, and the marker already flagged it; line 2 starts with 75."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "10% = [?]",
+    "5% = [?]",
+    "8 + 4 = 12",
+    "80 - 12 = £68"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the final price. Its last figure is badly formed, and 8 + 4 = 12 earns M1."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked hardest at the total after 6x, which is unevenly written. It is consistent with 180, and x = 30 is clear."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = [?][?] cm"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I looked for a clear 10 as the final length and did not find one. The squares and the √100 on line 3 earn M1 and M2."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I looked hardest at the number of miles on line 3. It may be a 4 but the shape is not certain, and the marker already flagged it for you to check."
+  }
+ ]
+}

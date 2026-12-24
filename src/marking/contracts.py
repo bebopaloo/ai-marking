@@ -18,6 +18,12 @@ The hard test uses the same homework, but other pupils and answers:
   data/hard/pages/, data/hard/runs/                 as for the class
   web/public/data/hard-test.json  HardTest          everything the app shows about the hard test
   web/public/data/hard/         the answer images that the hard test shows
+
+The test of the verifier uses the pages of the hard test:
+  data/verify/planted.json      list[PlantedMark]   wrong marks that code puts into run 2
+  data/verify/checks/<set>/     CheckedPaper        one file for each paper, in 'real' and 'planted'
+  data/verify/settled.json      list[Settlement]
+  web/public/data/verify.json   VerifyTest          the results and the "Catch the AI" exercise
 """
 
 from __future__ import annotations
@@ -364,3 +370,120 @@ class HardTest(Model):
     levels: list[HardGroup]
     kinds: list[HardGroup]
     answers: list[HardAnswer]
+
+
+# The verifier
+
+
+class ProposedMark(Model):
+    """What the verifier sees of a marker's work. It leaves out the feedback for the pupil."""
+
+    question_id: str
+    transcription: list[str]
+    readable: bool
+    unreadable_note: str | None = None
+    marks: int
+    awarded: list[str]
+    method_in_scheme: bool
+    method_note: str | None = None
+    theme: Theme | None = None
+    error_line: int | None = None
+    what_changed: str | None = None
+
+
+class PlantKind(StrEnum):
+    READS_EXPECTED = "reads_expected"
+    TOO_HIGH = "too_high"
+    TOO_LOW = "too_low"
+    MISREADS = "misreads"
+
+
+class PlantedMark(Model):
+    pupil_id: str
+    kind: PlantKind
+    mark: ProposedMark
+
+
+class Verdict(StrEnum):
+    STANDS = "stands"
+    WRONG = "wrong"
+    CANNOT_TELL = "cannot_tell"
+
+
+class MarkCheck(Model):
+    question_id: str
+    read: list[str] = Field(description="What the verifier read before it saw the marks")
+    verdict: Verdict
+    marks: int | None = Field(
+        None, description="The mark that the verifier would give. Null if it cannot tell."
+    )
+    reason: str = Field(description="One or two sentences that name the line and the scheme point")
+
+
+class CheckedPaper(Model):
+    pupil_id: str
+    model: str
+    checks: list[MarkCheck]
+
+
+class Choice(StrEnum):
+    MARKER = "marker"
+    VERIFIER = "verifier"
+    CANNOT_TELL = "cannot_tell"
+
+
+class Settlement(Model):
+    set: str = Field(description="'real' or 'planted'")
+    pupil_id: str
+    question_id: str
+    model: str
+    choice: Choice
+    reason: str
+
+
+class PlantResult(Model):
+    kind: PlantKind
+    name: str
+    text: str = Field(description="One short sentence for a reader")
+    planted: int
+    found: int = Field(description="The verifier disputes the mark, or cannot tell")
+    sent: int = Field(description="Still goes to the teacher after the settler")
+
+
+class VerifyDesign(Model):
+    """One way to check the marks of run 1 on the hard test, without the papers that go back."""
+
+    name: str
+    marked: int
+    missed: int
+    sent: int = Field(description="Answers that the teacher checks")
+    sent_right: int = Field(description="Of these, the marks that were right")
+
+
+class CatchItem(Model):
+    """One marked answer in the exercise "Catch the AI"."""
+
+    pupil_id: str
+    question_id: str
+    crop: str = Field(description="Path under web/public/data")
+    lines: list[str] = Field(description="What the pupil wrote")
+    read_lines: list[str] = Field(description="What the marker read")
+    marks: int
+    awarded: list[str]
+    comment: str | None = Field(None, description="The marker's note about the mistake")
+    fair_marks: list[int]
+    planted: PlantKind | None = Field(None, description="Set if code planted this mark")
+    verdict: Verdict
+    verifier_reason: str
+
+
+class VerifyTest(Model):
+    model: str
+    plants: list[PlantResult]
+    designs: list[VerifyDesign]
+    real_misses: int = Field(description="Wrong marks of the two runs with no flag of their own")
+    real_found: int
+    right_marks: int = Field(description="Right marks of run 1 with no flag, without the papers that go back")
+    right_disputed: int
+    in_use: bool = Field(description="Whether the results meet the rule for the app")
+    items: list[CatchItem]

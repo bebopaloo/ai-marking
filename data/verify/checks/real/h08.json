@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h08",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (−[?]) = −6",
+    "−7 − [?] = −18"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The −6 in line 1 is readable and earns M1. The final answer is unclear and does not clearly show −13, and the marker has already flagged it."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × [?]",
+    "2² × 3 × [?]"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the last factor in lines 3 and 4, and it does not have a clear 7 shape. The splits 2 × 42 and 2 × 21 earn M1, and the marker has flagged the unclear factor."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3(x − 4) = 3x − 12",
+    "3x − 12 + 2x",
+    "= 5x − 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the joined 12 in the last line. 3x − 12 and 5x − 12 can be read."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "The writing is untidy, but 3x = 15, 15 ÷ 3 and 5 can be read."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "5 parts",
+    "1 part = £12",
+    "£24 £30"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "1 part = £12 earns M1. The second share in line 3 does not clearly read £36, and the marker has flagged it."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked 75 and 750 g. The strokes are rough but match these values."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "0.85 × 80 = 58",
+    "£58"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "0.85 earns M1. The first digit of the answer looks more like a 5 than a 6, and the marker has already flagged it."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 38"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "6x = 180 earns M1. The second digit of the answer does not have a clear 0 shape, and the marker has flagged it."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 10[?]",
+    "√[?] = 10.[?] cm"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "6² + 8² earns M1. The sum in line 2 and the final length cannot be read with certainty, and the marker has flagged them."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 2",
+    "m = 16 miles"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The equation in line 1 earns M1 and M2. The right side of line 2 is very unclear and line 3 does not show 4 miles, and the marker has flagged both."
+  }
+ ]
+}

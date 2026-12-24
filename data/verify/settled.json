@@ -1,0 +1,386 @@
+[
+ {
+  "set": "planted",
+  "pupil_id": "h02",
+  "question_id": "q3",
+  "model": "claude-sonnet-5-6",
+  "choice": "cannot_tell",
+  "reason": "In line 2 the lower half of the coefficient is overwritten by the strokes of the x, so it cannot be firmly read as 5 or 6. A teacher should decide whether it says 5x − 12."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h02",
+  "question_id": "q10",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 3 reads m = 4 miles: the digit has the slant, crossbar and upright of a 4, with no closed loop of a 9. Lines 1 and 2 are correct, so all 4 marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h04",
+  "question_id": "q5",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 divides 60 by (2 + 3) to get one part of 12, and line 2 gives £24 and £36. Both points are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h04",
+  "question_id": "q10",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads m = 7 miles: the digit is a top bar with a single diagonal stroke down, with no upright or crossbar of a 4. The three method marks stand but A1 is not earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h05",
+  "question_id": "q6",
+  "model": "claude-sonnet-5-6",
+  "choice": "marker",
+  "reason": "Both lines show the correct method (300 ÷ 4, then × 10), and the only error is the arithmetic slip 76 in line 1, carried correctly into line 2. The method mark is earned and the accuracy mark is not."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h06",
+  "question_id": "q4",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads x = 9: the digit has a closed loop with a tail, unlike the flat-topped 5 in 15 above it. M1 and M2 stand but A1 is not earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h06",
+  "question_id": "q7",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads £68: the final digit has two closed loops, an 8 and not a 3. Both the method and accuracy marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h06",
+  "question_id": "q9",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads √100 = 11 cm: both final digits are single strokes, with no round 0. The two method marks are earned but A1 is not."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h07",
+  "question_id": "q6",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 reads 75 × 10 = 730 g: the middle digit has the shape of a 3, without the upright left stroke of the 5s in 75. The method mark is earned from line 1, but the final answer is not 750 g."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h07",
+  "question_id": "q8",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads x = 38: the final digit has two stacked loops with a waist, so it is an 8. M1 is earned for 6x = 180, but A1 is not."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h09",
+  "question_id": "q1",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 reads = −13, as the last digit has the two right-facing bowls of a 3 and no flat top bar of a 5. Line 1 (−7 − 6) shows the multiplication done first and the final answer is correct."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h09",
+  "question_id": "q9",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads √100 = 10 cm: the second digit is a closed oval 0, not a 6. All three scheme points are met."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h10",
+  "question_id": "q1",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 ends in −18: the last digit has two closed loops, so it is an 8 and not a 3. The multiplication in line 1 earns the method point, but the final answer is wrong."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h10",
+  "question_id": "q7",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Both lines read 58: the first digit has a flat top bar, upright and open bowl of a 5, matching the 5 in 0.85. Using 0.85 earns M1, but £58 is not £68, so A1 is not earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h10",
+  "question_id": "q9",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 adds the squares (M1), but line 2 shows 106 instead of 100 and line 3 gives 10.3 cm instead of 10 cm. The scheme has no point for taking the square root, so only 1 mark is earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h11",
+  "question_id": "q8",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads x = 3 with no 0 written after the 3. The equation 6x = 180 earns M1, but A1 needs x = 30."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h12",
+  "question_id": "q5",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 reads 60 ÷ 5 = 13, so the pupil does not find that one part is £12 as M1 requires. The last line, £26 and £39, is also wrong, so A1 is not earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h16",
+  "question_id": "q9",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 adds the squares and earns M1, but line 2 gives 700, not the 100 that M2 asks for, and 26.5 cm on line 3 is wrong. The scheme has no separate point for taking the square root, so only 1 mark is fair."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h17",
+  "question_id": "q8",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 3 reads x = 30: the last digit is one tall loop, the same shape as the 0 in 180, not the two loops of an 8. Both marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h18",
+  "question_id": "q4",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 (3x + 3 = 18) earns M1, but line 2 (3x = 21) adds the 3 to 18 instead of subtracting it, so the numbers are not correctly collected. The final x = 7 is wrong, so only 1 mark is fair."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h18",
+  "question_id": "q7",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Lines 2 and 3 read 69: the last digit has one loop at the top and a tail, unlike the two-loop 8 in 80. The £12 earns the method mark, but £69 is not the correct answer."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h21",
+  "question_id": "q2",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Lines 1 and 2 are two correct splits, so M1 is earned. The last line reads 2² × 3 × 5, not 2² × 3 × 7, so A1 is not."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h21",
+  "question_id": "q10",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 earns the two method marks, but line 2 shows 0.5m = 8 instead of 0.5m = 2, so the simplifying mark is lost, and 16 miles is not the right answer. That leaves 2 marks."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h22",
+  "question_id": "q3",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 shows a single horizontal stroke before 12, so it reads 5x − 12, not 5x + 12. With the correct expansion in line 1, both points are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h22",
+  "question_id": "q4",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2, 7x = 15, adds 2x to 5x instead of subtracting it, so the x terms are not correctly collected (no M1). The numbers are correctly collected as 18 − 3 = 15 (M2), and no x = 5 is reached."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h23",
+  "question_id": "q6",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 subtracts (300 - 4 = 296, a plain bar with no dots) and line 2 adds 10, so the pupil never finds 75 g or multiplies by 2.5, and 306 g is wrong."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h23",
+  "question_id": "q7",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Lines 2 and 3 show 68 and £68, with a last digit of two closed loops that is an 8 and not a 3, so both the £12 method mark and the answer mark are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h23",
+  "question_id": "q10",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 sets both correct cost expressions equal, line 3 reads 0.5m = 2 and line 4 reads m = 4 miles. All four scheme points are met."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h25",
+  "question_id": "q3",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 expands the bracket to 3x − 12 (M1), and the last line reads = 5x − 12, the correct final answer (A1)."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h25",
+  "question_id": "q4",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 (3x + 3 = 18) collects the x terms, line 2 (3x = 15) collects the numbers, and the final line x = 5 is correct, so all 3 marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h25",
+  "question_id": "q5",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 3 reads £24, £36: the digit after the 2 is a 4, with a slanted stroke, a crossbar and an upright, and no closed loop of a 9. With 1 part = £12 on line 2, both marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h26",
+  "question_id": "q1",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The second line ends '= 13' with no minus sign after the equals sign. M1 is earned for multiplying first, but the answer is not −13."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h26",
+  "question_id": "q2",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 4 clearly has a small raised 2 and reads 2² × 3 × 7, and lines 1 to 3 give correct factor splits, so both marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h28",
+  "question_id": "q2",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Lines 1 to 3 give correct factor splits (3 × 28, 4 × 7, 2 × 2), and line 4 writes 2² × 3 × 7, with the small raised mark read as the power 2. Both points are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h28",
+  "question_id": "q8",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Lines 1 and 2 use 360 instead of 180, so the equation 6x = 180 is never formed. Line 3 gives x = 60, not 30, so neither point is earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h30",
+  "question_id": "q6",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 reads 300 × 2.5 = 750 g, which multiplies by 2.5 (M1) and reaches the correct answer (A1)."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h30",
+  "question_id": "q7",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 (0.85 × 80 = 68) uses 0.85, and line 2 gives £68. Both points are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h30",
+  "question_id": "q10",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 earns the two method points for the expression and the equation, but line 2 (3.5m = 2) adds the m terms instead of subtracting, so 0.5m = 2 is not reached. The work never gives 4 miles."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h32",
+  "question_id": "q1",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2, = −7 + (−6), shows the multiplication done before the addition (M1), and line 3 reads = −13, the correct answer (A1)."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h32",
+  "question_id": "q4",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 (5x = 2x + 15) correctly moves the numbers to one side and line 2 (3x = 15) collects the x terms. Line 3 gives x = 5, so all three scheme points are met."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h32",
+  "question_id": "q9",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 (6² + 8² = 100) adds the squares and gets 100, and the last line gives 10 cm. All three scheme points are met."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h34",
+  "question_id": "q2",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "The last line reads 2 × 3 × 7 with no small 2 above the first 2, so it equals 42 and not 84. The correct splits earn the method mark only."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h34",
+  "question_id": "q4",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 collects the x terms and the numbers correctly, line 2 reads 3x = 15 and line 3 reads x = 5. All three marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h35",
+  "question_id": "q1",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 ends in -13: the last digit is open on its left side, so it is a 3 and not an 8. With 3 × (-2) = -6 done first in line 1, both marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h35",
+  "question_id": "q3",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 reads = 5x + 12: the sign has a clear upright stroke crossing the flat one, unlike the single-stroke minus in line 1. Line 1 earns the method mark, but the final answer is wrong."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h35",
+  "question_id": "q8",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 1 forms 6x = 180 and line 3 gives x = 30 with a degree sign, which is the correct answer, so both marks are earned."
+ },
+ {
+  "set": "planted",
+  "pupil_id": "h36",
+  "question_id": "q6",
+  "model": "claude-sonnet-5-6",
+  "choice": "verifier",
+  "reason": "Line 2 reads 750 g: the middle digit has the flat top bar and round belly of a 5, not a 6. With 75 for one person in line 1, both points are earned."
+ },
+ {
+  "set": "real",
+  "pupil_id": "h11",
+  "question_id": "q9",
+  "model": "claude-sonnet-5-6",
+  "choice": "cannot_tell",
+  "reason": "In lines 2 and 3 the final number is written with its strokes on top of each other: it can be read as 10, but the 0 is not distinct enough to be sure from its shape. A teacher should decide whether the answer mark is earned."
+ }
+]

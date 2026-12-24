@@ -1,0 +1,114 @@
+{
+ "pupil_id": "h16",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = 6",
+    "-7 + 6 = -1"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'3 × (-2) = 6' has the wrong sign, but multiplication comes first, so M1 is earned. '-1' loses A1."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 4 × 21",
+    "4 = 2 × 2",
+    "21 = 3 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the three splits and '2 × 2 × 3 × 7'. All are correct."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked '-12' and '5x - 12' on the page. Both points are earned."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x + 3 = 18",
+    "3x = 21",
+    "x = 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'3x + 3 = 18' collects the x terms, but '3x = 21' moves the 3 wrongly. Only M1 is earned."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ (2 + 3) = 12",
+    "£24 and £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked '= 12' and '£24 and £36'. Both points are earned."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "1 person = 300 ÷ 4",
+    "= 75 g",
+    "10 × 75 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked '= 75 g' and '750 g'. Both points are earned."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 - 12 = 69",
+    "£69"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The result reads 69 in both lines, so A1 is lost. '= 12' earns M1."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 180",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked '6x = 180' and 'x = 30'. Both points are earned."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 700",
+    "√700 = 26.5 cm"
+   ],
+   "verdict": "wrong",
+   "marks": 1,
+   "reason": "The lines read '= 700' and '√700 = 26.5 cm', so M2 (gets 100) is not earned. Only M1 for adding the squares is earned."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 7 miles"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "The final line clearly reads 'm = 7 miles', so A1 is lost. The equation and '0.5m = 2' earn M1, M2 and M3."
+  }
+ ]
+}

@@ -35,7 +35,7 @@ export function Bar({ group }: { group: HardGroup }) {
 }
 
 /** What the pupil wrote, as text. */
-export function Written({ answer }: { answer: HardAnswer }) {
+export function Written({ answer }: { answer: Pick<HardAnswer, 'lines' | 'crossed_out'> }) {
   if (answer.lines.length === 0) return <p className="muted">Left blank.</p>;
   return (
     <ol className="h-lines">
@@ -54,7 +54,7 @@ export const questionName = (questions: Question[], id: string) => {
 };
 
 /** The image of the answer. The box keeps its shape while the image loads. */
-export function Shot({ answer, label }: { answer: HardAnswer; label: string }) {
+export function Shot({ answer, label }: { answer: Pick<HardAnswer, 'lines' | 'crossed_out' | 'crop'>; label: string }) {
   const struck = (line: string, i: number) => (answer.crossed_out.includes(i + 1) ? `struck out: ${line}` : line);
   const text = answer.lines.length ? `It reads: ${answer.lines.map(struck).join('; ')}` : 'It is blank';
   return (
