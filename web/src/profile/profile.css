@@ -3,6 +3,9 @@
 .p-care p { max-width: 90ch; }
 .p-count { font-weight: 700; color: var(--cover); }
 .p-claim { display: flex; flex-direction: column; gap: 16px; }
+.p-well { display: flex; flex-direction: column; gap: 14px; }
+.p-well .p-sides section { gap: 4px; }
+.p-well a { color: var(--cover); font-weight: 700; }
 .p-kind { border-radius: 6px; padding: 2px 10px; font-weight: 700; font-size: 14px; background: var(--pen-pale); color: var(--pen-dark); }
 .p-title { font: 600 21px/1.25 Lexend, Verdana, sans-serif; margin-bottom: 6px; }
 .p-claim h4 { margin: 0 0 6px; font-size: 16px; }

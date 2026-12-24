@@ -344,7 +344,7 @@ Results:
 - **Fault in the design:** 15% of the mixed records join two pupils with the same strength, because there are only two kinds.
 - **Added after the main result:** limits from pupils with no strength. *Class, each subject* then finds 76% of the medium strengths after six
   homeworks and 85% after nine. Of its claims, 86% to 87% are true.
-- **Advice:** leave strengths across subjects out of the app. As an option, the profile can show the "did well" text of each homework, with its source.
+- **Advice:** leave strengths across subjects out of the app. The profile shows the "did well" text of each homework in its place, with its source (mark-29, Tim agreed).
 - Code: `src/marking/strengths.py`. Report: `docs/strengths-report.md`. The app did not change.
 
 ## Later

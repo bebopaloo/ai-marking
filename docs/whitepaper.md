@@ -293,7 +293,7 @@ Code now picks each claim. The pupil must make the mistake more often than the c
 
 **A check of the evidence still cannot see chance.** Claude took no answer away. A separate check by a larger model accepted all 34 cited answers, and 19 of them were in mixed records. The protection comes from the comparison with the class, and not from a second reading.
 
-**We lost the strengths.** The first version could also name a strength across both subjects. We had no tested rule for that, so the profile now shows only what to work on. Each homework still shows what went well. The next section tests a rule for strengths.
+**We lost the strengths.** The first version could also name a strength across both subjects. We had no tested rule for that, so its claims are now only about what to work on. The next section tests a rule for strengths.
 
 ### Can a rule find strengths too?
 
@@ -316,7 +316,7 @@ A strength needs a definition that can fail. "Shows the steps" fits almost anybo
 
 **The one claim about our class would mislead.** The rule that counts both subjects as one sum was the only one with at least 80% true claims. It makes one claim about the 28 pupils: a strength in calculations from words. But this pupil gets full marks on every maths question, so nothing stands out in maths. The strength is in science only.
 
-So the profile shows no strengths across subjects. It is more honest to show what went well in each homework, and to say that it comes from one homework.
+So the profile claims no strengths across subjects. Above the claims, it shows what went well in each homework, in the words that the pupil also gets. Each text names its homework, and the screen says that it is not a claim across subjects.
 
 ### What we changed, and when
 

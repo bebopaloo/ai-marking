@@ -67,6 +67,7 @@ export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<
         </nav>
         <section className="t-detail" aria-label="Profile">
           <h2 className="t-name">{pupil.name}</h2>
+          <WentWell models={models} pupilId={pupil.id} />
           {!mine && <p className="card">There is no profile, because one of the papers was too messy to mark. A profile needs marks in both subjects.</p>}
           {mine?.length === 0 && <p className="card">There is no claim about this pupil. No kind of mistake stands out from the class in both subjects. With two homeworks, a habit can stay hidden.</p>}
           {mine?.map((c) => (
@@ -78,6 +79,26 @@ export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<
         </section>
       </div>
     </div>
+  );
+}
+
+/** The words from each homework, with their source. No rule finds strengths across subjects, so this makes no claim. */
+function WentWell({ models, pupilId }: { models: Models; pupilId: string }) {
+  return (
+    <section className="card p-well" aria-labelledby="went-well">
+      <div><h3 id="went-well">What went well in each homework</h3><p className="muted">The AI wrote each text to the pupil about one homework. This is not a claim across subjects.</p></div>
+      <div className="p-sides">
+        {(['maths', 'science'] as const).map((subject) => {
+          const model = models[subject];
+          return (
+            <section key={subject} aria-label={`What went well in ${subject}`}>
+              <h4><a href={hrefIn(subject, 'teacher', 'pupils', pupilId)}>{NAMES[subject]} homework</a></h4>
+              <p>{model.handBack(pupilId) ? 'This paper was too messy to mark.' : model.results.pupils.find((p) => p.pupil.id === pupilId)!.summary.did_well}</p>
+            </section>
+          );
+        })}
+      </div>
+    </section>
   );
 }
 
