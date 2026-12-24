@@ -1,0 +1,80 @@
+{
+ "record": "r795",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Leaves some questions blank in both subjects",
+   "text": "Some questions in each homework have no writing, including ones before the end.",
+   "mistakes": [
+    "blank"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Equation question is blank, with later questions answered."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Taxi comparison is blank."
+    },
+    {
+     "subject": "science",
+     "question_id": "q3",
+     "note": "Products of neutralisation are not attempted."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Resultant force question is blank."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Attempts and completes a three-mark question."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Writes something for the longest question."
+    }
+   ],
+   "try_next": "Ask the pupil to mark a question they would skip and write one thing they know about it."
+  },
+  {
+   "kind": "strength",
+   "title": "Shows working in several correct calculations",
+   "text": "Some calculations in both subjects write the operation before the result and reach full marks.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Finds the factor 2.5, then scales the flour."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Shows squares, total and root."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Writes the subtraction, then 1.6 g."
+    }
+   ],
+   "against": [
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Shows the formula but the division result is wrong."
+    }
+   ],
+   "try_next": "Ask the pupil to talk through why one of these calculations works."
+  }
+ ]
+}

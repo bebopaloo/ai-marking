@@ -15,7 +15,7 @@ const load = (file: string) =>
 
 function Homeworks({ homeworks }: { homeworks: Record<Subject, Results> }) {
   const subject = useSubject();
-  return <StoreProvider key={subject} subject={subject} results={homeworks[subject]}><App /></StoreProvider>;
+  return <StoreProvider key={subject} subject={subject} results={homeworks[subject]}><App homeworks={homeworks} /></StoreProvider>;
 }
 
 Promise.all([load('results.json'), load('science.json')])

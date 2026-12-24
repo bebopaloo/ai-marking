@@ -1,0 +1,42 @@
+{
+ "record": "r900",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out each step of a method",
+   "text": "In both subjects the answers write the steps in order, from the starting rule or formula to the result, and earn full marks.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Writes the squares, the total, the root and the length."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Equates both costs, then solves line by line."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Numbers the three separation steps in order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes the formula, the division and the unit."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q3",
+     "note": "Two short lines; the bracket is not expanded correctly."
+    }
+   ],
+   "try_next": "For a bracket such as 3(x − 4), ask for each multiplication on its own line before simplifying."
+  }
+ ]
+}

@@ -184,6 +184,8 @@ def collect(jobs: Path, records: list[ProfileRecord], out: Path) -> list[str]:
         if profile.record != record.code:
             faults.append(f"{record.code}: the profile names record {profile.record}")
             continue
+        # An agent may write its own name as "Claude Sonnet 5.6" or as the model id.
+        profile.model = re.sub(r"[ .]", "-", profile.model.lower())
         out.mkdir(parents=True, exist_ok=True)
         (out / f"{record.code}.json").write_text(profile.model_dump_json(indent=1) + "\n", encoding="utf-8")
     return faults

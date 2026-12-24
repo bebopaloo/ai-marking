@@ -1,0 +1,56 @@
+{
+ "model": "claude-sonnet-5-6",
+ "records": 56,
+ "claims_written": 76,
+ "claims_dropped": 0,
+ "drop_reasons": {},
+ "needs_kept": 15,
+ "strengths_kept": 8,
+ "both_runs": {
+  "hit": 23,
+  "of": 30
+ },
+ "planned": {
+  "p02": true,
+  "p03": true,
+  "p04": true,
+  "p05": true
+ },
+ "need_where_too_few": false,
+ "ordinary_with_need": {
+  "hit": 4,
+  "of": 23
+ },
+ "mixed_with_need": {
+  "hit": 7,
+  "of": 28
+ },
+ "mixed_ordinary_with_need": {
+  "hit": 3,
+  "of": 19
+ },
+ "need_answers_with_mistake": {
+  "hit": 69,
+  "of": 69
+ },
+ "need_answers_with_named_mistake": {
+  "hit": 64,
+  "of": 69
+ },
+ "strength_answers_with_full_marks": {
+  "hit": 28,
+  "of": 28
+ },
+ "checked_evidence": {
+  "hit": 56,
+  "of": 57
+ },
+ "checked_evidence_mixed": {
+  "hit": 40,
+  "of": 40
+ },
+ "checked_general": {
+  "hit": 0,
+  "of": 23
+ }
+}

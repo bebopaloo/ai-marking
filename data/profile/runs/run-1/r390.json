@@ -1,0 +1,42 @@
+{
+ "record": "r390",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Writes the relationship before calculating",
+   "text": "Calculations in both subjects often name the quantity or write the formula first, then work from it to a correct result.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Writes c² = 6² + 8² before calculating."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Labels the calculation as mass of oxygen."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes speed = distance ÷ time first."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Writes Resultant = 500 − 300 before the result."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Correct, but goes straight to the numbers without naming them."
+    }
+   ],
+   "try_next": "On a harder equation, ask the pupil to check each new line against the one above."
+  }
+ ]
+}

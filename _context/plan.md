@@ -214,8 +214,23 @@ and look for the answer that the marker expected. Two missed marks are too few t
   the app takes the claim away.
 - **Tuning:** none. We write the instructions once.
 
+### Stage 4 results
+
+- **Planned habits:** 4 of 4 found, also p04, which no single homework shows. No need for p06, which is correct.
+- **Chance:** 7 of 28 mixed records get a need (25%), and 4 of 23 ordinary pupils (17%). Without the designed
+  pupils, 3 of 19 mixed records get one (16%). So for ordinary pupils the profile is no better than chance.
+- **The rule for the app applies** (more than 10%). Each need says "This can be chance", and the screen shows the result of the mixed records.
+- **Evidence:** 97 of 97 cited answers fit the key. A separate check by a larger model accepts 96 of 97, and 40 of 40 in the mixed records.
+  The one doubt: p12, science question 4.
+- **Lesson:** true evidence does not make a true claim. A check of the evidence cannot find chance. Only more homework can.
+- Two runs: run 2 also makes 23 of the 30 claims of run 1. Run 1 alone also gives 7 mixed records a need, so the second run adds little here.
+- Code dropped none of the 76 claims. It checks the form and the evidence, and the AI followed those rules.
+- The logs of 8 profile agents and 1 check agent are clean. One made an empty file in its run folder and removed it.
+- Code: `src/marking/profile.py`, `profile_eval.py`. Instructions: `skills/build-profile/`. Report: `docs/profile-report.md`. App: `#/profile/p04`.
+- **All four stages of the second build are complete.** Nothing is uploaded. An upload needs Tim's permission.
+
 ## Later
 
-- The pupil profile across subjects.
+- A profile over more homeworks, where a claim must appear again in new work.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.

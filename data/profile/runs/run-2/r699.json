@@ -1,0 +1,52 @@
+{
+ "record": "r699",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Builds multi-step answers in linked order",
+   "text": "In several longer tasks, each written step leads to the next, including a calculation, a practical method and a six-mark explanation.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Moves from the equation to x = 5 one step per line."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Builds 15% from 10% and 5%, then subtracts."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Orders dissolving, filtering and evaporating, saying what dissolves."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Links energy, respiration, breathing and heart rate for full marks."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Adds the charges and stops, with no comparison of the two costs."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Explains faster movement but not particles leaving the puddle."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "The three-part force question is blank."
+    }
+   ],
+   "try_next": "On a new comparison problem, ask the pupil to write the planned steps before calculating."
+  }
+ ]
+}

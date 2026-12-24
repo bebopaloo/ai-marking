@@ -33,6 +33,7 @@ The test of the verifier uses the pages of the hard test:
 The profile across both subjects:
   data/profile/records.json     list[ProfileRecord] which homeworks each code joins. Not for the AI.
   data/profile/runs/run-<n>/    Profile             one file for each record
+  data/profile/checks.json      list[ClaimCheck]    a separate check of the claims, for the report
   web/public/data/profile.json  Profiles            the claims that the app shows
 """
 
@@ -599,3 +600,20 @@ class Profiles(Model):
     no_profile: list[str] = Field(description="Pupils with a paper that has no marks")
     test: ProfileTest
     can_be_chance: bool = Field(description="Whether each need must say that it can be chance")
+
+
+class CitedCheck(Model):
+    subject: Subject
+    question_id: str
+    shows: bool = Field(description="Whether what the pupil wrote shows what the claim says")
+    reason: str
+
+
+class ClaimCheck(Model):
+    """What a separate Claude agent says about one claim. It sees what the pupil wrote, not the marks."""
+
+    record: str
+    claim: int = Field(description="The place of the claim in the record, from 0")
+    evidence: list[CitedCheck]
+    general: bool = Field(description="Whether the claim would fit almost any pupil who lost marks")
+    reason: str

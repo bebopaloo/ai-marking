@@ -1,0 +1,36 @@
+{
+ "record": "r452",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out calculations step by step",
+   "text": "In calculations in maths and science, the work writes the operation before the result and reaches full marks.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Writes each stage of the equation on its own line, ending x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Shows the squares, the total, the root and then 10 cm."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Writes the subtraction 4.0 − 2.4 before giving 1.6 g."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes 240 ÷ 20 before the speed and unit."
+    }
+   ],
+   "against": [],
+   "try_next": "On a problem with a sign change, ask the pupil to check each written line against the line above."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "record": "r410",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out procedures in clear ordered steps",
+   "text": "In calculations and a practical method, the work gives each stage in order and reaches full marks.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part, then each share, in separate lines."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Sets the costs equal, simplifies and solves."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Numbers the three stages of separating the mixture."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "States the speed formula, substitutes and adds the unit."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Ordered steps stop at 100, before the square root."
+    }
+   ],
+   "try_next": "At the end of a multi-step task, ask the pupil to name what the last number stands for."
+  }
+ ]
+}

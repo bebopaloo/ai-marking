@@ -1,0 +1,68 @@
+{
+ "record": "r582",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Leaves the last questions blank",
+   "text": "In both subjects the last two questions have no writing at all. The earlier questions are answered.",
+   "mistakes": [
+    "blank"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Second from last question, blank."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Last question, blank."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Second from last question, blank."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Last question, the long written one, blank."
+    }
+   ],
+   "against": [],
+   "try_next": "Ask the pupil to start with one of the last two questions, and see whether it gets an attempt."
+  },
+  {
+   "kind": "strength",
+   "title": "Answered questions are complete and correct",
+   "text": "Every marked answer with writing earns full marks in both subjects, including multi-step ones.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Solves the equation step by step."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Breaks 84 fully into prime factors."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Gives all three separation steps."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Explains both energy gain and escape as gas."
+    }
+   ],
+   "against": [],
+   "try_next": "Show the pupil these complete answers, then ask for a first line on one blank question."
+  }
+ ]
+}

@@ -52,3 +52,14 @@ export interface VerifyTest {
   designs: { name: string; marked: number; missed: number; sent: number; sent_right: number }[];
   real_misses: number; real_found: number; right_marks: number; right_disputed: number; in_use: boolean; items: CatchItem[];
 }
+
+// The profile across both subjects. Only the teacher sees it.
+export type SubjectName = 'maths' | 'science';
+export interface Cited { subject: SubjectName; question_id: string; note: string }
+export interface Claim {
+  kind: 'strength' | 'need'; title: string; text: string; mistakes: Theme[]; evidence: Cited[]; against: Cited[]; try_next: string;
+}
+export interface Profiles {
+  model: string; runs: number; profiles: { pupil_id: string; claims: Claim[]; class_count: (number | null)[] }[]; no_profile: string[];
+  test: { mixed: number; mixed_with_need: number; real: number; real_with_need: number }; can_be_chance: boolean;
+}

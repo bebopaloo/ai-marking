@@ -1,0 +1,44 @@
+{
+ "record": "r480",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Leaves some questions completely blank",
+   "text": "The work has one blank answer in maths and two in science. They are on different topics and at different places in the homeworks.",
+   "mistakes": [
+    "blank"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "No lines at all for the Pythagoras question."
+    },
+    {
+     "subject": "science",
+     "question_id": "q2",
+     "note": "No lines at all for the food chain question."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "No lines at all for the mass of oxygen question."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Attempts the longest maths problem and sets up both cost expressions."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Writes full sentences for the six-mark explanation."
+    }
+   ],
+   "try_next": "Ask which blank question was hardest to start, and ask for one first line on it."
+  }
+ ]
+}

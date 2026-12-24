@@ -1,0 +1,87 @@
+{
+ "record": "r913",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Stops before the last step or part",
+   "text": "In both subjects, some answers start correctly but end before the last thing the question needs.",
+   "mistakes": [
+    "stopped_early",
+    "no_reason",
+    "idea"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Ends at 2² × 21, with 21 not split into primes."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Finds one part, 12, but not the two shares."
+    },
+    {
+     "subject": "science",
+     "question_id": "q2",
+     "note": "Says the number goes up, but gives no reason."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Ends with the salt still dissolved, with no step to dry it."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Carries the equation through to x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Completes both steps to 750 g."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Gives size, direction and the effect on speed."
+    }
+   ],
+   "try_next": "Before the pupil moves on, ask them to reread the question and point to where each part is answered."
+  },
+  {
+   "kind": "strength",
+   "title": "Writes the relationship before calculating",
+   "text": "Several correct answers set out an equation or formula first, then work from it.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Writes x + 2x + 3x = 180 before solving."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes speed = distance ÷ time first."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Writes Resultant = 500 − 300 before the result."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "Adds the discount, with no statement of what the new price is."
+    }
+   ],
+   "try_next": "Ask the pupil to write what the last line should find, then check the answer against it."
+  }
+ ]
+}

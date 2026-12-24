@@ -1,0 +1,59 @@
+{
+ "record": "r147",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Calculation slips after a correct method",
+   "text": "In maths and in the science mass question, the work sets up the right method and then one line of arithmetic or term-collecting goes wrong.",
+   "mistakes": [
+    "slip"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "75 × 10 is written as 850."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q7",
+     "note": "80 − 12 is written as 78."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "6x = 180 is followed by x = 35."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q3",
+     "note": "3x and 2x are collected as x."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "4.0 − 2.4 is written as 1.4."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Calculation with negative numbers is correct."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "All factor splits are correct."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Division and shares are correct."
+    }
+   ],
+   "try_next": "After each calculation, ask for a check by the reverse operation, and note whether it catches errors."
+  }
+ ]
+}

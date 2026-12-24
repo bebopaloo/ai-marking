@@ -1,0 +1,49 @@
+{
+ "record": "r412",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Adds the numbers when the link is different",
+   "text": "In a recipe, a triangle side and two opposing forces, the work simply adds the given quantities. Each question needs a different relationship.",
+   "mistakes": [
+    "additive"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Adds 6 extra people to 300 g of flour."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Adds 6 and 8 to get the longest side."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Adds forwards and backwards forces to get 800 N."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Builds and solves a multiply-and-add cost equation."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Subtracts to find the oxygen mass."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Divides distance by time."
+    }
+   ],
+   "try_next": "Before any numbers, ask for a sketch or a sentence that says how the quantities link."
+  }
+ ]
+}

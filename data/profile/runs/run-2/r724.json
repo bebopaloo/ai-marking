@@ -1,0 +1,49 @@
+{
+ "record": "r724",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Leaves several longer questions blank",
+   "text": "In both subjects, some questions worth three or more marks have no writing at all. These include the last maths question and the last two science questions.",
+   "mistakes": [
+    "blank"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Three-mark equation is blank."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Four-mark last question is blank."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Three-mark force question is blank."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Six-mark written explanation is blank."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Three-mark question is complete and correct."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Three-mark method is complete and correct."
+    }
+   ],
+   "try_next": "Give one longer question and ask only for the first step. Then ask what stopped the next one."
+  }
+ ]
+}

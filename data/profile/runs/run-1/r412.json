@@ -1,0 +1,49 @@
+{
+ "record": "r412",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Adds the numbers where the situation differs",
+   "text": "In maths scaling and Pythagoras, and in the science force question, the answers add the given numbers where the situation calls for something else.",
+   "mistakes": [
+    "additive"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Adds 6 to the flour because there are 6 more people."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Adds the two short sides to get 14 cm."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Adds two opposing forces to get 800 N."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Builds both cost expressions and solves correctly."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Chooses subtraction correctly."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Chooses division correctly."
+    }
+   ],
+   "try_next": "Before calculating, ask what happens to the quantities and why that means add, subtract or multiply."
+  }
+ ]
+}

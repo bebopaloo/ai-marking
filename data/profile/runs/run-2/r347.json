@@ -1,0 +1,52 @@
+{
+ "record": "r347",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Carries linked steps through in order",
+   "text": "Longer maths methods and science sequences are written step by step and reach a correct end.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Sets costs equal, simplifies and solves."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Squares, sum and root in order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q4",
+     "note": "Dissolve, filter and evaporate in order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Energy, movement, escape, then gas."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Steps are right until the last division."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Starts speed with a subtraction."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Some respiration links are missing."
+    }
+   ],
+   "try_next": "In a science calculation, ask for the order of steps in words before any numbers."
+  }
+ ]
+}

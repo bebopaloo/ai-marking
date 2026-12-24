@@ -89,6 +89,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>The teacher decides.</strong> Some answers carry a flag, and the teacher chooses the mark for each one. The teacher also checks a random sample of other answers. The teacher can edit the feedback. The app does not let the class set go to pupils until these checks are complete.</p>
 <p><strong>The pupil gets a next step.</strong> For an answer that needs work, the pupil sees what went well and where the error starts. They also get a hint and a similar question. The pupil screen does not show the correct answer. When the pupil answers the similar question, fixed code checks it against a list of accepted answers. No AI marks that step.</p>
 <p><strong>The teacher sees the class.</strong> The app groups mistakes into themes, such as sign errors or blank answers. It shows which pupils share each theme. It also shows a learning pattern for a pupil where the marking found one, with the questions that support it. The pupil screens do not show this pattern.</p>
+<p><strong>The teachers see both subjects together.</strong> A profile joins a pupil's maths and science. It makes at most three claims, such as &quot;Leaves the last questions blank&quot;. Each claim shows the answers behind it, as images of the pupil's page, and names the answers that speak against it. The teacher can change the words or delete the claim. If the teacher changes a mark and too little evidence is left, the app takes the claim away. Pupils do not see the profile.</p>
 <h2>3. How it works</h2>
 <p><strong>A synthetic class.</strong> The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.</p>
 <p><strong>A second subject.</strong> The same 30 pupils also have a science homework, with another teacher. It has 9 questions worth 25 marks, on key stage 3 units in biology, chemistry and physics. Eight questions are short. The last one asks for a written explanation worth 6 marks: how faster breathing and a faster heart help a runner's muscles. Its mark scheme has six points, one for each idea. The class gave 28 different answers to it, and two pupils left it blank.</p>
@@ -465,10 +466,54 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>This score says more about the test than about the marker.</strong> Each invented answer either states an idea clearly or leaves it out. Real pupils write sentences that are half right, and two teachers can fairly disagree about them. Claude wrote these answers and the key, and another Claude agent checked the key. So the marks had few places to go wrong. We learned this lesson once before, when a clean maths class also gave a perfect score. The next test needs real written answers that several teachers have marked.</p>
 <p><strong>The rule for the app did not apply.</strong> Before the runs, we decided that the teacher must check every long answer if more than one had a missed mark. None did, so the app adds no extra check. We would not make that choice for real pupils on this evidence.</p>
 <p><strong>Names for mistakes got worse.</strong> The marker chose the planned name for 77% of the mistakes, against 95% in maths. In 19 of the 26 differences, the cause is three names that overlap: &quot;stops one step early&quot;, &quot;leaves out an idea&quot; and &quot;gives no reason&quot;. A pupil who writes only &quot;Cell wall&quot; could fit two of them. This is a fault in our list, not only in the marker. The list needs fewer names with clear borders.</p>
-<p><strong>Some patterns need two subjects.</strong> In science, the marker reported three of the six designed patterns. The other three had only one or two examples in this homework, and our instructions ask for three. One pupil leaves the last two questions blank in both subjects, but no single homework holds enough evidence to say so. The marker also reported patterns for nine other pupils. Each one rests on at least three planned mistakes.</p>
+<p><strong>Some patterns need two subjects.</strong> In science, the marker reported three of the six designed patterns. The other three had only one or two examples in this homework, and our instructions ask for three. One pupil leaves the last two questions blank in both subjects, but no single homework holds enough evidence to say so. The profile below joins them. The marker also reported patterns for nine other pupils. Each one rests on at least three planned mistakes.</p>
+<h3>A profile across both subjects</h3>
+<p>A profile can help, because some habits show only when subjects are together. It can also harm, because a wrong label can follow a child. So we tested three things: does it find real habits, does it invent habits, and is its evidence true?</p>
+<p><strong>How it works.</strong> Claude gets the marks and the notes from both homeworks as text, under a code in place of the name. It can make a claim only if at least three answers show it, from both subjects. Code then checks that each cited answer exists, has a settled mark, and fits the claim. The app shows a claim only if two separate runs make it from at least three shared answers.</p>
+<p><strong>How we tested it.</strong> Four pupils have a planned habit in both subjects. For the other test, code joined the maths of each pupil with the science of a different pupil. We call this a mixed record. There is no person behind it, so any habit in it is chance. Claude did not know which of the 56 records were mixed.</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Measure">Planned habits found</td>
+<td data-label="Result">4 of 4</td>
+</tr>
+<tr>
+<td data-label="Measure">Pupils with no planned habit who still get something to work on</td>
+<td data-label="Result">4 of 23 (17%)</td>
+</tr>
+<tr>
+<td data-label="Measure">Mixed records that get something to work on</td>
+<td data-label="Result">7 of 28 (25%)</td>
+</tr>
+<tr>
+<td data-label="Measure">The same, but only records that join two pupils with no planned habit</td>
+<td data-label="Result">3 of 19 (16%)</td>
+</tr>
+<tr>
+<td data-label="Measure">Cited answers that hold a mistake in the key, or full marks for a strength</td>
+<td data-label="Result">97 of 97</td>
+</tr>
+<tr>
+<td data-label="Measure">Cited answers that show what the claim says, in a separate check</td>
+<td data-label="Result">96 of 97</td>
+</tr>
+</tbody>
+</table>
+<p>Two of the 30 pupils have no profile, because one of their papers went back.</p>
+<p><strong>It found the habit that no single homework could show.</strong> One pupil leaves the last two questions blank in maths, and again in science. Two blanks are too few for a claim, but four in both subjects are enough. The profile also made no claim about the pupil with only one unusual method in each subject.</p>
+<p><strong>It also finds habits that are not there.</strong> A quarter of the mixed records got a claim. In four of the seven, one homework came from a pupil with a planned habit. Without those pupils, the rate is 16% for mixed records and 17% for real ones. So for an ordinary pupil in this class, a claim tells the teacher no more than chance does. These claims are not false statements: the answers are real, and they do share a mistake. But two homeworks hold few answers, so some mistakes repeat by chance.</p>
+<p><strong>Evidence alone does not protect the pupil.</strong> We asked a larger Claude model to check every claim against what the pupils wrote. It accepted all 40 cited answers in the mixed records, and it called no claim too general. The second run did not help much either: the first run alone also gave 7 mixed records a claim. A person who reads such a claim would see true evidence and a clear sentence. They could not see that it is chance.</p>
+<p><strong>So the app says so.</strong> Before the runs, we set a rule: if more than 10% of the mixed records get something to work on, each such claim must say that it can be chance. The rule applies. The app shows this warning on the claim, and the result of the mixed records at the top of the screen. It also shows how many pupils in the class make the same kind of mistake as often.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
+<p>For the profile we also fixed the instructions, the checks and the rule for the app first. There were two runs, by eight agents, and we did not tune anything after them. One agent made an empty file outside its own folder and removed it. The logs show no other fault.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
@@ -502,6 +547,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <tr>
 <td data-label="Limit or risk">There are two homeworks, and only one long written question. Its invented answers are clearer than real ones.</td>
 <td data-label="Test or control that must follow">Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test.</td>
+</tr>
+<tr>
+<td data-label="Limit or risk">A profile can present chance as a habit, as the mixed records show.</td>
+<td data-label="Test or control that must follow">Repeat the test with more homeworks for each pupil. Show a claim only if it appears again in new work. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">No pupil or teacher has used it.</td>
@@ -541,7 +590,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>A blind pilot.</strong> A few teachers mark the same scripts without seeing the AI marks. We compare their marks with each other and with the AI. We agree in advance what result would stop the work. Data protection and safeguarding controls must be in place first.</p>
 <p><strong>A supervised class trial.</strong> Teachers use the app with their own classes and check every answer at first. They reduce checks only where the evidence supports it.</p>
 <p><strong>More subjects.</strong> Extend to subjects with longer written answers. Each subject needs its own tests, because success in maths does not carry over.</p>
-<p><strong>A pupil profile across subjects.</strong> This could show that a pupil struggles to read questions in maths and in science. It also carries risk. A label can follow a child and lower what adults expect. A profile needs evidence for each claim, a teacher who can correct or delete it, an expiry, and limits on who sees it.</p>
+<p><strong>A pupil profile across subjects.</strong> The prototype has a first version, and its test shows that two homeworks are not enough. A profile over a school year could show a habit that lasts. It also carries risk. A label can follow a child and lower what adults expect. A profile needs evidence for each claim, a teacher who can correct or delete it, an expiry, and limits on who sees it.</p>
 <p><strong>Links to school systems.</strong> Class lists should come in, and released marks should go out, without retyping. This needs the school's agreement, secure sign-in and the least data that will do the job.</p>
 <h2>How Claude was used</h2>
 <p>Claude helped with the design of the prototype. Claude agents wrote the code and created the synthetic data. Claude also reviewed and merged the code. Claude agents did the marking runs and wrote the drafts of this paper.</p>

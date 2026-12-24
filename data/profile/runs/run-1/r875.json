@@ -1,0 +1,52 @@
+{
+ "record": "r875",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Shows working for correct standard calculations",
+   "text": "In ratio, percentage, equation, speed and force questions, the answers show short working that reaches the correct result.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Shows each step to x = 5."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Finds flour for one person, then scales to ten."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Writes the speed formula, substitutes and gives the unit."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Subtracts the forces and states the effect."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Adds the prices and leaves out the number of miles."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "Adds before multiplying."
+    },
+    {
+     "subject": "science",
+     "question_id": "q5",
+     "note": "Subtracts the masses the wrong way round."
+    }
+   ],
+   "try_next": "In a less familiar problem, ask what each number stands for before calculating."
+  }
+ ]
+}

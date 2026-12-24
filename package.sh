@@ -24,7 +24,7 @@ faults = []
 
 files = {p.relative_to(dist).as_posix(): p for p in dist.rglob("*") if not p.is_dir()}
 needed = {"index.html", "whitepaper.html", "whitepaper.pdf", "data/results.json", "data/hard-test.json",
-          "data/verify.json", "data/science.json"}
+          "data/verify.json", "data/science.json", "data/profile.json"}
 faults += [f"missing: {name}" for name in sorted(needed - set(files))]
 if faults:
     sys.exit("\n".join(faults))
@@ -53,6 +53,12 @@ science_crops.add(f"data/{science['tidy_example']['image']}")
 faults += [f"science.json: image outside data/science/: {n}" for n in science_crops
            if not n.startswith("data/science/")]
 crops |= science_crops
+# A profile may hold only the claims for the app: no mixed record, and no code of a record.
+profiles = json.loads(files["data/profile.json"].read_text(encoding="utf-8"))
+if set(profiles) != {"model", "runs", "profiles", "no_profile", "test", "can_be_chance"}:
+    faults.append("profile.json holds something that the app does not need")
+if "claude" not in profiles["model"]:
+    faults.append("profile.json does not come from Claude runs")
 faults += [f"missing crop: {name}" for name in sorted(crops - set(files))]
 
 # Only these files may be there. So no key, planned answers, run files or source maps can slip in.

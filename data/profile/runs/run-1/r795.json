@@ -1,0 +1,49 @@
+{
+ "record": "r795",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "need",
+   "title": "Leaves some questions with no attempt",
+   "text": "Two questions in each subject have nothing written. They are spread through the homework, not only at the end.",
+   "mistakes": [
+    "blank"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q4",
+     "note": "Equation question in the middle, blank."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Last question, blank."
+    },
+    {
+     "subject": "science",
+     "question_id": "q3",
+     "note": "Two-product question, blank."
+    },
+    {
+     "subject": "science",
+     "question_id": "q8",
+     "note": "Resultant force question, blank."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Completes a three-mark question near the end."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Attempts the six-mark written question."
+    }
+   ],
+   "try_next": "For one question that would be left blank, ask for just the first step or one fact."
+  }
+ ]
+}

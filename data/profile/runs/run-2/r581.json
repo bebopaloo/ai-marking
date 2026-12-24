@@ -1,0 +1,47 @@
+{
+ "record": "r581",
+ "model": "claude-sonnet-5-6",
+ "claims": [
+  {
+   "kind": "strength",
+   "title": "Sets out linked steps through to the answer",
+   "text": "Maths methods and science explanations or calculations show each link in order and reach correct results.",
+   "mistakes": [],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q8",
+     "note": "Forms the equation from the angles, then solves it."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q9",
+     "note": "Every Pythagoras step is written."
+    },
+    {
+     "subject": "science",
+     "question_id": "q9",
+     "note": "Links energy, respiration, gases and heart rate."
+    },
+    {
+     "subject": "science",
+     "question_id": "q7",
+     "note": "Formula, substitution and unit in order."
+    },
+    {
+     "subject": "science",
+     "question_id": "q6",
+     "note": "Energy, movement, escape and gas in sequence."
+    }
+   ],
+   "against": [
+    {
+     "subject": "maths",
+     "question_id": "q10",
+     "note": "Steps are shown, but moving the numbers goes wrong."
+    }
+   ],
+   "try_next": "Ask for a check of an equation answer by putting it into both sides."
+  }
+ ]
+}
