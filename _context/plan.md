@@ -5,7 +5,7 @@ Do not add dates or time estimates.
 
 ## Now
 
-- Stage: wave 1. Eight issues run at the same time.
+- Stage: wave 2. The marking runs and the browser tests run at the same time.
 - Waiting for Tim: nothing. Tim removed the approval steps. Claude completes all tasks.
 - Mockup that the screens follow: https://claude.ai/artifact/3qowXjLfuGbafDRrGTAvr2 (private)
 
@@ -22,7 +22,7 @@ The whitepaper states the limits and the tests that must follow.
 4. **Reader access:** a public link to the app, with saved marks from real Claude runs. No uploads and no live runs.
 5. **Release check:** the teacher decides each flagged answer, checks a random sample, then releases the class set.
    Flags come from three signals: two marking runs disagree, part of the page is unreadable, or the method is not in the mark scheme.
-6. **Questions:** 10 questions and a mark scheme of our own, from Oak National Academy's Year 9 maths content. Credit Oak. Code checks the answers.
+6. **Questions:** 10 questions and a mark scheme of our own, on topics from Oak National Academy's key stage 3 maths units. Credit Oak. Code checks the answers.
 7. **Class:** 30 mock pupils. Six have designed learning patterns. Code creates the other 24.
 8. **Structure:** Python makes the pages, runs the marking and compares the marks with the answer key. A static React app shows the results.
    The marker never sees the answer key. The marking instructions live in a reusable skill folder.
@@ -52,11 +52,11 @@ Worktree: `.worktrees/<branch>`. Branch: the issue name.
 |---|---|---|---|---|---|
 | [x] | `mark-1-contracts` (on `main`) | 0 | - | root config, `src/marking/contracts.py`, `fixtures/`, `web/` shell | the check command passes |
 | [x] | `mark-2-questions` | 1 | 1 | `data/assignment.json`, `src/marking/questions.py` | code confirms each correct answer |
-| [ ] | `mark-3-class` | 1 | 1 | `src/marking/mock_class.py`, `data/class/` | 30 pupils have answers and a separate answer key |
-| [ ] | `mark-4-pages` | 1 | 1 | `src/marking/pages.py`, `assets/fonts/` | a worksheet image matches its planned answers |
-| [ ] | `mark-5-skill` | 1 | 1 | `skills/mark-homework/`, `src/marking/runner.py` | the skill marks one page and returns valid data |
-| [ ] | `mark-6-results` | 1 | 1 | `src/marking/results.py`, `src/marking/evals.py` | flags, sample, themes and eval report work on fixtures |
-| [ ] | `mark-7-teacher` | 1 | 1 | `web/src/teacher/` | a reader can decide, sample and release |
+| [x] | `mark-3-class` | 1 | 1 | `src/marking/mock_class.py`, `data/class/` | 30 pupils have answers and a separate answer key |
+| [x] | `mark-4-pages` | 1 | 1 | `src/marking/pages.py`, `assets/fonts/` | a worksheet image matches its planned answers |
+| [x] | `mark-5-skill` | 1 | 1 | `skills/mark-homework/`, `src/marking/runner.py` | the skill marks one page and returns valid data |
+| [x] | `mark-6-results` | 1 | 1 | `src/marking/results.py`, `src/marking/evals.py` | flags, sample, themes and eval report work on fixtures |
+| [x] | `mark-7-teacher` | 1 | 1 | `web/src/teacher/` | a reader can decide, sample and release |
 | [x] | `mark-8-pupil` | 1 | 1 | `web/src/pupil/` | released feedback appears for each pupil |
 | [x] | `mark-9-whitepaper` | 1 | 1 | `docs/whitepaper.md` | all sections exist, with result fields marked |
 | [ ] | `mark-10-run` | 2 | 2, 3, 4, 5 | `data/pages/`, `data/runs/` | two marking runs exist for all 30 pupils |
