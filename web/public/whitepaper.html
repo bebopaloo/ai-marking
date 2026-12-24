@@ -60,7 +60,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
   p, li { orphans: 3; widows: 3; }
   table { font-size: 9.5pt; }
   th, td { padding: 4px 7px; }
-  table, tr, .diagram, blockquote { break-inside: avoid; }
+  tr, .diagram, blockquote { break-inside: avoid; }
   blockquote { break-after: avoid; }
   .diagram { max-width: 330px; margin: 12px auto; }
   a { color: var(--cover-dark); }
@@ -173,6 +173,11 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <td data-label="What it means">How many of the six designed patterns the marker reported.</td>
 </tr>
 <tr>
+<td data-label="Measure">Extra patterns</td>
+<td data-label="Result">6</td>
+<td data-label="What it means">Patterns that the marker reported for pupils with no designed pattern.</td>
+</tr>
+<tr>
 <td data-label="Measure">Mean total difference</td>
 <td data-label="Result">0 marks</td>
 <td data-label="What it means">The average gap between a pupil's suggested total and planned total.</td>
@@ -189,11 +194,12 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <li>The questions are short, and most marks depend on one clear step.</li>
 <li>Claude wrote the answers, the answer key and the marking instructions, and Claude did the marking. All of them can share the same blind spots.</li>
 </ul>
-<p>We checked that the measurement itself works. When we spoiled 12 marks on purpose, the evaluation found all 12.</p>
+<p>We checked that the measurement itself works. A test in the code spoils 12 marks on purpose, and the evaluation finds all 12.</p>
 <h3>What the test did show</h3>
 <p><strong>One signal never fired.</strong> We planned two borderline answers on which two markers might disagree. One pupil wrote a correct answer with no working. Another reached the correct answer and then changed it into a wrong one. The marking instructions hold a rule for each case, so both runs agreed. This test therefore does not show that the &quot;runs disagree&quot; signal works. The other two signals caught all four of their planned cases: two smudges and two unusual methods.</p>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added 15% and did not subtract it, one run called it a sign error and the other called it a different kind of mistake. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> It reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
+<p>The marker also reported a pattern for six pupils whose work was not designed to have one. We compared these with the key. Each one rests on at least three planned mistakes of the same kind, so the patterns are real. They came from the way that code dealt out the mistakes.</p>
 <h2>5. Limits and the tests that must follow</h2>
 <p>The results above cannot show that this is safe or useful in a school. Each gap below needs a test or a control first.</p>
 <table>

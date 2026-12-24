@@ -228,7 +228,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
   p, li { orphans: 3; widows: 3; }
   table { font-size: 9.5pt; }
   th, td { padding: 4px 7px; }
-  table, tr, .diagram, blockquote { break-inside: avoid; }
+  tr, .diagram, blockquote { break-inside: avoid; }
   blockquote { break-after: avoid; }
   .diagram { max-width: 330px; margin: 12px auto; }
   a { color: var(--cover-dark); }
