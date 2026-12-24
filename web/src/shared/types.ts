@@ -1,0 +1,24 @@
+// Mirrors src/marking/contracts.py. Change both files together.
+export type Theme = 'sign' | 'slip' | 'ratio_parts' | 'additive' | 'stopped_early' | 'angle_fact' | 'blank' | 'order' | 'unlike_terms' | 'no_working' | 'other';
+export type FlagReason = 'runs_disagree' | 'unreadable' | 'method_not_in_scheme';
+export interface Question {
+  id: string; number: number; title: string; text: string; topic: string; marks: number; answer: string; worked: string[];
+  scheme: { code: string; marks: number; text: string }[];
+  practice: { text: string; accepted: string[] };
+  oak: { unit: string; url: string } | null;
+}
+export interface Assignment { id: string; title: string; class_name: string; teacher: string; credit: string; questions: Question[] }
+export interface Pupil { id: string; name: string; font: string }
+export interface Feedback { went_well: string | null; what_changed: string | null; hint: string | null }
+export interface Box { x: number; y: number; w: number; h: number }
+export interface ResultAnswer {
+  pupil_id: string; question_id: string; run_marks: number[]; suggested_marks: number;
+  flag: { reason: FlagReason; detail: string } | null; sample: boolean; extra_sample: boolean;
+  transcription: string[]; theme: Theme | null; error_line: number | null; feedback: Feedback; crop: string | null; line_boxes: Box[];
+}
+export interface Summary { did_well: string; work_on: string; pattern: { text: string; question_ids: string[] } | null }
+export interface PupilResult { pupil: Pupil; summary: Summary }
+export interface Results {
+  assignment: Assignment; themes: { code: Theme; name: string; plan: string }[]; pupils: PupilResult[]; answers: ResultAnswer[];
+  meta: { model: string; runs: number; source: string };
+}

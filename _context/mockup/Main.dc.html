@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Homework marking app</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Caveat:wght@500&family=Kalam&family=Lexend:wght@500;600&family=Patrick+Hand&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #f7f8fc; color: #16203a; font-family: 'Atkinson Hyperlegible', Verdana, sans-serif; font-size: 16px; line-height: 1.5">
+
+<header style="background: #2340b8; color: #ffffff; padding: 12px clamp(16px, 3vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+<div style="font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 19px">Marked work</div>
+<div style="display: flex; gap: 4px; background: #1a3193; border-radius: 8px; padding: 4px">
+<sc-for list="{{ roles }}" as="r" hint-placeholder-count="2"><button onClick="{{ r.go }}" aria-pressed="{{ r.on }}" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 6px; font: inherit; font-weight: 700; cursor: pointer; background: {{ r.bg }}; color: {{ r.fg }}">{{ r.label }}</button></sc-for>
+</div>
+<nav aria-label="Screens" style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1 1 auto">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4"><button onClick="{{ t.go }}" aria-current="{{ t.cur }}" style="min-height: 44px; padding: 0 14px; border: 0; border-bottom: 3px solid {{ t.line }}; background: transparent; color: #ffffff; font: inherit; cursor: pointer">{{ t.label }}</button></sc-for>
+</nav>
+<div style="font-size: 14px">Mock class. No real pupils.</div>
+</header>
+
+<main style="max-width: 1280px; margin: 0 auto; padding: 28px clamp(16px, 3vw, 40px) 48px; display: flex; flex-direction: column; gap: 28px">
+
+<sc-if value="{{ isOverview }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div>
+<h1 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Homework 6: mixed topics</h1>
+<div style="margin-top: 6px; color: #4b566f">9B Maths, Ms Hart. 30 pupils, 10 questions, 24 marks.</div>
+</div>
+<div style="text-align: right"><span style="font-family: Lexend, Verdana, sans-serif; font-size: 30px; font-weight: 600">{{ classAvg }}</span><span style="color: #4b566f"> of 24, class average</span></div>
+</div>
+
+<section aria-label="Release steps" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
+<div style="background: {{ s.bg }}; color: {{ s.fg }}; border: 1px solid {{ s.bd }}; border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 18px">{{ s.title }}</div>
+<div style="flex: 1">{{ s.text }}</div>
+<sc-if value="{{ s.btn }}" hint-placeholder-val="{{ true }}"><button onClick="{{ s.go }}" style="align-self: flex-start; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #2340b8; color: #ffffff; font: inherit; font-weight: 700; cursor: pointer">{{ s.btn }}</button></sc-if>
+</div>
+</sc-for>
+</section>
+
+<section style="background: #ffffff; border: 1px solid #d5dbea; border-radius: 10px; padding: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-bottom: 14px">
+<h2 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 21px">Every answer in the class</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: #4b566f">
+<sc-for list="{{ legend }}" as="l" hint-placeholder-count="5"><span style="display: inline-flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 16px; height: 16px; box-sizing: border-box; border-radius: 3px; background: {{ l.bg }}; border: {{ l.bd }}"></span>{{ l.label }}</span></sc-for>
+</div>
+</div>
+<div style="overflow-x: auto">
+<div style="min-width: 960px; display: flex; flex-direction: column; gap: 3px">
+<div style="display: grid; grid-template-columns: 170px repeat(30, minmax(0, 1fr)); gap: 3px">
+<div style="font-size: 14px; color: #4b566f; align-self: center">Lowest to highest total</div>
+<sc-for list="{{ gridHead }}" as="h" hint-placeholder-count="30"><button onClick="{{ h.go }}" title="{{ h.name }}" aria-label="{{ h.name }}" style="height: 34px; padding: 0; border: 0; background: transparent; color: #2340b8; font: inherit; font-size: 13px; cursor: pointer">{{ h.ini }}</button></sc-for>
+</div>
+<sc-for list="{{ gridRows }}" as="row" hint-placeholder-count="10">
+<div style="display: grid; grid-template-columns: 170px repeat(30, minmax(0, 1fr)); gap: 3px">
+<button onClick="{{ row.go }}" style="text-align: left; padding: 0; border: 0; background: transparent; color: #16203a; font: inherit; font-size: 15px; cursor: pointer"><strong>{{ row.no }}</strong> {{ row.short }}</button>
+<sc-for list="{{ row.cells }}" as="c" hint-placeholder-count="30"><button onClick="{{ c.go }}" aria-label="{{ c.label }}" title="{{ c.label }}" style="height: 34px; padding: 0; box-sizing: border-box; border-radius: 4px; border: {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">{{ c.t }}</button></sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section>
+<h2 style="margin: 0 0 4px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 21px">Themes in the mistakes</h2>
+<div style="color: #4b566f; margin-bottom: 14px">Choose a theme to see the pupils.</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 8px 24px">
+<sc-for list="{{ themes }}" as="t" hint-placeholder-count="8">
+<div style="border-bottom: 1px solid #d5dbea; padding-bottom: 8px">
+<button onClick="{{ t.go }}" aria-expanded="{{ t.open }}" style="width: 100%; min-height: 44px; padding: 0; border: 0; background: transparent; color: #16203a; font: inherit; text-align: left; cursor: pointer; display: flex; align-items: center; gap: 12px">
+<span style="flex: 1 1 200px">{{ t.name }}</span>
+<span aria-hidden="true" style="flex: 0 0 110px; height: 12px; background: #e6eaf5; border-radius: 3px; overflow: hidden"><span style="display: block; height: 12px; width: {{ t.w }}; background: #c2410c"></span></span>
+<strong style="flex: 0 0 76px; text-align: right">{{ t.count }}</strong>
+</button>
+<sc-if value="{{ t.open }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 0">
+<sc-for list="{{ t.who }}" as="w" hint-placeholder-count="3"><button onClick="{{ w.go }}" style="min-height: 44px; padding: 0 12px; border: 1px solid #b9c3de; border-radius: 8px; background: #ffffff; color: #2340b8; font: inherit; font-size: 15px; cursor: pointer">{{ w.label }}</button></sc-for>
+</div>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ isAnswer }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px">
+<div>
+<h1 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 30px; line-height: 1.15">{{ a.title }}</h1>
+<div style="margin-top: 4px; color: #4b566f">{{ a.sub }}</div>
+</div>
+<button onClick="{{ a.back }}" style="min-height: 44px; padding: 0 16px; border: 1px solid #b9c3de; border-radius: 8px; background: #ffffff; color: #2340b8; font: inherit; cursor: pointer">{{ a.backLabel }}</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<sc-if value="{{ inReview }}" hint-placeholder-val="{{ true }}">
+<nav aria-label="Answers to check" style="flex: 1 1 210px; display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{ queues }}" as="g" hint-placeholder-count="2">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-weight: 700">{{ g.title }}</div>
+<sc-for list="{{ g.items }}" as="i" hint-placeholder-count="4"><button onClick="{{ i.go }}" aria-current="{{ i.cur }}" style="min-height: 48px; padding: 6px 12px; border: 1px solid {{ i.bd }}; border-radius: 8px; background: {{ i.bg }}; color: #16203a; font: inherit; font-size: 15px; line-height: 1.3; text-align: left; cursor: pointer">{{ i.label }}<br><span style="font-size: 14px; color: #4b566f">{{ i.state }}</span></button></sc-for>
+</div>
+</sc-for>
+</nav>
+</sc-if>
+
+<section aria-label="Pupil's page" style="flex: 3 1 400px; min-width: 0; background-color: #ffffff; background-image: linear-gradient(#d9e3f7 1px, transparent 1px), linear-gradient(90deg, #d9e3f7 1px, transparent 1px); background-size: 24px 24px; border: 1px solid #b9c3de; border-radius: 4px; padding: 24px; box-sizing: border-box; min-height: 456px">
+<div style="background: #ffffff; border: 1px solid #d5dbea; padding: 12px 14px; font-size: 17px"><strong>{{ a.no }}</strong> {{ a.text }} <span style="white-space: nowrap; color: #4b566f">({{ a.maxText }})</span></div>
+<div style="padding: 20px 4px 0; font-family: {{ a.font }}; font-size: 30px; line-height: 48px; color: #1c2f7a">
+<sc-for list="{{ a.lines }}" as="l" hint-placeholder-count="3"><div><span style="display: inline-block; padding: 0 20px; border: 3px solid {{ l.ring }}; border-radius: 50% / 46%; line-height: 42px">{{ l.t }}</span><sc-if value="{{ l.err }}" hint-placeholder-val="{{ false }}"><span style="font-family: 'Atkinson Hyperlegible', Verdana, sans-serif; font-size: 15px; font-weight: 700; color: #a93409; background: #ffffff; margin-left: 10px; padding: 2px 6px">{{ l.note }}</span></sc-if></div></sc-for>
+<sc-if value="{{ a.blank }}" hint-placeholder-val="{{ false }}"><div style="font-family: 'Atkinson Hyperlegible', Verdana, sans-serif; font-size: 16px; color: #4b566f; background: #ffffff; display: inline-block; padding: 0 10px">The pupil left this question blank.</div></sc-if>
+</div>
+</section>
+
+<section aria-label="Mark and feedback" style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<sc-if value="{{ a.why }}" hint-placeholder-val="{{ true }}">
+<div style="background: {{ a.whyBg }}; border-radius: 8px; padding: 14px 16px"><strong style="display: block">{{ a.why }}</strong>{{ a.whyText }}</div>
+</sc-if>
+<div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px"><h2 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 19px">Mark</h2><span style="color: #4b566f">{{ a.runs }}</span></div>
+<div role="group" aria-label="Choose the mark" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px">
+<sc-for list="{{ a.marks }}" as="m" hint-placeholder-count="4"><button onClick="{{ m.go }}" aria-pressed="{{ m.on }}" style="width: 52px; height: 48px; border: 2px solid #2340b8; border-radius: 8px; background: {{ m.bg }}; color: {{ m.fg }}; font: inherit; font-size: 19px; font-weight: 700; cursor: pointer">{{ m.n }}</button></sc-for>
+</div>
+</div>
+<div>
+<h2 style="margin: 0 0 6px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 19px">Mark scheme</h2>
+<ul style="margin: 0; padding-left: 20px"><sc-for list="{{ a.scheme }}" as="s" hint-placeholder-count="2"><li>{{ s.t }}</li></sc-for></ul>
+<div style="margin-top: 6px; color: #4b566f">Correct answer: {{ a.answer }}. Pupils do not see this.</div>
+</div>
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><h2 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 19px">Feedback for the pupil</h2><button onClick="{{ a.toggleEdit }}" style="min-height: 44px; padding: 0 12px; border: 0; background: transparent; color: #2340b8; font: inherit; font-weight: 700; cursor: pointer">{{ a.editLabel }}</button></div>
+<sc-for list="{{ a.fb }}" as="f" hint-placeholder-count="4">
+<div style="padding: 8px 0; border-top: 1px solid #d5dbea">
+<sc-if value="{{ a.editing }}" hint-placeholder-val="{{ false }}"><label style="display: block; font-weight: 700">{{ f.label }}<textarea value="{{ f.text }}" onChange="{{ f.set }}" rows="2" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px 10px; border: 1px solid #7d89a8; border-radius: 6px; font: inherit; font-weight: 400; color: #16203a; resize: vertical"></textarea></label></sc-if>
+<sc-if value="{{ a.reading }}" hint-placeholder-val="{{ true }}"><div><strong>{{ f.label }}</strong><br>{{ f.text }}</div></sc-if>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{ inReview }}" hint-placeholder-val="{{ true }}"><button onClick="{{ a.confirm }}" disabled="{{ a.locked }}" style="min-height: 52px; padding: 0 20px; border: 0; border-radius: 8px; background: {{ a.cbg }}; color: {{ a.cfg }}; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer">{{ a.confirmLabel }}</button></sc-if>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isRelease }}" hint-placeholder-val="{{ false }}">
+<div style="max-width: 760px; display: flex; flex-direction: column; gap: 22px">
+<h1 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">{{ rel.title }}</h1>
+<div style="font-size: 18px">{{ rel.text }}</div>
+<div style="background: #ffffff; border: 1px solid #d5dbea; border-radius: 10px; padding: 6px 20px">
+<sc-for list="{{ rel.facts }}" as="f" hint-placeholder-count="4"><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid {{ f.line }}"><span>{{ f.k }}</span><strong style="text-align: right">{{ f.v }}</strong></div></sc-for>
+</div>
+<sc-if value="{{ rel.hasChanges }}" hint-placeholder-val="{{ false }}">
+<div><h2 style="margin: 0 0 6px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 19px">What you changed</h2><ul style="margin: 0; padding-left: 20px"><sc-for list="{{ rel.changes }}" as="c" hint-placeholder-count="1"><li>{{ c.t }}</li></sc-for></ul></div>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button onClick="{{ rel.go }}" style="min-height: 52px; padding: 0 24px; border: 0; border-radius: 8px; background: #2340b8; color: #ffffff; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer">{{ rel.btn }}</button>
+<button onClick="{{ rel.back }}" style="min-height: 52px; padding: 0 20px; border: 1px solid #b9c3de; border-radius: 8px; background: #ffffff; color: #2340b8; font: inherit; cursor: pointer">Back to the class</button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isQuestions }}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Work by question</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<nav aria-label="Questions" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{ qList }}" as="q" hint-placeholder-count="10"><button onClick="{{ q.go }}" aria-current="{{ q.cur }}" style="min-height: 52px; padding: 6px 12px; border: 1px solid {{ q.bd }}; border-radius: 8px; background: {{ q.bg }}; color: #16203a; font: inherit; text-align: left; cursor: pointer; display: flex; align-items: center; gap: 12px"><strong style="flex: 0 0 34px">{{ q.no }}</strong><span style="flex: 1">{{ q.short }}</span><span aria-hidden="true" style="flex: 0 0 72px; height: 10px; background: #dbe1f0; border-radius: 3px; overflow: hidden"><span style="display: block; height: 10px; width: {{ q.w }}; background: #2340b8"></span></span><span style="flex: 0 0 42px; text-align: right">{{ q.w }}</span></button></sc-for>
+</nav>
+<section style="flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="font-size: 22px; line-height: 1.4"><strong>{{ qd.no }}</strong> {{ qd.text }}</div>
+<div style="color: #4b566f">Correct answer: {{ qd.answer }}. {{ qd.full }} of 30 pupils got full marks.</div>
+<sc-if value="{{ qd.none }}" hint-placeholder-val="{{ false }}"><div>No pupil lost marks on this question.</div></sc-if>
+<sc-for list="{{ qd.groups }}" as="g" hint-placeholder-count="2">
+<div style="background: #ffffff; border: 1px solid #d5dbea; border-radius: 10px; padding: 18px 20px; display: flex; flex-wrap: wrap; gap: 18px">
+<div style="flex: 1 1 240px; min-width: 0; background-color: #ffffff; background-image: linear-gradient(#d9e3f7 1px, transparent 1px), linear-gradient(90deg, #d9e3f7 1px, transparent 1px); background-size: 20px 20px; border: 1px solid #d5dbea; padding: 10px 14px; font-family: {{ g.font }}; font-size: 24px; line-height: 40px; color: #1c2f7a"><sc-for list="{{ g.lines }}" as="l" hint-placeholder-count="3"><div><span style="display: inline-block; padding: 0 10px; border: 2px solid {{ l.ring }}; border-radius: 50% / 46%; line-height: 34px">{{ l.t }}</span></div></sc-for><sc-if value="{{ g.blank }}" hint-placeholder-val="{{ false }}"><div style="font-family: 'Atkinson Hyperlegible', Verdana, sans-serif; font-size: 16px; color: #4b566f">Blank page</div></sc-if></div>
+<div style="flex: 1 1 260px; min-width: 0">
+<h2 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 19px">{{ g.name }}</h2>
+<div style="margin: 4px 0 10px">{{ g.change }}</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{ g.who }}" as="w" hint-placeholder-count="3"><button onClick="{{ w.go }}" style="min-height: 44px; padding: 0 12px; border: 1px solid #b9c3de; border-radius: 8px; background: #ffffff; color: #2340b8; font: inherit; font-size: 15px; cursor: pointer">{{ w.label }}</button></sc-for></div>
+</div>
+</div>
+</sc-for>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPupils }}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">Work by pupil</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<nav aria-label="Pupils" style="flex: 1 1 280px; max-height: 620px; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; padding-right: 6px">
+<sc-for list="{{ pList }}" as="p" hint-placeholder-count="30"><button onClick="{{ p.go }}" aria-current="{{ p.cur }}" style="flex: none; min-height: 44px; padding: 4px 12px; border: 1px solid {{ p.bd }}; border-radius: 8px; background: {{ p.bg }}; color: #16203a; font: inherit; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px"><span>{{ p.name }}</span><strong>{{ p.total }}</strong></button></sc-for>
+</nav>
+<section style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px"><h2 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 28px">{{ pd.name }}</h2><div><span style="font-family: Lexend, Verdana, sans-serif; font-size: 28px; font-weight: 600">{{ pd.total }}</span> of 24</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px">
+<div><h3 style="margin: 0 0 4px; font-size: 17px">The pupil did well</h3>{{ pd.good }}</div>
+<div><h3 style="margin: 0 0 4px; font-size: 17px">The pupil works on next</h3>{{ pd.next }}</div>
+</div>
+<div style="margin-top: -12px; color: #4b566f">The pupil sees these words after release. Only you see the learning pattern.</div>
+<sc-if value="{{ pd.pattern }}" hint-placeholder-val="{{ true }}">
+<div style="background: #dfe6fb; border-radius: 10px; padding: 18px 20px">
+<h3 style="margin: 0 0 4px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 19px">Learning pattern</h3>
+<div>{{ pd.pattern }}</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px"><span>Evidence:</span><sc-for list="{{ pd.evidence }}" as="e" hint-placeholder-count="3"><button onClick="{{ e.go }}" style="min-height: 44px; min-width: 52px; padding: 0 12px; border: 1px solid #2340b8; border-radius: 8px; background: #ffffff; color: #2340b8; font: inherit; font-weight: 700; cursor: pointer">{{ e.no }}</button></sc-for></div>
+</div>
+</sc-if>
+<div>
+<h3 style="margin: 0 0 8px; font-size: 17px">Answers</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 8px">
+<sc-for list="{{ pd.answers }}" as="x" hint-placeholder-count="10"><button onClick="{{ x.go }}" style="min-height: 56px; padding: 8px 12px; border: {{ x.bd }}; border-radius: 8px; background: {{ x.bg }}; color: {{ x.fg }}; font: inherit; text-align: left; cursor: pointer; display: flex; justify-content: space-between; gap: 8px"><span><strong>{{ x.no }}</strong> {{ x.short }}</span><strong style="white-space: nowrap">{{ x.score }}</strong></button></sc-for>
+</div>
+</div>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPupil }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="color: #4b566f">View as</span><sc-for list="{{ asList }}" as="p" hint-placeholder-count="6"><button onClick="{{ p.go }}" aria-pressed="{{ p.on }}" style="min-height: 44px; padding: 0 14px; border: 1px solid #2340b8; border-radius: 8px; background: {{ p.bg }}; color: {{ p.fg }}; font: inherit; cursor: pointer">{{ p.name }}</button></sc-for></div>
+</sc-if>
+
+<sc-if value="{{ isWaiting }}" hint-placeholder-val="{{ false }}">
+<div style="background-color: #ffffff; background-image: linear-gradient(#d9e3f7 1px, transparent 1px), linear-gradient(90deg, #d9e3f7 1px, transparent 1px); background-size: 24px 24px; border: 1px solid #b9c3de; border-radius: 4px; padding: clamp(24px, 6vw, 72px)">
+<div style="max-width: 560px; background: #ffffff; padding: 24px">
+<h1 style="margin: 0 0 10px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 32px; line-height: 1.2">Ms Hart is still checking Homework 6</h1>
+<div style="font-size: 18px; margin-bottom: 20px">You will see your marks and feedback here when your teacher releases them.</div>
+<button onClick="{{ toTeacher }}" style="min-height: 48px; padding: 0 18px; border: 1px solid #2340b8; border-radius: 8px; background: #ffffff; color: #2340b8; font: inherit; font-weight: 700; cursor: pointer">Go to the teacher view to release it</button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isHomework }}" hint-placeholder-val="{{ false }}">
+<div style="background: #2340b8; color: #ffffff; border-radius: 10px; padding: 26px 28px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center">
+<div style="flex: 0 0 auto"><div style="font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 60px; line-height: 1">{{ me.total }}</div><div>out of 24</div></div>
+<div style="flex: 1 1 420px; min-width: 0"><h1 style="margin: 0 0 8px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2">{{ me.first }}, here is your Homework 6 feedback</h1><div style="font-size: 18px"><strong>You did well:</strong> {{ me.good }}</div><div style="font-size: 18px; margin-top: 6px"><strong>Work on next:</strong> {{ me.next }}</div></div>
+</div>
+<nav aria-label="My answers" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); gap: 8px">
+<sc-for list="{{ me.answers }}" as="x" hint-placeholder-count="10"><button onClick="{{ x.go }}" aria-current="{{ x.cur }}" style="min-height: 60px; border: {{ x.bd }}; border-radius: 8px; background: {{ x.bg }}; color: {{ x.fg }}; font: inherit; cursor: pointer; outline: {{ x.ol }}; outline-offset: 2px"><strong>{{ x.no }}</strong><br>{{ x.score }}</button></sc-for>
+</nav>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<section aria-label="My page" style="flex: 3 1 420px; min-width: 0; background-color: #ffffff; background-image: linear-gradient(#d9e3f7 1px, transparent 1px), linear-gradient(90deg, #d9e3f7 1px, transparent 1px); background-size: 24px 24px; border: 1px solid #b9c3de; border-radius: 4px; padding: 24px; box-sizing: border-box; min-height: 408px">
+<div style="background: #ffffff; border: 1px solid #d5dbea; padding: 12px 14px; font-size: 17px"><strong>{{ mq.no }}</strong> {{ mq.text }}</div>
+<div style="padding: 20px 4px 0; font-family: {{ mq.font }}; font-size: 30px; line-height: 48px; color: #1c2f7a"><sc-for list="{{ mq.lines }}" as="l" hint-placeholder-count="3"><div><span style="display: inline-block; padding: 0 20px; border: 3px solid {{ l.ring }}; border-radius: 50% / 46%; line-height: 42px">{{ l.t }}</span></div></sc-for><sc-if value="{{ mq.blank }}" hint-placeholder-val="{{ false }}"><div style="font-family: 'Atkinson Hyperlegible', Verdana, sans-serif; font-size: 16px; color: #4b566f; background: #ffffff; display: inline-block; padding: 0 10px">You left this question blank.</div></sc-if></div>
+</section>
+<section aria-label="My feedback" style="flex: 2 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px; font-size: 18px">
+<sc-for list="{{ mq.fb }}" as="f" hint-placeholder-count="3"><div><h2 style="margin: 0 0 2px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 18px">{{ f.label }}</h2>{{ f.text }}</div></sc-for>
+<sc-if value="{{ mq.practice }}" hint-placeholder-val="{{ true }}">
+<div style="background: #dfe6fb; border-radius: 10px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 18px">Your next step</h2>
+<div>{{ mq.practice }}</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end"><label style="flex: 1 1 160px; font-size: 16px">Your answer<input value="{{ mq.val }}" onChange="{{ mq.type }}" autocomplete="off" style="display: block; width: 100%; box-sizing: border-box; height: 48px; margin-top: 4px; padding: 0 12px; border: 1px solid #4b566f; border-radius: 8px; background: #ffffff; color: #16203a; font: inherit; font-size: 18px"></label><button onClick="{{ mq.check }}" style="min-height: 48px; padding: 0 20px; border: 0; border-radius: 8px; background: #2340b8; color: #ffffff; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Check</button></div>
+<div role="status" style="min-height: 27px; font-weight: 700; color: {{ mq.rc }}">{{ mq.result }}</div>
+</div>
+</sc-if>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPlans }}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 34px; line-height: 1.15">{{ me.first }}'s strengths and plans</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<section style="flex: 1 1 400px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 22px">What you do well</h2>
+<sc-for list="{{ me.strengths }}" as="s" hint-placeholder-count="3"><div style="padding: 14px 0; border-top: 1px solid #b9c3de"><strong style="font-size: 18px">{{ s.topic }}</strong><sc-for list="{{ s.items }}" as="i" hint-placeholder-count="2"><button onClick="{{ i.go }}" style="display: block; width: 100%; min-height: 44px; padding: 6px 0; border: 0; background: transparent; color: #16203a; font: inherit; text-align: left; cursor: pointer"><span style="color: #2340b8; font-weight: 700">{{ i.no }}</span> {{ i.t }}</button></sc-for></div></sc-for>
+</section>
+<section style="flex: 1 1 400px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-family: Lexend, Verdana, sans-serif; font-weight: 600; font-size: 22px">Your plans</h2>
+<sc-if value="{{ me.noPlans }}" hint-placeholder-val="{{ false }}"><div style="padding: 14px 0; border-top: 1px solid #b9c3de">You have no mistakes to fix in this homework. Ask Ms Hart for a harder problem.</div></sc-if>
+<sc-for list="{{ me.plans }}" as="p" hint-placeholder-count="2">
+<div style="padding: 14px 0; border-top: 1px solid #b9c3de; display: flex; flex-direction: column; gap: 8px">
+<strong style="font-size: 18px">{{ p.name }}</strong><div>{{ p.plan }}</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span>Practise with</span><sc-for list="{{ p.qs }}" as="q" hint-placeholder-count="2"><button onClick="{{ q.go }}" style="min-height: 44px; min-width: 52px; padding: 0 12px; border: 1px solid #2340b8; border-radius: 8px; background: {{ q.bg }}; color: {{ q.fg }}; font: inherit; font-weight: 700; cursor: pointer">{{ q.no }}</button></sc-for></div>
+</div>
+</sc-for>
+</section>
+</div>
+</sc-if>
+
+<div style="border-top: 1px solid #d5dbea; padding-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; color: #4b566f"><span>Mockup with sample marks and invented pupils. Changes stay in this browser tab.</span><button onClick="{{ reset }}" style="min-height: 44px; padding: 0 12px; border: 0; background: transparent; color: #2340b8; font: inherit; cursor: pointer">Start the demo again</button></div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"start":{"editor":"enum","default":"overview","options":["overview","review","release","questions","pupils","waiting","homework","plans"],"section":"Demo"},"$preview":{"width":1360,"height":1440}}'>
+const Q = [
+  { s: 'Order of operations', t: 'Work out −7 + 3 × (−2).', a: '−13', m: 2, topic: 'Number', k: ['1 mark: multiplies before adding', '1 mark: −13'], ok: ['3 × −2 = −6', '−7 + −6 = −13'], w: 'You multiplied first and kept the signs correct.' },
+  { s: 'Prime factors', t: 'Write 84 as a product of its prime factors.', a: '2² × 3 × 7', m: 2, topic: 'Number', k: ['1 mark: at least two correct splits', '1 mark: 2² × 3 × 7'], ok: ['84 = 2 × 42', '42 = 2 × 21', '21 = 3 × 7', '2² × 3 × 7'], w: 'You split the number in clear steps and used index form.' },
+  { s: 'Expand and simplify', t: 'Expand and simplify 3(x − 4) + 2x.', a: '5x − 12', m: 2, topic: 'Algebra', k: ['1 mark: 3x − 12', '1 mark: 5x − 12'], ok: ['3x − 12 + 2x', '5x − 12'], w: 'You multiplied both terms in the bracket and collected like terms.' },
+  { s: 'Solve an equation', t: 'Solve 5x + 3 = 2x + 18.', a: 'x = 5', m: 3, topic: 'Algebra', k: ['1 mark: collects the x terms', '1 mark: collects the numbers', '1 mark: x = 5'], ok: ['5x + 3 = 2x + 18', '3x + 3 = 18', '3x = 15', 'x = 5'], w: 'You did the same thing to both sides on every line.' },
+  { s: 'Share in a ratio', t: 'Share £60 in the ratio 2 : 3.', a: '£24 and £36', m: 2, topic: 'Ratio and percentages', k: ['1 mark: finds that one part is £12', '1 mark: £24 and £36'], ok: ['2 + 3 = 5', '60 ÷ 5 = 12', '£24 and £36'], w: 'You found the value of one part first.' },
+  { s: 'Scale a recipe', t: 'A recipe for 4 people uses 300 g of flour. How much flour do 10 people need?', a: '750 g', m: 2, topic: 'Ratio and percentages', k: ['1 mark: finds 75 g for one person, or multiplies by 2.5', '1 mark: 750 g'], ok: ['300 ÷ 4 = 75', '75 × 10 = 750 g'], w: 'You found the amount for one person, then scaled up.' },
+  { s: 'Percentage decrease', t: 'A coat costs £80. The price is reduced by 15%. Work out the new price.', a: '£68', m: 2, topic: 'Ratio and percentages', k: ['1 mark: finds £12, or uses 0.85', '1 mark: £68'], ok: ['15% of 80 = 12', '80 − 12 = 68', '£68'], w: 'You found the reduction and then the new price.' },
+  { s: 'Angles in a triangle', t: 'The angles of a triangle are x, 2x and 3x. Find x.', a: '30°', m: 2, topic: 'Geometry', k: ['1 mark: 6x = 180', '1 mark: x = 30'], ok: ['x + 2x + 3x = 6x', '6x = 180', 'x = 30'], w: 'You chose the correct angle fact and wrote an equation.' },
+  { s: 'Pythagoras', t: 'A right-angled triangle has short sides of 6 cm and 8 cm. Find the longest side.', a: '10 cm', m: 3, topic: 'Geometry', k: ['1 mark: 6² + 8²', '1 mark: 100', '1 mark: 10 cm'], ok: ['6² + 8² = 36 + 64', '= 100', '√100 = 10 cm'], w: 'You squared, added and took the square root in the correct order.' },
+  { s: 'Compare two taxis', t: 'Taxi A costs £3 plus £2 for each mile. Taxi B costs £5 plus £1.50 for each mile. For which distance do they cost the same?', a: '4 miles', m: 4, topic: 'Algebra', k: ['1 mark: one correct cost expression', '1 mark: both expressions set equal', '1 mark: 0.5m = 2', '1 mark: 4 miles'], ok: ['3 + 2m = 5 + 1.5m', '0.5m = 2', 'm = 4 miles'], w: 'You turned a story into an equation and solved it.' }
+];
+const P = [['Work out −5 + 4 × (−3).', '-17'], ['Write 60 as a product of its prime factors.', '2^2x3x5', '2x2x3x5'], ['Expand and simplify 4(y − 3) + y.', '5y-12'], ['Solve 4x + 1 = x + 13.', '4', 'x=4'], ['Share £40 in the ratio 3 : 5.', '15and25', '15,25', '15:25'], ['A recipe for 3 people uses 240 g of rice. How much rice do 5 people need?', '400'], ['A bag costs £60. The price is reduced by 20%. Work out the new price.', '48'], ['The angles of a triangle are y, y and 2y. Find y.', '45', 'y=45'], ['A right-angled triangle has short sides of 5 cm and 12 cm. Find the longest side.', '13'], ['Gym A costs £10 plus £4 a visit. Gym B costs £4 plus £6 a visit. After how many visits do they cost the same?', '3', '3visits']];
+const T = {
+  sign: ['Sign errors', 'Write the sign in front of every number before you calculate.'],
+  slip: ['Arithmetic slips', 'Check your last line in a different way before you move on.'],
+  each: ['Divides by each part of a ratio', 'Find the total number of parts first.'],
+  add: ['Adds where another method is needed', 'Write down the rule you need before you start to calculate.'],
+  stop: ['Stops one step early', 'Read the question again before you write your final answer.'],
+  angle: ['Uses the wrong angle fact', 'Write the angle fact next to the question first.'],
+  blank: ['Leaves the question blank', 'Write one thing you know, even if you cannot finish.'],
+  order: ['Works in the wrong order', 'Underline the multiplication before you start.'],
+  terms: ['Combines unlike terms', 'Collect the x terms and the numbers separately.'],
+  work: ['Shows no working', 'Write one line of working for each step.']
+};
+const E = {
+  '1sign': { l: ['3 × −2 = 6', '−7 + 6 = −1'], e: 0, m: 1, th: 'sign', w: 'You multiplied before you added.', c: 'The sign changed when you multiplied by −2.', h: 'What sign do you get when you multiply a positive number by a negative number?' },
+  '1order': { l: ['−7 + 3 = −4', '−4 × −2 = 8'], e: 0, m: 0, th: 'order', w: 'Your negative numbers are correct on each line.', c: 'You added before you multiplied.', h: 'Which part do you do first, the adding or the multiplying?' },
+  '2slip': { l: ['84 = 2 × 42', '42 = 2 × 21', '21 = 3 × 9', '2² × 3 × 9'], e: 2, m: 1, th: 'slip', w: 'Your first two splits are correct.', c: 'The split of 21 is not correct.', h: 'What is 3 × 9? Is it 21?' },
+  '3sign': { l: ['3x + 12 + 2x', '5x + 12'], e: 0, m: 0, th: 'sign', w: 'You multiplied both terms and collected the x terms.', c: 'The sign changed when you multiplied the second term in the bracket.', h: 'The bracket has −4 in it. What sign does 3 × (−4) have?' },
+  '3terms': { l: ['3x − 12 + 2x', '5x − 12', '= −7x'], e: 2, m: 1, th: 'terms', w: 'You expanded the bracket and collected the x terms.', c: 'You combined an x term with a number on the last line.', h: 'Put x = 2 into your last two lines. Do they give the same value?', runs: [2, 1], why: 'The two marking runs disagree', wt: 'Run 1 accepts 5x − 12 and ignores the extra line. Run 2 takes the last line as the final answer.' },
+  '4slip': { l: ['5x + 3 = 2x + 18', '3x + 3 = 18', '3x = 15', 'x = 6'], e: 3, m: 2, th: 'slip', w: 'Your method is correct on every line.', c: 'The division on the last line is not correct.', h: 'Put your answer back into both sides of the equation. Do they match?' },
+  '4sign': { l: ['5x + 3 = 2x + 18', '7x + 3 = 18', '7x = 15', 'x = 15 ÷ 7'], e: 1, m: 1, th: 'sign', w: 'You collected the numbers correctly.', c: 'The 2x moved to the other side without a change of sign.', h: 'What must you do to both sides to remove 2x from the right?' },
+  '5each': { l: ['60 ÷ 2 = 30', '60 ÷ 3 = 20', '£30 and £20'], e: 0, m: 0, th: 'each', w: 'You knew that you had to divide the £60.', c: 'You divided by each number in the ratio.', h: 'How many equal parts are there in total?' },
+  '5slip': { l: ['2 + 3 = 5', '60 ÷ 5 = 12', '£24 and £32'], e: 2, m: 1, th: 'slip', w: 'You found the value of one part.', c: 'One of the two amounts is not correct.', h: 'Do your two amounts add up to £60?' },
+  '6add': { l: ['4 + 6 = 10', '300 + 6 = 306 g'], e: 1, m: 0, th: 'add', w: 'You saw that more people need more flour.', c: 'You added 6 grams for 6 more people.', h: 'How much flour does one person need?' },
+  '6slip': { l: ['300 ÷ 4 = 75', '75 × 10 = 705 g'], e: 1, m: 1, th: 'slip', w: 'You found the amount for one person.', c: 'The multiplication on the last line is not correct.', h: 'What happens to each digit when you multiply by 10?' },
+  '7stop': { l: ['15% of 80 = 12', '£12'], e: 1, m: 1, th: 'stop', w: 'You found 15% correctly.', c: 'You gave the reduction as your final answer.', h: 'Read the last sentence of the question again. What does it ask for?' },
+  '7smudge': { l: ['15% of 80 = 1▒', '80 − 12 = 68', '£68'], e: 0, m: 2, note: 'Could not read', why: 'The AI could not read part of the page', wt: 'A mark covers the second digit on the first line. The later lines suggest that it is 12.', ok: 1 },
+  '8angle': { l: ['x + 2x + 3x = 6x', '6x = 360', 'x = 60'], e: 1, m: 0, th: 'angle', w: 'You collected the x terms correctly.', c: 'You used the wrong total for the angles.', h: 'What do the angles inside a triangle add up to?' },
+  '9add': { l: ['6 + 8 = 14', '14 cm'], e: 0, m: 0, th: 'add', w: 'You used the two short sides.', c: 'You added the sides. The longest side needs a different rule.', h: 'Which rule connects the squares of the three sides?' },
+  '9root': { l: ['6² + 8² = 36 + 64', '= 100', '100 cm'], e: 2, m: 2, th: 'stop', w: 'You squared the sides and added them correctly.', c: 'You stopped before the last step.', h: 'You have the longest side squared. How do you find the side itself?' },
+  '9work': { l: ['10 cm'], e: 0, m: 3, th: 'work', note: 'No working', w: 'Your answer is correct.', c: 'There is no working on the page.', h: 'How did you get from 6 and 8 to your answer? Write it in one line.', runs: [3, 1], why: 'The two marking runs disagree', wt: 'Run 1 gives full marks for the correct answer. Run 2 gives no method marks, because the page has no working. The mark scheme does not say which is right.' },
+  '9blank': { l: [], m: 0, th: 'blank', c: 'You left this question blank.', h: 'Draw the triangle and label the two short sides. Which side is the longest?' },
+  '10sign': { l: ['3 + 2m = 5 + 1.5m', '3.5m = 8', 'm = 8 ÷ 3.5'], e: 1, m: 2, th: 'sign', w: 'You wrote a correct equation from the story.', c: 'Two terms moved to the other side without a change of sign.', h: 'What must you do to both sides to remove 1.5m from the right?' },
+  '10blank': { l: [], m: 0, th: 'blank', c: 'You left this question blank.', h: 'Write the cost of each taxi for 1 mile, and then for 2 miles. What do you notice?' },
+  '10other': { l: ['B starts £2 more', 'A catches up 50p a mile', '2 ÷ 0.5 = 4 miles'], m: 4, ok: 1, w: 'You compared how the two costs change. This is a clear and quick method.', why: 'The method is not in the mark scheme', wt: 'The pupil compares the difference in cost and does not write an equation. Both runs suggest full marks. You decide if the method is valid.' }
+};
+const PUP = [
+  ['Amara Osei', { 1: 'sign', 3: 'sign', 4: 'sign', 10: 'sign' }], ['Ben Whitlock', { 2: 'slip', 4: 'slip', 5: 'slip', 6: 'slip' }], ['Chloe Tran', { 9: 'work' }], ['Dylan Marsh', { 7: 'smudge', 9: 'blank', 10: 'blank' }], ['Ellie Kaur', { 5: 'each', 6: 'add', 9: 'add' }], ['Farid Rahman', { 10: 'other' }],
+  ['Grace Adeyemi', { 9: 'root' }], ['Hana Suzuki', { 3: 'terms' }], ['Ivan Petrov', { 1: 'order', 8: 'angle', 10: 'blank' }], ['Jess Holloway', {}], ['Kofi Mensah', { 7: 'stop', 9: 'root' }], ['Layla Haddad', { 4: 'sign', 10: 'blank' }], ['Mason Price', { 1: 'order', 3: 'sign', 5: 'each', 6: 'add', 8: 'angle', 9: 'add', 10: 'blank' }], ['Nia Roberts', { 2: 'slip' }], ['Oscar Lind', { 6: 'slip', 10: 'sign' }], ['Priya Nair', {}], ['Quinn Doyle', { 1: 'sign', 3: 'sign', 9: 'root', 10: 'blank' }], ['Rosa Martins', { 8: 'angle' }], ['Sam Okafor', { 5: 'each', 6: 'add' }], ['Tilly Barker', { 7: 'stop', 8: 'angle', 9: 'add', 10: 'blank' }], ['Umar Siddiqui', { 4: 'slip' }], ['Vera Novak', { 9: 'root', 10: 'sign' }], ['Will Carver', { 1: 'order', 6: 'add', 10: 'blank' }], ['Xin Zhao', {}], ['Yusuf Demir', { 3: 'sign', 7: 'stop' }], ['Zara Malik', { 10: 'sign' }], ['Alfie Stone', { 1: 'sign', 4: 'sign', 5: 'each', 9: 'blank', 10: 'blank' }], ['Beth Lawson', { 6: 'slip' }], ['Callum Reid', { 2: 'slip', 7: 'stop', 9: 'blank', 10: 'blank' }], ['Daisy Flint', { 8: 'angle', 9: 'root' }]
+];
+const SUM = [
+  ['Your ratio, percentage and geometry work is accurate and clearly set out.', 'Check the sign each time you multiply or move a term.', 'Sign errors appear in number and in algebra. The methods are correct, so the topic is not the problem.', [0, 2, 3, 9]],
+  ['You choose the correct method almost every time.', 'Check the arithmetic on your last line.', 'Correct methods with small arithmetic slips. Every lost mark comes from a calculation, not from the method.', [1, 3, 4, 5]],
+  ['Your answers are correct across all four topics.', 'Show your working, so that you can get method marks in a test.', 'Correct answers with little or no working. A wrong answer in a test would get no method marks.', [0, 5, 8]],
+  ['Your work on the shorter questions is accurate.', 'Write a first line for every long question, even if you are not sure.', 'Starts well, then leaves the last long questions blank. The earlier algebra shows that the skills are there.', [8, 9]],
+  ['Your algebra is excellent, and you solved the longest question.', 'Decide if a problem needs multiplying before you add.', 'Uses adding or simple dividing where a problem needs scaling or a different rule.', [4, 5, 8]],
+  ['You got every question right and found your own method for Question 10.', 'Explain why your method works, so that a reader can follow it.', 'Finds valid methods that the mark scheme does not list. Look at the reasoning before the format.', [9]]
+];
+const FONTS = ["Caveat, cursive", "'Patrick Hand', cursive", "Kalam, cursive"];
+const FLAGS = [[1, 3], [2, 8], [7, 2], [3, 6], [5, 9]], SAMPLE = [[0, 2], [4, 5], [6, 9]], EXTRA = [[10, 6], [13, 1]];
+const kk = (x) => x[0] + '-' + x[1];
+const RUNS = { '1-3': { runs: [2, 1], why: 'The two marking runs disagree', wt: 'Run 1 gives two method marks. Run 2 gives one, because it reads the third line as part of the wrong answer.' } };
+const START = { overview: {}, review: { view: 'review' }, release: { view: 'release', preset: 1 }, questions: { view: 'questions' }, pupils: { view: 'pupils' }, waiting: { view: 'pupil' }, homework: { view: 'pupil', preset: 1, released: 1 }, plans: { view: 'plans', preset: 1, released: 1 } };
+const norm = (s) => String(s || '').toLowerCase().replace(/[−–]/g, '-').replace(/×|\*/g, 'x').replace(/²/g, '^2').replace(/[\s£°]/g, '').replace(/(cm|g)$/, '');
+class Component extends DCLogic {
+  state = {};
+  S() {
+    const st = START[this.props.start] || {};
+    const base = { view: 'overview', dec: {}, sel: {}, edits: {}, tries: {}, res: {}, theme: '', q: 5, p: 0, me: 0, mq: null, open: null, back: 'overview', cur: 0, editing: false, released: false, ...st };
+    if (st.preset) FLAGS.concat(SAMPLE).forEach((x) => { base.dec[kk(x)] = this.ai(x[0], x[1]).m; });
+    return { ...base, ...this.state };
+  }
+  ai(p, q) {
+    const code = PUP[p][1][q + 1], e = code && E[(q + 1) + code], base = Q[q];
+    const flag = FLAGS.some((f) => f[0] === p && f[1] === q);
+    let r = e ? { ...e, code } : { l: base.ok, m: base.m, ok: 1 };
+    if (r.ok && !r.w) r.w = base.w;
+    if (!e && p === 2) { r.l = q === 9 ? [base.ok[0], base.ok[2]] : [base.ok[base.ok.length - 1]]; r.w = 'Your answer is correct.' + (q === 9 ? ' You also wrote the equation.' : ''); if (q !== 9) r.h = 'Can you add one line that shows how you got it?'; }
+    if (RUNS[p + '-' + q]) r = { ...r, ...RUNS[p + '-' + q] };
+    if (!flag) { r = { ...r }; delete r.why; delete r.runs; }
+    return { ...r, flag };
+  }
+  renderVals() {
+    const s = this.S(), set = (o) => { this.setState(o); };
+    const name = (p) => PUP[p][0], first = (p) => name(p).split(' ')[0], no = (q) => 'Q' + (q + 1);
+    const ai = (p, q) => this.ai(p, q), got = (p, q) => { const d = s.dec[p + '-' + q]; return d === undefined ? ai(p, q).m : d; };
+    const open = (p, q) => (p + '-' + q) in s.dec ? false : ai(p, q).flag;
+    const total = (p) => Q.reduce((n, _, q) => n + got(p, q), 0);
+    const all = PUP.map((_, p) => p), ten = Q.map((_, q) => q);
+    const wrong = (p, q) => { const a = ai(p, q); return a.th && (a.th === 'work' || got(p, q) < Q[q].m) ? a.th : null; };
+    const look = (p, q) => { const g = got(p, q), blank = !ai(p, q).l.length; if (open(p, q)) return { bg: '#ffffff', fg: '#16203a', bd: '3px solid #16203a', t: '?' }; if (blank && !g) return { bg: '#ffffff', fg: '#4b566f', bd: '2px dashed #7d89a8', t: '0' }; if (g === Q[q].m) return { bg: '#dfe6fb', fg: '#2340b8', bd: '1px solid #dfe6fb', t: String(g) }; if (g === 0) return { bg: '#a93409', fg: '#ffffff', bd: '1px solid #a93409', t: '0' }; return { bg: '#ffc79c', fg: '#5c1c02', bd: '1px solid #ffc79c', t: String(g) }; };
+    const changedIn = (l) => l.filter((x) => kk(x) in s.dec && s.dec[kk(x)] !== ai(x[0], x[1]).m);
+    const more = changedIn(SAMPLE).length > 0;
+    const sample = more ? SAMPLE.concat(EXTRA) : SAMPLE, queue = FLAGS.concat(sample);
+    const done = (l) => l.filter((x) => kk(x) in s.dec).length;
+    const fDone = done(FLAGS), sDone = done(sample), ready = fDone === FLAGS.length && sDone === sample.length;
+    const firstOpen = () => { const i = queue.findIndex((x) => !(kk(x) in s.dec)); return i < 0 ? 0 : i; };
+    const toReview = () => set({ view: 'review', cur: firstOpen(), editing: false });
+    const toAnswer = (p, q, back) => () => set({ view: 'answer', open: [p, q], back, editing: false });
+    const toPupil = (p) => () => set({ view: 'pupils', p });
+    const pupilSide = s.view === 'pupil' || s.view === 'plans';
+    const lines = (a) => a.l.map((t, i) => ({ t, err: i === a.e && !!(a.note || !a.ok), ring: i === a.e ? '#c2410c' : 'transparent', note: a.note || 'Error starts here' }));
+    const fbOf = (p, q) => { const a = ai(p, q), ed = s.edits[p + '-' + q] || {}, full = got(p, q) === Q[q].m && a.th !== 'work'; const v = { w: a.w, c: full ? null : a.c, h: full && a.th ? null : a.h, n: a.th && !full ? P[q][0] : null }; return [['w', 'What went well'], ['c', 'Where it changed'], ['h', 'A hint'], ['n', 'Your next step']].filter((x) => v[x[0]]).map((x) => ({ id: x[0], label: x[1], text: x[0] in ed ? ed[x[0]] : v[x[0]] })); };
+    const sumOf = (p) => { if (SUM[p]) return SUM[p]; const ths = [...new Set(ten.map((q) => wrong(p, q)).filter(Boolean))]; const tops = [...new Set(Q.map((x) => x.topic))].filter((t) => ten.every((q) => Q[q].topic !== t || got(p, q) === Q[q].m)); return [tops.length ? 'You got full marks in ' + tops.join(', ').toLowerCase().replace(/, ([^,]*)$/, tops.length > 2 ? ', and $1' : ' and $1') + '.' : 'You got some marks in every topic.', ths.length ? T[ths[0]][1] : 'Try a harder problem in each topic.', '', []]; };
+    const v = {};
+    const teach = [['overview', 'Class'], ['review', ready ? 'Review' : 'Review (' + (queue.length - fDone - sDone) + ')'], ['questions', 'Questions'], ['pupils', 'Pupils']];
+    v.roles = [['Teacher', !pupilSide, () => set({ view: 'overview' })], ['Pupil', pupilSide, () => set({ view: 'pupil', mq: null })]].map((r) => ({ label: r[0], on: r[1], go: r[2], bg: r[1] ? '#ffffff' : 'transparent', fg: r[1] ? '#2340b8' : '#ffffff' }));
+    v.tabs = (pupilSide ? [['pupil', 'Homework 6'], ['plans', 'My strengths and plans']] : teach).map((t) => { const on = s.view === t[0] || (t[0] === 'review' && s.view === 'release'); return { label: t[1], cur: on ? 'page' : 'false', line: on ? '#ffffff' : 'transparent', go: t[0] === 'review' ? (ready ? () => set({ view: 'release' }) : toReview) : () => set({ view: t[0] }) }; });
+    v.toTeacher = ready ? () => set({ view: 'release' }) : () => set({ view: 'overview' });
+    v.reset = () => set({ view: 'overview', dec: {}, sel: {}, edits: {}, tries: {}, res: {}, theme: '', q: 5, p: 0, me: 0, mq: null, open: null, cur: 0, editing: false, released: false });
+    v.isOverview = s.view === 'overview'; v.isQuestions = s.view === 'questions'; v.isPupils = s.view === 'pupils'; v.isRelease = s.view === 'release';
+    v.inReview = s.view === 'review'; v.isAnswer = v.inReview || s.view === 'answer';
+    v.isPupil = pupilSide; v.isWaiting = pupilSide && !s.released; v.isHomework = s.view === 'pupil' && !!s.released; v.isPlans = s.view === 'plans' && !!s.released;
+
+    v.classAvg = (all.reduce((n, p) => n + total(p), 0) / 30).toFixed(1);
+    const plain = { bg: '#ffffff', fg: '#16203a', bd: '#d5dbea' }, tint = { bg: '#dfe6fb', fg: '#16203a', bd: '#dfe6fb' };
+    v.steps = [
+      { ...(fDone < 5 ? { bg: '#ffe6d3', fg: '#16203a', bd: '#ffe6d3' } : tint), title: fDone < 5 ? 'Decide 5 flagged answers' : 'Flagged answers decided', text: fDone + ' of 5 done. The AI needs your decision on these marks.', btn: fDone < 5 ? (fDone ? 'Continue' : 'Start review') : '', go: toReview },
+      { ...(sDone === sample.length ? tint : plain), title: sDone === sample.length ? 'Sample checked' : 'Check a random sample', text: sDone + ' of ' + sample.length + ' done. These marks look safe, so test a few of them.', btn: fDone === 5 && sDone < sample.length ? 'Check the sample' : '', go: toReview },
+      { ...(s.released ? tint : plain), title: s.released ? 'Released to 30 pupils' : 'Release to 30 pupils', text: s.released ? 'Pupils can see their marks and feedback now.' : ready ? 'Everything is checked. You can release the class set.' : 'Pupils see nothing until you release the class set.', btn: ready ? (s.released ? 'See the record' : 'Go to release') : '', go: () => set({ view: 'release' }) }
+    ];
+    v.legend = [['Full marks', '#dfe6fb', '1px solid #b9c3de'], ['Some marks', '#ffc79c', '1px solid #ffc79c'], ['No marks', '#a93409', '1px solid #a93409'], ['Blank', '#ffffff', '2px dashed #7d89a8'], ['Needs your decision', '#ffffff', '3px solid #16203a']].map((l) => ({ label: l[0], bg: l[1], bd: l[2] }));
+    const sorted = all.slice().sort((a, b) => total(a) - total(b) || a - b);
+    v.gridHead = sorted.map((p) => ({ name: name(p) + ', ' + total(p) + ' of 24', ini: name(p).split(' ').map((w) => w[0]).join(''), go: toPupil(p) }));
+    v.gridRows = ten.map((q) => ({ no: no(q), short: Q[q].s, go: () => set({ view: 'questions', q }), cells: sorted.map((p) => ({ ...look(p, q), label: name(p) + ', ' + no(q) + ': ' + (open(p, q) ? 'needs your decision' : got(p, q) + ' of ' + Q[q].m), go: toAnswer(p, q, 'overview') })) }));
+    const th = Object.keys(T).map((k) => ({ k, who: all.map((p) => [p, ten.filter((q) => wrong(p, q) === k)]).filter((x) => x[1].length) })).filter((t) => t.who.length).sort((a, b) => b.who.length - a.who.length);
+    v.themes = th.map((t) => ({ name: T[t.k][0], count: t.who.length + (t.who.length === 1 ? ' pupil' : ' pupils'), w: Math.round(t.who.length / th[0].who.length * 100) + '%', open: s.theme === t.k, go: () => set({ theme: s.theme === t.k ? '' : t.k }), who: t.who.map((x) => ({ label: name(x[0]) + ' (' + x[1].map(no).join(', ') + ')', go: toAnswer(x[0], x[1][0], 'overview') })) }));
+
+    const cur = v.inReview ? queue[Math.min(s.cur, queue.length - 1)] : (s.open || [0, 0]);
+    {
+      const [p, q] = cur, key = kk(cur), a = ai(p, q), inS = v.inReview && !a.flag, decided = key in s.dec;
+      const pick = key in s.sel ? s.sel[key] : decided ? s.dec[key] : a.runs ? null : a.m;
+      const nextOpen = queue.findIndex((x, i) => i !== s.cur && !(kk(x) in s.dec));
+      v.a = {
+        title: name(p) + ', Question ' + (q + 1), sub: Q[q].topic + ': ' + Q[q].s.toLowerCase() + (v.inReview ? '' : '. Mark: ' + (open(p, q) ? 'needs your decision' : got(p, q) + ' of ' + Q[q].m)),
+        back: () => set({ view: v.inReview ? 'overview' : s.back }), backLabel: v.inReview || s.back === 'overview' ? 'Back to the class' : s.back === 'questions' ? 'Back to the question' : 'Back to the pupil',
+        no: no(q), text: Q[q].t, maxText: Q[q].m + ' marks', font: FONTS[p % 3], lines: lines(a), blank: !a.l.length,
+        why: a.why || (inS ? 'Random sample' : ''), whyText: a.wt && a.flag ? a.wt : 'Both marking runs agree. The app chose this answer at random, so that you can test the AI.' + (more ? ' You changed a sample mark, so the app added two more checks.' : ''), whyBg: a.flag ? '#ffe6d3' : '#dfe6fb',
+        runs: a.runs ? 'Run 1: ' + a.runs[0] + '. Run 2: ' + a.runs[1] + '.' : 'Both AI runs: ' + a.m,
+        marks: Array.from({ length: Q[q].m + 1 }, (_, n) => ({ n: String(n), on: pick === n, bg: pick === n ? '#2340b8' : '#ffffff', fg: pick === n ? '#ffffff' : '#2340b8', go: () => v.inReview ? set({ sel: { ...s.sel, [key]: n } }) : set({ dec: { ...s.dec, [key]: n } }) })),
+        scheme: Q[q].k.map((t) => ({ t })), answer: Q[q].a,
+        editing: s.editing, reading: !s.editing, editLabel: s.editing ? 'Done' : 'Edit', toggleEdit: () => set({ editing: !s.editing }),
+        fb: fbOf(p, q).map((f) => ({ ...f, set: (ev) => set({ edits: { ...s.edits, [key]: { ...(s.edits[key] || {}), [f.id]: ev.target.value } } }) })),
+        locked: pick === null, cbg: pick === null ? '#dbe1f0' : '#2340b8', cfg: pick === null ? '#4b566f' : '#ffffff', confirmLabel: pick === null ? 'Choose a mark first' : 'Confirm ' + pick + ' of ' + Q[q].m,
+        confirm: () => { if (pick === null) return; const dec = { ...s.dec, [key]: pick }; const sm = SAMPLE.some((x) => kk(x) in dec && dec[kk(x)] !== ai(x[0], x[1]).m) ? SAMPLE.concat(EXTRA) : SAMPLE; const nq = FLAGS.concat(sm), n = nq.findIndex((x) => !(kk(x) in dec)); set({ dec, editing: false, view: n < 0 ? 'release' : 'review', cur: n < 0 ? 0 : n }); }
+      };
+    }
+    const qi = (x, i) => { const d = kk(x) in s.dec; const on = v.inReview && i === Math.min(s.cur, queue.length - 1); return { label: name(x[0]) + ', ' + no(x[1]), state: d ? 'Done: ' + s.dec[kk(x)] + ' of ' + Q[x[1]].m : 'To check', cur: on ? 'true' : 'false', bg: on ? '#dfe6fb' : '#ffffff', bd: on ? '#2340b8' : '#d5dbea', go: () => set({ cur: i, editing: false }) }; };
+    v.queues = [{ title: 'Flagged, ' + fDone + ' of 5', items: FLAGS.map((x, i) => qi(x, i)) }, { title: 'Sample, ' + sDone + ' of ' + sample.length, items: sample.map((x, i) => qi(x, i + 5)) }];
+
+    const ch = Object.keys(s.dec).map((k) => k.split('-').map(Number)).map((x) => ({ x, a: ai(x[0], x[1]), d: s.dec[kk(x)] })).filter((c) => c.a.runs ? false : c.d !== c.a.m);
+    const ec = Object.keys(s.edits).length;
+    v.rel = {
+      title: s.released ? 'Feedback released' : ready ? 'Ready to release' : 'Not ready to release', text: s.released ? '30 pupils can now see their marks, hints and next steps.' : ready ? 'You checked every flagged answer and the sample. Pupils will see marks, hints and next steps. They will not see the correct answers.' : 'Finish the flagged answers and the sample first.',
+      facts: [['Flagged answers decided', fDone + ' of 5'], ['Sample answers checked', sDone + ' of ' + sample.length], ['AI marks changed by you', String(ch.length)], ['Feedback comments edited', String(ec)], [s.released ? 'Released by' : 'Release will be recorded as', 'Ms Hart']].map((f, i) => ({ k: f[0], v: f[1], line: i === 4 ? 'transparent' : '#d5dbea' })),
+      hasChanges: ch.length > 0, changes: ch.map((c) => ({ t: name(c.x[0]) + ', ' + no(c.x[1]) + ': ' + c.a.m + ' changed to ' + c.d })),
+      btn: s.released ? 'See what pupils see' : ready ? 'Release to 30 pupils' : 'Continue the review', go: s.released ? () => set({ view: 'pupil', mq: null }) : ready ? () => set({ released: true }) : toReview, back: () => set({ view: 'overview' })
+    };
+
+    const share = (q) => Math.round(all.reduce((n, p) => n + got(p, q), 0) / (30 * Q[q].m) * 100) + '%';
+    v.qList = ten.map((q) => ({ no: no(q), short: Q[q].s, w: share(q), cur: s.q === q ? 'true' : 'false', bg: s.q === q ? '#dfe6fb' : '#ffffff', bd: s.q === q ? '#2340b8' : '#d5dbea', go: () => set({ q }) }));
+    const groups = th.map((t) => ({ t, ps: all.filter((p) => wrong(p, s.q) === t.k) })).filter((g) => g.ps.length).sort((a, b) => b.ps.length - a.ps.length);
+    v.qd = { no: no(s.q), text: Q[s.q].t, answer: Q[s.q].a, full: all.filter((p) => got(p, s.q) === Q[s.q].m).length, none: !groups.length, groups: groups.map((g) => { const a = ai(g.ps[0], s.q); return { name: T[g.t.k][0] + ': ' + g.ps.length + (g.ps.length === 1 ? ' pupil' : ' pupils'), change: g.t.k === 'blank' ? 'These pupils did not start the question.' : g.t.k === 'work' ? 'The page shows an answer only.' : 'Pupils see: ' + a.c, font: FONTS[g.ps[0] % 3], lines: lines(a), blank: !a.l.length, who: g.ps.map((p) => ({ label: name(p), go: toAnswer(p, s.q, 'questions') })) }; }) };
+
+    v.pList = all.map((p) => ({ name: name(p), total: String(total(p)), cur: s.p === p ? 'true' : 'false', bg: s.p === p ? '#dfe6fb' : '#ffffff', bd: s.p === p ? '#2340b8' : 'transparent', go: () => set({ p }) }));
+    const sp = sumOf(s.p);
+    v.pd = { name: name(s.p), total: String(total(s.p)), good: sp[0], next: sp[1], pattern: sp[2], evidence: sp[3].map((q) => ({ no: no(q), go: toAnswer(s.p, q, 'pupils') })), answers: ten.map((q) => { const l = look(s.p, q); return { ...l, no: no(q), short: Q[q].s, score: l.t === '?' ? 'Decide' : got(s.p, q) + ' of ' + Q[q].m, go: toAnswer(s.p, q, 'pupils') }; }) };
+
+    v.asList = [0, 1, 2, 3, 4, 5].map((p) => ({ name: first(p), on: s.me === p, bg: s.me === p ? '#2340b8' : '#ffffff', fg: s.me === p ? '#ffffff' : '#2340b8', go: () => set({ me: p, mq: null }) }));
+    const m = s.me, bad = ten.filter((q) => wrong(m, q)), mq = s.mq === null ? (bad.length ? bad[0] : 9) : s.mq, mk = m + '-' + mq, ma = ai(m, mq), ms = sumOf(m), fb = fbOf(m, mq);
+    const goQ = (q) => () => set({ view: 'pupil', mq: q });
+    v.me = { first: first(m), total: String(total(m)), good: ms[0], next: ms[1],
+      answers: ten.map((q) => { const l = look(m, q); return { ...l, no: no(q), score: got(m, q) + '/' + Q[q].m, cur: q === mq ? 'true' : 'false', ol: q === mq ? '3px solid #2340b8' : '0 solid transparent', go: goQ(q) }; }),
+      strengths: [...new Set(Q.map((x) => x.topic))].map((t) => ({ topic: t, items: ten.filter((q) => Q[q].topic === t && got(m, q) === Q[q].m).map((q) => ({ no: no(q), t: ai(m, q).w, go: goQ(q) })) })).filter((t) => t.items.length),
+      noPlans: !bad.length, plans: [...new Set(bad.map((q) => wrong(m, q)))].map((k) => ({ name: T[k][0], plan: T[k][1], qs: bad.filter((q) => wrong(m, q) === k).map((q) => { const d = s.res[m + '-' + q] === 'ok'; return { no: no(q) + (d ? ' done' : ''), bg: d ? '#2340b8' : '#ffffff', fg: d ? '#ffffff' : '#2340b8', go: goQ(q) }; }) })) };
+    const nx = fb.find((f) => f.id === 'n'), res = s.res[mk];
+    v.mq = { no: no(mq), text: Q[mq].t, font: FONTS[m % 3], lines: lines(ma).map((l) => (ma.ok ? { ...l, ring: 'transparent' } : l)), blank: !ma.l.length, fb: fb.filter((f) => f.id !== 'n'), practice: nx ? nx.text : '', val: s.tries[mk] || '', type: (ev) => set({ tries: { ...s.tries, [mk]: ev.target.value }, res: { ...s.res, [mk]: '' } }),
+      check: () => { const val = norm(s.tries[mk]); set({ res: { ...s.res, [mk]: !val ? 'empty' : P[mq].slice(1).some((x) => norm(x) === val) ? 'ok' : 'no' } }); },
+      result: res === 'ok' ? 'Correct. You fixed this one.' : res === 'no' ? 'Not yet. Read the hint and try again.' : res === 'empty' ? 'Type your answer first.' : '', rc: res === 'ok' ? '#2340b8' : '#a93409' };
+    return v;
+  }
+}
+</script>
+</body>
+</html>
