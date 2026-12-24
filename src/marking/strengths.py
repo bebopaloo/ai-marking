@@ -1,8 +1,8 @@
 """Can a rule find a pupil's strengths across both subjects? A test in code only.
 
 A strength is a kind of question that a pupil gets fully right more often than the class, for how the pupil
-does on the other questions. Code invents year groups of 300 pupils, so it knows which strengths are real. The
-method is the same as in `marking.year_group`, which tests the rule for habits. The app does not use this module.
+does on the other questions. Code invents year groups of 300 pupils, so it knows which strengths are real.
+The method is the same as in `marking.year_group`, which tests the rule for habits. The app does not use this.
 """
 
 from __future__ import annotations
@@ -60,6 +60,8 @@ class World:
     read: tuple[int, ...] = (1, 2, 3, 4)
     one_better: bool = False  # Each pupil has another level in each subject.
     uneven: bool = False  # Each pupil has a natural mix of good and bad kinds of question in each subject.
+    known_truth: bool = False  # The pupils with no strength set the limits. A school cannot do this.
+    planned: bool = True  # Fixed before the first run.
 
     @property
     def homeworks(self) -> int:
@@ -72,6 +74,8 @@ WORLDS = [
     World("more homeworks", read=(6, 9, 12)),
     World("pupils are better in one subject", one_better=True),
     World("pupils have a natural mix in each subject", uneven=True),
+    World("the limits come from pupils with no strength", known_truth=True, planned=False),
+    World("more homeworks, limits from pupils with no strength", (6, 9, 12), known_truth=True, planned=False),
 ]
 
 
@@ -262,9 +266,10 @@ class Tally(BaseModel):
 
 
 def limit_scores(world: World, seed: str) -> dict[Case, list[float]]:
-    """The best score of each mixed record in one year group. These set the limits."""
+    """The best score of each record that sets the limits: the mixed records of one year group."""
     rng = random.Random(seed)
-    records = mix(rng, make_year(rng, world))
+    learners = make_year(rng, world)
+    records = [one.record for one in learners if not one.skill] if world.known_truth else mix(rng, learners)
     return {
         (name, n): [best(rule, r, range(n))[0] for r in records]
         for name, rule in RULES.items()
@@ -375,8 +380,10 @@ def render(rows: list[Row], real: list[str]) -> str:
         '"Mistakes in hidden homeworks" compares the pupil with the class, on the claimed kind of question.',
         "Chance gives 1.0, and a real strength gives less.",
     ]
+    late = {w.name for w in WORLDS if not w.planned}
     for world in dict.fromkeys(r.world for r in rows):
-        text += ["", f"## Conditions: {world}", "", HEAD]
+        note = ["", "We added this check after we saw the main result."] if world in late else []
+        text += ["", f"## Conditions: {world}", *note, "", HEAD]
         for r in (r for r in rows if r.world == world):
             rates = (r.mixed, r.none, r.one_subject, r.weak, r.medium, r.strong, r.true_claims)
             text.append(

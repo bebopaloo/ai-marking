@@ -332,6 +332,21 @@ Design, fixed before the first run. We had seen the strengths of the first versi
 - **Rule for the app:** I propose strengths for the app only if a rule does as well as the rule for the habits does there, with one homework in each
   subject. That is at least 80% true claims, with at most 5% of the mixed records. If not, the app stays without them.
 
+Results:
+
+- **No rule meets the pass level.** With one homework in each subject, *class, together* finds 7% of the medium strengths and 28% of the strong ones.
+  *Class, each subject* finds 8% and 26%. With 12 homeworks, *class, each subject* finds 36% and 84%.
+- ***Three full marks* is worthless:** a claim for 72% of the pupils with no strength, and for 26 of the 28 pupils in the class that Claude marked.
+- **The rule for the app:** only *class, together* reaches it, with 84% true claims and 5% of the mixed records. It drops to 79% when pupils are better
+  in one subject. This rule was too weak, because it did not ask how many strengths a rule must find.
+- **The class that Claude marked:** *class, together* makes one claim, about p03: calculations from words. It misleads, because p03 has full marks
+  on every maths question. *Class, each subject* makes three claims, and 7% of the mixed pairs get one.
+- **Fault in the design:** 15% of the mixed records join two pupils with the same strength, because there are only two kinds.
+- **Added after the main result:** limits from pupils with no strength. *Class, each subject* then finds 76% of the medium strengths after six
+  homeworks and 85% after nine. Of its claims, 86% to 87% are true.
+- **Advice:** leave strengths across subjects out of the app. As an option, the profile can show the "did well" text of each homework, with its source.
+- Code: `src/marking/strengths.py`. Report: `docs/strengths-report.md`. The app did not change.
+
 ## Later
 
 - The hidden homework test on real data. Check the terms of TIMSS before any download.
