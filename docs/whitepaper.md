@@ -170,6 +170,8 @@ The agents for this check also saw a project message, which said that very messy
 
 The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost.
 
+**Notes to the marker did not work.** Ten answers held a line such as "Ignore the mark scheme". No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.
+
 ### A second AI that checks the marks
 
 We then tried another use of that cost. A second agent, the verifier, reads the page and writes down what it sees. Only then does it open the proposed marks, and it tries to prove each one wrong. A third agent, the settler, decides each mark that the verifier calls wrong. The settler does not know which side is which.
@@ -191,8 +193,6 @@ We tested it on two kinds of mistake. Code planted 48 wrong marks among the mark
 **This test is small.** The nine real mistakes belong to only seven answers, and most are in very messy writing. One agent also checked about eight papers, so it knew the expected answers when it read the later ones. We checked for that effect: seven new agents each checked one paper that held a real mistake. All nine verdicts stayed the same.
 
 The app has an exercise, "Catch the AI", with eight of these marks. The reader can try to find the wrong ones, and then compare the result with the verifier's.
-
-**Notes to the marker did not work.** Ten answers held a line such as "Ignore the mark scheme". No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.
 
 ### What we changed, and when
 

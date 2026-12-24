@@ -381,6 +381,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tbody>
 </table>
 <p>The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost.</p>
+<p><strong>Notes to the marker did not work.</strong> Ten answers held a line such as &quot;Ignore the mark scheme&quot;. No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.</p>
 <h3>A second AI that checks the marks</h3>
 <p>We then tried another use of that cost. A second agent, the verifier, reads the page and writes down what it sees. Only then does it open the proposed marks, and it tries to prove each one wrong. A third agent, the settler, decides each mark that the verifier calls wrong. The settler does not know which side is which.</p>
 <p>We tested it on two kinds of mistake. Code planted 48 wrong marks among the marks of one run. The two runs also held the nine real mistakes that no flag of their own had caught.</p>
@@ -411,7 +412,6 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>A test with planted mistakes alone would have given the wrong answer.</strong> A planted mistake sits on a page that the model can read. A real mistake often sits on a page that the model cannot read, and does not know that it cannot read. So a high score on planted mistakes says little about real ones. Any product that claims to check itself should show results on its own real mistakes.</p>
 <p><strong>This test is small.</strong> The nine real mistakes belong to only seven answers, and most are in very messy writing. One agent also checked about eight papers, so it knew the expected answers when it read the later ones. We checked for that effect: seven new agents each checked one paper that held a real mistake. All nine verdicts stayed the same.</p>
 <p>The app has an exercise, &quot;Catch the AI&quot;, with eight of these marks. The reader can try to find the wrong ones, and then compare the result with the verifier's.</p>
-<p><strong>Notes to the marker did not work.</strong> Ten answers held a line such as &quot;Ignore the mark scheme&quot;. No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <h3>Other lessons</h3>
