@@ -229,6 +229,32 @@ and look for the answer that the marker expected. Two missed marks are too few t
 - Code: `src/marking/profile.py`, `profile_eval.py`. Instructions: `skills/build-profile/`. Report: `docs/profile-report.md`. App: `#/profile/p04`.
 - **All four stages of the second build are complete.** Nothing is uploaded. An upload needs Tim's permission.
 
+## Third build: how much homework does a profile need?
+
+Tim agreed the code part of the hidden homework test (mark-26). No Claude runs. Claude reads records only if Tim agrees to that later.
+
+### Design, fixed before the first full run
+
+- **A year group:** 300 invented pupils with six homeworks in each subject. Code writes the marked records. There are no pages.
+- **Questions:** each new question copies one of our 19 questions, with its possible mistakes and its rates from the 24 ordinary pupils in the key.
+  The rates change a little for each new question. A habit can show only where the question allows that mistake. A blank can be anywhere.
+- **Pupils:** 150 have a habit in both subjects: 50 weak (10% of the possible questions), 50 medium (20%) and 50 strong (35%).
+  One in five of these habits stops after homework 3. Of the other 150, 30 have a strong habit in one subject only.
+  The habits are the five mistakes that both subjects share: slip, blank, stopped early, additive, sign.
+- **Wrong names:** 5% of the mistakes in maths and 23% in science get another name. A blank keeps its name.
+- **Read and hidden:** a rule reads the first 1, 2, 3 or 4 homeworks in each subject. Homeworks 5 and 6 stay hidden.
+- **Rules to compare:**
+  1. *Three answers*: at least three answers with the same mistake, from both subjects. The profile in the app uses this limit today.
+  2. *Class, together*: more of a mistake than the class makes on the same questions. Both subjects count as one sum.
+  3. *Class, each subject*: as 2, but each subject alone must stand out. The weaker subject decides.
+  4. *Class, seen again*: as 2, but the first and the second half of the homeworks must each stand out.
+- **No fitting to the test:** 20 year groups set the limits of rules 2 to 4, and 20 others test them. The limit lets 5% of the mixed records
+  through, because a school can also make mixed records. A school cannot know the truth.
+- **Pass level:** a claim for at most 5% of the mixed records, and at least 80% of the medium habits found.
+- **Also measured:** claims for pupils with no habit in both subjects, the share of true claims, and the hidden homeworks. For those, count how often
+  the claimed mistake comes back, against the number for the class. Chance gives 1.0.
+- **Harder conditions, after the main run:** twice as many wrong names, and pupils who each have their own mix of mistakes in each subject.
+
 ## Later
 
 - A profile over more homeworks, where a claim must appear again in new work.
