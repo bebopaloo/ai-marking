@@ -6,7 +6,6 @@ import pytest
 from marking.contracts import Subject, Theme
 from marking.year_group import (
     HABITS,
-    HOMEWORKS,
     MAIN,
     RULES,
     Learner,
@@ -17,6 +16,8 @@ from marking.year_group import (
     make_learners,
     make_year,
     mix,
+    real_class,
+    render,
     run_world,
     seen_again,
     surprise,
@@ -56,7 +57,7 @@ def test_a_habit_shows_only_where_the_question_allows_it():
 def test_the_same_seed_gives_the_same_year():
     first, second = (make_year(random.Random(3), MAIN) for _ in range(2))
     assert first == second
-    assert all(len(p.counts[s]) == HOMEWORKS for p in first for s in Subject)
+    assert all(len(p.counts[s]) == MAIN.homeworks for p in first for s in Subject)
 
 
 def test_a_habit_that_stops_leaves_the_later_homeworks():
@@ -108,7 +109,7 @@ def test_the_limit_lets_one_in_twenty_through():
 
 
 def test_the_usual_number_is_the_mean_of_the_class():
-    learners = [Learner(1.0, counts=record([n] * HOMEWORKS, [0] * HOMEWORKS)) for n in (1, 3)]
+    learners = [Learner(1.0, counts=record([n] * MAIN.homeworks, [0] * MAIN.homeworks)) for n in (1, 3)]
     assert usual_of(learners)[M][0][SLIP] == 2
 
 
@@ -118,3 +119,10 @@ def test_a_run_gives_a_row_for_each_rule_and_size():
     assert all(0 <= r.mixed <= 1 and 0 <= r.true_claims <= 1 for r in rows)
     strong = {(r.rule, r.homeworks): r.strong for r in rows}
     assert strong["Class, together", 4] > strong["Class, together", 1]
+    assert "Conditions: small" in render(rows)
+
+
+def test_the_best_rule_reads_the_class_that_claude_marked():
+    everyone, nobody = real_class(0.0), real_class(100.0)
+    assert Theme.BLANK in everyone["p04"] and nobody == {}
+    assert not {"p01", "p13"} & set(everyone)  # Their papers have no marks.

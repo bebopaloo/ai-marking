@@ -255,8 +255,28 @@ Tim agreed the code part of the hidden homework test (mark-26). No Claude runs. 
   the claimed mistake comes back, against the number for the class. Chance gives 1.0.
 - **Harder conditions, after the main run:** twice as many wrong names, and pupils who each have their own mix of mistakes in each subject.
 
+### Results
+
+- **No rule meets the pass level.** The best is *class, each subject*. With four homeworks in each subject it finds 39% of the medium habits
+  and 68% of the strong ones. Of its claims, 95% are true. A pupil with no habit gets a claim in 1% of the cases.
+- ***Three answers* gets worse with more homework:** a claim for 34% of the pupils with no habit after one homework, and 90% after four.
+- **Blank answers work:** 80% of the medium and strong habits after two homeworks in each subject, and 92% after four. Sign errors: 35% after four.
+- **Seen again** does not help. It throws away half of the information for each decision.
+- **Hidden homeworks:** the claims of *class, each subject* come back 3.6 times as often as in the class. *Three answers*: 1.3 times.
+- **Fault in the design:** the mixed records overstate chance, because two pupils in one record can have the same habit.
+  At a 5% limit on mixed records, only 1% to 2% of the pupils with no habit get a claim.
+- **Harder conditions:** the order of the rules stays the same. The best rule finds 34% of the medium habits in both cases.
+- **Added after the main result:** limits from pupils with no habit (50% of the medium habits after four homeworks), and 12 homeworks (60%).
+  With both, *class, together* finds 81% after six homeworks, with a claim for 5% of the pupils with no habit. But 25% of the pupils with
+  a habit in one subject also get a claim, and a school cannot set limits in this way.
+- **The class that Claude marked:** the best rule makes four claims: p02 slips, p04 blanks, p17 additive and p23 blanks. It misses p05.
+  It cannot see p03, because that habit has a different name in each subject.
+- The earlier quick simulation was too optimistic. It let every question show every habit.
+- Code: `src/marking/year_group.py`. Report: `docs/year-group-report.md`. The app did not change.
+- **Next, only if Tim agrees:** code chooses the claims with *class, each subject*, and Claude writes the words.
+
 ## Later
 
-- A profile over more homeworks, where a claim must appear again in new work.
+- The hidden homework test on real data. Check the terms of TIMSS before any download.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.

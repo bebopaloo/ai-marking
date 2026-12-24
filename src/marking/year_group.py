@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import math
+import os
 import random
 from collections import Counter
 from collections.abc import Callable
@@ -20,14 +21,11 @@ from pydantic import BaseModel
 
 from marking import mock_class, science_class
 from marking.contracts import AnswerKey, Subject, Theme
-from marking.profile import MAX_CLAIMS, MIN_EVIDENCE, ROOT, ClaimKind
+from marking.profile import MAX_CLAIMS, MIN_EVIDENCE, ROOT, ClaimKind, load_homeworks, marked_pupils
 from marking.profile_eval import KEYS
 
 SEED = 2029
-HOMEWORKS = 6
-READ = (1, 2, 3, 4)
-HIDDEN = (4, 5)  # Counted from 0: homeworks 5 and 6.
-STOPS_AFTER = 3
+HIDDEN = 2  # The last homeworks of each subject.
 HABITS = (Theme.SLIP, Theme.BLANK, Theme.STOPPED_EARLY, Theme.ADDITIVE, Theme.SIGN)
 STRENGTHS = {"weak": 0.10, "medium": 0.20, "strong": 0.35}
 WRONG_NAME = {Subject.MATHS: 0.05, Subject.SCIENCE: 0.23}
@@ -48,6 +46,13 @@ class World:
     name: str = "main"
     wrong_names: float = 1.0
     own_mix: bool = False  # Each pupil has their own mix of mistakes in each subject.
+    read: tuple[int, ...] = (1, 2, 3, 4)
+    known_truth: bool = False  # The pupils with no habit set the limits. A school cannot do this.
+    planned: bool = True  # Fixed before the first run.
+
+    @property
+    def homeworks(self) -> int:
+        return max(self.read) + HIDDEN
 
 
 MAIN = World()
@@ -55,6 +60,11 @@ WORLDS = [
     MAIN,
     World("twice as many wrong names", wrong_names=2.0),
     World("each pupil has their own mix of mistakes", own_mix=True),
+    World("the limits come from pupils with no habit", known_truth=True, planned=False),
+    World("more homeworks", read=(6, 9, 12), planned=False),
+    World(
+        "more homeworks, limits from pupils with no habit", read=(6, 9, 12), known_truth=True, planned=False
+    ),
 ]
 
 
@@ -115,7 +125,7 @@ def make_learners(rng: random.Random) -> list[Learner]:
 def make_year(rng: random.Random, world: World) -> list[Learner]:
     learners = make_learners(rng)
     for subject in Subject:
-        homeworks = [make_homework(rng, subject) for _ in range(HOMEWORKS)]
+        homeworks = [make_homework(rng, subject) for _ in range(world.homeworks)]
         usual: Counter = Counter()
         for homework in homeworks:
             for rates, _ in homework:
@@ -127,7 +137,7 @@ def make_year(rng: random.Random, world: World) -> list[Learner]:
             taste = {t: rng.gammavariate(3, 1 / 3) if world.own_mix else 1.0 for t in usual}
             one.counts[subject] = []
             for number, homework in enumerate(homeworks):
-                active = subject in one.subjects and (one.lasts or number < STOPS_AFTER)
+                active = subject in one.subjects and (one.lasts or number < world.homeworks // 2)
                 seen: Counter = Counter()
                 for rates, possible in homework:
                     theme = None
@@ -154,7 +164,7 @@ def usual_of(learners: list[Learner]) -> Usual:
     usual: Usual = {}
     for subject in Subject:
         usual[subject] = []
-        for number in range(HOMEWORKS):
+        for number in range(len(learners[0].counts[subject])):
             total: Counter = Counter()
             for one in learners:
                 total.update(one.counts[subject][number])
@@ -224,6 +234,9 @@ RULES: dict[str, Rule] = {
 }
 
 
+BEST = "Class, each subject"  # It finds the most medium habits in the main run.
+
+
 def scores_of(rule: Rule, record: Record, usual: Usual, read: range) -> list[tuple[float, Theme]]:
     return sorted(((rule(record, usual, read, t), t) for t in HABITS), reverse=True)
 
@@ -255,6 +268,8 @@ class Tally(BaseModel):
     one_subject_claimed: int = 0
     habits: dict[str, int] = {}
     found: dict[str, int] = {}
+    kinds: dict[str, int] = {}  # The medium and strong habits, by the kind of mistake.
+    kinds_found: dict[str, int] = {}
     claims: int = 0
     true_claims: int = 0
     back_seen: float = 0
@@ -270,15 +285,17 @@ class Tally(BaseModel):
             )
 
 
-def mixed_scores(world: World, seed: str) -> dict[tuple[str, int], list[float]]:
-    """The best score of each mixed record in one year group. These set the limits."""
+def limit_scores(world: World, seed: str) -> dict[tuple[str, int], list[float]]:
+    """The best score of each record that sets the limits: the mixed records of one year group."""
     rng = random.Random(seed)
     learners = make_year(rng, world)
     usual, records = usual_of(learners), mix(rng, learners)
+    if world.known_truth:
+        records = [one.counts for one in learners if not one.habit]
     return {
         (name, n): [scores_of(rule, r, usual, range(n))[0][0] for r in records]
         for name, rule in RULES.items()
-        for n in READ
+        for n in world.read
     }
 
 
@@ -286,7 +303,7 @@ def test_group(world: World, limits: dict[tuple[str, int], float], seed: str) ->
     rng = random.Random(seed)
     learners = make_year(rng, world)
     usual, records = usual_of(learners), mix(rng, learners)
-    result = {}
+    result, hidden = {}, range(world.homeworks - HIDDEN, world.homeworks)
     for (name, n), limit in limits.items():
         rule, read, t = RULES[name], range(n), Tally(habits=dict.fromkeys(STRENGTHS, 0), found={})
         t.mixed = len(records)
@@ -296,6 +313,9 @@ def test_group(world: World, limits: dict[tuple[str, int], float], seed: str) ->
             if habit:
                 t.habits[one.strength] += 1
                 t.found[one.strength] = t.found.get(one.strength, 0) + (habit in claims)
+                if one.strength != "weak":
+                    t.kinds[habit] = t.kinds.get(habit, 0) + 1
+                    t.kinds_found[habit] = t.kinds_found.get(habit, 0) + (habit in claims)
             elif one.subjects:
                 t.one_subject += 1
                 t.one_subject_claimed += bool(claims)
@@ -306,9 +326,9 @@ def test_group(world: World, limits: dict[tuple[str, int], float], seed: str) ->
                 t.claims += 1
                 t.true_claims += claim == habit
                 for s in Subject:
-                    seen = sum(one.counts[s][h][claim] for h in HIDDEN)
+                    seen = sum(one.counts[s][h][claim] for h in hidden)
                     expected = level(one.counts, usual, s, read, claim) * sum(
-                        usual[s][h][claim] for h in HIDDEN
+                        usual[s][h][claim] for h in hidden
                     )
                     t.back_seen += seen
                     t.back_expected += expected
@@ -338,6 +358,7 @@ class Row(BaseModel):
     true_claims: float
     comes_back: float
     false_comes_back: float
+    kinds: dict[str, float]
     passes: bool
 
 
@@ -349,7 +370,7 @@ def run_world(world: World, groups: int = GROUPS, pool: ProcessPoolExecutor | No
     each = pool.map if pool else map
     pooled: dict[tuple[str, int], list[float]] = {}
     for found in each(
-        partial(mixed_scores, world), [f"{SEED}-{world.name}-limit-{i}" for i in range(groups)]
+        partial(limit_scores, world), [f"{SEED}-{world.name}-limit-{i}" for i in range(groups)]
     ):
         for case, scores in found.items():
             pooled.setdefault(case, []).extend(scores)
@@ -382,6 +403,7 @@ def run_world(world: World, groups: int = GROUPS, pool: ProcessPoolExecutor | No
                 true_claims=share(t.true_claims, t.claims),
                 comes_back=share(t.back_seen, t.back_expected),
                 false_comes_back=share(t.false_back_seen, t.false_back_expected),
+                kinds={h: share(t.kinds_found.get(h, 0), t.kinds[h]) for h in HABITS},
                 # The limits come from other groups, so allow half a point for rounding.
                 passes=mixed <= CHANCE + 0.005 and found["medium"] >= FOUND,
             )
@@ -409,8 +431,10 @@ def render(rows: list[Row]) -> str:
         '"No habit" and "Habit in one subject" show pupils who should get no claim.',
         '"Comes back" compares the claimed mistake in the hidden homeworks with the class. Chance gives 1.0.',
     ]
+    planned = {w.name for w in WORLDS if w.planned}
     for world in dict.fromkeys(r.world for r in rows):
-        text += ["", f"## Conditions: {world}", "", HEAD]
+        late = [] if world in planned else ["", "We added this check after we saw the main result."]
+        text += ["", f"## Conditions: {world}", *late, "", HEAD]
         for r in (r for r in rows if r.world == world):
             rates = (r.mixed, r.no_habit, r.one_subject, r.weak, r.medium, r.strong, r.true_claims)
             text.append(
@@ -418,7 +442,37 @@ def render(rows: list[Row]) -> str:
                 + " | ".join(f"{100 * x:.0f}%" for x in rates)
                 + f" | {r.comes_back:.1f} | {r.false_comes_back:.1f} | {'yes' if r.passes else 'no'} |"
             )
+    text += ["", "## Medium and strong habits found, by the kind of mistake", ""]
+    text += [
+        "| Conditions | Rule | Homeworks | " + " | ".join(HABITS) + " |",
+        "|---" * (3 + len(HABITS)) + "|",
+    ]
+    for r in rows:
+        if r.rule == BEST:
+            text.append(
+                f"| {r.world} | {r.rule} | {r.homeworks} | "
+                + " | ".join(f"{100 * r.kinds[h]:.0f}%" for h in HABITS)
+                + " |"
+            )
     return "\n".join(text) + "\n"
+
+
+def real_class(limit: float) -> dict[str, list[Theme]]:
+    """What the best rule says about the class that Claude marked, with one homework in each subject."""
+    homeworks = load_homeworks()
+    learners = {
+        p: Learner(
+            1.0,
+            counts={
+                s: [Counter(a.theme for a in r.answers if a.pupil_id == p and a.theme and not a.flag)]
+                for s, r in homeworks.items()
+            },
+        )
+        for p in marked_pupils(homeworks)[0]
+    }
+    usual, rule = usual_of(list(learners.values())), RULES[BEST]
+    found = {p: claims_of(scores_of(rule, x.counts, usual, range(1)), limit) for p, x in learners.items()}
+    return {p: claims for p, claims in found.items() if claims}
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -427,7 +481,7 @@ def main(argv: list[str] | None = None) -> None:
         "--main-only", action="store_true", help="skip the harder conditions, and write no report"
     )
     args = parser.parse_args(argv)
-    with ProcessPoolExecutor(max_workers=4) as pool:
+    with ProcessPoolExecutor(max_workers=max(2, (os.cpu_count() or 4) // 2)) as pool:
         rows = [
             row for world in WORLDS[: 1 if args.main_only else None] for row in run_world(world, GROUPS, pool)
         ]
@@ -436,6 +490,8 @@ def main(argv: list[str] | None = None) -> None:
         body = ",\n".join(r.model_dump_json() for r in rows)
         (ROOT / "docs/year-group-report.json").write_text(f"[\n{body}\n]\n", encoding="utf-8")
     print(render(rows))
+    first = next(r for r in rows if r.rule == BEST and r.homeworks == 1)
+    print("The class that Claude marked:", {p: [*map(str, c)] for p, c in real_class(first.limit).items()})
 
 
 if __name__ == "__main__":
