@@ -4,36 +4,33 @@ from __future__ import annotations
 
 import argparse
 import json
-from collections import Counter
 from pathlib import Path
 
 from pydantic import BaseModel, TypeAdapter
 
+from marking.class_rule import enough
 from marking.contracts import (
     AnswerKey,
     Claim,
     ClaimCheck,
-    ClaimKind,
     ProfileRecord,
     PupilAnswer,
     Subject,
-    Theme,
+    WrittenProfile,
 )
 from marking.profile import (
     DATA,
     ROOT,
     Homeworks,
-    answers_of,
-    claim_faults,
-    enough,
     full_marks,
-    has_need,
     keep_claims,
     load_homeworks,
-    load_profiles,
+    load_limit,
     load_records,
+    load_words,
+    mixed_pairs,
     place,
-    usable,
+    with_claim,
 )
 
 KEYS = {Subject.MATHS: ROOT / "data/class/key.json", Subject.SCIENCE: ROOT / "data/science/key.json"}
@@ -42,7 +39,7 @@ WRITTEN = {
     Subject.SCIENCE: ROOT / "data/science/answers.json",
 }
 PLANNED = {"p02": "Small slips", "p03": "No working, no reason", "p04": "Last questions blank", "p05": "Adds"}
-TOO_FEW = "p06"  # One unusual method in each subject. That is not enough for a claim.
+DESIGNED = {*PLANNED, "p06"}  # p06 has one unusual method in each subject. That is not enough for a claim.
 CHECK_PROMPT = """\
 You check claims about pupils' homework. Another writer made each claim and cited answers as evidence for it.
 
@@ -51,7 +48,7 @@ You check claims about pupils' homework. Another writer made each claim and cite
    that the pupil wrote. An empty list means that the pupil left the question blank.
 3. For each claim and each cited answer, decide from the lines alone: does this answer show what the claim
    says? Work out the correct answer yourself. `shows` is false if the answer shows a different mistake, or no
-   mistake. For a claim of kind `strength`, `shows` is true if the answer is right and shows the strength.
+   mistake.
 4. For each claim, set `general` to true if the claim would fit almost any pupil who lost some marks.
 5. Write a JSON list to `checks.json`, with one object for each claim, in the same order:
    `{"record": ..., "claim": ..., "evidence": [...], "general": ..., "reason": ...}`. Each entry of `evidence`
@@ -73,21 +70,16 @@ class Rate(BaseModel):
 
 class Report(BaseModel):
     model: str
-    records: int
-    claims_written: int
-    claims_dropped: int
-    drop_reasons: dict[str, int]
-    needs_kept: int
-    strengths_kept: int
-    both_runs: Rate
+    limit: float
     planned: dict[str, bool]
-    need_where_too_few: bool
-    ordinary_with_need: Rate
-    mixed_with_need: Rate
-    mixed_ordinary_with_need: Rate
-    need_answers_with_mistake: Rate
-    need_answers_with_named_mistake: Rate
-    strength_answers_with_full_marks: Rate
+    ordinary_with_claim: Rate
+    pairs_with_claim: Rate
+    ordinary_pairs_with_claim: Rate
+    written: int
+    removed: int
+    answers_that_show: Rate
+    answers_that_show_mixed: Rate
+    answers_in_key: Rate
     checked_evidence: Rate | None = None
     checked_evidence_mixed: Rate | None = None
     checked_general: Rate | None = None
@@ -100,79 +92,66 @@ def who(record: ProfileRecord, subject: Subject) -> str:
 def evaluate(
     homeworks: Homeworks,
     records: list[ProfileRecord],
-    runs: list[dict],
+    words: dict[str, WrittenProfile],
+    limit: float,
     keys: dict[Subject, AnswerKey],
     checks: list[ClaimCheck] | None = None,
 ) -> Report:
-    full, kept = full_marks(homeworks), keep_claims(homeworks, records, runs)
+    full, kept = full_marks(homeworks), keep_claims(homeworks, records, words, limit)
     entry = {(s, e.pupil_id, e.question_id): e for s, key in keys.items() for e in key.entries}
     habit = {
         (s, p.pupil_id): {(s, q) for q in p.question_ids} for s, key in keys.items() for p in key.patterns
     }
-    written, reasons, first_usable = 0, Counter(), 0
-    for record in records:
-        answers = answers_of(homeworks, record)
-        for run in runs:
-            for claim in run[record.code].claims:
-                written += 1
-                if faults := claim_faults(claim, answers, full):
-                    reasons[faults[0].split(":")[0]] += 1
-        first_usable += len(usable(runs[0][record.code], answers, full))
-
     real = {r.maths: kept[r.code] for r in records if not r.mixed}
-    mixed = [kept[r.code] for r in records if r.mixed]
-    designed = {*PLANNED, TOO_FEW}
-    mixed_ordinary = [kept[r.code] for r in records if r.mixed and not {r.maths, r.science} & designed]
+    is_mixed = {r.code: r.mixed for r in records}
 
     def finds(pupil: str) -> bool:
         habits = habit[Subject.MATHS, pupil] | habit[Subject.SCIENCE, pupil]
-        return any(
-            c.kind == ClaimKind.NEED and enough({place(e) for e in c.evidence} & habits) for c in real[pupil]
-        )
+        return any(enough({place(e) for e in c.evidence} & habits) for c in real[pupil])
 
-    def rate(claims: list[Claim]) -> Rate:
-        return Rate(hit=sum(map(has_need, claims)), of=len(claims))
+    def shown(mixed_ones: bool) -> Rate:
+        seen = [
+            e.shows
+            for w in words.values()
+            if is_mixed[w.record] == mixed_ones
+            for c in w.claims
+            for e in c.evidence
+        ]
+        return Rate(hit=sum(seen), of=len(seen))
 
-    has_mistake, named, need_total, strong, strong_total = 0, 0, 0, 0, 0
+    in_key = []
     for record in records:
         for claim in kept[record.code]:
             for cited in claim.evidence:
                 e = entry[cited.subject, who(record, cited.subject), cited.question_id]
-                lost = e.expected_marks < full[place(cited)] or e.theme == Theme.NO_WORKING
-                if claim.kind == ClaimKind.NEED:
-                    need_total += 1
-                    has_mistake += lost
-                    named += lost and e.theme in claim.mistakes
-                else:
-                    strong_total += 1
-                    strong += e.expected_marks == full[place(cited)]
-    claims = [c for cs in kept.values() for c in cs]
+                in_key.append(e.expected_marks < full[place(cited)] and e.theme == claim.mistake)
+
+    pairs = mixed_pairs(homeworks)
+    ordinary_pairs = [r for r in pairs if not {r.maths, r.science} & DESIGNED]
+    ordinary = [claims for p, claims in real.items() if p not in DESIGNED]
+    written = sum(len(w.claims) for w in words.values())
     report = Report(
-        model=", ".join(sorted({p.model for run in runs for p in run.values()})),
-        records=len(records),
-        claims_written=written,
-        claims_dropped=sum(reasons.values()),
-        drop_reasons=dict(reasons.most_common()),
-        needs_kept=sum(c.kind == ClaimKind.NEED for c in claims),
-        strengths_kept=sum(c.kind == ClaimKind.STRENGTH for c in claims),
-        both_runs=Rate(hit=len(claims), of=first_usable),
+        model=", ".join(sorted({w.model for w in words.values()})),
+        limit=limit,
         planned={p: finds(p) for p in PLANNED},
-        need_where_too_few=has_need(real[TOO_FEW]),
-        ordinary_with_need=rate([c for p, c in real.items() if p not in designed]),
-        mixed_with_need=rate(mixed),
-        mixed_ordinary_with_need=rate(mixed_ordinary),
-        need_answers_with_mistake=Rate(hit=has_mistake, of=need_total),
-        need_answers_with_named_mistake=Rate(hit=named, of=need_total),
-        strength_answers_with_full_marks=Rate(hit=strong, of=strong_total),
+        ordinary_with_claim=Rate(hit=sum(map(bool, ordinary)), of=len(ordinary)),
+        pairs_with_claim=Rate(hit=len(with_claim(homeworks, pairs, limit)), of=len(pairs)),
+        ordinary_pairs_with_claim=Rate(
+            hit=len(with_claim(homeworks, ordinary_pairs, limit)), of=len(ordinary_pairs)
+        ),
+        written=written,
+        removed=written - sum(map(len, kept.values())),
+        answers_that_show=shown(False),
+        answers_that_show_mixed=shown(True),
+        answers_in_key=Rate(hit=sum(in_key), of=len(in_key)),
     )
     if checks:
-        is_mixed = {r.code: r.mixed for r in records}
 
-        def shown(mixed_ones: bool) -> Rate:
+        def checked(mixed_ones: bool) -> Rate:
             seen = [e.shows for c in checks if is_mixed[c.record] == mixed_ones for e in c.evidence]
             return Rate(hit=sum(seen), of=len(seen))
 
-        report.checked_evidence, report.checked_evidence_mixed = shown(False), shown(True)
+        report.checked_evidence, report.checked_evidence_mixed = checked(False), checked(True)
         report.checked_general = Rate(hit=sum(c.general for c in checks), of=len(checks))
     return report
 
@@ -183,29 +162,25 @@ def render(r: Report) -> str:
         for pupil, name in PLANNED.items()
     )
     rows = [
-        ("Claims in both runs together", r.claims_written),
-        ("Claims that code dropped", r.claims_dropped),
-        ("Usable claims of run 1 that run 2 also makes", r.both_runs),
-        ("Needs that are left", r.needs_kept),
-        ("Strengths that are left", r.strengths_kept),
-        ("Ordinary pupils with a need", r.ordinary_with_need),
-        ("Mixed records with a need", r.mixed_with_need),
-        ("Mixed records of two ordinary pupils, with a need", r.mixed_ordinary_with_need),
-        ("A need for the pupil with too few examples", "yes" if r.need_where_too_few else "no"),
-        ("Cited answers of a need with a mistake in the key", r.need_answers_with_mistake),
-        ("Cited answers of a need with the named mistake in the key", r.need_answers_with_named_mistake),
-        ("Cited answers of a strength with full marks in the key", r.strength_answers_with_full_marks),
+        ("Pupils with no planned habit who get a claim", r.ordinary_with_claim),
+        ("Mixed pairs that get a claim", r.pairs_with_claim),
+        ("The same, but only two pupils with no planned habit", r.ordinary_pairs_with_claim),
+        ("Claims that Claude wrote, real and mixed records", r.written),
+        ("Claims that fell after Claude took answers away", r.removed),
+        ("Real records: chosen answers that show the mistake, says Claude", r.answers_that_show),
+        ("Mixed records: chosen answers that show the mistake, says Claude", r.answers_that_show_mixed),
+        ("Cited answers with the same mistake in the key", r.answers_in_key),
         ("Separate check, real records: the answer shows the claim", r.checked_evidence or "not done"),
         ("Separate check, mixed records: the answer shows the claim", r.checked_evidence_mixed or "not done"),
         ("Separate check: the claim is too general", r.checked_general or "not done"),
     ]
     table = "\n".join(f"| {name} | {value} |" for name, value in rows)
-    reasons = "\n".join(f"- {n}: {reason}" for reason, n in r.drop_reasons.items()) or "- None"
     return f"""# Report on the profiles
 
-Made by `python -m marking.profile_eval`. Model: {r.model}. {r.records} records, two runs.
+Made by `python -m marking.profile_eval`. Code picks the claims, with limit {r.limit}. {r.model} writes the words.
 
-A mixed record joins the maths of one pupil with the science of another pupil. A need there is chance.
+A mixed pair joins the maths of one pupil with the science of another pupil. A claim there is chance.
+Code tests all the pairs. Claude also writes words for saved mixed records, and does not know it.
 
 ## Planned habits
 
@@ -218,10 +193,6 @@ A mixed record joins the maths of one pupil with the science of another pupil. A
 | Measure | Result |
 |---|---|
 {table}
-
-## Why code dropped claims
-
-{reasons}
 """
 
 
@@ -237,7 +208,6 @@ def write_check_job(homeworks: Homeworks, kept: dict[str, list[Claim]], records:
         {
             "record": code,
             "claim": i,
-            "kind": c.kind,
             "title": c.title,
             "text": c.text,
             "evidence": [
@@ -265,16 +235,18 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--check-job", type=Path, help="write the job for the separate check here, and stop")
     args = parser.parse_args(argv)
     homeworks, records = load_homeworks(), load_records()
-    runs = load_profiles(DATA / "runs")
+    words, limit = load_words(), load_limit()
     if args.check_job:
         by_code = {r.code: r for r in records}
-        count = write_check_job(homeworks, keep_claims(homeworks, records, runs), by_code, args.check_job)
+        count = write_check_job(
+            homeworks, keep_claims(homeworks, records, words, limit), by_code, args.check_job
+        )
         print(f"Wrote {count} claims to {args.check_job}")
         return
     keys = {s: AnswerKey.model_validate_json(path.read_bytes()) for s, path in KEYS.items()}
     path = DATA / "checks.json"
     checks = TypeAdapter(list[ClaimCheck]).validate_json(path.read_bytes()) if path.exists() else None
-    report = evaluate(homeworks, records, runs, keys, checks)
+    report = evaluate(homeworks, records, words, limit, keys, checks)
     (ROOT / "docs/profile-report.md").write_text(render(report), encoding="utf-8")
     (ROOT / "docs/profile-report.json").write_text(report.model_dump_json(indent=1) + "\n", encoding="utf-8")
     print(render(report))

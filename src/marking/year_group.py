@@ -12,7 +12,6 @@ import math
 import os
 import random
 from collections import Counter
-from collections.abc import Callable
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass, field
 from functools import cache, partial
@@ -20,23 +19,36 @@ from functools import cache, partial
 from pydantic import BaseModel
 
 from marking import mock_class, science_class
+from marking.class_rule import (
+    HABITS,
+    MIN_EVIDENCE,
+    Counts,
+    Record,
+    Rule,
+    Usual,
+    claims_of,
+    each_subject,
+    each_with_three,
+    level,
+    parts,
+    scores_of,
+    surprise,
+    usual_of,
+)
 from marking.contracts import AnswerKey, Subject, Theme
-from marking.profile import MAX_CLAIMS, MIN_EVIDENCE, ROOT, ClaimKind, load_homeworks, marked_pupils
+from marking.profile import ROOT
 from marking.profile_eval import KEYS
 
 SEED = 2029
 HIDDEN = 2  # The last homeworks of each subject.
-HABITS = (Theme.SLIP, Theme.BLANK, Theme.STOPPED_EARLY, Theme.ADDITIVE, Theme.SIGN)
 STRENGTHS = {"weak": 0.10, "medium": 0.20, "strong": 0.35}
 WRONG_NAME = {Subject.MATHS: 0.05, Subject.SCIENCE: 0.23}
 CHANCE = 0.05
 FOUND = 0.80
 GROUPS = 20
-MOST = MAX_CLAIMS[ClaimKind.NEED]
 DESIGNED = {f"p0{i}" for i in range(1, 7)}
 
 Rates = dict[Theme, float]
-Counts = list[Counter]  # One counter of mistakes for each homework.
 
 
 @dataclass(frozen=True)
@@ -156,47 +168,6 @@ def make_year(rng: random.Random, world: World) -> list[Learner]:
 
 # The rules. Each gives a score for one mistake, and a claim needs a score above the limit of the rule.
 
-Record = dict[Subject, Counts]
-Usual = dict[Subject, Counts]  # The mean number of each mistake for one pupil, in each homework.
-
-
-def usual_of(learners: list[Learner]) -> Usual:
-    usual: Usual = {}
-    for subject in Subject:
-        usual[subject] = []
-        for number in range(len(learners[0].counts[subject])):
-            total: Counter = Counter()
-            for one in learners:
-                total.update(one.counts[subject][number])
-            usual[subject].append(Counter({t: n / len(learners) for t, n in total.items()}))
-    return usual
-
-
-def level(record: Record, usual: Usual, subject: Subject, read: range, theme: Theme) -> float:
-    """How many mistakes of other kinds the pupil makes, against the class. Near 1 with few answers."""
-    mine = sum(n for h in read for t, n in record[subject][h].items() if t != theme)
-    theirs = sum(n for h in read for t, n in usual[subject][h].items() if t != theme)
-    return (mine + 3) / (theirs + 3)
-
-
-def surprise(seen: int, expected: float) -> float:
-    """Minus the log of the chance to see this many or more, if the pupil is like the class."""
-    if seen == 0 or expected <= 0:
-        return 0.0
-    below = sum(math.exp(-expected) * expected**k / math.factorial(k) for k in range(seen))
-    return -math.log(max(1e-12, 1 - below))
-
-
-def parts(record: Record, usual: Usual, read: range, theme: Theme) -> dict[Subject, tuple[int, float]]:
-    """In each subject: the number seen, and the number expected for this pupil."""
-    return {
-        s: (
-            sum(record[s][h][theme] for h in read),
-            level(record, usual, s, read, theme) * sum(usual[s][h][theme] for h in read),
-        )
-        for s in Subject
-    }
-
 
 def three_answers(record: Record, usual: Usual, read: range, theme: Theme) -> float:
     seen = [n for n, _ in parts(record, usual, read, theme).values()]
@@ -210,10 +181,6 @@ def together(record: Record, usual: Usual, read: range, theme: Theme) -> float:
     return surprise(sum(n for n, _ in found), sum(e for _, e in found))
 
 
-def each_subject(record: Record, usual: Usual, read: range, theme: Theme) -> float:
-    return min(surprise(n, e) if n > e else 0.0 for n, e in parts(record, usual, read, theme).values())
-
-
 def seen_again(record: Record, usual: Usual, read: range, theme: Theme) -> float:
     if len(read) < 2 or not together(record, usual, read, theme):
         return 0.0
@@ -225,24 +192,17 @@ def seen_again(record: Record, usual: Usual, read: range, theme: Theme) -> float
     return min(scores)
 
 
-Rule = Callable[[Record, Usual, range, Theme], float]
+APP_RULE = "Class, and three answers"  # Added later: "Class, each subject", with a floor of three answers.
 RULES: dict[str, Rule] = {
     "Three answers": three_answers,
     "Class, together": together,
     "Class, each subject": each_subject,
     "Class, seen again": seen_again,
+    APP_RULE: each_with_three,
 }
 
 
 BEST = "Class, each subject"  # It finds the most medium habits in the main run.
-
-
-def scores_of(rule: Rule, record: Record, usual: Usual, read: range) -> list[tuple[float, Theme]]:
-    return sorted(((rule(record, usual, read, t), t) for t in HABITS), reverse=True)
-
-
-def claims_of(scores: list[tuple[float, Theme]], limit: float) -> list[Theme]:
-    return [t for score, t in scores[:MOST] if score > limit]
 
 
 def mix(rng: random.Random, learners: list[Learner]) -> list[Record]:
@@ -289,7 +249,7 @@ def limit_scores(world: World, seed: str) -> dict[tuple[str, int], list[float]]:
     """The best score of each record that sets the limits: the mixed records of one year group."""
     rng = random.Random(seed)
     learners = make_year(rng, world)
-    usual, records = usual_of(learners), mix(rng, learners)
+    usual, records = usual_of([one.counts for one in learners]), mix(rng, learners)
     if world.known_truth:
         records = [one.counts for one in learners if not one.habit]
     return {
@@ -302,7 +262,7 @@ def limit_scores(world: World, seed: str) -> dict[tuple[str, int], list[float]]:
 def test_group(world: World, limits: dict[tuple[str, int], float], seed: str) -> dict[tuple[str, int], Tally]:
     rng = random.Random(seed)
     learners = make_year(rng, world)
-    usual, records = usual_of(learners), mix(rng, learners)
+    usual, records = usual_of([one.counts for one in learners]), mix(rng, learners)
     result, hidden = {}, range(world.homeworks - HIDDEN, world.homeworks)
     for (name, n), limit in limits.items():
         rule, read, t = RULES[name], range(n), Tally(habits=dict.fromkeys(STRENGTHS, 0), found={})
@@ -428,6 +388,7 @@ def render(rows: list[Row]) -> str:
         f"Each result covers {GROUPS} invented year groups of 300 pupils. Other groups set the limits.",
         "The rule passes if at most 5% of the mixed records get a claim, "
         "and it finds at least 80% of the medium habits.",
+        f'We added the rule "{APP_RULE}" after we saw the results of the others. The app uses it.',
         '"No habit" and "Habit in one subject" show pupils who should get no claim.',
         '"Comes back" compares the claimed mistake in the hidden homeworks with the class. Chance gives 1.0.',
     ]
@@ -448,31 +409,13 @@ def render(rows: list[Row]) -> str:
         "|---" * (3 + len(HABITS)) + "|",
     ]
     for r in rows:
-        if r.rule == BEST:
+        if r.rule in (BEST, APP_RULE):
             text.append(
                 f"| {r.world} | {r.rule} | {r.homeworks} | "
                 + " | ".join(f"{100 * r.kinds[h]:.0f}%" for h in HABITS)
                 + " |"
             )
     return "\n".join(text) + "\n"
-
-
-def real_class(limit: float) -> dict[str, list[Theme]]:
-    """What the best rule says about the class that Claude marked, with one homework in each subject."""
-    homeworks = load_homeworks()
-    learners = {
-        p: Learner(
-            1.0,
-            counts={
-                s: [Counter(a.theme for a in r.answers if a.pupil_id == p and a.theme and not a.flag)]
-                for s, r in homeworks.items()
-            },
-        )
-        for p in marked_pupils(homeworks)[0]
-    }
-    usual, rule = usual_of(list(learners.values())), RULES[BEST]
-    found = {p: claims_of(scores_of(rule, x.counts, usual, range(1)), limit) for p, x in learners.items()}
-    return {p: claims for p, claims in found.items() if claims}
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -490,8 +433,6 @@ def main(argv: list[str] | None = None) -> None:
         body = ",\n".join(r.model_dump_json() for r in rows)
         (ROOT / "docs/year-group-report.json").write_text(f"[\n{body}\n]\n", encoding="utf-8")
     print(render(rows))
-    first = next(r for r in rows if r.rule == BEST and r.homeworks == 1)
-    print("The class that Claude marked:", {p: [*map(str, c)] for p, c in real_class(first.limit).items()})
 
 
 if __name__ == "__main__":

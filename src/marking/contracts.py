@@ -533,35 +533,33 @@ class Subject(StrEnum):
     SCIENCE = "science"
 
 
-class ClaimKind(StrEnum):
-    STRENGTH = "strength"
-    NEED = "need"
-
-
 class Cited(Model):
     subject: Subject
     question_id: str
-    note: str = Field(description="What in this answer shows the claim, or speaks against it")
+    note: str = Field(description="What the pupil did in this answer")
 
 
-class Claim(Model):
-    kind: ClaimKind
+class CheckedAnswer(Cited):
+    shows: bool = Field(description="Whether the lines of this answer show the mistake")
+
+
+class ClaimWords(Model):
+    """What the AI writes for one claim. Code picked the mistake and the answers."""
+
+    mistake: Theme
     title: str
     text: str = Field(description="For the teacher only. About the work, not about the person.")
-    mistakes: list[Theme] = Field(
-        default_factory=list, description="For a need: the names of the mistakes that the evidence carries"
-    )
-    evidence: list[Cited]
-    against: list[Cited] = Field(default_factory=list, description="Answers that do not fit the claim")
+    evidence: list[CheckedAnswer]
+    against: list[Cited]
     try_next: str = Field(description="One small thing that a teacher of either subject can do or ask")
 
 
-class Profile(Model):
-    """What one run says about one record."""
+class WrittenProfile(Model):
+    """The words for one record."""
 
     record: str = Field(description="The code of the record")
     model: str
-    claims: list[Claim]
+    claims: list[ClaimWords]
 
 
 class ProfileRecord(Model):
@@ -576,30 +574,38 @@ class ProfileRecord(Model):
         return self.maths != self.science
 
 
+class Claim(Model):
+    mistake: Theme
+    title: str
+    text: str
+    evidence: list[Cited] = Field(description="Code chose these answers, and the AI saw the mistake in each")
+    against: list[Cited] = Field(description="Classmates made this mistake here, and the pupil did not")
+    expected: dict[Subject, float] = Field(
+        description="How many of these mistakes the class makes, for a pupil with as many other mistakes"
+    )
+    try_next: str
+
+
 class PupilProfile(Model):
     pupil_id: str
-    claims: list[Claim] = Field(description="Both runs make these claims, and code checked the evidence")
-    class_count: list[int | None] = Field(
-        description="For each need: how many pupils have the same mistakes this often, in both subjects"
-    )
+    claims: list[Claim]
 
 
 class ProfileTest(Model):
-    """The same method on records that join the homeworks of two different pupils."""
+    """The same rule on the maths of each pupil with the science of every other pupil. Code only."""
 
     mixed: int
-    mixed_with_need: int
+    mixed_with_claim: int
     real: int
-    real_with_need: int
+    real_with_claim: int
 
 
 class Profiles(Model):
     model: str
-    runs: int
     profiles: list[PupilProfile]
     no_profile: list[str] = Field(description="Pupils with a paper that has no marks")
+    limit: float = Field(description="A claim needs a higher score than this. See class_rule.py.")
     test: ProfileTest
-    can_be_chance: bool = Field(description="Whether each need must say that it can be chance")
 
 
 class CitedCheck(Model):
