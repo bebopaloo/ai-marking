@@ -23,7 +23,7 @@ dist = root / "web" / "dist"
 faults = []
 
 files = {p.relative_to(dist).as_posix(): p for p in dist.rglob("*") if not p.is_dir()}
-needed = {"index.html", "whitepaper.html", "whitepaper.pdf", "data/results.json"}
+needed = {"index.html", "whitepaper.html", "whitepaper.pdf", "data/results.json", "data/hard-test.json"}
 faults += [f"missing: {name}" for name in sorted(needed - set(files))]
 if faults:
     sys.exit("\n".join(faults))
@@ -32,6 +32,12 @@ results = json.loads(files["data/results.json"].read_text(encoding="utf-8"))
 if results["meta"]["source"] != "claude":
     faults.append("results.json does not come from Claude runs")
 crops = {f"data/{a['crop']}" for a in results["answers"] if a["crop"]}
+hard = json.loads(files["data/hard-test.json"].read_text(encoding="utf-8"))
+if hard["source"] != "claude":
+    faults.append("hard-test.json does not come from Claude runs")
+hard_crops = {f"data/{a['crop']}" for a in hard["answers"] if a["crop"]}
+faults += [f"hard-test.json: crop outside data/hard/: {n}" for n in hard_crops if not n.startswith("data/hard/")]
+crops |= hard_crops
 faults += [f"missing crop: {name}" for name in sorted(crops - set(files))]
 
 # Only these files may be there. So no key, planned answers, run files or source maps can slip in.
