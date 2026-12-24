@@ -1,0 +1,44 @@
+import { href } from '../shared/route';
+import { useStore } from '../shared/store';
+import { answerName, count, Heading, reviewHref } from './common';
+
+export function ReleaseScreen() {
+  const { model, release } = useStore();
+  const { released } = model.session;
+  const ready = model.readyToRelease;
+  const next = model.nextToCheck;
+  const { teacher } = model.results.assignment;
+  const pupils = count(model.pupils.length, 'pupil');
+  // On a runs_disagree answer there was no single AI mark, so the decision is not a change.
+  const changes = model.changed.filter((a) => a.flag?.reason !== 'runs_disagree');
+  const facts = [
+    ['Flagged answers decided', `${model.doneCount(model.flagged)} of ${model.flagged.length}`],
+    ['Sample answers checked', `${model.doneCount(model.sample)} of ${model.sample.length}`],
+    ['AI marks changed by you', String(changes.length)],
+    ['Feedback comments edited', String(Object.keys(model.session.edits).length)],
+    [released ? 'Released by' : 'Release will be recorded as', teacher],
+  ];
+  return (
+    <div className="t-release">
+      <Heading>{released ? 'Feedback released' : ready ? 'Ready to release' : 'Not ready to release'}</Heading>
+      <p role="status">
+        {released ? `${pupils} can now see their marks, hints and next steps.` : ready ? 'You checked every flagged answer and the sample. Pupils will see marks, hints and next steps. They will not see the correct answers.' : 'Finish the flagged answers and the sample first.'}
+      </p>
+      <dl className="card t-facts">
+        {facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+      </dl>
+      {changes.length > 0 && (
+        <div>
+          <h2>What you changed</h2>
+          <ul>{changes.map((a) => <li key={`${a.pupil_id}/${a.question_id}`}>{answerName(model, a)}: {a.suggested_marks} changed to {model.marks(a)}</li>)}</ul>
+        </div>
+      )}
+      <div className="row">
+        {released ? <a className="btn btn-primary" href={href('pupil', model.pupils[0]?.id ?? '', 'homework')}>See what pupils see</a>
+          : next ? <a className="btn btn-primary" href={reviewHref(next)}>Continue the review</a>
+            : <button className="btn btn-primary" onClick={release}>Release to {pupils}</button>}
+        <a className="btn" href={href('teacher')}>Back to the class</a>
+      </div>
+    </div>
+  );
+}

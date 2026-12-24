@@ -1,0 +1,102 @@
+/* Teacher screens. Shared colours and controls come from shared/theme.css. */
+.t-root { display: flex; flex-direction: column; gap: 26px; }
+.t-root ul, .t-root ol { margin: 6px 0; padding-left: 20px; }
+.t-root h1:focus { outline: none; }
+.t-heading { align-items: flex-end; }
+.t-big { font-size: 30px; }
+.t-small { font-size: 16px; }
+
+.t-root ol.t-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.t-steps li { display: flex; flex-direction: column; gap: 10px; }
+.t-steps h2 { font-size: 18px; }
+.t-steps p { flex: 1; }
+.t-steps .btn { align-self: flex-start; }
+
+.t-root ul.t-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+.t-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.t-swatch { width: 16px; height: 16px; border-radius: 3px; }
+.t-full { background: var(--tint); color: var(--cover); border: 1px solid var(--line-strong); }
+.t-some { background: var(--pen-mid); color: #5c1c02; border: 1px solid var(--pen-mid); }
+.t-none { background: var(--pen-dark); color: var(--white); border: 1px solid var(--pen-dark); }
+.t-blank { background: var(--white); color: var(--muted); border: 2px dashed #7d89a8; }
+.t-open { background: var(--white); color: var(--ink); border: 3px solid var(--ink); }
+
+.t-scroll { overflow-x: auto; margin-top: 14px; }
+.t-grid { width: 100%; min-width: 1000px; table-layout: fixed; border-collapse: separate; border-spacing: 3px; }
+.t-grid th { font-weight: 400; padding: 0; }
+.t-grid td { padding: 0; }
+.t-grid .t-rowhead { width: 210px; text-align: left; font-size: 14px; }
+.t-grid thead a { display: flex; align-items: center; justify-content: center; height: 34px; font-size: 13px; color: var(--cover); text-decoration: none; }
+.t-grid tbody th a { display: block; color: var(--ink); text-decoration: none; line-height: 1.2; }
+.t-cell { display: flex; align-items: center; justify-content: center; height: 34px; border-radius: 4px; font-size: 14px; font-weight: 700; text-decoration: none; }
+
+.t-themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 8px 24px; margin-top: 14px; align-items: start; }
+.t-theme { border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.t-theme > button { width: 100%; min-height: 44px; padding: 0; border: 0; background: transparent; text-align: left; display: flex; align-items: center; gap: 12px; }
+.t-theme-name { flex: 1 1 0; }
+.t-theme-count { flex: 0 0 76px; text-align: right; }
+.t-bar { height: 12px; border-radius: 3px; overflow: hidden; background: #dbe1f0; }
+.t-bar > span { display: block; height: 100%; }
+.t-bar-theme { flex: 0 1 110px; } .t-bar-theme > span { background: var(--pen); }
+.t-bar-share { flex: 0 1 72px; height: 10px; } .t-bar-share > span { background: var(--cover); }
+
+.t-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; }
+.t-chip { min-height: 44px; min-width: 52px; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--white); color: var(--cover); font-size: 15px; text-decoration: none; }
+
+.t-queue { position: relative; flex: 1 1 200px; display: flex; flex-direction: column; gap: 14px; }
+.t-root .t-queue ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.t-queue a { min-height: 48px; padding: 6px 12px; display: flex; flex-direction: column; justify-content: center; border: 1px solid var(--line); border-radius: 8px; background: var(--white); color: var(--ink); font-size: 15px; line-height: 1.3; text-decoration: none; }
+.t-queue a[aria-current], .t-list a[aria-current] { background: var(--tint); border-color: var(--cover); }
+.t-page { flex: 3 1 400px; }
+.t-page .paper:not(.paper-image) { min-height: 420px; }
+.t-panel { flex: 2 1 340px; display: flex; flex-direction: column; gap: 18px; }
+.t-panel h2 { font-size: 19px; }
+.t-panel h3 { font-size: 16px; }
+.t-root ol.t-worked { list-style: none; padding: 0; }
+.t-panel h3 + ol { margin-top: 2px; }
+.t-panel p + h3 { margin-top: 10px; }
+.t-marks { gap: 8px; margin-top: 8px; }
+.t-marks button { width: 52px; height: 48px; border: 2px solid var(--cover); border-radius: 8px; background: var(--white); color: var(--cover); font-size: 19px; font-weight: 700; }
+.t-marks button[aria-pressed='true'] { background: var(--cover); color: var(--white); text-decoration: underline; text-underline-offset: 4px; }
+.t-link { min-height: 44px; min-width: 52px; padding: 0 12px; border: 0; background: transparent; color: var(--cover); font-weight: 700; }
+.t-feedback { padding: 8px 0; border-top: 1px solid var(--line); }
+.t-field { display: block; font-weight: 700; margin-bottom: 8px; }
+.t-field textarea { display: block; width: 100%; margin-top: 4px; padding: 8px 10px; border: 1px solid #7d89a8; border-radius: 6px; font-weight: 400; resize: vertical; }
+.t-confirm { min-height: 52px; font-size: 17px; }
+
+.t-release { max-width: 760px; display: flex; flex-direction: column; gap: 22px; }
+.t-release > p { font-size: 18px; }
+.t-facts { margin: 0; padding-block: 6px; }
+.t-facts div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.t-facts div:last-child { border-bottom: 0; }
+.t-facts dd { margin: 0; font-weight: 700; text-align: right; }
+
+.t-list { display: flex; flex-direction: column; gap: 4px; }
+.t-list a { flex: none; min-height: 44px; padding: 6px 12px; display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); color: var(--ink); text-decoration: none; }
+.t-questions { flex: 1 1 320px; }
+.t-questions a { min-height: 52px; }
+.t-questions strong { flex: 0 0 34px; }
+.t-grow { flex: 1 1 0; }
+.t-share { flex: 0 0 42px; text-align: right; }
+.t-pupils { position: relative; flex: 1 1 260px; max-height: 620px; overflow-y: auto; padding: 4px 6px 4px 4px; }
+.t-detail { flex: 3 1 480px; display: flex; flex-direction: column; gap: 20px; }
+.t-question { font: 400 22px/1.4 'Atkinson Hyperlegible', Verdana, sans-serif; }
+.t-group { display: flex; flex-wrap: wrap; gap: 18px; }
+.t-example { flex: 1 1 240px; }
+.t-name { font-size: 28px; }
+.t-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px; }
+.t-answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 8px; margin-top: 8px; }
+.t-answers a { min-height: 56px; padding: 8px 12px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; text-decoration: none; }
+.t-score { white-space: nowrap; }
+
+/* On a narrow screen the lists get their own scroll, so that the chosen item stays in reach. */
+@media (max-width: 700px) {
+  .t-queue, .t-pupils { max-height: 240px; overflow-y: auto; flex-basis: 100%; padding: 4px; }
+  .t-page, .t-panel, .t-detail { flex-basis: 100%; }
+  .t-root .tabs a { padding: 0 9px; }
+  .t-grid { min-width: 860px; }
+  .t-grid .t-rowhead { width: 72px; }
+  .t-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .t-theme > button { flex-wrap: wrap; }
+  .t-bar-theme { flex-basis: 70px; }
+}
