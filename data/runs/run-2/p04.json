@@ -1,0 +1,218 @@
+{
+ "pupil_id": "p04",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × −2 = −6",
+    "−7 + −6 = −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You multiplied first and kept the negative signs correct.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 7",
+    "2² × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split 84 step by step until every factor was prime.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You did one clear step on each line to solve the equation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the total number of parts and then the value of one part.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the flour for one person first, then scaled it up.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 1[?]",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: an ink blot covers the last digit of the value of 15% of 80. Line 2 is clear.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the reduction and then took it away from the price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the angle total of a triangle to make an equation and solved it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which rule links the three sides of a right-angled triangle?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Can you write an expression for the cost of each taxi for any number of miles?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your work on questions 1 to 8 is clearly set out, with correct methods in number, algebra, ratio and angles.",
+  "work_on": "Practise Pythagoras and making equations from word problems. Try to write a first step, even when you are not sure.",
+  "pattern": null
+ }
+}

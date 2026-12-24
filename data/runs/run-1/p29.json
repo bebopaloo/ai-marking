@@ -1,0 +1,227 @@
+{
+ "pupil_id": "p29",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 = 4",
+    "4 × −2 = −8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "order",
+   "error_line": 1,
+   "went_well": "You showed both steps, so your thinking is easy to follow.",
+   "what_changed": "Your first line does the addition before the multiplication.",
+   "hint": "Which operation should come first when there is both adding and multiplying?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 7 × 12",
+    "12 = 3 × 4",
+    "4 = 2 × 2",
+    "= 2² × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split the factors until they were all prime and used index notation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket and collected the like terms correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You collected the x terms and the numbers correctly.",
+   "what_changed": "The calculation in your last step went wrong.",
+   "hint": "How could you check your value of x in the original equation?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ (2 + 3) = 12",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You divided by the total number of parts to start.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 7500 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You found the amount for one person first.",
+   "what_changed": "The multiplication in your second line went wrong.",
+   "hint": "Does your answer look a sensible size compared with the flour for 4 people?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 78",
+    "£78"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You found the amount of the reduction correctly.",
+   "what_changed": "The subtraction in your second line went wrong.",
+   "hint": "How could you use addition to check your subtraction?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 35"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You added the angles and set up the right equation.",
+   "what_changed": "The calculation in your last line went wrong.",
+   "hint": "How could you check your value of x using your equation?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "c² = 6² + 8²",
+    "c² = 100",
+    "c = √100",
+    "c = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out Pythagoras clearly and included the units.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "How could you write the cost of one taxi for a journey of any number of miles?"
+  }
+ ],
+ "summary": {
+  "did_well": "You show clear working, and your prime factors, expanding, ratio and Pythagoras answers are strong.",
+  "work_on": "Check each calculation before you move on, and practise the order of operations.",
+  "pattern": {
+   "text": "Method is right but a calculation goes wrong once, usually in the last steps.",
+   "question_ids": [
+    "q4",
+    "q6",
+    "q7",
+    "q8"
+   ]
+  }
+ }
+}

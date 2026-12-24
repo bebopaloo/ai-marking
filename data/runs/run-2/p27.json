@@ -1,0 +1,225 @@
+{
+ "pupil_id": "p27",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "= −7 − 6",
+    "= −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You multiplied first and handled the negative numbers correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 80 + 4",
+    "80, 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": null,
+   "what_changed": "You split 84 by adding, but a product is made by multiplying.",
+   "hint": "Which two numbers can you multiply together to make 84?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x + 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You multiplied both terms in the bracket by 3 correctly.",
+   "what_changed": "A sign changed when you collected the like terms.",
+   "hint": "Which sign belongs to the number term in your first line?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You collected the x terms and the numbers correctly.",
+   "what_changed": "The slip is in your last step, when you divided.",
+   "hint": "How can you check your value of x in the first equation?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 2 = 30",
+    "60 − 30 = 30",
+    "£30 and £30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "ratio_parts",
+   "error_line": 1,
+   "went_well": "Your two amounts add up to the total of £60.",
+   "what_changed": "You divided the total by one number in the ratio.",
+   "hint": "How many equal parts are there altogether in the ratio 2 : 3?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the scale factor and used it, with the correct unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "10% = 8",
+    "5% = 4",
+    "8 + 4 = 12",
+    "80 − 12 = £68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built 15% from 10% and 5% and then took it away.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 180",
+    "6x = 180",
+    "x = 30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the angle total of a triangle to form an equation and solved it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You squared, added and square rooted in clear steps.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 2 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You set the two costs equal and simplified the equation correctly.",
+   "what_changed": "The slip is in the last step, when you solved for m.",
+   "hint": "What do you get for each taxi if you put your distance back into the costs?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed clear working and did well with negative numbers, proportion, percentages, angles and Pythagoras.",
+  "work_on": "Practise writing numbers as products and sharing in a ratio. Check your final step by putting your answer back into the question.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "pupil_id": "p14",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × −2 = −6",
+    "−7 + −6 = −12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You multiplied first and got the sign of that product right.",
+   "what_changed": "A calculation went wrong when you added the two negative numbers.",
+   "hint": "Can you check your last sum by counting along a number line?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 8",
+    "2² × 3 × 8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You split 84 and then 42 correctly.",
+   "what_changed": "One of your factor pairs does not multiply back to the number you were splitting.",
+   "hint": "What do you get if you multiply out each of your factor pairs to check them?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x − 14"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You expanded the bracket correctly.",
+   "what_changed": "The number term changed when you simplified.",
+   "hint": "Which terms in your first line are alike, and does the number term need to change at all?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You collected the x terms and the numbers correctly.",
+   "what_changed": "A calculation went wrong in the last step, when you found x.",
+   "hint": "If you put your value of x into both sides of the equation, are they equal?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £34"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": "A calculation went wrong when you worked out the shares in your last line.",
+   "hint": "What do you get if you add your two shares together, and what should that total be?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1 person = 300 ÷ 4",
+    "= 75 g",
+    "10 × 75 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the flour for one person first and then scaled it up.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "80 × 0.85 = £68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a single multiplier to take off the percentage in one step.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You added the angles and set them equal to the total for a triangle.",
+   "what_changed": "A calculation went wrong in the last step, when you found x.",
+   "hint": "If you multiply your value of x by 6, do you get 180?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which rule links the three sides of a right-angled triangle?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "How could you write the cost of Taxi A if you use a letter for the number of miles?"
+  }
+ ],
+ "summary": {
+  "did_well": "You often choose a good method and set out the first steps clearly.",
+  "work_on": "Practise checking each calculation by working it backwards or putting your answer back into the question.",
+  "pattern": {
+   "text": "The method is sound, but a single calculation or recall error changes the result.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q8"
+   ]
+  }
+ }
+}
