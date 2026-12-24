@@ -123,6 +123,27 @@ and look for the answer that the marker expected. Two missed marks are too few t
   No figure uses these marks, because the paper goes back. The app shows them after "Mark it as it is".
 - Done, and merged into local `main`. Next: stage 2, the verifier.
 
+### Stage 2 design (mark-23), fixed before the first run
+
+- **The verifier** gets one paper and the marks that a marker proposed. It writes down what it reads before it opens the marks.
+  Then it tries to disprove each mark. For each answer it says: stands, wrong, or cannot tell.
+- **The settler** gets each answer that the verifier calls wrong. It sees the answer, the mark scheme, and two unnamed
+  readings with their marks. It chooses one, or says that it cannot tell. The answer goes to the teacher unless the settler chooses the marker's mark.
+- **Real marks:** the marks of run 1 for all 38 hard papers, unchanged. This set compares the designs.
+- **Planted marks:** the marks of run 2, with 48 wrong marks planted in the 24 papers at levels 1 to 4. Four kinds, 12 of each:
+  the AI reads what should be there, the mark is too high, the mark is too low, and the AI misreads right work.
+  The 6 very messy papers and the 8 papers with hard cases have no planted marks. Their real mistakes stay in.
+- **Real misses:** the two runs hold 9 wrong marks with no flag of their own. Count how many the verifier finds.
+- **Fair test:** tune only on class papers. Commit the instructions before the test. No agent sees one script twice.
+  No agent learns that some marks are planted.
+- **A known bias:** a planted mark is wrong in one run only, so a second run always finds it. Real mistakes can repeat in both runs.
+  So planted marks measure the verifier alone. Do not use them to compare it with a second run.
+- **Rule for the app, fixed now:** the class uses the verifier only if it finds at least 80% of the planted marks, at least 5 of the
+  9 real misses, and sends the teacher less than 5% of the right marks. If not, the app shows the result and does not use the verifier.
+- **Tuning:** 12 class papers with 18 planted marks. The verifier found all 18 and raised no false alarm, so the instructions did not change.
+  It also accepted one mark that the key does not give (p08 question 10). So real mistakes can be harder to find than planted ones.
+- **"Catch the AI":** an exercise with real hard test answers. The reader says which marks are wrong, then sees the truth and what the verifier said.
+
 ## Later
 
 - The pupil profile across subjects.
