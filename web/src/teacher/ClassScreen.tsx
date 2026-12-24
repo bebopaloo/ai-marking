@@ -16,6 +16,7 @@ export function ClassScreen() {
         {assignment.title}
       </Heading>
       <Steps />
+      <SkipGrid />
       <Grid />
       <Themes />
     </>
@@ -55,6 +56,15 @@ function Steps() {
         </li>
       </ol>
     </section>
+  );
+}
+
+/** Keyboard users jump over the many cells. A plain "#id" link would change the route, so this moves focus. */
+function SkipGrid() {
+  return (
+    <a className="t-skip" href={href('teacher')} onClick={(e) => { e.preventDefault(); document.getElementById('themes')?.focus(); }}>
+      Skip the grid
+    </a>
   );
 }
 
@@ -113,7 +123,7 @@ function Themes() {
   const most = themes[0]?.pupils.length ?? 1;
   return (
     <section>
-      <h2>Themes in the mistakes</h2>
+      <h2 id="themes" tabIndex={-1}>Themes in the mistakes</h2>
       <p className="muted">Choose a theme to see the pupils.</p>
       <div className="t-themes">
         {themes.map((t) => (
