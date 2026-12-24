@@ -5,7 +5,7 @@ Do not add dates or time estimates.
 
 ## Now
 
-- Stage: wave 2. The marking runs and the browser tests run at the same time.
+- Stage: the last wave. The browser tests and the package are in progress.
 - Waiting for Tim: nothing. Tim removed the approval steps. Claude completes all tasks.
 - Mockup that the screens follow: https://claude.ai/artifact/3qowXjLfuGbafDRrGTAvr2 (private)
 
@@ -59,9 +59,9 @@ Worktree: `.worktrees/<branch>`. Branch: the issue name.
 | [x] | `mark-7-teacher` | 1 | 1 | `web/src/teacher/` | a reader can decide, sample and release |
 | [x] | `mark-8-pupil` | 1 | 1 | `web/src/pupil/` | released feedback appears for each pupil |
 | [x] | `mark-9-whitepaper` | 1 | 1 | `docs/whitepaper.md` | all sections exist, with result fields marked |
-| [ ] | `mark-10-run` | 2 | 2, 3, 4, 5 | `data/pages/`, `data/runs/` | two marking runs exist for all 30 pupils |
+| [x] | `mark-10-run` | 2 | 2, 3, 4, 5 | `data/pages/`, `data/runs/` | two marking runs exist for all 30 pupils |
 | [ ] | `mark-11-e2e` | 2 | 7, 8 | `web/e2e/` | browser tests cover the teacher and pupil paths |
-| [ ] | `mark-12-report` | 3 | 6, 9, 10 | `web/public/data/`, `docs/eval-report.md`, whitepaper results | the app and the paper use real results |
+| [x] | `mark-12-report` | 3 | 6, 9, 10 | `web/public/data/`, `docs/eval-report.md`, whitepaper results | the app and the paper use real results |
 | [ ] | `mark-13-package` | 4 | 11, 12 | `dist/`, `README.md` | the built app passes every test |
 
 Wave 1 runs eight issues at the same time. Wave 2 starts as soon as its own needs are met, not when all of wave 1 ends.
