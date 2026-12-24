@@ -17,9 +17,9 @@
    "method_note": null,
    "theme": "order",
    "error_line": 1,
-   "went_well": "You wrote down each step, and you multiplied your two negative numbers correctly.",
-   "what_changed": "The first step chose which operation to do before the other one.",
-   "hint": "Which operation in this calculation has priority?"
+   "went_well": "You showed each step of your working clearly.",
+   "what_changed": "The order of the steps changed the question: you added before you multiplied.",
+   "hint": "Which operation in this calculation has to be done first?"
   },
   {
    "question_id": "q2",
@@ -40,7 +40,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 into factors and kept going until every factor was prime.",
+   "went_well": "You split 84 step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -62,7 +62,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket carefully and then collected the x terms.",
+   "went_well": "You multiplied both terms in the bracket by 3 and then collected the x terms.",
    "what_changed": null,
    "hint": null
   },
@@ -86,7 +86,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You solved the equation one clear step at a time.",
+   "went_well": "You did one step on each line to get x on its own.",
    "what_changed": null,
    "hint": null
   },
@@ -109,7 +109,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You divided by the total number of parts and then found each share.",
+   "went_well": "You found the value of one part first and then both shares.",
    "what_changed": null,
    "hint": null
   },
@@ -131,7 +131,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person first, then scaled up.",
+   "went_well": "You found the flour for one person and then scaled it up, with units.",
    "what_changed": null,
    "hint": null
   },
@@ -154,7 +154,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You built up the percentage from 10% and 5%, then took it away from the price.",
+   "went_well": "You built 15% from 10% and 5% and then took it off the price.",
    "what_changed": null,
    "hint": null
   },
@@ -176,7 +176,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used the angle total of a triangle to write an equation.",
+   "went_well": "You wrote an equation using the angle total for a triangle and solved it.",
    "what_changed": null,
    "hint": null
   },
@@ -199,7 +199,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the squares and remembered to take the square root.",
+   "went_well": "You squared, added and then square rooted, and you included the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -216,16 +216,16 @@
    "awarded": [],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "other",
+   "theme": "additive",
    "error_line": 1,
-   "went_well": "You picked out the prices for the taxis from the question.",
-   "what_changed": "Your first line adds the fixed charge and the price per mile as if the journey were only one mile.",
-   "hint": "How could you write the cost of each taxi for a journey of m miles?"
+   "went_well": "You picked out the prices for both taxis from the question.",
+   "what_changed": "You added the two prices for each taxi once, so the number of miles was not part of your working.",
+   "hint": "How could you write the cost of each taxi if you do not yet know the number of miles?"
   }
  ],
  "summary": {
-  "did_well": "Your work on algebra, ratio, percentages and Pythagoras is clear and well set out.",
-  "work_on": "Practise the order of operations, and writing expressions from a word problem.",
+  "did_well": "Your working is clear and set out step by step, especially for equations, ratio, percentages and Pythagoras.",
+  "work_on": "Practise the order of operations, and writing expressions with a letter for an unknown amount in word problems.",
   "pattern": null
  }
 }

@@ -16,7 +16,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which operation in this calculation should you do first?"
+   "hint": "Which operation in this calculation would you do first?"
   },
   {
    "question_id": "q2",
@@ -37,7 +37,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 step by step until every factor was prime.",
+   "went_well": "You split 84 step by step and used a power for the repeated factor.",
    "what_changed": null,
    "hint": null
   },
@@ -59,7 +59,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket correctly and then collected the x terms.",
+   "went_well": "You multiplied both terms in the bracket by 3 and then collected the x terms.",
    "what_changed": null,
    "hint": null
   },
@@ -83,7 +83,7 @@
    "error_line": 3,
    "went_well": "You collected the x terms on one side correctly.",
    "what_changed": "The sign went wrong when you moved the number to the other side.",
-   "hint": "What do you need to do to both sides to remove the number next to 3x?"
+   "hint": "What can you do to both sides so that only the x term is left on the left?"
   },
   {
    "question_id": "q5",
@@ -101,9 +101,9 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "Your working stops before you give the two shares.",
-   "hint": "How many of your parts does each side of the ratio get?"
+   "went_well": "You added the parts and found the value of one part.",
+   "what_changed": "Your working stops at one part, before the money is shared.",
+   "hint": "What does the question ask you to give for each side of the ratio?"
   },
   {
    "question_id": "q6",
@@ -122,7 +122,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the scale factor and used it to scale the flour.",
+   "went_well": "You found how many times bigger the group is and used it to scale the flour.",
    "what_changed": null,
    "hint": null
   },
@@ -141,11 +141,11 @@
    ],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "sign",
+   "theme": "other",
    "error_line": 2,
-   "went_well": "You found 15% of 80 correctly.",
-   "what_changed": "The change went the wrong way when you used the percentage to find the new price.",
-   "hint": "When a price is reduced, should the new price be bigger or smaller than before?"
+   "went_well": "You found 15% of £80 correctly.",
+   "what_changed": "In the second step the price went up, but the question says it is reduced.",
+   "hint": "Should the new price be more or less than £80?"
   },
   {
    "question_id": "q8",
@@ -164,9 +164,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set them equal to the total for a triangle.",
-   "what_changed": "A calculation went wrong in the last step, when you found x.",
-   "hint": "If you multiply your value of x by 6, do you get 180?"
+   "went_well": "You formed a correct equation for the angles.",
+   "what_changed": "A calculation slip came in when you divided to find x.",
+   "hint": "How could you check your value of x by putting it back into your equation?"
   },
   {
    "question_id": "q9",
@@ -187,7 +187,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the squares, took the square root and gave the unit.",
+   "went_well": "You squared, added and then square rooted, and you included the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -206,14 +206,14 @@
    "method_note": null,
    "theme": "additive",
    "error_line": 1,
-   "went_well": "You picked out the right prices for each taxi from the question.",
-   "what_changed": "You added the starting charge and the price per mile once, so the number of miles was not part of your working.",
-   "hint": "How would the cost of Taxi A change if the journey were longer?"
+   "went_well": "You picked out the prices for both taxis from the question.",
+   "what_changed": "You added the two prices for each taxi once, so the number of miles was not part of your working.",
+   "hint": "How could you write the cost of each taxi if you do not yet know the number of miles?"
   }
  ],
  "summary": {
-  "did_well": "You work carefully with prime factors, expanding brackets, scaling recipes and Pythagoras.",
-  "work_on": "Practise turning word problems into equations, and check whether each step should add or take away.",
+  "did_well": "You show good methods for prime factors, expanding brackets, recipes and Pythagoras.",
+  "work_on": "Check each answer against the question before you move on, and practise writing expressions with a letter for an unknown amount.",
   "pattern": null
  }
 }

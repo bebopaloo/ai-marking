@@ -17,9 +17,9 @@
    "method_note": null,
    "theme": "order",
    "error_line": 1,
-   "went_well": "You wrote down each step, and you multiplied your two negative numbers correctly.",
-   "what_changed": "The first step chose which operation to do before the other one.",
-   "hint": "Which operation in this calculation has priority?"
+   "went_well": "You multiplied two negative numbers in your second line with the correct sign.",
+   "what_changed": "You did the addition before the multiplication.",
+   "hint": "Which operation should come first when a calculation has both adding and multiplying?"
   },
   {
    "question_id": "q2",
@@ -34,9 +34,9 @@
    "method_note": null,
    "theme": "other",
    "error_line": 1,
-   "went_well": "You found several numbers that divide into 84.",
-   "what_changed": "The question asks for prime numbers multiplied together, and your line is a list of factors.",
-   "hint": "Can you split 84 into two numbers that multiply, and keep splitting until every number is prime?"
+   "went_well": "The numbers you listed all divide exactly into 84.",
+   "what_changed": "You listed factors, but the question asks for prime numbers that multiply together to make 84.",
+   "hint": "Can you split 84 into two numbers that multiply together, and then keep splitting until each is prime?"
   },
   {
    "question_id": "q3",
@@ -56,7 +56,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket carefully and then collected the x terms.",
+   "went_well": "You expanded the bracket on its own line and then collected the x terms.",
    "what_changed": null,
    "hint": null
   },
@@ -79,7 +79,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You moved the x terms to one side and the numbers to the other, changing the signs correctly.",
+   "went_well": "You moved the x terms and numbers to opposite sides with the correct signs.",
    "what_changed": null,
    "hint": null
   },
@@ -102,7 +102,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You divided by the total number of parts and then found each share.",
+   "went_well": "You found one part and then worked out both shares.",
    "what_changed": null,
    "hint": null
   },
@@ -123,7 +123,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person first, then scaled up.",
+   "went_well": "You found the amount for one person before scaling up.",
    "what_changed": null,
    "hint": null
   },
@@ -145,7 +145,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and then took it away from the price.",
+   "went_well": "You found 15% and then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -167,7 +167,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used the angle total of a triangle to write an equation.",
+   "went_well": "You used the angle total of a triangle to write an equation and solved it.",
    "what_changed": null,
    "hint": null
   },
@@ -190,8 +190,8 @@
    "theme": "stopped_early",
    "error_line": 3,
    "went_well": "You squared both short sides and added them correctly.",
-   "what_changed": "Your last line gives the total of the squares as if it were the length of the side.",
-   "hint": "In Pythagoras' theorem, is your total the longest side itself, or something about that side?"
+   "what_changed": "Your answer is still the squared value, so the last step is missing.",
+   "hint": "Your total is the square of the longest side, so how can you get back to the side itself?"
   },
   {
    "question_id": "q10",
@@ -213,14 +213,14 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You wrote both costs, set them equal and solved the equation correctly.",
+   "went_well": "You wrote one equation for both taxis, solved it and gave the unit.",
    "what_changed": null,
    "hint": null
   }
  ],
  "summary": {
-  "did_well": "Your algebra, ratio and percentage work is clear and well set out.",
-  "work_on": "Practise the order of operations, and writing a number as a product of primes.",
+  "did_well": "You are secure with algebra, ratio and percentages, and you show your steps clearly.",
+  "work_on": "Practise the order of operations and writing a number as a product of primes. Check that your final answer is what the question asks for.",
   "pattern": null
  }
 }

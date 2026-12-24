@@ -7,7 +7,7 @@ The app is static: it shows saved marks from real Claude runs.
 
 The aim is to illustrate a possible solution and a route to build it. It does not prove that the approach works.
 
-- The class, the pupils and their work are invented. The handwriting is a font.
+- The class, the pupils and their work are invented. Code draws the handwriting.
 - There is one homework, in one subject.
 - No teacher or pupil has used it.
 - The app has no server. Its data file holds the correct answers and the teacher's information.
@@ -49,7 +49,8 @@ uv run python -m marking.mock_class
 
 ```sh
 uv run python -m marking.pages --assignment data/assignment.json --pupils data/class/pupils.json \
-  --answers data/class/answers.json --out data/pages --crops web/public/data
+  --answers data/class/answers.json --writers data/class/writers.json \
+  --out data/pages --crops web/public/data
 ```
 
 **Marking jobs.** Make one job folder for each pupil. Do this for run 1 and for run 2.
@@ -88,6 +89,22 @@ uv run python -m marking.evals --key data/class/key.json --answers data/class/an
   --out-md docs/eval-report.md --out-json docs/eval-report.json
 ```
 
+**Hard test.** Make the 38 hard scripts and their key, then draw their pages:
+
+```sh
+uv run python -m marking.hard_set
+uv run python -m marking.pages --assignment data/assignment.json --pupils data/hard/pupils.json \
+  --answers data/hard/answers.json --writers data/hard/writers.json --out data/hard/pages
+```
+
+Mark the pages in two runs, as for the class. Use `--pages data/hard/pages` to prepare the jobs.
+Use `--runs data/hard/runs` to collect them. Do not give one agent the same script at two levels.
+Then measure the marks. This writes the app's data file, its images and `docs/hard-test-report.md`:
+
+```sh
+uv run python -m marking.hard_eval
+```
+
 **Paper.** Make the web page and the PDF from `docs/whitepaper.md`:
 
 ```sh
@@ -110,9 +127,10 @@ The build fails until the two agree.
 | `src/marking/` | the Python code for each stage |
 | `skills/mark-homework/` | the marking instructions, which you can use again |
 | `data/` | the homework, the class, the answer key, the pages and the marking runs |
+| `data/hard/` | the hard test: its scripts, key, pages and marking runs |
 | `web/` | the app, its browser tests and its public files |
-| `docs/` | the whitepaper and the evaluation report |
-| `assets/fonts/` | the fonts for the worksheet pages |
+| `docs/` | the whitepaper and the two evaluation reports |
+| `assets/fonts/` | the font for the printed text on the pages |
 | `tests/`, `fixtures/` | the Python tests and the sample data |
 
 ## One rule
@@ -133,5 +151,5 @@ answers, the marks and the teacher's information. Never put real pupils' data in
 - The question topics follow maths units by [Oak National Academy](https://www.thenational.academy/),
   licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
   The questions are our own.
-- The fonts Lexend, Atkinson Hyperlegible, Caveat, Patrick Hand and Kalam are used under the
+- The fonts Lexend, Atkinson Hyperlegible and Caveat are used under the
   [SIL Open Font Licence](https://openfontlicense.org/).

@@ -1,0 +1,225 @@
+{
+ "pupil_id": "h13",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × (−2) = 6",
+    "−7 + 6 = −1"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You did the multiplication before the addition.",
+   "what_changed": "A sign changed in your multiplication line.",
+   "hint": "What sign do you get when you multiply a positive number by a negative number?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 4[?] × [?]",
+    "4[?] = 2[?] × 2",
+    "[?] = 3 × 7",
+    "[?] × [?] [?] 3 × [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 to 4: several digits and signs are unclear. The final product in line 4 cannot be read with certainty, so A1 is not awarded. Please check the page.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You broke the number down one step at a time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x + 2x − 12",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket and collected the x terms together.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + [?] = 18",
+    "3x = 21",
+    "x = 7"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the number added to 3x is unclear.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You collected the x terms on one side.",
+   "what_changed": "The change happened when you moved the number to the other side of the equation.",
+   "hint": "What must you do to both sides to leave 3x on its own?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ (2 + 3) = 12",
+    "£24 and £36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You divided by the total number of parts in the ratio.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1 person = 300 ÷ 4",
+    "= [?]5",
+    "10 × 75 = [?] g"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the first digit is unclear. Line 3: the final amount cannot be read, so A1 is not awarded. Please check the page.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You started by finding the amount for one person.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 6[?]",
+    "£6[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 2 and 3: the last digit of the new price could be 8 or 9, so A1 is not awarded. Please check the page.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found 15% of the price and then took it away.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 18[?]",
+    "6x = 180",
+    "x = [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the last digit is unclear. Line 3: the value of x cannot be read, so A1 is not awarded. Please check the page.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You made a correct equation for the three angles.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = [?].5 cm"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the digits before the decimal point are unclear.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You squared both short sides and added them correctly.",
+   "what_changed": "The square root in your last line is not right.",
+   "hint": "What do you get when you multiply your answer by itself?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 7 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You set the two taxi costs equal to each other.",
+   "what_changed": "The last step, finding one m, has a calculation mistake.",
+   "hint": "Do both taxis cost the same if you put your value of m back in?"
+  }
+ ],
+ "summary": {
+  "did_well": "You chose good methods and set up your equations well.",
+  "work_on": "Check signs when you multiply or move numbers. Write each digit clearly so that your answers can be read.",
+  "pattern": null
+ }
+}

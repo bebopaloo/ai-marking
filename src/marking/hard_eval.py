@@ -57,6 +57,7 @@ KINDS = [
 GROUPS = LEVELS + [(kind.value, name, text) for kind, name, text in KINDS]
 
 MAX_MISSED_IMAGES = 24
+MAX_FLAGGED_WRONG_IMAGES = 40
 FLAGGED_IMAGES_PER_GROUP = 2
 IMAGE_NAME = re.compile(r"h\d\d-q\d+\.webp")
 
@@ -67,6 +68,14 @@ CROSSED = re.compile(
 )
 
 Id = tuple[str, str]  # pupil id, question id
+
+
+@dataclass
+class Flags:
+    """The answers that the app flags when it has only one of the first two runs, and when it has both."""
+
+    one_run: list[set[Id]]
+    two_runs: set[Id] | None = None
 
 
 # Reading
@@ -228,8 +237,10 @@ def choose_images(
 
     chosen = _ladder(answers, cases, rng)
     chosen += _spread([shuffled(code, Outcome.MISSED) for code, _, _ in GROUPS], MAX_MISSED_IMAGES)
-    for code, _, _ in GROUPS:
-        chosen += shuffled(code, Outcome.FLAGGED)[:FLAGGED_IMAGES_PER_GROUP]
+    flagged = {code: shuffled(code, Outcome.FLAGGED) for code, _, _ in GROUPS}
+    chosen += _spread([[a for a in f if _wrong(a)] for f in flagged.values()], MAX_FLAGGED_WRONG_IMAGES)
+    for found in flagged.values():
+        chosen += found[:FLAGGED_IMAGES_PER_GROUP]
     for kind, _, _ in KINDS:
         chosen += shuffled(kind.value, Outcome.RIGHT)[:1]
     by_group: dict[str, list[str]] = {code: [] for code, _, _ in GROUPS}
@@ -321,14 +332,20 @@ def _headline(count: int, total: int) -> str:
 class Design:
     name: str
     sent: Callable[[HardAnswer], bool]  # Does the teacher check this answer?
+    run: int = 0  # The run whose mark the design uses.
 
 
-def _designs(two_run_flags: set[Id] | None) -> list[Design]:
-    designs = [Design("One run", lambda a: False)]
-    if two_run_flags is not None:
+def _designs(flags: Flags) -> list[Design]:
+    def flagged(ids: set[Id]) -> Callable[[HardAnswer], bool]:
+        return lambda a: (a.pupil_id, a.question_id) in ids
+
+    designs = [Design("One run, no flags", lambda a: False)]
+    for run, ids in enumerate(flags.one_run):
+        designs.append(Design(f"One run with its own flags (run {run + 1})", flagged(ids), run))
+    if flags.two_runs is not None:
         designs += [
-            Design("Two runs, flag when they differ", lambda a: a.run_marks[0] != a.run_marks[1]),
-            Design("Two runs with all three flags", lambda a: (a.pupil_id, a.question_id) in two_run_flags),
+            Design("Two runs, flag only when they differ", lambda a: a.run_marks[0] != a.run_marks[1]),
+            Design("Two runs with all three flags", flagged(flags.two_runs)),
         ]
     return designs
 
@@ -356,9 +373,8 @@ def _written(answer: HardAnswer) -> str:
 def render_report(
     test: HardTest,
     key: dict[Id, KeyEntry],
-    two_run_flags: set[Id] | None,
+    flags: Flags,
 ) -> str:
-    """`two_run_flags` holds the answers that the app flags from runs 1 and 2, or None for one run."""
     answers = test.answers
     groups = test.levels + test.kinds
     total = len(answers)
@@ -481,11 +497,17 @@ def render_report(
             ],
         )
 
-    out += ["## Three designs", ""]
+    out += [
+        "## Compare the designs",
+        "",
+        "One run can flag unreadable work and a method that is not in the mark scheme. "
+        "The third flag needs two runs.",
+        "",
+    ]
     rows = []
-    for design in _designs(two_run_flags):
+    for design in _designs(flags):
         sent = [design.sent(a) for a in answers]
-        missed = sum(_wrong(a, 0) and not s for a, s in zip(answers, sent, strict=True))
+        missed = sum(_wrong(a, design.run) and not s for a, s in zip(answers, sent, strict=True))
         rows.append([design.name, _headline(missed, total), _headline(sum(sent), total)])
     out += _table(["Design", "Missed marks", "Sent to the teacher"], rows)
 
@@ -543,10 +565,13 @@ def build(
     _check_inputs(assignment, pupils, planned, entries, by_id)
     results = build_results(assignment, pupils, runs)
     joined = join_answers(results, planned, entries, by_id)
-    two_run_flags = None
-    if len(runs) > 1:
-        two = results if len(runs) == 2 else build_results(assignment, pupils, runs[:2])
-        two_run_flags = {(a.pupil_id, a.question_id) for a in two.answers if a.flag}
+
+    def flagged(chosen: list[dict[str, MarkedPaper]]) -> set[Id]:
+        return {
+            (a.pupil_id, a.question_id) for a in build_results(assignment, pupils, chosen).answers if a.flag
+        }
+
+    flags = Flags([flagged([run]) for run in runs[:2]], flagged(runs[:2]) if len(runs) > 1 else None)
     examples = choose_images(joined, by_id)
     write_images(joined, {name for names in examples.values() for name in names}, pages_dir, images)
     levels, kinds = build_groups(joined, examples)
@@ -558,7 +583,7 @@ def build(
         kinds=kinds,
         answers=joined,
     )
-    return test, render_report(test, entries, two_run_flags)
+    return test, render_report(test, entries, flags)
 
 
 def main(argv: list[str] | None = None) -> None:

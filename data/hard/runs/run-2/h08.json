@@ -1,0 +1,238 @@
+{
+ "pupil_id": "h08",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × (−[?]) = −6",
+    "−7 − 6 = −1[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the number in the bracket is a scrawl. Line 2: the last digit of the answer looks more like 8 than 3, but is not certain.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You worked out the multiplication first, before dealing with the −7.",
+   "what_changed": "Check the last step, where you put the two negative numbers together. The final number may have gone wrong or is hard to read.",
+   "hint": "Can you use a number line to check where you end up after your last step?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × [?]",
+    "2² × 3 × [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 3 and 4: the last factor is unclear. It does not look like the pupil's other 7s; it may be a 5 or a 9.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You split 84 and then 42 correctly, taking out one prime each time.",
+   "what_changed": "Look again at the split of 21. The last factor is not clear or does not fit.",
+   "hint": "If you multiply all your prime factors together, do you get back to 84?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3(x − 4) = 3x − 12",
+    "3x − 12 + 2x",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket first and then collected the x terms correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You solved the equation one clear step at a time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "5 parts",
+    "1 part = £12",
+    "£24 £3[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the last digit of the second share is unclear. It looks more like 0 than 6.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": "Check how you worked out your second share. It is not clear, or does not fit with your value for one part.",
+   "hint": "What do your two shares add up to, and what should they add up to?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the flour for one person and then scaled it up to 10 people.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "0.85 × 80 = 5[?]",
+    "£5[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 2: the digits of the result are badly formed. The first looks like 5; the second may be 8 or 0.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You chose the correct multiplier for a 15% reduction.",
+   "what_changed": "The result of your multiplication does not look right.",
+   "hint": "Can you find 10% and 5% of £80 to check your new price?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 3[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the second digit of the answer is unclear. It looks more like 8 than 0.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You added the three angles and made a correct equation.",
+   "what_changed": "Check the last step, where you divided to find x. The answer is unclear or does not fit.",
+   "hint": "If you put your value of x back into 6x, do you get 180?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 1[?][?] cm"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the final length is unclear. It may read 10.0 cm, which would earn A1, but it could also be another number.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You squared both short sides, added them and then took a square root.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = [?]",
+    "[?] = 1[?] miles"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the number after the equals sign may be 8 or 2. Line 3: it may read m = 16 miles, but the letter and digits are unclear.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You wrote a cost for each taxi and set the two costs equal.",
+   "what_changed": "Check the step where you collected the numbers and m terms.",
+   "hint": "Does your distance give the same cost for both taxis when you put it into each one?"
+  }
+ ],
+ "summary": {
+  "did_well": "You chose good methods and set up your equations well. Your expanding and equation solving were clear and accurate.",
+  "work_on": "Form your digits clearly, especially in final answers. Check each answer by putting it back into the question.",
+  "pattern": {
+   "text": "Digits are often hard to read, especially in results and final answers, which puts marks at risk.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q5",
+    "q7",
+    "q8",
+    "q9",
+    "q10"
+   ]
+  }
+ }
+}

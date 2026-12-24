@@ -73,14 +73,16 @@ def test_twelve_spoiled_marks_in_the_real_run_are_found():
     answers = TypeAdapter(list[PupilAnswer]).validate_json((data / "class" / "answers.json").read_text())
     runs = load_runs(data / "runs")
     planned = {(e.pupil_id, e.question_id): e.expected_marks for e in key.entries}
-    spoiled = random.Random(1).sample(sorted(planned), 12)
+    given = {(p, a.question_id): a.marks for p, paper in runs[0].items() for a in paper.answers}
+    correct = sorted(i for i in planned if given[i] == planned[i])
+    spoiled = random.Random(1).sample(correct, 12)
     for pupil, question in spoiled:
         change(runs[0], pupil, question, marks=0 if planned[pupil, question] else 1)
     report = evaluate(key, answers, runs, build_results(assignment, pupils, runs))
     exact = report["systems"]["run_1"]["marks"]["exact"]
-    assert exact["total"] - exact["count"] == 12
+    assert exact["count"] == len(correct) - 12
     found = {(d["pupil_id"], d["question_id"]) for d in report["disagreements"] if "marks" in d["differs"]}
-    assert found == set(spoiled)
+    assert found == set(spoiled) | (set(planned) - set(correct))  # with the marker's own mistakes
 
 
 def test_one_missed_flag_is_found():

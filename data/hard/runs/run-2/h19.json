@@ -1,0 +1,229 @@
+{
+ "pupil_id": "h19",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 = −4",
+    "−4 × −2 = 8",
+    "Teacher said full marks"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "order",
+   "error_line": 1,
+   "went_well": "You multiplied your two negative numbers correctly in your second line.",
+   "what_changed": "The order you did the two operations in changed the calculation from your first line.",
+   "hint": "Which operation in this question should you do first?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 7",
+    "2² × 3 × 7",
+    "This answer is correct"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split 84 into factors step by step and wrote the result as a product using a power.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "(crossed out) 5x − 12",
+    "5x + 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You expanded the bracket correctly in your first line.",
+   "what_changed": "A sign changed in your last line. Have another look at the line you crossed out.",
+   "hint": "Which sign belongs to the number term in your first line?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 21",
+    "x = 6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You collected the x terms on one side correctly.",
+   "what_changed": "When you moved the number to the other side, the wrong operation was used.",
+   "hint": "What do you need to do to both sides to remove the number next to 3x?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 10",
+    "£20 and £40"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You added the parts of the ratio to find the total number of parts.",
+   "what_changed": "A calculation went wrong in your second line. Your last line also needs checking against the ratio.",
+   "hint": "How could you use multiplication to check your division?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the amount for one person first and then scaled it up to 10 people.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "Saves £68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found 15% of the price and took it away from the original price. Check that the words in your last line match what the question asks.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 180",
+    "(crossed out) x = 30",
+    "x = 36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You formed a correct equation using the angle total of a triangle.",
+   "what_changed": "The division in your final line went wrong.",
+   "hint": "How could you check your value of x by putting it back into your equation?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "(crossed out) 6 + 8 = 14",
+    "(crossed out) 14 cm",
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed your first idea and used Pythagoras' theorem correctly, with units.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "A = 3 + 2m",
+    "B = 5 + 15m",
+    "3 + 2m = 5 + 15m",
+    "13m = 8",
+    "m = 8 ÷ 13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You wrote a cost expression for each taxi and set them equal.",
+   "what_changed": "A number from the question was copied differently in your second line. Check the signs when you rearrange in your fourth line too.",
+   "hint": "Does each number in your expression for Taxi B match the question exactly?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed your working clearly and used good methods for prime factors, scaling, percentages and Pythagoras' theorem.",
+  "work_on": "Check the order of operations, and check each calculation and sign before you move to the next line.",
+  "pattern": null
+ }
+}

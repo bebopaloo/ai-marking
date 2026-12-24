@@ -21,7 +21,7 @@
    "error_line": 1,
    "went_well": "You did the multiplication before the addition.",
    "what_changed": "The sign went wrong when you multiplied by a negative number.",
-   "hint": "What happens to the sign when you multiply a positive number by a negative number?"
+   "hint": "What do you know about the sign when a positive number is multiplied by a negative number?"
   },
   {
    "question_id": "q2",
@@ -40,9 +40,9 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 3,
-   "went_well": "You split 84 correctly two times and used a power.",
-   "what_changed": "You stopped before every factor in your product was prime.",
-   "hint": "Is every number in your last line a prime number?"
+   "went_well": "You split 84 step by step and used a power for the repeated factor.",
+   "what_changed": "The splitting stopped before every number in your answer was prime.",
+   "hint": "Is every number in your last line prime?"
   },
   {
    "question_id": "q3",
@@ -62,7 +62,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket correctly and then collected the x terms.",
+   "went_well": "You expanded the bracket and collected the like terms correctly.",
    "what_changed": null,
    "hint": null
   },
@@ -85,7 +85,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You moved the numbers and then the x terms in clear steps.",
+   "went_well": "You moved the numbers and the x terms to opposite sides and solved correctly.",
    "what_changed": null,
    "hint": null
   },
@@ -106,8 +106,8 @@
    "theme": "stopped_early",
    "error_line": 2,
    "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "Your working stops before you give the two shares.",
-   "hint": "How many of your parts does each side of the ratio get?"
+   "what_changed": "Your working stopped before the money was shared out.",
+   "hint": "What does the question ask you to give for each side of the ratio?"
   },
   {
    "question_id": "q6",
@@ -126,7 +126,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the scale factor and used it to scale the flour.",
+   "went_well": "You found the scale factor and used it to scale up the flour.",
    "what_changed": null,
    "hint": null
   },
@@ -145,11 +145,11 @@
    ],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "sign",
+   "theme": "other",
    "error_line": 2,
-   "went_well": "You found 15% of 80 correctly.",
-   "what_changed": "The change went the wrong way when you used the percentage to find the new price.",
-   "hint": "When a price is reduced, should the new price be bigger or smaller than before?"
+   "went_well": "You worked out 15% of 80 correctly.",
+   "what_changed": "The thinking changed when you used the percentage amount to find the new price.",
+   "hint": "Should a reduced price be bigger or smaller than the price you started with?"
   },
   {
    "question_id": "q8",
@@ -169,7 +169,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used the angle total for a triangle to form an equation and solved it.",
+   "went_well": "You used the angle sum of a triangle to form and solve an equation.",
    "what_changed": null,
    "hint": null
   },
@@ -192,7 +192,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the squares, took the square root and gave the unit.",
+   "went_well": "You used Pythagoras clearly and gave your answer with units.",
    "what_changed": null,
    "hint": null
   },
@@ -215,14 +215,14 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You set the two taxi costs equal and simplified the equation correctly.",
-   "what_changed": "The last step, finding m on its own, went wrong.",
-   "hint": "If you put your value of m back into both taxi costs, do they match?"
+   "went_well": "You wrote both costs, set them equal and simplified correctly.",
+   "what_changed": "A calculation slipped when you solved for m in the last step.",
+   "hint": "Do both taxis cost the same if you use your distance in each one?"
   }
  ],
  "summary": {
-  "did_well": "You form and solve equations clearly, and your Pythagoras and ratio scaling work is well set out.",
-  "work_on": "Practise finishing each question to the end, and check that your final answer makes sense.",
+  "did_well": "You set out clear working for algebra, ratios, angles and Pythagoras.",
+  "work_on": "Practise multiplying with negative numbers. Check that each answer is finished and matches what the question asks.",
   "pattern": null
  }
 }

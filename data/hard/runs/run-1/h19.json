@@ -1,0 +1,236 @@
+{
+ "pupil_id": "h19",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 = −4",
+    "−4 × −2 = 8",
+    "Teacher said full marks"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "order",
+   "error_line": 1,
+   "went_well": "You set out each step of your calculation on its own line.",
+   "what_changed": "The first step you did was the addition, and this changed the value of the whole calculation.",
+   "hint": "When a calculation has both + and ×, which one should you do first?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 7",
+    "2² × 3 × 7",
+    "This answer is correct"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split 84 into factors one step at a time until only primes were left.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "(crossed out) 5x − 12",
+    "5x + 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You multiplied both terms in the bracket by 3 correctly.",
+   "what_changed": "A sign changed in your last line, after you crossed out the line above.",
+   "hint": "How could you check the sign of each term in your last line against your first line?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 21",
+    "x = 6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You collected the x terms on one side correctly in your first line.",
+   "what_changed": "The mistake starts when you moved the number away from the x term in your second line.",
+   "hint": "What do you need to do to both sides to remove the + 3?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 10",
+    "£20 and £40"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You added the parts of the ratio to find how many parts there are altogether.",
+   "what_changed": "The division in your second line went wrong, and your last line followed on from it.",
+   "hint": "How could you use multiplication to check your division?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the amount for one person first and then scaled it up to 10 people.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "Saves £68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found 15% of the price and then took it away from £80.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 180",
+    "(crossed out) x = 30",
+    "x = 36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You formed a correct equation using the angle total of a triangle.",
+   "what_changed": "The value changed in your last line, when you replaced the line you crossed out.",
+   "hint": "What happens when you put your value of x back into all three angles and add them?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "(crossed out) 6 + 8 = 14",
+    "(crossed out) 14 cm",
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You squared both short sides, added them and then took the square root.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "A = 3 + 2m",
+    "B = 5 + 15m",
+    "3 + 2m = 5 + 15m",
+    "13m = 8",
+    "m = 8 ÷ 13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You wrote an expression for each taxi and set the two equal to each other.",
+   "what_changed": "One number changed when you copied the cost of Taxi B from the question. Later, a step in moving the numbers across also went wrong.",
+   "hint": "If you compare each number in your expression for B with the question, do they all match?"
+  }
+ ],
+ "summary": {
+  "did_well": "You choose good methods, such as forming equations, using one part or one person first, and using squares for the right-angled triangle.",
+  "work_on": "Practise checking each line against the one before, including copied numbers and signs. Also practise the order of operations.",
+  "pattern": {
+   "text": "The method is sound, but a single calculation, copying or recall error then spoils the answer.",
+   "question_ids": [
+    "q5",
+    "q8",
+    "q10"
+   ]
+  }
+ }
+}

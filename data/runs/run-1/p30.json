@@ -19,9 +19,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You multiplied first and got the sign of the product right.",
-   "what_changed": "The adding in your second line went wrong.",
-   "hint": "Can you check your last step by counting along a number line?"
+   "went_well": "You did the multiplication first and got its sign right.",
+   "what_changed": "The method is right, but the addition in your second line went wrong.",
+   "hint": "How could you use a number line to check your addition?"
   },
   {
    "question_id": "q2",
@@ -37,9 +37,9 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You started with a correct factor pair for 84.",
-   "what_changed": "Your work stops while the factors can still be split.",
-   "hint": "Are both of your factors prime numbers?"
+   "went_well": "You found a correct pair of factors of 84.",
+   "what_changed": "Your work stops while the numbers can still be split further.",
+   "hint": "Are all the numbers in your last line prime?"
   },
   {
    "question_id": "q3",
@@ -58,7 +58,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket and collected the like terms correctly.",
+   "went_well": "You expanded the bracket and collected the x terms correctly.",
    "what_changed": null,
    "hint": null
   },
@@ -82,8 +82,8 @@
    "theme": "slip",
    "error_line": 4,
    "went_well": "You collected the x terms and the numbers correctly.",
-   "what_changed": "The calculation in your last step went wrong.",
-   "hint": "How could you check your value of x in the original equation?"
+   "what_changed": "The method is right, but the division in your last line went wrong.",
+   "hint": "How could you put your value of x back into the equation to check it?"
   },
   {
    "question_id": "q5",
@@ -103,7 +103,7 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "A calculation for one of the shares went wrong in your last line.",
+   "what_changed": "The method is right, but one of your shares in the last line went wrong.",
    "hint": "What should your two shares add up to?"
   },
   {
@@ -124,7 +124,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person first and included units.",
+   "went_well": "You found the amount for one person before scaling up, and you included the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -146,8 +146,8 @@
    "theme": "other",
    "error_line": 2,
    "went_well": "You found 15% of the price correctly.",
-   "what_changed": "Your second line treats the change as a price rise.",
-   "hint": "Should a reduced price be bigger or smaller than the starting price?"
+   "what_changed": "In your second line the price went up, but the question describes a change the other way.",
+   "hint": "Should a reduced price be more or less than the price at the start?"
   },
   {
    "question_id": "q8",
@@ -166,9 +166,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set up the right equation.",
-   "what_changed": "The calculation in your last line went wrong.",
-   "hint": "How could you check your value of x using your equation?"
+   "went_well": "You set up the equation using the angle total of a triangle.",
+   "what_changed": "The method is right, but the division in your last line went wrong.",
+   "hint": "How could you use multiplication to check your value of x?"
   },
   {
    "question_id": "q9",
@@ -205,15 +205,15 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "You set the two costs equal and simplified the equation correctly.",
-   "what_changed": "The calculation in your final step went wrong.",
-   "hint": "If you put your value of m into both costs, do they match?"
+   "what_changed": "The method is right, but the last step from 0.5m to m went wrong.",
+   "hint": "If you put your value of m into both taxi costs, do they match?"
   }
  ],
  "summary": {
-  "did_well": "You set up your methods well, especially for equations, ratio, recipes and the taxi problem.",
-  "work_on": "Check your final calculations before you move on, and practise finishing a prime factor question fully.",
+  "did_well": "You chose good methods for equations, ratio, scaling recipes and angles, and you showed your steps clearly.",
+  "work_on": "Practise checking each calculation by putting your answer back into the question. Also practise splitting numbers until every factor is prime.",
   "pattern": {
-   "text": "Method is right but a calculation goes wrong once, mostly in the last line.",
+   "text": "The method is sound, but a single calculation goes wrong in the last step.",
    "question_ids": [
     "q1",
     "q4",

@@ -1,0 +1,224 @@
+{
+ "pupil_id": "h28",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "= −7 − [?]",
+    "= −13"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the last digit is badly formed. It may be 6, but it also looks like 8 or 0.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You dealt with the multiplication before you finished the sum.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 3 × 28",
+    "28 = 4 × 7",
+    "4 = 2 × 2",
+    "84 = 2² × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You kept splitting the factors until they were all prime.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket and then collected the x terms.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x + 3 = 2x + 18",
+    "7x = 15",
+    "x = 15 ÷ 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You moved the number to the other side correctly.",
+   "what_changed": "Something changed when you moved the x term across the equals sign.",
+   "hint": "What must you do to both sides to remove the x term from the right?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 3 = 20",
+    "60 ÷ 2 = 30",
+    "£20 and £30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "ratio_parts",
+   "error_line": 1,
+   "went_well": null,
+   "what_changed": "You divided the money by each number in the ratio separately.",
+   "hint": "How many equal parts is the money split into altogether?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 − 4 = 296",
+    "296 + 10 = 306 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "additive",
+   "error_line": 1,
+   "went_well": null,
+   "what_changed": "You subtracted and added, but a recipe grows by multiplying and dividing.",
+   "hint": "How could you find the flour needed for just one person?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the percentage first and then took it off the price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 360",
+    "6x = 360",
+    "x = 60"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "angle_fact",
+   "error_line": 1,
+   "went_well": "You added the three angles and formed an equation.",
+   "what_changed": "The angle total you used belongs to a different shape.",
+   "hint": "What do the three angles inside a triangle add up to?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You squared, added and then took the square root, with each step shown.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m [?] 5",
+    "2m − 1.5m = 5 − 3",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the symbol between 1.5m and 5 is unclear. It could be a tilted + or a ×.",
+   "marks": 4,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set the two costs equal and solved the equation step by step.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You worked carefully through prime factors, brackets, percentages, Pythagoras and the taxi problem.",
+  "work_on": "Practise sharing in a ratio and scaling amounts. Also revise the angle totals for shapes.",
+  "pattern": null
+ }
+}

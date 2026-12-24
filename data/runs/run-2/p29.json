@@ -17,9 +17,9 @@
    "method_note": null,
    "theme": "order",
    "error_line": 1,
-   "went_well": "You wrote each step on its own line.",
-   "what_changed": "You did the addition before the multiplication.",
-   "hint": "In the order of operations, which operation comes first here?"
+   "went_well": "You wrote each step on its own line, so your thinking is easy to follow.",
+   "what_changed": "In your first line, you did the adding before the multiplying.",
+   "hint": "When a calculation has both + and ×, which one should you do first?"
   },
   {
    "question_id": "q2",
@@ -40,7 +40,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You kept splitting until every factor was prime and used a power neatly.",
+   "went_well": "You split 84 step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -61,7 +61,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket and collected the x terms correctly.",
+   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
    "what_changed": null,
    "hint": null
   },
@@ -84,9 +84,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 4,
-   "went_well": "You collected the x terms and the numbers correctly.",
-   "what_changed": "The slip is in your last step, when you divided.",
-   "hint": "How can you check your value of x in the first equation?"
+   "went_well": "You collected the x terms on one side and the numbers on the other correctly.",
+   "what_changed": "The slip is in your last step, when you divided to find x.",
+   "hint": "How could you use your value of x to check that both sides of the first equation match?"
   },
   {
    "question_id": "q5",
@@ -105,7 +105,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You divided by the total number of parts before sharing.",
+   "went_well": "You divided by the total number of parts before finding each share.",
    "what_changed": null,
    "hint": null
   },
@@ -125,9 +125,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You found the amount of flour for one person correctly.",
+   "went_well": "You found the amount of flour for one person first.",
    "what_changed": "The slip is in your multiplication by 10.",
-   "hint": "Is your amount sensible when you compare it with the flour for 4 people?"
+   "hint": "Is your amount for 10 people a sensible size compared with the amount for 4 people?"
   },
   {
    "question_id": "q7",
@@ -146,7 +146,7 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You found 15% of the price correctly.",
+   "went_well": "You found 15% of £80 correctly and knew to take it away.",
    "what_changed": "The slip is in your subtraction.",
    "hint": "How could you use addition to check your subtraction?"
   },
@@ -167,9 +167,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set up the right equation.",
-   "what_changed": "The slip is in the division in your last step.",
-   "hint": "How can you use multiplication to check your value of x in your second line?"
+   "went_well": "You set up the equation using the angle total for a triangle.",
+   "what_changed": "The slip is in your last step, when you divided.",
+   "hint": "What do you get if you multiply your value of x by 6, and does it match your equation?"
   },
   {
    "question_id": "q9",
@@ -191,7 +191,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used Pythagoras' theorem and showed every step.",
+   "went_well": "You used Pythagoras clearly, remembered the square root and gave the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -208,14 +208,14 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "How could you write the cost of each taxi for a journey of m miles?"
+   "hint": "Can you write an expression for the cost of Taxi A after m miles?"
   }
  ],
  "summary": {
-  "did_well": "You did well with prime factors, expanding brackets, sharing in a ratio and Pythagoras' theorem.",
-  "work_on": "Practise the order of operations, and check your arithmetic in the final steps.",
+  "did_well": "You choose good methods for prime factors, brackets, ratio and Pythagoras, and you set your steps out clearly.",
+  "work_on": "Check each calculation, especially the last step. Also practise the order of operations.",
   "pattern": {
-   "text": "The method is right but a calculation in a later step is wrong.",
+   "text": "The method is right but one calculation slips, at or near the last step.",
    "question_ids": [
     "q4",
     "q6",

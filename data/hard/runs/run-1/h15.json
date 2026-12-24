@@ -1,0 +1,227 @@
+{
+ "pupil_id": "h15",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "(crossed out) 3 × −2 = 6",
+    "3 × −2 = −6",
+    "−7 + −6 = −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You corrected your first line and then multiplied before you added.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 4 × 22",
+    "4 = 2 × 2",
+    "22 = 2 × 12",
+    "2³ × 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You split the number 4 into prime factors correctly.",
+   "what_changed": "The slip starts in your first split, and it is worth checking your third line too.",
+   "hint": "When you multiply each pair of factors back together, do you get the number you started with?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 4 + 2x",
+    "5x + 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 1,
+   "went_well": "You added the two x terms together correctly.",
+   "what_changed": "The change is in your first line, when you removed the bracket. The sign of the number also changed in your last line.",
+   "hint": "Which terms inside the bracket does the 3 outside need to multiply?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 3,
+   "went_well": "You collected the x terms and the numbers correctly and chose the right operation.",
+   "what_changed": "Your work stops before the calculation in your last line is finished.",
+   "hint": "What single number does your last line give for x?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "24 and 36"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "(crossed out) 75 × 10 = 750 g",
+    "75 × 6 = 450 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 3,
+   "went_well": "You found the amount of flour for one person.",
+   "what_changed": "In your last line, the number of people you multiplied by changed.",
+   "hint": "How many people does the question ask you to find the flour for?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "(crossed out) 80 − 15 = 65",
+    "(crossed out) £65",
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed your method to find 15% of the price first, then took it away.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 180 × 6",
+    "x = 1180"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 3,
+   "went_well": "You formed a correct equation using the angles of a triangle.",
+   "what_changed": "The change is in your third line, when you undid the multiplying by 6.",
+   "hint": "What operation is the opposite of multiplying by 6?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 90",
+    "√90 = 45 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You started by squaring both short sides and adding them.",
+   "what_changed": "The slip is in the addition in your second line. Check your square root step too.",
+   "hint": "Can you add the tens and then the units of your two squares again?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "2 ÷ 0.5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 3,
+   "went_well": "You wrote both costs, set them equal and simplified the equation correctly.",
+   "what_changed": "Your work stops before the last calculation is finished.",
+   "hint": "How many halves are there in your number on the right-hand side?"
+  }
+ ],
+ "summary": {
+  "did_well": "You set up your equations and methods well, especially in the ratio, percentage and taxi questions.",
+  "work_on": "Finish each calculation to a single answer, and check it by working backwards. Also practise multiplying out brackets.",
+  "pattern": null
+ }
+}

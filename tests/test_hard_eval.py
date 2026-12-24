@@ -74,7 +74,7 @@ def test_image_choice():
     assert [chosen[f"level-{n}"][0] for n in range(1, 6)] == [f"h0{n}-q2" for n in range(1, 6)]
     # The ladder's missed answer is one of the missed answers, so the cap of 24 includes level 5.
     assert len(chosen["borderline"]) == 23
-    assert len(chosen["two_mistakes"]) == 2
+    assert len(chosen["two_mistakes"]) == 5  # All five are wrong marks, so each one gets an image.
     assert len(chosen["instruction"]) == 1
     assert chosen == hard_eval.choose_images(answers, cases)
 
@@ -209,3 +209,24 @@ def test_wrong_inputs_are_named(hard, spoil, message):
     spoil(hard)
     with pytest.raises(ValueError, match=message):
         run(hard)
+
+
+def test_designs_use_the_flags_and_the_mark_of_their_own_run():
+    # Run 1 is wrong and flags it. Run 2 is right and flags nothing.
+    a = answer("h01", "q1", "level-5", Outcome.FLAGGED).model_copy(update={"run_marks": [0, 1]})
+    b = answer("h02", "q1", "level-5", Outcome.MISSED).model_copy(update={"run_marks": [0, 0]})
+    ids = [{("h01", "q1")}, set()]
+    found = {
+        d.name: (
+            sum(hard_eval._wrong(x, d.run) and not d.sent(x) for x in (a, b)),
+            sum(d.sent(x) for x in (a, b)),
+        )
+        for d in hard_eval._designs(hard_eval.Flags(ids, {("h01", "q1")}))
+    }
+    assert found == {
+        "One run, no flags": (2, 0),
+        "One run with its own flags (run 1)": (1, 1),
+        "One run with its own flags (run 2)": (1, 0),
+        "Two runs, flag only when they differ": (1, 1),
+        "Two runs with all three flags": (1, 1),
+    }

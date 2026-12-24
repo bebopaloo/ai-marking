@@ -1,0 +1,236 @@
+{
+ "pupil_id": "h21",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × (−2) = −6",
+    "−7 − 6 = −18"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You worked out the multiplication first, on its own line.",
+   "what_changed": "The change happened in your last step, when you combined the two negative numbers.",
+   "hint": "If you start at −7 on a number line and move 6 steps to the left, where do you land?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 5",
+    "2² × 3 × 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You split 84 and then 42 into factors correctly.",
+   "what_changed": "The change happened when you split 21, and it carried into your final line.",
+   "hint": "What do you get when you multiply your factors of 21 back together?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3(x − 4) = 3x − 12",
+    "3x − 12 + 2x",
+    "= 5x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket first and then collected the x terms correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step of solving the equation in a clear order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "5 parts",
+    "1 part = £12",
+    "£24 £30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You found the total number of parts and the value of one part.",
+   "what_changed": "The change happened when you worked out one of the two shares.",
+   "hint": "What do your two shares add up to, and does that match the money you started with?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the flour for one person and then scaled up, with the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "0.85 × 80 = 58",
+    "£58"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You chose the right multiplier for a 15% reduction.",
+   "what_changed": "Your method is right. The change happened when you did the multiplication.",
+   "hint": "How could you check this by finding 10% and 5% of 80 separately?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the angles, made an equation and solved it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 106",
+    "√106 = 10.3 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You squared both short sides correctly and then took a square root.",
+   "what_changed": "The change happened when you added your two square numbers.",
+   "hint": "What happens if you add the tens and the units of your two squares separately?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 8",
+    "m = 16 miles"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You wrote both costs and set them equal to each other.",
+   "what_changed": "The change happened when you moved the number terms to one side.",
+   "hint": "What do you need to do to both sides to remove the number on the left?"
+  }
+ ],
+ "summary": {
+  "did_well": "You pick the right method for these questions and show your steps, especially when solving equations and scaling.",
+  "work_on": "Check each calculation by working it backwards, and take care with what happens to a number when you move it across an equals sign.",
+  "pattern": {
+   "text": "The method is right but one calculation or recall slip changes the answer.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q5",
+    "q7",
+    "q9"
+   ]
+  }
+ }
+}

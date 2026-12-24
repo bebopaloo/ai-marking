@@ -11,7 +11,7 @@ const COLUMNS = [
   ['flagged', 'Sent to the teacher'],
   ['missed', 'Wrong mark, not noticed'],
   ['flagged_wrong', 'Sent to the teacher, and the mark was wrong'],
-  ['one_run_missed', 'Wrong and not noticed with one run and no flags'],
+  ['one_run_missed', 'Wrong marks before the check'],
   ['read_exactly', 'Read exactly'],
 ] as const;
 

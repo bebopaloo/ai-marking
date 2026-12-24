@@ -20,8 +20,8 @@
    "theme": "sign",
    "error_line": 1,
    "went_well": "You did the multiplication before the addition.",
-   "what_changed": "A sign went wrong when you multiplied the two numbers.",
-   "hint": "What happens to the sign when you multiply a positive number by a negative number?"
+   "what_changed": "The sign went wrong when you multiplied by the negative number.",
+   "hint": "What sign do you get when a positive number is multiplied by a negative number?"
   },
   {
    "question_id": "q2",
@@ -42,7 +42,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 step by step until every factor was prime.",
+   "went_well": "You split 84 into factors step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -62,7 +62,7 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 2,
-   "went_well": "You expanded the bracket correctly, multiplying both terms by 3.",
+   "went_well": "You multiplied both terms in the bracket by 3.",
    "what_changed": "A sign changed when you collected the terms in your second line.",
    "hint": "Which sign belongs to the number term in your first line?"
   },
@@ -85,8 +85,8 @@
    "theme": "sign",
    "error_line": 2,
    "went_well": "You moved the number to the other side correctly in your third line.",
-   "what_changed": "The change happened when you moved the x term from the right side to the left.",
-   "hint": "What do you need to do to both sides to remove the x term on the right?"
+   "what_changed": "The change happened when you moved the x term across the equals sign.",
+   "hint": "What must you do to both sides to remove the x term from the right?"
   },
   {
    "question_id": "q5",
@@ -128,7 +128,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person first and showed each step.",
+   "went_well": "You found the amount for one person before scaling up, and you included the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -150,7 +150,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used a single multiplier for the decrease, which is a neat method.",
+   "went_well": "You worked out the percentage left and used it as a single multiplier.",
    "what_changed": null,
    "hint": null
   },
@@ -171,9 +171,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set up the right equation.",
-   "what_changed": "The calculation in your last line went wrong.",
-   "hint": "How could you check your value of x using your equation?"
+   "went_well": "You set up the equation using the angle total of a triangle.",
+   "what_changed": "The method is right, but the division in your last line went wrong.",
+   "hint": "How could you use multiplication to check your value of x?"
   },
   {
    "question_id": "q9",
@@ -195,7 +195,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You set out Pythagoras clearly and included the units.",
+   "went_well": "You set out Pythagoras' theorem clearly and remembered to take the square root.",
    "what_changed": null,
    "hint": null
   },
@@ -217,14 +217,14 @@
    "error_line": 2,
    "went_well": "You wrote a correct cost expression for each taxi.",
    "what_changed": "Your work stops after the two expressions, before finding the distance.",
-   "hint": "What must be true about A and B when the two taxis cost the same?"
+   "hint": "What is true about A and B when the two taxis cost the same?"
   }
  ],
  "summary": {
-  "did_well": "You show clear steps, and your work on ratio, percentages and Pythagoras is strong.",
-  "work_on": "Practise keeping track of signs when you multiply, collect terms and move terms across an equals sign.",
+  "did_well": "You showed clear working. Your work on ratio, percentages and Pythagoras was set out well.",
+  "work_on": "Practise keeping track of plus and minus signs, especially when you multiply or move terms. Also check that you reach a final answer to the question.",
   "pattern": {
-   "text": "Signs go wrong: when multiplying by a negative, when collecting terms and when moving an x term across the equals sign.",
+   "text": "Plus and minus signs go wrong when multiplying by a negative, when simplifying and when moving a term across the equals sign.",
    "question_ids": [
     "q1",
     "q3",

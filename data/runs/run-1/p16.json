@@ -21,7 +21,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You did the multiplication before the addition and set out each step clearly.",
+   "went_well": "You did the multiplication before the addition and showed each step.",
    "what_changed": null,
    "hint": null
   },
@@ -40,8 +40,8 @@
    "theme": "additive",
    "error_line": 1,
    "went_well": null,
-   "what_changed": "You split the number into parts that add together, but the question asks for a product.",
-   "hint": "What does the word 'product' tell you about how the numbers should be joined?"
+   "what_changed": "In your first line you split the number by adding, but the question asks for a product.",
+   "hint": "What does the word 'product' tell you about how the factors must be joined?"
   },
   {
    "question_id": "q3",
@@ -60,7 +60,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You multiplied both terms in the bracket and then collected the x terms.",
+   "went_well": "You multiplied both terms in the bracket and then collected the like terms.",
    "what_changed": null,
    "hint": null
   },
@@ -83,7 +83,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You moved the x terms to one side and the numbers to the other with the correct signs.",
+   "went_well": "You moved the x terms to one side and the numbers to the other, with the correct signs.",
    "what_changed": null,
    "hint": null
   },
@@ -103,10 +103,10 @@
     "A1"
    ],
    "method_in_scheme": false,
-   "method_note": "Turns the first share into a percentage (2 out of 5 = 40%), takes 40% of £60, then subtracts from £60 for the other share. This is valid; M1 is given for correctly finding a share, which does the job of finding one part.",
+   "method_note": "Turns the first share into a percentage (2 out of 5 = 40%), finds that percentage of £60, then subtracts to get the other share. It does not find one part as £12. It is complete and valid, so both marks are given.",
    "theme": null,
    "error_line": null,
-   "went_well": "You used a percentage to find one share and then used the total to find the other.",
+   "went_well": "You used the total number of parts to turn the first share into a percentage.",
    "what_changed": null,
    "hint": null
   },
@@ -124,9 +124,9 @@
    "method_note": null,
    "theme": "additive",
    "error_line": 1,
-   "went_well": "You noticed that you need flour for more people than the recipe serves.",
-   "what_changed": "You added the same amount to the people and to the flour, but the flour does not grow that way.",
-   "hint": "How much flour does just one person need?"
+   "went_well": "You remembered to give a unit with your answer.",
+   "what_changed": "You compared the numbers of people by adding, and then added that difference to the flour.",
+   "hint": "If the number of people doubled, what would happen to the amount of flour?"
   },
   {
    "question_id": "q7",
@@ -164,8 +164,8 @@
    "method_note": null,
    "theme": "angle_fact",
    "error_line": 1,
-   "went_well": "You added the three angles to get the correct number of x's.",
-   "what_changed": "The total you used for the angles in the triangle is not the right one.",
+   "went_well": "You added the three angles correctly to make 6x.",
+   "what_changed": "The total you used for the angles in your first line is not the total for a triangle.",
    "hint": "What do the three angles inside any triangle add up to?"
   },
   {
@@ -212,14 +212,14 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You wrote a cost for each taxi, set them equal and solved the equation step by step.",
+   "went_well": "You wrote a cost for each taxi, set them equal and solved step by step.",
    "what_changed": null,
    "hint": null
   }
  ],
  "summary": {
-  "did_well": "You solve equations clearly, including one you set up yourself. Your work with negative numbers, percentages and Pythagoras is well set out.",
-  "work_on": "Practise deciding whether a question needs adding or multiplying. Also check the angle facts for shapes before you start.",
+  "did_well": "You set out your working clearly. Your work on equations, expanding brackets, percentages and Pythagoras was accurate.",
+  "work_on": "Practise deciding when a question needs multiplying rather than adding. Also check the angle facts for shapes.",
   "pattern": null
  }
 }

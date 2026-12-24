@@ -1,0 +1,228 @@
+{
+ "pupil_id": "h03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × ([?]2) = −[?]",
+    "−7 − 6 = −13"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the number in the bracket and the result are badly formed. Line 2: the final −13 is also poorly formed; please check it.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You did the multiplication before the addition.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "[?]2 = [?] × 2[?]",
+    "2[?] = 3 × 7",
+    "2 × 3 × [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 2 to 4 have badly formed digits. Line 4: the last number is unclear, and no power of 2 is visible. Please check for a small ² on the page.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You split 84 into factors one step at a time.",
+   "what_changed": "Your final product does not include every factor from your splits.",
+   "hint": "How many times does each prime number appear in your splits?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x + 2x − 12",
+    "= 5x [?] 12"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the sign between 5x and 12 is badly formed. It has been read as a minus for the A1 mark; please check.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket and put the x terms together.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x − 2x = [?] − 3",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 2: several characters are badly formed, including the number before \"− 3\" in line 1.",
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You moved the x terms to one side and the numbers to the other.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 5 = 13",
+    "13 × 2 = 26",
+    "13 × 3 = 39",
+    "£26 and £39"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 4 are badly formed. Line 1 has been read as 13 because lines 2 and 3 use 13.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You divided by the total number of parts and then found both shares.",
+   "what_changed": "The method was right, but the division at the start gave the wrong value.",
+   "hint": "Do your two shares add back to the amount you started with?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = [?]0g"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the first digits of the final answer cannot be read with certainty. A1 is not awarded; please check the page and add it if the answer is correct.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found how many times bigger the new group is and multiplied the flour by it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "0.85 × 80 = 68",
+    "£68"
+   ],
+   "readable": false,
+   "unreadable_note": "Both lines are badly formed. The result has been read as 68; please check.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a single multiplier to find the reduced price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 180",
+    "x = 180 ÷ 6",
+    "x = 30"
+   ],
+   "readable": false,
+   "unreadable_note": "All three lines are badly formed, especially the final value. It has been read as 30; please check.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You formed an equation for the angles and divided to find x.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "c² = 6² + 8²",
+    "c² = 100",
+    "c = √100",
+    "c = 10 cm"
+   ],
+   "readable": false,
+   "unreadable_note": "The digits and units are badly formed in all lines; please check the values.",
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the squares of the short sides and then took the square root.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m + 5",
+    "3.5m = [?]",
+    "m = 2 ÷ 3.5"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 2 and 3 are badly formed. The right side of line 2 looks like 2 and line 3 looks like a division by 3.5.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You wrote a cost for each taxi and set them equal.",
+   "what_changed": "The m terms were combined the wrong way when you brought them to one side.",
+   "hint": "What happens to a term when you take it away from both sides?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know which method to use for equations, ratio, percentages, angles and Pythagoras.",
+  "work_on": "Write each digit and sign clearly and larger, so your working can be read. Check each result before you use it in the next line.",
+  "pattern": null
+ }
+}

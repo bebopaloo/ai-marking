@@ -17,9 +17,9 @@
    "method_note": null,
    "theme": "order",
    "error_line": 1,
-   "went_well": "You showed each step of your working on its own line.",
-   "what_changed": "Your first line did the operations in an order that changed the value of the calculation.",
-   "hint": "Which operation in this calculation should you carry out first?"
+   "went_well": "You remembered that multiplying two negative numbers gives a positive result.",
+   "what_changed": "The first line starts with the addition, and this changes what gets multiplied.",
+   "hint": "When a calculation has both + and ×, which one should you do first?"
   },
   {
    "question_id": "q2",
@@ -34,9 +34,9 @@
    "method_note": null,
    "theme": "other",
    "error_line": 1,
-   "went_well": "You found several numbers that divide into 84.",
-   "what_changed": "You listed factors, but the question asks for prime numbers multiplied together to make 84.",
-   "hint": "Can you split 84 into two numbers that multiply, and keep splitting until each one is prime?"
+   "went_well": "You spotted some numbers that divide into 84.",
+   "what_changed": "Your answer is a list of factors, but the question asks for a multiplication using only prime numbers.",
+   "hint": "Can you start by splitting 84 into two numbers that multiply together, and then keep splitting?"
   },
   {
    "question_id": "q3",
@@ -56,7 +56,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You expanded the bracket fully and then collected the x terms.",
+   "went_well": "You multiplied both terms in the bracket and then collected the like terms.",
    "what_changed": null,
    "hint": null
   },
@@ -102,7 +102,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the value of one part and then worked out each share.",
+   "went_well": "You found one part first and then worked out each share clearly.",
    "what_changed": null,
    "hint": null
   },
@@ -123,7 +123,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the flour for one person first, then scaled it up.",
+   "went_well": "You found the flour for one person first and included the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -145,7 +145,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and then took it away from the original price.",
+   "went_well": "You found the reduction first and then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -167,7 +167,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used the angle total of a triangle to form an equation and solved it.",
+   "went_well": "You formed a clear equation using the angle total of a triangle.",
    "what_changed": null,
    "hint": null
   },
@@ -190,8 +190,8 @@
    "theme": "stopped_early",
    "error_line": 3,
    "went_well": "You squared both short sides and added them correctly.",
-   "what_changed": "Your working stops at the total of the squares and gives it as the length.",
-   "hint": "Is your total a length, or the square of a length?"
+   "what_changed": "Your working is right up to the total, but the total is a square, not yet a length.",
+   "hint": "What does Pythagoras' theorem say your total is equal to?"
   },
   {
    "question_id": "q10",
@@ -213,14 +213,14 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You wrote both taxi costs, set them equal and solved the equation correctly.",
+   "went_well": "You wrote an equation for the two taxi costs and solved it neatly, with units.",
    "what_changed": null,
    "hint": null
   }
  ],
  "summary": {
-  "did_well": "Your algebra, ratio and percentage work is clear and accurate.",
-  "work_on": "Practise the order of operations, and writing a number as a product of primes.",
+  "did_well": "You show clear working in algebra, ratio, percentages and angles, including the two-taxi problem.",
+  "work_on": "Practise the order of operations, and writing a number using only prime factors.",
   "pattern": null
  }
 }

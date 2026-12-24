@@ -21,7 +21,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You did the multiplication before the addition and set out each step clearly.",
+   "went_well": "You did the multiplication before the addition and showed each step.",
    "what_changed": null,
    "hint": null
   },
@@ -44,7 +44,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You kept splitting each factor until every one was prime.",
+   "went_well": "You kept splitting the factors until every one was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -62,11 +62,11 @@
    ],
    "method_in_scheme": true,
    "method_note": null,
-   "theme": "sign",
+   "theme": "slip",
    "error_line": 2,
    "went_well": "You multiplied out the bracket correctly.",
-   "what_changed": "When you put the x terms together, one of the signs was not followed.",
-   "hint": "What sign is in front of the 2x in your first line?"
+   "what_changed": "The x terms were not combined correctly in your second line.",
+   "hint": "Looking at the sign in front of each x term, what should you do to combine them?"
   },
   {
    "question_id": "q4",
@@ -101,7 +101,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the parts of the ratio first to find the value of one part.",
+   "went_well": "You found the total number of parts before dividing.",
    "what_changed": null,
    "hint": null
   },
@@ -121,9 +121,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You found the flour for one person before scaling up.",
-   "what_changed": "The multiplication in your last line went wrong.",
-   "hint": "Can you check that multiplication again using place value?"
+   "went_well": "You found the amount for one person first, which is a good method.",
+   "what_changed": "The calculation went wrong when you multiplied in your second line.",
+   "hint": "What happens to each digit when you multiply a number by 10?"
   },
   {
    "question_id": "q7",
@@ -143,7 +143,7 @@
    "theme": "slip",
    "error_line": 2,
    "went_well": "You found 15% of the price correctly.",
-   "what_changed": "The subtraction in your second line went wrong.",
+   "what_changed": "The calculation went wrong when you did the subtraction.",
    "hint": "How could you use addition to check your subtraction?"
   },
   {
@@ -163,8 +163,8 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and wrote a correct equation using the triangle total.",
-   "what_changed": "The calculation in your last step went wrong.",
+   "went_well": "You added the angles and formed the correct equation.",
+   "what_changed": "The calculation went wrong when you divided in your last line.",
    "hint": "How could you use multiplication to check your value of x?"
   },
   {
@@ -200,17 +200,18 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 2,
-   "went_well": "You wrote a cost for each taxi and set them equal.",
-   "what_changed": "When you moved the numbers to one side, a sign went wrong.",
-   "hint": "What happens to the sign of a number when you move it to the other side of an equation?"
+   "went_well": "You wrote a correct cost for each taxi and set them equal.",
+   "what_changed": "When you moved a number across the equals sign, its sign did not change as it needed to.",
+   "hint": "What do you need to do to both sides to remove the number from the left?"
   }
  ],
  "summary": {
-  "did_well": "Your methods are strong for order of operations, prime factors, ratio and setting up equations.",
-  "work_on": "Check each calculation with the reverse operation. Also watch the signs when you collect or move terms.",
+  "did_well": "You chose good methods for factors, ratio, recipes, percentages and angles, and you showed your steps.",
+  "work_on": "Check each calculation before you move on. Have a go at every question, even if you can only write the first step.",
   "pattern": {
-   "text": "The method is right but a single calculation in a later line is wrong.",
+   "text": "The method is set up correctly, but a calculation in a later line goes wrong once.",
    "question_ids": [
+    "q3",
     "q6",
     "q7",
     "q8"

@@ -1,0 +1,238 @@
+{
+ "pupil_id": "h20",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "−7 + 3 × (−2)",
+    "= −7 + (−6)",
+    "= −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You did the multiplication first and showed it clearly before adding.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 6 × 14",
+    "6 = 2 × 3",
+    "14 = 2 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You split 84 into two factors and then broke each one down until only primes were left.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x + 2x − 12",
+    "= 6x − 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You multiplied both terms in the bracket by 3.",
+   "what_changed": "Your first line is right. The change happened when you collected the x terms together.",
+   "hint": "How many lots of x do you have altogether if you count each x term again?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x = 2x + 15",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You collected the numbers on one side and then the x terms, and solved it correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £39"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You added the parts of the ratio and found the value of one part.",
+   "what_changed": "Your working is right up to one part. The change happened when you worked out one of the two shares.",
+   "hint": "What do your two shares add up to, and does that match the money you started with?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 ÷ 4 = 76",
+    "76 × 10 = 760 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You chose a good method: find the flour for one person, then for 10 people.",
+   "what_changed": "The change happened in your division, and it carried into the next line.",
+   "hint": "How could you use multiplication to check your answer to the division?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "100% − 15% = 85%",
+    "0.85 × 80 = 68",
+    "£68"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the percentage left and used it as a multiplier.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 180",
+    "x = 3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You set up the correct equation using the angles in a triangle.",
+   "what_changed": "Your equation is right. The change happened when you divided to find x.",
+   "hint": "If you put your value of x back into 6x, do you get the total you need?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 100",
+    "√100 = 10",
+    "10 cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You added the squares, took the square root and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "A = 3 + 2m",
+    "B = 5 + 1.5m",
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote a cost for each taxi, set them equal and solved the equation.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You choose good methods and set out your working clearly, especially for the taxi and Pythagoras questions.",
+  "work_on": "Check each calculation before you move on, for example by working it backwards or putting your value back in.",
+  "pattern": {
+   "text": "The method is sound but a single calculation or recall slip changes the result.",
+   "question_ids": [
+    "q3",
+    "q5",
+    "q6",
+    "q8"
+   ]
+  }
+ }
+}

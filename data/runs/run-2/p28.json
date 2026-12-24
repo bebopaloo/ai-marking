@@ -20,7 +20,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You did the multiplication first and kept the signs correct.",
+   "went_well": "You did the multiplication first and showed it on its own line.",
    "what_changed": null,
    "hint": null
   },
@@ -43,7 +43,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You kept splitting until every factor was prime and used a power neatly.",
+   "went_well": "You split the number step by step until every factor was prime.",
    "what_changed": null,
    "hint": null
   },
@@ -63,9 +63,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You expanded the bracket correctly.",
-   "what_changed": "The number term changed when you simplified your first line.",
-   "hint": "Which terms in your first line can be combined, and which one stays on its own?"
+   "went_well": "You expanded the bracket correctly and combined the x terms.",
+   "what_changed": "The number term changed between your first line and your second line.",
+   "hint": "When you collect like terms, is there anything that should be added to or taken from your number term?"
   },
   {
    "question_id": "q4",
@@ -87,7 +87,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You solved the equation in clear, balanced steps.",
+   "went_well": "You collected the x terms first and then the numbers, one clear step at a time.",
    "what_changed": null,
    "hint": null
   },
@@ -107,9 +107,9 @@
    "method_note": null,
    "theme": "stopped_early",
    "error_line": 2,
-   "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "The work stops after finding one part, before sharing the money.",
-   "hint": "How many parts does each share get?"
+   "went_well": "You found the total number of parts and worked out what one part is worth.",
+   "what_changed": "Your working stops after finding one part, so the money has not been shared yet.",
+   "hint": "What does the question ask you to give to each side of the ratio?"
   },
   {
    "question_id": "q6",
@@ -129,7 +129,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person and then for ten, with units.",
+   "went_well": "You found the amount for one person first and included the units.",
    "what_changed": null,
    "hint": null
   },
@@ -151,7 +151,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and took it away from the price.",
+   "went_well": "You found the percentage first and then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -173,7 +173,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You formed the right equation from the angles and solved it.",
+   "went_well": "You used the angle total of a triangle to make an equation.",
    "what_changed": null,
    "hint": null
   },
@@ -191,9 +191,9 @@
    "method_note": null,
    "theme": "additive",
    "error_line": 1,
-   "went_well": "You included the unit with your length.",
-   "what_changed": "You added the two side lengths, but right-angled triangles need a different rule.",
-   "hint": "Which rule links the squares of the sides in a right-angled triangle?"
+   "went_well": "You included the units with your answer.",
+   "what_changed": "The two short sides were added straight together, but a right-angled triangle needs a different rule.",
+   "hint": "Which rule links the three sides of a right-angled triangle?"
   },
   {
    "question_id": "q10",
@@ -213,14 +213,14 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 2,
-   "went_well": "You set the two costs equal to each other correctly.",
-   "what_changed": "The signs went wrong when you moved terms across the equals sign.",
-   "hint": "What must you do to both sides to remove a term from one side?"
+   "went_well": "You wrote a cost expression for each taxi and set them equal.",
+   "what_changed": "When terms moved across the equals sign, their signs did not change as they needed to.",
+   "hint": "What operation do you need to do to both sides to remove a term from one side?"
   }
  ],
  "summary": {
-  "did_well": "You showed clear working and did well with negative numbers, prime factors, proportion, percentages, equations and angles.",
-  "work_on": "Practise Pythagoras' theorem, and check that each answer finishes what the question asks.",
+  "did_well": "You set out your working clearly. You handled prime factors, solving an equation, percentages and triangle angles very well.",
+  "work_on": "Practise Pythagoras' theorem for right-angled triangles. Also check each step when you move terms or collect them.",
   "pattern": null
  }
 }

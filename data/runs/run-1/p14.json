@@ -19,9 +19,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You did the multiplication first and got its sign right.",
-   "what_changed": "The last addition of two negative numbers went wrong.",
-   "hint": "Can you count the last step again on a number line?"
+   "went_well": "You multiplied first and got the sign of that product right.",
+   "what_changed": "The last line, where you add the two negative numbers, has a calculation slip.",
+   "hint": "How could you use a number line to check your addition?"
   },
   {
    "question_id": "q2",
@@ -41,9 +41,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "Your first two factor splits are correct and clearly set out.",
-   "what_changed": "The split of 21 does not multiply back correctly.",
-   "hint": "What do you get if you multiply your factors of 21 back together?"
+   "went_well": "You split 84 into factors step by step and used a power for the repeated 2.",
+   "what_changed": "The mistake starts where you split 21.",
+   "hint": "What do you get if you multiply your two factors of 21 back together?"
   },
   {
    "question_id": "q3",
@@ -61,8 +61,8 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You expanded the bracket correctly.",
-   "what_changed": "The number term changed when you simplified.",
+   "went_well": "You expanded the bracket correctly and collected the x terms.",
+   "what_changed": "The number term changed between your first line and your second line.",
    "hint": "Which terms in your first line should change when you collect the x terms?"
   },
   {
@@ -84,9 +84,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 4,
-   "went_well": "You collected the x terms and the numbers correctly, one step at a time.",
-   "what_changed": "The final division went wrong.",
-   "hint": "If you put your value of x into both sides of the first equation, do they match?"
+   "went_well": "You collected the x terms and the numbers correctly.",
+   "what_changed": "The last step, where you find x, has a calculation slip.",
+   "hint": "How could you check your value of x in the first equation?"
   },
   {
    "question_id": "q5",
@@ -106,8 +106,8 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "You added the parts of the ratio and found the value of one part.",
-   "what_changed": "Your method was right up to the last line, where one of the shares was worked out wrongly.",
-   "hint": "What do your two shares add up to, and how does that compare with the money you started with?"
+   "what_changed": "The last line, where you turn parts into amounts, has a calculation slip.",
+   "hint": "How could you use the total of £60 to check your two shares?"
   },
   {
    "question_id": "q6",
@@ -127,7 +127,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the amount for one person first, then scaled it up.",
+   "went_well": "You found the flour for one person first, then scaled it up to 10 people.",
    "what_changed": null,
    "hint": null
   },
@@ -168,9 +168,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the x terms and set them equal to the angle total of a triangle.",
-   "what_changed": "The last step, the division to find x, went wrong.",
-   "hint": "If you use your value of x, do the three angles add up to the total for a triangle?"
+   "went_well": "You added the angles and set up the right equation with 180.",
+   "what_changed": "The last step, where you find x, has a calculation slip.",
+   "hint": "How could you use your value of x to check that the three angles make 180?"
   },
   {
    "question_id": "q9",
@@ -185,7 +185,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "What do you know about the squares of the sides in a right-angled triangle?"
+   "hint": "What do you know about the squares on the sides of a right-angled triangle?"
   },
   {
    "question_id": "q10",
@@ -200,14 +200,14 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Can you write what Taxi A would cost for a journey of m miles?"
+   "hint": "How could you write the cost of Taxi A for a journey of m miles?"
   }
  ],
  "summary": {
-  "did_well": "Your methods for equations, ratio, recipes and percentages are sound and clearly set out.",
-  "work_on": "Check each calculation by working it backwards, especially the last line of an answer.",
+  "did_well": "You chose good methods for algebra, ratio and angle questions, and your recipe and percentage answers were set out clearly.",
+  "work_on": "Check each calculation before you move on, for example by working backwards. Try to write a first step for every question.",
   "pattern": {
-   "text": "The method is mostly right, but a single calculation goes wrong, often in the last line.",
+   "text": "The method is sound, but a single calculation or recall slip then spoils the answer.",
    "question_ids": [
     "q1",
     "q2",

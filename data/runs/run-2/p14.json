@@ -19,9 +19,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 2,
-   "went_well": "You multiplied first and got the sign of that product right.",
-   "what_changed": "A calculation went wrong when you added the two negative numbers.",
-   "hint": "Can you check your last sum by counting along a number line?"
+   "went_well": "You multiplied first and got the sign right.",
+   "what_changed": "The calculation slipped when you added in your last line.",
+   "hint": "Can you check your addition by counting along a number line?"
   },
   {
    "question_id": "q2",
@@ -41,9 +41,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You split 84 and then 42 correctly.",
-   "what_changed": "One of your factor pairs does not multiply back to the number you were splitting.",
-   "hint": "What do you get if you multiply out each of your factor pairs to check them?"
+   "went_well": "You split 84 and then 42 correctly, and used a power for the repeated factor.",
+   "what_changed": "A times table fact slipped when you split 21.",
+   "hint": "What do you get if you multiply your two factors of 21 back together?"
   },
   {
    "question_id": "q3",
@@ -62,8 +62,8 @@
    "theme": "slip",
    "error_line": 2,
    "went_well": "You expanded the bracket correctly.",
-   "what_changed": "The number term changed when you simplified.",
-   "hint": "Which terms in your first line are alike, and does the number term need to change at all?"
+   "what_changed": "The number term changed between your first and second lines.",
+   "hint": "Did anything in your first line need to be combined with the number term?"
   },
   {
    "question_id": "q4",
@@ -85,8 +85,8 @@
    "theme": "slip",
    "error_line": 4,
    "went_well": "You collected the x terms and the numbers correctly.",
-   "what_changed": "A calculation went wrong in the last step, when you found x.",
-   "hint": "If you put your value of x into both sides of the equation, are they equal?"
+   "what_changed": "The calculation slipped in your last line, when you divided.",
+   "hint": "How could you use the first equation to check your value of x?"
   },
   {
    "question_id": "q5",
@@ -106,8 +106,8 @@
    "theme": "slip",
    "error_line": 3,
    "went_well": "You found the total number of parts and the value of one part.",
-   "what_changed": "A calculation went wrong when you worked out the shares in your last line.",
-   "hint": "What do you get if you add your two shares together, and what should that total be?"
+   "what_changed": "The calculation slipped when you worked out the second share.",
+   "hint": "What should your two shares add up to?"
   },
   {
    "question_id": "q6",
@@ -127,7 +127,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the flour for one person first and then scaled it up.",
+   "went_well": "You found the amount for one person first, then scaled it up.",
    "what_changed": null,
    "hint": null
   },
@@ -147,7 +147,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You used a single multiplier to take off the percentage in one step.",
+   "went_well": "You used a single multiplier to find the reduced price, which is efficient.",
    "what_changed": null,
    "hint": null
   },
@@ -168,9 +168,9 @@
    "method_note": null,
    "theme": "slip",
    "error_line": 3,
-   "went_well": "You added the angles and set them equal to the total for a triangle.",
-   "what_changed": "A calculation went wrong in the last step, when you found x.",
-   "hint": "If you multiply your value of x by 6, do you get 180?"
+   "went_well": "You formed a correct equation from the angles in a triangle.",
+   "what_changed": "The calculation slipped in your last line, when you divided.",
+   "hint": "If you put your value of x back in, do the angles make a full triangle total?"
   },
   {
    "question_id": "q9",
@@ -185,7 +185,7 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "Which rule links the three sides of a right-angled triangle?"
+   "hint": "What do you know about the squares of the sides in a right-angled triangle?"
   },
   {
    "question_id": "q10",
@@ -200,14 +200,14 @@
    "error_line": null,
    "went_well": null,
    "what_changed": null,
-   "hint": "How could you write the cost of Taxi A if you use a letter for the number of miles?"
+   "hint": "Can you write what each taxi would cost for a journey of a few miles?"
   }
  ],
  "summary": {
-  "did_well": "You often choose a good method and set out the first steps clearly.",
-  "work_on": "Practise checking each calculation by working it backwards or putting your answer back into the question.",
+  "did_well": "You choose sensible methods and set them out clearly. Your scaling and percentage answers were fully correct.",
+  "work_on": "Check each calculation before you move on, for example by putting your answer back into the question. Have a go at every question, even if you only write the first step.",
   "pattern": {
-   "text": "The method is sound, but a single calculation or recall error changes the result.",
+   "text": "The method is right but a single calculation or recall slips, often in the last line.",
    "question_ids": [
     "q1",
     "q2",

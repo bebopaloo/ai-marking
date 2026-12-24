@@ -1,0 +1,225 @@
+{
+ "pupil_id": "h03",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × (−2) = −[?]",
+    "−7 − 6 = −13"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the result of the multiplication is not clear. Line 2 is messy; the answer was read as −13.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You did the multiplication before the addition and showed it on its own line.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = [?] × 2[?]",
+    "2[?] = 3 × 7",
+    "2 × 3 × [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: both factors are unclear. Line 3: the number being split is unclear. Line 4: the last factor is unclear. No power can be seen on the 2 in line 4.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You began by splitting 84 into a correct pair of factors.",
+   "what_changed": "On your last line, not every factor from your splits seems to be counted.",
+   "hint": "How many times does each prime appear in your splits, and does your last line show that?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "[?]x + 2x − 12",
+    "5x [?] 12"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the first coefficient is unclear. Line 2: the sign between 5x and 12 cannot be read (it could be + or −), so A1 is not awarded. Please check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded the bracket and put the x terms next to each other.",
+   "what_changed": null,
+   "hint": "Can you write the sign in your last line clearly and check it against the line above?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x − 2x = [?] − 3",
+    "3x = [?]",
+    "x = 5"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 2: the numbers on the right-hand side are unclear. The final answer x = 5 is clear.",
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You moved the x terms to one side and the numbers to the other.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 5 = 13",
+    "13 × 2 = 26",
+    "13 × 3 = 39",
+    "£26 and £39"
+   ],
+   "readable": false,
+   "unreadable_note": "The handwriting is messy, especially the word on line 4 and the digits of 13. They were read as 13 from the later lines of products.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You divided by the total number of parts and then multiplied for each share.",
+   "what_changed": "The slip is in the division on your first line.",
+   "hint": "What do your two shares add up to, and what should they add up to?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = [?]0 g"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the first digits of the answer cannot be read, so A1 is not awarded. Please check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found how many times bigger the group of 10 is than the group of 4.",
+   "what_changed": null,
+   "hint": "Can you work out your last multiplication again and write the digits clearly?"
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "0.85 × 80 = [?]8",
+    "£[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the first digit of the result is unclear. Line 2: the price cannot be read, so A1 is not awarded. Please check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a single multiplier to take 15% off the price.",
+   "what_changed": null,
+   "hint": "Can you rewrite your new price clearly and check it by finding 15% of £80?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 180",
+    "x = 180 ÷ 6",
+    "x = 3[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the digit after 3 is overwritten or squashed and cannot be read, so A1 is not awarded. Please check.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You formed a correct equation using the angle total of a triangle.",
+   "what_changed": null,
+   "hint": "Can you write your last line again so that each digit is clear?"
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "[?]² = [?]² + 8²",
+    "c² = 1[?]",
+    "c = √100",
+    "c = 10 cm"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 2 are partly unclear. Lines 3 and 4 were read as √100 and 10 cm, but the writing is messy.",
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You squared the short sides, added them and took the square root.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m + 5",
+    "3.5m = 2",
+    "m = 2 ÷ 3.5"
+   ],
+   "readable": false,
+   "unreadable_note": "The handwriting is very messy, especially the m terms on line 1 and the numbers on lines 2 and 3.",
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You wrote a cost for each taxi and set them equal.",
+   "what_changed": "On your second line, the m terms were not combined correctly when one moved across the equals sign.",
+   "hint": "What do you need to do to both sides to remove the m term from the right?"
+  }
+ ],
+ "summary": {
+  "did_well": "You chose sensible methods, especially when forming equations and finding a longest side.",
+  "work_on": "Write each digit and sign clearly, with space between them. Check your answers by putting them back into the question.",
+  "pattern": null
+ }
+}

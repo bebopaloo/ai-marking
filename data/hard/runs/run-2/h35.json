@@ -1,0 +1,226 @@
+{
+ "pupil_id": "h35",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × (−2) = −6",
+    "−7 − 6 = −13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You did the multiplication first and then dealt with the negative numbers correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 7",
+    "2 × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You split the numbers step by step until you reached primes.",
+   "what_changed": "Your final line does not include every prime from your splits.",
+   "hint": "Can you tick off each prime in your working as you write it in your final line?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x + 2x − 12",
+    "= 5x + 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You expanded the bracket correctly and collected the x terms.",
+   "what_changed": "The sign in front of the number changed between your first and second lines.",
+   "hint": "What happens to the sign of a number when you only collect the x terms?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5x − 2x = 18 − 3",
+    "3x = 15",
+    "x = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You moved the x terms to one side and the numbers to the other very clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "60 ÷ 5 = 13",
+    "13 × 2 = 26",
+    "13 × 3 = 39",
+    "£26 and £39"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You divided by the total number of parts and then multiplied for each share.",
+   "what_changed": "The division in your first line has a calculation slip, which carried through.",
+   "hint": "What do your two shares add up to, and what should they add up to?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = 7[?]0 g"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the middle digit of the answer is unclear. It may be a 5, which would earn A1. The decimal point in 2.5 is also faint.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found how many times bigger the group is and multiplied the flour by it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "0.85 × 80 = 68",
+    "£6[?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the last digit of the final price is badly formed. It may be 8 or 0. Line 1 shows 68.",
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a single multiplier to find the reduced price.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "6x = 180",
+    "x = 180 ÷ 6",
+    "x = 30°"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You made the correct equation and showed the division you used to solve it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "c² = 6² + 8²",
+    "c² = 100",
+    "c = √100",
+    "c = 10 [?]m"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 4: the unit may be cm or m. The number 10 is clear.",
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out Pythagoras' theorem clearly and took the square root at the end.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "2m + 3 = 1.5m + 5",
+    "3.5m = 2",
+    "m = 2 ÷ 3.5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You wrote both costs and set them equal to each other.",
+   "what_changed": "When the m terms were brought together on one side, a sign went wrong.",
+   "hint": "What happens to a term when you remove it from one side of an equation?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use clear methods and show your steps. Your equation solving in questions 4 and 8 was very well set out.",
+  "work_on": "Check signs when you collect or move terms. Check your divisions and write final answers clearly.",
+  "pattern": null
+ }
+}

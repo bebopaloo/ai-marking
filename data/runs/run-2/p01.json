@@ -20,8 +20,8 @@
    "theme": "sign",
    "error_line": 1,
    "went_well": "You did the multiplication before the addition.",
-   "what_changed": "The sign went wrong when you multiplied a positive number by a negative number.",
-   "hint": "What sign do you get when you multiply two numbers with different signs?"
+   "what_changed": "The sign went wrong when you multiplied by a negative number.",
+   "hint": "What sign do you get when a positive number is multiplied by a negative number?"
   },
   {
    "question_id": "q2",
@@ -42,7 +42,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You split 84 step by step until every factor was prime.",
+   "went_well": "You split 84 step by step and used a power for the repeated factor.",
    "what_changed": null,
    "hint": null
   },
@@ -60,9 +60,9 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 1,
-   "went_well": "You collected your two x terms together correctly.",
+   "went_well": "You collected the two x terms together correctly.",
    "what_changed": "A sign changed when you multiplied out the bracket.",
-   "hint": "When you multiply each term inside the bracket by 3, what sign does each term have?"
+   "hint": "When you multiply each term in the bracket by 3, what sign does each result have?"
   },
   {
    "question_id": "q4",
@@ -82,9 +82,9 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 2,
-   "went_well": "After your second line, you moved the number across correctly.",
-   "what_changed": "The mistake started when you moved the x term from the right side to the left side.",
-   "hint": "What must you do to both sides to remove the x term on the right?"
+   "went_well": "You went on to move the number term correctly and then divided.",
+   "what_changed": "The sign went wrong when you moved the x term across the equals sign.",
+   "hint": "What must you do to both sides to remove the x term from the right?"
   },
   {
    "question_id": "q5",
@@ -104,7 +104,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the total number of parts and then the value of one part.",
+   "went_well": "You added the parts, found one part and then gave both shares.",
    "what_changed": null,
    "hint": null
   },
@@ -125,7 +125,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the flour for one person first, then scaled it up.",
+   "went_well": "You found the flour for one person and then scaled it up.",
    "what_changed": null,
    "hint": null
   },
@@ -147,7 +147,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You found the reduction and then took it away from the price.",
+   "went_well": "You found the reduction first and then took it away from the price.",
    "what_changed": null,
    "hint": null
   },
@@ -169,7 +169,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You added the angles and used the angle total of a triangle to make an equation.",
+   "went_well": "You wrote an equation using the angle total for a triangle and solved it.",
    "what_changed": null,
    "hint": null
   },
@@ -192,7 +192,7 @@
    "method_note": null,
    "theme": null,
    "error_line": null,
-   "went_well": "You squared both sides, added them and took the square root, with units.",
+   "went_well": "You squared, added and then square rooted, and you included the unit.",
    "what_changed": null,
    "hint": null
   },
@@ -214,16 +214,16 @@
    "method_note": null,
    "theme": "sign",
    "error_line": 2,
-   "went_well": "You wrote both taxi costs correctly and set them equal.",
-   "what_changed": "The mistake started when you moved terms from one side of the equation to the other.",
+   "went_well": "You wrote a cost for each taxi using m and set them equal.",
+   "what_changed": "The signs went wrong when you moved terms from one side of the equation to the other.",
    "hint": "What happens to a term when you take it away from both sides?"
   }
  ],
  "summary": {
-  "did_well": "Your work on prime factors, ratio, scaling, percentages, angles and Pythagoras is clear and correct. You show your steps well.",
-  "work_on": "Practise the signs when you multiply with negative numbers. Also practise doing the same thing to both sides when you move terms in an equation.",
+  "did_well": "You set out clear working, and your ratio, percentage, angle and Pythagoras answers are strong. You also set up the taxi equation well.",
+  "work_on": "Practise working with negative numbers, and check the signs each time you expand a bracket or move a term across an equals sign.",
   "pattern": {
-   "text": "Sign errors: when multiplying by or with a negative number, and when moving terms across an equation.",
+   "text": "Signs go wrong when multiplying by a negative, expanding a bracket or moving terms across the equals sign.",
    "question_ids": [
     "q1",
     "q3",

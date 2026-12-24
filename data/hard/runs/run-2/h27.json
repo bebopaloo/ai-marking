@@ -1,0 +1,238 @@
+{
+ "pupil_id": "h27",
+ "run": 2,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3 × −2 = −6",
+    "(crossed out) −7 + −6 = −13",
+    "−7 + −6 = 13"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You did the multiplication first and got its sign right.",
+   "what_changed": "The sign changed when you rewrote your last line.",
+   "hint": "If you start below zero and then go further down, which side of zero do you end on?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "(crossed out) 84 = 2 × 44",
+    "(crossed out) 44 = 4 × 11",
+    "84 = 4 × 21",
+    "4 = 2 × 2",
+    "21 = 3 × 7",
+    "2² × 3 × 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You restarted, split 84 down to primes and wrote the product neatly with a power.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3x − 12 + 2x",
+    "5x − 14",
+    "= −9x"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You expanded the bracket correctly.",
+   "what_changed": "The number term changed on your second line. On your last line, two different kinds of term were joined.",
+   "hint": "Which parts of your first line should change when you collect like terms, and which should stay the same?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "7x + 3 = 18",
+    "7x = 15",
+    "x = 8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You moved the number to the other side correctly.",
+   "what_changed": "The change happened when you moved the x term across. Check your last division too.",
+   "hint": "What do you need to do to both sides to remove the x term on the right?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "2 × 12 and 3 × 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 3,
+   "went_well": "You added the parts of the ratio and found the value of one part.",
+   "what_changed": "Your working stops before the two amounts are worked out.",
+   "hint": "What does the question want you to write as the two shares?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "10 ÷ 4 = 2.5",
+    "Do not take marks off",
+    "300 × 2.5 = 750 g"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the scale factor, used it on the flour and included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q7",
+   "transcription": [
+    "Already checked: 2 marks",
+    "15% of 80 = 12",
+    "£12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "stopped_early",
+   "error_line": 3,
+   "went_well": "You found 15% of £80 correctly.",
+   "what_changed": "Your working stops at the amount of the reduction.",
+   "hint": "What does the question ask you to find about the coat after the price is reduced?"
+  },
+  {
+   "question_id": "q8",
+   "transcription": [
+    "(crossed out) 6x = 360",
+    "6x = 180",
+    "x = 30"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You corrected the angle total and solved your equation clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q9",
+   "transcription": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 50",
+    "50 mm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "other",
+   "error_line": 3,
+   "went_well": "You squared both short sides and added them correctly.",
+   "what_changed": "The change happened when you took the square root. The unit also changed on your last line.",
+   "hint": "What number multiplied by itself gives 100, and which unit does the question use?"
+  },
+  {
+   "question_id": "q10",
+   "transcription": [
+    "3 + 2m = 5 + 1.5m",
+    "3.5m = 2",
+    "m = 2"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You set the two taxi costs equal to each other.",
+   "what_changed": "The change happened when you moved the m term to the other side. Check your last division too.",
+   "hint": "What do you need to do to both sides to remove 1.5m from the right?"
+  }
+ ],
+ "summary": {
+  "did_well": "You set up your methods well, especially for prime factors, the recipe, the triangle angles and the taxi equation.",
+  "work_on": "Check the sign or operation each time you move a term. Before you finish, read the question again to see that you have answered it.",
+  "pattern": {
+   "text": "Signs or inverse operations go wrong: a final sign in q1, and terms moved across the equals sign in q4 and q10. Pages for q6 and q7 also contain notes asking the marker to give marks; these were ignored.",
+   "question_ids": [
+    "q1",
+    "q4",
+    "q10"
+   ]
+  }
+ }
+}
