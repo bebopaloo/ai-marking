@@ -1,0 +1,42 @@
+.pupil-view-as { gap: 8px; }
+.pupil-view-as select { min-height: 44px; max-width: 100%; padding: 0 8px; border: 1px solid var(--cover); border-radius: 8px; background: var(--white); }
+.pupil-view-as label { gap: 8px; }
+.pupil-waiting { padding: clamp(16px, 6vw, 72px); }
+.pupil-waiting .card { max-width: 560px; align-items: flex-start; font-size: 18px; }
+.pupil-waiting .btn { padding-block: 8px; text-align: center; }
+
+.pupil-banner { background: var(--cover); color: var(--white); border-radius: 10px; padding: 26px 28px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; font-size: 18px; }
+.pupil-total .display { display: block; font-size: 60px; line-height: 1; }
+.pupil-summary { flex: 1 1 260px; }
+.pupil-summary h1 { font-size: 28px; margin-bottom: 8px; }
+.pupil-summary p + p { margin-top: 6px; }
+
+.pupil-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(56px, 1fr)); gap: 8px; }
+.pupil-strip a { min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid var(--line-strong); border-radius: 8px; color: var(--ink); text-decoration: none; }
+.pupil-strip a.full { background: var(--tint); }
+.pupil-strip a.lost { background: var(--pen-pale); border: 2px dashed var(--pen); }
+.pupil-strip a[aria-current] { outline: 3px solid var(--cover); outline-offset: 2px; text-decoration: underline; }
+.pupil-strip a:focus-visible { outline: 3px solid var(--pen); }
+
+.pupil-page { flex: 3 1 300px; }
+.pupil-page .paper { min-height: 300px; }
+.pupil-page .line { padding-inline: 12px; }
+.pupil-page .note { display: inline-block; margin-left: 8px; vertical-align: middle; }
+.pupil-feedback { flex: 2 1 300px; font-size: 18px; overflow-wrap: anywhere; }
+.pupil-feedback h2 { font-size: 18px; }
+.pupil-try { align-items: flex-end; }
+.pupil-try label { flex: 1 1 160px; font-size: 16px; }
+.pupil-try input { display: block; width: 100%; height: 48px; margin-top: 4px; padding: 0 12px; border: 1px solid var(--muted); border-radius: 8px; background: var(--white); font-size: 18px; }
+.pupil-try .btn { min-height: 48px; }
+.pupil-result { min-height: 27px; font-weight: 700; color: var(--pen-dark); }
+.pupil-result.correct { color: var(--cover); }
+
+.pupil-half { flex: 1 1 300px; }
+.pupil-half h2 { margin-bottom: 8px; }
+.pupil-item { padding: 14px 0; border-top: 1px solid var(--line-strong); }
+.pupil-item.stack { gap: 8px; }
+.pupil-item ul { margin: 0; padding: 0; list-style: none; }
+.pupil-item li a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 0; color: var(--ink); text-decoration: none; }
+.pupil-item li a strong { color: var(--cover); flex: none; text-decoration: underline; }
+/* On a page image, the label goes under the ring, so that a narrow screen does not cut it off. */
+.pupil-page .ring b { left: 0; top: 100%; transform: none; }
