@@ -125,7 +125,7 @@ SHAPES: dict[str, list[str]] = {
     "π": [".05,.55 .58,.57 ; .2,.55 .15,0 ; .42,.55 .42,.1 .52,0"],
     "(": [".28,1.1 .08,.7 .08,.3 .28,-.1"],
     ")": [".05,1.1 .25,.7 .25,.3 .05,-.1"],
-    ".": [".07,.01 .09,.03"],
+    ".": [".11,.01 .14,.04"],
     ",": [".12,.06 .04,-.14"],
     ":": [".08,.5 .1,.52 ; .08,.04 .1,.06"],
     "/": [".42,1.05 .05,-.05"],
@@ -161,9 +161,9 @@ class Mess:
 MESS = {
     1: Mess(0.008, 0.8, 0.015, 0.008, 0.0, 0.0, 0.0, 0.0),
     2: Mess(0.020, 2.0, 0.04, 0.020, 0.10, 0.02, 0.02, 0.02),
-    3: Mess(0.040, 4.0, 0.08, 0.045, 0.30, 0.07, 0.07, 0.10),
-    4: Mess(0.062, 6.5, 0.13, 0.075, 0.55, 0.14, 0.10, 0.22),
-    5: Mess(0.098, 10.0, 0.20, 0.115, 0.95, 0.24, 0.13, 0.42),
+    3: Mess(0.052, 5.5, 0.11, 0.060, 0.45, 0.10, 0.08, 0.17),
+    4: Mess(0.082, 8.5, 0.17, 0.095, 0.75, 0.19, 0.12, 0.33),
+    5: Mess(0.118, 12.0, 0.24, 0.135, 1.15, 0.30, 0.15, 0.50),
 }
 
 
@@ -304,6 +304,8 @@ def advance(char: str, hand: Hand) -> float:
         return advance(RAISED[char], hand) * 0.62
     strokes = _own_shape(hand.seed, hand.habit, char)
     right = 0.5 if char == ROOF else max(p[0] for stroke in strokes for p, _ in stroke)
+    if char == ".":  # A rushed pen crowds the digits, but the point must stay visible.
+        return right * hand.aspect + hand.spacing + 0.05
     return right * hand.aspect + hand.spacing - MESS[hand.level].crowd
 
 
