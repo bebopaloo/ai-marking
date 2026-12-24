@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h21",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3×(-2) = -6",
+    "-7 - 6 = -18"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the last digit of line 2, which reads as -18 and not -13. M1 is earned by 3×(-2) = -6, and A1 is lost."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2×42",
+    "42 = 2×21",
+    "21 = 3×5",
+    "2^2 × 3 × 5"
+   ],
+   "verdict": "wrong",
+   "marks": 1,
+   "reason": "The last line reads 2² × 3 × 5, but A1 requires 2² × 3 × 7. M1 is earned by the correct splits 84 = 2×42 and 42 = 2×21, so the fair mark is 1."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3(x - 4) = 3x - 12",
+    "3x - 12 + 2x",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the sign and the number in the final line, which reads 5x - 12. The expansion 3x - 12 is also shown."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 15 ÷ 3",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked the digits in 3x = 15 and x = 5. Both method points and the accuracy point are earned."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "5 parts",
+    "1 part = £12",
+    "£24 £30"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the second share, which reads as £30 and not £36. M1 is earned by 1 part = £12, and A1 is lost."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the final value, which reads 750g. The line 300 ÷ 4 = 75 earns M1."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "0.85 × 80 = 58",
+    "£58"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the first digit of the result, which has the shape of a 5, giving £58. M1 is earned by 0.85, and A1 is lost."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the final value, which reads x = 30. The equation 6x = 180 is shown."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6^2 + 8^2 = 36 + 64",
+    "= 106",
+    "√106 = 10.3 cm"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the total, which reads 106 and not 100. M1 is earned by adding the squares, and M2 and A1 are lost."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 8",
+    "m = 16 miles"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 2 reads 0.5m = 8, but M3 requires 0.5m = 2, and the error is made in that simplifying step itself. Only M1 and M2 are earned, so the fair mark is 2."
+  }
+ ]
+}

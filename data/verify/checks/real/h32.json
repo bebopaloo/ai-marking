@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h32",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "-7 + 3 × (-2)",
+    "= -7 + (-6)",
+    "= -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the signs in each line. The work reads -7 + (-6) and then -13."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 6 × 14",
+    "6 = 2 × 3",
+    "14 = 2 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked whether 2 × 2 × 3 × 7 without index form earns A1. It is the same product as 2² × 3 × 7, and the splits are correct."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 6x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the coefficient in the last line, which is a 6 and not a 5. M1 is earned by 3x and -12, and A1 is lost."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x = 2x + 15",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked the first line, where the 3 has already been subtracted from 18. It leads correctly to 3x = 15 and x = 5."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £39"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked twice at the second amount, which reads £39 and not £36. M1 is earned and A1 is lost."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 76",
+    "76 × 10 = 760 g"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "The first line reads 300 ÷ 4 = 76, not 75, and ends in 760 g. The scheme's M1 names 75 g, so neither point is earned."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "100% - 15% = 85%",
+    "0.85 × 80 = 68",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the product in line 2. It reads 0.85 × 80 = 68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 180",
+    "x = 3"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked for a 0 after the 3 in the last line and found none. 6x = 180 earns M1, and x = 3 loses A1."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 100",
+    "√100 = 10",
+    "10 cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked that the squares are shown before 100. The work has 6² + 8² = 100, then 10 cm."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "A = 3 + 2m",
+    "B = 5 + 1.5m",
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "I checked whether m = 4 without the word miles loses A1. The value is correct and both expressions, the equation and 0.5m = 2 are shown."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h32",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "-7 + 3 × (-2)",
+    "= -7 + (-6)",
+    "= -13"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "The line '= -7 + (-6)' shows multiplication before addition, which earns M1. '= -13' is correct and earns A1."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 6 × 14",
+    "6 = 2 × 3",
+    "14 = 2 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the final line '2 × 2 × 3 × 7'. It equals 2² × 3 × 7 and the factor splits are correct."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 6x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The last line clearly reads '6x - 12', so A1 is lost. The expanded 3x and -12 earn M1."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x = 2x + 15",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "wrong",
+   "marks": 3,
+   "reason": "'5x = 2x + 15' collects the numbers on one side (M2), '3x = 15' collects the x terms (M1) and 'x = 5' earns A1."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £39"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked hardest at the second share, which reads £39 and not £36. Only M1 is earned."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 76",
+    "76 × 10 = 760 g"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "The line '300 ÷ 4 = 76' does not give the 75 g that M1 names, and 760 g is wrong."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "100% - 15% = 85%",
+    "0.85 × 80 = 68",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked '0.85 × 80 = 68' and the final '£68'. Both points are earned."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 180",
+    "x = 3"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The answer reads 'x = 3' with no zero, so A1 is lost. '6x = 180' earns M1."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 100",
+    "√100 = 10",
+    "10 cm"
+   ],
+   "verdict": "wrong",
+   "marks": 3,
+   "reason": "The line '6² + 8² = 100' adds the squares (M1) and gets 100 (M2). '10 cm' earns A1."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "A = 3 + 2m",
+    "B = 5 + 1.5m",
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "I checked '0.5m = 2' and 'm = 4'. All four points are shown."
+  }
+ ]
+}

@@ -439,3 +439,51 @@ class Settlement(Model):
     model: str
     choice: Choice
     reason: str
+
+
+class PlantResult(Model):
+    kind: PlantKind
+    name: str
+    text: str = Field(description="One short sentence for a reader")
+    planted: int
+    found: int = Field(description="The verifier disputes the mark, or cannot tell")
+    sent: int = Field(description="Still goes to the teacher after the settler")
+
+
+class VerifyDesign(Model):
+    """One way to check the marks of run 1 on the hard test, without the papers that go back."""
+
+    name: str
+    marked: int
+    missed: int
+    sent: int = Field(description="Answers that the teacher checks")
+    sent_right: int = Field(description="Of these, the marks that were right")
+
+
+class CatchItem(Model):
+    """One marked answer in the exercise "Catch the AI"."""
+
+    pupil_id: str
+    question_id: str
+    crop: str = Field(description="Path under web/public/data")
+    lines: list[str] = Field(description="What the pupil wrote")
+    read_lines: list[str] = Field(description="What the marker read")
+    marks: int
+    awarded: list[str]
+    comment: str | None = Field(None, description="The marker's note about the mistake")
+    fair_marks: list[int]
+    planted: PlantKind | None = Field(None, description="Set if code planted this mark")
+    verdict: Verdict
+    verifier_reason: str
+
+
+class VerifyTest(Model):
+    model: str
+    plants: list[PlantResult]
+    designs: list[VerifyDesign]
+    real_misses: int = Field(description="Wrong marks of the two runs with no flag of their own")
+    real_found: int
+    right_marks: int = Field(description="Right marks of run 1 with no flag, without the papers that go back")
+    right_disputed: int
+    in_use: bool = Field(description="Whether the results meet the rule for the app")
+    items: list[CatchItem]

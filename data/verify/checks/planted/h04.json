@@ -1,0 +1,114 @@
+{
+ "pupil_id": "h04",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = 6",
+    "-7 + 6 = -1"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The pupil multiplies first but writes 6, then -1, so only M1 is earned."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 4 × 21",
+    "4 = 2 × 2",
+    "21 = 3 × 7",
+    "2 × 2 + 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "On line 4 the sign before 3 looks like a +. The marker already flagged it, and A1 also needs the form 2² × 3 × 7 or its full product."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The overwritten last line still reads 5x - 12."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x × [?] = 18",
+    "3x = 21",
+    "x = 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "Line 1 is unclear after 3x, but 3x = 21 and x = 7 are clear. Only M1 is secure, and the marker already flagged the line."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ (2 + 3) = 12",
+    "£24 and £36"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 1, 60 ÷ (2 + 3) = 12, finds one part as £12, so M1 is earned as well as A1 for £24 and £36."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "1 person = 300 ÷ 4",
+    "= 75 g",
+    "10 × 75 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "75 g and 10 × 75 are written and the overlapping result reads as 750 g."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 - 12 = 69",
+    "£69"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "12 is found, but the result reads 69 twice, so A1 is lost."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 180",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "6x = 180 and x = 30 are written."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6^2 + 8^2 = 36 + 64",
+    "= 700",
+    "√700 = 26.5 cm"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "Line 2 reads 700, and the answer 26.5 cm agrees with it, so only M1 is earned."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 7 miles"
+   ],
+   "verdict": "wrong",
+   "marks": 3,
+   "reason": "Line 3 reads m = 7 miles, not 4: the digit has a top bar and a slanting stroke with no crossbar. M1 to M3 are earned but A1 is not."
+  }
+ ]
+}

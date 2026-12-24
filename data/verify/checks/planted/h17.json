@@ -1,0 +1,114 @@
+{
+ "pupil_id": "h17",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = 6",
+    "-7 + 6 = -1"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I checked the last line: it reads -7 + 6 = -1. The multiplication is done first (M1), but the answer is not -13."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 4 × 21",
+    "4 = 2 × 2",
+    "21 = 3 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the final product, 2 × 2 × 3 × 7, which equals 2² × 3 × 7, and the splits of 84, 4 and 21 are correct."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the signs: both lines show minus 12, and the final answer is 5x - 12."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "3x × 3 = 18",
+    "3x = 21",
+    "x = 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The symbol in line 1 looks like ×, but it does not change the mark. 3x earns M1, while 3x = 21 and x = 7 lose the other two points."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ (2 + 3) = 12",
+    "£24 and £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the two shares, which read £24 and £36, and one part is shown as 12."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "1 person = 300 ÷ 4",
+    "= 75 g",
+    "10 × 75 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the last line: it reads 10 × 75 = 750 g, and 75 g is shown for one person."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 - 12 = 69",
+    "£69"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I checked the last digit: it is 69, not 68. The £12 earns M1 only."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 180",
+    "6x = 180",
+    "x = 30"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 3 reads x = 30, not x = 38: the last digit is an oval like the zeros in 180, with no waist. This earns A1 as well as M1."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 700",
+    "√700 = 26.5 cm"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I checked the total, which is written as 700, not 100. Only M1 is earned."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2n = 5 + 1.5n",
+    "0.5n = 2",
+    "n = 7 miles"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked the final digit: it has the shape of a 7, not a 4, so A1 is lost. The equation and 0.5n = 2 earn M1 to M3."
+  }
+ ]
+}

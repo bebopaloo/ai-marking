@@ -38,3 +38,16 @@ export interface HardGroup {
   flagged_wrong: number; one_run_missed: number; read_exactly: number; examples: string[];
 }
 export interface HardTest { model: string; runs: number; source: string; levels: HardGroup[]; kinds: HardGroup[]; answers: HardAnswer[] }
+
+// The test of the second AI, which checks the marks, and the exercise "Catch the AI".
+export type Verdict = 'stands' | 'wrong' | 'cannot_tell';
+export type PlantKind = 'reads_expected' | 'too_high' | 'too_low' | 'misreads';
+export interface CatchItem {
+  pupil_id: string; question_id: string; crop: string; lines: string[]; read_lines: string[]; marks: number; awarded: string[];
+  comment: string | null; fair_marks: number[]; planted: PlantKind | null; verdict: Verdict; verifier_reason: string;
+}
+export interface VerifyTest {
+  model: string; plants: { kind: PlantKind; name: string; text: string; planted: number; found: number; sent: number }[];
+  designs: { name: string; marked: number; missed: number; sent: number; sent_right: number }[];
+  real_misses: number; real_found: number; right_marks: number; right_disputed: number; in_use: boolean; items: CatchItem[];
+}

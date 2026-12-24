@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h30",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "3 × (-2) = -6",
+    "-7 - 6 = -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the signs on both lines. They show −6 and then −7 − 6 = −13."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 × 42",
+    "42 = 2 × 21",
+    "21 = 3 × 7",
+    "2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked for a power on the first 2 of the last line. There is none, so A1 is lost and the factor splits earn M1."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 5x + 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I checked the sign on line 2. It is clearly 5x + 12, so only M1 is earned."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x - 2x = 18 - 3",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked each line. 5x − 2x = 18 − 3, 3x = 15 and x = 5 are correct."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ 5 = 13",
+    "13 × 2 = 26",
+    "13 × 3 = 39",
+    "£26 and £39"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I looked for one part of £12. The pupil wrote 60 ÷ 5 = 13 and gives £26 and £39."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "10 ÷ 4 = 2.5",
+    "300 × 2.5 = 750 g"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 2, 300 × 2.5 = 750 g, multiplies by 2.5, which the scheme accepts for M1. The answer 750 g earns A1."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "0.85 × 80 = 68",
+    "£68"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 1, 0.85 × 80 = 68, uses 0.85, which the scheme accepts for M1. The answer £68 earns A1."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 180",
+    "x = 180 ÷ 6",
+    "x = 30°"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the total and the answer. The page shows 6x = 180 and x = 30°."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "c² = 6² + 8²",
+    "c² = 100",
+    "c = √100",
+    "c = 10 cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked the total and the root. The page shows c² = 100 and c = 10 cm."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "3.5m = 2",
+    "m = 2 ÷ 3.5"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "Line 2 reads 3.5m = 2, so the pupil does not simplify to 0.5m = 2 and M3 is not earned. Only M1 and M2 are earned by line 1."
+  }
+ ]
+}

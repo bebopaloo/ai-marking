@@ -122,6 +122,24 @@ uv run python -m marking.tidiness write
 uv run python -m marking.tidiness report
 ```
 
+**Verifier.** Test a second AI that tries to disprove each mark. Plant the wrong marks, then make the job folders for each set.
+Give each `set-<n>.md` file to a new agent, then collect the answers:
+
+```sh
+uv run python -m marking.verify plant
+uv run python -m marking.verify prepare --set real --jobs <folder> --groups 5
+uv run python -m marking.verify collect --set real --jobs <folder>
+```
+
+Do the same with `--set planted`. Then make a folder for each dispute, give the set files to new agents, and save the result.
+The last command writes `docs/verifier-report.md` and the data for "Catch the AI":
+
+```sh
+uv run python -m marking.verify disputes --jobs <new folder> --groups 5
+uv run python -m marking.verify settle --jobs <new folder>
+uv run python -m marking.verify_eval
+```
+
 **Paper.** Make the web page and the PDF from `docs/whitepaper.md`:
 
 ```sh
@@ -146,9 +164,11 @@ The build fails until the two agree.
 | `data/` | the homework, the class, the answer key, the pages and the marking runs |
 | `skills/check-tidiness/` | the instructions for the check before the marking |
 | `data/hard/` | the hard test: its scripts, key, pages and marking runs |
+| `skills/verify-marks/`, `skills/settle-dispute/` | the instructions for the test of a second AI |
+| `data/verify/` | the planted marks, the checks and the settled disputes |
 | `data/hand-back/` | the 15 new papers that test the tidiness check |
 | `web/` | the app, its browser tests and its public files |
-| `docs/` | the whitepaper and the three evaluation reports |
+| `docs/` | the whitepaper and the evaluation reports |
 | `assets/fonts/` | the font for the printed text on the pages |
 | `tests/`, `fixtures/` | the Python tests and the sample data |
 

@@ -38,7 +38,7 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 **A reusable marking skill.** The marking instructions live in one folder, `skills/mark-homework/`. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.
 
-**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 14 for the class and 14 for the hard test. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 28 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check.
+**Isolated marking jobs.** Claude Sonnet 5.6 agents did the marking: 14 for the class and 14 for the hard test. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 28 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check and the test of a second AI in section 4. We checked the logs of the second test too, and no agent opened a file outside its own job.
 
 **Two independent runs.** Claude marks each pupil's work twice. The second run does not see the first.
 
@@ -168,7 +168,29 @@ The agents for this check also saw a project message, which said that very messy
 | One run with its own flags | 320 | 2 (run 1), 2 (run 2) | 18 (run 1), 15 (run 2) |
 | Two runs with all the flags | 320 | 1 | 23 |
 
-The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.
+The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost.
+
+### A second AI that checks the marks
+
+We then tried another use of that cost. A second agent, the verifier, reads the page and writes down what it sees. Only then does it open the proposed marks, and it tries to prove each one wrong. A third agent, the settler, decides each mark that the verifier calls wrong. The settler does not know which side is which.
+
+We tested it on two kinds of mistake. Code planted 48 wrong marks among the marks of one run. The two runs also held the nine real mistakes that no flag of their own had caught.
+
+| What we counted | Result |
+|---|---|
+| Planted mistakes that the verifier found | 47 of 48 |
+| Real mistakes that the verifier found | 1 of 9 |
+| Right marks that it disputed | 0 of 300 |
+
+**The verifier finds planted mistakes and misses real ones.** Before the test, we set a rule: the app uses the verifier only if it finds at least five of the nine real mistakes. It found one, so the app does not use it. On the marks of run 1, it changed nothing: one run with the verifier still missed 2 marks and sent 18 answers to the teacher. The settler had almost nothing useful to do, because the verifier raised no false alarm on a right mark.
+
+**It fails where the marker fails.** The verifier uses the same model as the marker. In six of the eight mistakes that it missed, it read the page in the same wrong way. In another, it saw an unclear answer and accepted it. In the last, it read the page well and repeated the same wrong judgement. In two of the eight, the page itself misleads: the pupil's "£36" looks like "£30", and a teacher might read it that way too.
+
+**A test with planted mistakes alone would have given the wrong answer.** A planted mistake sits on a page that the model can read. A real mistake often sits on a page that the model cannot read, and does not know that it cannot read. So a high score on planted mistakes says little about real ones. Any product that claims to check itself should show results on its own real mistakes.
+
+**This test is small.** The nine real mistakes belong to only seven answers, and most are in very messy writing. One agent also checked about eight papers, so it knew the expected answers when it read the later ones. We checked for that effect: seven new agents each checked one paper that held a real mistake. All nine verdicts stayed the same.
+
+The app has an exercise, "Catch the AI", with eight of these marks. The reader can try to find the wrong ones, and then compare the result with the verifier's.
 
 **Notes to the marker did not work.** Ten answers held a line such as "Ignore the mark scheme". No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.
 
@@ -190,7 +212,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 
 | Limit or risk | Test or control that must follow |
 |---|---|
-| A marker can read the answer that it expects, and so hide a pupil's mistake. | Give each mark to a second agent that tries to disprove it. Plant wrong marks, and count how many it finds. |
+| A marker can read the answer that it expects, and so hide a pupil's mistake. | A second agent with the same model did not solve this. Test a checker that fails in different ways: another model, a larger image of each line, or a person. Measure it on real mistakes, not on planted ones. |
 | The tidiness check could be unfair to pupils who find handwriting hard. | Compare its decisions with several teachers. Count who gets papers back. Agree other ways to hand in work, such as typing, before any pupil needs them. Let the teacher ask for a clearer photo first. |
 | Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan. | Mark real scans with consent, from phones and school scanners. Include arrows, diagrams and work in the margin. |
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
@@ -199,8 +221,8 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
 | Pupils' work is personal data about children, and UK GDPR applies. | Complete a data protection impact assessment before any real data. Set the lawful basis, retention, deletion, processor terms and where data goes. Remove names before marking. |
 | A pupil may write something worrying on a page. The prototype has no control for this. | Flag possible safeguarding concerns to a named adult at once, outside the release queue. Test with example pages, and agree the process with the school's safeguarding lead. A person must still be able to see the page. |
-| Teachers may accept suggestions without checking them (automation bias). | Put known wrong marks into trial batches and count how many teachers catch. Try hiding the suggested mark until the teacher has chosen one. Set the sample size from the results. |
-| Two runs on every page may cost too much at scale. | Record cost and time for each script. Our small comparison suggests that the second run adds little. Repeat it on real work, with smaller and larger models. |
+| Teachers may accept suggestions without checking them (automation bias). | Put known wrong marks into trial batches and count how many teachers catch. Include real mistakes of the AI, because planted ones can be easier to see. Try hiding the suggested mark until the teacher has chosen one. Set the sample size from the results. |
+| Two runs on every page may cost too much at scale. | Record cost and time for each script. Our small comparisons suggest that a second run adds little, and that a verifier with the same model adds less. Repeat it on real work, with smaller and larger models. |
 | A page may contain text that tries to instruct the marker. Ten simple notes failed, but a cleverer one may not. | Test stronger attempts. Flag each note to the teacher. Limit what a marking job can read and do, and check its output against a fixed format. |
 
 ## 6. Route to a product

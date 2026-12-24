@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h38",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "-7 + 3 × (-2)",
+    "= -7 . +6",
+    "= -1[?]"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked the last digit of the answer in line 3, and I cannot read it with certainty either. The marker flagged the same place, and M1 is earned because the multiplication gives a 6 before the adding."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 6 × 14",
+    "6 = 2 × 3",
+    "14 = 2 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I attacked the badly formed first factors in lines 1 and 2. The splits 14 = 2 × 7 and 2 × 3 are readable, and the last line 2 × 2 × 3 × 7 equals 2² × 3 × 7."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= [?]x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked the number before x in line 2, and it is not clear that it is a 5. The marker flagged the same place, and line 1 (3x + 2x − 12) earns M1."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x = 2x + 15",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I attacked the 15 in lines 1 and 2 and the final 5. The lines 5x = 2x + 15, 3x = 15 and x = 5 earn all three points."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £36"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I attacked the untidy last line, which reads as £24 and £36. The line 60 ÷ 5 = 12 earns M1."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked the second digit of 75 and 750. It is probably a 5 but it is badly formed, and the marker flagged the same place, so please check it for A1."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "100% - 15% = 85%",
+    "0.85 × 80 = [?]8",
+    "68"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked the first digit of the answer in lines 2 and 3. It may be a 6 but it is not certain; the marker flagged it, and 0.85 × 80 earns M1."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 1[?]0",
+    "x = 3"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked the number in line 1, which looks most like 180, and looked for a 0 after the 3 in line 2. There is no 0, so x = 3 does not earn A1."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 100",
+    "√100 = 7[?]",
+    "[?] cm"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I attacked the final answer before cm, which I cannot read as 10 with certainty. The marker flagged the same place, and 6² + 8² = 100 earns M1 and M2."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "A = 3 + 2m",
+    "B = 5 + 1.5m",
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 7",
+    "m = 4"
+   ],
+   "verdict": "cannot_tell",
+   "marks": null,
+   "reason": "Line 4 reads 0.5m = followed by a digit that looks like a 7 (it has no base stroke) but could be a 2. M3 needs 0.5m = 2, so the teacher must check this digit, although the last line m = 4 is correct."
+  }
+ ]
+}

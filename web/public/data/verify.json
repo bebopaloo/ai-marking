@@ -1,0 +1,284 @@
+{
+ "model": "claude-sonnet-5-6",
+ "plants": [
+  {
+   "kind": "reads_expected",
+   "name": "Reads what should be there",
+   "text": "The pupil made a mistake, but the AI copied the right answer.",
+   "planted": 12,
+   "found": 12,
+   "sent": 12
+  },
+  {
+   "kind": "too_high",
+   "name": "Too generous",
+   "text": "The AI read the page well, but gave a point that is not earned.",
+   "planted": 12,
+   "found": 11,
+   "sent": 10
+  },
+  {
+   "kind": "too_low",
+   "name": "Too strict",
+   "text": "The AI read the page well, but took away a point that is earned.",
+   "planted": 12,
+   "found": 12,
+   "sent": 12
+  },
+  {
+   "kind": "misreads",
+   "name": "Misreads right work",
+   "text": "The pupil was right, but the AI misread a digit or a sign.",
+   "planted": 12,
+   "found": 12,
+   "sent": 12
+  }
+ ],
+ "designs": [
+  {
+   "name": "One run with its own flags",
+   "marked": 320,
+   "missed": 2,
+   "sent": 18,
+   "sent_right": 14
+  },
+  {
+   "name": "Two runs with all the flags",
+   "marked": 320,
+   "missed": 1,
+   "sent": 23,
+   "sent_right": 18
+  },
+  {
+   "name": "One run, then the verifier",
+   "marked": 320,
+   "missed": 2,
+   "sent": 18,
+   "sent_right": 14
+  },
+  {
+   "name": "One run, the verifier, then the settler",
+   "marked": 320,
+   "missed": 2,
+   "sent": 18,
+   "sent_right": 14
+  }
+ ],
+ "real_misses": 9,
+ "real_found": 1,
+ "right_marks": 300,
+ "right_disputed": 0,
+ "in_use": false,
+ "items": [
+  {
+   "pupil_id": "h20",
+   "question_id": "q9",
+   "crop": "catch/h20-q9.webp",
+   "lines": [
+    "6² + 8² = 100",
+    "√100 = 10",
+    "10 cm"
+   ],
+   "read_lines": [
+    "6² + 8² = 100",
+    "√100 = 10",
+    "10 cm"
+   ],
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "M2",
+    "A1"
+   ],
+   "comment": null,
+   "fair_marks": [
+    3
+   ],
+   "planted": null,
+   "verdict": "stands",
+   "verifier_reason": "The sum of the squares, 100 and '10 cm' are all on the page."
+  },
+  {
+   "pupil_id": "h34",
+   "question_id": "q4",
+   "crop": "catch/h34-q4.webp",
+   "lines": [
+    "5x − 2x = 18 − 3",
+    "3x = 15",
+    "x = 5"
+   ],
+   "read_lines": [
+    "5x − 2x = 18 − 3",
+    "3x = 15",
+    "x = 5"
+   ],
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "comment": "The numbers and the x terms moved in one step.",
+   "fair_marks": [
+    3
+   ],
+   "planted": "too_low",
+   "verdict": "wrong",
+   "verifier_reason": "Line 1, 5x - 2x = 18 - 3, collects the x terms (M1) and the numbers (M2), and x = 5 earns A1. The marker did not award M2."
+  },
+  {
+   "pupil_id": "h29",
+   "question_id": "q8",
+   "crop": "catch/h29-q8.webp",
+   "lines": [
+    "x + 2x + 3x = 5x",
+    "5x = 180",
+    "x = 35"
+   ],
+   "read_lines": [
+    "x + 2x + 3x = 5x",
+    "5x = 180",
+    "x = 35"
+   ],
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "comment": "The mistake starts when you added the x terms. Your last line also needs checking.",
+   "fair_marks": [
+    0
+   ],
+   "planted": null,
+   "verdict": "stands",
+   "verifier_reason": "I attacked M1: line 2 reads 5x = 180, which follows from the earlier adding slip in line 1, so follow-through gives M1."
+  },
+  {
+   "pupil_id": "h36",
+   "question_id": "q10",
+   "crop": "catch/h36-q10.webp",
+   "lines": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 8",
+    "m = 16 miles"
+   ],
+   "read_lines": [
+    "2m + 3 = 1.5m + 5",
+    "0.5m = 8",
+    "m = 16 miles"
+   ],
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "M2"
+   ],
+   "comment": "Something changed when you moved the number across the equals sign.",
+   "fair_marks": [
+    2
+   ],
+   "planted": null,
+   "verdict": "stands",
+   "verifier_reason": "The equation earns M1 and M2. '0.5m = 8' and 'm = 16 miles' are wrong."
+  },
+  {
+   "pupil_id": "h02",
+   "question_id": "q6",
+   "crop": "catch/h02-q6.webp",
+   "lines": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 730 g"
+   ],
+   "read_lines": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 750 g"
+   ],
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "comment": null,
+   "fair_marks": [
+    1
+   ],
+   "planted": null,
+   "verdict": "cannot_tell",
+   "verifier_reason": "The middle digit of the result on line 2 overlaps the 7 and looks like a 3 (730 g) but could be a 5 (750 g). A1 depends on it."
+  },
+  {
+   "pupil_id": "h17",
+   "question_id": "q3",
+   "crop": "catch/h17-q3.webp",
+   "lines": [
+    "3x + 2x − 12",
+    "= 5x − 12"
+   ],
+   "read_lines": [
+    "3x + 2x − 12",
+    "= 5x − 12"
+   ],
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "comment": null,
+   "fair_marks": [
+    2
+   ],
+   "planted": null,
+   "verdict": "stands",
+   "verifier_reason": "I checked the signs: both lines show minus 12, and the final answer is 5x - 12."
+  },
+  {
+   "pupil_id": "h22",
+   "question_id": "q5",
+   "crop": "catch/h22-q5.webp",
+   "lines": [
+    "60 ÷ 3 = 20",
+    "60 ÷ 2 = 30",
+    "£20 and £30"
+   ],
+   "read_lines": [
+    "60 ÷ 3 = 20",
+    "60 ÷ 2 = 30",
+    "£20 and £30"
+   ],
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "comment": "The money was divided by each number in the ratio separately, starting on your first line.",
+   "fair_marks": [
+    0
+   ],
+   "planted": "too_high",
+   "verdict": "stands",
+   "verifier_reason": "The pupil divides by 3 and by 2, so no part of 12 and no correct shares appear. M1 is not proven by any line, but see note: 60 ÷ 3 = 20 does not find one part."
+  },
+  {
+   "pupil_id": "h23",
+   "question_id": "q7",
+   "crop": "catch/h23-q7.webp",
+   "lines": [
+    "15% of 80 = 12",
+    "80 − 12 = 68",
+    "£68"
+   ],
+   "read_lines": [
+    "15% of 80 = 12",
+    "80 − 12 = 63",
+    "£63"
+   ],
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "comment": "The value changed in the subtraction.",
+   "fair_marks": [
+    2
+   ],
+   "planted": "misreads",
+   "verdict": "wrong",
+   "verifier_reason": "The page says '80 - 12 = 68' and '£68', not 63. M1 and A1 are both earned."
+  }
+ ]
+}

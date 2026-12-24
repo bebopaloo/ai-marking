@@ -1,0 +1,116 @@
+{
+ "pupil_id": "h11",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "-7 + 3 × (-2)",
+    "= -7 + (-6)",
+    "= -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the signs in lines 2 and 3; they give -7 + (-6) = -13."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 6 × 14",
+    "6 = 2 × 3",
+    "14 = 2 × 7",
+    "2 × 2 × 3 × 7"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "All three splits are correct and the last line is 2 × 2 × 3 × 7."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x + 2x - 12",
+    "= 6x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked at the number before x in line 2; it has no top bar like the pupil's other 5s and cannot be taken as 5. The marker already flags it, and the expansion earns M1."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x = 2x + 15",
+    "3x = 15",
+    "x = 5"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "Line 1 reads 5x = 2x + 15, then 3x = 15 and x = 5, so all three points are earned."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £3[?]"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "The last digit of the second share is too unclear to accept as 6, and the marker already flags it. 60 ÷ 5 = 12 earns M1."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 ÷ 4 = 76",
+    "76 × 10 = 760 g"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "The digit after each 7 looks like a 6, with no top bar like the pupil's 5s. So 75 and 750 are not shown, and the marker already flags the place."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "100% - 15% = 85%",
+    "0.85 × 80 = 18",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The result in line 2 is unclear or wrong, but 0.85 earns M1 and the final line clearly reads £68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "6x = 180",
+    "x = 3"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "Line 1 reads 6x = 180 for M1, and line 2 reads x = 3 with no zero."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 100",
+    "√100 = 10",
+    "10 cm"
+   ],
+   "verdict": "wrong",
+   "marks": 3,
+   "reason": "Line 3 reads 10 cm: the first stroke has the same flag as the pupil's other 1s, not the top bar of a 7. A1 is earned as well as M1 and M2."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "A = 3 + 2m",
+    "B = 5 + 1.5m",
+    "3 + 2m = 5 × 1.5m",
+    "0.5m = 2",
+    "m = 4"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "I attacked the unclear sign in line 3, but the next lines 0.5m = 2 and m = 4 are clear and correct."
+  }
+ ]
+}

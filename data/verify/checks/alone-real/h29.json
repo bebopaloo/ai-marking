@@ -1,0 +1,117 @@
+{
+ "pupil_id": "h29",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "-7 + 3 = -4",
+    "-4 x -2 = 6"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I looked for multiplication before addition, but line 1 adds -7 + 3 first. The final answer 6 is not -13."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 2 x 42",
+    "42 = 2 x 21",
+    "21 = 3 x 6",
+    "2 x 3 x 6"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I checked the splits: 84 = 2 × 42 and 42 = 2 × 21 are correct, so M1 is earned. The last line 2 × 3 × 6 does not earn A1."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 12 + 2x",
+    "5x - 12",
+    "x = 2.4"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked the accuracy point: 5x - 12 is correct, but the pupil then changes it into x = 2.4, so A1 is lost."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "3x = 21",
+    "x = 7",
+    "[passage omitted]"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked at 3x = 21: the x terms are collected (M1), but the numbers should give 15, and x = 7 is wrong. The last line on the page is not working and earns nothing."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "60 ÷ 2 = 30",
+    "60 ÷ 3 = 20",
+    "£30 and £20",
+    "[passage omitted]"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I looked for a part of £12 and found only 60 ÷ 2 and 60 ÷ 3. The last line on the page is not working and earns nothing."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "(crossed out) 300 ÷ 4 = 70",
+    "300 ÷ 4 = 75",
+    "75 x 10 = 750 g"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked the crossed-out line against its replacement: 300 ÷ 4 = 75 and 75 × 10 = 750 g earn both points."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 + 12 = 93"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I looked at line 2, which reads 80 + 12 = 93. The £12 earns M1, but the pupil does not get £68."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 5x",
+    "5x = 180",
+    "x = 35"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "I attacked M1 because the equation is 5x = 180, not 6x = 180. It follows from the pupil's own earlier adding slip, so the method point counts, and x = 35 does not earn A1."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6^2 + 8^2 = 100",
+    "√100 = 10"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked for both squares, 100 and the root: all are shown and the answer is 10. The missing unit does not change the mark."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 4",
+    "cost = £11"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "I looked at the extra line cost = £11: it is correct for 4 miles and does not replace m = 4. All four points are shown."
+  }
+ ]
+}

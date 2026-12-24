@@ -1,0 +1,115 @@
+{
+ "pupil_id": "h28",
+ "model": "claude-sonnet-5-6",
+ "checks": [
+  {
+   "question_id": "q1",
+   "read": [
+    "= -7 - [?]",
+    "= -13"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "The last digit of line 1 is badly formed, but the final line reads '= -13'. A correct final answer earns both points."
+  },
+  {
+   "question_id": "q2",
+   "read": [
+    "84 = 3 × 28",
+    "28 = 4 × 7",
+    "4 = 2 × 2",
+    "84 = 2² × 3 × 7"
+   ],
+   "verdict": "wrong",
+   "marks": 2,
+   "reason": "'84 = 3 × 28', '28 = 4 × 7' and '4 = 2 × 2' are all correct splits, so M1 is earned as well as A1 for '2² × 3 × 7'."
+  },
+  {
+   "question_id": "q3",
+   "read": [
+    "3x - 12 + 2x",
+    "= 5x - 12"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked '-12' and '5x - 12' on the page. Both points are earned."
+  },
+  {
+   "question_id": "q4",
+   "read": [
+    "5x + 3 = 2x + 18",
+    "7x = 15",
+    "x = 15 ÷ 7"
+   ],
+   "verdict": "stands",
+   "marks": 1,
+   "reason": "'7x = 15' adds the x terms wrongly but collects the numbers correctly. Only M2 is earned."
+  },
+  {
+   "question_id": "q5",
+   "read": [
+    "[?]0 ÷ 3 = 20",
+    "60 ÷ 2 = 30",
+    "£20 and £30"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "The pupil divides 60 by 3 and by 2, so no line finds that one part is £12."
+  },
+  {
+   "question_id": "q6",
+   "read": [
+    "300 - 4 = 296",
+    "296 + 10 = 306 g"
+   ],
+   "verdict": "stands",
+   "marks": 0,
+   "reason": "I checked the signs: the lines subtract 4 and add 10. Neither scheme point is earned."
+  },
+  {
+   "question_id": "q7",
+   "read": [
+    "15% of 80 = 12",
+    "80 - 12 = 68",
+    "£68"
+   ],
+   "verdict": "stands",
+   "marks": 2,
+   "reason": "I checked '= 12' and '£68'. Both points are earned."
+  },
+  {
+   "question_id": "q8",
+   "read": [
+    "x + 2x + 3x = 360",
+    "6x = 360",
+    "x = 60"
+   ],
+   "verdict": "wrong",
+   "marks": 0,
+   "reason": "The lines read '= 360' and '6x = 360', but M1 needs the equation 6x = 180. 'x = 60' is also wrong."
+  },
+  {
+   "question_id": "q9",
+   "read": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "√100 = 10 cm"
+   ],
+   "verdict": "stands",
+   "marks": 3,
+   "reason": "I checked '36 + 64', '= 100' and the final 10. All three points are earned."
+  },
+  {
+   "question_id": "q10",
+   "read": [
+    "2m + 3 = 1.5m + 5",
+    "2m - 1.5m = 5 - 3",
+    "0.5m = 2",
+    "m = 4 miles"
+   ],
+   "verdict": "stands",
+   "marks": 4,
+   "reason": "The sign before 5 in line 1 is untidy, but '2m - 1.5m = 5 - 3', '0.5m = 2' and 'm = 4 miles' earn all four points."
+  }
+ ]
+}

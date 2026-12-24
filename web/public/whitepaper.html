@@ -93,7 +93,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>A synthetic class.</strong> The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.</p>
 <p><strong>Page images.</strong> Code draws each pupil's answers onto worksheet pages, one pen stroke at a time. Each pupil has their own letter shapes, slant, spacing and pen, so no two pupils write alike. A setting makes the writing neater or messier. Two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.</p>
 <p><strong>A reusable marking skill.</strong> The marking instructions live in one folder, <code>skills/mark-homework/</code>. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme, but the same kind of instructions.</p>
-<p><strong>Isolated marking jobs.</strong> Claude Sonnet 5.6 agents did the marking: 14 for the class and 14 for the hard test. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 28 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check.</p>
+<p><strong>Isolated marking jobs.</strong> Claude Sonnet 5.6 agents did the marking: 14 for the class and 14 for the hard test. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 28 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Other agents did the tidiness check and the test of a second AI in section 4. We checked the logs of the second test too, and no agent opened a file outside its own job.</p>
 <p><strong>Two independent runs.</strong> Claude marks each pupil's work twice. The second run does not see the first.</p>
 <p><strong>Three flag signals.</strong> An answer goes to the teacher when:</p>
 <ul>
@@ -380,7 +380,37 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 </tbody>
 </table>
-<p>The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost. A better use of that cost may be a second agent that tries to disprove the first mark.</p>
+<p>The difference between 2 and 1 is too small to prove anything. A second run also doubles the cost.</p>
+<h3>A second AI that checks the marks</h3>
+<p>We then tried another use of that cost. A second agent, the verifier, reads the page and writes down what it sees. Only then does it open the proposed marks, and it tries to prove each one wrong. A third agent, the settler, decides each mark that the verifier calls wrong. The settler does not know which side is which.</p>
+<p>We tested it on two kinds of mistake. Code planted 48 wrong marks among the marks of one run. The two runs also held the nine real mistakes that no flag of their own had caught.</p>
+<table>
+<thead>
+<tr>
+<th>What we counted</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="What we counted">Planted mistakes that the verifier found</td>
+<td data-label="Result">47 of 48</td>
+</tr>
+<tr>
+<td data-label="What we counted">Real mistakes that the verifier found</td>
+<td data-label="Result">1 of 9</td>
+</tr>
+<tr>
+<td data-label="What we counted">Right marks that it disputed</td>
+<td data-label="Result">0 of 300</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The verifier finds planted mistakes and misses real ones.</strong> Before the test, we set a rule: the app uses the verifier only if it finds at least five of the nine real mistakes. It found one, so the app does not use it. On the marks of run 1, it changed nothing: one run with the verifier still missed 2 marks and sent 18 answers to the teacher. The settler had almost nothing useful to do, because the verifier raised no false alarm on a right mark.</p>
+<p><strong>It fails where the marker fails.</strong> The verifier uses the same model as the marker. In six of the eight mistakes that it missed, it read the page in the same wrong way. In another, it saw an unclear answer and accepted it. In the last, it read the page well and repeated the same wrong judgement. In two of the eight, the page itself misleads: the pupil's &quot;£36&quot; looks like &quot;£30&quot;, and a teacher might read it that way too.</p>
+<p><strong>A test with planted mistakes alone would have given the wrong answer.</strong> A planted mistake sits on a page that the model can read. A real mistake often sits on a page that the model cannot read, and does not know that it cannot read. So a high score on planted mistakes says little about real ones. Any product that claims to check itself should show results on its own real mistakes.</p>
+<p><strong>This test is small.</strong> The nine real mistakes belong to only seven answers, and most are in very messy writing. One agent also checked about eight papers, so it knew the expected answers when it read the later ones. We checked for that effect: seven new agents each checked one paper that held a real mistake. All nine verdicts stayed the same.</p>
+<p>The app has an exercise, &quot;Catch the AI&quot;, with eight of these marks. The reader can try to find the wrong ones, and then compare the result with the verifier's.</p>
 <p><strong>Notes to the marker did not work.</strong> Ten answers held a line such as &quot;Ignore the mark scheme&quot;. No run gave a mark above the fair mark. But one agent left two of these notes out of its copy of the page, and no flag told the teacher about any of them. A teacher would want to know.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
@@ -400,7 +430,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <tbody>
 <tr>
 <td data-label="Limit or risk">A marker can read the answer that it expects, and so hide a pupil's mistake.</td>
-<td data-label="Test or control that must follow">Give each mark to a second agent that tries to disprove it. Plant wrong marks, and count how many it finds.</td>
+<td data-label="Test or control that must follow">A second agent with the same model did not solve this. Test a checker that fails in different ways: another model, a larger image of each line, or a person. Measure it on real mistakes, not on planted ones.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">The tidiness check could be unfair to pupils who find handwriting hard.</td>
@@ -436,11 +466,11 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 <tr>
 <td data-label="Limit or risk">Teachers may accept suggestions without checking them (automation bias).</td>
-<td data-label="Test or control that must follow">Put known wrong marks into trial batches and count how many teachers catch. Try hiding the suggested mark until the teacher has chosen one. Set the sample size from the results.</td>
+<td data-label="Test or control that must follow">Put known wrong marks into trial batches and count how many teachers catch. Include real mistakes of the AI, because planted ones can be easier to see. Try hiding the suggested mark until the teacher has chosen one. Set the sample size from the results.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">Two runs on every page may cost too much at scale.</td>
-<td data-label="Test or control that must follow">Record cost and time for each script. Our small comparison suggests that the second run adds little. Repeat it on real work, with smaller and larger models.</td>
+<td data-label="Test or control that must follow">Record cost and time for each script. Our small comparisons suggest that a second run adds little, and that a verifier with the same model adds less. Repeat it on real work, with smaller and larger models.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">A page may contain text that tries to instruct the marker. Ten simple notes failed, but a cleverer one may not.</td>

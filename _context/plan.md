@@ -5,7 +5,7 @@ Do not add dates or time estimates.
 
 ## Now
 
-- Stage: the first build is complete and public. Stage 1 of the second build is complete on this computer, but not public (see "Second build").
+- Stage: the first build is complete and public. Stages 1 and 2 of the second build are complete on this computer, but not public (see "Second build").
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -144,10 +144,17 @@ and look for the answer that the marker expected. Two missed marks are too few t
   It also accepted one mark that the key does not give (p08 question 10). So real mistakes can be harder to find than planted ones.
 - **"Catch the AI":** an exercise with real hard test answers. The reader says which marks are wrong, then sees the truth and what the verifier said.
 
-**State of stage 2 (branch `mark-23-verifier`):** the code, the instructions and the planted marks are committed (f37d05f). The test run has started.
-The job folders are `check-b` (real) and `check-c` (planted) in the session's scratchpad. A folder is complete when it holds `check.json`.
-Next: check each agent's log, run `marking.verify collect` for each set, settle the disputes, measure, build "Catch the AI", then update the documents.
-Do not change the instructions or the rule for the app now, because the test has started.
+### Stage 2 results
+
+- Planted marks: the verifier found 47 of 48. Real misses: it found 1 of 9. Right marks: it disputed 0 of 300.
+- **The rule for the app is not met.** So the class does not use the verifier. The app shows the result in "How well does it mark?".
+- Why: the verifier uses the marker's model, and in 6 of the 8 real mistakes that it missed, it read the page in the same wrong way.
+- The settler adds nothing here, because there was no false alarm on a right mark. It rejected one good find of the verifier.
+- Lesson: planted mistakes are much easier to find than real ones. Do not trust an eval that uses only planted mistakes.
+- Extra check, after the test: 7 new agents, one paper each. All nine verdicts stayed the same, so the order of the papers was not the cause.
+- "Catch the AI" holds 8 answers: 3 planted mistakes, 2 real mistakes and 3 right marks. A seed chose them, except the two real mistakes.
+- All agent logs are clean. Report: `docs/verifier-report.md`. Code: `src/marking/verify.py`, `verify_eval.py` and `plants.py`.
+- Next: stage 3, the science homework. Start only after Tim says yes.
 
 ## Later
 
