@@ -20,13 +20,12 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 from pydantic import TypeAdapter
 
 from marking.contracts import AnswerBox, Assignment, Box, Pupil, PupilAnswer, Question, Writer
+from marking.effects import pencil_ink, pencil_texture, photograph
+from marking.hand import line_width, make_hand, strike, write_line
 
 FONT_DIR = Path(__file__).parents[2] / "assets" / "fonts"
 PRINT, BOLD = "atkinson-hyperlegible-400", "atkinson-hyperlegible-700"
-DRAWN = "√π≈"  # None of the fonts has these, so the code draws them as pen strokes.
-# The handwriting fonts draw ² and ³ very small, so the code raises a normal digit instead.
-RAISED = {"²": "2", "³": "3"}
-RAISED_SCALE = 0.68
+DRAWN = "√π≈"  # The font does not have these, so the code draws them as pen strokes.
 
 WIDTH, HEIGHT = 1240, 1754
 LEFT, RIGHT = 60, 1180  # The left and right edges of each answer box.
@@ -37,7 +36,6 @@ CROP_WIDTH = 900
 
 PAPER, GRID, MARGIN = (253, 252, 248), (198, 216, 234), (226, 140, 140)
 BLACK, GREY = (25, 25, 28), (105, 105, 112)
-INKS = [(24, 52, 150), (30, 34, 56), (18, 70, 170), (44, 44, 50)]
 
 
 # Text
@@ -55,54 +53,41 @@ def charset(name: str) -> frozenset[int]:
 
 @cache
 def digit_height(name: str) -> float:
-    """The height of a digit for each unit of font size. The fonts differ a lot."""
+    """The height of a digit for each unit of font size."""
     return -font(name, 200).getbbox("0", anchor="ls")[1] / 200
 
 
-def runs(text: str, name: str) -> Iterator[tuple[str | None, str]]:
-    """Split text into (font name, text) runs. A font name of None means a drawn glyph."""
-    current, run = name, ""
+def runs(text: str, name: str) -> Iterator[tuple[bool, str]]:
+    """Split printed text into (is a drawn glyph, text) runs."""
+    run = ""
     for char in text:
-        if char in DRAWN or (char in RAISED and name not in (PRINT, BOLD)):
-            use = None
-        elif ord(char) in charset(name):
-            use = name
-        elif ord(char) in charset(PRINT):
-            use = PRINT
-        else:
-            raise ValueError(f"no font can draw {char!r} (U+{ord(char):04X})")
-        if run and (use != current or use is None):
-            yield current, run
+        if char not in DRAWN:
+            if ord(char) not in charset(name):
+                raise ValueError(f"no font can draw {char!r} (U+{ord(char):04X})")
+            run += char
+            continue
+        if run:
+            yield False, run
             run = ""
-        current, run = use, run + char
+        yield True, char
     if run:
-        yield current, run
+        yield False, run
 
 
 def text_width(text: str, name: str, size: int) -> float:
-    width = 0.0
-    for use, run in runs(text, name):
-        if use is not None:
-            width += font(use, size).getlength(run)
-        elif run in RAISED:
-            width += font(name, round(size * RAISED_SCALE)).getlength(RAISED[run])
-        else:
-            width += digit_height(name) * size * 1.05
-    return width
+    return sum(
+        digit_height(name) * size * 1.05 if drawn else font(name, size).getlength(run)
+        for drawn, run in runs(text, name)
+    )
 
 
 def draw_text(draw: ImageDraw.ImageDraw, x: float, y: float, text: str, name: str, size: int, fill) -> None:
-    """Draw text with its baseline at y."""
-    for use, run in runs(text, name):
-        if use is None and run in RAISED:
-            raised = y - digit_height(name) * size * 0.5
-            draw.text(
-                (x, raised), RAISED[run], font=font(name, round(size * RAISED_SCALE)), fill=fill, anchor="ls"
-            )
-        elif use is None:
+    """Draw printed text with its baseline at y."""
+    for drawn, run in runs(text, name):
+        if drawn:
             draw_glyph(draw, x, y, run, digit_height(name) * size, fill)
         else:
-            draw.text((x, y), run, font=font(use, size), fill=fill, anchor="ls")
+            draw.text((x, y), run, font=font(name, size), fill=fill, anchor="ls")
         x += text_width(run, name, size)
 
 
@@ -196,31 +181,6 @@ def print_question(draw: ImageDraw.ImageDraw, question: Question, top: int) -> N
 # Handwriting
 
 
-def handwrite(
-    text: str, name: str, size: int, slant: float, rng: random.Random, only: int | None = None
-) -> Image.Image:
-    """An ink mask for one line. With `only`, the mask holds just that character, in the same place."""
-    pad = size
-    width = round(text_width(text, name, size) * 1.08) + 3 * pad
-    mask = Image.new("L", (width, 3 * size), 0)
-    draw = ImageDraw.Draw(mask)
-    x, baseline, index = float(pad), 2 * size, 0
-    for word in text.split(" "):
-        y = baseline + rng.uniform(-0.035, 0.035) * size
-        if only is None:
-            draw_text(draw, x, y, word, name, size, 255)
-        elif index <= only < index + len(word):
-            before = text_width(word[: only - index], name, size)
-            draw_text(draw, x + before, y, word[only - index], name, size, 255)
-        x += text_width(word, name, size) + text_width(" ", name, size) * rng.uniform(0.95, 1.3)
-        index += len(word) + 1
-    # Lean the letters about the baseline, then tilt the whole line a little.
-    mask = mask.transform(
-        mask.size, Image.Transform.AFFINE, (1, slant, -slant * baseline, 0, 1, 0), Image.Resampling.BICUBIC
-    )
-    return mask.rotate(rng.uniform(-0.45, 0.45), Image.Resampling.BICUBIC, center=(pad, baseline))
-
-
 def important_digit(text: str) -> int:
     """The last full-size digit on the line. It is usually part of the result."""
     digits = [i for i, char in enumerate(text) if char in "0123456789"]
@@ -256,43 +216,35 @@ def write_answer(
     """Write the pupil's lines between top and bottom. Return the pixel bounds of each line."""
     if not answer.lines:
         return []
-    style = random.Random(writer.hand)
-    ink = style.choice(INKS)
-    slant = style.uniform(-0.04, 0.14)
-    name = f"{style.choice(['caveat', 'patrick-hand', 'kalam'])}-400"
+    hand = make_hand(writer.hand, writer.legibility)
     line_height = min(MAX_LINE_HEIGHT, (bottom - top) / len(answer.lines))
-    height = min(MAX_DIGIT_HEIGHT, line_height * 0.5) * style.uniform(0.92, 1.0)
+    height = min(MAX_DIGIT_HEIGHT, line_height * 0.5) * random.Random(writer.hand).uniform(0.9, 1.05)
+    ink = pencil_ink(writer.hand) if writer.pencil else hand.ink
     bounds, smudged = [], None
     for i, text in enumerate(answer.lines):
+        # The seed leaves out the legibility, so that a messy page is the same page, written worse.
         seed = f"{writer.hand}:{answer.question_id}:{i}"
         rng = random.Random(seed)
-        size = round(height / digit_height(name) * rng.uniform(0.95, 1.05))
+        size = height * rng.uniform(0.96, 1.04)
         indent = rng.uniform(0, 45)
-        while text_width(text, name, size) * 1.08 > WRITE_RIGHT - WRITE_LEFT - indent:
-            size -= 1
-        lean = slant + rng.uniform(-0.025, 0.025)
-        state = rng.getstate()
-        mask = handwrite(text, name, size, lean, rng)
-        ink_box = mask.point(lambda v: 255 if v > 40 else 0).getbbox()
-        if ink_box is None:
-            bounds.append((WRITE_LEFT, round(top + i * line_height), WRITE_LEFT + 1, round(top + 1)))
-            continue
+        size = min(size, (WRITE_RIGHT - WRITE_LEFT - indent) / (line_width(text, hand) * 1.15))
+        line = write_line(text, hand, size, rng)
+        if i + 1 in answer.crossed_out:
+            line = strike(line, hand, size, rng)
+        ink_box = line.mask.point(lambda v: 255 if v > 40 else 0).getbbox()
         baseline = top + (i + 0.72) * line_height
-        x = round(WRITE_LEFT + indent - ink_box[0])
-        x = min(x, WRITE_RIGHT - ink_box[2])
-        y = round(baseline - 2 * size)
+        x = min(round(WRITE_LEFT + indent - ink_box[0]), WRITE_RIGHT - ink_box[2])
+        y = round(baseline - line.baseline)
         y = max(min(y, bottom - ink_box[3]), top - ink_box[1])
+        mask = pencil_texture(line.mask, seed) if writer.pencil else line.mask
         page.paste(Image.new("RGB", mask.size, ink), (x, y), mask)
-        line = (x + ink_box[0], y + ink_box[1], x + ink_box[2], y + ink_box[3])
-        bounds.append(line)
+        bounds.append((x + ink_box[0], y + ink_box[1], x + ink_box[2], y + ink_box[3]))
         if answer.smudge_line == i + 1:
-            rng.setstate(state)
-            digit = handwrite(text, name, size, lean, rng, only=important_digit(text)).getbbox()
-            if digit:
-                smudged = (x + digit[0], y + digit[1], x + digit[2], y + digit[3]), line, seed
+            digit = line.chars[important_digit(text)]
+            smudged = (x + digit[0], y + digit[1], x + digit[2], y + digit[3]), bounds[-1], seed
     if smudged:  # Last, so that no later line writes over the blot.
-        digit, line, seed = smudged
-        limit = (line[0] - 4, line[1] - 4, line[2] + 14, line[3] + 6)
+        digit, line_box, seed = smudged
+        limit = (line_box[0] - 4, line_box[1] - 4, line_box[2] + 14, line_box[3] + 6)
         smudge(page, digit, limit, ink, random.Random(f"smudge:{seed}"))
     return bounds
 
@@ -314,14 +266,14 @@ def render_pupil(
         # A question with more marks, or with more lines of writing, gets more of the page.
         weights = [max(q.marks + 2, len(a.lines) + 1) for q, a in zip(questions, mine, strict=True)]
         spare = BOTTOM - TOP - GAP * (len(questions) - 1) - sum(printed_height(q) + 24 for q in questions)
-        top = TOP
+        top, on_page = TOP, []
         for question, answer, weight in zip(questions, mine, weights, strict=True):
             space = spare * weight // sum(weights)
             height = printed_height(question) + 24 + space
             print_question(draw, question, top + 6)
             write_top = top + 6 + printed_height(question) + 8
             bounds = write_answer(page, answer, writer, write_top, top + height - 6)
-            boxes.append(
+            on_page.append(
                 AnswerBox(
                     pupil_id=pupil.id,
                     question_id=question.id,
@@ -339,6 +291,9 @@ def render_pupil(
                 )
             )
             top += height + GAP
+        if writer.photo:
+            page, on_page = photograph(page, on_page, f"{writer.hand}:{number}")
+        boxes += on_page
         page.save(out_dir / f"{pupil.id}-{number}.png")
     return boxes
 

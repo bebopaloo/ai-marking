@@ -91,7 +91,7 @@ def test_crops_are_900_wide_and_named_for_the_answer(rendered, tmp_path):
         assert crop.width == 900
 
 
-@pytest.mark.parametrize("name", [PRINT, BOLD, "caveat-400", "patrick-hand-400", "kalam-400"])
+@pytest.mark.parametrize("name", [PRINT, BOLD])
 def test_every_maths_character_leaves_ink(name):
     for char in NEEDED:
         image = Image.new("L", (120, 120), 0)
@@ -102,4 +102,17 @@ def test_every_maths_character_leaves_ink(name):
 
 def test_a_character_that_no_font_has_is_an_error():
     with pytest.raises(ValueError, match="no font"):
-        text_width("漢", "kalam-400", 40)
+        text_width("漢", PRINT, 40)
+
+
+def test_pencil_photo_and_crossing_out_keep_a_box_for_each_line(tmp_path):
+    writers = [
+        w.model_copy(update=dict(pencil=i == 0, photo=i == 1, legibility=5 if i == 2 else 2))
+        for i, w in enumerate(WRITERS[:4])
+    ]
+    answers = [a.model_copy(update={"crossed_out": [1] if a.lines else []}) for a in ANSWERS]
+    boxes = render_pages(ASSIGNMENT, PUPILS, answers, writers, tmp_path)
+    for b in boxes:
+        assert len(b.lines) == len(written(b.pupil_id, b.question_id).lines)
+        for line in b.lines:
+            assert min(line.x, line.y) >= 0 and line.x + line.w <= 1.001 and line.y + line.h <= 1.001
