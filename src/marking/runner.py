@@ -19,7 +19,7 @@ from pathlib import Path
 from PIL import Image
 from pydantic import ValidationError
 
-from marking.contracts import Assignment, MarkedPaper
+from marking.contracts import LONG_MARKS, Assignment, MarkedPaper
 
 SKILL_DIR = Path(__file__).resolve().parents[2] / "skills" / "mark-homework"
 PAGE_NAME = re.compile(r"^(?P<pupil>.+)-(?P<page>\d+)\.png$")
@@ -156,6 +156,14 @@ def _faults(paper: MarkedPaper, assignment: Assignment, pupil_id: str, run: int)
                 f"{where}: error_line {answer.error_line} is outside the "
                 f"{len(answer.transcription)} transcribed lines"
             )
+        lines = range(1, len(answer.transcription) + 1)
+        if any(e.line not in lines for e in answer.evidence):
+            faults.append(f"{where}: evidence names a line that is not in the transcription")
+        if question.marks >= LONG_MARKS:
+            if sorted(e.code for e in answer.evidence) != sorted(answer.awarded):
+                faults.append(f"{where}: evidence needs one entry for each awarded point")
+        elif answer.evidence:
+            faults.append(f"{where}: evidence is only for a long written answer")
         if not answer.readable and not answer.unreadable_note:
             faults.append(f"{where}: readable is false but unreadable_note is empty")
         if not answer.method_in_scheme and not answer.method_note:

@@ -12,7 +12,16 @@ from pathlib import Path
 
 from pydantic import TypeAdapter
 
-from marking.contracts import AnswerKey, KeyEntry, MarkedPaper, PupilAnswer, Question, Results, Summary
+from marking.contracts import (
+    AnswerKey,
+    FlagReason,
+    KeyEntry,
+    MarkedPaper,
+    PupilAnswer,
+    Question,
+    Results,
+    Summary,
+)
 from marking.results import load_runs
 
 LIMITS = (
@@ -187,6 +196,65 @@ def _measure(
             "answers": _share(exact_answers, len(key)),
             "lines": _share(matched_lines, all_lines),
         },
+    }
+
+
+def _long(
+    key: dict[Id, KeyEntry],
+    runs: list[dict[str, MarkedPaper]],
+    results: Results,
+    questions: dict[str, Question],
+) -> dict | None:
+    """The long written answers, scheme point by scheme point."""
+    ids = [i for i in key if key[i].expected_points is not None]
+    if not ids:
+        return None
+    marked = [{(p, a.question_id): a for p, paper in run.items() for a in paper.answers} for run in runs]
+    codes = [p.code for p in questions[ids[0][1]].scheme]
+    systems, disputes = {}, []
+    for number, run in enumerate(marked, 1):
+        gap = {i: run[i].marks - key[i].expected_marks for i in ids}
+        fair = {i: {key[i].expected_marks, *key[i].accepted_marks} for i in ids}
+        points = {}
+        for code in codes:
+            want = {i for i in ids if code in key[i].expected_points}
+            got = {i for i in ids if code in run[i].awarded}
+            points[code] = {
+                "right": len(ids) - len(want ^ got),
+                "extra": len(got - want),
+                "missed": len(want - got),
+            }
+            disputes += [
+                {"run": number, "pupil_id": i[0], "code": code, "marker": i in got}
+                for i in sorted(want ^ got)
+            ]
+        systems[f"run_{number}"] = {
+            "exact": _share(sum(g == 0 for g in gap.values()), len(ids)),
+            "exact_or_accepted": _share(sum(run[i].marks in fair[i] for i in ids), len(ids)),
+            "within_one": _share(sum(abs(g) <= 1 for g in gap.values()), len(ids)),
+            "mean_difference": sum(gap.values()) / len(ids),
+            "points": _share(sum(p["right"] for p in points.values()), len(ids) * len(codes)),
+            "by_point": points,
+        }
+    checks = {(a.pupil_id, a.question_id): a for a in results.answers}
+    silent = [
+        i[0]
+        for i in ids
+        if checks[i].suggested_marks not in {key[i].expected_marks, *key[i].accepted_marks}
+        and (checks[i].flag is None or checks[i].flag.reason == FlagReason.LONG_ANSWER)
+    ]
+    same_marks = sum(len({run[i].marks for run in marked}) == 1 for i in ids)
+    same_points = sum(len({c in run[i].awarded for run in marked}) == 1 for i in ids for c in codes)
+    return {
+        "answers": len(ids),
+        "systems": systems,
+        "between_runs": {
+            "marks": _share(same_marks, len(ids)),
+            "points": _share(same_points, len(ids) * len(codes)),
+        },
+        "wrong_with_no_flag": silent,
+        "teacher_checks_all": len(silent) > 1,
+        "disputes": disputes,
     }
 
 
@@ -407,6 +475,7 @@ def evaluate(
         "between_runs": _between_runs(systems, run_names),
         "flags": _flags(results, entries),
         "patterns": _patterns(key, summaries),
+        "long": _long(entries, runs, results, questions),
         "disagreements": _disagreements(systems, run_names, results, entries, planned),
     }
     return json.loads(json.dumps(report))
@@ -435,6 +504,61 @@ def _table(head: list[str], rows: list[list[object]]) -> list[str]:
     lines = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     lines += ["| " + " | ".join(_cell(v) for v in row) + " |" for row in rows]
     return [*lines, ""]
+
+
+def _render_long(long: dict) -> list[str]:
+    systems = long["systems"]
+    out = [f"## The long written answer ({long['answers']} answers)", ""]
+    rows = [
+        ("Mark, exact", "exact"),
+        ("Mark, exact or accepted", "exact_or_accepted"),
+        ("Mark, within one", "within_one"),
+        ("Scheme points right", "points"),
+    ]
+    out += _table(
+        ["Measure", *map(_label, systems), "Runs agree"],
+        [
+            [
+                title,
+                *(_percent(s[k]) for s in systems.values()),
+                _percent(long["between_runs"]["marks" if k == "exact" else "points"])
+                if k in ("exact", "points")
+                else "",
+            ]
+            for title, k in rows
+        ]
+        + [
+            [
+                "Mean difference (more than 0: too generous)",
+                *(f"{s['mean_difference']:+.2f}" for s in systems.values()),
+                "",
+            ]
+        ],
+    )
+    codes = list(next(iter(systems.values()))["by_point"])
+    out += ["Each cell: points given that the key does not give, and points missed.", ""]
+    out += _table(
+        ["Scheme point", *map(_label, systems)],
+        [
+            [
+                c,
+                *(
+                    f"{s['by_point'][c]['extra']} extra, {s['by_point'][c]['missed']} missed"
+                    for s in systems.values()
+                ),
+            ]
+            for c in codes
+        ],
+    )
+    rule = (
+        "The teacher checks every long answer" if long["teacher_checks_all"] else "The flags stay as they are"
+    )
+    out += [
+        f"Wrong marks with no flag: {', '.join(long['wrong_with_no_flag']) or 'none'}. "
+        f"The rule, fixed before the runs: more than one means that the teacher checks all. {rule}.",
+        "",
+    ]
+    return out
 
 
 def render_markdown(report: dict) -> str:
@@ -494,6 +618,8 @@ def render_markdown(report: dict) -> str:
             for pair in report["between_runs"]
         ],
     )
+    if long := report["long"]:
+        out += _render_long(long)
     flags = report["flags"]
     out += [
         "## Flags and the teacher's workload",

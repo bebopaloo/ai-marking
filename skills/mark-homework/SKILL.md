@@ -84,12 +84,30 @@ Lines that do not try to answer the question (a note or a drawing) are not `blan
 | `order` | Does operations in the wrong order. |
 | `unlike_terms` | Combines terms of different kinds, such as an x term and a number. |
 | `no_working` | The answer has no working that shows how the pupil got it. |
-| `other` | A real mistake that no code above fits. Use this often in other subjects. |
+| `idea` | States a wrong scientific idea or fact. |
+| `no_reason` | Says what happens, but does not say why. |
+| `missing_idea` | Everything there is right, but a needed idea or step is left out, and it is not only the last step. |
+| `formula` | Uses the wrong formula, or puts the numbers in the wrong places. |
+| `unit` | The number is right, but the unit is wrong or missing. |
+| `other` | A real mistake that no code above fits. |
 
 `error_line` is the 1-based position in `transcription` of the line where the mistake starts: the first
 wrong line, not the wrong final answer. For `stopped_early` it is the last line. For `no_working` it is 1.
-For `blank`, and when `theme` is `null`, it is `null`.
+For `blank`, `no_reason` and `missing_idea`, and when `theme` is `null`, it is `null`.
 A fully correct answer with working has `theme` `null`.
+
+### 6. Long written answers
+
+This part applies to a question with 5 or more marks. The scheme lists one point for each idea.
+
+- An idea can be anywhere in the answer, in any order, and in the pupil's own words. Award it once.
+- Read what the pupil says, not what they probably mean. If a needed link is missing, do not award the point.
+- Follow the limits in the point, such as "both are needed" or "is not enough".
+- Words from the question do not earn a point. Neither does length: a short answer can hold every idea.
+- Spelling and grammar do not lose marks if the meaning is clear.
+- A wrong idea loses only the points that it contradicts.
+- In `evidence`, give one entry for each awarded point: its `code`, and the `line` where the idea starts, as a 1-based
+  position in `transcription`. For all other questions `evidence` is `[]`.
 
 ## Feedback to the pupil
 

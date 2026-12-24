@@ -156,6 +156,27 @@ and look for the answer that the marker expected. Two missed marks are too few t
 - All agent logs are clean. Report: `docs/verifier-report.md`. Code: `src/marking/verify.py`, `verify_eval.py` and `plants.py`.
 - Next: stage 3, the science homework. Start only after Tim says yes.
 
+### Stage 3 design (mark-24), fixed before the first run
+
+- **The homework:** 9 science questions for 25 marks, on key stage 3 units from Oak National Academy. Three each from biology,
+  chemistry and physics. The last question is a long written explanation for 6 marks: why breathing and heart rate go up in a race.
+- **The long answer** has six scheme points, one for each idea. Some points say what is not enough, such as "makes energy".
+- **The class:** the same 30 pupils, with the same handwriting and a similar ability. The six designed pupils keep their habits:
+  sign errors, slips, no reasons, long questions blank, adding in place of another method, and unusual valid methods.
+  Stage 4 needs this. One pattern (p04) has only two examples in each subject, so it shows only when a teacher sees both.
+- **Traps in the long answers:** a very short answer with all six ideas, a long answer with one idea, spelling mistakes, common wrong ideas,
+  and "makes energy" in place of "releases energy".
+- **The key:** a separate Claude agent marks the typed answers before the runs, and does not see the key. We settle each difference then.
+  After that, the key does not change.
+  Result: the agent agrees on 97 of 98 different answers. The other one is the planned unusual method (p06 q4). We accept both marks
+  there, and also for one other borderline answer ("They turn into a gas").
+- **The marker's instructions** get five new names for mistakes and a part about long answers. The marker also names the line that earns each point.
+  We write this once and do not tune it, because there is no spare set of science answers.
+- **The measure:** the same as for maths. For the long answer also each point: 30 answers with 6 points.
+- **Rule for the app, fixed now:** count the long answers with a wrong mark and no flag. If there is more than one, the teacher
+  must check every long answer, and the app adds a flag to each. If there is one or none, the flags stay as they are.
+- **The app:** a switch between maths and science. Each homework has its own teacher, checks and release.
+
 ## Later
 
 - The pupil profile across subjects.

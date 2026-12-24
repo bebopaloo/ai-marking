@@ -60,7 +60,7 @@ def test_class_average_and_spread():
 def test_flags():
     flagged = [e for e in KEY.entries if e.expected_flag]
     assert 5 <= len(flagged) <= 7
-    assert {e.expected_flag for e in flagged} == set(FlagReason)
+    assert {e.expected_flag for e in flagged} == set(FlagReason) - {FlagReason.LONG_ANSWER}
     for e in flagged:
         if e.expected_flag == FlagReason.RUNS_DISAGREE:
             assert e.accepted_marks
@@ -76,7 +76,8 @@ def test_flags():
 
 
 def test_every_theme_appears():
-    assert {e.theme for e in KEY.entries if e.theme} == set(Theme)
+    science = {Theme.IDEA, Theme.NO_REASON, Theme.MISSING_IDEA, Theme.FORMULA, Theme.UNIT}
+    assert {e.theme for e in KEY.entries if e.theme} == set(Theme) - science
 
 
 def correct_values():

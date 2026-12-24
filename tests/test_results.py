@@ -4,7 +4,17 @@ from pathlib import Path
 import pytest
 from pydantic import TypeAdapter
 
-from marking.contracts import AnswerBox, Assignment, Box, MarkedPaper, Pupil, PupilAnswer, Results, Tidiness
+from marking.contracts import (
+    AnswerBox,
+    Assignment,
+    Box,
+    MarkedPaper,
+    Pupil,
+    PupilAnswer,
+    Results,
+    Theme,
+    Tidiness,
+)
 from marking.results import THEMES, build_results, main
 from marking.tidy import EXAMPLE
 
@@ -54,9 +64,10 @@ def build(*runs, **kwargs):
     return build_results(ASSIGNMENT, PUPILS, list(runs), **kwargs)
 
 
-def test_theme_list_is_the_one_in_the_fixture_plus_other():
+def test_theme_list_holds_the_one_in_the_fixture():
     fixture = Results.model_validate_json((FIXTURES / "results.json").read_text())
-    assert THEMES[:-1] == fixture.themes
+    assert THEMES[: len(fixture.themes)] == fixture.themes
+    assert {t.code for t in THEMES} == set(Theme)
     assert THEMES[-1].code == "other"
 
 

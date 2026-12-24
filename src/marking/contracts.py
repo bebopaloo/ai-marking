@@ -12,6 +12,11 @@ Files:
   web/public/data/results.json  Results             everything the app shows
   web/public/data/crops/        one image for each answer
 
+The science homework uses the same pupils and handwriting:
+  data/science/assignment.json, answers.json, key.json, tidiness.json    as for maths
+  data/science/pages/, data/science/runs/           as for maths
+  web/public/data/science.json, science/            as results.json and crops/
+
 The hard test uses the same homework, but other pupils and answers:
   data/hard/pupils.json, writers.json, answers.json, key.json    as for the class
   data/hard/cases.json          list[HardCase]      what makes each answer hard. Not for the marker.
@@ -50,6 +55,11 @@ class Theme(StrEnum):
     ORDER = "order"
     UNLIKE_TERMS = "unlike_terms"
     NO_WORKING = "no_working"
+    IDEA = "idea"
+    NO_REASON = "no_reason"
+    MISSING_IDEA = "missing_idea"
+    FORMULA = "formula"
+    UNIT = "unit"
     OTHER = "other"
 
 
@@ -57,6 +67,10 @@ class FlagReason(StrEnum):
     RUNS_DISAGREE = "runs_disagree"
     UNREADABLE = "unreadable"
     METHOD_NOT_IN_SCHEME = "method_not_in_scheme"
+    LONG_ANSWER = "long_answer"
+
+
+LONG_MARKS = 5  # A question with this many marks or more is a long written answer.
 
 
 class SchemePoint(Model):
@@ -142,6 +156,9 @@ class KeyEntry(Model):
         default_factory=list,
         description="Other marks that a fair marker could give. Used for borderline cases.",
     )
+    expected_points: list[str] | None = Field(
+        None, exclude_if=lambda v: v is None, description="Scheme points that a long answer earns"
+    )
 
 
 class PlannedPattern(Model):
@@ -172,6 +189,11 @@ class AnswerBox(Model):
     lines: list[Box]
 
 
+class Evidence(Model):
+    code: str = Field(description="An awarded scheme point")
+    line: int = Field(description="1-based line of the transcription where the pupil shows it")
+
+
 class MarkedAnswer(Model):
     question_id: str
     transcription: list[str] = Field(description="Each handwritten line, in order. Empty if blank.")
@@ -179,6 +201,11 @@ class MarkedAnswer(Model):
     unreadable_note: str | None = None
     marks: int
     awarded: list[str] = Field(description="Codes of the scheme points awarded")
+    evidence: list[Evidence] = Field(
+        default_factory=list,
+        exclude_if=lambda v: not v,
+        description="For a long written answer: where each awarded point is",
+    )
     method_in_scheme: bool
     method_note: str | None = None
     theme: Theme | None = None
@@ -225,6 +252,10 @@ class ResultAnswer(Model):
     question_id: str
     run_marks: list[int]
     suggested_marks: int
+    run_awarded: list[list[str]] = Field(
+        default_factory=list, description="The scheme points that each run awards"
+    )
+    evidence: list[Evidence] = Field(default_factory=list, description="From run 1, for a long answer")
     flag: Flag | None = None
     sample: bool = Field(False, description="In the random sample")
     extra_sample: bool = Field(False, description="Added when the teacher changes a sample mark")
