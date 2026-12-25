@@ -402,6 +402,30 @@ The last two tests give two ways to avoid a false name: ask one more question, o
 
 **What this does not show.** The class is small, and we planned its mistakes. Real pupils do not repeat a mistake every time. Our key can also be too strict: two pupils expanded a bracket correctly, then changed −12 to +12. The key calls this a habit, and Claude called it a slip. A teacher could agree with Claude. The app does not use this yet.
 
+### Wrong rules as code
+
+In the last test, Claude was sometimes sure and wrong. It named one rule, and did not see that a second rule gives the same answer. A computer program can see that. So we asked Claude to write the wrong rules as code, before it sees a pupil.
+
+**The test.** For each kind of question, Claude wrote the correct method and up to ten wrong rules, one line of arithmetic each. A small program reads these lines. It can only calculate, so Claude's code cannot do anything else on the computer. The program runs every rule on the pupil's question, and shows Claude the rules that give exactly the pupil's answer. Then Claude names the cause or asks one more question, and the program chooses the best numbers for it.
+
+We made 156 new wrong answers to 13 kinds of maths question, with pupils played by code. In half of them, two or more of our wrong rules give the same answer. That is more doubt than in a real class.
+
+| Way to work | Pupils asked | False name, all | False name, in doubt | False name, clear |
+|---|---|---|---|---|
+| Name or ask, as before | 49% | 20 of 156 (13%) | 16 of 78 | 4 of 78 |
+| Rules as code, then Claude decides | 56% | 11 of 156 (7%) | 11 of 78 | 0 of 78 |
+| Rules as code, and no Claude after that | 51% | 12 of 156 (8%) | 9 of 78 | 3 of 78 |
+
+**Rules as code passes, but only just.** It also asks more pupils, and more questions alone give fewer false names. So we decided before the run to give the old way the same number of questions, and to count each extra one as a success. Then rules as code still has 4.4 points fewer false names, with a 95% interval from 0.1 to 8.9. If we draw whole kinds of question again in place of single answers, the interval includes zero. So this is a good sign, and not a proof.
+
+**Claude writes good lists.** Its lists hold 58 of our 63 wrong rules, and it did not see ours. One list also shows the doubt from the last test. For £60 in the ratio 2 : 3, two of Claude's rules give £30 and £30: share equally, or divide by the first number only.
+
+**The list does most of the work.** With the list ready, a program without Claude does almost as well as Claude. Its own gain on the old way is not certain, because that interval includes zero. This matters for cost and for trust. Claude writes a list once for each question, not once for each pupil. A teacher can read and correct the list before the class starts. After that, the same answer always gets the same result.
+
+**Why 11 names are still false.** In four cases, three rules and a slip were all possible, and one question cannot always separate them. In three cases, the pupil's rule was not in the list. In two, only one rule fitted, but the pupil had made a slip. In the last two, code showed two rules, and Claude named one without a question. A program that can ask a second question has 8 false names in place of 12, for 12 more questions in total.
+
+**What this does not show.** The pupils follow one rule each time, and we chose the share of doubt. The method needs questions where code can calculate the answer. It does not fit an explanation in words, or a rule about how a number looks. The app does not use this yet.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
@@ -417,6 +441,8 @@ For the follow-up question we fixed the design and the pass rule first. A trial 
 For the real explanations we fixed the design, the pass rule and the code before we had the data. We did not change them after that, except that the instructions for the sorting then named the files. There was one run. The counts of false names, the comparison of the two lists and the check of repeated texts came after the main result.
 
 For name the mistake or ask, we fixed the design, the pass rule and the code before the run. We already knew the class's answers. There were two runs, and no question needed a correction. Five of the 27 agents reported that they used one shell command to open their instructions, against the rule. No folder held the key. We added the results of each run and the count of questions that were not needed after the main result.
+
+For the rules as code, we fixed the design and the pass rule before any Claude run. A trial of the code then showed that normal numbers give a doubt in only 15 of 168 cases. So we planned the doubt in half of the cases, left out one kind of question, and saved the new design before the run. Our program first refused three of Claude's lines, because it did not accept large powers or a count of true statements. We corrected the program and did not change Claude's rules. There was one run. Twelve of the 25 agents reported that they used one shell command to open their instructions, against the rule. The test with whole kinds of question and the program that asks again came after the main result.
 
 ### Other lessons
 
@@ -440,6 +466,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | A profile can present a match by chance as a habit of the pupil. The rule against this misses many habits. | Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
 | The pupils in the test of the follow-up question are code, and each one follows one rule. | Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named. |
 | Claude chooses well when it sees only an answer, but it asks too much when it sees the working. | Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time. |
+| Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing. | Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil. |
 | Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set. | Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |

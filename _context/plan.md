@@ -541,6 +541,21 @@ We report the clear cases and the cases in doubt apart, because half in doubt is
 
 Limits: the pupils follow one rule each time, and our rules are well known. Maths only, with answers that code can calculate. The app does not change.
 
+Results:
+
+- **The pass rule holds, but only just.** False names: 20 of 156 for *name or ask*, 11 for *rules as code*, 12 for *code alone*. After the extra questions
+  for *name or ask*, the difference is −4.4 points (interval −8.9 to −0.1).
+- **In doubt:** 16, 11 and 9 of 78. **Clear:** 4, 0 and 3 of 78.
+- **Claude's lists** hold 58 of our 63 rules, with 128 rules in total. For £60 in the ratio 2 : 3, they show both rules that give £30 and £30.
+- **The 11 false names of *rules as code*:** 4 where one question cannot separate three rules and a slip, 3 where the rule is not in the list,
+  2 slips that one rule also gives, and 2 where Claude named a cause although two rules fitted.
+- **Added later:** if we draw whole kinds of question again, the interval is −8.3 to +0.6. *Code alone* against *name or ask*: −4.8 (−10.3 to +1.1).
+  *Code alone* with at most two questions for each pupil has 8 false names, for 91 questions in place of 79.
+- Changed after the lists, before Claude decided: our program now accepts large powers and counts of true statements. Claude's rules did not change.
+- Twelve of the 25 agents used one shell command to open their instructions, and reported it. No folder held a cause.
+- Code: `src/marking/rules_as_code.py`, `src/marking/rule_language.py`. Skill: `skills/write-wrong-rules`. Data: `data/rules-as-code`.
+  Report: `docs/rules-as-code-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
