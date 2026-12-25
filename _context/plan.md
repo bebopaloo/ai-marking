@@ -407,6 +407,10 @@ Design, fixed before the first run:
   (from drawing whole cases again) stays above zero.
 - **Faulty questions:** if the numbers are outside the limits, the agent gets one chance to correct them. We report how many.
 - **What it cannot show:** real pupils do not follow one rule each time. The forms are maths only. The app does not change in this test.
+- **Added after a trial of the code, before any Claude run:** with trial cases from another seed, a perfect reader finds the cause for 89% of the pupils
+  after a random question. So at most 11 points come from a better question alone, and the pass rule is hard to reach. We keep the rule.
+  Five forms leave more doubt after a random question (46% to 86%): *subtract*, *largest decimal*, *ratio*, *mean* and *significant figures*. We report them
+  as a separate group. With 15 cases, that result is only a hint.
 
 ## Later
 
