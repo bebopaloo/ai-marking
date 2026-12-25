@@ -107,6 +107,12 @@ must name an idea. We do not check that it is the same one, so the numbers can b
 | three Sonnet readers, all agree | 6 of 76 (8%) | 6 of 76 (8%) |
 | three models, two agree | 7.3 of 76 (10%) | 11.7 of 76 (15%) |
 | three models, all agree | 0 of 76 (0%) | 2 of 76 (3%) |
+| mark-38, Sonnet round 1 | 6 of 25 (24%) | 8 of 25 (32%) |
+| mark-38, Sonnet round 2 | 8 of 25 (32%) | 10 of 25 (40%) |
+| mark-38, Sonnet round 3 | 8 of 25 (32%) | 9 of 25 (36%) |
+| mark-39, Sonnet round 1 | 1 of 51 (2%) | 3 of 51 (6%) |
+| mark-39, Sonnet round 2 | 3 of 51 (6%) | 8 of 51 (16%) |
+| mark-39, Sonnet round 3 | 3 of 51 (6%) | 6 of 51 (12%) |
 | mark-38, answers only | 9 of 25 (36%) | 10 of 25 (40%) |
 | mark-38, answers and working | 5 of 25 (20%) | 8 of 25 (32%) |
 | mark-39, answers only | 0 of 51 (0%) | 1 of 51 (2%) |

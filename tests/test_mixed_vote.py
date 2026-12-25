@@ -68,6 +68,7 @@ def test_the_report_shows_the_same_sonnet_scores_as_the_first_vote():
     assert "| Sonnet alone | 9.7 of 76 (13%) | 110 of 126 (87%) |" in report
     assert "| Sonnet alone, with the rule of two | 0 of 76 (0%) | 104.7 of 126 (83%) |" in report
     assert "| 3 | 6 | 0 | 0 | 0 |" in report
+    assert "| mark-39, Sonnet round 2 | 3 of 51 (6%) | 8 of 51 (16%) |" in report
 
 
 def test_a_false_idea_in_words_counts_even_if_the_predictions_are_correct(sonnet):

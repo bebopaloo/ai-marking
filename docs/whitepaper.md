@@ -503,7 +503,7 @@ One careless pupil had no wrong homework answer, so that pupil does not count.
 
 **The slips were not easier.** Code shows that 20 of the 51 careless pupils made a slip that is exactly the answer of a known wrong idea. Claude named none of these. In the earlier test it named 8 of 12, with the same instructions.
 
-**The mix of pupils explains little of this.** We had doubled the careless pupils, so a reader saw 45% careless pupils in place of 28%. A reader who sees many slips can expect more of them. So we gave the same answers to nine new readers, in sets with 29% careless pupils. They gave a false idea to 3 of 51 careless pupils. The interval of this change touches zero (0.0 to 13.7 points), so we cannot say that the mix matters. A later count that also reads the words gives 8 of 51 here. The new readers of the next section reach the same number with the first mix. In these sets the rule removed the 3 false ideas, and it lost 7.9 points of the ideas found.
+**The mix of pupils explains little of this.** We had doubled the careless pupils, so a reader saw 45% careless pupils in place of 28%. A reader who sees many slips can expect more of them. So we gave the same answers to nine new readers, in sets with 29% careless pupils. They gave a false idea to 3 of 51 careless pupils. The interval of this change touches zero (0.0 to 13.7 points), so we cannot say that the mix matters. A later count that also reads the words gives 1 of 51 with the first mix, and 8 of 51 here. But three more rounds with the first mix gave 3, 8 and 6. So the first reading was low, and we still cannot say that the mix matters. In these sets the rule removed the 3 false ideas, and it lost 7.9 points of the ideas found.
 
 **The share of false ideas differs much between the tests.** It was 36% in one test, and 0% and 6% in the next. One run does not show if this is chance. The next section reads the same pupils three more times. For most other tests in this paper, we did not measure how much the result changes from run to run.
 
@@ -558,7 +558,7 @@ Three readers with the same model shared their mistakes. So we tried three diffe
 
 **A larger model is not more careful.** Opus finds the most real ideas. But it gives a false idea to as many careless pupils as Sonnet does, and mostly to the same ones. Eleven careless pupils got a false idea from at least two Sonnet readers. Opus gave one to eight of them, and Haiku to none. So the answers of these pupils do not force the mistake. Haiku calls one wrong answer a slip more often. We do not know why.
 
-**Our score missed some false ideas.** We found this when we read the causes. One pupil made a slip with two negative numbers. Haiku, Sonnet and Opus all wrote that this pupil thinks "a negative times a negative is negative". But the three later questions did not test this idea, so the score counted a slip. We then also counted the false ideas that a reader names only in words. This count came after the main result.
+**Our score missed some false ideas.** We found this when we read the causes. One pupil made a slip with two negative numbers. Haiku, Opus and two of the three Sonnet readers said that this pupil makes a negative number times a negative number negative. But the three later questions did not test this idea, so the score counted a slip. We then also counted the false ideas that a reader names only in words. This count came after the main result.
 
 | Readings | False ideas in the score | Also in the words |
 |---|---|---|

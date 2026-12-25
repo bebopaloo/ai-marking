@@ -228,6 +228,20 @@ def word_rows(bench: Bench) -> list[str]:
     return [f"| {way} | {amount(bench.false(way))} | {amount(c)} |" for way, c in counts.items()]
 
 
+def round_word_rows(bench: Bench) -> list[str]:
+    """The same count for each Sonnet round and each test."""
+    rows = []
+    careless = [c for c in bench.sonnets if c.careless]
+    for test in TESTS:
+        for turn in SONNETS:
+            named = named_at_all(bench, turn)
+            pairs = [(c, n) for c, n in zip(careless, named, strict=True) if c.test == test]
+            before = [float(not c.single[turn - 1]) for c, _ in pairs]
+            after = [float(n) for _, n in pairs]
+            rows.append(f"| {test}, Sonnet round {turn} | {amount(before)} | {amount(after)} |")
+    return rows
+
+
 def old_word_rows() -> list[str]:
     """The same count for the readings of the last two tests."""
     rows = []
@@ -337,6 +351,7 @@ def render(mixed: Votes, sonnet: Votes) -> str:
             "| Way to decide | False ideas, by prediction | By prediction or in words |",
             "|---|---|---|",
             *word_rows(bench),
+            *round_word_rows(bench),
             *old_word_rows(),
             "",
             "## After only one wrong answer (added after the first score)",
