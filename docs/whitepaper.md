@@ -526,7 +526,7 @@ Claude gave a false idea to 9 of 25 careless pupils in one test, and to none of 
 
 **The vote does not pass our rule.** We accepted false ideas for 5% of the careless pupils, and the vote gave them to 8%. It does remove some: the change is 4.8 points (95% interval 1.3 to 8.8). It also loses 5.6 points of the ideas found, within our limit of 10. A vote where two of three readers must agree changes almost nothing.
 
-**The readers share their mistakes.** If each reader made mistakes by chance, we would expect all three to give a false idea to the same careless pupil less than once. It happened six times. Only one careless pupil got a false idea from just one reader. So three readers with the same model are not three independent opinions. One pupil wrote 9 for 2 + 7 × (−1), after two correct answers. All three readers said that this pupil thinks "positive times negative is positive".
+**The readers share their mistakes.** If each reader made mistakes by chance, we would expect all three to give a false idea to the same careless pupil less than once. It happened six times. Only one careless pupil got a false idea from just one reader. So three readers with the same model are not three independent opinions. One pupil wrote 9 for 2 + 7 × (−1), after two correct answers. All three readers said that this pupil thinks a positive number times a negative number is positive.
 
 **The false ideas come back for the same pupils.** In the first test, nine careless pupils got a false idea. Eight of them got one again from at least two of the new readers. The other 16 got none. So the large difference between the two tests was not chance between runs. It came from the two groups of pupils and questions. We do not know what makes one group harder.
 
