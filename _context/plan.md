@@ -386,6 +386,15 @@ Results:
 
 ## Later
 
-- The hidden homework test on real data. Check the terms of TIMSS before any download.
+- A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
+- The hidden homework test on real data. Facts from the TIMSS 2023 guides and web pages (no data downloaded yet):
+  - The best file is TIMSS 2023 *Longitudinal*: the same pupils in grade 8 and one year later in grade 9, in mathematics and science.
+    Jordan, Korea and Sweden took part. The grade 8 to 9 file is about 52 MB in R format.
+  - Each pupil has two blocks in each subject, with 12 to 18 items in each block.
+  - It holds the option that the pupil chose, a code for each written answer, codes for blank and not reached, and the time on each screen.
+  - It does not hold the pupil's own words or working. Only items from 2019 and before have codes for kinds of wrong answer.
+  - Terms: non-commercial, educational and research use only, with attribution. No redistribution without permission from the IEA.
+- Real written explanations: 38,095 from pupils, with labels from trained raters, for 15 maths questions (the *MAP* competition on Kaggle). We did not
+  confirm the licence. The other 14,368 explanations in it are paraphrases that a model made.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.
