@@ -490,11 +490,11 @@ def pupil_view(item: First, hidden: dict[str, list[dict[str, str]]]) -> dict:
     }
 
 
-def write_job(job: Path, view: list[dict], prompt: str) -> None:
+def write_job(job: Path, view: list[dict], prompt: str, end: str = END) -> None:
     job.mkdir(parents=True)
     (job / "pupils.json").write_text(json.dumps(view, indent=1, ensure_ascii=False), encoding="utf-8")
     start = f"Your folder is `{job}`.\n\n"
-    (job / "PROMPT.md").write_text(start + prompt + END, encoding="utf-8")
+    (job / "PROMPT.md").write_text(start + prompt + end, encoding="utf-8")
 
 
 def first_jobs(record: Record, jobs: Path) -> None:
