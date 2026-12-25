@@ -675,6 +675,15 @@ We report 95% intervals from drawing the pupils again, and which ideas the rule 
 
 Limits: the same as in mark-38. We also chose how often a careless pupil slips, and the rule depends on that. The app does not change.
 
+**A check that we added after the first score.** The rule passes, but *answers only* gave no false idea even without the rule (0 of 51; mark-38: 9 of 25).
+Code shows that the slips are not easier: 20 of them look exactly like a known wrong idea, and Claude names none of these. In mark-38 it named 8 of 12.
+The instructions are the same. But we doubled the careless pupils, so 45% of the pupils that a reader sees are careless, and 28% in mark-38.
+
+- Question: does Claude name fewer ideas because it sees more careless pupils?
+- Nine new readers see the same answers with the same instructions, in sets with 29% careless pupils: each careless pupil once, each pupil with an idea twice.
+- We score false ideas and ideas found again, with and without the rule, and compare them with the first readings of the same pupils.
+- Fixed before the run: we say that the mix matters only if the 95% interval of the change in false ideas does not include zero.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
