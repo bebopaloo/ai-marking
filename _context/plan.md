@@ -424,6 +424,41 @@ Results:
 - Code: `src/marking/rules.py` and `src/marking/follow_up.py`. Skill: `skills/ask-follow-up`. Data: `data/follow-up`. Report: `docs/follow-up-report.md`.
   The app did not change.
 
+### Kinds of mistake in real explanations (mark-34, proposed)
+
+Status: not started. No data is downloaded. The download needs a yes from Tim, and only Tim can accept the rules on Kaggle.
+
+Facts from the Kaggle pages and the paper on the data (the *MAP* competition, 15 maths questions from Eedi):
+
+- **Licence:** the pages do not agree. The rules say CC BY-NC 4.0, and the data page says MIT. We follow the stricter one, the rules.
+- **Allowed use:** non-commercial only, which includes academic research and education.
+- **Sharing:** the rules do not let us give the data to a person or company that is not in the competition. They do not mention AI services.
+  A Claude run sends the text to Anthropic, so this point is open.
+- **Files:** `train.csv`, `test.csv` and a sample, 7.94 MB together. Columns: question, chosen option, explanation, category and kind of mistake.
+- **Real or not:** 38,095 explanations are from pupils and 14,368 are paraphrases by a model. The listed columns do not say which is which.
+  An expert could not tell them apart. So no result can claim to use the words of real pupils only.
+- **Labels:** trained raters gave each explanation one code. Where two raters coded the same text, Cohen's kappa was .70 to .90.
+
+Question: can Claude find the kinds of mistake in a set of explanations, without a list from us?
+
+Draft design, fixed before we see any data:
+
+1. For each question, code draws two sets of 80 explanations. Half of each set has a mistake that the raters named. Code removes texts that are
+   almost the same, because a paraphrase and its source can be in different sets.
+2. One agent reads the first set, with the question and the chosen options. It writes its own list of at most six kinds of mistake.
+   It does not see the labels, their names or their number.
+3. A new agent sorts both sets with that list. It can also choose *correct* or *not clear*.
+4. Code pairs each of Claude's kinds with the label that it meets most often in the first set. Code then scores the second set. No AI judges another AI.
+5. A third agent sorts the second set with the raters' own names. This shows what a ready list adds.
+
+**Main measure:** the share of the second set where the paired label is the raters' label.
+**Baseline:** code uses the chosen option only, and picks the most common label for that option in the first set.
+**Pass rule:** Claude's own list is at least 10 points better than the baseline, and the 95% interval (drawing whole questions again) stays above zero.
+We also report kappa next to the raters' .70 to .90, and which of the raters' kinds Claude did not find.
+
+Limits: the data and its labels have been public since 2025, so Claude may know them. The texts are typed, in maths only, and many are paraphrases.
+The data stays outside the repository. The paper shows counts and our own invented examples, and no explanation from the data. The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
@@ -434,7 +469,6 @@ Results:
   - It holds the option that the pupil chose, a code for each written answer, codes for blank and not reached, and the time on each screen.
   - It does not hold the pupil's own words or working. Only items from 2019 and before have codes for kinds of wrong answer.
   - Terms: non-commercial, educational and research use only, with attribution. No redistribution without permission from the IEA.
-- Real written explanations: 38,095 from pupils, with labels from trained raters, for 15 maths questions (the *MAP* competition on Kaggle). We did not
-  confirm the licence. The other 14,368 explanations in it are paraphrases that a model made.
+- Real written explanations. See mark-34 above.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.
