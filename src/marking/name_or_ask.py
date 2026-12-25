@@ -679,6 +679,37 @@ def passes(table: Table) -> tuple[bool, bool]:
     return half, table.interval(table.better_choice)[0] > 0
 
 
+def not_needed(results: list[Result], view: str) -> float:
+    """The share of the questions for pupils whose cause name at once finds in the same run."""
+    asked = {(r.run, r.case) for r in results if (r.view, r.arm, r.asked) == (view, CHOOSE, True)}
+    return Table(results, view).share(NOW, lambda r: r.found, keep=lambda r: (r.run, r.case) in asked)
+
+
+def later_checks(results: list[Result]) -> list[str]:
+    """Checks that the plan did not name before the run."""
+    kinds = {f"Run {n}": [r for r in results if r.run == n] for n in range(1, RUNS + 1)}
+    kinds["Each different wrong answer counts once"] = [r.model_copy(update={"pupils": 1}) for r in results]
+    rows = []
+    for name, chosen in kinds.items():
+        t = Table(chosen, ANSWER)
+        rows.append(
+            f"| {name} | {percent(t.false(NOW))} | {percent(t.false(CHOOSE))} | "
+            f"{points(t.better_choice(), t.interval(t.better_choice))} |"
+        )
+    return [
+        "## Checks added after the run",
+        "",
+        "| The answer only | False, name at once | False, name or ask | Gain on questions at random |",
+        "|---|---|---|---|",
+        *rows,
+        "",
+        "Questions for pupils whose cause name at once also found: "
+        f"{percent(not_needed(results, ANSWER))} with the answer only, "
+        f"{percent(not_needed(results, WORKING))} with the working.",
+        "",
+    ]
+
+
 def render(record: Record, results: list[Result]) -> str:
     only, full = Table(results, ANSWER), Table(results, WORKING)
     half, choice = passes(only)
@@ -728,6 +759,7 @@ def render(record: Record, results: list[Result]) -> str:
             "",
             f"Extra questions that an agent had to correct: {record.corrected}.",
             "",
+            *later_checks(results),
         ]
     )
 

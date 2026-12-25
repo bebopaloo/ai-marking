@@ -500,6 +500,17 @@ With the working shown, we report how often Claude asks. It should ask rarely, b
 Limits: real pupils do not repeat a mistake each time. The mistakes are planned, and some are common ones that Claude knows. The class is small.
 The app does not change.
 
+Results (answer only, two runs together):
+
+- **Both parts of the pass rule hold.** False names: 18% for *name at once*, 7% for *name or ask*, 3% for *always ask*. The difference is 11 points
+  (interval 3 to 22). *Name or ask* asked 29% of the pupils.
+- **The choice of pupils helps:** 7 points more causes than the same number of questions at random (interval 1 to 13).
+- **Added later:** the second part does not hold in run 2 alone (+4, interval −3 to +11). In run 1 it is +9 (+2 to +17).
+- **With the working, Claude asks too much:** 31% of the pupils, and *name at once* already finds the cause for 98% of them.
+- Repeated errors: £30 and £30 (named *shares equally* each time), 45 for the angles (the 270 total), and 36 for the angles.
+- Five of the 27 agents used one shell command to open their instructions, and reported it. No folder held a cause.
+- Code: `src/marking/name_or_ask.py`. Skill: `skills/name-or-ask`. Data: `data/name-or-ask`. Report: `docs/name-or-ask-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.

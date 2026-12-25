@@ -28,3 +28,13 @@ For the same pupils, name at once found 93% and 52%.
 | name or ask | 31% | 98% | 2% |
 
 Extra questions that an agent had to correct: 0.
+
+## Checks added after the run
+
+| The answer only | False, name at once | False, name or ask | Gain on questions at random |
+|---|---|---|---|
+| Run 1 | 15% | 2% | +9 points (95% interval +2 to +17) |
+| Run 2 | 21% | 12% | +4 points (95% interval -3 to +11) |
+| Each different wrong answer counts once | 19% | 9% | +7 points (95% interval +2 to +12) |
+
+Questions for pupils whose cause name at once also found: 52% with the answer only, 98% with the working.

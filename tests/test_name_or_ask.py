@@ -154,3 +154,16 @@ def test_the_readers_do_not_see_the_way(tmp_path):
     views = [v for job in sorted(tmp_path.iterdir()) for v in json.loads((job / "pupils.json").read_text())]
     assert sorted(v["item"] for v in views) == [s.id for s in record.second]
     assert all(set(v) == {"item", "first", "second", "new_questions", "answer_form"} for v in views)
+
+
+def test_counts_the_questions_that_nobody_needs():
+    needed = na.results_of(played(lambda case: case.cause != SLIP))
+    wasted = na.results_of(played(lambda case: case.cause == SLIP))
+    assert na.not_needed(needed, ANSWER) == 0
+    assert na.not_needed(wasted, ANSWER) == 1
+
+
+def test_the_saved_run_still_gives_the_saved_report():
+    record = Record.model_validate_json((na.DATA / "claude.json").read_bytes())
+    report = (na.ROOT / "docs" / "name-or-ask-report.md").read_text(encoding="utf-8")
+    assert na.render(record, na.results_of(record)) == report
