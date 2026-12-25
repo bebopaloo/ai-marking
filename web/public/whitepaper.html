@@ -816,6 +816,57 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>The list does most of the work.</strong> With the list ready, a program without Claude does almost as well as Claude. Its own gain on the old way is not certain, because that interval includes zero. This matters for cost and for trust. Claude writes a list once for each question, not once for each pupil. A teacher can read and correct the list before the class starts. After that, the same answer always gets the same result.</p>
 <p><strong>Why 11 names are still false.</strong> In four cases, three rules and a slip were all possible, and one question cannot always separate them. In three cases, the pupil's rule was not in the list. In two, only one rule fitted, but the pupil had made a slip. In the last two, code showed two rules, and Claude named one without a question. A program that can ask a second question has 8 false names in place of 12, for 12 more questions in total.</p>
 <p><strong>What this does not show.</strong> The pupils follow one rule each time, and we chose the share of doubt. The method needs questions where code can calculate the answer. It does not fit an explanation in words, or a rule about how a number looks. The app does not use this yet.</p>
+<h3>Better homework questions</h3>
+<p>The earlier tests found the cause of a mistake after the homework. But the numbers in a question decide what an answer can show. For the numbers 7, 12, 9, 15, 12, the mean is 11. A pupil who takes the middle of the smallest and largest number also gets 11, so nobody sees the mistake. Can Claude choose better numbers before the homework starts?</p>
+<p><strong>The test.</strong> We used the same 13 kinds of maths question and our 63 wrong rules. Three Claude agents wrote normal homework. Three others had to choose numbers that show the cause of a mistake. Three more also got Claude's own list of wrong rules. For them, code worked out the answer of each rule, showed the clashes, and let them change their numbers twice. A cause shows if the answer is wrong, and if no other rule of ours gives the same answer.</p>
+<table>
+<thead>
+<tr>
+<th>Numbers chosen by</th>
+<th>Cause shows</th>
+<th>Same answer as another rule, or no answer</th>
+<th>Mistake hides</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Numbers chosen by">Claude, normal homework</td>
+<td data-label="Cause shows">90%</td>
+<td data-label="Same answer as another rule, or no answer">8%</td>
+<td data-label="Mistake hides">2%</td>
+</tr>
+<tr>
+<td data-label="Numbers chosen by">Claude, asked to show the cause</td>
+<td data-label="Cause shows">91%</td>
+<td data-label="Same answer as another rule, or no answer">7%</td>
+<td data-label="Mistake hides">2%</td>
+</tr>
+<tr>
+<td data-label="Numbers chosen by">Claude, with its list and code</td>
+<td data-label="Cause shows">94%</td>
+<td data-label="Same answer as another rule, or no answer">6%</td>
+<td data-label="Mistake hides">0%</td>
+</tr>
+<tr>
+<td data-label="Numbers chosen by">Code alone, with Claude's list</td>
+<td data-label="Cause shows">92%</td>
+<td data-label="Same answer as another rule, or no answer">5%</td>
+<td data-label="Mistake hides">3%</td>
+</tr>
+<tr>
+<td data-label="Numbers chosen by">Code alone, two questions together</td>
+<td data-label="Cause shows">97%</td>
+<td data-label="Same answer as another rule, or no answer">3%</td>
+<td data-label="Mistake hides">0%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>This does not pass our rule.</strong> The gain is 3.7 points, and we asked for 5. The 95% interval, from 0 to 10.4, does not exclude zero. The reason is good news: the normal questions that Claude writes are already good. In 10 of the 13 kinds, they show every cause.</p>
+<p><strong>Most of the gain is in one kind of question, the mean.</strong> There, the share goes from 60% to 100%. With its list, Claude chose 14, 3, 17, 3, 8. The mean is 9, and each wrong rule gives a different answer.</p>
+<p><strong>We cannot say that the names get better.</strong> Claude read one wrong answer from each of 89 pupils and named the cause at once. It was correct for 73 pupils with the normal questions, and for 79 with the better ones. But five of the six extra pupils are in kinds where the normal questions already show every cause. So this gain can be chance.</p>
+<p><strong>Claude did not use the check by code.</strong> After the first round, code showed problems in four kinds of question. The three writers changed no number, and most of them said that better numbers do not exist. Code found better numbers for three of the four kinds. So code must search for the numbers, and Claude must write the list.</p>
+<p><strong>Some mistakes need two questions.</strong> In −9 − (−4), a pupil who ignores one minus sign gets −13, and so does a pupil who keeps every minus. No single question separates all the rules for a subtraction with negative numbers. Two questions that code chooses together show 97% of the causes, but two normal questions already show 94%.</p>
+<p><strong>What this does not show.</strong> Only our rules count, and real pupils have others. We chose the kinds of question, and most of them are easy to separate. The app does not use this yet.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
@@ -825,6 +876,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p>For the real explanations we fixed the design, the pass rule and the code before we had the data. We did not change them after that, except that the instructions for the sorting then named the files. There was one run. The counts of false names, the comparison of the two lists and the check of repeated texts came after the main result.</p>
 <p>For name the mistake or ask, we fixed the design, the pass rule and the code before the run. We already knew the class's answers. There were two runs, and no question needed a correction. Five of the 27 agents reported that they used one shell command to open their instructions, against the rule. No folder held the key. We added the results of each run and the count of questions that were not needed after the main result.</p>
 <p>For the rules as code, we fixed the design and the pass rule before any Claude run. A trial of the code then showed that normal numbers give a doubt in only 15 of 168 cases. So we planned the doubt in half of the cases, left out one kind of question, and saved the new design before the run. Our program first refused three of Claude's lines, because it did not accept large powers or a count of true statements. We corrected the program and did not change Claude's rules. There was one run. Twelve of the 25 agents reported that they used one shell command to open their instructions, against the rule. The test with whole kinds of question and the program that asks again came after the main result.</p>
+<p>For the better homework questions, we fixed the design and the pass rule before any Claude run. We first measured with code that the largest possible gain was 12 points. That was against numbers drawn by code, which show 86%. Claude's normal questions are better than that, so the real room was only 7 points. One question was outside its limits, and its writer corrected it. A usage limit stopped the eight readers before they wrote an answer, and they then continued. There was one run. Seven of the 23 agents reported that they used one shell command to open their instructions, against the rule. The comparison of the names, and the search for better numbers in Claude's list, came after the main result.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
@@ -874,6 +926,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <tr>
 <td data-label="Limit or risk">Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing.</td>
 <td data-label="Test or control that must follow">Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil.</td>
+</tr>
+<tr>
+<td data-label="Limit or risk">A homework question can hide a mistake, or give the same answer for two mistakes.</td>
+<td data-label="Test or control that must follow">Let code check each question against the list of wrong rules before the homework. Use two questions where one cannot separate the rules. Then compare the causes with what real pupils say.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set.</td>

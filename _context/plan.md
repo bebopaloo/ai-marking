@@ -586,6 +586,18 @@ and two that code chooses together.
 
 Limits: only our rules count, and real pupils have others. The kinds of question are easy for code. The app does not change.
 
+Results:
+
+- **The pass rule fails.** *Claude and code* shows 94% of the causes, and *normal* shows 90%. The gain is 3.7 points (interval 0.0 to 10.4). The rule needs 5.
+- *Claude alone* shows 91%, *code alone* 92%, two normal questions 94%, and two questions that code chooses together 97%.
+- **Why:** Claude's normal questions are already good. They show every cause in 10 of 13 kinds. Most of the gain is in one kind, the mean (60% to 100%).
+- **Names at once:** 73 of 89 pupils with normal questions, and 79 of 89 with *Claude and code*. Added later: +6.7 points (1.1 to 13.3).
+  But 5 of the 6 extra pupils are in kinds where the normal questions already show every cause, so this can be chance.
+- **The check by code did not help Claude.** The writers changed no number in two rounds. Code found better numbers in three of the four kinds with a problem.
+- One question was outside its limits, and its writer corrected it. Seven of 23 agents used one shell command and reported it.
+- Best use: Claude writes the list of wrong rules, and code searches for the numbers, with two questions where one cannot separate the rules.
+- Code: `src/marking/better_questions.py`. Skill: `skills/choose-numbers`. Data: `data/better-questions`. Report: `docs/better-questions-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
