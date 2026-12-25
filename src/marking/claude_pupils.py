@@ -135,28 +135,32 @@ class Record(BaseModel):
     readings: list[Reading] = []
 
 
-def choose_questions(form: Form, rules: RuleList) -> tuple[list[Numbers], list[Numbers]]:
+def choose_questions(
+    form: Form, rules: RuleList, seed: str = str(SEED)
+) -> tuple[list[Numbers], list[Numbers]]:
     """Code chooses the homework with Claude's list. The later questions tell our own rules apart."""
-    homework = search(form, rules, HOMEWORK, f"{SEED}-{form.id}")
-    rng = random.Random(f"{SEED}-{form.id}-later")
+    homework = search(form, rules, HOMEWORK, f"{seed}-{form.id}")
+    rng = random.Random(f"{seed}-{form.id}-later")
     while True:
         later = hidden_questions(form, rng)
         if not any(n in homework for n in later):
             return homework, later
 
 
-def make_pupils(forms: list[Form], player: str) -> list[Pupil]:
-    """One pupil for each of our rules, and two careless pupils for each kind of question."""
+def make_pupils(
+    forms: list[Form], player: str, seed: int = SEED, careless: int = CARELESS_PUPILS
+) -> list[Pupil]:
+    """One pupil for each of our rules, and some careless pupils for each kind of question."""
     pupils = []
     causes = [(f.id, r) for f in forms for r in f.wrong]
     order = causes[:]
-    random.Random(SEED).shuffle(order)
+    random.Random(seed).shuffle(order)
     character = {c: (STEADY, MIXED, UNSURE)[n % 3] for n, c in enumerate(order)}
     for form in forms:
-        for cause in [*form.wrong, *[SLIP] * CARELESS_PUPILS]:
+        for cause in [*form.wrong, *[SLIP] * careless]:
             kind = character.get((form.id, cause), CARELESS)
             pupils.append(Pupil(id="", form=form.id, cause=cause, character=kind, player=player))
-    random.Random(f"{SEED}-{player}").shuffle(pupils)
+    random.Random(f"{seed}-{player}").shuffle(pupils)
     letter = "p" if player == CLAUDE else "r"
     return [p.model_copy(update={"id": f"{letter}{n:03}"}) for n, p in enumerate(pupils, 1)]
 

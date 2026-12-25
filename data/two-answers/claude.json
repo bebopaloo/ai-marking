@@ -1,0 +1,1380 @@
+{
+ "model": "claude-sonnet-5-6",
+ "corrected": 0,
+ "homework": {
+  "order": [
+   {
+    "a": "-7",
+    "b": "8",
+    "c": "-1"
+   },
+   {
+    "a": "6",
+    "b": "6",
+    "c": "5"
+   },
+   {
+    "a": "-6",
+    "b": "-1",
+    "c": "-6"
+   }
+  ],
+  "add_fractions": [
+   {
+    "a": "2",
+    "b": "3",
+    "c": "1",
+    "d": "9"
+   },
+   {
+    "a": "3",
+    "b": "8",
+    "c": "1",
+    "d": "9"
+   },
+   {
+    "a": "5",
+    "b": "9",
+    "c": "3",
+    "d": "8"
+   }
+  ],
+  "subtract": [
+   {
+    "a": "-1",
+    "b": "12"
+   },
+   {
+    "a": "11",
+    "b": "-14"
+   },
+   {
+    "a": "3",
+    "b": "11"
+   }
+  ],
+  "equation": [
+   {
+    "a": "5",
+    "b": "12",
+    "c": "3",
+    "d": "28"
+   },
+   {
+    "a": "5",
+    "b": "17",
+    "c": "2",
+    "d": "2"
+   },
+   {
+    "a": "7",
+    "b": "4",
+    "c": "4",
+    "d": "1"
+   }
+  ],
+  "volume": [
+   {
+    "n": "4",
+    "w": "2",
+    "h": "4"
+   },
+   {
+    "n": "8",
+    "w": "2",
+    "h": "9"
+   },
+   {
+    "n": "8",
+    "w": "7",
+    "h": "7"
+   }
+  ],
+  "ratio": [
+   {
+    "t": "90",
+    "a": "5",
+    "b": "4"
+   },
+   {
+    "t": "20",
+    "a": "4",
+    "b": "1"
+   },
+   {
+    "t": "36",
+    "a": "5",
+    "b": "7"
+   }
+  ],
+  "recipe": [
+   {
+    "n": "3",
+    "g": "120",
+    "m": "16"
+   },
+   {
+    "n": "5",
+    "g": "365",
+    "m": "15"
+   },
+   {
+    "n": "2",
+    "g": "190",
+    "m": "9"
+   }
+  ],
+  "triangle": [
+   {
+    "b": "13",
+    "h": "12"
+   },
+   {
+    "b": "2",
+    "h": "4"
+   },
+   {
+    "b": "11",
+    "h": "5"
+   }
+  ],
+  "squares": [
+   {
+    "a": "11",
+    "b": "5"
+   },
+   {
+    "a": "9",
+    "b": "8"
+   },
+   {
+    "a": "11",
+    "b": "7"
+   }
+  ],
+  "substitute": [
+   {
+    "a": "8",
+    "b": "11",
+    "k": "8"
+   },
+   {
+    "a": "7",
+    "b": "12",
+    "k": "5"
+   },
+   {
+    "a": "9",
+    "b": "5",
+    "k": "2"
+   }
+  ],
+  "mean": [
+   {
+    "a": "5",
+    "b": "13",
+    "c": "15",
+    "d": "5",
+    "e": "7"
+   },
+   {
+    "a": "9",
+    "b": "9",
+    "c": "10",
+    "d": "15",
+    "e": "2"
+   },
+   {
+    "a": "4",
+    "b": "5",
+    "c": "9",
+    "d": "1",
+    "e": "1"
+   }
+  ],
+  "nth_term": [
+   {
+    "a": "8",
+    "d": "4"
+   },
+   {
+    "a": "0",
+    "d": "-4"
+   },
+   {
+    "a": "6",
+    "d": "-1"
+   }
+  ],
+  "gradient": [
+   {
+    "p": "7",
+    "q": "2",
+    "s": "2",
+    "t": "5"
+   },
+   {
+    "p": "2",
+    "q": "7",
+    "s": "4",
+    "t": "2"
+   },
+   {
+    "p": "8",
+    "q": "4",
+    "s": "6",
+    "t": "2"
+   }
+  ]
+ },
+ "later": {
+  "order": [
+   {
+    "a": "4",
+    "b": "2",
+    "c": "-9"
+   },
+   {
+    "a": "3",
+    "b": "5",
+    "c": "8"
+   },
+   {
+    "a": "-7",
+    "b": "3",
+    "c": "8"
+   }
+  ],
+  "add_fractions": [
+   {
+    "a": "2",
+    "b": "3",
+    "c": "5",
+    "d": "6"
+   },
+   {
+    "a": "7",
+    "b": "9",
+    "c": "4",
+    "d": "5"
+   },
+   {
+    "a": "1",
+    "b": "10",
+    "c": "6",
+    "d": "8"
+   }
+  ],
+  "subtract": [
+   {
+    "a": "-15",
+    "b": "14"
+   },
+   {
+    "a": "12",
+    "b": "-7"
+   },
+   {
+    "a": "-12",
+    "b": "3"
+   }
+  ],
+  "equation": [
+   {
+    "a": "8",
+    "b": "18",
+    "c": "4",
+    "d": "10"
+   },
+   {
+    "a": "9",
+    "b": "9",
+    "c": "7",
+    "d": "7"
+   },
+   {
+    "a": "9",
+    "b": "18",
+    "c": "7",
+    "d": "16"
+   }
+  ],
+  "volume": [
+   {
+    "n": "4",
+    "w": "9",
+    "h": "10"
+   },
+   {
+    "n": "3",
+    "w": "10",
+    "h": "7"
+   },
+   {
+    "n": "6",
+    "w": "2",
+    "h": "7"
+   }
+  ],
+  "ratio": [
+   {
+    "t": "70",
+    "a": "6",
+    "b": "1"
+   },
+   {
+    "t": "30",
+    "a": "4",
+    "b": "6"
+   },
+   {
+    "t": "54",
+    "a": "2",
+    "b": "1"
+   }
+  ],
+  "recipe": [
+   {
+    "n": "6",
+    "g": "300",
+    "m": "20"
+   },
+   {
+    "n": "5",
+    "g": "160",
+    "m": "11"
+   },
+   {
+    "n": "5",
+    "g": "270",
+    "m": "8"
+   }
+  ],
+  "triangle": [
+   {
+    "b": "8",
+    "h": "14"
+   },
+   {
+    "b": "9",
+    "h": "6"
+   },
+   {
+    "b": "9",
+    "h": "12"
+   }
+  ],
+  "squares": [
+   {
+    "a": "10",
+    "b": "1"
+   },
+   {
+    "a": "6",
+    "b": "3"
+   },
+   {
+    "a": "7",
+    "b": "6"
+   }
+  ],
+  "substitute": [
+   {
+    "a": "3",
+    "b": "12",
+    "k": "7"
+   },
+   {
+    "a": "6",
+    "b": "4",
+    "k": "6"
+   },
+   {
+    "a": "2",
+    "b": "12",
+    "k": "8"
+   }
+  ],
+  "mean": [
+   {
+    "a": "6",
+    "b": "1",
+    "c": "2",
+    "d": "2",
+    "e": "14"
+   },
+   {
+    "a": "1",
+    "b": "5",
+    "c": "14",
+    "d": "11",
+    "e": "14"
+   },
+   {
+    "a": "9",
+    "b": "9",
+    "c": "10",
+    "d": "12",
+    "e": "5"
+   }
+  ],
+  "nth_term": [
+   {
+    "a": "-1",
+    "d": "-2"
+   },
+   {
+    "a": "15",
+    "d": "-3"
+   },
+   {
+    "a": "1",
+    "d": "-4"
+   }
+  ],
+  "gradient": [
+   {
+    "p": "7",
+    "q": "8",
+    "s": "3",
+    "t": "10"
+   },
+   {
+    "p": "7",
+    "q": "5",
+    "s": "10",
+    "t": "0"
+   },
+   {
+    "p": "5",
+    "q": "8",
+    "s": "10",
+    "t": "5"
+   }
+  ]
+ },
+ "pupils": [
+  {
+   "id": "p001",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p002",
+   "form": "add_fractions",
+   "cause": "tops_only",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p003",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p004",
+   "form": "squares",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p005",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p006",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p007",
+   "form": "squares",
+   "cause": "doubles",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p008",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p009",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p010",
+   "form": "nth_term",
+   "cause": "step_only",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p011",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p012",
+   "form": "substitute",
+   "cause": "side_by_side",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p013",
+   "form": "ratio",
+   "cause": "first_then_rest",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p014",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p015",
+   "form": "triangle",
+   "cause": "halves_both",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p016",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p017",
+   "form": "ratio",
+   "cause": "divides_each",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p018",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p019",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p020",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p021",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p022",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p023",
+   "form": "recipe",
+   "cause": "additive",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p024",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p025",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p026",
+   "form": "add_fractions",
+   "cause": "multiplies",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p027",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p028",
+   "form": "gradient",
+   "cause": "upside",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p029",
+   "form": "squares",
+   "cause": "last_only",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p030",
+   "form": "order",
+   "cause": "add_sizes",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p031",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p032",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p033",
+   "form": "squares",
+   "cause": "subtracts_first",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p034",
+   "form": "substitute",
+   "cause": "adds_first",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p035",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p036",
+   "form": "nth_term",
+   "cause": "n_plus_step",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p037",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p038",
+   "form": "subtract",
+   "cause": "keeps_minus",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p039",
+   "form": "volume",
+   "cause": "face_plus",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p040",
+   "form": "volume",
+   "cause": "surface",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p041",
+   "form": "ratio",
+   "cause": "one_part",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p042",
+   "form": "mean",
+   "cause": "median",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p043",
+   "form": "equation",
+   "cause": "adds_numbers",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p044",
+   "form": "substitute",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p045",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p046",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p047",
+   "form": "equation",
+   "cause": "adds_both",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p048",
+   "form": "nth_term",
+   "cause": "adds_step",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p049",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p050",
+   "form": "recipe",
+   "cause": "upside",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p051",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p052",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p053",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p054",
+   "form": "equation",
+   "cause": "drops_x",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p055",
+   "form": "gradient",
+   "cause": "rise_only",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p056",
+   "form": "triangle",
+   "cause": "around",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p057",
+   "form": "order",
+   "cause": "first_pair",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p058",
+   "form": "nth_term",
+   "cause": "first_as_constant",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p059",
+   "form": "mean",
+   "cause": "range",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p060",
+   "form": "squares",
+   "cause": "first_only",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p061",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p062",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p063",
+   "form": "triangle",
+   "cause": "adds",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p064",
+   "form": "substitute",
+   "cause": "multiplies_all",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p065",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p066",
+   "form": "recipe",
+   "cause": "no_divide",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p067",
+   "form": "subtract",
+   "cause": "makes_plus",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p068",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p069",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p070",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p071",
+   "form": "triangle",
+   "cause": "half_sum",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p072",
+   "form": "subtract",
+   "cause": "sizes",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p073",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p074",
+   "form": "volume",
+   "cause": "one_face",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p075",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p076",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p077",
+   "form": "subtract",
+   "cause": "one_minus",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p078",
+   "form": "substitute",
+   "cause": "no_x",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p079",
+   "form": "gradient",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p080",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p081",
+   "form": "order",
+   "cause": "left",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p082",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p083",
+   "form": "gradient",
+   "cause": "sign",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p084",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p085",
+   "form": "volume",
+   "cause": "edges",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p086",
+   "form": "order",
+   "cause": "product_sign",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p087",
+   "form": "recipe",
+   "cause": "doubles",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p088",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p089",
+   "form": "gradient",
+   "cause": "last_point",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p090",
+   "form": "ratio",
+   "cause": "last_then_rest",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p091",
+   "form": "recipe",
+   "cause": "one_each",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p092",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p093",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p094",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p095",
+   "form": "add_fractions",
+   "cause": "tops_bottoms",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p096",
+   "form": "add_fractions",
+   "cause": "larger_bottom",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p097",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p098",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p099",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p100",
+   "form": "equation",
+   "cause": "subtracts",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p101",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p102",
+   "form": "mean",
+   "cause": "mode",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p103",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p104",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p105",
+   "form": "recipe",
+   "cause": "one_person",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p106",
+   "form": "mean",
+   "cause": "midpoint",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p107",
+   "form": "equation",
+   "cause": "adds_x",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p108",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p109",
+   "form": "volume",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p110",
+   "form": "ratio",
+   "cause": "swaps",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p111",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p112",
+   "form": "mean",
+   "cause": "middle",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p113",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p114",
+   "form": "triangle",
+   "cause": "no_half",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p115",
+   "form": "nth_term",
+   "cause": "swapped",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  }
+ ],
+ "items": [],
+ "readings": []
+}
