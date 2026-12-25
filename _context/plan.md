@@ -697,6 +697,40 @@ Results:
 - Seven of 33 agents used one shell command and reported it.
 - Code: `src/marking/two_answers.py`. Data: `data/two-answers`. Report: `docs/two-answers-report.md`.
 
+### A vote of three readers (mark-40)
+
+Question: Claude gave false ideas to 9 of 25 careless pupils in mark-38, and to 0 of 51 in mark-39. If three readers look at the same answers,
+and we keep an idea only when they agree, do the false ideas go away? Or do three readers with the same model make the same mistake?
+
+Design, fixed before any Claude run:
+
+1. **The same pupils:** the 88 pupils of mark-38 and the 114 of mark-39 who have at least one wrong homework answer. Together 126 have a wrong idea and
+   76 are careless. No pupil plays again. We use both tests, because mark-39 had almost no false ideas that a vote could remove.
+2. **Three new readers for each pupil.** They see the three homework answers only, with exactly the instructions of mark-38. We already know the old readings,
+   so they do not vote. The pupils of the two tests stay in different sets, so each test keeps its share of careless pupils.
+   Each round divides the pupils again, so three readers do not see the same set. That is 27 agents.
+3. **Agree** means: the readers predict the same three later answers. Code compares them, with the exact comparison of mark-38.
+4. **Ways to decide**, all from the same readings:
+   - *One reader:* the mean of the three readers.
+   - *Two of three:* the idea that at least two readers name. If there is none, a slip.
+   - *All three:* the idea that all three readers name. If not, a slip. This is the vote that we test.
+   - *One reader, with the rule of two wrong answers* from mark-39, to compare the price.
+5. **Two scores**, as in mark-39: *false ideas* for the careless pupils, and *ideas found* for the pupils with a wrong idea.
+
+**Pass rule**, for *all three*, over both tests together. All of these must hold:
+- At most 5% of the careless pupils get a false idea.
+- The vote loses at most 10 points of the ideas found, against one reader.
+- The vote removes false ideas: the 95% interval of the change against one reader does not include zero. This stops a pass like that of mark-39,
+  where there was nothing to remove.
+
+We also report, and these cannot change the pass:
+- The false ideas in each round and each test, next to the old readings. Do the 9 of 25 come back?
+- How many of the three readers give a false idea to the same pupil, next to the number that we expect if the readers were independent.
+- How often a named idea is true, when one, two or three readers name it.
+
+Limits: the same as in mark-38 and mark-39. Three readers cost three times as much as one. The three readers are the same model, so this does not test
+a vote of different models. The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
