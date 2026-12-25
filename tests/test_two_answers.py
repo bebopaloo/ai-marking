@@ -10,7 +10,7 @@ from marking.rules import BY_ID, show
 
 @pytest.fixture(scope="module")
 def record() -> Record:
-    """Code plays the pupils. This reader believes every wrong answer: a careless pupil always gets an idea."""
+    """Code plays the pupils. This reader always gives a careless pupil a wrong idea."""
     made = ta.new_record("test")
     for pupil in made.pupils:
         pupil.work = play_by_code(pupil, asked_of(made, pupil.form))

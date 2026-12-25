@@ -1,8 +1,8 @@
 """Tests a rule with new pupils: a wrong idea needs at least two wrong answers in three.
 
 `pupils` makes the new pupils and the jobs of the agents that play them. `answers` saves their work and
-makes the jobs of the readers. `readings` saves the causes that the readers name, and `report` scores them with
-and without the rule. Code applies the rule. No AI judges another AI.
+makes the jobs of the readers. `readings` saves the causes that the readers name, and `report` scores them
+with and without the rule. Code applies the rule. No AI judges another AI.
 """
 
 from __future__ import annotations
@@ -211,7 +211,7 @@ def render(record: Record) -> str:
             "Only pupils with at least one wrong homework answer count.",
             "",
             f"**Pass rule:** the rule {'passes' if few and small else 'does not pass'} for answers only.",
-            f"At most {percent(FALSE_LIMIT)} of the careless pupils get a false idea: {'yes' if few else 'no'}.",
+            f"At most {percent(FALSE_LIMIT)} of careless pupils get a false idea: {'yes' if few else 'no'}.",
             f"The rule loses at most {100 * LOSS_LIMIT:.0f} points of the ideas: {'yes' if small else 'no'}.",
             "",
             "| Way to find the cause | False ideas | Ideas found | Cause found, all pupils |",
