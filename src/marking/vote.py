@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import math
 import random
+from collections.abc import Iterable
 from functools import cache
 from pathlib import Path
 
@@ -77,10 +78,10 @@ def shown(record: Record) -> list[Pupil]:
     return [p for p in record.pupils if p.player == CLAUDE and wrong_answers(record, p)]
 
 
-def make_places() -> list[Place]:
+def make_places(turns: Iterable[int] = range(1, READERS + 1)) -> list[Place]:
     """Each round divides the pupils of each test again."""
     places, first = [], 0
-    for turn in range(1, READERS + 1):
+    for turn in turns:
         for test in TESTS:
             pupils = [p.id for p in shown(pupils_of(test))]
             random.Random(f"{SEED}-{test}-{turn}").shuffle(pupils)
@@ -182,19 +183,20 @@ class Case(BaseModel):
         return len(self.groups) > 1
 
 
-def cases_of(votes: Votes) -> list[Case]:
+def said_by_place(votes: Votes) -> dict[tuple[str, str, int], list[str]]:
     said = {r.item: r.predictions for r in votes.readings}
-    places = {(p.test, p.pupil, p.round): p.id for p in votes.places}
-    cases = []
+    return {(p.test, p.pupil, p.round): said[p.id] for p in votes.places}
+
+
+def judge(said: dict[tuple[str, str, int], list[str]], turns: Iterable[int]) -> list[Case]:
+    """The readers of these rounds together. The order of the pupils is always the same."""
+    turns, cases = list(turns), []
     for test in TESTS:
         record = pupils_of(test)
         for pupil in shown(record):
             form, work = BY_ID[pupil.form], marked(record, pupil)
             correct, rule = work.correct[HOMEWORK:], work.rule[HOMEWORK:]
-            answers = [
-                [understood(form, t) for t in said[places[test, pupil.id, turn]]]
-                for turn in range(1, READERS + 1)
-            ]
+            answers = [[understood(form, t) for t in said[test, pupil.id, turn]] for turn in turns]
             cases.append(
                 Case(
                     test=test,
@@ -206,6 +208,10 @@ def cases_of(votes: Votes) -> list[Case]:
                 )
             )
     return cases
+
+
+def cases_of(votes: Votes) -> list[Case]:
+    return judge(said_by_place(votes), range(1, READERS + 1))
 
 
 def mean(values: list[float]) -> float:

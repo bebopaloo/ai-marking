@@ -905,7 +905,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>This does not pass our rule.</strong> With answers only, Claude finds the cause less often by 12.5 points (95% interval 4.6 to 20.5). We accepted a loss of 10 points. So our earlier results are probably too good for a real class.</p>
 <p><strong>A strict rule in code does not survive.</strong> It finds almost every cause when a pupil is regular, and about half when a pupil is not. The other program asks which rule is most likely, and forgives an answer that does not fit. It does as well as Claude does with answers only.</p>
 <p><strong>The larger problem is a false idea, not a missed one.</strong> Claude finds 59 of the 63 wrong ideas from the answers only. But it also gives a wrong idea to 9 of the 25 careless pupils. One pupil wrote 17 for the volume of a box of 3, 5 and 2 cm, after two correct answers. The working showed a slip in the last step. From the answer only, Claude named a wrong method.</p>
-<p><strong>The working can help.</strong> With it, Claude gives a wrong idea to 5 careless pupils in place of 9. The gain over all the pupils is 5.7 points, but the interval includes zero (−1.1 to 12.5).</p>
+<p><strong>The working can help.</strong> With it, Claude gives a wrong idea to 5 careless pupils in place of 9. The gain over all the pupils is 5.7 points, but the interval includes zero (−1.1 to 12.5). A later count, which also reads the words of each cause, gives 8 pupils in place of 10. The section on three models explains it.</p>
 <p><strong>One wrong answer is not enough evidence.</strong> After the run we tried one more rule: name a wrong idea only if at least two answers are wrong. Then no careless pupil gets a false idea, and Claude with answers only finds 92% of the causes. The price is 3 of the 59 real ideas. We found this rule with these same pupils, so the next section tests it with new ones.</p>
 <p><strong>Even the true cause predicts only 65% of the later answers.</strong> Claude with answers only predicts 61%. This is the score that a school can measure, because nobody knows the true cause for a real pupil. It also shows why a profile must say &quot;often&quot;, and not &quot;always&quot;.</p>
 <p><strong>What this does not show.</strong> The same model played the pupils and read them, so both can share a wrong picture of a pupil. We chose the characters. Claude also played one idea differently from our rule. Only real pupils can answer the question. The app does not use this yet.</p>
@@ -961,7 +961,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p>One careless pupil had no wrong homework answer, so that pupil does not count.</p>
 <p><strong>The rule passes, but the pass shows little.</strong> We accepted false ideas for 5% of the careless pupils, and a loss of 10 points of the ideas found. With answers only, the rule gives no false idea and loses 4.8 points (95% interval 0.0 to 11.1). But Claude gave no false idea without the rule either. So here the rule only had a cost.</p>
 <p><strong>The slips were not easier.</strong> Code shows that 20 of the 51 careless pupils made a slip that is exactly the answer of a known wrong idea. Claude named none of these. In the earlier test it named 8 of 12, with the same instructions.</p>
-<p><strong>The mix of pupils explains little of this.</strong> We had doubled the careless pupils, so a reader saw 45% careless pupils in place of 28%. A reader who sees many slips can expect more of them. So we gave the same answers to nine new readers, in sets with 29% careless pupils. They gave a false idea to 3 of 51 careless pupils. The interval of this change touches zero (0.0 to 13.7 points), so we cannot say that the mix matters. In these sets the rule removed the 3 false ideas, and it lost 7.9 points of the ideas found.</p>
+<p><strong>The mix of pupils explains little of this.</strong> We had doubled the careless pupils, so a reader saw 45% careless pupils in place of 28%. A reader who sees many slips can expect more of them. So we gave the same answers to nine new readers, in sets with 29% careless pupils. They gave a false idea to 3 of 51 careless pupils. The interval of this change touches zero (0.0 to 13.7 points), so we cannot say that the mix matters. A later count that also reads the words gives 1 of 51 with the first mix, and 8 of 51 here. But three more rounds with the first mix gave 3, 8 and 6. So the first reading was low, and we still cannot say that the mix matters. In these sets the rule removed the 3 false ideas, and it lost 7.9 points of the ideas found.</p>
 <p><strong>The share of false ideas differs much between the tests.</strong> It was 36% in one test, and 0% and 6% in the next. One run does not show if this is chance. The next section reads the same pupils three more times. For most other tests in this paper, we did not measure how much the result changes from run to run.</p>
 <p><strong>What we take from this.</strong> The rule is a safe limit: no careless pupil got a false idea with it, in both tests. Its price is 5 to 8 points of the real ideas. It is a good choice where a false name does more harm than a missed one. An instruction to Claude does the same as the rule in code.</p>
 <p><strong>What this does not show.</strong> Our careless pupils made the rule easy: 49 of 51 had exactly one wrong answer. If each answer has a chance of one in three to be a slip, 37% of the careless pupils with a mistake have two or more. The rule does not protect those pupils. The limits of the last test also apply here. The app does not use the rule yet.</p>
@@ -1001,10 +1001,107 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </table>
 <p><strong>The vote does not pass our rule.</strong> We accepted false ideas for 5% of the careless pupils, and the vote gave them to 8%. It does remove some: the change is 4.8 points (95% interval 1.3 to 8.8). It also loses 5.6 points of the ideas found, within our limit of 10. A vote where two of three readers must agree changes almost nothing.</p>
 <p><strong>The readers share their mistakes.</strong> If each reader made mistakes by chance, we would expect all three to give a false idea to the same careless pupil less than once. It happened six times. Only one careless pupil got a false idea from just one reader. So three readers with the same model are not three independent opinions. One pupil wrote 9 for 2 + 7 × (−1), after two correct answers. All three readers said that this pupil thinks a positive number times a negative number is positive.</p>
-<p><strong>The false ideas come back for the same pupils.</strong> In the first test, nine careless pupils got a false idea. Eight of them got one again from at least two of the new readers. The other 16 got none. So the large difference between the two tests was not chance between runs. It came from the two groups of pupils and questions. We do not know what makes one group harder.</p>
+<p><strong>The false ideas come back for the same pupils.</strong> In the first test, nine careless pupils got a false idea. Eight of them got one again from at least two of the new readers. The other 16 got none in the predictions. So the large difference between the two tests was not chance between runs. It came from the two groups of pupils and questions. We do not know what makes one group harder.</p>
 <p><strong>Agreement tells a teacher something, but not enough.</strong> When all three readers named the same idea, it was true in 103 of 113 cases (91%). When only one or two named an idea, it was true in 15 of 27 cases. But the readers agreed on most of the false ideas too, so a check for agreement does not show them.</p>
 <p><strong>What we take from this.</strong> The rule about two wrong answers asks for more evidence from the pupil. The vote asks for more opinions about the same evidence. The rule removed every false idea here, for about the same loss of real ideas and a third of the cost. This agrees with our test of a second AI that checks the marks: the same model misses the same things.</p>
 <p><strong>What this does not show.</strong> We found the rule about two wrong answers with some of these pupils, and our careless pupils make it easy. All three readers were the same model with the same instructions. Different models could make different mistakes. The app does not use the vote.</p>
+<h3>A vote of three models</h3>
+<p>Three readers with the same model shared their mistakes. So we tried three different Claude models: Haiku 5.5, a small one, Sonnet 5.6, and Opus 5.6, a large one.</p>
+<p><strong>The test.</strong> The pupils and the instructions did not change. Haiku and Opus each read all 202 pupils once. For Sonnet we used the three rounds of the last test, and the numbers are the mean of those rounds. The mixed vote keeps an idea only if all three models predict the same later answers.</p>
+<table>
+<thead>
+<tr>
+<th>Way to decide</th>
+<th>False ideas</th>
+<th>Ideas found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Way to decide">Haiku alone</td>
+<td data-label="False ideas">0 of 76 (0%)</td>
+<td data-label="Ideas found">102 of 126 (81%)</td>
+</tr>
+<tr>
+<td data-label="Way to decide">Sonnet alone</td>
+<td data-label="False ideas">9.7 of 76 (13%)</td>
+<td data-label="Ideas found">110 of 126 (87%)</td>
+</tr>
+<tr>
+<td data-label="Way to decide">Opus alone</td>
+<td data-label="False ideas">10 of 76 (13%)</td>
+<td data-label="Ideas found">119 of 126 (94%)</td>
+</tr>
+<tr>
+<td data-label="Way to decide">Three Sonnet readers agree</td>
+<td data-label="False ideas">6 of 76 (8%)</td>
+<td data-label="Ideas found">103 of 126 (82%)</td>
+</tr>
+<tr>
+<td data-label="Way to decide">All three models agree</td>
+<td data-label="False ideas">0 of 76 (0%)</td>
+<td data-label="Ideas found">97.3 of 126 (77%)</td>
+</tr>
+<tr>
+<td data-label="Way to decide">Sonnet, and the rule about two wrong answers</td>
+<td data-label="False ideas">0 of 76 (0%)</td>
+<td data-label="Ideas found">104.7 of 126 (83%)</td>
+</tr>
+<tr>
+<td data-label="Way to decide">Opus, and the rule about two wrong answers</td>
+<td data-label="False ideas">0 of 76 (0%)</td>
+<td data-label="Ideas found">112 of 126 (89%)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The mixed vote does not pass, but only just.</strong> It gives no false idea in this score. But it loses 10.1 points of the ideas found against one Sonnet reader (95% interval 5.6 to 14.8), and our limit was 10. It gives fewer false ideas than three Sonnet readers do.</p>
+<p><strong>Haiku does the work of the vote.</strong> Haiku alone gives as few false ideas as the three models together, and it finds more real ideas. So the vote is not worth its cost.</p>
+<p><strong>A larger model is not more careful.</strong> Opus finds the most real ideas. But it gives a false idea to as many careless pupils as Sonnet does, and mostly to the same ones. Eleven careless pupils got a false idea from at least two Sonnet readers. Opus gave one to eight of them, and Haiku to none. So the answers of these pupils do not force the mistake. Haiku calls one wrong answer a slip more often. We do not know why.</p>
+<p><strong>Our score missed some false ideas.</strong> We found this when we read the causes. One pupil made a slip with two negative numbers. Haiku, Opus and two of the three Sonnet readers said that this pupil makes a negative number times a negative number negative. But the three later questions did not test this idea, so the score counted a slip. We then also counted the false ideas that a reader names only in words. This count came after the main result.</p>
+<table>
+<thead>
+<tr>
+<th>Readings</th>
+<th>False ideas in the score</th>
+<th>Also in the words</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Readings">Haiku alone</td>
+<td data-label="False ideas in the score">0 of 76</td>
+<td data-label="Also in the words">3 of 76 (4%)</td>
+</tr>
+<tr>
+<td data-label="Readings">Sonnet alone</td>
+<td data-label="False ideas in the score">9.7 of 76</td>
+<td data-label="Also in the words">14.7 of 76 (19%)</td>
+</tr>
+<tr>
+<td data-label="Readings">Opus alone</td>
+<td data-label="False ideas in the score">10 of 76</td>
+<td data-label="Also in the words">15 of 76 (20%)</td>
+</tr>
+<tr>
+<td data-label="Readings">All three models</td>
+<td data-label="False ideas in the score">0 of 76</td>
+<td data-label="Also in the words">2 of 76 (3%)</td>
+</tr>
+<tr>
+<td data-label="Readings">Claude as pupils, answers only</td>
+<td data-label="False ideas in the score">9 of 25</td>
+<td data-label="Also in the words">10 of 25 (40%)</td>
+</tr>
+<tr>
+<td data-label="Readings">Claude as pupils, answers and working</td>
+<td data-label="False ideas in the score">5 of 25</td>
+<td data-label="Also in the words">8 of 25 (32%)</td>
+</tr>
+</tbody>
+</table>
+<p>The order of the models stays the same. But the false ideas in the last three tests were too low, and the working helps less against them than we first wrote. The rule about two wrong answers still removes them, because code does not read the words.</p>
+<p><strong>What we take from this.</strong> The best way here is one strong reader, and a simple rule in code that asks for enough evidence. Opus with the rule finds 5.8 points more real ideas than Sonnet with the rule (95% interval 2.4 to 9.8). More opinions did not do better than that.</p>
+<p><strong>What this does not show.</strong> Haiku and Opus read each pupil only once. The rule is easy for our careless pupils, because 74 of the 76 made exactly one mistake. A careless pupil with two slips could break it. All three models come from one company and can share training data. Sonnet played the pupils. The app does not use this.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
@@ -1018,6 +1115,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p>For Claude as pupils, we fixed the design and the pass rule before any Claude run. A trial with 17 pupils and other kinds of question came first. It showed that our code accepted 0.937 for 0.94, so we made the comparison exact. We did not change the instructions. There was one run, and no answer needed a correction. Three of the 20 agents reported that they used one shell command to open their instructions, against the rule. The rule about two wrong answers, and the share of later answers that the true cause predicts, came after the main result.</p>
 <p>For the rule about two wrong answers, we fixed the design and the pass rule before any Claude run. The instructions for the play and for the first two ways did not change from the last test. No answer needed a correction. The first score gave no false ideas even without the rule, and that was a surprise. So we added the count of slips that look like an idea, and the check with fewer careless pupils. We wrote the plan of that check before its run. Seven of the 33 agents reported that they used one shell command to open their instructions, against the rule.</p>
 <p>For the vote of three readers, we fixed the design and the pass rule before any Claude run. We already knew the old readings, so they did not vote. We used both groups of pupils, because the second group had almost no false ideas that a vote could remove. No reading needed a correction. Three of the 27 agents reported that they used one shell command to open their instructions, and one that it used the tool for edits, against the rule. The count of pupils who get a false idea again came after the main result. We then corrected a sentence in the section before, which said that we did not know if the difference was chance.</p>
+<p>For the vote of three models, we fixed the design and the pass rule before any new Claude run. We already knew the Sonnet readings. No reading needed a correction. Three of the 18 agents reported that they used one shell command to open their instructions, against the rule. Haiku gave no false ideas in the first score, and that was a surprise. So we read the causes, and found that the score misses ideas that the later questions do not show. We added the count of the words, and applied it to the old readings too. We then corrected three sentences in the sections before.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
@@ -1074,7 +1172,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 <tr>
 <td data-label="Limit or risk">A careless pupil can get the name of a wrong idea that they do not have.</td>
-<td data-label="Test or control that must follow">Name an idea only with two or more wrong answers, and show the teacher the evidence. This loses some real ideas. Do not trust a vote of readers with the same model, because they share their mistakes. Test a vote of different models, or ask the pupil one more question. Count false ideas with real pupils: predict their next answers, and compare.</td>
+<td data-label="Test or control that must follow">Name an idea only with two or more wrong answers, and show the teacher the evidence. This loses some real ideas. Do not trust a vote of readers with the same model, because they share their mistakes. A vote of different models did better, but one careful model did as well alone. Test the rule with pupils who make two slips, and ask the pupil one more question. Ask later questions that show each idea that Claude names. Count false ideas with real pupils: predict their next answers, and compare.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set.</td>

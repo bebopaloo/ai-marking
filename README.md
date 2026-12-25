@@ -220,6 +220,14 @@ uv run python -m marking.vote readings --jobs <folder>
 uv run python -m marking.vote report
 ```
 
+**Do different models share their mistakes?** Haiku and Opus read the same pupils. The Sonnet readings are those of `marking.vote`.
+
+```sh
+uv run python -m marking.mixed_vote jobs --jobs <folder>
+uv run python -m marking.mixed_vote readings --jobs <folder>
+uv run python -m marking.mixed_vote report
+```
+
 **Can Claude find the kinds of mistake in real explanations?** This needs `train.csv` from the
 [MAP competition](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings). Accept its rules first. They permit non-commercial
 use only, and you must not share the data. Keep it outside this repository. An agent follows `PROMPT.md` in each folder, first to write the lists and then to sort:
@@ -320,6 +328,7 @@ The build fails until the two agree.
 | `data/claude-pupils/` | the pupils that Claude and code play: their work, and the causes that Claude names |
 | `data/two-answers/` | the new pupils for the rule about two wrong answers: their work, and the causes that Claude names |
 | `data/vote/` | the causes that three new readers name for the pupils of the last two tests |
+| `data/mixed-vote/` | the causes that Haiku and Opus name for the same pupils |
 | `skills/choose-numbers/`, `data/better-questions/` | the test of better homework questions: its instructions, questions and named causes |
 | `skills/write-wrong-rules/`, `data/rules-as-code/` | the test of wrong rules as code: its instructions, lists, choices and answers |
 | `skills/find-mistakes/`, `data/real-explanations/` | the test on real explanations: its instructions, row numbers and what Claude wrote |
