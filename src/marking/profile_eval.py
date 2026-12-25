@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 from pathlib import Path
 
 from pydantic import BaseModel, TypeAdapter
@@ -39,6 +40,7 @@ WRITTEN = {
     Subject.SCIENCE: ROOT / "data/science/answers.json",
 }
 PLANNED = {"p02": "Small slips", "p03": "No working, no reason", "p04": "Last questions blank", "p05": "Adds"}
+SHUFFLES = 20_000
 DESIGNED = {*PLANNED, "p06"}  # p06 has one unusual method in each subject. That is not enough for a claim.
 CHECK_PROMPT = """\
 You check claims about pupils' homework. Another writer made each claim and cited answers as evidence for it.
@@ -73,6 +75,9 @@ class Report(BaseModel):
     limit: float
     planned: dict[str, bool]
     ordinary_with_claim: Rate
+    real_with_claim: Rate
+    shuffled_mean: float
+    shuffled_at_least_real: float
     pairs_with_claim: Rate
     ordinary_pairs_with_claim: Rate
     written: int
@@ -87,6 +92,19 @@ class Report(BaseModel):
 
 def who(record: ProfileRecord, subject: Subject) -> str:
     return record.maths if subject == Subject.MATHS else record.science
+
+
+def shuffle(real: set[str], pairs: set[tuple[str, str]], pupils: list[str]) -> tuple[float, float]:
+    """Deals the science papers to random pupils, many times. Returns the mean number of claims, and how often
+    there are at least as many as for the real pupils. Two pupils can share a kind of mistake, so some matches
+    are normal. Only a real number well above the mean says that the habits belong to single pupils."""
+    match = pairs | {(p, p) for p in real}
+    rng = random.Random(1)
+    counts = [
+        sum(pair in match for pair in zip(pupils, rng.sample(pupils, len(pupils)), strict=True))
+        for _ in range(SHUFFLES)
+    ]
+    return len(match) / len(pupils), sum(n >= len(real) for n in counts) / SHUFFLES
 
 
 def evaluate(
@@ -127,6 +145,9 @@ def evaluate(
                 in_key.append(e.expected_marks < full[place(cited)] and e.theme == claim.mistake)
 
     pairs = mixed_pairs(homeworks)
+    matched = with_claim(homeworks, pairs, limit)
+    own = {r.maths for r in records if not r.mixed and words.get(r.code)}
+    mean, at_least = shuffle(own, {(r.maths, r.science) for r in matched}, sorted(real))
     ordinary_pairs = [r for r in pairs if not {r.maths, r.science} & DESIGNED]
     ordinary = [claims for p, claims in real.items() if p not in DESIGNED]
     written = sum(len(w.claims) for w in words.values())
@@ -135,7 +156,10 @@ def evaluate(
         limit=limit,
         planned={p: finds(p) for p in PLANNED},
         ordinary_with_claim=Rate(hit=sum(map(bool, ordinary)), of=len(ordinary)),
-        pairs_with_claim=Rate(hit=len(with_claim(homeworks, pairs, limit)), of=len(pairs)),
+        real_with_claim=Rate(hit=len(own), of=len(real)),
+        shuffled_mean=round(mean, 2),
+        shuffled_at_least_real=round(at_least, 3),
+        pairs_with_claim=Rate(hit=len(matched), of=len(pairs)),
         ordinary_pairs_with_claim=Rate(
             hit=len(with_claim(homeworks, ordinary_pairs, limit)), of=len(ordinary_pairs)
         ),
@@ -163,8 +187,14 @@ def render(r: Report) -> str:
     )
     rows = [
         ("Pupils with no planned habit who get a claim", r.ordinary_with_claim),
+        ("Real pupils who get a claim", r.real_with_claim),
         ("Mixed pairs that get a claim", r.pairs_with_claim),
         ("The same, but only two pupils with no planned habit", r.ordinary_pairs_with_claim),
+        ("Claims after a shuffle of the science papers, mean", r.shuffled_mean),
+        (
+            "Shuffles with at least as many claims as the real pupils",
+            f"{100 * r.shuffled_at_least_real:.0f}%",
+        ),
         ("Claims that Claude wrote, real and mixed records", r.written),
         ("Claims that fell after Claude took answers away", r.removed),
         ("Real records: chosen answers that show the mistake, says Claude", r.answers_that_show),
@@ -180,7 +210,9 @@ def render(r: Report) -> str:
 Made by `python -m marking.profile_eval`.
 Code picks the claims, with limit {r.limit}. {r.model} writes the words.
 
-A mixed pair joins the maths of one pupil with the science of another pupil. A claim there is chance.
+A mixed pair joins the maths of one pupil with the science of another pupil. Two pupils can make the same
+kind of mistake, so a claim there is normal, and not an error. The mixed pairs show how often a match comes
+without one pupil behind it. The claims mean something only if real pupils get them clearly more often.
 Code tests all the pairs. Claude also writes words for saved mixed records, and does not know it.
 
 ## Planned habits

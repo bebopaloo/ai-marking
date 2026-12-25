@@ -2,7 +2,7 @@ import json
 
 from marking.contracts import AnswerKey, CitedCheck, ClaimCheck, Subject
 from marking.profile import keep_claims, load_homeworks, load_limit, load_records, load_words
-from marking.profile_eval import KEYS, evaluate, render, write_check_job
+from marking.profile_eval import KEYS, evaluate, render, shuffle, write_check_job
 
 HOMEWORKS, RECORDS, WORDS, LIMIT = load_homeworks(), load_records(), load_words(), load_limit()
 CLAIMS = keep_claims(HOMEWORKS, RECORDS, WORDS, LIMIT)
@@ -19,6 +19,16 @@ def test_a_claim_falls_when_no_answer_shows_the_mistake():
     assert report.removed == report.written == sum(len(w.claims) for w in WORDS.values())
     assert (report.ordinary_with_claim.of, report.pairs_with_claim.of) == (23, 756)
     assert report.ordinary_pairs_with_claim.of == 23 * 22
+
+
+def test_a_shuffle_shows_if_real_pupils_match_more_than_two_pupils_do():
+    pupils = [f"p{i}" for i in range(10)]
+    # Every pupil makes the same mistake, so a match says nothing about one pupil.
+    same = {(a, b) for a in pupils for b in pupils if a != b}
+    assert shuffle(set(pupils), same, pupils) == (10, 1)
+    # Each pupil matches only themselves, so the habits belong to single pupils.
+    mean, at_least = shuffle(set(pupils), set(), pupils)
+    assert mean == 1 and at_least < 0.001
 
 
 def test_the_report_counts_the_separate_check():

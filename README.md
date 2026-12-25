@@ -9,7 +9,7 @@ The aim is to illustrate a possible solution and a route to build it. It does no
 
 - The class, the pupils and their work are invented. Code draws the handwriting.
 - There are two homeworks, and only one long written question.
-- A claim in a profile can be chance: 5% of the mixed pairs also get one. The rule also misses many habits.
+- A claim in a profile can be chance. In the class, 3 of 28 pupils get one, and 1.4 do after a shuffle. The rule also misses many habits.
 - No teacher or pupil has used it.
 - The app has no server. Its data file holds the correct answers and the teacher's information.
 

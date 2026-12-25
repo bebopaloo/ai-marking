@@ -301,6 +301,10 @@ Results:
   against 4 of 4 before. Pupils with no planned habit: 1 of 23, against 4 of 23.
 - **Missed:** p03 (two names for one habit) and p05 (science gives its adding other names).
 - **Chance:** 36 of 756 mixed pairs (5%). Of the 28 saved mixed records, 4 get a claim, against 7 before.
+- **Correction (mark-30), after a question from Tim:** a claim about a mixed record is not an error, because two pupils can make the same kind of
+  mistake. Earlier parts of this plan say that each such claim is chance. That is too strong. Mixed pairs give a rate to beat.
+  Real pupils: 3 of 28. After a shuffle of the science papers: 1.4 on average, and 3 or more in 14% of the shuffles. So the class alone
+  does not show that the claims mean something. The 5% limit on mixed records is too strict, and the rule still uses it.
 - **Claude** took no answer away: 34 of 34 show the mistake. A separate check by a larger model agrees on all 34, also the 19 in mixed records.
   So neither reading can see chance.
 - Seven records needed words. Two agents wrote them, and one larger agent checked them. The logs are clean.
@@ -349,6 +353,7 @@ Results:
 
 ## Later
 
+- A limit for the rule that compares real pupils with shuffled ones, in place of 5% of the mixed records.
 - The hidden homework test on real data. Check the terms of TIMSS before any download.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.
