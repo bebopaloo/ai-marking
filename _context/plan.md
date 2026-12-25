@@ -748,6 +748,35 @@ Results:
 - Three of 27 agents used one shell command, and one used the Edit tool. All four reported it. No corrections.
 - Code: `src/marking/vote.py`. Data: `data/vote`. Report: `docs/vote-report.md`.
 
+### A vote of three models (mark-41)
+
+Question: in mark-40, three readers with the same model (Sonnet) shared their mistakes. Do three different models share them too?
+If they do, the mistakes come from the answers of the pupils. If not, they come from the model.
+
+Design, fixed before any new Claude run:
+
+1. **The same pupils:** the 202 of mark-40, 126 with a wrong idea and 76 careless.
+2. **Three models:** Claude Haiku 5.5, Sonnet 5.6 and Opus 5.6. Haiku and Opus each read every pupil once, with exactly the instructions of mark-40.
+   Each divides the pupils into new sets. That is 18 agents. For Sonnet we use the three saved rounds of mark-40.
+3. **The mixed vote** uses one reader of each model. We make it three times, once with each Sonnet round, and take the mean.
+4. **Ways to decide:** each model alone, three Sonnet readers who all agree (mark-40), the mixed vote with two of three, and the mixed vote with all three.
+   Each model alone also gets a score with the rule of two wrong answers.
+5. **Scores:** *false ideas* and *ideas found*, as in mark-40.
+
+**Pass rule**, for the mixed vote with *all three*. It is the rule of mark-40, so we can compare the two votes. All of these must hold:
+- At most 5% of the careless pupils get a false idea.
+- The vote loses at most 10 points of the ideas found, against one Sonnet reader.
+- The vote removes false ideas against one Sonnet reader: the 95% interval does not include zero.
+
+Two more statements, with their conditions fixed now:
+- *Mixing helps* only if the mixed vote gives fewer false ideas than the three Sonnet readers, and the 95% interval does not include zero.
+- *The vote is worth its cost* only if no single model alone gives as few false ideas and also finds as many ideas.
+
+We also report, for each pair of readers, the careless pupils who get a false idea from both, next to the number that we expect by chance.
+
+Limits: we know the Sonnet readings already, so we know what the vote must repair. Haiku and Opus read each pupil only once.
+All three models are from the same company, and can share training data. Sonnet played the pupils. The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
