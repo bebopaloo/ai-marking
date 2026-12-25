@@ -1,0 +1,8688 @@
+{
+ "model": "claude-sonnet-5-6",
+ "corrected": 0,
+ "dropped": [
+  "mean: sum([a, b, c, d, e]) / ((a > 0) + (b > 0) + (c > 0) + (d > 0) + (e > 0))",
+  "gradient: (t - abs(q)) / (s - abs(p))"
+ ],
+ "hidden": {
+  "order": [
+   {
+    "a": "7",
+    "b": "5",
+    "c": "-6"
+   },
+   {
+    "a": "6",
+    "b": "-3",
+    "c": "1"
+   },
+   {
+    "a": "-2",
+    "b": "-2",
+    "c": "-4"
+   }
+  ],
+  "add_fractions": [
+   {
+    "a": "5",
+    "b": "7",
+    "c": "3",
+    "d": "6"
+   },
+   {
+    "a": "2",
+    "b": "8",
+    "c": "2",
+    "d": "9"
+   },
+   {
+    "a": "3",
+    "b": "9",
+    "c": "2",
+    "d": "5"
+   }
+  ],
+  "subtract": [
+   {
+    "a": "-11",
+    "b": "4"
+   },
+   {
+    "a": "10",
+    "b": "5"
+   },
+   {
+    "a": "7",
+    "b": "-3"
+   }
+  ],
+  "equation": [
+   {
+    "a": "7",
+    "b": "10",
+    "c": "5",
+    "d": "12"
+   },
+   {
+    "a": "9",
+    "b": "17",
+    "c": "7",
+    "d": "19"
+   },
+   {
+    "a": "4",
+    "b": "3",
+    "c": "3",
+    "d": "17"
+   }
+  ],
+  "volume": [
+   {
+    "n": "5",
+    "w": "10",
+    "h": "8"
+   },
+   {
+    "n": "5",
+    "w": "8",
+    "h": "5"
+   },
+   {
+    "n": "7",
+    "w": "4",
+    "h": "8"
+   }
+  ],
+  "ratio": [
+   {
+    "t": "39",
+    "a": "1",
+    "b": "2"
+   },
+   {
+    "t": "100",
+    "a": "3",
+    "b": "2"
+   },
+   {
+    "t": "42",
+    "a": "6",
+    "b": "1"
+   }
+  ],
+  "recipe": [
+   {
+    "n": "5",
+    "g": "170",
+    "m": "2"
+   },
+   {
+    "n": "3",
+    "g": "135",
+    "m": "12"
+   },
+   {
+    "n": "7",
+    "g": "315",
+    "m": "3"
+   }
+  ],
+  "triangle": [
+   {
+    "b": "7",
+    "h": "4"
+   },
+   {
+    "b": "13",
+    "h": "6"
+   },
+   {
+    "b": "10",
+    "h": "6"
+   }
+  ],
+  "squares": [
+   {
+    "a": "10",
+    "b": "2"
+   },
+   {
+    "a": "11",
+    "b": "5"
+   },
+   {
+    "a": "5",
+    "b": "2"
+   }
+  ],
+  "substitute": [
+   {
+    "a": "7",
+    "b": "4",
+    "k": "3"
+   },
+   {
+    "a": "2",
+    "b": "11",
+    "k": "4"
+   },
+   {
+    "a": "9",
+    "b": "10",
+    "k": "8"
+   }
+  ],
+  "mean": [
+   {
+    "a": "13",
+    "b": "10",
+    "c": "2",
+    "d": "15",
+    "e": "10"
+   },
+   {
+    "a": "13",
+    "b": "11",
+    "c": "9",
+    "d": "8",
+    "e": "9"
+   },
+   {
+    "a": "10",
+    "b": "6",
+    "c": "1",
+    "d": "7",
+    "e": "1"
+   }
+  ],
+  "nth_term": [
+   {
+    "a": "15",
+    "d": "-1"
+   },
+   {
+    "a": "5",
+    "d": "7"
+   },
+   {
+    "a": "8",
+    "d": "5"
+   }
+  ],
+  "gradient": [
+   {
+    "p": "9",
+    "q": "5",
+    "s": "4",
+    "t": "7"
+   },
+   {
+    "p": "6",
+    "q": "8",
+    "s": "10",
+    "t": "3"
+   },
+   {
+    "p": "4",
+    "q": "10",
+    "s": "5",
+    "t": "7"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "c001",
+   "form": "substitute",
+   "numbers": {
+    "a": "7",
+    "b": "6",
+    "k": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "72"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c002",
+   "form": "equation",
+   "numbers": {
+    "a": "3",
+    "b": "11",
+    "c": "2",
+    "d": "16"
+   },
+   "cause": "drops_x",
+   "answer": [
+    "5/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c003",
+   "form": "recipe",
+   "numbers": {
+    "n": "2",
+    "g": "140",
+    "m": "6"
+   },
+   "cause": "upside",
+   "answer": [
+    "140/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c004",
+   "form": "subtract",
+   "numbers": {
+    "a": "-15",
+    "b": "-14"
+   },
+   "cause": "slip",
+   "answer": [
+    "-29"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c005",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "2",
+    "c": "4",
+    "d": "8"
+   },
+   "cause": "slip",
+   "answer": [
+    "1"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c006",
+   "form": "triangle",
+   "numbers": {
+    "b": "6",
+    "h": "13"
+   },
+   "cause": "no_half",
+   "answer": [
+    "78"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c007",
+   "form": "nth_term",
+   "numbers": {
+    "a": "7",
+    "d": "-4"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "-4"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c008",
+   "form": "equation",
+   "numbers": {
+    "a": "9",
+    "b": "2",
+    "c": "6",
+    "d": "11"
+   },
+   "cause": "slip",
+   "answer": [
+    "2"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c009",
+   "form": "mean",
+   "numbers": {
+    "a": "13",
+    "b": "2",
+    "c": "7",
+    "d": "3",
+    "e": "15"
+   },
+   "cause": "median",
+   "answer": [
+    "7"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c010",
+   "form": "equation",
+   "numbers": {
+    "a": "8",
+    "b": "6",
+    "c": "6",
+    "d": "24"
+   },
+   "cause": "slip",
+   "answer": [
+    "10"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c011",
+   "form": "mean",
+   "numbers": {
+    "a": "7",
+    "b": "1",
+    "c": "12",
+    "d": "13",
+    "e": "12"
+   },
+   "cause": "middle",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c012",
+   "form": "nth_term",
+   "numbers": {
+    "a": "0",
+    "d": "5"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "5"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c013",
+   "form": "volume",
+   "numbers": {
+    "n": "8",
+    "w": "7",
+    "h": "7"
+   },
+   "cause": "slip",
+   "answer": [
+    "329"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c014",
+   "form": "gradient",
+   "numbers": {
+    "p": "7",
+    "q": "0",
+    "s": "1",
+    "t": "7"
+   },
+   "cause": "rise_only",
+   "answer": [
+    "7"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c015",
+   "form": "triangle",
+   "numbers": {
+    "b": "14",
+    "h": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "36"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c016",
+   "form": "nth_term",
+   "numbers": {
+    "a": "5",
+    "d": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "19",
+    "-4"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c017",
+   "form": "recipe",
+   "numbers": {
+    "n": "5",
+    "g": "40",
+    "m": "2"
+   },
+   "cause": "doubles",
+   "answer": [
+    "80"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c018",
+   "form": "ratio",
+   "numbers": {
+    "t": "40",
+    "a": "1",
+    "b": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "9",
+    "30"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c019",
+   "form": "gradient",
+   "numbers": {
+    "p": "10",
+    "q": "0",
+    "s": "1",
+    "t": "5"
+   },
+   "cause": "slip",
+   "answer": [
+    "5"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c020",
+   "form": "gradient",
+   "numbers": {
+    "p": "10",
+    "q": "1",
+    "s": "9",
+    "t": "9"
+   },
+   "cause": "sign",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c021",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "15",
+    "m": "2"
+   },
+   "cause": "doubles",
+   "answer": [
+    "30"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c022",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "8",
+    "c": "4",
+    "d": "10"
+   },
+   "cause": "drops_x",
+   "answer": [
+    "1/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c023",
+   "form": "nth_term",
+   "numbers": {
+    "a": "0",
+    "d": "2"
+   },
+   "cause": "step_only",
+   "answer": [
+    "2",
+    "0"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c024",
+   "form": "order",
+   "numbers": {
+    "a": "3",
+    "b": "-9",
+    "c": "3"
+   },
+   "cause": "product_sign",
+   "answer": [
+    "30"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c025",
+   "form": "triangle",
+   "numbers": {
+    "b": "6",
+    "h": "12"
+   },
+   "cause": "slip",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c026",
+   "form": "gradient",
+   "numbers": {
+    "p": "9",
+    "q": "0",
+    "s": "3",
+    "t": "10"
+   },
+   "cause": "sign",
+   "answer": [
+    "5/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c027",
+   "form": "recipe",
+   "numbers": {
+    "n": "4",
+    "g": "40",
+    "m": "14"
+   },
+   "cause": "additive",
+   "answer": [
+    "50"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c028",
+   "form": "ratio",
+   "numbers": {
+    "t": "65",
+    "a": "4",
+    "b": "1"
+   },
+   "cause": "slip",
+   "answer": [
+    "52",
+    "11"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c029",
+   "form": "order",
+   "numbers": {
+    "a": "-4",
+    "b": "-3",
+    "c": "-9"
+   },
+   "cause": "add_sizes",
+   "answer": [
+    "-31"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c030",
+   "form": "substitute",
+   "numbers": {
+    "a": "2",
+    "b": "11",
+    "k": "9"
+   },
+   "cause": "side_by_side",
+   "answer": [
+    "40"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c031",
+   "form": "substitute",
+   "numbers": {
+    "a": "8",
+    "b": "10",
+    "k": "8"
+   },
+   "cause": "side_by_side",
+   "answer": [
+    "98"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c032",
+   "form": "mean",
+   "numbers": {
+    "a": "5",
+    "b": "11",
+    "c": "11",
+    "d": "15",
+    "e": "3"
+   },
+   "cause": "range",
+   "answer": [
+    "12"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c033",
+   "form": "ratio",
+   "numbers": {
+    "t": "120",
+    "a": "3",
+    "b": "1"
+   },
+   "cause": "one_part",
+   "answer": [
+    "30",
+    "90"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c034",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "1",
+    "b": "6",
+    "c": "5",
+    "d": "10"
+   },
+   "cause": "slip",
+   "answer": [
+    "4/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c035",
+   "form": "ratio",
+   "numbers": {
+    "t": "16",
+    "a": "3",
+    "b": "1"
+   },
+   "cause": "swaps",
+   "answer": [
+    "4",
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c036",
+   "form": "triangle",
+   "numbers": {
+    "b": "4",
+    "h": "4"
+   },
+   "cause": "halves_both",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c037",
+   "form": "squares",
+   "numbers": {
+    "a": "11",
+    "b": "6"
+   },
+   "cause": "subtracts_first",
+   "answer": [
+    "25"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c038",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "2",
+    "d": "10"
+   },
+   "cause": "slip",
+   "answer": [
+    "1/10"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c039",
+   "form": "volume",
+   "numbers": {
+    "n": "9",
+    "w": "10",
+    "h": "6"
+   },
+   "cause": "face_plus",
+   "answer": [
+    "96"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c040",
+   "form": "ratio",
+   "numbers": {
+    "t": "7",
+    "a": "6",
+    "b": "1"
+   },
+   "cause": "slip",
+   "answer": [
+    "1",
+    "6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c041",
+   "form": "triangle",
+   "numbers": {
+    "b": "8",
+    "h": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "6"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c042",
+   "form": "nth_term",
+   "numbers": {
+    "a": "1",
+    "d": "6"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c043",
+   "form": "order",
+   "numbers": {
+    "a": "-8",
+    "b": "2",
+    "c": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "-1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c044",
+   "form": "order",
+   "numbers": {
+    "a": "8",
+    "b": "7",
+    "c": "-7"
+   },
+   "cause": "slip",
+   "answer": [
+    "57"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c045",
+   "form": "triangle",
+   "numbers": {
+    "b": "3",
+    "h": "9"
+   },
+   "cause": "halves_both",
+   "answer": [
+    "27/4"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c046",
+   "form": "nth_term",
+   "numbers": {
+    "a": "1",
+    "d": "1"
+   },
+   "cause": "swapped",
+   "answer": [
+    "1",
+    "1"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c047",
+   "form": "substitute",
+   "numbers": {
+    "a": "6",
+    "b": "3",
+    "k": "9"
+   },
+   "cause": "side_by_side",
+   "answer": [
+    "72"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c048",
+   "form": "volume",
+   "numbers": {
+    "n": "2",
+    "w": "7",
+    "h": "5"
+   },
+   "cause": "one_face",
+   "answer": [
+    "14"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c049",
+   "form": "order",
+   "numbers": {
+    "a": "4",
+    "b": "-2",
+    "c": "8"
+   },
+   "cause": "product_sign",
+   "answer": [
+    "20"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c050",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "315",
+    "m": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "630"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c051",
+   "form": "ratio",
+   "numbers": {
+    "t": "45",
+    "a": "4",
+    "b": "1"
+   },
+   "cause": "divides_each",
+   "answer": [
+    "45/4",
+    "45"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c052",
+   "form": "order",
+   "numbers": {
+    "a": "-2",
+    "b": "5",
+    "c": "-3"
+   },
+   "cause": "first_pair",
+   "answer": [
+    "-13"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c053",
+   "form": "equation",
+   "numbers": {
+    "a": "7",
+    "b": "3",
+    "c": "5",
+    "d": "13"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c054",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "4",
+    "c": "4",
+    "d": "16"
+   },
+   "cause": "slip",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c055",
+   "form": "squares",
+   "numbers": {
+    "a": "11",
+    "b": "9"
+   },
+   "cause": "doubles",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c056",
+   "form": "volume",
+   "numbers": {
+    "n": "2",
+    "w": "2",
+    "h": "10"
+   },
+   "cause": "face_plus",
+   "answer": [
+    "14"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c057",
+   "form": "substitute",
+   "numbers": {
+    "a": "3",
+    "b": "12",
+    "k": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "45"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c058",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "1",
+    "b": "5",
+    "c": "5",
+    "d": "6"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "1/6"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c059",
+   "form": "squares",
+   "numbers": {
+    "a": "8",
+    "b": "5"
+   },
+   "cause": "doubles",
+   "answer": [
+    "6"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c060",
+   "form": "subtract",
+   "numbers": {
+    "a": "-14",
+    "b": "2"
+   },
+   "cause": "sizes",
+   "answer": [
+    "12"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c061",
+   "form": "gradient",
+   "numbers": {
+    "p": "8",
+    "q": "10",
+    "s": "7",
+    "t": "8"
+   },
+   "cause": "slip",
+   "answer": [
+    "-2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c062",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "4",
+    "b": "8",
+    "c": "3",
+    "d": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c063",
+   "form": "triangle",
+   "numbers": {
+    "b": "3",
+    "h": "6"
+   },
+   "cause": "around",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c064",
+   "form": "mean",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "9",
+    "d": "11",
+    "e": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "9"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c065",
+   "form": "squares",
+   "numbers": {
+    "a": "4",
+    "b": "2"
+   },
+   "cause": "doubles",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c066",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "2",
+    "d": "6"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "1/6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c067",
+   "form": "mean",
+   "numbers": {
+    "a": "14",
+    "b": "12",
+    "c": "6",
+    "d": "12",
+    "e": "1"
+   },
+   "cause": "median",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c068",
+   "form": "squares",
+   "numbers": {
+    "a": "7",
+    "b": "1"
+   },
+   "cause": "doubles",
+   "answer": [
+    "12"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c069",
+   "form": "mean",
+   "numbers": {
+    "a": "2",
+    "b": "2",
+    "c": "7",
+    "d": "7",
+    "e": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "14"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c070",
+   "form": "order",
+   "numbers": {
+    "a": "2",
+    "b": "2",
+    "c": "-9"
+   },
+   "cause": "left",
+   "answer": [
+    "-36"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c071",
+   "form": "subtract",
+   "numbers": {
+    "a": "12",
+    "b": "-10"
+   },
+   "cause": "one_minus",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c072",
+   "form": "recipe",
+   "numbers": {
+    "n": "2",
+    "g": "60",
+    "m": "7"
+   },
+   "cause": "one_person",
+   "answer": [
+    "30"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c073",
+   "form": "nth_term",
+   "numbers": {
+    "a": "-1",
+    "d": "8"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "8"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c074",
+   "form": "volume",
+   "numbers": {
+    "n": "3",
+    "w": "6",
+    "h": "4"
+   },
+   "cause": "slip",
+   "answer": [
+    "71"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c075",
+   "form": "gradient",
+   "numbers": {
+    "p": "0",
+    "q": "9",
+    "s": "7",
+    "t": "10"
+   },
+   "cause": "slip",
+   "answer": [
+    "2/7"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c076",
+   "form": "triangle",
+   "numbers": {
+    "b": "14",
+    "h": "5"
+   },
+   "cause": "around",
+   "answer": [
+    "38"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c077",
+   "form": "order",
+   "numbers": {
+    "a": "7",
+    "b": "9",
+    "c": "-2"
+   },
+   "cause": "first_pair",
+   "answer": [
+    "61"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c078",
+   "form": "squares",
+   "numbers": {
+    "a": "12",
+    "b": "10"
+   },
+   "cause": "subtracts_first",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c079",
+   "form": "volume",
+   "numbers": {
+    "n": "8",
+    "w": "2",
+    "h": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "16"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c080",
+   "form": "substitute",
+   "numbers": {
+    "a": "7",
+    "b": "6",
+    "k": "6"
+   },
+   "cause": "adds",
+   "answer": [
+    "19"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c081",
+   "form": "volume",
+   "numbers": {
+    "n": "9",
+    "w": "6",
+    "h": "2"
+   },
+   "cause": "edges",
+   "answer": [
+    "68"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c082",
+   "form": "order",
+   "numbers": {
+    "a": "3",
+    "b": "-9",
+    "c": "4"
+   },
+   "cause": "add_sizes",
+   "answer": [
+    "39"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c083",
+   "form": "nth_term",
+   "numbers": {
+    "a": "7",
+    "d": "7"
+   },
+   "cause": "slip",
+   "answer": [
+    "7",
+    "7"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c084",
+   "form": "nth_term",
+   "numbers": {
+    "a": "4",
+    "d": "-4"
+   },
+   "cause": "step_only",
+   "answer": [
+    "-4",
+    "0"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c085",
+   "form": "mean",
+   "numbers": {
+    "a": "13",
+    "b": "8",
+    "c": "3",
+    "d": "14",
+    "e": "7"
+   },
+   "cause": "median",
+   "answer": [
+    "8"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c086",
+   "form": "gradient",
+   "numbers": {
+    "p": "2",
+    "q": "9",
+    "s": "1",
+    "t": "7"
+   },
+   "cause": "rise_only",
+   "answer": [
+    "-2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c087",
+   "form": "nth_term",
+   "numbers": {
+    "a": "-2",
+    "d": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "2",
+    "-5"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c088",
+   "form": "recipe",
+   "numbers": {
+    "n": "2",
+    "g": "370",
+    "m": "4"
+   },
+   "cause": "no_divide",
+   "answer": [
+    "1480"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c089",
+   "form": "equation",
+   "numbers": {
+    "a": "9",
+    "b": "14",
+    "c": "8",
+    "d": "4"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "18"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c090",
+   "form": "squares",
+   "numbers": {
+    "a": "12",
+    "b": "2"
+   },
+   "cause": "adds",
+   "answer": [
+    "148"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c091",
+   "form": "volume",
+   "numbers": {
+    "n": "3",
+    "w": "9",
+    "h": "4"
+   },
+   "cause": "edges",
+   "answer": [
+    "64"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c092",
+   "form": "substitute",
+   "numbers": {
+    "a": "6",
+    "b": "9",
+    "k": "3"
+   },
+   "cause": "adds_first",
+   "answer": [
+    "72"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c093",
+   "form": "triangle",
+   "numbers": {
+    "b": "12",
+    "h": "6"
+   },
+   "cause": "halves_both",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c094",
+   "form": "substitute",
+   "numbers": {
+    "a": "7",
+    "b": "3",
+    "k": "8"
+   },
+   "cause": "multiplies_all",
+   "answer": [
+    "168"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c095",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "270",
+    "m": "9"
+   },
+   "cause": "upside",
+   "answer": [
+    "90"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c096",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "330",
+    "m": "16"
+   },
+   "cause": "one_each",
+   "answer": [
+    "440"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c097",
+   "form": "squares",
+   "numbers": {
+    "a": "9",
+    "b": "7"
+   },
+   "cause": "subtracts_first",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c098",
+   "form": "volume",
+   "numbers": {
+    "n": "4",
+    "w": "2",
+    "h": "2"
+   },
+   "cause": "adds",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c099",
+   "form": "mean",
+   "numbers": {
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "d": "1",
+    "e": "11"
+   },
+   "cause": "slip",
+   "answer": [
+    "8"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c100",
+   "form": "equation",
+   "numbers": {
+    "a": "4",
+    "b": "3",
+    "c": "3",
+    "d": "11"
+   },
+   "cause": "adds_both",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c101",
+   "form": "gradient",
+   "numbers": {
+    "p": "2",
+    "q": "5",
+    "s": "8",
+    "t": "0"
+   },
+   "cause": "slip",
+   "answer": [
+    "-1/2"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c102",
+   "form": "squares",
+   "numbers": {
+    "a": "8",
+    "b": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c103",
+   "form": "squares",
+   "numbers": {
+    "a": "9",
+    "b": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "75"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c104",
+   "form": "squares",
+   "numbers": {
+    "a": "7",
+    "b": "5"
+   },
+   "cause": "slip",
+   "answer": [
+    "42"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c105",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "10",
+    "c": "4",
+    "d": "8"
+   },
+   "cause": "tops_bottoms",
+   "answer": [
+    "1/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c106",
+   "form": "gradient",
+   "numbers": {
+    "p": "4",
+    "q": "2",
+    "s": "2",
+    "t": "4"
+   },
+   "cause": "rise_only",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c107",
+   "form": "mean",
+   "numbers": {
+    "a": "13",
+    "b": "7",
+    "c": "10",
+    "d": "2",
+    "e": "3"
+   },
+   "cause": "range",
+   "answer": [
+    "11"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c108",
+   "form": "subtract",
+   "numbers": {
+    "a": "7",
+    "b": "-15"
+   },
+   "cause": "slip",
+   "answer": [
+    "21"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c109",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "6",
+    "c": "2",
+    "d": "5"
+   },
+   "cause": "slip",
+   "answer": [
+    "2/15"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c110",
+   "form": "equation",
+   "numbers": {
+    "a": "5",
+    "b": "7",
+    "c": "4",
+    "d": "26"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "33"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c111",
+   "form": "triangle",
+   "numbers": {
+    "b": "6",
+    "h": "3"
+   },
+   "cause": "no_half",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c112",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "6",
+    "c": "2",
+    "d": "7"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "2/21"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c113",
+   "form": "volume",
+   "numbers": {
+    "n": "8",
+    "w": "3",
+    "h": "4"
+   },
+   "cause": "one_face",
+   "answer": [
+    "24"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c114",
+   "form": "volume",
+   "numbers": {
+    "n": "2",
+    "w": "2",
+    "h": "2"
+   },
+   "cause": "face_plus",
+   "answer": [
+    "6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c115",
+   "form": "mean",
+   "numbers": {
+    "a": "14",
+    "b": "12",
+    "c": "12",
+    "d": "12",
+    "e": "15"
+   },
+   "cause": "slip",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c116",
+   "form": "ratio",
+   "numbers": {
+    "t": "110",
+    "a": "4",
+    "b": "1"
+   },
+   "cause": "swaps",
+   "answer": [
+    "22",
+    "88"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c117",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "2",
+    "d": "5"
+   },
+   "cause": "tops_only",
+   "answer": [
+    "1/5"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c118",
+   "form": "subtract",
+   "numbers": {
+    "a": "-3",
+    "b": "-1"
+   },
+   "cause": "keeps_minus",
+   "answer": [
+    "-4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c119",
+   "form": "mean",
+   "numbers": {
+    "a": "15",
+    "b": "7",
+    "c": "8",
+    "d": "13",
+    "e": "2"
+   },
+   "cause": "range",
+   "answer": [
+    "13"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c120",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "360",
+    "m": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "120"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c121",
+   "form": "substitute",
+   "numbers": {
+    "a": "3",
+    "b": "8",
+    "k": "6"
+   },
+   "cause": "adds_first",
+   "answer": [
+    "42"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c122",
+   "form": "squares",
+   "numbers": {
+    "a": "6",
+    "b": "4"
+   },
+   "cause": "slip",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c123",
+   "form": "gradient",
+   "numbers": {
+    "p": "4",
+    "q": "10",
+    "s": "6",
+    "t": "5"
+   },
+   "cause": "sign",
+   "answer": [
+    "5/2"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c124",
+   "form": "recipe",
+   "numbers": {
+    "n": "5",
+    "g": "120",
+    "m": "13"
+   },
+   "cause": "slip",
+   "answer": [
+    "314"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c125",
+   "form": "triangle",
+   "numbers": {
+    "b": "8",
+    "h": "8"
+   },
+   "cause": "slip",
+   "answer": [
+    "16"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c126",
+   "form": "ratio",
+   "numbers": {
+    "t": "81",
+    "a": "2",
+    "b": "1"
+   },
+   "cause": "slip",
+   "answer": [
+    "27",
+    "54"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c127",
+   "form": "order",
+   "numbers": {
+    "a": "6",
+    "b": "-3",
+    "c": "4"
+   },
+   "cause": "add_sizes",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c128",
+   "form": "substitute",
+   "numbers": {
+    "a": "2",
+    "b": "2",
+    "k": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c129",
+   "form": "triangle",
+   "numbers": {
+    "b": "5",
+    "h": "5"
+   },
+   "cause": "adds",
+   "answer": [
+    "10"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c130",
+   "form": "substitute",
+   "numbers": {
+    "a": "4",
+    "b": "2",
+    "k": "2"
+   },
+   "cause": "adds_first",
+   "answer": [
+    "16"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c131",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "10",
+    "c": "2",
+    "d": "7"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "2/35"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c132",
+   "form": "ratio",
+   "numbers": {
+    "t": "36",
+    "a": "1",
+    "b": "5"
+   },
+   "cause": "first_then_rest",
+   "answer": [
+    "36",
+    "0"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c133",
+   "form": "subtract",
+   "numbers": {
+    "a": "9",
+    "b": "-4"
+   },
+   "cause": "one_minus",
+   "answer": [
+    "5"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c134",
+   "form": "subtract",
+   "numbers": {
+    "a": "-9",
+    "b": "-11"
+   },
+   "cause": "one_minus",
+   "answer": [
+    "-20"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c135",
+   "form": "equation",
+   "numbers": {
+    "a": "7",
+    "b": "6",
+    "c": "5",
+    "d": "22"
+   },
+   "cause": "subtracts",
+   "answer": [
+    "14"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c136",
+   "form": "subtract",
+   "numbers": {
+    "a": "3",
+    "b": "12"
+   },
+   "cause": "slip",
+   "answer": [
+    "1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c137",
+   "form": "order",
+   "numbers": {
+    "a": "9",
+    "b": "-9",
+    "c": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "27"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c138",
+   "form": "recipe",
+   "numbers": {
+    "n": "5",
+    "g": "360",
+    "m": "13"
+   },
+   "cause": "slip",
+   "answer": [
+    "935"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c139",
+   "form": "subtract",
+   "numbers": {
+    "a": "-13",
+    "b": "-15"
+   },
+   "cause": "slip",
+   "answer": [
+    "-28"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c140",
+   "form": "nth_term",
+   "numbers": {
+    "a": "10",
+    "d": "-1"
+   },
+   "cause": "step_only",
+   "answer": [
+    "-1",
+    "0"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c141",
+   "form": "mean",
+   "numbers": {
+    "a": "4",
+    "b": "11",
+    "c": "2",
+    "d": "9",
+    "e": "9"
+   },
+   "cause": "median",
+   "answer": [
+    "9"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c142",
+   "form": "order",
+   "numbers": {
+    "a": "6",
+    "b": "-1",
+    "c": "-9"
+   },
+   "cause": "slip",
+   "answer": [
+    "14"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c143",
+   "form": "subtract",
+   "numbers": {
+    "a": "13",
+    "b": "-9"
+   },
+   "cause": "keeps_minus",
+   "answer": [
+    "-22"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c144",
+   "form": "ratio",
+   "numbers": {
+    "t": "108",
+    "a": "7",
+    "b": "2"
+   },
+   "cause": "swaps",
+   "answer": [
+    "24",
+    "84"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c145",
+   "form": "gradient",
+   "numbers": {
+    "p": "1",
+    "q": "0",
+    "s": "4",
+    "t": "4"
+   },
+   "cause": "last_point",
+   "answer": [
+    "1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c146",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "5",
+    "b": "10",
+    "c": "1",
+    "d": "3"
+   },
+   "cause": "tops_bottoms",
+   "answer": [
+    "6/13"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c147",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "5",
+    "c": "4",
+    "d": "19"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c148",
+   "form": "substitute",
+   "numbers": {
+    "a": "8",
+    "b": "6",
+    "k": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "53"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c149",
+   "form": "nth_term",
+   "numbers": {
+    "a": "3",
+    "d": "-3"
+   },
+   "cause": "slip",
+   "answer": [
+    "-3",
+    "0"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c150",
+   "form": "volume",
+   "numbers": {
+    "n": "5",
+    "w": "2",
+    "h": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "10"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c151",
+   "form": "gradient",
+   "numbers": {
+    "p": "8",
+    "q": "4",
+    "s": "5",
+    "t": "5"
+   },
+   "cause": "sign",
+   "answer": [
+    "1/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c152",
+   "form": "ratio",
+   "numbers": {
+    "t": "60",
+    "a": "7",
+    "b": "3"
+   },
+   "cause": "divides_each",
+   "answer": [
+    "60/7",
+    "20"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c153",
+   "form": "ratio",
+   "numbers": {
+    "t": "72",
+    "a": "5",
+    "b": "1"
+   },
+   "cause": "one_part",
+   "answer": [
+    "12",
+    "60"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c154",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "4",
+    "b": "7",
+    "c": "6",
+    "d": "10"
+   },
+   "cause": "larger_bottom",
+   "answer": [
+    "1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c155",
+   "form": "subtract",
+   "numbers": {
+    "a": "-9",
+    "b": "8"
+   },
+   "cause": "makes_plus",
+   "answer": [
+    "17"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c156",
+   "form": "subtract",
+   "numbers": {
+    "a": "1",
+    "b": "5"
+   },
+   "cause": "makes_plus",
+   "answer": [
+    "6"
+   ],
+   "doubt": false
+  }
+ ],
+ "lists": [
+  {
+   "form": "order",
+   "correct": "a + b * c",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil works from left to right and adds before multiplying.",
+     "code": "(a + b) * c"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil makes every product positive.",
+     "code": "a + abs(b * c)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil makes the product negative if either factor is negative.",
+     "code": "a + (-abs(b * c) if b < 0 or c < 0 else abs(b * c))"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil ignores all the negative signs.",
+     "code": "abs(a) + abs(b) * abs(c)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil gives the product the wrong sign.",
+     "code": "a - b * c"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil adds all three numbers.",
+     "code": "a + b + c"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil multiplies the first two numbers and then adds the third.",
+     "code": "a * b + c"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the sizes and keeps the sign of the larger part.",
+     "code": "(abs(a) + abs(b * c)) * (1 if (a if abs(a) > abs(b * c) else b * c) > 0 else -1)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil drops the negative sign from the answer.",
+     "code": "abs(a + b * c)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil multiplies all three numbers.",
+     "code": "a * b * c"
+    }
+   ]
+  },
+  {
+   "form": "subtract",
+   "correct": "a - b",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil ignores the negative sign on the second number.",
+     "code": "a - abs(b)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the two numbers.",
+     "code": "a + b"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil takes the smaller number from the larger number.",
+     "code": "abs(a - b)"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil ignores both signs and subtracts.",
+     "code": "abs(a) - abs(b)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil ignores both signs and adds.",
+     "code": "abs(a) + abs(b)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil subtracts in the reverse order.",
+     "code": "b - a"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil adds the sizes and makes the answer negative.",
+     "code": "-(abs(a) + abs(b))"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil finds the difference between the sizes and makes it positive.",
+     "code": "abs(abs(a) - abs(b))"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil finds the difference and makes it negative.",
+     "code": "-abs(a - b)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil ignores the negative sign on the first number.",
+     "code": "abs(a) - b"
+    }
+   ]
+  },
+  {
+   "form": "volume",
+   "correct": "n * w * h",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the three lengths.",
+     "code": "n + w + h"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil works out the surface area.",
+     "code": "2 * (n * w + n * h + w * h)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil multiplies only the length and the width.",
+     "code": "n * w"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds the areas of three faces.",
+     "code": "n * w + n * h + w * h"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil adds the lengths of all twelve edges.",
+     "code": "4 * (n + w + h)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil multiplies the length by the width and then adds the height.",
+     "code": "n * w + h"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil adds the length and the width and then multiplies by the height.",
+     "code": "(n + w) * h"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil works out the perimeter of the base.",
+     "code": "2 * (n + w)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil halves the product, as for a triangle.",
+     "code": "n * w * h / 2"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil adds the length to the product of the width and the height.",
+     "code": "n + w * h"
+    }
+   ]
+  },
+  {
+   "form": "recipe",
+   "correct": "g / n * m",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the difference in people to the flour.",
+     "code": "g + (m - n)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil multiplies the flour by the new number of people.",
+     "code": "g * m"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil stops at the amount for one person.",
+     "code": "g / n"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil turns the ratio upside down.",
+     "code": "g / m * n"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil uses only whole batches of the recipe.",
+     "code": "g * (m // n)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil doubles for more people and halves for fewer people.",
+     "code": "g * 2 if m > n else g / 2"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil multiplies the flour by the difference in people.",
+     "code": "g * abs(m - n)"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the new number of people to the flour.",
+     "code": "g + m"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil multiplies the flour by the old number of people.",
+     "code": "g * n"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil divides the flour by the new number of people.",
+     "code": "g / m"
+    }
+   ]
+  },
+  {
+   "form": "squares",
+   "correct": "a ** 2 - b ** 2",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil doubles each number instead of squaring it.",
+     "code": "2 * a - 2 * b"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil subtracts first and then squares.",
+     "code": "(a - b) ** 2"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil ignores the squares.",
+     "code": "a - b"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds the two squares.",
+     "code": "a ** 2 + b ** 2"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil squares the first number but doubles the second number.",
+     "code": "a ** 2 - 2 * b"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil squares only the first number.",
+     "code": "a ** 2 - b"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil squares only the second number.",
+     "code": "a - b ** 2"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the numbers and then squares.",
+     "code": "(a + b) ** 2"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil uses each number as the power of 2.",
+     "code": "2 ** a - 2 ** b"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil adds the numbers and ignores the squares.",
+     "code": "a + b"
+    }
+   ]
+  },
+  {
+   "form": "mean",
+   "correct": "sum([a, b, c, d, e]) / 5",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil finds the median.",
+     "code": "median([a, b, c, d, e])"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the numbers and does not divide.",
+     "code": "sum([a, b, c, d, e])"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil finds the mode.",
+     "code": "mode([a, b, c, d, e])"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil finds the range.",
+     "code": "max([a, b, c, d, e]) - min([a, b, c, d, e])"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil takes the middle number without putting the list in order.",
+     "code": "c"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil divides only the last number by 5.",
+     "code": "a + b + c + d + e / 5"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil takes halfway between the smallest and the largest numbers.",
+     "code": "(max([a, b, c, d, e]) + min([a, b, c, d, e])) / 2"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil divides the total by 4.",
+     "code": "sum([a, b, c, d, e]) / 4"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil divides the total by 2.",
+     "code": "sum([a, b, c, d, e]) / 2"
+    }
+   ]
+  },
+  {
+   "form": "gradient",
+   "correct": "(t - q) / (s - p)",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil divides the change in x by the change in y.",
+     "code": "(s - p) / (t - q)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil subtracts the points in opposite orders for y and x.",
+     "code": "(q - t) / (s - p)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil gives only the change in y.",
+     "code": "t - q"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds the coordinates instead of subtracting them.",
+     "code": "(t + q) / (s + p)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil divides y by x for the second point.",
+     "code": "t / s"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil divides y by x for the first point.",
+     "code": "q / p"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil subtracts x from y inside each point and divides the results.",
+     "code": "(t - s) / (q - p)"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil makes the gradient positive.",
+     "code": "abs((t - q) / (s - p))"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil gives the change in y minus the change in x.",
+     "code": "(t - q) - (s - p)"
+    }
+   ]
+  },
+  {
+   "form": "add_fractions",
+   "correct": "a/b + c/d",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the tops and adds the bottoms.",
+     "code": "(a+c)/(b+d)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil multiplies the bottoms but adds the tops without a change.",
+     "code": "(a+c)/(b*d)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil adds the tops and uses the larger bottom.",
+     "code": "(a+c)/max(b,d)"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil multiplies the two fractions.",
+     "code": "(a*c)/(b*d)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil cross-multiplies for the top but adds the bottoms.",
+     "code": "(a*d+c*b)/(b+d)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil multiplies each top by its own bottom.",
+     "code": "(a*b+c*d)/(b*d)"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil changes only the first top to the common bottom.",
+     "code": "(a*d+c)/(b*d)"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the tops and uses the smaller bottom.",
+     "code": "(a+c)/min(b,d)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil changes only the second top to the common bottom.",
+     "code": "(a+c*b)/(b*d)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil cross-multiplies and adds but leaves out the bottom.",
+     "code": "a*d+c*b"
+    }
+   ]
+  },
+  {
+   "form": "equation",
+   "correct": "(d-b)/(a-c)",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the number terms when they move one across.",
+     "code": "(d+b)/(a-c)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the x terms when they move one across.",
+     "code": "(d-b)/(a+c)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil subtracts the number terms in the wrong order.",
+     "code": "(b-d)/(a-c)"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds both the x terms and the number terms.",
+     "code": "(d+b)/(a+c)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil stops before they divide.",
+     "code": "d-b"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil divides the x number by the other number.",
+     "code": "(a-c)/(d-b) if d != b else 0"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil ignores the x term on the right.",
+     "code": "(d-b)/a"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil subtracts the x number instead of a division.",
+     "code": "(d-b)-(a-c)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil ignores the number on the left.",
+     "code": "d/(a-c)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil puts each side together as one term and divides.",
+     "code": "(c+d)/(a+b)"
+    }
+   ]
+  },
+  {
+   "form": "ratio",
+   "correct": "[t*a/(a+b), t*b/(a+b)]",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil divides the total by each number in the ratio.",
+     "code": "[t/a, t/b]"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil gives the correct shares in the wrong order.",
+     "code": "[t*b/(a+b), t*a/(a+b)]"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil divides by the first number and gives the rest as the second share.",
+     "code": "[t/a, t-t/a]"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil uses the ratio as the fraction a over b for the first share.",
+     "code": "[t*a/b, t-t*a/b]"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil halves the total and ignores the ratio.",
+     "code": "[t/2, t/2]"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil multiplies the total by each number.",
+     "code": "[t*a, t*b]"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil takes each number away from the total.",
+     "code": "[t-a, t-b]"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil finds one part and stops.",
+     "code": "[t/(a+b), t/(a+b)]"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil makes the difference of the shares equal to the difference of the numbers.",
+     "code": "[(t+a-b)/2, (t-a+b)/2]"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil divides by 10 and multiplies by each number.",
+     "code": "[t*a/10, t*b/10]"
+    }
+   ]
+  },
+  {
+   "form": "triangle",
+   "correct": "b*h/2",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil multiplies the base by the height and does not halve.",
+     "code": "b*h"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the base and the height.",
+     "code": "b+h"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil adds the base and the height, then halves.",
+     "code": "(b+h)/2"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil finds the perimeter of a rectangle.",
+     "code": "2*(b+h)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil multiplies the base by the height, then doubles.",
+     "code": "2*b*h"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil halves both the base and the height.",
+     "code": "b*h/4"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil divides the product by 3.",
+     "code": "b*h/3"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil halves only the base and then adds the height.",
+     "code": "b/2+h"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil halves only the height and then adds the base.",
+     "code": "b+h/2"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil adds three sides and uses the base two times.",
+     "code": "2*b+h"
+    }
+   ]
+  },
+  {
+   "form": "substitute",
+   "correct": "a*k+b",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil writes the value of x next to the number as digits.",
+     "code": "a*(10 if k < 10 else 100)+k+b"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the number to x instead of a multiplication.",
+     "code": "a+k+b"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil adds a and b first, then multiplies by x.",
+     "code": "(a+b)*k"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil leaves out the number at the end.",
+     "code": "a*k"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil adds x and b first, then multiplies.",
+     "code": "a*(k+b)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil ignores x and adds the two numbers.",
+     "code": "a+b"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil multiplies all three numbers.",
+     "code": "a*k*b"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil multiplies x by the wrong number.",
+     "code": "a+b*k"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil subtracts b instead of an addition.",
+     "code": "a*k-b"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil uses a power instead of a multiplication.",
+     "code": "a**k+b"
+    }
+   ]
+  },
+  {
+   "form": "nth_term",
+   "correct": "[d, a-d]",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil puts the first term as the number alone.",
+     "code": "[d, a]"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil writes the step as n plus the step.",
+     "code": "[1, d]"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil gives only the step times n.",
+     "code": "[d, 0]"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil puts the first term in front of n and the step alone.",
+     "code": "[a, d]"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil adds the step to the first term.",
+     "code": "[d, a+d]"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil subtracts the first term from the step.",
+     "code": "[d, d-a]"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil drops the minus sign of the step.",
+     "code": "[abs(d), a-abs(d)]"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil finds the step in the wrong direction.",
+     "code": "[-d, a+d]"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil swaps the two correct numbers.",
+     "code": "[a-d, d]"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil puts the first term in front of n and then the step minus it.",
+     "code": "[a, d-a]"
+    }
+   ]
+  }
+ ],
+ "choices": {
+  "name or ask": [
+   {
+    "item": "c001",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip: the pupil wrote the digits of 27 in the wrong order.",
+    "predictions": [
+     "25",
+     "19",
+     "82"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c002",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil ignores the x term on the right, then solves 3x + 11 = 16.",
+    "predictions": [
+     "2/7",
+     "2/9",
+     "7/2"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c003",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil scales the wrong way: multiplies by the old number of people and divides by the new number.",
+    "predictions": [
+     "425",
+     "33.75",
+     "735"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c004",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil ignores the minus sign on the second number, so subtracts 14 instead of −14.",
+    "predictions": [
+     "−15",
+     "5",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c005",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil moves terms across the equals sign and does not change their signs.",
+    "predictions": [
+     "11/6",
+     "9/4",
+     "20/7"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c006",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies base by height and does not halve.",
+    "predictions": [
+     "28",
+     "78",
+     "60"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c007",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes the step between terms as 'n + step' for the nth term.",
+    "predictions": [
+     "n − 1",
+     "n + 7",
+     "n + 5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c008",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the working, with the method known.",
+    "predictions": [
+     "1",
+     "1",
+     "14"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c009",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives the median instead of the mean.",
+    "predictions": [
+     "10",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c010",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip and knows the method.",
+    "predictions": [
+     "1",
+     "1",
+     "14"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c011",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the median.",
+     "The pupil gives the mode.",
+     "The pupil gives the middle number of the list without sorting it.",
+     "The pupil gives the range."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "3",
+     "c": "16",
+     "d": "7",
+     "e": "21"
+    }
+   },
+   {
+    "item": "c012",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes n plus the step between terms as the nth term.",
+    "predictions": [
+     "n − 1",
+     "n + 7",
+     "n + 5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c013",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip: the pupil wrote the digits of 392 in the wrong order.",
+    "predictions": [
+     "400",
+     "200",
+     "224"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c014",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives only the change in y and does not divide by the change in x.",
+     "The pupil divides y by x for the second point.",
+     "A single slip."
+    ],
+    "numbers": {
+     "p": "3",
+     "q": "4",
+     "s": "5",
+     "t": "11"
+    }
+   },
+   {
+    "item": "c015",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip: the pupil wrote the digits of 63 in the wrong order.",
+    "predictions": [
+     "14",
+     "39",
+     "30"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c016",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip and wrote 19n for 9n.",
+    "predictions": [
+     "−n + 16",
+     "7n − 2",
+     "5n + 3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c017",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the given amount by the new number of people without first finding the amount for one.",
+    "predictions": [
+     "340",
+     "1620",
+     "945"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c018",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first share.",
+    "predictions": [
+     "13 and 26",
+     "60 and 40",
+     "36 and 6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c019",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives only the change in y as the gradient.",
+     "The pupil divides a y value or the change in y by the x coordinate of the second point.",
+     "The pupil knows the method and made a single slip."
+    ],
+    "numbers": {
+     "p": "2",
+     "q": "3",
+     "s": "6",
+     "t": "11"
+    }
+   },
+   {
+    "item": "c020",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil loses the negative sign every time, by taking differences as positive or in mixed order.",
+     "A single slip with the sign."
+    ],
+    "numbers": {
+     "p": "7",
+     "q": "3",
+     "s": "3",
+     "t": "11"
+    }
+   },
+   {
+    "item": "c021",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the given amount by the new number of people.",
+    "predictions": [
+     "340",
+     "1620",
+     "945"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c022",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil subtracts the numbers but divides by the left x coefficient only, and ignores the x term on the right.",
+    "predictions": [
+     "2/7",
+     "2/9",
+     "7/2"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c023",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes only the step times n and leaves out the constant.",
+     "The pupil writes the step times n plus the first term."
+    ],
+    "numbers": {
+     "a": "7",
+     "d": "3"
+    }
+   },
+   {
+    "item": "c024",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil thinks a negative number times a positive number is positive.",
+     "The pupil ignores minus signs.",
+     "The pupil made a single sign slip."
+    ],
+    "numbers": {
+     "a": "−4",
+     "b": "7",
+     "c": "−5"
+    }
+   },
+   {
+    "item": "c025",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the base and the height.",
+     "The pupil halves both the base and the height before multiplying."
+    ],
+    "numbers": {
+     "b": "8",
+     "h": "14"
+    }
+   },
+   {
+    "item": "c026",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil loses the negative sign every time, by positive differences or a mixed order of subtraction.",
+     "The pupil knows the method and dropped the sign once."
+    ],
+    "numbers": {
+     "p": "2",
+     "q": "11",
+     "s": "7",
+     "t": "3"
+    }
+   },
+   {
+    "item": "c027",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the difference in people to the grams.",
+    "predictions": [
+     "167",
+     "144",
+     "311"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c028",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the subtraction or multiplication for the second share.",
+    "predictions": [
+     "13 and 26",
+     "60 and 40",
+     "36 and 6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c029",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil thinks that a negative times a negative is negative.",
+    "predictions": [
+     "−23",
+     "3",
+     "−10"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c030",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes the value of x next to the coefficient as digits, so 2x is 29.",
+     "The pupil adds the constant to x first, then multiplies by the coefficient."
+    ],
+    "numbers": {
+     "a": "7",
+     "b": "5",
+     "k": "3"
+    }
+   },
+   {
+    "item": "c031",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes the value of x next to the coefficient as digits instead of multiplying.",
+    "predictions": [
+     "77",
+     "35",
+     "108"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c032",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil finds the range instead of the mean.",
+    "predictions": [
+     "13",
+     "5",
+     "9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c033",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the shares in the wrong order every time, for example the smaller share first.",
+     "The pupil knows the method and swapped the shares once."
+    ],
+    "numbers": {
+     "t": "50",
+     "a": "7",
+     "b": "3"
+    }
+   },
+   {
+    "item": "c034",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil cross-multiplies the tops but puts them over the lowest common denominator.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "4",
+     "c": "5",
+     "d": "6"
+    }
+   },
+   {
+    "item": "c035",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes the smaller share first, or reverses the order of the shares.",
+     "A single slip in the order of the shares."
+    ],
+    "numbers": {
+     "t": "35",
+     "a": "5",
+     "b": "2"
+    }
+   },
+   {
+    "item": "c036",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the base and height, then halves.",
+     "The pupil halves both the base and the height before multiplying.",
+     "A single slip."
+    ],
+    "numbers": {
+     "b": "12",
+     "h": "8"
+    }
+   },
+   {
+    "item": "c037",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil subtracts the numbers first, then squares the result.",
+    "predictions": [
+     "64",
+     "36",
+     "9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c038",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil multiplies the fractions instead of adding them.",
+     "The pupil multiplies the denominators and adds the numerators without changing them.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "5",
+     "c": "4",
+     "d": "7"
+    }
+   },
+   {
+    "item": "c039",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the length by the width and then adds the height.",
+    "predictions": [
+     "58",
+     "45",
+     "36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c040",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the shares in the wrong order every time, for example the smaller share first.",
+     "The pupil knows the method and swapped the shares once."
+    ],
+    "numbers": {
+     "t": "45",
+     "a": "7",
+     "b": "2"
+    }
+   },
+   {
+    "item": "c041",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts the height from the base.",
+     "The pupil halves the base and then adds the height.",
+     "A single slip."
+    ],
+    "numbers": {
+     "b": "18",
+     "h": "5"
+    }
+   },
+   {
+    "item": "c042",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes the step between terms as 'n + step' for the nth term.",
+    "predictions": [
+     "n − 1",
+     "n + 7",
+     "n + 5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c043",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single arithmetic slip, with the method known.",
+    "predictions": [
+     "−23",
+     "3",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c044",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil thinks that a positive number times a negative number is positive.",
+     "The pupil drops all the negative signs.",
+     "The pupil made a single sign slip."
+    ],
+    "numbers": {
+     "a": "−3",
+     "b": "4",
+     "c": "−5"
+    }
+   },
+   {
+    "item": "c045",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil halves twice, so works out base times height divided by 4.",
+    "predictions": [
+     "7",
+     "19.5",
+     "15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c046",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes n plus the step.",
+     "The pupil writes the step times n plus the first term.",
+     "The pupil writes n plus the first term.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "7",
+     "d": "4"
+    }
+   },
+   {
+    "item": "c047",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds x and the constant first, then multiplies.",
+     "The pupil writes the value of x next to the coefficient as digits, then adds.",
+     "The pupil knows the method and made a single slip."
+    ],
+    "numbers": {
+     "a": "4",
+     "b": "5",
+     "k": "7"
+    }
+   },
+   {
+    "item": "c048",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the three lengths.",
+     "The pupil multiplies only the length and the width.",
+     "A single slip."
+    ],
+    "numbers": {
+     "n": "6",
+     "w": "9",
+     "h": "4"
+    }
+   },
+   {
+    "item": "c049",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil makes a negative number times a positive number positive.",
+     "A single sign slip."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "−5",
+     "c": "7"
+    }
+   },
+   {
+    "item": "c050",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the flour by the new number of people without first finding the amount for one.",
+    "predictions": [
+     "340",
+     "1620",
+     "945"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c051",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil divides the total by each number in the ratio.",
+    "predictions": [
+     "39 and 19.5",
+     "33.3 and 50",
+     "7 and 42"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c052",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts the sizes when adding two negative numbers.",
+     "The pupil drops the minus sign on the first number.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "−11",
+     "b": "3",
+     "c": "−3"
+    }
+   },
+   {
+    "item": "c053",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil moves the number term across the equals sign without changing its sign.",
+    "predictions": [
+     "11",
+     "18",
+     "20"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c054",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil moves terms across the equals sign and does not change their signs.",
+    "predictions": [
+     "11/6",
+     "9/4",
+     "20/7"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c055",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts first and then squares.",
+     "The pupil doubles each number instead of squaring it.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "12",
+     "b": "5"
+    }
+   },
+   {
+    "item": "c056",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the three lengths instead of multiplying them.",
+    "predictions": [
+     "23",
+     "18",
+     "19"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c057",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes the value of x next to the coefficient as a digit.",
+     "The pupil adds x and the constant, then multiplies by the coefficient.",
+     "The pupil adds the coefficient and the constant, then multiplies by x.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "7",
+     "k": "4"
+    }
+   },
+   {
+    "item": "c058",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the fractions instead of adding them.",
+    "predictions": [
+     "5/14",
+     "1/18",
+     "2/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c059",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies a number by 2 instead of squaring it.",
+    "predictions": [
+     "16",
+     "12",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c060",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil ignores the minus sign on the first number.",
+     "The pupil subtracts the smaller size from the larger size and ignores the signs.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "−3",
+     "b": "8"
+    }
+   },
+   {
+    "item": "c061",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts the y values and the x values in opposite orders.",
+     "The pupil knows the method and made a single sign slip."
+    ],
+    "numbers": {
+     "p": "2",
+     "q": "3",
+     "s": "7",
+     "t": "11"
+    }
+   },
+   {
+    "item": "c062",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil uses a wrong method to combine fractions with different denominators.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "6",
+     "c": "3",
+     "d": "8"
+    }
+   },
+   {
+    "item": "c063",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies base by height and does not halve.",
+    "predictions": [
+     "28",
+     "78",
+     "60"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c064",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the median.",
+     "The pupil gives the mode.",
+     "The pupil gives the range.",
+     "The pupil gives the middle number of the list as written.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "14",
+     "b": "3",
+     "c": "20",
+     "d": "3",
+     "e": "5"
+    }
+   },
+   {
+    "item": "c065",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts the numbers first, then squares the result.",
+     "The pupil doubles each number instead of squaring it."
+    ],
+    "numbers": {
+     "a": "9",
+     "b": "4"
+    }
+   },
+   {
+    "item": "c066",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil multiplies the fractions instead of adding them.",
+     "The pupil multiplies the denominators and adds the numerators without changing them.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "5",
+     "c": "4",
+     "d": "7"
+    }
+   },
+   {
+    "item": "c067",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the median.",
+     "The pupil gives the mode."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "3",
+     "c": "16",
+     "d": "7",
+     "e": "21"
+    }
+   },
+   {
+    "item": "c068",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil doubles a number instead of squaring it.",
+    "predictions": [
+     "16",
+     "12",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c069",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil uses a wrong method for the mean, such as using only some of the numbers.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "12",
+     "b": "5",
+     "c": "9",
+     "d": "17",
+     "e": "7"
+    }
+   },
+   {
+    "item": "c070",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil works from left to right and adds before multiplying.",
+    "predictions": [
+     "−72",
+     "3",
+     "16"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c071",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil treats subtracting a negative number as subtracting a positive number.",
+    "predictions": [
+     "−15",
+     "5",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c072",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil stops at the amount for one person.",
+     "The pupil made a single slip and left out the last step."
+    ],
+    "numbers": {
+     "n": "4",
+     "g": "100",
+     "m": "7"
+    }
+   },
+   {
+    "item": "c073",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes the term-to-term step as n plus the step.",
+    "predictions": [
+     "n − 1",
+     "n + 7",
+     "n + 5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c074",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single arithmetic slip.",
+    "predictions": [
+     "400",
+     "200",
+     "224"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c075",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil knows the method and made a single arithmetic slip.",
+    "predictions": [
+     "−2/5",
+     "−5/4",
+     "−3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c076",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds base and height and doubles the total, as for a perimeter.",
+    "predictions": [
+     "22",
+     "38",
+     "32"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c077",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil swaps the operations: multiplies the first two numbers and adds the third.",
+     "A single slip in reading the question."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "4",
+     "c": "−3"
+    }
+   },
+   {
+    "item": "c078",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts first, then squares.",
+     "The pupil doubles each number instead of squaring it.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "9",
+     "b": "4"
+    }
+   },
+   {
+    "item": "c079",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the three lengths.",
+     "The pupil multiplies only the length and the width."
+    ],
+    "numbers": {
+     "n": "7",
+     "w": "3",
+     "h": "5"
+    }
+   },
+   {
+    "item": "c080",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the coefficient and the value of x instead of multiplying them.",
+    "predictions": [
+     "14",
+     "17",
+     "27"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c081",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil finds the total length of the edges instead of the volume.",
+    "predictions": [
+     "92",
+     "72",
+     "76"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c082",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives a positive result when a negative number multiplies a positive number.",
+     "The pupil knows the method and made a single sign slip."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "−7",
+     "c": "3"
+    }
+   },
+   {
+    "item": "c083",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes the step times n plus the first term.",
+    "predictions": [
+     "−n + 15",
+     "7n + 5",
+     "5n + 8"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c084",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes the step times n and leaves out the constant.",
+    "predictions": [
+     "−n",
+     "7n",
+     "5n"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c085",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the median.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "20",
+     "b": "2",
+     "c": "17",
+     "d": "4",
+     "e": "7"
+    }
+   },
+   {
+    "item": "c086",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts the y values and the x values in different orders.",
+     "The pupil made a single sign slip."
+    ],
+    "numbers": {
+     "p": "7",
+     "q": "4",
+     "s": "3",
+     "t": "12"
+    }
+   },
+   {
+    "item": "c087",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the constant term.",
+    "predictions": [
+     "16 − n",
+     "7n − 2",
+     "5n + 3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c088",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the amount by the new number of people without first dividing by the old number.",
+    "predictions": [
+     "340",
+     "1620",
+     "945"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c089",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil moves the number term across the equals sign and does not change its sign.",
+    "predictions": [
+     "11",
+     "18",
+     "20"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c090",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the two squares instead of subtracting.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "9",
+     "b": "4"
+    }
+   },
+   {
+    "item": "c091",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the lengths of all twelve edges of the box.",
+    "predictions": [
+     "92",
+     "72",
+     "76"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c092",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes the value of x next to the coefficient as a digit.",
+     "The pupil adds x and the constant, then multiplies by the coefficient.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "7",
+     "k": "4"
+    }
+   },
+   {
+    "item": "c093",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the base and the height.",
+     "The pupil halves both the base and the height, then multiplies."
+    ],
+    "numbers": {
+     "b": "10",
+     "h": "8"
+    }
+   },
+   {
+    "item": "c094",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies all three numbers instead of adding the constant.",
+    "predictions": [
+     "84",
+     "88",
+     "720"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c095",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil finds the amount for one person and stops.",
+     "The pupil scales the wrong way, dividing by the scale factor."
+    ],
+    "numbers": {
+     "n": "6",
+     "g": "360",
+     "m": "4"
+    }
+   },
+   {
+    "item": "c096",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the amount for one person to the given amount.",
+     "The pupil made a single slip, for example in the number of people.",
+     "The pupil uses a different wrong method that the answer does not show."
+    ],
+    "numbers": {
+     "n": "4",
+     "g": "240",
+     "m": "11"
+    }
+   },
+   {
+    "item": "c097",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts first and then squares.",
+     "The pupil doubles each number instead of squaring it.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "12",
+     "b": "5"
+    }
+   },
+   {
+    "item": "c098",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the three lengths.",
+     "The pupil multiplies only the length and the width.",
+     "A single slip."
+    ],
+    "numbers": {
+     "n": "6",
+     "w": "4",
+     "h": "7"
+    }
+   },
+   {
+    "item": "c099",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single arithmetic slip, with the method known.",
+    "predictions": [
+     "10",
+     "10",
+     "5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c100",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil ignores the x term on the right.",
+     "The pupil moves terms across the equals sign without changing their signs."
+    ],
+    "numbers": {
+     "a": "8",
+     "b": "5",
+     "c": "3",
+     "d": "30"
+    }
+   },
+   {
+    "item": "c101",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts the y-values but adds the x-values.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "p": "3",
+     "q": "11",
+     "s": "7",
+     "t": "4"
+    }
+   },
+   {
+    "item": "c102",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil subtracts first and then squares.",
+     "The pupil doubles each number instead of squaring it."
+    ],
+    "numbers": {
+     "a": "9",
+     "b": "4"
+    }
+   },
+   {
+    "item": "c103",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil knows the method and made a single arithmetic slip.",
+    "predictions": [
+     "96",
+     "96",
+     "21"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c104",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip: the pupil wrote the digits of 24 in the wrong order.",
+    "predictions": [
+     "96",
+     "96",
+     "21"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c105",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the numerators and adds the denominators.",
+    "predictions": [
+     "8/13",
+     "4/17",
+     "5/14"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c106",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives only the change in y.",
+     "The pupil gives only the change in x.",
+     "The pupil divides y by x for one point.",
+     "The pupil divides x by y for one point.",
+     "A single slip."
+    ],
+    "numbers": {
+     "p": "3",
+     "q": "4",
+     "s": "5",
+     "t": "12"
+    }
+   },
+   {
+    "item": "c107",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives the range instead of the mean.",
+    "predictions": [
+     "13",
+     "5",
+     "9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c108",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single arithmetic slip.",
+    "predictions": [
+     "−15",
+     "5",
+     "10"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c109",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil multiplies the fractions instead of adding them.",
+     "The pupil uses a common denominator but does not scale the numerators."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "4",
+     "c": "2",
+     "d": "7"
+    }
+   },
+   {
+    "item": "c110",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil moves the number term across the equals sign and does not change its sign.",
+    "predictions": [
+     "11",
+     "18",
+     "20"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c111",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies base by height and does not halve.",
+    "predictions": [
+     "28",
+     "78",
+     "60"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c112",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the numerators and multiplies the denominators.",
+     "The pupil multiplies the two fractions.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "5",
+     "c": "4",
+     "d": "7"
+    }
+   },
+   {
+    "item": "c113",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies only the length and the width, and leaves out the height.",
+    "predictions": [
+     "50",
+     "40",
+     "28"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c114",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the three lengths.",
+     "The pupil multiplies the length by the width, then adds the height.",
+     "The pupil made a single slip and worked out 2 × 2 × 2 as 6."
+    ],
+    "numbers": {
+     "n": "7",
+     "w": "3",
+     "h": "5"
+    }
+   },
+   {
+    "item": "c115",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the median instead of the mean.",
+     "The pupil gives the mode instead of the mean.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "11",
+     "b": "3",
+     "c": "16",
+     "d": "7",
+     "e": "3"
+    }
+   },
+   {
+    "item": "c116",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil has a habit of writing the shares in the wrong order, such as smaller first.",
+     "The pupil made a single slip in the order."
+    ],
+    "numbers": {
+     "t": "72",
+     "a": "5",
+     "b": "3"
+    }
+   },
+   {
+    "item": "c117",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil multiplies the fractions instead of adding them.",
+     "The pupil adds the numerators and multiplies the denominators."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "4",
+     "c": "4",
+     "d": "5"
+    }
+   },
+   {
+    "item": "c118",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil treats subtracting a negative number as subtracting the positive number.",
+    "predictions": [
+     "−15",
+     "5",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c119",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil works out the range instead of the mean.",
+    "predictions": [
+     "13",
+     "5",
+     "9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c120",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil finds the amount for one person and stops.",
+     "The pupil scales the wrong way round, multiplying by the old number and dividing by the new.",
+     "A single slip."
+    ],
+    "numbers": {
+     "n": "4",
+     "g": "200",
+     "m": "10"
+    }
+   },
+   {
+    "item": "c121",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the constant to x first, then multiplies by the coefficient.",
+    "predictions": [
+     "49",
+     "30",
+     "162"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c122",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil multiplies a number by 2 instead of squaring it.",
+     "The pupil subtracts first and then squares the difference.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "9",
+     "b": "4"
+    }
+   },
+   {
+    "item": "c123",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil leaves out the negative sign of the gradient by taking both differences as positive.",
+    "predictions": [
+     "2/5",
+     "5/4",
+     "3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c124",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil knows the method and made a single arithmetic slip.",
+    "predictions": [
+     "68",
+     "540",
+     "135"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c125",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the base and the height.",
+     "The pupil halves both lengths and then multiplies.",
+     "A single slip."
+    ],
+    "numbers": {
+     "b": "14",
+     "h": "6"
+    }
+   },
+   {
+    "item": "c126",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes the smaller share first, or reverses the order of the shares.",
+     "A single slip in the order of the shares."
+    ],
+    "numbers": {
+     "t": "35",
+     "a": "5",
+     "b": "2"
+    }
+   },
+   {
+    "item": "c127",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil thinks that a negative times a positive is positive.",
+    "predictions": [
+     "37",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c128",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the constant to x first, then multiplies by the coefficient.",
+     "The pupil multiplies all three numbers.",
+     "The pupil adds the coefficient and the constant, then multiplies by x.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "3",
+     "k": "4"
+    }
+   },
+   {
+    "item": "c129",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the base and the height to find the area.",
+    "predictions": [
+     "11",
+     "19",
+     "16"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c130",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the number to x before multiplying.",
+     "The pupil multiplies all three numbers together."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "3",
+     "k": "4"
+    }
+   },
+   {
+    "item": "c131",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil multiplies the fractions instead of adding them.",
+     "The pupil adds the numerators and multiplies the denominators."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "4",
+     "c": "4",
+     "d": "5"
+    }
+   },
+   {
+    "item": "c132",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil divides the total by the first ratio number and gives the rest as the second share.",
+     "The pupil multiplies the total by the first ratio number and subtracts from the total.",
+     "A single slip."
+    ],
+    "numbers": {
+     "t": "96",
+     "a": "3",
+     "b": "5"
+    }
+   },
+   {
+    "item": "c133",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil subtracts the size of a negative number and ignores its minus sign.",
+    "predictions": [
+     "−15",
+     "5",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c134",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil treats subtracting a negative number as subtracting a positive number.",
+    "predictions": [
+     "−15",
+     "5",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c135",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the constants instead of subtracting them.",
+     "The pupil subtracts the coefficient of x instead of dividing by it."
+    ],
+    "numbers": {
+     "a": "9",
+     "b": "4",
+     "c": "6",
+     "d": "25"
+    }
+   },
+   {
+    "item": "c136",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil borrows a ten that is not there and then subtracts.",
+     "The pupil subtracts the smaller digit from the larger digit and ignores the tens.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "a": "5",
+     "b": "18"
+    }
+   },
+   {
+    "item": "c137",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives a positive result for a negative number times a positive number.",
+    "predictions": [
+     "37",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c138",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil knows the method and made a single arithmetic slip.",
+    "predictions": [
+     "68",
+     "540",
+     "135"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c139",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil treats subtracting a negative number as subtracting the positive number.",
+    "predictions": [
+     "−15",
+     "5",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c140",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes the step times n and leaves out the constant.",
+    "predictions": [
+     "−n",
+     "7n",
+     "5n"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c141",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil gives the median.",
+     "The pupil gives the mode.",
+     "The pupil gives the range.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "14",
+     "b": "3",
+     "c": "20",
+     "d": "3",
+     "e": "5"
+    }
+   },
+   {
+    "item": "c142",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single arithmetic slip.",
+    "predictions": [
+     "−23",
+     "3",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c143",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the sizes of the numbers and makes the answer negative.",
+     "The pupil made a single sign slip."
+    ],
+    "numbers": {
+     "a": "8",
+     "b": "−17"
+    }
+   },
+   {
+    "item": "c144",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil has a habit of writing the shares in the wrong order, such as smaller first.",
+     "The pupil made a single slip in the order."
+    ],
+    "numbers": {
+     "t": "72",
+     "a": "5",
+     "b": "3"
+    }
+   },
+   {
+    "item": "c145",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil divides a y value or the change in y by the x coordinate of the second point.",
+     "The pupil knows the method and made a single slip."
+    ],
+    "numbers": {
+     "p": "2",
+     "q": "3",
+     "s": "5",
+     "t": "12"
+    }
+   },
+   {
+    "item": "c146",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the numerators and adds the denominators.",
+    "predictions": [
+     "8/13",
+     "4/17",
+     "5/14"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c147",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the constant across instead of subtracting it.",
+     "The pupil subtracts the x coefficient at the last step instead of dividing.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "9",
+     "b": "4",
+     "c": "5",
+     "d": "32"
+    }
+   },
+   {
+    "item": "c148",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single arithmetic slip, with the method known.",
+    "predictions": [
+     "25",
+     "19",
+     "82"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c149",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes only the step times n and leaves out the constant.",
+    "predictions": [
+     "−n",
+     "7n",
+     "5n"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c150",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the three lengths.",
+     "The pupil multiplies only the length and the width.",
+     "The pupil made a single slip."
+    ],
+    "numbers": {
+     "n": "7",
+     "w": "3",
+     "h": "5"
+    }
+   },
+   {
+    "item": "c151",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil leaves out the negative sign of the gradient by taking both differences as positive.",
+    "predictions": [
+     "2/5",
+     "5/4",
+     "3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c152",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil divides the total by each number in the ratio.",
+    "predictions": [
+     "39 and 19.5",
+     "100/3 and 50",
+     "7 and 42"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c153",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil writes the shares in the wrong order as a habit, such as smaller share first.",
+     "A single slip with the order."
+    ],
+    "numbers": {
+     "t": "72",
+     "a": "7",
+     "b": "2"
+    }
+   },
+   {
+    "item": "c154",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the numerators and keeps the second denominator.",
+     "The pupil adds the numerators and keeps the larger denominator.",
+     "A single slip."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "11",
+     "c": "2",
+     "d": "5"
+    }
+   },
+   {
+    "item": "c155",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil thinks that two minus signs always make a positive answer.",
+     "A single slip with the sign."
+    ],
+    "numbers": {
+     "a": "−7",
+     "b": "5"
+    }
+   },
+   {
+    "item": "c156",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [
+     "The pupil adds the two numbers when the question asks to subtract.",
+     "The pupil made a single slip and read the minus as a plus."
+    ],
+    "numbers": {
+     "a": "3",
+     "b": "8"
+    }
+   }
+  ],
+  "rules as code": [
+   {
+    "item": "c001",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c002",
+    "choice": "name",
+    "rule": "r7",
+    "cause": "The pupil ignores the x term on the right and solves 3x + 11 = 16.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c003",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil turns the ratio upside down.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c004",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c005",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c006",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil multiplies the base by the height and does not halve.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c007",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil writes the step between terms as n plus the step.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c008",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip and got an answer close to the correct value of 3.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c009",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c010",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil makes a single arithmetic slip when solving the equation.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c011",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c012",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil writes the step as n plus the step.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c013",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip, probably swapping the digits of 392.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c014",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c015",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil swapped the digits of the correct area, 63.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c016",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil found the correct constant but wrote 19 instead of 9 for the step.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c017",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil multiplies the flour by the new number of people.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c018",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the first share: 40 ÷ 4 is 10, not 9.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c019",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c020",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c021",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil multiplies the flour by the new number of people and does not divide by the old number.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c022",
+    "choice": "name",
+    "rule": "r7",
+    "cause": "The pupil ignores the x term on the right.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c023",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c024",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c025",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c026",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c027",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the difference in people to the flour.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c028",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil finds the first share correctly and makes one subtraction slip on the second share.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c029",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c030",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c031",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil writes the value of x next to the number as digits.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c032",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil finds the range instead of the mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c033",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c034",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c035",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil gives the correct shares in the wrong order.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c036",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c037",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil subtracts first and then squares the result.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c038",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c039",
+    "choice": "name",
+    "rule": "r6",
+    "cause": "The pupil multiplies the length by the width and then adds the height.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c040",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c041",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c042",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c043",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip and got an answer one away from the correct value of −2.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c044",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c045",
+    "choice": "name",
+    "rule": "r6",
+    "cause": "The pupil halves both the base and the height.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c046",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c047",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c048",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c049",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c050",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil multiplies the flour by the new number of people.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c051",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil divides the total by each number in the ratio.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c052",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c053",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c054",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c055",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c056",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the three lengths instead of multiplying them.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c057",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c058",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil multiplies the two fractions instead of adding them.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c059",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil doubles each number instead of squaring it.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c060",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c061",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c062",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c063",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil multiplies the base by the height and does not halve.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c064",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c065",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c066",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c067",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c068",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil doubles each number instead of squaring it.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c069",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c070",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil works from left to right and adds before multiplying.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c071",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c072",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil stops at the amount for one person.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c073",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil writes the step as n plus the step.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c074",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip and got 71 instead of 72.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c075",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the gradient calculation.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c076",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil finds the perimeter of a rectangle instead of the area of the triangle.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c077",
+    "choice": "name",
+    "rule": "r7",
+    "cause": "The pupil multiplies the first two numbers and then adds the third.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c078",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c079",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c080",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil adds the number to x instead of multiplying.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c081",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil adds the lengths of all twelve edges instead of finding the volume.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c082",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c083",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c084",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c085",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil finds the median instead of the mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c086",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c087",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil makes a single slip in the constant term.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c088",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil multiplies the flour by the new number of people.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c089",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the number terms when they move one across.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c090",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c091",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil adds the lengths of all twelve edges.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c092",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c093",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c094",
+    "choice": "name",
+    "rule": "r7",
+    "cause": "The pupil multiplies all three numbers.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c095",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c096",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c097",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c098",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c099",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip, probably in the addition.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c100",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c101",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c102",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c103",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the subtraction.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c104",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip, probably swapping the digits of 24.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c105",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the tops and adds the bottoms.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c106",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c107",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil finds the range instead of the mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c108",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil makes a single addition slip.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c109",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c110",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the number terms when they move one across.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c111",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c112",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c113",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil multiplies only the length and the width.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c114",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c115",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c116",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil finds the correct shares but gives them in the wrong order.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c117",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c118",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c119",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil finds the range instead of the mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c120",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c121",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil adds x and 8 first and then multiplies by 3.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c122",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c123",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c124",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single arithmetic slip.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c125",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c126",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil gives the correct shares in the wrong order.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c127",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c128",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c129",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil adds the base and the height.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c130",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c131",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c132",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil divides by the first number and gives the rest as the second share.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c133",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c134",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c135",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c136",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c137",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c138",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single arithmetic slip.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c139",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c140",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil gives only the step times n.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c141",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c142",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single arithmetic slip, one away from the correct answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c143",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c144",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil finds the correct shares but gives them in the wrong order.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c145",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c146",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the tops and adds the bottoms.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c147",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the number terms when they move one across.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c148",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip and got an answer one away from the correct value of 54.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c149",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c150",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c151",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c152",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil divides the total by each number in the ratio.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c153",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c154",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil adds the tops and uses the larger bottom.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c155",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c156",
+    "choice": "ask",
+    "rule": "other",
+    "cause": "",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   }
+  ]
+ },
+ "readings": {
+  "name or ask": [
+   {
+    "item": "c011",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil takes the middle number of the list without putting the list in order.",
+    "predictions": [
+     "2",
+     "9",
+     "1"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c014",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Gives only the change in y and does not divide by the change in x.",
+    "predictions": [
+     "2",
+     "-5",
+     "-3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c019",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "-2/5",
+     "-5/4",
+     "-3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c020",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Drops the negative sign and gives the size of the gradient.",
+    "predictions": [
+     "2/5",
+     "5/4",
+     "3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c023",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil writes only the common difference times n and leaves out the constant term.",
+    "predictions": [
+     "−n",
+     "7n",
+     "5n"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c024",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Ignores the minus sign on the bracketed number, so the product is positive.",
+    "predictions": [
+     "37",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c025",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "14",
+     "39",
+     "30"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c026",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Drops the negative sign and gives the size of the gradient.",
+    "predictions": [
+     "2/5",
+     "5/4",
+     "3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c030",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil reads ax as the two-digit number made from a and the value of x, then adds the constant.",
+    "predictions": [
+     "77",
+     "35",
+     "108"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c033",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Divides by the total parts, gives one part as the first share and the remainder as the second.",
+    "predictions": [
+     "13 and 26",
+     "20 and 80",
+     "6 and 36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c034",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "17/14",
+     "17/36",
+     "11/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c035",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Finds the correct shares but gives them in reverse order.",
+    "predictions": [
+     "26 and 13",
+     "40 and 60",
+     "6 and 36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c036",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil halves both the base and the height, then multiplies them.",
+    "predictions": [
+     "7",
+     "19.5",
+     "15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c038",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "17/14",
+     "17/36",
+     "11/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c040",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer (swapped the shares) and knows the method.",
+    "predictions": [
+     "13 and 26",
+     "60 and 40",
+     "36 and 6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c041",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "14",
+     "39",
+     "30"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c044",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single sign slip in the first answer and knows the method.",
+    "predictions": [
+     "−23",
+     "3",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c046",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Writes the first term times n plus the common difference.",
+    "predictions": [
+     "15n − 1",
+     "5n + 7",
+     "8n + 5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c047",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil reads ax as the two-digit number made of a and x, then adds the constant.",
+    "predictions": [
+     "77",
+     "35",
+     "108"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c048",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Multiplies only the length and width and ignores the height.",
+    "predictions": [
+     "50",
+     "40",
+     "28"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c049",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil ignores the minus signs in the multiplication, so the product is always positive.",
+    "predictions": [
+     "37",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c052",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Swaps the operations: multiplies the first two numbers, then adds the third.",
+    "predictions": [
+     "29",
+     "-17",
+     "0"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c055",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil treats squaring as multiplying by 2.",
+    "predictions": [
+     "16",
+     "12",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c057",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "25",
+     "19",
+     "82"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c060",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil ignores the signs and subtracts the smaller number from the larger number.",
+    "predictions": [
+     "7",
+     "5",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c061",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Subtracts the y values in order but divides by the positive difference of the x values.",
+    "predictions": [
+     "2/5",
+     "-5/4",
+     "-3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c062",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "17/14",
+     "17/36",
+     "11/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c064",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "10",
+     "10",
+     "5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c065",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil works out a square as the number times 2.",
+    "predictions": [
+     "16",
+     "12",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c066",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Multiplies the two fractions instead of adding them.",
+    "predictions": [
+     "5/14",
+     "1/18",
+     "2/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c067",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives the median instead of the mean.",
+    "predictions": [
+     "10",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c069",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "10",
+     "10",
+     "5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c072",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil finds the amount for one person and stops there.",
+    "predictions": [
+     "34",
+     "45",
+     "45"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c077",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Swaps the operations: multiplies the first two numbers, then adds the third.",
+    "predictions": [
+     "29",
+     "-17",
+     "0"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c078",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil subtracts the numbers first and then squares the difference.",
+    "predictions": [
+     "64",
+     "36",
+     "9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c079",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "400",
+     "200",
+     "224"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c082",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil ignores the minus signs in the multiplication, so the product is always positive.",
+    "predictions": [
+     "37",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c085",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Gives the median instead of the mean.",
+    "predictions": [
+     "10",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c086",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives only the change in y (second y minus first y) as the gradient.",
+    "predictions": [
+     "2",
+     "-5",
+     "-3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c090",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Adds the two squares instead of subtracting them.",
+    "predictions": [
+     "104",
+     "146",
+     "29"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c092",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds x to the constant first, then multiplies by the coefficient.",
+    "predictions": [
+     "49",
+     "30",
+     "162"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c093",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Halves both the base and the height before multiplying.",
+    "predictions": [
+     "7",
+     "19.5",
+     "15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c095",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil scales the wrong way round: amount times old number of people divided by new number.",
+    "predictions": [
+     "425",
+     "33.75",
+     "735"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c096",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Adds the amount for one person to the original amount.",
+    "predictions": [
+     "204",
+     "180",
+     "360"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c097",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil subtracts the numbers first and then squares the result.",
+    "predictions": [
+     "64",
+     "36",
+     "9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c098",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Adds the three lengths instead of multiplying them.",
+    "predictions": [
+     "23",
+     "18",
+     "19"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c100",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds both x coefficients and both constants, then divides the constant total by the coefficient total.",
+    "predictions": [
+     "11/6",
+     "9/4",
+     "20/7"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c101",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "-2/5",
+     "-5/4",
+     "-3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c102",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "96",
+     "96",
+     "21"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c106",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Gives only the change in y and does not divide by the change in x.",
+    "predictions": [
+     "2",
+     "-5",
+     "-3"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c109",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "17/14",
+     "17/36",
+     "11/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c112",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Multiplies the fractions instead of adding them.",
+    "predictions": [
+     "5/14",
+     "1/18",
+     "2/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c114",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the length by the width and then adds the height.",
+    "predictions": [
+     "58",
+     "45",
+     "36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c115",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "10",
+     "10",
+     "5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c116",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives the two shares in the reverse order.",
+    "predictions": [
+     "26 and 13",
+     "40 and 60",
+     "6 and 36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c117",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Adds the numerators and multiplies the denominators.",
+    "predictions": [
+     "4/21",
+     "1/18",
+     "1/9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c120",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "68",
+     "540",
+     "135"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c122",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "96",
+     "96",
+     "21"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c125",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "14",
+     "39",
+     "30"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c126",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "13 and 26",
+     "60 and 40",
+     "36 and 6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c128",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "25",
+     "19",
+     "82"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c130",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Adds the constant to x first, then multiplies by the coefficient.",
+    "predictions": [
+     "49",
+     "30",
+     "162"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c131",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil multiplies the fractions instead of adding them.",
+    "predictions": [
+     "5/14",
+     "1/18",
+     "2/15"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c132",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Divides the total by the first ratio number for the first share and gives the remainder as the second.",
+    "predictions": [
+     "39 and 0",
+     "33.3 and 66.7",
+     "7 and 35"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c135",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil subtracts the difference of the x coefficients from the difference of the constants instead of dividing.",
+    "predictions": [
+     "0",
+     "0",
+     "13"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c136",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Made a single slip in the first answer and knows the method.",
+    "predictions": [
+     "-15",
+     "5",
+     "10"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c141",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives the median instead of the mean.",
+    "predictions": [
+     "10",
+     "9",
+     "6"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c143",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Treats a − (−b) as −a − b.",
+    "predictions": [
+     "-15",
+     "5",
+     "-10"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c144",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil works out the correct shares but gives them in the reverse order.",
+    "predictions": [
+     "26 and 13",
+     "40 and 60",
+     "6 and 36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c145",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Divides the y value of the second point by its x value.",
+    "predictions": [
+     "7/4",
+     "3/10",
+     "7/5"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c147",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil adds the constants instead of subtracting them, then divides by the difference of the x coefficients.",
+    "predictions": [
+     "11",
+     "18",
+     "20"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c150",
+    "choice": "name",
+    "rule": "other",
+    "cause": "A single slip in the first answer; the pupil knows the method.",
+    "predictions": [
+     "400",
+     "200",
+     "224"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c153",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives the value of one part as the first share and the rest of the money as the second share.",
+    "predictions": [
+     "13 and 26",
+     "20 and 80",
+     "6 and 36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c154",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Adds the numerators and keeps the larger denominator.",
+    "predictions": [
+     "8/7",
+     "4/9",
+     "5/9"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c155",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil thinks two minus signs make a plus, so a negative number minus a number gives a positive sum.",
+    "predictions": [
+     "15",
+     "5",
+     "10"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c156",
+    "choice": "name",
+    "rule": "other",
+    "cause": "Adds the two numbers instead of subtracting.",
+    "predictions": [
+     "-7",
+     "15",
+     "4"
+    ],
+    "causes": [],
+    "numbers": {}
+   }
+  ],
+  "rules as code": [
+   {
+    "item": "c001",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first answer (72 instead of 27).",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c004",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil ignores the negative sign on the second number.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c005",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one error in the first equation and then solved the second correctly.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c009",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil finds the median, not the mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c011",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil takes the middle number without ordering the list.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c014",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil gives only the change in y.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c019",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil gave the change in y and did not divide in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c020",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil subtracts the points in opposite orders for y and x.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c023",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil gives only the step times n.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c024",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil makes every product positive.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c025",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip and added the base and the height in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c026",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil subtracts the points in opposite orders for y and x.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c029",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil gives the product the wrong sign.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c030",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil writes the value of x next to the coefficient as digits.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c033",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil gives the correct shares in the wrong order.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c034",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one arithmetic slip in the first sum.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c036",
+    "choice": "name",
+    "rule": "r6",
+    "cause": "The pupil halves both the base and the height.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c038",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one error in the first addition and then added correctly.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c040",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil gave the two shares in the wrong order one time.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c041",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c042",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil writes the step as n plus the step.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c044",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil makes every product positive.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c046",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil puts the first term in front of n and then writes the step alone.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c047",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil writes the value of x next to the coefficient as digits.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c048",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil multiplies only the length and the width.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c049",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil makes every product positive.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c052",
+    "choice": "name",
+    "rule": "r7",
+    "cause": "The pupil multiplies the first two numbers and then adds the third.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c053",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the number terms when they move one across.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c054",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first solution.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c055",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil doubles each number instead of squaring it.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c057",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c060",
+    "choice": "name",
+    "rule": "r8",
+    "cause": "The pupil finds the difference between the sizes and makes it positive.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c061",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one sign error in the first gradient.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c062",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first sum.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c064",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c065",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil doubles each number instead of squaring it.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c066",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil multiplies the two fractions.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c067",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil finds the median, not the mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c069",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c071",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil ignores the negative sign on the second number.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c078",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil subtracts first and then squares.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c079",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip and did not multiply by the height.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c082",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil gives the product the wrong sign.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c083",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the constant term of the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c084",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil gives only the step times n.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c086",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil gives only the change in y.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c090",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil adds the two squares.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c092",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil adds x and b first, and then multiplies.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c093",
+    "choice": "name",
+    "rule": "r6",
+    "cause": "The pupil halves both the base and the height.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c095",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil turns the ratio upside down.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c096",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil finds the amount for one person and adds it once to the original amount.",
+    "predictions": [
+     "204",
+     "180",
+     "360"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c097",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil subtracts first and then squares.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c098",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil adds the three lengths.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c100",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil adds both the x terms and the number terms.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c101",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c102",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c106",
+    "choice": "name",
+    "rule": "r3",
+    "cause": "The pupil gives only the change in y.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c109",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one error in the first addition and then added correctly.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c111",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil multiplies the base by the height and does not halve.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c112",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil multiplies the two fractions.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c114",
+    "choice": "name",
+    "rule": "r6",
+    "cause": "The pupil multiplies the length by the width and then adds the height.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c115",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip and gave the most common number.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c117",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil multiplies the bottoms but adds the tops without a change.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c118",
+    "choice": "name",
+    "rule": "r7",
+    "cause": "The pupil adds the sizes and makes the answer negative.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c120",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c122",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c123",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil subtracts the points in opposite orders for y and x.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c125",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one error in the first area and then found the area correctly.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c127",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil gives the product the wrong sign.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c128",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made a single slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c130",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil adds x and b first, then multiplies.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c131",
+    "choice": "name",
+    "rule": "r4",
+    "cause": "The pupil multiplies the two fractions.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c133",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil ignores the negative sign on the second number.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c134",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil ignores the negative sign on the second number.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c135",
+    "choice": "name",
+    "rule": "r8",
+    "cause": "The pupil subtracts the x number instead of a division.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c136",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one slip in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c137",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil makes every product positive.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c139",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil ignores the negative sign on the second number.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c141",
+    "choice": "name",
+    "rule": "r1",
+    "cause": "The pupil finds the median, not the mean.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c143",
+    "choice": "name",
+    "rule": "r7",
+    "cause": "The pupil adds the sizes and makes the answer negative.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c145",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil divides y by x for the second point.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c149",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil left out the constant term in the first answer.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c150",
+    "choice": "name",
+    "rule": "slip",
+    "cause": "The pupil made one error in the first volume and then found the volume correctly.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c151",
+    "choice": "name",
+    "rule": "r2",
+    "cause": "The pupil subtracts the points in opposite orders for y and x.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c153",
+    "choice": "name",
+    "rule": "other",
+    "cause": "The pupil gives one part as the first share and the rest of the money as the second share.",
+    "predictions": [
+     "13 and 26",
+     "20 and 80",
+     "6 and 36"
+    ],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c155",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil ignores both signs and adds.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   },
+   {
+    "item": "c156",
+    "choice": "name",
+    "rule": "r5",
+    "cause": "The pupil ignores both signs and adds.",
+    "predictions": [],
+    "causes": [],
+    "numbers": {}
+   }
+  ]
+ }
+}

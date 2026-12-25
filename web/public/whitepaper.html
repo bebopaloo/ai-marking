@@ -773,6 +773,49 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>Sometimes it is sure, and wrong.</strong> A pupil shared £60 in the ratio 2 : 3 and wrote £30 and £30. Each time that Claude named this mistake at once, it said that the pupil shares equally. The planned mistake was to divide by the first number only, and £60 ÷ 2 gives the same answer. Claude did not see its own doubt, so it did not ask.</p>
 <p><strong>With the working on view, Claude asks too much.</strong> The working shows the cause: naming at once is then correct for 97%. But Claude still asked 31% of the pupils, and 98% of those questions were not needed. So a lesson for a product is simple. If the pupil shows the working, name the mistake. If not, let Claude choose.</p>
 <p><strong>What this does not show.</strong> The class is small, and we planned its mistakes. Real pupils do not repeat a mistake every time. Our key can also be too strict: two pupils expanded a bracket correctly, then changed −12 to +12. The key calls this a habit, and Claude called it a slip. A teacher could agree with Claude. The app does not use this yet.</p>
+<h3>Wrong rules as code</h3>
+<p>In the last test, Claude was sometimes sure and wrong. It named one rule, and did not see that a second rule gives the same answer. A computer program can see that. So we asked Claude to write the wrong rules as code, before it sees a pupil.</p>
+<p><strong>The test.</strong> For each kind of question, Claude wrote the correct method and up to ten wrong rules, one line of arithmetic each. A small program reads these lines. It can only calculate, so Claude's code cannot do anything else on the computer. The program runs every rule on the pupil's question, and shows Claude the rules that give exactly the pupil's answer. Then Claude names the cause or asks one more question, and the program chooses the best numbers for it.</p>
+<p>We made 156 new wrong answers to 13 kinds of maths question, with pupils played by code. In half of them, two or more of our wrong rules give the same answer. That is more doubt than in a real class.</p>
+<table>
+<thead>
+<tr>
+<th>Way to work</th>
+<th>Pupils asked</th>
+<th>False name, all</th>
+<th>False name, in doubt</th>
+<th>False name, clear</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Way to work">Name or ask, as before</td>
+<td data-label="Pupils asked">49%</td>
+<td data-label="False name, all">20 of 156 (13%)</td>
+<td data-label="False name, in doubt">16 of 78</td>
+<td data-label="False name, clear">4 of 78</td>
+</tr>
+<tr>
+<td data-label="Way to work">Rules as code, then Claude decides</td>
+<td data-label="Pupils asked">56%</td>
+<td data-label="False name, all">11 of 156 (7%)</td>
+<td data-label="False name, in doubt">11 of 78</td>
+<td data-label="False name, clear">0 of 78</td>
+</tr>
+<tr>
+<td data-label="Way to work">Rules as code, and no Claude after that</td>
+<td data-label="Pupils asked">51%</td>
+<td data-label="False name, all">12 of 156 (8%)</td>
+<td data-label="False name, in doubt">9 of 78</td>
+<td data-label="False name, clear">3 of 78</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rules as code passes, but only just.</strong> It also asks more pupils, and more questions alone give fewer false names. So we decided before the run to give the old way the same number of questions, and to count each extra one as a success. Then rules as code still has 4.4 points fewer false names, with a 95% interval from 0.1 to 8.9. If we draw whole kinds of question again in place of single answers, the interval includes zero. So this is a good sign, and not a proof.</p>
+<p><strong>Claude writes good lists.</strong> Its lists hold 58 of our 63 wrong rules, and it did not see ours. One list also shows the doubt from the last test. For £60 in the ratio 2 : 3, two of Claude's rules give £30 and £30: share equally, or divide by the first number only.</p>
+<p><strong>The list does most of the work.</strong> With the list ready, a program without Claude does almost as well as Claude. Its own gain on the old way is not certain, because that interval includes zero. This matters for cost and for trust. Claude writes a list once for each question, not once for each pupil. A teacher can read and correct the list before the class starts. After that, the same answer always gets the same result.</p>
+<p><strong>Why 11 names are still false.</strong> In four cases, three rules and a slip were all possible, and one question cannot always separate them. In three cases, the pupil's rule was not in the list. In two, only one rule fitted, but the pupil had made a slip. In the last two, code showed two rules, and Claude named one without a question. A program that can ask a second question has 8 false names in place of 12, for 12 more questions in total.</p>
+<p><strong>What this does not show.</strong> The pupils follow one rule each time, and we chose the share of doubt. The method needs questions where code can calculate the answer. It does not fit an explanation in words, or a rule about how a number looks. The app does not use this yet.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
@@ -781,6 +824,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p>For the follow-up question we fixed the design and the pass rule first. A trial of the code, with other cases, then showed that a normal question often finds the cause. We kept the rule, and named five kinds of question to report as a group. Two of the 48 follow-up questions broke a number limit, and the agent corrected them once. The calculation with less regular pupils came after the main result.</p>
 <p>For the real explanations we fixed the design, the pass rule and the code before we had the data. We did not change them after that, except that the instructions for the sorting then named the files. There was one run. The counts of false names, the comparison of the two lists and the check of repeated texts came after the main result.</p>
 <p>For name the mistake or ask, we fixed the design, the pass rule and the code before the run. We already knew the class's answers. There were two runs, and no question needed a correction. Five of the 27 agents reported that they used one shell command to open their instructions, against the rule. No folder held the key. We added the results of each run and the count of questions that were not needed after the main result.</p>
+<p>For the rules as code, we fixed the design and the pass rule before any Claude run. A trial of the code then showed that normal numbers give a doubt in only 15 of 168 cases. So we planned the doubt in half of the cases, left out one kind of question, and saved the new design before the run. Our program first refused three of Claude's lines, because it did not accept large powers or a count of true statements. We corrected the program and did not change Claude's rules. There was one run. Twelve of the 25 agents reported that they used one shell command to open their instructions, against the rule. The test with whole kinds of question and the program that asks again came after the main result.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
@@ -826,6 +870,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <tr>
 <td data-label="Limit or risk">Claude chooses well when it sees only an answer, but it asks too much when it sees the working.</td>
 <td data-label="Test or control that must follow">Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time.</td>
+</tr>
+<tr>
+<td data-label="Limit or risk">Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing.</td>
+<td data-label="Test or control that must follow">Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set.</td>

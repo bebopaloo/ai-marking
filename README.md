@@ -168,6 +168,17 @@ uv run python -m marking.name_or_ask readings --jobs <new folder>
 uv run python -m marking.name_or_ask report
 ```
 
+**Does it help if Claude writes the wrong rules as code?** Our own program reads the rules, so no code from Claude runs on the computer. The
+`answers` step needs the `ask-*` and `code-*` folders of the first two steps in one folder.
+
+```sh
+uv run python -m marking.rules_as_code cases --jobs <folder>
+uv run python -m marking.rules_as_code lists --jobs <folder> --new-jobs <new folder>
+uv run python -m marking.rules_as_code answers --jobs <folder with both> --new-jobs <new folder>
+uv run python -m marking.rules_as_code readings --jobs <new folder>
+uv run python -m marking.rules_as_code report
+```
+
 **Can Claude find the kinds of mistake in real explanations?** This needs `train.csv` from the
 [MAP competition](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings). Accept its rules first. They permit non-commercial
 use only, and you must not share the data. Keep it outside this repository. An agent follows `PROMPT.md` in each folder, first to write the lists and then to sort:
@@ -265,6 +276,7 @@ The build fails until the two agree.
 | `data/hard/` | the hard test: its scripts, key, pages and marking runs |
 | `skills/ask-follow-up/`, `data/follow-up/` | the test of a follow-up question: its instructions, cases and answers |
 | `skills/name-or-ask/`, `data/name-or-ask/` | the test of name the mistake or ask: its instructions, choices and answers |
+| `skills/write-wrong-rules/`, `data/rules-as-code/` | the test of wrong rules as code: its instructions, lists, choices and answers |
 | `skills/find-mistakes/`, `data/real-explanations/` | the test on real explanations: its instructions, row numbers and what Claude wrote |
 | `skills/verify-marks/`, `skills/settle-dispute/` | the instructions for the test of a second AI |
 | `data/verify/` | the planted marks, the checks and the settled disputes |

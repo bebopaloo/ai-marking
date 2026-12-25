@@ -511,6 +511,51 @@ Results (answer only, two runs together):
 - Five of the 27 agents used one shell command to open their instructions, and reported it. No folder held a cause.
 - Code: `src/marking/name_or_ask.py`. Skill: `skills/name-or-ask`. Data: `data/name-or-ask`. Report: `docs/name-or-ask-report.md`.
 
+### Rules as code (mark-36)
+
+Question: in mark-35 Claude was sometimes sure and wrong, because it did not see a second rule that gives the same answer. Does it name fewer false
+causes if it first writes the possible wrong rules as code, and code tests each one?
+
+Design, fixed before any Claude run:
+
+1. **New cases:** 156 wrong answers that no test used before, 12 for each of 13 kinds of question from mark-33. Code draws normal textbook numbers.
+   In each 12, 8 pupils have a wrong rule from our list and 4 have a slip, near the share in the class.
+   Half of the cases are *in doubt*: two or more of our wrong rules give the pupil's answer, and a slip can give it too. The others are *clear*.
+   We changed this after a trial of the code, and before any Claude run: with free numbers, only 15 of 168 cases had a doubt, too few for a test.
+   Three kinds are left out. The rules for the largest decimal and for significant figures look at digits, and are not arithmetic.
+   A percentage off a price almost never gives a doubt with normal numbers.
+2. **The list:** for each kind of question, one agent writes the correct method and at most 10 wrong rules, with the most common first. It sees no pupil and
+   none of our rules. Each rule is one line in a small language for arithmetic. Our own program reads it, so no code from Claude runs on the computer.
+3. **Name or ask:** as in mark-35, with the same instructions. Claude sees the answer only.
+4. **Rules as code:** code runs the list on the pupil's question and shows Claude the rules that give exactly this answer. Claude names one of them, a slip or
+   another cause, or it asks. If it asks, code chooses the numbers that separate these rules best. Code then shows a new agent the rules that fit both answers.
+5. **Code alone:** no Claude after the list. One rule fits: code names it. No rule fits: a slip. Two or more fit: code asks, and names the first rule that
+   fits both answers. This is only reported. It shows what Claude adds after the list.
+6. **Score:** as in mark-35. A cause is found if it gives all three of the pupil's answers to hidden questions. One run, one count for each case.
+
+**Pass rule:** *rules as code* gives fewer false names than *name or ask*, and the 95% interval of the difference (drawing cases again) is below zero.
+If *rules as code* asks more pupils, *name or ask* first gets the same number of extra questions, for pupils that it named, at random.
+We count each of those as a cause found. This favours *name or ask*, so more questions alone cannot give a pass.
+
+We report the clear cases and the cases in doubt apart, because half in doubt is more than in a real class. We also report how many of our rules Claude's list holds, and how many cases have a doubt that the list shows.
+
+Limits: the pupils follow one rule each time, and our rules are well known. Maths only, with answers that code can calculate. The app does not change.
+
+Results:
+
+- **The pass rule holds, but only just.** False names: 20 of 156 for *name or ask*, 11 for *rules as code*, 12 for *code alone*. After the extra questions
+  for *name or ask*, the difference is −4.4 points (interval −8.9 to −0.1).
+- **In doubt:** 16, 11 and 9 of 78. **Clear:** 4, 0 and 3 of 78.
+- **Claude's lists** hold 58 of our 63 rules, with 128 rules in total. For £60 in the ratio 2 : 3, they show both rules that give £30 and £30.
+- **The 11 false names of *rules as code*:** 4 where one question cannot separate three rules and a slip, 3 where the rule is not in the list,
+  2 slips that one rule also gives, and 2 where Claude named a cause although two rules fitted.
+- **Added later:** if we draw whole kinds of question again, the interval is −8.3 to +0.6. *Code alone* against *name or ask*: −4.8 (−10.3 to +1.1).
+  *Code alone* with at most two questions for each pupil has 8 false names, for 91 questions in place of 79.
+- Changed after the lists, before Claude decided: our program now accepts large powers and counts of true statements. Claude's rules did not change.
+- Twelve of the 25 agents used one shell command to open their instructions, and reported it. No folder held a cause.
+- Code: `src/marking/rules_as_code.py`, `src/marking/rule_language.py`. Skill: `skills/write-wrong-rules`. Data: `data/rules-as-code`.
+  Report: `docs/rules-as-code-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
