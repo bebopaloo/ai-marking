@@ -9,11 +9,12 @@ from __future__ import annotations
 
 import argparse
 import random
+from collections import defaultdict
 from pathlib import Path
 
 from pydantic import BaseModel
 
-from marking.better_questions import claude_lists
+from marking.better_questions import claude_lists, list_answers, our_answers
 from marking.claude_pupils import (
     ANSWERS,
     CLAUDE,
@@ -33,6 +34,7 @@ from marking.claude_pupils import (
     choose_questions,
     collect_work,
     drawn_again,
+    equal,
     make_pupils,
     marked,
     play_rows,
@@ -194,6 +196,82 @@ def passes(before: Score, after: Score) -> tuple[bool, bool]:
     return false <= FALSE_LIMIT, loss <= LOSS_LIMIT
 
 
+def few_results(record: Record) -> list[Result]:
+    """The readings of the check. A pupil with an idea has two."""
+    pupils, readings = {p.id: p for p in record.pupils}, {r.item: r for r in record.readings}
+    results = []
+    for item in record.items:
+        if item.view != FEW:
+            continue
+        pupil = pupils[item.pupil]
+        form = BY_ID[pupil.form]
+        said = [understood(form, p) for p in readings[item.id].predictions]
+        found = all(agree(form, said, marked(record, pupil).rule[HOMEWORK:]))
+        wrong, careless = wrong_answers(record, pupil), pupil.cause == SLIP
+        results.append(Result(pupil=pupil.id, careless=careless, way=FEW, wrong=wrong, found=found))
+    return results
+
+
+def looks_like_an_idea(record: Record) -> set[str]:
+    """The careless pupils whose slips are exactly the answers of a known wrong idea."""
+    lists, pupils = claude_lists(), set()
+    for pupil in record.pupils:
+        if pupil.cause != SLIP or not wrong_answers(record, pupil):
+            continue
+        form, asked = BY_ID[pupil.form], asked_of(record, pupil.form)[:HOMEWORK]
+        work = marked(record, pupil)
+        slips = [i for i, right in enumerate(agree(form, work.answers, work.correct)[:HOMEWORK]) if not right]
+        known = [*our_answers(form, asked)[1].values(), *list_answers(lists[form.id], asked)[1].values()]
+        if any(all(a[i] is not None and equal(form, a[i], work.answers[i]) for i in slips) for a in known):
+            pupils.add(pupil.id)
+    return pupils
+
+
+def by_pupil(results: list[Result]) -> dict[str, float]:
+    """How often we find the cause of each pupil."""
+    found: dict[str, list[bool]] = defaultdict(list)
+    for r in results:
+        found[r.pupil].append(r.found)
+    return {p: sum(f) / len(f) for p, f in found.items()}
+
+
+def mix_check(record: Record, results: list[Result]) -> list[str]:
+    """What changes when the readers see fewer careless pupils."""
+    many, few = [r for r in results if r.way == ANSWERS], few_results(record)
+    if not few:
+        return []
+    ruled = [r.with_rule() for r in few]
+    names = ("Sets with 45% careless pupils", "Sets with 29% careless pupils", "The same, with the rule")
+    scores = [Score(rows) for rows in (many, few, ruled)]
+    known = looks_like_an_idea(record)
+    lines = []
+    for name, rows, s in zip(names, (many, few, ruled), scores, strict=True):
+        exact = [not r.found for r in rows if r.pupil in known]
+        lines.append(f"| {name} | {share(s.false)} | {share(exact)} | {share(s.ideas)} |")
+
+    def moved(after: list[Result], before: list[Result], careless: bool) -> str:
+        first, second = (by_pupil([r for r in x if r.careless == careless]) for x in (after, before))
+        sign = -1 if careless else 1
+        return exact_points(*change([sign * first[p] for p in first], [sign * second[p] for p in first]))
+
+    return [
+        "## The mix of pupils that a reader sees (added after the first score)",
+        "",
+        "The same answers and the same instructions, in sets with fewer careless pupils.",
+        "Each pupil with an idea has two readings here. An exact slip is exactly the answer of a known idea.",
+        "",
+        "| Answers only | False ideas | False ideas, exact slips | Ideas found |",
+        "|---|---|---|---|",
+        *lines,
+        "",
+        f"- Fewer careless pupils change the false ideas by {moved(few, many, True)}, "
+        f"and the ideas found by {moved(few, many, False)}.",
+        f"- In these sets, the rule changes the false ideas by {moved(ruled, few, True)}, "
+        f"and the ideas found by {moved(ruled, few, False)}.",
+        "",
+    ]
+
+
 def lost(record: Record, results: list[Result], way: str) -> list[str]:
     pupils = {p.id: p for p in record.pupils}
     found = []
@@ -268,6 +346,7 @@ def render(record: Record) -> str:
             "|---|---|---|---|",
             *lost(record, results, ANSWERS),
             "",
+            *mix_check(record, results),
             "## How the pupils play",
             "",
             "Only answers where the wrong idea does not give the correct answer.",

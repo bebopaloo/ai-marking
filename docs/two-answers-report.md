@@ -41,6 +41,20 @@ The rule loses at most 10 points of the ideas: yes.
 | mixed | gives the median | Work out the mean of these numbers: 5, 13, 15, 5, 7. | 7 |
 | steady | ignores the minus sign of the second number | Work out 11 − (−14). | -3 |
 
+## The mix of pupils that a reader sees (added after the first score)
+
+The same answers and the same instructions, in sets with fewer careless pupils.
+Each pupil with an idea has two readings here. An exact slip is exactly the answer of a known idea.
+
+| Answers only | False ideas | False ideas, exact slips | Ideas found |
+|---|---|---|---|
+| Sets with 45% careless pupils | 0 of 51 (0%) | 0 of 20 (0%) | 57 of 63 (90%) |
+| Sets with 29% careless pupils | 3 of 51 (6%) | 3 of 20 (15%) | 116 of 126 (92%) |
+| The same, with the rule | 0 of 51 (0%) | 0 of 20 (0%) | 106 of 126 (84%) |
+
+- Fewer careless pupils change the false ideas by +5.9 points (95% interval +0.0 to +13.7), and the ideas found by +1.6 points (95% interval -2.4 to +6.3).
+- In these sets, the rule changes the false ideas by -5.9 points (95% interval -13.7 to +0.0), and the ideas found by -7.9 points (95% interval -15.9 to -1.6).
+
 ## How the pupils play
 
 Only answers where the wrong idea does not give the correct answer.

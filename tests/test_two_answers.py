@@ -90,6 +90,20 @@ def test_the_rule_removes_the_false_ideas_of_regular_careless_pupils(record):
     assert value == low == high == -1
 
 
+def test_the_check_compares_the_same_pupils(record):
+    checked = record.model_copy(deep=True)
+    said = {i.pupil: i.id for i in record.items if i.view == ta.TOLD}
+    readings = {r.item: r for r in record.readings}
+    for one in ta.few_sets(record):
+        for item in one:
+            checked.items.append(item)
+            checked.readings.append(readings[said[item.pupil]].model_copy(update={"item": item.id}))
+    lines = "\n".join(ta.mix_check(checked, ta.results_of(checked)))
+    assert "change the false ideas by -100.0 points" in lines  # This reader names no false idea in the check.
+    assert "and the ideas found by +0.0 points" in lines
+    assert ta.mix_check(record, ta.results_of(record)) == []
+
+
 def test_the_report_names_each_idea_that_the_rule_loses(record):
     report = ta.render(record)
     rows = [r for r in ta.results_of(record) if r.way == ta.ANSWERS and not r.careless]
