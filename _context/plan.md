@@ -648,6 +648,33 @@ Results:
 - Three of 20 agents used one shell command and reported it.
 - Code: `src/marking/claude_pupils.py`. Data: `data/claude-pupils`. Report: `docs/claude-pupils-report.md`.
 
+### Two wrong answers (mark-39)
+
+Question: in mark-38, Claude gave a false idea to 9 of 25 careless pupils. After the run we found a rule on the same pupils: *a wrong idea needs at least
+two wrong answers in three. With only one, say a slip.* Does this rule also work for new pupils?
+
+Design, fixed before any Claude run:
+
+1. **New pupils and new questions:** the same 13 kinds and 63 wrong ideas, but no question from mark-38. The characters are drawn again.
+   Claude plays 115 pupils: one for each idea, and four careless pupils for each kind (52, in place of 26). The instructions for the play do not change.
+2. **Readers** see three homework answers and name the cause, in three ways:
+   - *Answers only*, with the same instructions as in mark-38.
+   - *Answers and working*, with the same instructions as in mark-38.
+   - *Told to see it twice:* answers only, and one more instruction: name a wrong idea only if at least two answers show this same idea.
+3. **The rule:** code applies it to what the readers of the first two ways say. So we compare the same readings with and without the rule.
+   We also apply it to *code, weighing* from mark-38.
+4. **Two scores.** Only pupils with at least one wrong homework answer count.
+   - *False ideas:* the share of the careless pupils that get a wrong idea.
+   - *Ideas found:* the share of the pupils with a wrong idea for whom we find it. The three predicted later answers must be those of the idea.
+
+**Pass rule**, for *answers only* with the rule. Both must hold:
+- At most 5% of the careless pupils get a false idea.
+- The rule loses at most 10 points of the ideas found.
+
+We report 95% intervals from drawing the pupils again, and which ideas the rule loses.
+
+Limits: the same as in mark-38. We also chose how often a careless pupil slips, and the rule depends on that. The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
