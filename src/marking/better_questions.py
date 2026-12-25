@@ -407,7 +407,7 @@ def render(record: Record) -> str:
             f"**Pass rule:** Claude and code {'passes' if passed else 'does not pass'}. Against "
             f"normal questions, the gain is {exact_points(value, (low, high))}.",
             "",
-            "| Way to choose the numbers | Cause shows | Clash or no answer | Mistake hides | Largest number |",
+            "| Numbers chosen by | Cause shows | Clash or no answer | Mistake hides | Largest number |",
             "|---|---|---|---|---|",
             *map(row, singles + pairs),
             "",
