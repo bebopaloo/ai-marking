@@ -475,11 +475,41 @@ One of Claude's pupils had no wrong homework answer, so that pupil does not coun
 
 **The working can help.** With it, Claude gives a wrong idea to 5 careless pupils in place of 9. The gain over all the pupils is 5.7 points, but the interval includes zero (−1.1 to 12.5).
 
-**One wrong answer is not enough evidence.** After the run we tried one more rule: name a wrong idea only if at least two answers are wrong. Then no careless pupil gets a false idea, and Claude with answers only finds 92% of the causes. The price is 3 of the 59 real ideas. We found this rule with these same pupils, so it needs a test with new ones.
+**One wrong answer is not enough evidence.** After the run we tried one more rule: name a wrong idea only if at least two answers are wrong. Then no careless pupil gets a false idea, and Claude with answers only finds 92% of the causes. The price is 3 of the 59 real ideas. We found this rule with these same pupils, so the next section tests it with new ones.
 
 **Even the true cause predicts only 65% of the later answers.** Claude with answers only predicts 61%. This is the score that a school can measure, because nobody knows the true cause for a real pupil. It also shows why a profile must say "often", and not "always".
 
 **What this does not show.** The same model played the pupils and read them, so both can share a wrong picture of a pupil. We chose the characters. Claude also played one idea differently from our rule. Only real pupils can answer the question. The app does not use this yet.
+
+### Two wrong answers before a name
+
+The last test gave us a rule: name a wrong idea only if at least two of three answers are wrong. With one wrong answer, say a slip. We found the rule and measured it with the same pupils, so we tested it again.
+
+**The test.** Claude played 115 new pupils with new questions: one for each of our 63 wrong ideas, and 52 careless pupils. Other Claude agents named the cause from three homework answers. Code then applied the rule to what they said. In one more way, we told Claude the rule in its instructions. We measured two things: the careless pupils who get a false idea, and the real ideas that we find.
+
+| Way to find the cause | False ideas | Ideas found |
+|---|---|---|
+| Code: the most likely rule | 8 of 51 | 56 of 63 |
+| The same, with the rule | 0 of 51 | 51 of 63 |
+| Claude, answers only | 0 of 51 | 57 of 63 |
+| The same, with the rule | 0 of 51 | 54 of 63 |
+| Claude, answers and working | 1 of 51 | 60 of 63 |
+| The same, with the rule | 0 of 51 | 55 of 63 |
+| Claude, told the rule | 0 of 51 | 55 of 63 |
+
+One careless pupil had no wrong homework answer, so that pupil does not count.
+
+**The rule passes, but the pass shows little.** We accepted false ideas for 5% of the careless pupils, and a loss of 10 points of the ideas found. With answers only, the rule gives no false idea and loses 4.8 points (95% interval 0.0 to 11.1). But Claude gave no false idea without the rule either. So here the rule only had a cost.
+
+**The slips were not easier.** Code shows that 20 of the 51 careless pupils made a slip that is exactly the answer of a known wrong idea. Claude named none of these. In the earlier test it named 8 of 12, with the same instructions.
+
+**The mix of pupils explains little of this.** We had doubled the careless pupils, so a reader saw 45% careless pupils in place of 28%. A reader who sees many slips can expect more of them. So we gave the same answers to nine new readers, in sets with 29% careless pupils. They gave a false idea to 3 of 51 careless pupils. The interval of this change touches zero (0.0 to 13.7 points), so we cannot say that the mix matters. In these sets the rule removed the 3 false ideas, and it lost 7.9 points of the ideas found.
+
+**One run is not enough to know how often Claude gives a false idea.** The share was 36% in one test, and 0% and 6% in the next. We do not know why. This also applies to the other results in this paper that come from one run.
+
+**What we take from this.** The rule is a safe limit: no careless pupil got a false idea with it, in both tests. Its price is 5 to 8 points of the real ideas. It is a good choice where a false name does more harm than a missed one. An instruction to Claude does the same as the rule in code.
+
+**What this does not show.** Our careless pupils made the rule easy: 49 of 51 had exactly one wrong answer. If each answer has a chance of one in three to be a slip, 37% of the careless pupils with a mistake have two or more. The rule does not protect those pupils. The limits of the last test also apply here. The app does not use the rule yet.
 
 ### What we changed, and when
 
@@ -502,6 +532,8 @@ For the rules as code, we fixed the design and the pass rule before any Claude r
 For the better homework questions, we fixed the design and the pass rule before any Claude run. We first measured with code that the largest possible gain was 12 points. That was against numbers drawn by code, which show 86%. Claude's normal questions are better than that, so the real room was only 7 points. One question was outside its limits, and its writer corrected it. A usage limit stopped the eight readers before they wrote an answer, and they then continued. There was one run. Seven of the 23 agents reported that they used one shell command to open their instructions, against the rule. The comparison of the names, and the search for better numbers in Claude's list, came after the main result.
 
 For Claude as pupils, we fixed the design and the pass rule before any Claude run. A trial with 17 pupils and other kinds of question came first. It showed that our code accepted 0.937 for 0.94, so we made the comparison exact. We did not change the instructions. There was one run, and no answer needed a correction. Three of the 20 agents reported that they used one shell command to open their instructions, against the rule. The rule about two wrong answers, and the share of later answers that the true cause predicts, came after the main result.
+
+For the rule about two wrong answers, we fixed the design and the pass rule before any Claude run. The instructions for the play and for the first two ways did not change from the last test. No answer needed a correction. The first score gave no false ideas even without the rule, and that was a surprise. So we added the count of slips that look like an idea, and the check with fewer careless pupils. We wrote the plan of that check before its run. Seven of the 33 agents reported that they used one shell command to open their instructions, against the rule.
 
 ### Other lessons
 
@@ -527,7 +559,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Claude chooses well when it sees only an answer, but it asks too much when it sees the working. | Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time. |
 | Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing. | Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil. |
 | A homework question can hide a mistake, or give the same answer for two mistakes. | Let code check each question against the list of wrong rules before the homework. Use two questions where one cannot separate the rules. Then compare the causes with what real pupils say. |
-| A careless pupil can get the name of a wrong idea that they do not have. | Name an idea only with two or more wrong answers, and show the teacher the evidence. Count false ideas with real pupils: predict their next answers, and compare. |
+| A careless pupil can get the name of a wrong idea that they do not have. | Name an idea only with two or more wrong answers, and show the teacher the evidence. This loses some real ideas. Repeat the runs, because the share of false ideas changed much between two tests. Count false ideas with real pupils: predict their next answers, and compare. |
 | Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set. | Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |

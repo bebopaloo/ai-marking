@@ -906,9 +906,65 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>A strict rule in code does not survive.</strong> It finds almost every cause when a pupil is regular, and about half when a pupil is not. The other program asks which rule is most likely, and forgives an answer that does not fit. It does as well as Claude does with answers only.</p>
 <p><strong>The larger problem is a false idea, not a missed one.</strong> Claude finds 59 of the 63 wrong ideas from the answers only. But it also gives a wrong idea to 9 of the 25 careless pupils. One pupil wrote 17 for the volume of a box of 3, 5 and 2 cm, after two correct answers. The working showed a slip in the last step. From the answer only, Claude named a wrong method.</p>
 <p><strong>The working can help.</strong> With it, Claude gives a wrong idea to 5 careless pupils in place of 9. The gain over all the pupils is 5.7 points, but the interval includes zero (−1.1 to 12.5).</p>
-<p><strong>One wrong answer is not enough evidence.</strong> After the run we tried one more rule: name a wrong idea only if at least two answers are wrong. Then no careless pupil gets a false idea, and Claude with answers only finds 92% of the causes. The price is 3 of the 59 real ideas. We found this rule with these same pupils, so it needs a test with new ones.</p>
+<p><strong>One wrong answer is not enough evidence.</strong> After the run we tried one more rule: name a wrong idea only if at least two answers are wrong. Then no careless pupil gets a false idea, and Claude with answers only finds 92% of the causes. The price is 3 of the 59 real ideas. We found this rule with these same pupils, so the next section tests it with new ones.</p>
 <p><strong>Even the true cause predicts only 65% of the later answers.</strong> Claude with answers only predicts 61%. This is the score that a school can measure, because nobody knows the true cause for a real pupil. It also shows why a profile must say &quot;often&quot;, and not &quot;always&quot;.</p>
 <p><strong>What this does not show.</strong> The same model played the pupils and read them, so both can share a wrong picture of a pupil. We chose the characters. Claude also played one idea differently from our rule. Only real pupils can answer the question. The app does not use this yet.</p>
+<h3>Two wrong answers before a name</h3>
+<p>The last test gave us a rule: name a wrong idea only if at least two of three answers are wrong. With one wrong answer, say a slip. We found the rule and measured it with the same pupils, so we tested it again.</p>
+<p><strong>The test.</strong> Claude played 115 new pupils with new questions: one for each of our 63 wrong ideas, and 52 careless pupils. Other Claude agents named the cause from three homework answers. Code then applied the rule to what they said. In one more way, we told Claude the rule in its instructions. We measured two things: the careless pupils who get a false idea, and the real ideas that we find.</p>
+<table>
+<thead>
+<tr>
+<th>Way to find the cause</th>
+<th>False ideas</th>
+<th>Ideas found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Way to find the cause">Code: the most likely rule</td>
+<td data-label="False ideas">8 of 51</td>
+<td data-label="Ideas found">56 of 63</td>
+</tr>
+<tr>
+<td data-label="Way to find the cause">The same, with the rule</td>
+<td data-label="False ideas">0 of 51</td>
+<td data-label="Ideas found">51 of 63</td>
+</tr>
+<tr>
+<td data-label="Way to find the cause">Claude, answers only</td>
+<td data-label="False ideas">0 of 51</td>
+<td data-label="Ideas found">57 of 63</td>
+</tr>
+<tr>
+<td data-label="Way to find the cause">The same, with the rule</td>
+<td data-label="False ideas">0 of 51</td>
+<td data-label="Ideas found">54 of 63</td>
+</tr>
+<tr>
+<td data-label="Way to find the cause">Claude, answers and working</td>
+<td data-label="False ideas">1 of 51</td>
+<td data-label="Ideas found">60 of 63</td>
+</tr>
+<tr>
+<td data-label="Way to find the cause">The same, with the rule</td>
+<td data-label="False ideas">0 of 51</td>
+<td data-label="Ideas found">55 of 63</td>
+</tr>
+<tr>
+<td data-label="Way to find the cause">Claude, told the rule</td>
+<td data-label="False ideas">0 of 51</td>
+<td data-label="Ideas found">55 of 63</td>
+</tr>
+</tbody>
+</table>
+<p>One careless pupil had no wrong homework answer, so that pupil does not count.</p>
+<p><strong>The rule passes, but the pass shows little.</strong> We accepted false ideas for 5% of the careless pupils, and a loss of 10 points of the ideas found. With answers only, the rule gives no false idea and loses 4.8 points (95% interval 0.0 to 11.1). But Claude gave no false idea without the rule either. So here the rule only had a cost.</p>
+<p><strong>The slips were not easier.</strong> Code shows that 20 of the 51 careless pupils made a slip that is exactly the answer of a known wrong idea. Claude named none of these. In the earlier test it named 8 of 12, with the same instructions.</p>
+<p><strong>The mix of pupils explains little of this.</strong> We had doubled the careless pupils, so a reader saw 45% careless pupils in place of 28%. A reader who sees many slips can expect more of them. So we gave the same answers to nine new readers, in sets with 29% careless pupils. They gave a false idea to 3 of 51 careless pupils. The interval of this change touches zero (0.0 to 13.7 points), so we cannot say that the mix matters. In these sets the rule removed the 3 false ideas, and it lost 7.9 points of the ideas found.</p>
+<p><strong>One run is not enough to know how often Claude gives a false idea.</strong> The share was 36% in one test, and 0% and 6% in the next. We do not know why. This also applies to the other results in this paper that come from one run.</p>
+<p><strong>What we take from this.</strong> The rule is a safe limit: no careless pupil got a false idea with it, in both tests. Its price is 5 to 8 points of the real ideas. It is a good choice where a false name does more harm than a missed one. An instruction to Claude does the same as the rule in code.</p>
+<p><strong>What this does not show.</strong> Our careless pupils made the rule easy: 49 of 51 had exactly one wrong answer. If each answer has a chance of one in three to be a slip, 37% of the careless pupils with a mistake have two or more. The rule does not protect those pupils. The limits of the last test also apply here. The app does not use the rule yet.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
@@ -920,6 +976,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p>For the rules as code, we fixed the design and the pass rule before any Claude run. A trial of the code then showed that normal numbers give a doubt in only 15 of 168 cases. So we planned the doubt in half of the cases, left out one kind of question, and saved the new design before the run. Our program first refused three of Claude's lines, because it did not accept large powers or a count of true statements. We corrected the program and did not change Claude's rules. There was one run. Twelve of the 25 agents reported that they used one shell command to open their instructions, against the rule. The test with whole kinds of question and the program that asks again came after the main result.</p>
 <p>For the better homework questions, we fixed the design and the pass rule before any Claude run. We first measured with code that the largest possible gain was 12 points. That was against numbers drawn by code, which show 86%. Claude's normal questions are better than that, so the real room was only 7 points. One question was outside its limits, and its writer corrected it. A usage limit stopped the eight readers before they wrote an answer, and they then continued. There was one run. Seven of the 23 agents reported that they used one shell command to open their instructions, against the rule. The comparison of the names, and the search for better numbers in Claude's list, came after the main result.</p>
 <p>For Claude as pupils, we fixed the design and the pass rule before any Claude run. A trial with 17 pupils and other kinds of question came first. It showed that our code accepted 0.937 for 0.94, so we made the comparison exact. We did not change the instructions. There was one run, and no answer needed a correction. Three of the 20 agents reported that they used one shell command to open their instructions, against the rule. The rule about two wrong answers, and the share of later answers that the true cause predicts, came after the main result.</p>
+<p>For the rule about two wrong answers, we fixed the design and the pass rule before any Claude run. The instructions for the play and for the first two ways did not change from the last test. No answer needed a correction. The first score gave no false ideas even without the rule, and that was a surprise. So we added the count of slips that look like an idea, and the check with fewer careless pupils. We wrote the plan of that check before its run. Seven of the 33 agents reported that they used one shell command to open their instructions, against the rule.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
@@ -976,7 +1033,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 <tr>
 <td data-label="Limit or risk">A careless pupil can get the name of a wrong idea that they do not have.</td>
-<td data-label="Test or control that must follow">Name an idea only with two or more wrong answers, and show the teacher the evidence. Count false ideas with real pupils: predict their next answers, and compare.</td>
+<td data-label="Test or control that must follow">Name an idea only with two or more wrong answers, and show the teacher the evidence. This loses some real ideas. Repeat the runs, because the share of false ideas changed much between two tests. Count false ideas with real pupils: predict their next answers, and compare.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set.</td>

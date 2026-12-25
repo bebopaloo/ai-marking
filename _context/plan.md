@@ -648,6 +648,55 @@ Results:
 - Three of 20 agents used one shell command and reported it.
 - Code: `src/marking/claude_pupils.py`. Data: `data/claude-pupils`. Report: `docs/claude-pupils-report.md`.
 
+### Two wrong answers (mark-39)
+
+Question: in mark-38, Claude gave a false idea to 9 of 25 careless pupils. After the run we found a rule on the same pupils: *a wrong idea needs at least
+two wrong answers in three. With only one, say a slip.* Does this rule also work for new pupils?
+
+Design, fixed before any Claude run:
+
+1. **New pupils and new questions:** the same 13 kinds and 63 wrong ideas, but no question from mark-38. The characters are drawn again.
+   Claude plays 115 pupils: one for each idea, and four careless pupils for each kind (52, in place of 26). The instructions for the play do not change.
+2. **Readers** see three homework answers and name the cause, in three ways:
+   - *Answers only*, with the same instructions as in mark-38.
+   - *Answers and working*, with the same instructions as in mark-38.
+   - *Told to see it twice:* answers only, and one more instruction: name a wrong idea only if at least two answers show this same idea.
+3. **The rule:** code applies it to what the readers of the first two ways say. So we compare the same readings with and without the rule.
+   We also apply it to *code, weighing* from mark-38.
+4. **Two scores.** Only pupils with at least one wrong homework answer count.
+   - *False ideas:* the share of the careless pupils that get a wrong idea.
+   - *Ideas found:* the share of the pupils with a wrong idea for whom we find it. The three predicted later answers must be those of the idea.
+
+**Pass rule**, for *answers only* with the rule. Both must hold:
+- At most 5% of the careless pupils get a false idea.
+- The rule loses at most 10 points of the ideas found.
+
+We report 95% intervals from drawing the pupils again, and which ideas the rule loses.
+
+Limits: the same as in mark-38. We also chose how often a careless pupil slips, and the rule depends on that. The app does not change.
+
+**A check that we added after the first score.** The rule passes, but *answers only* gave no false idea even without the rule (0 of 51; mark-38: 9 of 25).
+Code shows that the slips are not easier: 20 of them look exactly like a known wrong idea, and Claude names none of these. In mark-38 it named 8 of 12.
+The instructions are the same. But we doubled the careless pupils, so 45% of the pupils that a reader sees are careless, and 28% in mark-38.
+
+- Question: does Claude name fewer ideas because it sees more careless pupils?
+- Nine new readers see the same answers with the same instructions, in sets with 29% careless pupils: each careless pupil once, each pupil with an idea twice.
+- We score false ideas and ideas found again, with and without the rule, and compare them with the first readings of the same pupils.
+- Fixed before the run: we say that the mix matters only if the 95% interval of the change in false ideas does not include zero.
+
+Results:
+
+- **The pass rule passes, but it shows little.** *Answers only* with the rule: 0 of 51 false ideas, and 54 of 63 ideas found.
+  Without the rule: 0 of 51 and 57 of 63. So the rule only had a cost here: 4.8 points (interval 0.0 to 11.1).
+- *Answers and working:* 1 false idea and 60 ideas, with the rule 0 and 55. *Code, weighing:* 8 and 56, with the rule 0 and 51.
+- *Told to see it twice:* 0 false ideas and 55 ideas found. An instruction does the same as the rule in code.
+- **The mix, 29% careless pupils:** 3 of 51 false ideas, +5.9 points (interval 0.0 to 13.7). It touches zero, so we cannot say that the mix matters.
+  In these sets the rule removes the 3 false ideas and loses 7.9 points of the ideas found (interval 1.6 to 15.9).
+- **Not explained:** mark-38 had 9 of 25 false ideas with the same instructions. One run does not tell how often Claude gives a false idea.
+- Our careless pupils make the rule easy: 49 of 51 have exactly one wrong answer.
+- Seven of 33 agents used one shell command and reported it.
+- Code: `src/marking/two_answers.py`. Data: `data/two-answers`. Report: `docs/two-answers-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
