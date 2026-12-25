@@ -793,6 +793,41 @@ Results:
 - Three of 18 agents used one shell command and reported it. No corrections.
 - Code: `src/marking/mixed_vote.py`. Data: `data/mixed-vote`. Report: `docs/mixed-vote-report.md`.
 
+### Harder slips (mark-42)
+
+Question: 74 of our 76 careless pupils made exactly one mistake, so the rule of two wrong answers removed every false idea. What happens when a careless
+pupil makes two or three slips? Then this rule cannot help, and only the reader can see that there is no idea.
+
+Design, fixed before any new Claude run:
+
+1. **52 new careless pupils:** four for each of the 13 kinds, with the questions of mark-39. Sonnet plays them, as before. Half make a slip in two of the three
+   homework questions, and half in all three. They know the method. We tell the player that a slip is one that a real pupil makes in a hurry.
+   We do not say that the slips must be different, because a real pupil can make the same slip twice.
+2. **Pupils to compare:** the 126 with a wrong idea, and the 25 careless pupils of mark-38 with one slip. No pupil of these plays again.
+3. **Readers:** Haiku and Opus each read all 203 pupils once, in mixed sets, from the answers only. That is 18 agents.
+4. **Two new fields for the reader.** All other instructions are those of the last tests.
+   - *Choice:* "idea" or "slips". This closes the gap of mark-41: a false idea now counts even if its later answers are correct.
+   - *Homework answers:* what the named cause gives for the three homework questions.
+5. **Ways to decide:**
+   - *Reader alone.*
+   - *Rule of two:* an idea needs at least two wrong answers.
+   - *Proof rule:* the idea must give exactly the pupil's answer for at least two of the wrong answers. Code checks this with the homework answers of the reader.
+6. **Scores:** *false ideas* for the careless pupils with two or three wrong answers. We also report those with one. *Ideas found:* the reader chooses "idea",
+   the way keeps it, and the three predictions are those of the true idea.
+
+**Pass rules**, one for each question:
+- *The rule of two holds for harder slips* if Opus with this rule gives a false idea to at most 5% of the careless pupils with two or three wrong answers.
+- *Haiku is careful enough alone* if the same limit holds for Haiku alone.
+- *The proof rule works* if the same limit holds for Opus with this rule, and if it loses at most 10 points of the ideas that Opus finds alone.
+
+We also report how many of the new pupils have two wrong answers that fit the same known idea, because these are the hardest. Code finds them.
+
+One trial of the play comes first, with the three kinds of question that we left out in mark-36. Its pupils do not count. It must show that the player
+makes the number of slips that we ask for.
+
+Limits: Sonnet invents the slips, so they can be more regular or less regular than those of real pupils. If two slips are exactly like one idea,
+nobody can tell them apart from the answers alone. The new fields can change how a reader works. The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
