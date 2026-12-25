@@ -13,7 +13,8 @@ from collections.abc import Callable
 from fractions import Fraction
 
 MAX_LENGTH = 300
-MAX_POWER = 6
+MAX_POWER = 30
+MAX_PLACES = 6
 MAX_SIZE = 10**12
 
 
@@ -38,7 +39,7 @@ def _mode(values: list) -> Fraction:
 
 
 def _round(value: Fraction, figures: Fraction = Fraction(0)) -> Fraction:
-    if figures.denominator != 1 or abs(figures) > MAX_POWER:
+    if figures.denominator != 1 or abs(figures) > MAX_PLACES:
         raise RuleError("round() needs a small whole number")
     step = Fraction(10) ** int(figures)
     return math.floor(value * step + Fraction(1, 2)) / step
@@ -69,7 +70,7 @@ COMPARE: dict[type, Callable] = {
 
 def _power(a: Fraction, b: Fraction) -> Fraction:
     if b.denominator != 1 or abs(b) > MAX_POWER:
-        raise RuleError("a power must be a small whole number")
+        raise NoAnswer("the power is too large, or not a whole number")
     return a ** int(b)
 
 
@@ -85,6 +86,8 @@ OPERATORS: dict[type, Callable] = {
 
 
 def _number(value: object) -> Fraction:
+    if isinstance(value, bool):  # A comparison can count as 1 or 0.
+        value = Fraction(value)
     if not isinstance(value, Fraction):
         raise RuleError("a number is needed here")
     if abs(value) > MAX_SIZE or value.denominator > MAX_SIZE:

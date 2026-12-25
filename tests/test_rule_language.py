@@ -22,13 +22,17 @@ NUMBERS = {"a": Fraction(6), "b": Fraction(-4), "c": Fraction(0)}
         ("median([a, b, c, 2])", (1,)),
         ("sum([a, b, c]) / len([a, b, c])", (Fraction(2, 3),)),
         ("mode([a, a, b])", (6,)),
+        ("(a > 0) + (b > 0) + (c >= 0)", (2,)),
+        ("2 ** a", (64,)),
     ],
 )
 def test_works_out_a_line(line, answer):
     assert run(line, NUMBERS) == answer
 
 
-@pytest.mark.parametrize("line", ["a / c", "a % c", "mode([a, b])", "(10 ** 6) ** 6"])
+@pytest.mark.parametrize(
+    "line", ["a / c", "a % c", "mode([a, b])", "(10 ** 6) ** 6", "2 ** 1000", "a ** 0.5"]
+)
 def test_some_numbers_give_no_answer(line):
     assert run(line, NUMBERS) is None
 
@@ -45,7 +49,6 @@ def test_some_numbers_give_no_answer(line):
         "x + 1",
         "a = 3",
         "True",
-        "2 ** 1000",
         "eval('a')",
         "abs(a, key=b)",
         "f'{a}'",

@@ -1,7 +1,10 @@
 {
  "model": "claude-sonnet-5-6",
  "corrected": 0,
- "dropped": [],
+ "dropped": [
+  "mean: sum([a, b, c, d, e]) / ((a > 0) + (b > 0) + (c > 0) + (d > 0) + (e > 0))",
+  "gradient: (t - abs(q)) / (s - abs(p))"
+ ],
  "hidden": {
   "order": [
    {
@@ -2450,7 +2453,726 @@
    "doubt": false
   }
  ],
- "lists": [],
+ "lists": [
+  {
+   "form": "order",
+   "correct": "a + b * c",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil works from left to right and adds before multiplying.",
+     "code": "(a + b) * c"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil makes every product positive.",
+     "code": "a + abs(b * c)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil makes the product negative if either factor is negative.",
+     "code": "a + (-abs(b * c) if b < 0 or c < 0 else abs(b * c))"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil ignores all the negative signs.",
+     "code": "abs(a) + abs(b) * abs(c)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil gives the product the wrong sign.",
+     "code": "a - b * c"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil adds all three numbers.",
+     "code": "a + b + c"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil multiplies the first two numbers and then adds the third.",
+     "code": "a * b + c"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the sizes and keeps the sign of the larger part.",
+     "code": "(abs(a) + abs(b * c)) * (1 if (a if abs(a) > abs(b * c) else b * c) > 0 else -1)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil drops the negative sign from the answer.",
+     "code": "abs(a + b * c)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil multiplies all three numbers.",
+     "code": "a * b * c"
+    }
+   ]
+  },
+  {
+   "form": "subtract",
+   "correct": "a - b",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil ignores the negative sign on the second number.",
+     "code": "a - abs(b)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the two numbers.",
+     "code": "a + b"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil takes the smaller number from the larger number.",
+     "code": "abs(a - b)"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil ignores both signs and subtracts.",
+     "code": "abs(a) - abs(b)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil ignores both signs and adds.",
+     "code": "abs(a) + abs(b)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil subtracts in the reverse order.",
+     "code": "b - a"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil adds the sizes and makes the answer negative.",
+     "code": "-(abs(a) + abs(b))"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil finds the difference between the sizes and makes it positive.",
+     "code": "abs(abs(a) - abs(b))"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil finds the difference and makes it negative.",
+     "code": "-abs(a - b)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil ignores the negative sign on the first number.",
+     "code": "abs(a) - b"
+    }
+   ]
+  },
+  {
+   "form": "volume",
+   "correct": "n * w * h",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the three lengths.",
+     "code": "n + w + h"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil works out the surface area.",
+     "code": "2 * (n * w + n * h + w * h)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil multiplies only the length and the width.",
+     "code": "n * w"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds the areas of three faces.",
+     "code": "n * w + n * h + w * h"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil adds the lengths of all twelve edges.",
+     "code": "4 * (n + w + h)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil multiplies the length by the width and then adds the height.",
+     "code": "n * w + h"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil adds the length and the width and then multiplies by the height.",
+     "code": "(n + w) * h"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil works out the perimeter of the base.",
+     "code": "2 * (n + w)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil halves the product, as for a triangle.",
+     "code": "n * w * h / 2"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil adds the length to the product of the width and the height.",
+     "code": "n + w * h"
+    }
+   ]
+  },
+  {
+   "form": "recipe",
+   "correct": "g / n * m",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the difference in people to the flour.",
+     "code": "g + (m - n)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil multiplies the flour by the new number of people.",
+     "code": "g * m"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil stops at the amount for one person.",
+     "code": "g / n"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil turns the ratio upside down.",
+     "code": "g / m * n"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil uses only whole batches of the recipe.",
+     "code": "g * (m // n)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil doubles for more people and halves for fewer people.",
+     "code": "g * 2 if m > n else g / 2"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil multiplies the flour by the difference in people.",
+     "code": "g * abs(m - n)"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the new number of people to the flour.",
+     "code": "g + m"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil multiplies the flour by the old number of people.",
+     "code": "g * n"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil divides the flour by the new number of people.",
+     "code": "g / m"
+    }
+   ]
+  },
+  {
+   "form": "squares",
+   "correct": "a ** 2 - b ** 2",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil doubles each number instead of squaring it.",
+     "code": "2 * a - 2 * b"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil subtracts first and then squares.",
+     "code": "(a - b) ** 2"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil ignores the squares.",
+     "code": "a - b"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds the two squares.",
+     "code": "a ** 2 + b ** 2"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil squares the first number but doubles the second number.",
+     "code": "a ** 2 - 2 * b"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil squares only the first number.",
+     "code": "a ** 2 - b"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil squares only the second number.",
+     "code": "a - b ** 2"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the numbers and then squares.",
+     "code": "(a + b) ** 2"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil uses each number as the power of 2.",
+     "code": "2 ** a - 2 ** b"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil adds the numbers and ignores the squares.",
+     "code": "a + b"
+    }
+   ]
+  },
+  {
+   "form": "mean",
+   "correct": "sum([a, b, c, d, e]) / 5",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil finds the median.",
+     "code": "median([a, b, c, d, e])"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the numbers and does not divide.",
+     "code": "sum([a, b, c, d, e])"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil finds the mode.",
+     "code": "mode([a, b, c, d, e])"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil finds the range.",
+     "code": "max([a, b, c, d, e]) - min([a, b, c, d, e])"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil takes the middle number without putting the list in order.",
+     "code": "c"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil divides only the last number by 5.",
+     "code": "a + b + c + d + e / 5"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil takes halfway between the smallest and the largest numbers.",
+     "code": "(max([a, b, c, d, e]) + min([a, b, c, d, e])) / 2"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil divides the total by 4.",
+     "code": "sum([a, b, c, d, e]) / 4"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil divides the total by 2.",
+     "code": "sum([a, b, c, d, e]) / 2"
+    }
+   ]
+  },
+  {
+   "form": "gradient",
+   "correct": "(t - q) / (s - p)",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil divides the change in x by the change in y.",
+     "code": "(s - p) / (t - q)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil subtracts the points in opposite orders for y and x.",
+     "code": "(q - t) / (s - p)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil gives only the change in y.",
+     "code": "t - q"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds the coordinates instead of subtracting them.",
+     "code": "(t + q) / (s + p)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil divides y by x for the second point.",
+     "code": "t / s"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil divides y by x for the first point.",
+     "code": "q / p"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil subtracts x from y inside each point and divides the results.",
+     "code": "(t - s) / (q - p)"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil makes the gradient positive.",
+     "code": "abs((t - q) / (s - p))"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil gives the change in y minus the change in x.",
+     "code": "(t - q) - (s - p)"
+    }
+   ]
+  },
+  {
+   "form": "add_fractions",
+   "correct": "a/b + c/d",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the tops and adds the bottoms.",
+     "code": "(a+c)/(b+d)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil multiplies the bottoms but adds the tops without a change.",
+     "code": "(a+c)/(b*d)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil adds the tops and uses the larger bottom.",
+     "code": "(a+c)/max(b,d)"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil multiplies the two fractions.",
+     "code": "(a*c)/(b*d)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil cross-multiplies for the top but adds the bottoms.",
+     "code": "(a*d+c*b)/(b+d)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil multiplies each top by its own bottom.",
+     "code": "(a*b+c*d)/(b*d)"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil changes only the first top to the common bottom.",
+     "code": "(a*d+c)/(b*d)"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil adds the tops and uses the smaller bottom.",
+     "code": "(a+c)/min(b,d)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil changes only the second top to the common bottom.",
+     "code": "(a+c*b)/(b*d)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil cross-multiplies and adds but leaves out the bottom.",
+     "code": "a*d+c*b"
+    }
+   ]
+  },
+  {
+   "form": "equation",
+   "correct": "(d-b)/(a-c)",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil adds the number terms when they move one across.",
+     "code": "(d+b)/(a-c)"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the x terms when they move one across.",
+     "code": "(d-b)/(a+c)"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil subtracts the number terms in the wrong order.",
+     "code": "(b-d)/(a-c)"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil adds both the x terms and the number terms.",
+     "code": "(d+b)/(a+c)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil stops before they divide.",
+     "code": "d-b"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil divides the x number by the other number.",
+     "code": "(a-c)/(d-b) if d != b else 0"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil ignores the x term on the right.",
+     "code": "(d-b)/a"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil subtracts the x number instead of a division.",
+     "code": "(d-b)-(a-c)"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil ignores the number on the left.",
+     "code": "d/(a-c)"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil puts each side together as one term and divides.",
+     "code": "(c+d)/(a+b)"
+    }
+   ]
+  },
+  {
+   "form": "ratio",
+   "correct": "[t*a/(a+b), t*b/(a+b)]",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil divides the total by each number in the ratio.",
+     "code": "[t/a, t/b]"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil gives the correct shares in the wrong order.",
+     "code": "[t*b/(a+b), t*a/(a+b)]"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil divides by the first number and gives the rest as the second share.",
+     "code": "[t/a, t-t/a]"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil uses the ratio as the fraction a over b for the first share.",
+     "code": "[t*a/b, t-t*a/b]"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil halves the total and ignores the ratio.",
+     "code": "[t/2, t/2]"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil multiplies the total by each number.",
+     "code": "[t*a, t*b]"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil takes each number away from the total.",
+     "code": "[t-a, t-b]"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil finds one part and stops.",
+     "code": "[t/(a+b), t/(a+b)]"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil makes the difference of the shares equal to the difference of the numbers.",
+     "code": "[(t+a-b)/2, (t-a+b)/2]"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil divides by 10 and multiplies by each number.",
+     "code": "[t*a/10, t*b/10]"
+    }
+   ]
+  },
+  {
+   "form": "triangle",
+   "correct": "b*h/2",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil multiplies the base by the height and does not halve.",
+     "code": "b*h"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the base and the height.",
+     "code": "b+h"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil adds the base and the height, then halves.",
+     "code": "(b+h)/2"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil finds the perimeter of a rectangle.",
+     "code": "2*(b+h)"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil multiplies the base by the height, then doubles.",
+     "code": "2*b*h"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil halves both the base and the height.",
+     "code": "b*h/4"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil divides the product by 3.",
+     "code": "b*h/3"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil halves only the base and then adds the height.",
+     "code": "b/2+h"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil halves only the height and then adds the base.",
+     "code": "b+h/2"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil adds three sides and uses the base two times.",
+     "code": "2*b+h"
+    }
+   ]
+  },
+  {
+   "form": "substitute",
+   "correct": "a*k+b",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil writes the value of x next to the number as digits.",
+     "code": "a*(10 if k < 10 else 100)+k+b"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil adds the number to x instead of a multiplication.",
+     "code": "a+k+b"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil adds a and b first, then multiplies by x.",
+     "code": "(a+b)*k"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil leaves out the number at the end.",
+     "code": "a*k"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil adds x and b first, then multiplies.",
+     "code": "a*(k+b)"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil ignores x and adds the two numbers.",
+     "code": "a+b"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil multiplies all three numbers.",
+     "code": "a*k*b"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil multiplies x by the wrong number.",
+     "code": "a+b*k"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil subtracts b instead of an addition.",
+     "code": "a*k-b"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil uses a power instead of a multiplication.",
+     "code": "a**k+b"
+    }
+   ]
+  },
+  {
+   "form": "nth_term",
+   "correct": "[d, a-d]",
+   "rules": [
+    {
+     "id": "r1",
+     "rule": "The pupil puts the first term as the number alone.",
+     "code": "[d, a]"
+    },
+    {
+     "id": "r2",
+     "rule": "The pupil writes the step as n plus the step.",
+     "code": "[1, d]"
+    },
+    {
+     "id": "r3",
+     "rule": "The pupil gives only the step times n.",
+     "code": "[d, 0]"
+    },
+    {
+     "id": "r4",
+     "rule": "The pupil puts the first term in front of n and the step alone.",
+     "code": "[a, d]"
+    },
+    {
+     "id": "r5",
+     "rule": "The pupil adds the step to the first term.",
+     "code": "[d, a+d]"
+    },
+    {
+     "id": "r6",
+     "rule": "The pupil subtracts the first term from the step.",
+     "code": "[d, d-a]"
+    },
+    {
+     "id": "r7",
+     "rule": "The pupil drops the minus sign of the step.",
+     "code": "[abs(d), a-abs(d)]"
+    },
+    {
+     "id": "r8",
+     "rule": "The pupil finds the step in the wrong direction.",
+     "code": "[-d, a+d]"
+    },
+    {
+     "id": "r9",
+     "rule": "The pupil swaps the two correct numbers.",
+     "code": "[a-d, d]"
+    },
+    {
+     "id": "r10",
+     "rule": "The pupil puts the first term in front of n and then the step minus it.",
+     "code": "[a, d-a]"
+    }
+   ]
+  }
+ ],
  "choices": {},
  "readings": {}
 }
