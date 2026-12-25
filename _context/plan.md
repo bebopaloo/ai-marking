@@ -598,6 +598,56 @@ Results:
 - Best use: Claude writes the list of wrong rules, and code searches for the numbers, with two questions where one cannot separate the rules.
 - Code: `src/marking/better_questions.py`. Skill: `skills/choose-numbers`. Data: `data/better-questions`. Report: `docs/better-questions-report.md`.
 
+### Claude as pupils (mark-38)
+
+Question: in the last tests, code played every pupil, and each pupil followed one rule every time. Real pupils are less regular. If Claude plays the pupils,
+do we still find the causes?
+
+Design, fixed before any Claude run on these kinds of question:
+
+1. **Kinds:** the same 13 kinds and 63 wrong rules. Each pupil answers six questions of one kind: three for homework and three later. Code chooses the
+   homework questions with Claude's list of wrong rules, because mark-37 showed that code does this better. The later questions tell all our rules apart.
+2. **89 pupils that Claude plays:** one for each of our rules, and two careless pupils for each kind who know the method. Claude gets the wrong idea in words,
+   one example, and a character. A third of the pupils with a wrong idea are *steady* (nearly always), a third *mixed* (most of the time) and a third
+   *unsure* (about half of the time). Claude decides where. It also writes the working, but it does not explain the mistake.
+3. **89 regular pupils:** the same causes and questions, but code plays them. A rule holds every time. A careless pupil makes one slip in the homework.
+4. **Ways to find the cause**, each from the three homework answers:
+   - *Code, strict:* the first rule in Claude's list that gives every answer. If there is none, it says a slip.
+   - *Code, weighing:* the most likely cause. A pupil with a rule follows it 75% of the time, is correct 15% and gives something else 10%.
+     A careless pupil is correct 65% of the time. One wrong number in particular is one in 20 of all the others. A slip has a weight of 30% at the start.
+   - *Claude, answers only.*
+   - *Claude, answers and working.* Only for the pupils that Claude plays, because code writes no working.
+5. Readers know that a pupil can be less regular. They do not know the cause, the character, or who plays the pupil.
+6. **Main score:** the cause is found if the three predicted later answers are those of the pupil's wrong idea (or correct, for a careless pupil).
+   Only pupils with at least one wrong homework answer count, and we report how many have none.
+7. **Second score:** the share of the later answers that the pupil really gives and that we predict. This score also works for real pupils.
+8. **We check the play:** how often do the pupils follow their wrong idea, for each character?
+
+**Pass rule:** *Claude, answers only* finds the cause for the pupils that Claude plays, with a loss of at most 10 points against the regular pupils.
+We report the 95% interval of the loss, and the other ways next to it.
+
+One trial of the pupils' instructions comes first, with the three kinds of question that we left out in mark-36. Its pupils do not count.
+
+Trial result, before the run: 17 pupils. The *steady* pupils followed the idea in 100% of the answers where it shows, *mixed* 79% and *unsure* 71%.
+The careless pupils were correct in 61%. We did not change the instructions. The trial showed that our code accepted 0.937 for 0.94, and we corrected that.
+
+Limits: the same model plays the pupils and reads them. Our wrong ideas are well known. The app does not change.
+
+Results:
+
+- **The pass rule fails.** *Claude, answers only* finds 87 of 89 causes for regular pupils and 75 of 88 for Claude's pupils.
+  The loss is 12.5 points (interval 4.6 to 20.5), and the limit is 10.
+- *Code, strict:* 93% to 52%. *Code, weighing:* 93% to 85%. *Claude, answers and working:* 91% (+5.7 points on answers only, interval −1.1 to 12.5).
+- **The play:** steady pupils follow the idea in 96% of the answers, mixed 72%, unsure 50%. Careless pupils are correct in 61%.
+- **Most of the loss is with careless pupils.** *Claude, answers only* finds 59 of 63 ideas, but gives a false idea to 9 of 25 careless pupils.
+  With the working it is 5 of 25.
+- **Added later:** a rule that one wrong answer in three is always a slip. Then there is no false idea, and *Claude, answers only* finds 92%.
+  It loses 3 of the 59 ideas. This needs a test with new pupils.
+- **Later answers predicted:** *Claude, answers only* 61%, the true cause 65%, always correct 32%.
+- Claude played one idea differently from our rule (`nth_term`, *adds_step*). We kept that pupil.
+- Three of 20 agents used one shell command and reported it.
+- Code: `src/marking/claude_pupils.py`. Data: `data/claude-pupils`. Report: `docs/claude-pupils-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
