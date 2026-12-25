@@ -384,6 +384,30 @@ Results:
 - Code: `src/marking/shuffled_limit.py`. Report: `docs/shuffled-limit-report.md`. The app did not change.
 - **For a version with more homeworks:** use *3 times*.
 
+### A follow-up question (mark-33)
+
+Tim chose this from three proposals. The limit tests show that one homework holds too little evidence. So Claude asks for the evidence that it needs.
+
+Design, fixed before the first run:
+
+- **The problem:** a pupil gives a wrong answer and shows no working. Two or more wrong rules give that same answer. A single slip can give it too.
+- **Pupils:** code, not an AI. Each pupil has one hidden cause: a wrong rule that they always use, or one slip in the first answer and then correct work.
+  An AI pupil could give in too easily, and it would know what the question is for.
+- **Cases:** 16 forms of maths question for Year 9, with 3 first questions each, so 48 cases. Code picks first questions where two or three wrong rules
+  give the same wrong answer. Each of these rules gives one pupil, and the slip gives one more.
+- **Two kinds of extra question,** both by Claude, for the same 48 cases, from separate agents:
+  - *Practice question:* "write a similar question, so that the pupil can practise". This is the normal extra question.
+  - *Follow-up question:* "think of the possible causes, and write the question that separates them". Claude does not see our list of rules.
+- **The form stays:** Claude picks only the numbers, inside fixed limits. So code can work out what each pupil answers.
+- **The reader:** other Claude agents see the two questions and the two answers. They write the cause, and predict the pupil's answers to three new questions.
+  They do not know which kind of question they have, and no list of causes. No agent sees one case twice.
+- **Main measure:** the cause is found if all three predictions are correct. Code checks it, so no AI judges another AI.
+- **Also measured:** the reader with no extra question; a perfect reader who knows our list; and a random question, and the best question that code can find.
+- **Pass rule:** the follow-up question finds the cause for at least 10 points more pupils than the practice question, and the 95% interval
+  (from drawing whole cases again) stays above zero.
+- **Faulty questions:** if the numbers are outside the limits, the agent gets one chance to correct them. We report how many.
+- **What it cannot show:** real pupils do not follow one rule each time. The forms are maths only. The app does not change in this test.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
