@@ -380,6 +380,28 @@ Every pupil above is invented, and we wrote their mistakes. So we also tested Cl
 
 **What this does not show.** The labels are not perfect. When the same text appears more than once for one answer, the labels agree in only 90% of cases. The data has been public since 2025, so Claude may have seen it. The texts are typed, short, and in maths only. The app does not use this test.
 
+### Name the mistake, or ask
+
+The last two tests give two ways to avoid a false name: ask one more question, or say nothing. So we joined them. Claude names a mistake only when the pupil's work shows it. If not, it asks one follow-up question.
+
+**The test.** We used 84 wrong answers from the maths homework of our invented class. Code plays the pupils again. A pupil with a wrong rule repeats it, and a pupil with a slip works correctly from then on. Claude could name the cause, or write one question with new numbers. After a question, a new agent read both answers and named the cause. A name is false if it does not predict the pupil's next three answers. There are two views. In the first, Claude sees only the last answer, as when a pupil shows no working. In the second, it also sees the working. Each result comes from two runs.
+
+| Only the answer on view | Pupils asked | Cause found | False name |
+|---|---|---|---|
+| Always name at once | 0% | 82% | 18% |
+| Name or ask | 29% | 93% | 7% |
+| Always ask | 100% | 97% | 3% |
+
+**Name or ask passes.** We decided before the run that it must at least halve the false names, and it does more than that. The difference is 11 points, with a 95% interval from 3 to 22. It must also beat the same number of questions given to pupils at random, or the choice of pupils adds nothing. It finds 7 points more, with an interval from 1 to 13. This second part is not certain: the gain was 9 points in the first run and 4 in the second. The second run alone would not pass.
+
+**Claude often knows when it does not know.** For the pupils that Claude chose to name, naming at once is correct for 93%. For the pupils that it chose to ask, naming at once is correct for only 52%. One pupil solved 5x + 3 = 2x + 18 and wrote 3. Claude named a wrong rule when it had to name something. When it could ask, it asked, and the second answer showed a slip.
+
+**Sometimes it is sure, and wrong.** A pupil shared £60 in the ratio 2 : 3 and wrote £30 and £30. Each time that Claude named this mistake at once, it said that the pupil shares equally. The planned mistake was to divide by the first number only, and £60 ÷ 2 gives the same answer. Claude did not see its own doubt, so it did not ask.
+
+**With the working on view, Claude asks too much.** The working shows the cause: naming at once is then correct for 97%. But Claude still asked 31% of the pupils, and 98% of those questions were not needed. So a lesson for a product is simple. If the pupil shows the working, name the mistake. If not, let Claude choose.
+
+**What this does not show.** The class is small, and we planned its mistakes. Real pupils do not repeat a mistake every time. Our key can also be too strict: two pupils expanded a bracket correctly, then changed −12 to +12. The key calls this a habit, and Claude called it a slip. A teacher could agree with Claude. The app does not use this yet.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
@@ -393,6 +415,8 @@ For the new rule we fixed the design before the build, but not before we saw dat
 For the follow-up question we fixed the design and the pass rule first. A trial of the code, with other cases, then showed that a normal question often finds the cause. We kept the rule, and named five kinds of question to report as a group. Two of the 48 follow-up questions broke a number limit, and the agent corrected them once. The calculation with less regular pupils came after the main result.
 
 For the real explanations we fixed the design, the pass rule and the code before we had the data. We did not change them after that, except that the instructions for the sorting then named the files. There was one run. The counts of false names, the comparison of the two lists and the check of repeated texts came after the main result.
+
+For name the mistake or ask, we fixed the design, the pass rule and the code before the run. We already knew the class's answers. There were two runs, and no question needed a correction. Five of the 27 agents reported that they used one shell command to open their instructions, against the rule. No folder held the key. We added the results of each run and the count of questions that were not needed after the main result.
 
 ### Other lessons
 
@@ -415,6 +439,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | There are two homeworks, and only one long written question. Its invented answers are clearer than real ones. | Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test. |
 | A profile can present a match by chance as a habit of the pupil. The rule against this misses many habits. | Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
 | The pupils in the test of the follow-up question are code, and each one follows one rule. | Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named. |
+| Claude chooses well when it sees only an answer, but it asks too much when it sees the working. | Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time. |
 | Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set. | Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
