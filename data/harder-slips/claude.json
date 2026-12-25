@@ -463,7 +463,51 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "120 ÷ 3 = 40",
+       "40 × 16 = 620"
+      ],
+      "answer": "620"
+     },
+     {
+      "working": [
+       "365 ÷ 5 = 73",
+       "73 × 15 = 730 + 355",
+       "= 1085"
+      ],
+      "answer": "1085"
+     },
+     {
+      "working": [
+       "190 ÷ 2 = 85",
+       "85 × 9 = 765"
+      ],
+      "answer": "765"
+     },
+     {
+      "working": [
+       "300 ÷ 6 = 50",
+       "50 × 20 = 1000"
+      ],
+      "answer": "1000"
+     },
+     {
+      "working": [
+       "160 ÷ 5 = 32",
+       "32 × 11 = 352"
+      ],
+      "answer": "352"
+     },
+     {
+      "working": [
+       "270 ÷ 5 = 54",
+       "54 × 8 = 432"
+      ],
+      "answer": "432"
+     }
+    ]
    },
    {
     "id": "s002",
@@ -471,7 +515,49 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8×8=64",
+       "64+11=74"
+      ],
+      "answer": "74"
+     },
+     {
+      "working": [
+       "7×5=35",
+       "35+12=47"
+      ],
+      "answer": "47"
+     },
+     {
+      "working": [
+       "9×2=18",
+       "18+5=22"
+      ],
+      "answer": "22"
+     },
+     {
+      "working": [
+       "3×7=21",
+       "21+12=33"
+      ],
+      "answer": "33"
+     },
+     {
+      "working": [
+       "36+4=40"
+      ],
+      "answer": "40"
+     },
+     {
+      "working": [
+       "2×8=16",
+       "16+12=28"
+      ],
+      "answer": "28"
+     }
+    ]
    },
    {
     "id": "s003",
@@ -479,7 +565,50 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "13 x 12 = 146",
+       "146 ÷ 2 = 73"
+      ],
+      "answer": "73"
+     },
+     {
+      "working": [
+       "2 x 4 = 6",
+       "6 ÷ 2 = 3"
+      ],
+      "answer": "3"
+     },
+     {
+      "working": [
+       "11 x 5 = 55",
+       "55 ÷ 2 = 22.5"
+      ],
+      "answer": "22.5"
+     },
+     {
+      "working": [
+       "8 x 14 = 112",
+       "112 ÷ 2 = 56"
+      ],
+      "answer": "56"
+     },
+     {
+      "working": [
+       "9 x 6 = 54",
+       "54 ÷ 2 = 27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "9 x 12 = 108",
+       "half = 54"
+      ],
+      "answer": "54"
+     }
+    ]
    },
    {
     "id": "s004",
@@ -487,7 +616,50 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8 × −1 = −8",
+       "−7 − 8 = −16"
+      ],
+      "answer": "-16"
+     },
+     {
+      "working": [
+       "6 × 5 = 35",
+       "6 + 35 = 41"
+      ],
+      "answer": "41"
+     },
+     {
+      "working": [
+       "−1 × −6 = −6",
+       "−6 − 6 = −12"
+      ],
+      "answer": "-12"
+     },
+     {
+      "working": [
+       "2 × −9 = −18",
+       "4 − 18 = −14"
+      ],
+      "answer": "-14"
+     },
+     {
+      "working": [
+       "5 × 8 = 40",
+       "3 + 40 = 43"
+      ],
+      "answer": "43"
+     },
+     {
+      "working": [
+       "3 × 8 = 24",
+       "−7 + 24 = 17"
+      ],
+      "answer": "17"
+     }
+    ]
    },
    {
     "id": "s005",
@@ -495,7 +667,50 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "goes up in 4s",
+       "4n"
+      ],
+      "answer": "4n + 8"
+     },
+     {
+      "working": [
+       "down 4 each time",
+       "0 + 4 = 4"
+      ],
+      "answer": "4n + 4"
+     },
+     {
+      "working": [
+       "down 1",
+       "6 + 1 = 8"
+      ],
+      "answer": "−n + 8"
+     },
+     {
+      "working": [
+       "−2 each time",
+       "−1 + 2 = 1"
+      ],
+      "answer": "−2n + 1"
+     },
+     {
+      "working": [
+       "−3",
+       "15 + 3 = 18"
+      ],
+      "answer": "−3n + 18"
+     },
+     {
+      "working": [
+       "−4",
+       "1 + 4 = 5"
+      ],
+      "answer": "−4n + 5"
+     }
+    ]
    },
    {
     "id": "s006",
@@ -503,7 +718,47 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "121-25=106"
+      ],
+      "answer": "106"
+     },
+     {
+      "working": [
+       "81-64",
+       "=23"
+      ],
+      "answer": "23"
+     },
+     {
+      "working": [
+       "11²=121",
+       "7²=47",
+       "121-47=74"
+      ],
+      "answer": "74"
+     },
+     {
+      "working": [
+       "100-1=99"
+      ],
+      "answer": "99"
+     },
+     {
+      "working": [
+       "36-9=27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "49-36=13"
+      ],
+      "answer": "13"
+     }
+    ]
    },
    {
     "id": "s007",
@@ -511,7 +766,48 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8 x 8 = 64",
+       "64 + 11 = 73"
+      ],
+      "answer": "73"
+     },
+     {
+      "working": [
+       "7 x 5 = 35",
+       "35 + 12 = 47"
+      ],
+      "answer": "47"
+     },
+     {
+      "working": [
+       "9 x 2 = 18",
+       "18 + 5 = 22"
+      ],
+      "answer": "22"
+     },
+     {
+      "working": [
+       "3 x 7 + 12",
+       "21 + 12 = 33"
+      ],
+      "answer": "33"
+     },
+     {
+      "working": [
+       "36 + 4 = 40"
+      ],
+      "answer": "40"
+     },
+     {
+      "working": [
+       "16 + 12 = 28"
+      ],
+      "answer": "28"
+     }
+    ]
    },
    {
     "id": "s008",
@@ -519,7 +815,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 + 13 + 15 + 5 + 7 = 43",
+       "43 ÷ 5 = 8.6"
+      ],
+      "answer": "8.6"
+     },
+     {
+      "working": [
+       "9 + 9 + 10 + 15 + 2 = 45",
+       "45 ÷ 5 = 8"
+      ],
+      "answer": "8"
+     },
+     {
+      "working": [
+       "4 + 5 + 9 + 1 = 19",
+       "19 ÷ 5 = 3.8"
+      ],
+      "answer": "3.8"
+     },
+     {
+      "working": [
+       "6+1+2+2+14 = 25",
+       "25 ÷ 5 = 5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "1+5+14+11+14 = 45",
+       "45 ÷ 5 = 9"
+      ],
+      "answer": "9"
+     },
+     {
+      "working": [
+       "45 ÷ 5"
+      ],
+      "answer": "9"
+     }
+    ]
    },
    {
     "id": "s009",
@@ -527,7 +865,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8 × −1 = −8",
+       "−7 − 8 = −1"
+      ],
+      "answer": "−1"
+     },
+     {
+      "working": [
+       "6 × 5 = 30",
+       "6 + 30 = 36"
+      ],
+      "answer": "36"
+     },
+     {
+      "working": [
+       "−1 × −6 = 6",
+       "−6 − 6 = −12"
+      ],
+      "answer": "−12"
+     },
+     {
+      "working": [
+       "2 × −9 = −18",
+       "4 − 18 = −14"
+      ],
+      "answer": "−14"
+     },
+     {
+      "working": [
+       "5 × 8 = 40",
+       "40 + 3 = 43"
+      ],
+      "answer": "43"
+     },
+     {
+      "working": [
+       "3 × 8 = 24",
+       "−7 + 24 = 17"
+      ],
+      "answer": "17"
+     }
+    ]
    },
    {
     "id": "s010",
@@ -535,7 +916,44 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "-1-12=-11"
+      ],
+      "answer": "-11"
+     },
+     {
+      "working": [
+       "11+14=25"
+      ],
+      "answer": "25"
+     },
+     {
+      "working": [
+       "3-11=-9"
+      ],
+      "answer": "-9"
+     },
+     {
+      "working": [
+       "-15-14=-29"
+      ],
+      "answer": "-29"
+     },
+     {
+      "working": [
+       "12+7=19"
+      ],
+      "answer": "19"
+     },
+     {
+      "working": [
+       "-12-3=-15"
+      ],
+      "answer": "-15"
+     }
+    ]
    },
    {
     "id": "s011",
@@ -543,7 +961,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "120 ÷ 3 = 40",
+       "40 x 16 = 460"
+      ],
+      "answer": "460"
+     },
+     {
+      "working": [
+       "15 ÷ 5 = 3",
+       "365 x 3 = 1095"
+      ],
+      "answer": "1095"
+     },
+     {
+      "working": [
+       "190 ÷ 2 = 95",
+       "95 x 9 = 845"
+      ],
+      "answer": "845"
+     },
+     {
+      "working": [
+       "300 ÷ 6 = 50",
+       "50 x 20 = 1000"
+      ],
+      "answer": "1000"
+     },
+     {
+      "working": [
+       "160 ÷ 5 = 32",
+       "32 x 11 = 352"
+      ],
+      "answer": "352"
+     },
+     {
+      "working": [
+       "270 ÷ 5 = 54",
+       "54 x 8 = 432"
+      ],
+      "answer": "432"
+     }
+    ]
    },
    {
     "id": "s012",
@@ -551,7 +1012,51 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "120 ÷ 3 = 40",
+       "40 × 16 = 620"
+      ],
+      "answer": "620"
+     },
+     {
+      "working": [
+       "365 ÷ 5 = 73",
+       "73 × 15 = 730 + 355",
+       "= 1085"
+      ],
+      "answer": "1085"
+     },
+     {
+      "working": [
+       "190 ÷ 2 = 85",
+       "85 × 9 = 765"
+      ],
+      "answer": "765"
+     },
+     {
+      "working": [
+       "300 ÷ 6 = 50",
+       "50 × 20 = 1000"
+      ],
+      "answer": "1000"
+     },
+     {
+      "working": [
+       "160 ÷ 5 = 32",
+       "32 × 11 = 352"
+      ],
+      "answer": "352"
+     },
+     {
+      "working": [
+       "270 ÷ 5 = 54",
+       "54 × 8 = 432"
+      ],
+      "answer": "432"
+     }
+    ]
    },
    {
     "id": "s013",
@@ -559,7 +1064,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 + 13 + 15 + 5 + 7 = 43",
+       "43 ÷ 5 = 8.6"
+      ],
+      "answer": "8.6"
+     },
+     {
+      "working": [
+       "9 + 9 + 10 + 15 + 2 = 45",
+       "45 ÷ 5 = 9"
+      ],
+      "answer": "9"
+     },
+     {
+      "working": [
+       "4 + 5 + 9 + 1 + 1 = 20",
+       "20 ÷ 4 = 5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "6+1+2+2+14 = 25",
+       "25 ÷ 5 = 5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "1+5+14+11+14 = 45",
+       "45 ÷ 5 = 9"
+      ],
+      "answer": "9"
+     },
+     {
+      "working": [
+       "9+9+10+12+5 = 45",
+       "45 ÷ 5 = 9"
+      ],
+      "answer": "9"
+     }
+    ]
    },
    {
     "id": "s014",
@@ -567,7 +1115,56 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "2x+12=28",
+       "2x=14",
+       "x=7"
+      ],
+      "answer": "7"
+     },
+     {
+      "working": [
+       "3x+17=2",
+       "3x=-15",
+       "x=5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "3x+4=1",
+       "3x=-3",
+       "x=-1"
+      ],
+      "answer": "-1"
+     },
+     {
+      "working": [
+       "4x+18=10",
+       "4x=-8",
+       "x=-2"
+      ],
+      "answer": "-2"
+     },
+     {
+      "working": [
+       "2x+9=7",
+       "2x=-2",
+       "x=-1"
+      ],
+      "answer": "-1"
+     },
+     {
+      "working": [
+       "2x=16-18",
+       "2x=-2",
+       "x=-1"
+      ],
+      "answer": "-1"
+     }
+    ]
    },
    {
     "id": "s015",
@@ -575,7 +1172,54 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 + 4 = 9",
+       "90 ÷ 9 = 10",
+       "5 x 10 = 50",
+       "4 x 10 = 45"
+      ],
+      "answer": "50 and 45"
+     },
+     {
+      "working": [
+       "20 ÷ 5 = 4",
+       "4 x 4 = 12",
+       "1 x 4 = 4"
+      ],
+      "answer": "12 and 4"
+     },
+     {
+      "working": [
+       "36 ÷ 12 = 3",
+       "5 x 3 = 15",
+       "7 x 3 = 24"
+      ],
+      "answer": "15 and 24"
+     },
+     {
+      "working": [
+       "70 ÷ 7 = 10"
+      ],
+      "answer": "60 and 10"
+     },
+     {
+      "working": [
+       "30 ÷ 10 = 3",
+       "4 x 3 = 12",
+       "6 x 3 = 18"
+      ],
+      "answer": "12 and 18"
+     },
+     {
+      "working": [
+       "54 ÷ 3 = 18",
+       "18 x 2 = 36"
+      ],
+      "answer": "36 and 18"
+     }
+    ]
    },
    {
     "id": "s016",
@@ -583,7 +1227,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "goes up 4",
+       "8 − 4 = 4"
+      ],
+      "answer": "4n + 4"
+     },
+     {
+      "working": [
+       "goes down 4",
+       "0 − 4 = −4"
+      ],
+      "answer": "-4n - 4"
+     },
+     {
+      "working": [
+       "down 1 each time",
+       "6 + 1 = 8"
+      ],
+      "answer": "-n + 8"
+     },
+     {
+      "working": [
+       "down 2",
+       "−1 + 2 = 1"
+      ],
+      "answer": "-2n + 1"
+     },
+     {
+      "working": [
+       "−3n",
+       "15 + 3 = 18"
+      ],
+      "answer": "-3n + 18"
+     },
+     {
+      "working": [
+       "−4n",
+       "1 + 4 = 5"
+      ],
+      "answer": "-4n + 5"
+     }
+    ]
    },
    {
     "id": "s017",
@@ -591,7 +1278,48 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "4 × 2 = 8",
+       "8 × 4 = 24"
+      ],
+      "answer": "24"
+     },
+     {
+      "working": [
+       "8 × 2 = 16",
+       "16 × 9 = 144"
+      ],
+      "answer": "144"
+     },
+     {
+      "working": [
+       "8 × 7 = 54",
+       "54 × 7 = 378"
+      ],
+      "answer": "378"
+     },
+     {
+      "working": [
+       "4 × 9 × 10 = 360"
+      ],
+      "answer": "360"
+     },
+     {
+      "working": [
+       "3 × 10 = 30",
+       "30 × 7 = 210"
+      ],
+      "answer": "210"
+     },
+     {
+      "working": [
+       "12 × 7 = 84"
+      ],
+      "answer": "84"
+     }
+    ]
    },
    {
     "id": "s018",
@@ -599,7 +1327,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "13×12=146",
+       "146÷2=73"
+      ],
+      "answer": "73"
+     },
+     {
+      "working": [
+       "2×4=8"
+      ],
+      "answer": "8"
+     },
+     {
+      "working": [
+       "11×5=55",
+       "55÷2=22.5"
+      ],
+      "answer": "22.5"
+     },
+     {
+      "working": [
+       "8×14=112",
+       "112÷2=56"
+      ],
+      "answer": "56"
+     },
+     {
+      "working": [
+       "9×6=54",
+       "÷2=27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "9×12=108",
+       "108÷2=54"
+      ],
+      "answer": "54"
+     }
+    ]
    },
    {
     "id": "s019",
@@ -607,7 +1377,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8 x -1 = -8",
+       "-7 - 8 = -1"
+      ],
+      "answer": "-1"
+     },
+     {
+      "working": [
+       "6 x 5 = 30",
+       "6 + 30 = 36"
+      ],
+      "answer": "36"
+     },
+     {
+      "working": [
+       "-1 x -6 = -6",
+       "-6 + -6 = -12"
+      ],
+      "answer": "-12"
+     },
+     {
+      "working": [
+       "2 x -9 = -18",
+       "4 - 18 = -14"
+      ],
+      "answer": "-14"
+     },
+     {
+      "working": [
+       "5 x 8 = 40",
+       "40 + 3 = 43"
+      ],
+      "answer": "43"
+     },
+     {
+      "working": [
+       "3 x 8 = 24",
+       "-7 + 24 = 17"
+      ],
+      "answer": "17"
+     }
+    ]
    },
    {
     "id": "s020",
@@ -615,7 +1428,49 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "2/3 = 6/9",
+       "6/9 + 1/9 = 8/9"
+      ],
+      "answer": "8/9"
+     },
+     {
+      "working": [
+       "27/72 + 8/72 = 35/72"
+      ],
+      "answer": "35/72"
+     },
+     {
+      "working": [
+       "40/72 + 27/72",
+       "45 + 27 = 72",
+       "72/72"
+      ],
+      "answer": "1"
+     },
+     {
+      "working": [
+       "4/6 + 5/6 = 9/6",
+       "= 3/2"
+      ],
+      "answer": "3/2"
+     },
+     {
+      "working": [
+       "35/45 + 36/45 = 71/45"
+      ],
+      "answer": "71/45"
+     },
+     {
+      "working": [
+       "4/40 + 30/40 = 34/40",
+       "= 17/20"
+      ],
+      "answer": "17/20"
+     }
+    ]
    },
    {
     "id": "s021",
@@ -623,7 +1478,46 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "121 − 25 = 106"
+      ],
+      "answer": "106"
+     },
+     {
+      "working": [
+       "81 − 66 = 15"
+      ],
+      "answer": "15"
+     },
+     {
+      "working": [
+       "11² = 121",
+       "7² = 47",
+       "121 − 47 = 74"
+      ],
+      "answer": "74"
+     },
+     {
+      "working": [
+       "100 − 1 = 99"
+      ],
+      "answer": "99"
+     },
+     {
+      "working": [
+       "36 − 9 = 27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "49 − 36 = 13"
+      ],
+      "answer": "13"
+     }
+    ]
    },
    {
     "id": "s022",
@@ -631,7 +1525,49 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "13×12=166",
+       "166÷2=83"
+      ],
+      "answer": "83"
+     },
+     {
+      "working": [
+       "2×4=8",
+       "8÷2=4"
+      ],
+      "answer": "4"
+     },
+     {
+      "working": [
+       "11×5=45",
+       "half = 22.5"
+      ],
+      "answer": "22.5"
+     },
+     {
+      "working": [
+       "8×14=112",
+       "112÷2=56"
+      ],
+      "answer": "56"
+     },
+     {
+      "working": [
+       "9×6=54",
+       "54÷2=27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "½×9×12=54"
+      ],
+      "answer": "54"
+     }
+    ]
    },
    {
     "id": "s023",
@@ -639,7 +1575,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "goes up 4",
+       "8 + 4 = 12"
+      ],
+      "answer": "4n + 12"
+     },
+     {
+      "working": [
+       "goes down 4",
+       "0 + 4 = 4"
+      ],
+      "answer": "-4n + 4"
+     },
+     {
+      "working": [
+       "goes down 1",
+       "6 + 1 = 7"
+      ],
+      "answer": "n + 7"
+     },
+     {
+      "working": [
+       "down 2",
+       "-1 + 2 = 1"
+      ],
+      "answer": "-2n + 1"
+     },
+     {
+      "working": [
+       "-3n",
+       "15 + 3 = 18"
+      ],
+      "answer": "-3n + 18"
+     },
+     {
+      "working": [
+       "-4n",
+       "1 + 4 = 5"
+      ],
+      "answer": "-4n + 5"
+     }
+    ]
    },
    {
     "id": "s024",
@@ -647,7 +1626,48 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "6/9 + 1/9 = 7/9"
+      ],
+      "answer": "7/9"
+     },
+     {
+      "working": [
+       "27/72 + 8/72",
+       "= 34/72"
+      ],
+      "answer": "17/36"
+     },
+     {
+      "working": [
+       "5/9 = 40/72",
+       "3/8 = 24/72",
+       "64/72 = 8/9"
+      ],
+      "answer": "8/9"
+     },
+     {
+      "working": [
+       "4/6 + 5/6 = 9/6"
+      ],
+      "answer": "3/2"
+     },
+     {
+      "working": [
+       "35/45 + 36/45",
+       "71/45"
+      ],
+      "answer": "71/45"
+     },
+     {
+      "working": [
+       "2/20 + 15/20 = 17/20"
+      ],
+      "answer": "17/20"
+     }
+    ]
    },
    {
     "id": "s025",
@@ -655,7 +1675,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8 × 8 = 62",
+       "62 + 11 = 73"
+      ],
+      "answer": "73"
+     },
+     {
+      "working": [
+       "7 × 5 = 35",
+       "35 + 12 = 46"
+      ],
+      "answer": "46"
+     },
+     {
+      "working": [
+       "9 × 2 = 18",
+       "18 + 5 = 22"
+      ],
+      "answer": "22"
+     },
+     {
+      "working": [
+       "3 × 7 = 21",
+       "21 + 12 = 33"
+      ],
+      "answer": "33"
+     },
+     {
+      "working": [
+       "36 + 4 = 40"
+      ],
+      "answer": "40"
+     },
+     {
+      "working": [
+       "2 × 8 = 16",
+       "16 + 12 = 28"
+      ],
+      "answer": "28"
+     }
+    ]
    },
    {
     "id": "s026",
@@ -663,7 +1725,56 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5x-3x=28-12",
+       "2x=18",
+       "x=9"
+      ],
+      "answer": "9"
+     },
+     {
+      "working": [
+       "3x=2-17",
+       "3x=-14",
+       "x=-14/3"
+      ],
+      "answer": "-14/3"
+     },
+     {
+      "working": [
+       "3x+4=1",
+       "3x=3",
+       "x=1"
+      ],
+      "answer": "1"
+     },
+     {
+      "working": [
+       "4x=10-18",
+       "4x=-8",
+       "x=-2"
+      ],
+      "answer": "-2"
+     },
+     {
+      "working": [
+       "2x=7-9",
+       "2x=-2",
+       "x=-1"
+      ],
+      "answer": "-1"
+     },
+     {
+      "working": [
+       "2x+18=16",
+       "2x=-2",
+       "x=-1"
+      ],
+      "answer": "-1"
+     }
+    ]
    },
    {
     "id": "s027",
@@ -671,7 +1782,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8 x 8 = 64",
+       "64 + 11 = 76"
+      ],
+      "answer": "76"
+     },
+     {
+      "working": [
+       "7 x 5 = 35",
+       "35 + 12 = 46"
+      ],
+      "answer": "46"
+     },
+     {
+      "working": [
+       "9 x 2 = 16",
+       "16 + 5 = 21"
+      ],
+      "answer": "21"
+     },
+     {
+      "working": [
+       "3 x 7 = 21",
+       "21 + 12 = 33"
+      ],
+      "answer": "33"
+     },
+     {
+      "working": [
+       "6 x 6 = 36",
+       "36 + 4 = 40"
+      ],
+      "answer": "40"
+     },
+     {
+      "working": [
+       "2 x 8 + 12 = 28"
+      ],
+      "answer": "28"
+     }
+    ]
    },
    {
     "id": "s028",
@@ -679,7 +1832,42 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [],
+      "answer": "-11"
+     },
+     {
+      "working": [
+       "11 + 14 = 24"
+      ],
+      "answer": "24"
+     },
+     {
+      "working": [
+       "11 − 3 = 9",
+       "so −9"
+      ],
+      "answer": "-9"
+     },
+     {
+      "working": [
+       "15 + 14 = 29",
+       "−29"
+      ],
+      "answer": "-29"
+     },
+     {
+      "working": [
+       "12 + 7 = 19"
+      ],
+      "answer": "19"
+     },
+     {
+      "working": [],
+      "answer": "-15"
+     }
+    ]
    },
    {
     "id": "s029",
@@ -687,7 +1875,44 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "121 − 25 = 94"
+      ],
+      "answer": "94"
+     },
+     {
+      "working": [
+       "81 − 64 = 17"
+      ],
+      "answer": "17"
+     },
+     {
+      "working": [
+       "121 − 49 = 82"
+      ],
+      "answer": "82"
+     },
+     {
+      "working": [
+       "100 − 1 = 99"
+      ],
+      "answer": "99"
+     },
+     {
+      "working": [
+       "36 − 9 = 27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "49 − 36 = 13"
+      ],
+      "answer": "13"
+     }
+    ]
    },
    {
     "id": "s030",
@@ -695,7 +1920,51 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5-2=3",
+       "7-2=5",
+       "3/5"
+      ],
+      "answer": "3/5"
+     },
+     {
+      "working": [
+       "2-7=-5",
+       "4-2=3",
+       "-5/3"
+      ],
+      "answer": "-5/3"
+     },
+     {
+      "working": [
+       "(2-4)/(8-6)",
+       "=-2/2"
+      ],
+      "answer": "-1"
+     },
+     {
+      "working": [
+       "(10-8)/(3-7)",
+       "=2/-4"
+      ],
+      "answer": "-1/2"
+     },
+     {
+      "working": [
+       "(0-5)/(10-7)",
+       "=-5/3"
+      ],
+      "answer": "-5/3"
+     },
+     {
+      "working": [
+       "(5-8)/(10-5)=-3/5"
+      ],
+      "answer": "-3/5"
+     }
+    ]
    },
    {
     "id": "s031",
@@ -703,7 +1972,44 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "121 - 25 = 106"
+      ],
+      "answer": "106"
+     },
+     {
+      "working": [
+       "81 - 64 = 17"
+      ],
+      "answer": "17"
+     },
+     {
+      "working": [
+       "121 - 49 = 82"
+      ],
+      "answer": "82"
+     },
+     {
+      "working": [
+       "100 - 1 = 99"
+      ],
+      "answer": "99"
+     },
+     {
+      "working": [
+       "36 - 9 = 27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "49 - 36 = 13"
+      ],
+      "answer": "13"
+     }
+    ]
    },
    {
     "id": "s032",
@@ -711,7 +2017,46 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "2/3 = 5/9",
+       "5/9 + 1/9 = 6/9"
+      ],
+      "answer": "2/3"
+     },
+     {
+      "working": [
+       "27/72 + 8/72 = 36/72"
+      ],
+      "answer": "1/2"
+     },
+     {
+      "working": [
+       "40/72 + 27/72 = 57/72",
+       "÷3"
+      ],
+      "answer": "19/24"
+     },
+     {
+      "working": [
+       "4/6 + 5/6 = 9/6"
+      ],
+      "answer": "3/2"
+     },
+     {
+      "working": [
+       "35/45 + 36/45 = 71/45"
+      ],
+      "answer": "71/45"
+     },
+     {
+      "working": [
+       "4/40 + 30/40 = 34/40"
+      ],
+      "answer": "17/20"
+     }
+    ]
    },
    {
     "id": "s033",
@@ -719,7 +2064,53 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 − 2 = 3",
+       "2 − 7 = −5",
+       "3/5"
+      ],
+      "answer": "3/5"
+     },
+     {
+      "working": [
+       "(2 − 7) / (4 − 2)",
+       "= −5/2"
+      ],
+      "answer": "-5/2"
+     },
+     {
+      "working": [
+       "4 − 2 = 2",
+       "8 − 6 = 3",
+       "2/3"
+      ],
+      "answer": "2/3"
+     },
+     {
+      "working": [
+       "10 − 8 = 2",
+       "3 − 7 = −4",
+       "2/−4"
+      ],
+      "answer": "-1/2"
+     },
+     {
+      "working": [
+       "0 − 5 = −5",
+       "10 − 7 = 3"
+      ],
+      "answer": "-5/3"
+     },
+     {
+      "working": [
+       "5 − 8 = −3",
+       "10 − 5 = 5"
+      ],
+      "answer": "-3/5"
+     }
+    ]
    },
    {
     "id": "s034",
@@ -727,7 +2118,49 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "4×2=8",
+       "8×4=36"
+      ],
+      "answer": "36"
+     },
+     {
+      "working": [
+       "8×2=16",
+       "16×9=144"
+      ],
+      "answer": "144"
+     },
+     {
+      "working": [
+       "8×7=54",
+       "54×7=378"
+      ],
+      "answer": "378"
+     },
+     {
+      "working": [
+       "4×9=36",
+       "36×10=360"
+      ],
+      "answer": "360"
+     },
+     {
+      "working": [
+       "3×10×7=210"
+      ],
+      "answer": "210"
+     },
+     {
+      "working": [
+       "6×2=12",
+       "12×7=84"
+      ],
+      "answer": "84"
+     }
+    ]
    },
    {
     "id": "s035",
@@ -735,7 +2168,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "8 x -1 = -8",
+       "-7 - 8 = -16"
+      ],
+      "answer": "-16"
+     },
+     {
+      "working": [
+       "6 x 5 = 30",
+       "30 + 6 = 35"
+      ],
+      "answer": "35"
+     },
+     {
+      "working": [
+       "-1 x -6 = 6",
+       "-6 + 6 = 12"
+      ],
+      "answer": "12"
+     },
+     {
+      "working": [
+       "2 x -9 = -18",
+       "4 + -18 = -14"
+      ],
+      "answer": "-14"
+     },
+     {
+      "working": [
+       "5 x 8 = 40",
+       "3 + 40 = 43"
+      ],
+      "answer": "43"
+     },
+     {
+      "working": [
+       "-7 + 24 = 17"
+      ],
+      "answer": "17"
+     }
+    ]
    },
    {
     "id": "s036",
@@ -743,7 +2218,41 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [],
+      "answer": "-14"
+     },
+     {
+      "working": [
+       "11 − (−14) = 11 + 14",
+       "= 23"
+      ],
+      "answer": "23"
+     },
+     {
+      "working": [
+       "11 − 3 = 8"
+      ],
+      "answer": "8"
+     },
+     {
+      "working": [
+       "−15 − 14 = −29"
+      ],
+      "answer": "-29"
+     },
+     {
+      "working": [
+       "12 + 7 = 19"
+      ],
+      "answer": "19"
+     },
+     {
+      "working": [],
+      "answer": "-15"
+     }
+    ]
    },
    {
     "id": "s037",
@@ -751,7 +2260,45 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "2/3 = 6/9",
+       "6/9 + 1/9 = 8/9"
+      ],
+      "answer": "8/9"
+     },
+     {
+      "working": [
+       "27/72 + 8/72 = 36/72"
+      ],
+      "answer": "1/2"
+     },
+     {
+      "working": [
+       "40/72 + 24/72 = 64/72"
+      ],
+      "answer": "8/9"
+     },
+     {
+      "working": [
+       "4/6 + 5/6 = 9/6"
+      ],
+      "answer": "3/2"
+     },
+     {
+      "working": [
+       "35/45 + 36/45 = 71/45"
+      ],
+      "answer": "71/45"
+     },
+     {
+      "working": [
+       "4/40 + 30/40 = 34/40"
+      ],
+      "answer": "17/20"
+     }
+    ]
    },
    {
     "id": "s038",
@@ -759,7 +2306,54 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5+4=9",
+       "90÷9=10",
+       "5×10=50",
+       "4×10=45"
+      ],
+      "answer": "50 and 45"
+     },
+     {
+      "working": [
+       "20÷5=4",
+       "4×4=16",
+       "1×4=4"
+      ],
+      "answer": "16 and 4"
+     },
+     {
+      "working": [
+       "36÷12=3",
+       "5×3=15",
+       "7×3=24"
+      ],
+      "answer": "15 and 24"
+     },
+     {
+      "working": [
+       "70÷7=10"
+      ],
+      "answer": "60 and 10"
+     },
+     {
+      "working": [
+       "30÷10=3",
+       "4×3=12",
+       "6×3=18"
+      ],
+      "answer": "12 and 18"
+     },
+     {
+      "working": [
+       "54÷3=18",
+       "18×2=36"
+      ],
+      "answer": "36 and 18"
+     }
+    ]
    },
    {
     "id": "s039",
@@ -767,7 +2361,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "90 ÷ 9 = 10",
+       "50, 40"
+      ],
+      "answer": "50 and 40"
+     },
+     {
+      "working": [
+       "20 ÷ 5 = 4",
+       "1 x 4 = 4",
+       "4 x 4 = 16"
+      ],
+      "answer": "4 and 16"
+     },
+     {
+      "working": [
+       "36 ÷ 12 = 4",
+       "5 x 4 = 20",
+       "7 x 4 = 28"
+      ],
+      "answer": "20 and 28"
+     },
+     {
+      "working": [
+       "70 ÷ 7 = 10",
+       "6 x 10 = 60"
+      ],
+      "answer": "60 and 10"
+     },
+     {
+      "working": [
+       "30 ÷ 10 = 3"
+      ],
+      "answer": "12 and 18"
+     },
+     {
+      "working": [
+       "54 ÷ 3 = 18"
+      ],
+      "answer": "36 and 18"
+     }
+    ]
    },
    {
     "id": "s040",
@@ -775,7 +2412,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "4 × 2 = 8",
+       "8 × 4 = 36"
+      ],
+      "answer": "36"
+     },
+     {
+      "working": [
+       "8 × 2 = 16",
+       "16 × 9 = 134"
+      ],
+      "answer": "134"
+     },
+     {
+      "working": [
+       "8 × 7 = 56",
+       "56 × 7 = 382"
+      ],
+      "answer": "382"
+     },
+     {
+      "working": [
+       "4 × 9 = 36",
+       "36 × 10 = 360"
+      ],
+      "answer": "360"
+     },
+     {
+      "working": [
+       "3 × 10 × 7 = 210"
+      ],
+      "answer": "210"
+     },
+     {
+      "working": [
+       "6 × 2 = 12",
+       "12 × 7 = 84"
+      ],
+      "answer": "84"
+     }
+    ]
    },
    {
     "id": "s041",
@@ -783,7 +2462,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 + 4 = 9",
+       "90 ÷ 9 = 10",
+       "5 × 10 = 50   4 × 10 = 45"
+      ],
+      "answer": "50 and 45"
+     },
+     {
+      "working": [
+       "20 ÷ 5 = 5",
+       "4 × 5 = 20   1 × 5 = 5"
+      ],
+      "answer": "20 and 5"
+     },
+     {
+      "working": [
+       "36 ÷ 12 = 3",
+       "5 × 3 = 15   7 × 3 = 24"
+      ],
+      "answer": "15 and 24"
+     },
+     {
+      "working": [
+       "70 ÷ 7 = 10"
+      ],
+      "answer": "60 and 10"
+     },
+     {
+      "working": [
+       "30 ÷ 10 = 3",
+       "4 × 3 = 12   6 × 3 = 18"
+      ],
+      "answer": "12 and 18"
+     },
+     {
+      "working": [
+       "54 ÷ 3 = 18"
+      ],
+      "answer": "36 and 18"
+     }
+    ]
    },
    {
     "id": "s042",
@@ -791,7 +2512,51 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "goes up 4",
+       "8-4=4",
+       "4n-4"
+      ],
+      "answer": "4n − 4"
+     },
+     {
+      "working": [
+       "down 4 each time",
+       "-4n-4"
+      ],
+      "answer": "−4n − 4"
+     },
+     {
+      "working": [
+       "-1 each time",
+       "6-1=5"
+      ],
+      "answer": "−n + 5"
+     },
+     {
+      "working": [
+       "-2 each time",
+       "-2n+1"
+      ],
+      "answer": "−2n + 1"
+     },
+     {
+      "working": [
+       "-3",
+       "15+3=18"
+      ],
+      "answer": "−3n + 18"
+     },
+     {
+      "working": [
+       "-4",
+       "1+4=5"
+      ],
+      "answer": "−4n + 5"
+     }
+    ]
    },
    {
     "id": "s043",
@@ -799,7 +2564,52 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 - 2 = 3",
+       "7 - 2 = 5"
+      ],
+      "answer": "3/5"
+     },
+     {
+      "working": [
+       "2 - 7 = -5",
+       "4 - 2 = 2"
+      ],
+      "answer": "-5/2"
+     },
+     {
+      "working": [
+       "4 - 2 = 2",
+       "8 - 6 = 4",
+       "2/4"
+      ],
+      "answer": "1/2"
+     },
+     {
+      "working": [
+       "10 - 8 = 2",
+       "3 - 7 = -4",
+       "2/-4"
+      ],
+      "answer": "-1/2"
+     },
+     {
+      "working": [
+       "0 - 5 = -5",
+       "10 - 7 = 3"
+      ],
+      "answer": "-5/3"
+     },
+     {
+      "working": [
+       "5 - 8 = -3",
+       "10 - 5 = 5"
+      ],
+      "answer": "-3/5"
+     }
+    ]
    },
    {
     "id": "s044",
@@ -807,7 +2617,49 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 + 13 + 15 + 7 = 40",
+       "40 ÷ 5 = 8"
+      ],
+      "answer": "8"
+     },
+     {
+      "working": [
+       "9 + 9 + 10 + 15 + 12 = 55",
+       "55 ÷ 5 = 11"
+      ],
+      "answer": "11"
+     },
+     {
+      "working": [
+       "4+5+9+1+1 = 20",
+       "20 ÷ 5 = 5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "25 ÷ 5 = 5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "1 + 5 + 14 + 11 + 14 = 45",
+       "45 ÷ 5 = 9"
+      ],
+      "answer": "9"
+     },
+     {
+      "working": [
+       "9+9+10+12+5 = 45",
+       "45 ÷ 5 = 9"
+      ],
+      "answer": "9"
+     }
+    ]
    },
    {
     "id": "s045",
@@ -815,7 +2667,50 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5 − 2 = 3",
+       "2 − 7 = −4",
+       "3/−4"
+      ],
+      "answer": "-3/4"
+     },
+     {
+      "working": [
+       "2 − 7 = −5",
+       "4 − 2 = 2"
+      ],
+      "answer": "5/2"
+     },
+     {
+      "working": [
+       "4 − 2 = 2",
+       "8 − 6 = 4",
+       "2/4"
+      ],
+      "answer": "1/2"
+     },
+     {
+      "working": [
+       "(10 − 8) / (3 − 7)",
+       "= 2/−4"
+      ],
+      "answer": "-1/2"
+     },
+     {
+      "working": [
+       "(0 − 5) / (10 − 7)"
+      ],
+      "answer": "-5/3"
+     },
+     {
+      "working": [
+       "(5 − 8) / (10 − 5)"
+      ],
+      "answer": "-3/5"
+     }
+    ]
    },
    {
     "id": "s046",
@@ -823,7 +2718,48 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "4×2=8",
+       "8×4=24"
+      ],
+      "answer": "24"
+     },
+     {
+      "working": [
+       "8×2=16",
+       "16×9=134"
+      ],
+      "answer": "134"
+     },
+     {
+      "working": [
+       "8×7=56",
+       "56×7=382"
+      ],
+      "answer": "382"
+     },
+     {
+      "working": [
+       "4×9×10=360"
+      ],
+      "answer": "360"
+     },
+     {
+      "working": [
+       "3×10=30",
+       "30×7=210"
+      ],
+      "answer": "210"
+     },
+     {
+      "working": [
+       "12×7=84"
+      ],
+      "answer": "84"
+     }
+    ]
    },
    {
     "id": "s047",
@@ -831,7 +2767,55 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "2x + 12 = 28",
+       "2x = 14",
+       "x = 7"
+      ],
+      "answer": "7"
+     },
+     {
+      "working": [
+       "3x + 17 = 2",
+       "3x = -15",
+       "x = -5"
+      ],
+      "answer": "-5"
+     },
+     {
+      "working": [
+       "3x + 4 = 1",
+       "3x = 3",
+       "x = 1"
+      ],
+      "answer": "1"
+     },
+     {
+      "working": [
+       "4x + 18 = 10",
+       "4x = -8",
+       "x = -2"
+      ],
+      "answer": "-2"
+     },
+     {
+      "working": [
+       "2x = 7 - 9",
+       "2x = -2"
+      ],
+      "answer": "-1"
+     },
+     {
+      "working": [
+       "2x + 18 = 16",
+       "2x = -2",
+       "x = -1"
+      ],
+      "answer": "-1"
+     }
+    ]
    },
    {
     "id": "s048",
@@ -839,7 +2823,41 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [],
+      "answer": "-13"
+     },
+     {
+      "working": [
+       "11 + 14 = 24"
+      ],
+      "answer": "24"
+     },
+     {
+      "working": [
+       "11 − 3 = 8",
+       "−7"
+      ],
+      "answer": "-7"
+     },
+     {
+      "working": [
+       "−15 − 14 = −29"
+      ],
+      "answer": "-29"
+     },
+     {
+      "working": [
+       "12 + 7 = 19"
+      ],
+      "answer": "19"
+     },
+     {
+      "working": [],
+      "answer": "-15"
+     }
+    ]
    },
    {
     "id": "s049",
@@ -847,7 +2865,50 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "13 × 12 = 146",
+       "146 ÷ 2 = 73"
+      ],
+      "answer": "73"
+     },
+     {
+      "working": [
+       "2 × 4 = 8",
+       "8 ÷ 2 = 4"
+      ],
+      "answer": "4"
+     },
+     {
+      "working": [
+       "11 × 5 = 55",
+       "55 ÷ 2 = 22.5"
+      ],
+      "answer": "22.5"
+     },
+     {
+      "working": [
+       "8 × 14 = 112",
+       "112 ÷ 2 = 56"
+      ],
+      "answer": "56"
+     },
+     {
+      "working": [
+       "9 × 6 = 54",
+       "54 ÷ 2 = 27"
+      ],
+      "answer": "27"
+     },
+     {
+      "working": [
+       "9 × 12 = 108",
+       "half = 54"
+      ],
+      "answer": "54"
+     }
+    ]
    },
    {
     "id": "s050",
@@ -855,7 +2916,49 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "5+13+15+5+7=43",
+       "43÷5=8.6"
+      ],
+      "answer": "8.6"
+     },
+     {
+      "working": [
+       "9+9+10+15+2=45",
+       "45÷5=9"
+      ],
+      "answer": "9"
+     },
+     {
+      "working": [
+       "4+5+9+1=19",
+       "19÷5=3.8"
+      ],
+      "answer": "3.8"
+     },
+     {
+      "working": [
+       "6+1+2+2+14=25",
+       "25÷5=5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "1+5+14+11+14=45",
+       "45÷5=9"
+      ],
+      "answer": "9"
+     },
+     {
+      "working": [
+       "45÷5=9"
+      ],
+      "answer": "9"
+     }
+    ]
    },
    {
     "id": "s051",
@@ -863,7 +2966,51 @@
     "cause": "slip",
     "character": "two slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "120 ÷ 3 = 40",
+       "40 x 16 = 640"
+      ],
+      "answer": "640"
+     },
+     {
+      "working": [
+       "365 ÷ 5 = 73",
+       "73 x 15 = 730 + 265",
+       "= 995"
+      ],
+      "answer": "995"
+     },
+     {
+      "working": [
+       "190 ÷ 2 = 85",
+       "85 x 9 = 765"
+      ],
+      "answer": "765"
+     },
+     {
+      "working": [
+       "300 ÷ 6 = 50",
+       "50 x 20 = 1000"
+      ],
+      "answer": "1000"
+     },
+     {
+      "working": [
+       "160 ÷ 5 = 32",
+       "32 x 11 = 352"
+      ],
+      "answer": "352"
+     },
+     {
+      "working": [
+       "270 ÷ 5 = 54",
+       "54 x 8 = 432"
+      ],
+      "answer": "432"
+     }
+    ]
    },
    {
     "id": "s052",
@@ -871,12 +3018,2903 @@
     "cause": "slip",
     "character": "three slips",
     "player": "Claude",
-    "work": []
+    "work": [
+     {
+      "working": [
+       "2x + 12 = 28",
+       "2x = 14",
+       "x = 7"
+      ],
+      "answer": "7"
+     },
+     {
+      "working": [
+       "3x + 17 = 2",
+       "3x = −15",
+       "x = 5"
+      ],
+      "answer": "5"
+     },
+     {
+      "working": [
+       "3x + 4 = 1",
+       "3x = −5",
+       "x = −5/3"
+      ],
+      "answer": "-5/3"
+     },
+     {
+      "working": [
+       "4x + 18 = 10",
+       "4x = −8",
+       "x = −2"
+      ],
+      "answer": "-2"
+     },
+     {
+      "working": [
+       "2x = −2",
+       "x = −1"
+      ],
+      "answer": "-1"
+     },
+     {
+      "working": [
+       "2x + 18 = 16",
+       "2x = −2",
+       "x = −1"
+      ],
+      "answer": "-1"
+     }
+    ]
    }
   ],
   "items": [],
   "readings": []
  },
- "seats": [],
+ "seats": [
+  {
+   "id": "i001",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p020",
+   "set": 1
+  },
+  {
+   "id": "i002",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s017",
+   "set": 1
+  },
+  {
+   "id": "i003",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p050",
+   "set": 1
+  },
+  {
+   "id": "i004",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s023",
+   "set": 1
+  },
+  {
+   "id": "i005",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p078",
+   "set": 1
+  },
+  {
+   "id": "i006",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s048",
+   "set": 1
+  },
+  {
+   "id": "i007",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p044",
+   "set": 1
+  },
+  {
+   "id": "i008",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p030",
+   "set": 1
+  },
+  {
+   "id": "i009",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p042",
+   "set": 1
+  },
+  {
+   "id": "i010",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p028",
+   "set": 1
+  },
+  {
+   "id": "i011",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p017",
+   "set": 1
+  },
+  {
+   "id": "i012",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p010",
+   "set": 1
+  },
+  {
+   "id": "i013",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p003",
+   "set": 1
+  },
+  {
+   "id": "i014",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p102",
+   "set": 1
+  },
+  {
+   "id": "i015",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p089",
+   "set": 1
+  },
+  {
+   "id": "i016",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s006",
+   "set": 1
+  },
+  {
+   "id": "i017",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p054",
+   "set": 1
+  },
+  {
+   "id": "i018",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s037",
+   "set": 1
+  },
+  {
+   "id": "i019",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p013",
+   "set": 1
+  },
+  {
+   "id": "i020",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p002",
+   "set": 1
+  },
+  {
+   "id": "i021",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p045",
+   "set": 1
+  },
+  {
+   "id": "i022",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p004",
+   "set": 1
+  },
+  {
+   "id": "i023",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s004",
+   "set": 1
+  },
+  {
+   "id": "i024",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s009",
+   "set": 2
+  },
+  {
+   "id": "i025",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p075",
+   "set": 2
+  },
+  {
+   "id": "i026",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p036",
+   "set": 2
+  },
+  {
+   "id": "i027",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p030",
+   "set": 2
+  },
+  {
+   "id": "i028",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s018",
+   "set": 2
+  },
+  {
+   "id": "i029",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p007",
+   "set": 2
+  },
+  {
+   "id": "i030",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s036",
+   "set": 2
+  },
+  {
+   "id": "i031",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p019",
+   "set": 2
+  },
+  {
+   "id": "i032",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p010",
+   "set": 2
+  },
+  {
+   "id": "i033",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p063",
+   "set": 2
+  },
+  {
+   "id": "i034",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s040",
+   "set": 2
+  },
+  {
+   "id": "i035",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p063",
+   "set": 2
+  },
+  {
+   "id": "i036",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p018",
+   "set": 2
+  },
+  {
+   "id": "i037",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p066",
+   "set": 2
+  },
+  {
+   "id": "i038",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p087",
+   "set": 2
+  },
+  {
+   "id": "i039",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p058",
+   "set": 2
+  },
+  {
+   "id": "i040",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p009",
+   "set": 2
+  },
+  {
+   "id": "i041",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p034",
+   "set": 2
+  },
+  {
+   "id": "i042",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s011",
+   "set": 2
+  },
+  {
+   "id": "i043",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p043",
+   "set": 2
+  },
+  {
+   "id": "i044",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p080",
+   "set": 2
+  },
+  {
+   "id": "i045",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p041",
+   "set": 2
+  },
+  {
+   "id": "i046",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p088",
+   "set": 2
+  },
+  {
+   "id": "i047",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p084",
+   "set": 3
+  },
+  {
+   "id": "i048",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p006",
+   "set": 3
+  },
+  {
+   "id": "i049",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p056",
+   "set": 3
+  },
+  {
+   "id": "i050",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p026",
+   "set": 3
+  },
+  {
+   "id": "i051",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p091",
+   "set": 3
+  },
+  {
+   "id": "i052",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s002",
+   "set": 3
+  },
+  {
+   "id": "i053",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p033",
+   "set": 3
+  },
+  {
+   "id": "i054",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p077",
+   "set": 3
+  },
+  {
+   "id": "i055",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p011",
+   "set": 3
+  },
+  {
+   "id": "i056",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p039",
+   "set": 3
+  },
+  {
+   "id": "i057",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s045",
+   "set": 3
+  },
+  {
+   "id": "i058",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p054",
+   "set": 3
+  },
+  {
+   "id": "i059",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p060",
+   "set": 3
+  },
+  {
+   "id": "i060",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p071",
+   "set": 3
+  },
+  {
+   "id": "i061",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p016",
+   "set": 3
+  },
+  {
+   "id": "i062",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p040",
+   "set": 3
+  },
+  {
+   "id": "i063",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p047",
+   "set": 3
+  },
+  {
+   "id": "i064",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s016",
+   "set": 3
+  },
+  {
+   "id": "i065",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s012",
+   "set": 3
+  },
+  {
+   "id": "i066",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p007",
+   "set": 3
+  },
+  {
+   "id": "i067",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p048",
+   "set": 3
+  },
+  {
+   "id": "i068",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p052",
+   "set": 3
+  },
+  {
+   "id": "i069",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s047",
+   "set": 3
+  },
+  {
+   "id": "i070",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p038",
+   "set": 4
+  },
+  {
+   "id": "i071",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p023",
+   "set": 4
+  },
+  {
+   "id": "i072",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p081",
+   "set": 4
+  },
+  {
+   "id": "i073",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p083",
+   "set": 4
+  },
+  {
+   "id": "i074",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s030",
+   "set": 4
+  },
+  {
+   "id": "i075",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p044",
+   "set": 4
+  },
+  {
+   "id": "i076",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p110",
+   "set": 4
+  },
+  {
+   "id": "i077",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p076",
+   "set": 4
+  },
+  {
+   "id": "i078",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p043",
+   "set": 4
+  },
+  {
+   "id": "i079",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p002",
+   "set": 4
+  },
+  {
+   "id": "i080",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p062",
+   "set": 4
+  },
+  {
+   "id": "i081",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s007",
+   "set": 4
+  },
+  {
+   "id": "i082",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s033",
+   "set": 4
+  },
+  {
+   "id": "i083",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p096",
+   "set": 4
+  },
+  {
+   "id": "i084",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s034",
+   "set": 4
+  },
+  {
+   "id": "i085",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p072",
+   "set": 4
+  },
+  {
+   "id": "i086",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s042",
+   "set": 4
+  },
+  {
+   "id": "i087",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p027",
+   "set": 4
+  },
+  {
+   "id": "i088",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p057",
+   "set": 4
+  },
+  {
+   "id": "i089",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s032",
+   "set": 4
+  },
+  {
+   "id": "i090",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p051",
+   "set": 4
+  },
+  {
+   "id": "i091",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s010",
+   "set": 4
+  },
+  {
+   "id": "i092",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s050",
+   "set": 4
+  },
+  {
+   "id": "i093",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p106",
+   "set": 5
+  },
+  {
+   "id": "i094",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p046",
+   "set": 5
+  },
+  {
+   "id": "i095",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p079",
+   "set": 5
+  },
+  {
+   "id": "i096",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p034",
+   "set": 5
+  },
+  {
+   "id": "i097",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p035",
+   "set": 5
+  },
+  {
+   "id": "i098",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p028",
+   "set": 5
+  },
+  {
+   "id": "i099",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p114",
+   "set": 5
+  },
+  {
+   "id": "i100",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p057",
+   "set": 5
+  },
+  {
+   "id": "i101",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s003",
+   "set": 5
+  },
+  {
+   "id": "i102",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p032",
+   "set": 5
+  },
+  {
+   "id": "i103",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p013",
+   "set": 5
+  },
+  {
+   "id": "i104",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p031",
+   "set": 5
+  },
+  {
+   "id": "i105",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p090",
+   "set": 5
+  },
+  {
+   "id": "i106",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p042",
+   "set": 5
+  },
+  {
+   "id": "i107",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p073",
+   "set": 5
+  },
+  {
+   "id": "i108",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p074",
+   "set": 5
+  },
+  {
+   "id": "i109",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s035",
+   "set": 5
+  },
+  {
+   "id": "i110",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p053",
+   "set": 5
+  },
+  {
+   "id": "i111",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p095",
+   "set": 5
+  },
+  {
+   "id": "i112",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s051",
+   "set": 5
+  },
+  {
+   "id": "i113",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p049",
+   "set": 5
+  },
+  {
+   "id": "i114",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p015",
+   "set": 5
+  },
+  {
+   "id": "i115",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p055",
+   "set": 5
+  },
+  {
+   "id": "i116",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p050",
+   "set": 6
+  },
+  {
+   "id": "i117",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s029",
+   "set": 6
+  },
+  {
+   "id": "i118",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p039",
+   "set": 6
+  },
+  {
+   "id": "i119",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p029",
+   "set": 6
+  },
+  {
+   "id": "i120",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p037",
+   "set": 6
+  },
+  {
+   "id": "i121",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p033",
+   "set": 6
+  },
+  {
+   "id": "i122",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p036",
+   "set": 6
+  },
+  {
+   "id": "i123",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p107",
+   "set": 6
+  },
+  {
+   "id": "i124",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p059",
+   "set": 6
+  },
+  {
+   "id": "i125",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s013",
+   "set": 6
+  },
+  {
+   "id": "i126",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p038",
+   "set": 6
+  },
+  {
+   "id": "i127",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s025",
+   "set": 6
+  },
+  {
+   "id": "i128",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p112",
+   "set": 6
+  },
+  {
+   "id": "i129",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p048",
+   "set": 6
+  },
+  {
+   "id": "i130",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s020",
+   "set": 6
+  },
+  {
+   "id": "i131",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p070",
+   "set": 6
+  },
+  {
+   "id": "i132",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p079",
+   "set": 6
+  },
+  {
+   "id": "i133",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p078",
+   "set": 6
+  },
+  {
+   "id": "i134",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s021",
+   "set": 6
+  },
+  {
+   "id": "i135",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p105",
+   "set": 6
+  },
+  {
+   "id": "i136",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p055",
+   "set": 6
+  },
+  {
+   "id": "i137",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s052",
+   "set": 6
+  },
+  {
+   "id": "i138",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p017",
+   "set": 7
+  },
+  {
+   "id": "i139",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p015",
+   "set": 7
+  },
+  {
+   "id": "i140",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p022",
+   "set": 7
+  },
+  {
+   "id": "i141",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p089",
+   "set": 7
+  },
+  {
+   "id": "i142",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p086",
+   "set": 7
+  },
+  {
+   "id": "i143",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p059",
+   "set": 7
+  },
+  {
+   "id": "i144",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p087",
+   "set": 7
+  },
+  {
+   "id": "i145",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p061",
+   "set": 7
+  },
+  {
+   "id": "i146",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s019",
+   "set": 7
+  },
+  {
+   "id": "i147",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p024",
+   "set": 7
+  },
+  {
+   "id": "i148",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p109",
+   "set": 7
+  },
+  {
+   "id": "i149",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s028",
+   "set": 7
+  },
+  {
+   "id": "i150",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p058",
+   "set": 7
+  },
+  {
+   "id": "i151",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p067",
+   "set": 7
+  },
+  {
+   "id": "i152",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s041",
+   "set": 7
+  },
+  {
+   "id": "i153",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s005",
+   "set": 7
+  },
+  {
+   "id": "i154",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p064",
+   "set": 7
+  },
+  {
+   "id": "i155",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s046",
+   "set": 7
+  },
+  {
+   "id": "i156",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s014",
+   "set": 7
+  },
+  {
+   "id": "i157",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p064",
+   "set": 7
+  },
+  {
+   "id": "i158",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p029",
+   "set": 7
+  },
+  {
+   "id": "i159",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p068",
+   "set": 7
+  },
+  {
+   "id": "i160",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p023",
+   "set": 8
+  },
+  {
+   "id": "i161",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p083",
+   "set": 8
+  },
+  {
+   "id": "i162",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p040",
+   "set": 8
+  },
+  {
+   "id": "i163",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s027",
+   "set": 8
+  },
+  {
+   "id": "i164",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p071",
+   "set": 8
+  },
+  {
+   "id": "i165",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p115",
+   "set": 8
+  },
+  {
+   "id": "i166",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p077",
+   "set": 8
+  },
+  {
+   "id": "i167",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p065",
+   "set": 8
+  },
+  {
+   "id": "i168",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p069",
+   "set": 8
+  },
+  {
+   "id": "i169",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p085",
+   "set": 8
+  },
+  {
+   "id": "i170",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p086",
+   "set": 8
+  },
+  {
+   "id": "i171",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s038",
+   "set": 8
+  },
+  {
+   "id": "i172",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s026",
+   "set": 8
+  },
+  {
+   "id": "i173",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p014",
+   "set": 8
+  },
+  {
+   "id": "i174",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p074",
+   "set": 8
+  },
+  {
+   "id": "i175",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s043",
+   "set": 8
+  },
+  {
+   "id": "i176",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p100",
+   "set": 8
+  },
+  {
+   "id": "i177",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p066",
+   "set": 8
+  },
+  {
+   "id": "i178",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p072",
+   "set": 8
+  },
+  {
+   "id": "i179",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p056",
+   "set": 8
+  },
+  {
+   "id": "i180",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p060",
+   "set": 8
+  },
+  {
+   "id": "i181",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p012",
+   "set": 8
+  },
+  {
+   "id": "i182",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s015",
+   "set": 9
+  },
+  {
+   "id": "i183",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s001",
+   "set": 9
+  },
+  {
+   "id": "i184",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s044",
+   "set": 9
+  },
+  {
+   "id": "i185",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p005",
+   "set": 9
+  },
+  {
+   "id": "i186",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p082",
+   "set": 9
+  },
+  {
+   "id": "i187",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p004",
+   "set": 9
+  },
+  {
+   "id": "i188",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p081",
+   "set": 9
+  },
+  {
+   "id": "i189",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p012",
+   "set": 9
+  },
+  {
+   "id": "i190",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s022",
+   "set": 9
+  },
+  {
+   "id": "i191",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p047",
+   "set": 9
+  },
+  {
+   "id": "i192",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p021",
+   "set": 9
+  },
+  {
+   "id": "i193",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p001",
+   "set": 9
+  },
+  {
+   "id": "i194",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s008",
+   "set": 9
+  },
+  {
+   "id": "i195",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p085",
+   "set": 9
+  },
+  {
+   "id": "i196",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p025",
+   "set": 9
+  },
+  {
+   "id": "i197",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p026",
+   "set": 9
+  },
+  {
+   "id": "i198",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s039",
+   "set": 9
+  },
+  {
+   "id": "i199",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s024",
+   "set": 9
+  },
+  {
+   "id": "i200",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s049",
+   "set": 9
+  },
+  {
+   "id": "i201",
+   "model": "Haiku",
+   "test": "mark-42",
+   "pupil": "s031",
+   "set": 9
+  },
+  {
+   "id": "i202",
+   "model": "Haiku",
+   "test": "mark-39",
+   "pupil": "p067",
+   "set": 9
+  },
+  {
+   "id": "i203",
+   "model": "Haiku",
+   "test": "mark-38",
+   "pupil": "p008",
+   "set": 9
+  },
+  {
+   "id": "i204",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p005",
+   "set": 10
+  },
+  {
+   "id": "i205",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s047",
+   "set": 10
+  },
+  {
+   "id": "i206",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p080",
+   "set": 10
+  },
+  {
+   "id": "i207",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p038",
+   "set": 10
+  },
+  {
+   "id": "i208",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s003",
+   "set": 10
+  },
+  {
+   "id": "i209",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p068",
+   "set": 10
+  },
+  {
+   "id": "i210",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p058",
+   "set": 10
+  },
+  {
+   "id": "i211",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p040",
+   "set": 10
+  },
+  {
+   "id": "i212",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p033",
+   "set": 10
+  },
+  {
+   "id": "i213",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p081",
+   "set": 10
+  },
+  {
+   "id": "i214",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p048",
+   "set": 10
+  },
+  {
+   "id": "i215",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s023",
+   "set": 10
+  },
+  {
+   "id": "i216",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s008",
+   "set": 10
+  },
+  {
+   "id": "i217",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p032",
+   "set": 10
+  },
+  {
+   "id": "i218",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p069",
+   "set": 10
+  },
+  {
+   "id": "i219",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p066",
+   "set": 10
+  },
+  {
+   "id": "i220",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s035",
+   "set": 10
+  },
+  {
+   "id": "i221",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p082",
+   "set": 10
+  },
+  {
+   "id": "i222",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p057",
+   "set": 10
+  },
+  {
+   "id": "i223",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p044",
+   "set": 10
+  },
+  {
+   "id": "i224",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p029",
+   "set": 10
+  },
+  {
+   "id": "i225",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p085",
+   "set": 10
+  },
+  {
+   "id": "i226",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p074",
+   "set": 10
+  },
+  {
+   "id": "i227",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p067",
+   "set": 11
+  },
+  {
+   "id": "i228",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p072",
+   "set": 11
+  },
+  {
+   "id": "i229",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p085",
+   "set": 11
+  },
+  {
+   "id": "i230",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p026",
+   "set": 11
+  },
+  {
+   "id": "i231",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p059",
+   "set": 11
+  },
+  {
+   "id": "i232",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p079",
+   "set": 11
+  },
+  {
+   "id": "i233",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p091",
+   "set": 11
+  },
+  {
+   "id": "i234",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p078",
+   "set": 11
+  },
+  {
+   "id": "i235",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p009",
+   "set": 11
+  },
+  {
+   "id": "i236",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p007",
+   "set": 11
+  },
+  {
+   "id": "i237",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s002",
+   "set": 11
+  },
+  {
+   "id": "i238",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s006",
+   "set": 11
+  },
+  {
+   "id": "i239",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p075",
+   "set": 11
+  },
+  {
+   "id": "i240",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p055",
+   "set": 11
+  },
+  {
+   "id": "i241",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s045",
+   "set": 11
+  },
+  {
+   "id": "i242",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p073",
+   "set": 11
+  },
+  {
+   "id": "i243",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p049",
+   "set": 11
+  },
+  {
+   "id": "i244",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s017",
+   "set": 11
+  },
+  {
+   "id": "i245",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s011",
+   "set": 11
+  },
+  {
+   "id": "i246",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p054",
+   "set": 11
+  },
+  {
+   "id": "i247",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p013",
+   "set": 11
+  },
+  {
+   "id": "i248",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p023",
+   "set": 11
+  },
+  {
+   "id": "i249",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p071",
+   "set": 11
+  },
+  {
+   "id": "i250",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p011",
+   "set": 12
+  },
+  {
+   "id": "i251",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p040",
+   "set": 12
+  },
+  {
+   "id": "i252",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s020",
+   "set": 12
+  },
+  {
+   "id": "i253",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p042",
+   "set": 12
+  },
+  {
+   "id": "i254",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p036",
+   "set": 12
+  },
+  {
+   "id": "i255",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p038",
+   "set": 12
+  },
+  {
+   "id": "i256",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s019",
+   "set": 12
+  },
+  {
+   "id": "i257",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p013",
+   "set": 12
+  },
+  {
+   "id": "i258",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p066",
+   "set": 12
+  },
+  {
+   "id": "i259",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p028",
+   "set": 12
+  },
+  {
+   "id": "i260",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p063",
+   "set": 12
+  },
+  {
+   "id": "i261",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p087",
+   "set": 12
+  },
+  {
+   "id": "i262",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p010",
+   "set": 12
+  },
+  {
+   "id": "i263",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p110",
+   "set": 12
+  },
+  {
+   "id": "i264",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p105",
+   "set": 12
+  },
+  {
+   "id": "i265",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p050",
+   "set": 12
+  },
+  {
+   "id": "i266",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p086",
+   "set": 12
+  },
+  {
+   "id": "i267",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p083",
+   "set": 12
+  },
+  {
+   "id": "i268",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s018",
+   "set": 12
+  },
+  {
+   "id": "i269",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s029",
+   "set": 12
+  },
+  {
+   "id": "i270",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p015",
+   "set": 12
+  },
+  {
+   "id": "i271",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p036",
+   "set": 12
+  },
+  {
+   "id": "i272",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s004",
+   "set": 12
+  },
+  {
+   "id": "i273",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p055",
+   "set": 13
+  },
+  {
+   "id": "i274",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p043",
+   "set": 13
+  },
+  {
+   "id": "i275",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p054",
+   "set": 13
+  },
+  {
+   "id": "i276",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p065",
+   "set": 13
+  },
+  {
+   "id": "i277",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p107",
+   "set": 13
+  },
+  {
+   "id": "i278",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s033",
+   "set": 13
+  },
+  {
+   "id": "i279",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p004",
+   "set": 13
+  },
+  {
+   "id": "i280",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s014",
+   "set": 13
+  },
+  {
+   "id": "i281",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s041",
+   "set": 13
+  },
+  {
+   "id": "i282",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s043",
+   "set": 13
+  },
+  {
+   "id": "i283",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p039",
+   "set": 13
+  },
+  {
+   "id": "i284",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p063",
+   "set": 13
+  },
+  {
+   "id": "i285",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p056",
+   "set": 13
+  },
+  {
+   "id": "i286",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p078",
+   "set": 13
+  },
+  {
+   "id": "i287",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s007",
+   "set": 13
+  },
+  {
+   "id": "i288",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p100",
+   "set": 13
+  },
+  {
+   "id": "i289",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p048",
+   "set": 13
+  },
+  {
+   "id": "i290",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p112",
+   "set": 13
+  },
+  {
+   "id": "i291",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p017",
+   "set": 13
+  },
+  {
+   "id": "i292",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p033",
+   "set": 13
+  },
+  {
+   "id": "i293",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p115",
+   "set": 13
+  },
+  {
+   "id": "i294",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p072",
+   "set": 13
+  },
+  {
+   "id": "i295",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s005",
+   "set": 13
+  },
+  {
+   "id": "i296",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p045",
+   "set": 14
+  },
+  {
+   "id": "i297",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p024",
+   "set": 14
+  },
+  {
+   "id": "i298",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s016",
+   "set": 14
+  },
+  {
+   "id": "i299",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p077",
+   "set": 14
+  },
+  {
+   "id": "i300",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p090",
+   "set": 14
+  },
+  {
+   "id": "i301",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s013",
+   "set": 14
+  },
+  {
+   "id": "i302",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p064",
+   "set": 14
+  },
+  {
+   "id": "i303",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p031",
+   "set": 14
+  },
+  {
+   "id": "i304",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p047",
+   "set": 14
+  },
+  {
+   "id": "i305",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p020",
+   "set": 14
+  },
+  {
+   "id": "i306",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s038",
+   "set": 14
+  },
+  {
+   "id": "i307",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p012",
+   "set": 14
+  },
+  {
+   "id": "i308",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s034",
+   "set": 14
+  },
+  {
+   "id": "i309",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p044",
+   "set": 14
+  },
+  {
+   "id": "i310",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p022",
+   "set": 14
+  },
+  {
+   "id": "i311",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s028",
+   "set": 14
+  },
+  {
+   "id": "i312",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s022",
+   "set": 14
+  },
+  {
+   "id": "i313",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p039",
+   "set": 14
+  },
+  {
+   "id": "i314",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p059",
+   "set": 14
+  },
+  {
+   "id": "i315",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p095",
+   "set": 14
+  },
+  {
+   "id": "i316",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p037",
+   "set": 14
+  },
+  {
+   "id": "i317",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s010",
+   "set": 14
+  },
+  {
+   "id": "i318",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p077",
+   "set": 14
+  },
+  {
+   "id": "i319",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p106",
+   "set": 15
+  },
+  {
+   "id": "i320",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s051",
+   "set": 15
+  },
+  {
+   "id": "i321",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s009",
+   "set": 15
+  },
+  {
+   "id": "i322",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p001",
+   "set": 15
+  },
+  {
+   "id": "i323",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s012",
+   "set": 15
+  },
+  {
+   "id": "i324",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p064",
+   "set": 15
+  },
+  {
+   "id": "i325",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p004",
+   "set": 15
+  },
+  {
+   "id": "i326",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s026",
+   "set": 15
+  },
+  {
+   "id": "i327",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s037",
+   "set": 15
+  },
+  {
+   "id": "i328",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p114",
+   "set": 15
+  },
+  {
+   "id": "i329",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s050",
+   "set": 15
+  },
+  {
+   "id": "i330",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s027",
+   "set": 15
+  },
+  {
+   "id": "i331",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p007",
+   "set": 15
+  },
+  {
+   "id": "i332",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s048",
+   "set": 15
+  },
+  {
+   "id": "i333",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p042",
+   "set": 15
+  },
+  {
+   "id": "i334",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p051",
+   "set": 15
+  },
+  {
+   "id": "i335",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p034",
+   "set": 15
+  },
+  {
+   "id": "i336",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p028",
+   "set": 15
+  },
+  {
+   "id": "i337",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p081",
+   "set": 15
+  },
+  {
+   "id": "i338",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p088",
+   "set": 15
+  },
+  {
+   "id": "i339",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p076",
+   "set": 15
+  },
+  {
+   "id": "i340",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p057",
+   "set": 15
+  },
+  {
+   "id": "i341",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p002",
+   "set": 16
+  },
+  {
+   "id": "i342",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p096",
+   "set": 16
+  },
+  {
+   "id": "i343",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p058",
+   "set": 16
+  },
+  {
+   "id": "i344",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s030",
+   "set": 16
+  },
+  {
+   "id": "i345",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p087",
+   "set": 16
+  },
+  {
+   "id": "i346",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p053",
+   "set": 16
+  },
+  {
+   "id": "i347",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p025",
+   "set": 16
+  },
+  {
+   "id": "i348",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p017",
+   "set": 16
+  },
+  {
+   "id": "i349",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s040",
+   "set": 16
+  },
+  {
+   "id": "i350",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p070",
+   "set": 16
+  },
+  {
+   "id": "i351",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p083",
+   "set": 16
+  },
+  {
+   "id": "i352",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p041",
+   "set": 16
+  },
+  {
+   "id": "i353",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s044",
+   "set": 16
+  },
+  {
+   "id": "i354",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p026",
+   "set": 16
+  },
+  {
+   "id": "i355",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p060",
+   "set": 16
+  },
+  {
+   "id": "i356",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s021",
+   "set": 16
+  },
+  {
+   "id": "i357",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p052",
+   "set": 16
+  },
+  {
+   "id": "i358",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p050",
+   "set": 16
+  },
+  {
+   "id": "i359",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p029",
+   "set": 16
+  },
+  {
+   "id": "i360",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p027",
+   "set": 16
+  },
+  {
+   "id": "i361",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p056",
+   "set": 16
+  },
+  {
+   "id": "i362",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p016",
+   "set": 16
+  },
+  {
+   "id": "i363",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p003",
+   "set": 17
+  },
+  {
+   "id": "i364",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s036",
+   "set": 17
+  },
+  {
+   "id": "i365",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p067",
+   "set": 17
+  },
+  {
+   "id": "i366",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p047",
+   "set": 17
+  },
+  {
+   "id": "i367",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p035",
+   "set": 17
+  },
+  {
+   "id": "i368",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s049",
+   "set": 17
+  },
+  {
+   "id": "i369",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p010",
+   "set": 17
+  },
+  {
+   "id": "i370",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p084",
+   "set": 17
+  },
+  {
+   "id": "i371",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p014",
+   "set": 17
+  },
+  {
+   "id": "i372",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p089",
+   "set": 17
+  },
+  {
+   "id": "i373",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p109",
+   "set": 17
+  },
+  {
+   "id": "i374",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p062",
+   "set": 17
+  },
+  {
+   "id": "i375",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p018",
+   "set": 17
+  },
+  {
+   "id": "i376",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p060",
+   "set": 17
+  },
+  {
+   "id": "i377",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p030",
+   "set": 17
+  },
+  {
+   "id": "i378",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s025",
+   "set": 17
+  },
+  {
+   "id": "i379",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s031",
+   "set": 17
+  },
+  {
+   "id": "i380",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p019",
+   "set": 17
+  },
+  {
+   "id": "i381",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s024",
+   "set": 17
+  },
+  {
+   "id": "i382",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p008",
+   "set": 17
+  },
+  {
+   "id": "i383",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p074",
+   "set": 17
+  },
+  {
+   "id": "i384",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s046",
+   "set": 17
+  },
+  {
+   "id": "i385",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s042",
+   "set": 18
+  },
+  {
+   "id": "i386",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s052",
+   "set": 18
+  },
+  {
+   "id": "i387",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s032",
+   "set": 18
+  },
+  {
+   "id": "i388",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p086",
+   "set": 18
+  },
+  {
+   "id": "i389",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s039",
+   "set": 18
+  },
+  {
+   "id": "i390",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p102",
+   "set": 18
+  },
+  {
+   "id": "i391",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p021",
+   "set": 18
+  },
+  {
+   "id": "i392",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p030",
+   "set": 18
+  },
+  {
+   "id": "i393",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s001",
+   "set": 18
+  },
+  {
+   "id": "i394",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p079",
+   "set": 18
+  },
+  {
+   "id": "i395",
+   "model": "Opus",
+   "test": "mark-42",
+   "pupil": "s015",
+   "set": 18
+  },
+  {
+   "id": "i396",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p006",
+   "set": 18
+  },
+  {
+   "id": "i397",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p015",
+   "set": 18
+  },
+  {
+   "id": "i398",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p071",
+   "set": 18
+  },
+  {
+   "id": "i399",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p043",
+   "set": 18
+  },
+  {
+   "id": "i400",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p023",
+   "set": 18
+  },
+  {
+   "id": "i401",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p034",
+   "set": 18
+  },
+  {
+   "id": "i402",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p046",
+   "set": 18
+  },
+  {
+   "id": "i403",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p061",
+   "set": 18
+  },
+  {
+   "id": "i404",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p012",
+   "set": 18
+  },
+  {
+   "id": "i405",
+   "model": "Opus",
+   "test": "mark-38",
+   "pupil": "p002",
+   "set": 18
+  },
+  {
+   "id": "i406",
+   "model": "Opus",
+   "test": "mark-39",
+   "pupil": "p089",
+   "set": 18
+  }
+ ],
  "said": []
 }
