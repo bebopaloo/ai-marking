@@ -65,6 +65,20 @@ def test_the_readers_see_no_cause_and_only_one_way_hears_the_rule(record, tmp_pa
     assert len(record.items) == 3 * sum(wrong_answers(record, p) > 0 for p in record.pupils)
 
 
+def test_the_check_shows_fewer_careless_pupils_and_changes_nothing_else(record, tmp_path):
+    sets = ta.few_sets(record)
+    causes = {p.id: p.cause for p in record.pupils}
+    shown = [i.pupil for one in sets for i in one]
+    assert all(len({i.pupil for i in one}) == len(one) for one in sets)
+    for p in record.pupils:
+        assert shown.count(p.id) == (wrong_answers(record, p) > 0) * (1 if p.cause == SLIP else 2)
+    assert all(sum(causes[i.pupil] == SLIP for i in one) / len(one) < 0.32 for one in sets)
+    ta.few_jobs(record, tmp_path / "few")
+    ta.reader_jobs(record, tmp_path / "all")
+    prompts = [(tmp_path / d / "PROMPT.md").read_text() for d in ("few/few-01", "all/answers-01")]
+    assert prompts[0].replace("few/few-01", "all/answers-01") == prompts[1]
+
+
 def test_the_rule_removes_the_false_ideas_of_regular_careless_pupils(record):
     rows = [r for r in ta.results_of(record) if r.way == ta.ANSWERS]
     before, after = ta.Score(rows), ta.Score([r.with_rule() for r in rows])

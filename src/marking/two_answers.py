@@ -63,6 +63,10 @@ slips.
 FOLDERS = {ANSWERS: "answers", WORKING: "working", TOLD: "told"}
 WAYS = (WEIGHING, ANSWERS, WORKING, TOLD)
 
+# The check of the mix, added after the first score.
+FEW = "answers only, few careless pupils"
+FEW_SETS = 9
+
 
 def new_questions(old: Record) -> tuple[dict, dict]:
     """The homework and the later questions. No question from the last test comes back."""
@@ -102,6 +106,34 @@ def reader_jobs(record: Record, jobs: Path) -> None:
         for i in range(sets):
             shown = [reader_view(record, item) for item in items[i::sets]]
             write_job(jobs / f"{folder}-{i + 1:02}", shown, task + READER_FILE)
+
+
+def few_sets(record: Record) -> list[list[Item]]:
+    """Sets with 29% careless pupils: each careless pupil once, and each pupil with an idea twice."""
+    shown = [p for p in record.pupils if wrong_answers(record, p)]
+    careless = [p.id for p in shown if p.cause == SLIP]
+    ideas = [p.id for p in shown if p.cause != SLIP]
+    rng = random.Random(f"{SEED}-few")
+    while True:
+        twice = rng.sample(ideas, len(ideas)) + rng.sample(ideas, len(ideas))
+        size = len(twice) // FEW_SETS
+        sets = [twice[i * size : (i + 1) * size] for i in range(FEW_SETS)]
+        if all(len(set(one)) == size for one in sets):
+            break
+    rng.shuffle(careless)
+    made: list[list[Item]] = []
+    for i, one in enumerate(sets):
+        mixed = one + careless[i::FEW_SETS]
+        rng.shuffle(mixed)
+        made.append([Item(id=f"f{i + 1}{n:02}", pupil=p, view=FEW) for n, p in enumerate(mixed, 1)])
+    return made
+
+
+def few_jobs(record: Record, jobs: Path) -> None:
+    """The readers of the check. They get the same instructions as the readers of the answers only."""
+    task = READER_TASK.format(view=VIEWS[ANSWERS]) + READER_FILE
+    for i, one in enumerate(few_sets(record), 1):
+        write_job(jobs / f"few-{i:02}", [reader_view(record, item) for item in one], task)
 
 
 class Result(BaseModel):
@@ -252,7 +284,7 @@ def render(record: Record) -> str:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("step", choices=["pupils", "answers", "readings", "report"])
+    parser.add_argument("step", choices=["pupils", "answers", "readings", "few", "few-readings", "report"])
     parser.add_argument("--jobs", type=Path)
     parser.add_argument("--new-jobs", type=Path)
     parser.add_argument("--corrected", type=int, default=0, help="answers that an agent had to correct")
@@ -272,6 +304,18 @@ def main(argv: list[str] | None = None) -> None:
     elif args.step == "readings":
         jobs = sorted(job for folder in FOLDERS.values() for job in args.jobs.glob(f"{folder}-*"))
         record.readings = [r for job in jobs for r in load(list[Reading], job / "causes.json")]
+        stop_on(reading_faults(record))
+    elif args.step == "few":
+        few_jobs(record, args.new_jobs)
+        return
+    elif args.step == "few-readings":
+        record.items = [i for i in record.items if i.view != FEW] + [
+            i for one in few_sets(record) for i in one
+        ]
+        found = [
+            r for job in sorted(args.jobs.glob("few-*")) for r in load(list[Reading], job / "causes.json")
+        ]
+        record.readings = [r for r in record.readings if not r.item.startswith("f")] + found
         stop_on(reading_faults(record))
     elif args.step == "report":
         report = render(record)
