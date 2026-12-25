@@ -473,6 +473,33 @@ Results:
 - Several agents used one shell command to list their folder, against the instructions. They reported it, and no label was in any folder.
 - Code: `src/marking/explanations.py`. Skill: `skills/find-mistakes`. Data: `data/real-explanations`. Report: `docs/real-explanations-report.md`.
 
+### Name the mistake or ask (mark-35)
+
+Question: does Claude know when it does not know? It names the cause of a mistake only when the pupil's work shows it. If not, it asks one more question.
+
+Design, fixed before any Claude run:
+
+1. **Pupils:** every wrong answer in the maths homework of our class that ends in an answer. Left out: blank answers, correct answers, question 2 (its mistakes
+   give no single next answer), and two answers to question 10 that stop at an equation. Science is left out, because code cannot answer in words for a pupil.
+2. **Hidden cause:** the planned mistake from the answer key. Code writes each one as a rule, and checks that the rule gives exactly the answer of the
+   pupil. A pupil with a slip works correctly from then on. A pupil with any other mistake makes it each time.
+3. **Two views:** *answer only* shows the last answer, as when a pupil shows no working. *With working* shows every line.
+4. **Three ways to work:** *name at once* always names a cause. *Name or ask* chooses for each pupil. *Always ask* asks every pupil (answer only).
+   A question has new numbers, and the coded pupil answers it. Then a new agent, who does not know the way, reads both answers and names the cause.
+5. **Score:** a cause is found if Claude predicts all three of the pupil's answers to hidden questions. If not, the name is false. Code checks this.
+6. Two separate runs. Equal answers are read once in each run, and count once for each pupil.
+
+**Pass rule**, in the view with the answer only. Both parts must hold, with a 95% interval from drawing whole answers again:
+
+- *Name or ask* gives at most half as many false names as *name at once*, and the interval of the difference is below zero.
+- *Name or ask* finds more causes than the same number of questions given to pupils at random, and the interval of the difference is above zero.
+  This part tests the choice. Without it, the result can only show that more questions help.
+
+With the working shown, we report how often Claude asks. It should ask rarely, but this is not in the pass rule.
+
+Limits: real pupils do not repeat a mistake each time. The mistakes are planned, and some are common ones that Claude knows. The class is small.
+The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
