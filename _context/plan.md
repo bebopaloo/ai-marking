@@ -460,6 +460,19 @@ We also report kappa next to the raters' .70 to .90, and which of the raters' ki
 Limits: the data and its labels have been public since 2025, so Claude may know them. The texts are typed, in maths only, and many are paraphrases.
 The data stays outside the repository. We save row numbers and what Claude wrote or chose, but no text and no label. The paper shows counts and our own invented examples, and no explanation from the data. The app does not change.
 
+Results:
+
+- **Claude's own list passes:** the same label as the raters for 83% of 1,200 texts, against 71% from the chosen option only. The gain is 12 points,
+  with an interval from 8 to 16. Kappa is 0.76 against 0.58.
+- **Claude's own list is as good as the raters' list:** 83% against 81%, interval −2 to +6. Code pairs the names of Claude's list first, which helps it.
+- **The gain is in the texts with no named mistake.** The option only gives a false name to 157 of 600, and Claude's list to 54. On the texts with a
+  named mistake, the option only is a little better: 86% against 83%.
+- **Not found:** `SwapDividend` (18 texts in the second set), `Firstterm` (6) and one `Incomplete` (1). Seven of Claude's 47 kinds pair with *not clear*.
+- **Added later:** with the usual share of mistakes, 83% against 64%, or 69% if the option learns from all other rows. Texts that repeat
+  have one label in 90% of cases.
+- Several agents used one shell command to list their folder, against the instructions. They reported it, and no label was in any folder.
+- Code: `src/marking/explanations.py`. Skill: `skills/find-mistakes`. Data: `data/real-explanations`. Report: `docs/real-explanations-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
@@ -470,6 +483,6 @@ The data stays outside the repository. We save row numbers and what Claude wrote
   - It holds the option that the pupil chose, a code for each written answer, codes for blank and not reached, and the time on each screen.
   - It does not hold the pupil's own words or working. Only items from 2019 and before have codes for kinds of wrong answer.
   - Terms: non-commercial, educational and research use only, with attribution. No redistribution without permission from the IEA.
-- Real written explanations. See mark-34 above.
+- Real written explanations in another subject, or from pupils whose texts are not public.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.

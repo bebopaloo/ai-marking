@@ -377,11 +377,51 @@ def gain(scored: list[Scored], a: str, b: str, seed: int = SEED) -> tuple[float,
     return of(scored), again[100], again[3899]
 
 
+def named_wrongly(scored: list[Scored], arm: str) -> tuple[int, int]:
+    """How many texts with no named mistake get the name of a mistake, and how many such texts there are."""
+    none = (CORRECT, UNCLEAR)
+    said = [x for s in scored for x, t in zip(s.said[arm], s.truth, strict=True) if t in none]
+    return sum(x not in none for x in said), len(said)
+
+
+def usual_mix(rows: list[Row], picks: list[Pick], scored: list[Scored]) -> dict[str, float]:
+    """The share that is the same as the raters, with as many mistakes as in all the data for each question.
+
+    The last arm is a stronger baseline: the option learns from every row that is not in the test."""
+    used = {p.row for p in picks}
+    by_id = {r.id: r for r in rows}
+    parts: dict[str, list[float]] = defaultdict(list)
+    for s in scored:
+        group = by_question(rows)[s.question]
+        rest = [r for r in group if r.id not in used]
+        option = pairs([r.chose for r in rest], [r.label for r in rest])
+        second = [by_id[p.row] for p in picks if p.question == s.question and p.second]
+        said = {**s.said, f"{OPTION}, from all other rows": [option.get(r.chose, UNCLEAR) for r in second]}
+        share = mean(r.is_mistake for r in group)
+        for arm, labels in said.items():
+            same: dict[bool, list[bool]] = {True: [], False: []}
+            for x, r in zip(labels, second, strict=True):
+                same[r.is_mistake].append(x == r.label)
+            parts[arm].append(share * mean(same[True]) + (1 - share) * mean(same[False]))
+    return {arm: mean(values) for arm, values in parts.items()}
+
+
+def same_text(rows: list[Row]) -> tuple[int, int]:
+    """Texts that are in the data more than once for one option, and how many always have one label."""
+    labels: dict[tuple[str, str, str], list[str]] = defaultdict(list)
+    for r in rows:
+        labels[r.question, r.chose, " ".join(r.wrote.lower().split())].append(r.label)
+    twice = [found for found in labels.values() if len(found) > 1]
+    return len(twice), sum(len(set(found)) == 1 for found in twice)
+
+
 def render(rows: list[Row], picks: list[Pick], record: Record, scored: list[Scored]) -> str:
     plus, low, high = gain(scored, OWN, OPTION)
     passed = plus >= POINTS and low > 0
     topics = {k.question: k for k in record.lists}
     first = sum(not p.second for p in picks)
+    versus = gain(scored, OWN, READY)
+    twice, steady = same_text(rows)
 
     def total(arm: str, mistakes_only: bool = False) -> str:
         return percent(mean(v for s in scored for v in s.share(arm, mistakes_only)))
@@ -432,6 +472,24 @@ def render(rows: list[Row], picks: list[Pick], record: Record, scored: list[Scor
             "",
             "*Not found*: a kind that the raters named in the first set, and that is not the most common",
             "label of any of Claude's choices.",
+            "",
+            "## Checks that we added after the main result",
+            "",
+            "- **Texts with no named mistake that get the name of a mistake:** "
+            + ", ".join(
+                f"{arm}: {wrong} of {of}"
+                for arm in (OPTION, OWN, READY)
+                for wrong, of in [named_wrongly(scored, arm)]
+            )
+            + ".",
+            f"- **Claude's own list against the raters' list:** {100 * versus[0]:+.0f} points (95% interval "
+            f"{100 * versus[1]:+.0f} to {100 * versus[2]:+.0f}).",
+            "  Claude's list has help here: code pairs its kinds with the labels of the first set.",
+            "- **With the usual share of mistakes for each question:** "
+            + ", ".join(f"{arm}: {percent(x)}" for arm, x in usual_mix(rows, picks, scored).items())
+            + ".",
+            f"- **The raters are not always the same:** {twice} texts are in the data more than once for the",
+            f"  same option. {percent(steady / twice) if twice else 'None'} of them always have one label.",
             "",
         ]
     )

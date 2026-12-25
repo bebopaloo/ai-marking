@@ -10,6 +10,7 @@ The aim is to illustrate a possible solution and a route to build it. It does no
 - The class, the pupils and their work are invented. Code draws the handwriting.
 - There are two homeworks, and only one long written question.
 - A claim in a profile can be chance. In the class, 3 of 28 pupils get one, and 1.4 do after a shuffle. The rule also misses many habits.
+- One separate test uses real explanations from a public data set. That data is not in this repository.
 - No teacher or pupil has used it.
 - The app has no server. Its data file holds the correct answers and the teacher's information.
 
@@ -157,6 +158,17 @@ uv run python -m marking.follow_up readings --jobs <new folder>
 uv run python -m marking.follow_up report
 ```
 
+**Can Claude find the kinds of mistake in real explanations?** This needs `train.csv` from the
+[MAP competition](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings). Accept its rules first. They permit non-commercial
+use only, and you must not share the data. Keep it outside this repository. An agent follows `PROMPT.md` in each folder, first to write the lists and then to sort:
+
+```sh
+uv run python -m marking.explanations sample --train <train.csv> --jobs <folder>
+uv run python -m marking.explanations lists --train <train.csv> --jobs <folder> --new-jobs <new folder>
+uv run python -m marking.explanations sorted --train <train.csv> --jobs <new folder>
+uv run python -m marking.explanations report --train <train.csv>
+```
+
 **Can a rule find strengths?** This test is code only too. The app does not use it. It writes `docs/strengths-report.md`:
 
 ```sh
@@ -241,6 +253,8 @@ The build fails until the two agree.
 | `skills/build-profile/` | the instructions for the profiles |
 | `data/profile/` | the profiles across both subjects: records, words and the separate check |
 | `data/hard/` | the hard test: its scripts, key, pages and marking runs |
+| `skills/ask-follow-up/`, `data/follow-up/` | the test of a follow-up question: its instructions, cases and answers |
+| `skills/find-mistakes/`, `data/real-explanations/` | the test on real explanations: its instructions, row numbers and what Claude wrote |
 | `skills/verify-marks/`, `skills/settle-dispute/` | the instructions for the test of a second AI |
 | `data/verify/` | the planted marks, the checks and the settled disputes |
 | `data/hand-back/` | the 15 new papers that test the tidiness check |
@@ -264,6 +278,8 @@ answers, the marks and the teacher's information. Never put real pupils' data in
 
 ## Credits
 
+- One test uses the [MAP data set](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings) by King and others (Kaggle, 2025),
+  with data from Eedi, under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). None of its texts are here.
 - The question topics follow maths units by [Oak National Academy](https://www.thenational.academy/),
   licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
   The questions are our own.

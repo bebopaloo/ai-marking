@@ -73,7 +73,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <main>
 <h1>AI marking with the teacher in charge</h1>
 <p>A short paper about a prototype. The prototype illustrates a possible solution and a route to build it. It does not prove that the approach works with real pupils.</p>
-<p>The prototype covers two Year 9 homeworks for one invented class: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it.</p>
+<p>The prototype covers two Year 9 homeworks for one invented class: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it. One separate test uses explanations by real pupils from a public data set, and the paper shows only its counts.</p>
 <h2>1. The problem</h2>
 <blockquote class="draft">
 <p>DRAFT: Tim to rewrite in his own words.</p>
@@ -701,12 +701,47 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>A similar question can hide the same doubt.</strong> In 18 of the 48 cases, two causes gave the same answer to the practice question too. Asked which is the largest of 0.646, 0.453 and 0.07, a pupil chose 0.07. The practice question was 0.528, 0.374 and 0.08. Two different wrong rules both choose 0.08. The follow-up question was 0.82, 0.095 and 0.3, where they choose different numbers. The follow-up question separated the causes in all 48 cases.</p>
 <p><strong>Claude thought of the causes without a list.</strong> It predicted the second answer of 96 of the 98 pupils with a wrong rule. This matters, because a list of wrong rules for every topic is a lot of work.</p>
 <p><strong>What this does not show.</strong> Real pupils do not use one wrong rule every time. A calculation with less regular pupils keeps most of the gain, but both questions then find fewer causes. We chose first answers that have more than one cause, and we do not know how often that happens in a real class. Our wrong rules are well known, so Claude has probably read about them. The test covers maths only, and the app does not use it yet.</p>
+<h3>Mistakes in real explanations</h3>
+<p>Every pupil above is invented, and we wrote their mistakes. So we also tested Claude on the words of real pupils, with labels that other people gave.</p>
+<p><strong>The data.</strong> The MAP data set holds typed explanations of 15 maths questions, from pupils on the Eedi platform. Each pupil chose an answer and wrote why. Trained raters named the mistake in each text, if there was one. Not every text is by a pupil: a model paraphrased 27% of them, and the file does not say which.</p>
+<p><strong>The test.</strong> Can Claude find the kinds of mistake without a list from us? For each question, Claude read 80 explanations and wrote its own list. A new agent sorted 80 other explanations with that list. Half of the texts had a mistake that the raters named. Claude did not see the raters' labels. Code paired Claude's names with the raters' names on the first 80 texts, and scored the other 80. We compared this with a simple method that looks only at the answer that the pupil chose.</p>
+<table>
+<thead>
+<tr>
+<th>Sorted with</th>
+<th>Same as the raters</th>
+<th>Only texts with a named mistake</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Sorted with">The chosen answer only</td>
+<td data-label="Same as the raters">71%</td>
+<td data-label="Only texts with a named mistake">86%</td>
+</tr>
+<tr>
+<td data-label="Sorted with">Claude's own list</td>
+<td data-label="Same as the raters">83%</td>
+<td data-label="Only texts with a named mistake">83%</td>
+</tr>
+<tr>
+<td data-label="Sorted with">The raters' list, used by Claude</td>
+<td data-label="Same as the raters">81%</td>
+<td data-label="Only texts with a named mistake">82%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Claude's own list passes.</strong> We decided before we saw the data that it must be at least 10 points better than the chosen answer. It is 12 points better, with a 95% interval from 8 to 16. It is about as good as the raters' own list: the difference is 2 points, with an interval from −2 to 6. Claude's list has some help, because code pairs its names with the raters' names first.</p>
+<p><strong>The gain is in what Claude does not say.</strong> If a pupil has a known mistake, the wrong answer usually shows which one. Claude's list does not improve that. But a wrong answer does not always come from a known mistake. A pupil can choose 80 for a quarter of 20, and write only &quot;I did it in my head&quot;. The simple method then names a mistake for 157 of the 600 texts that have none in the raters' labels. Claude does so for 54. A false name can send a pupil to the wrong lesson.</p>
+<p><strong>What Claude missed.</strong> For 3 of the 15 questions, one of the raters' kinds has no match in Claude's list. The largest is in a division of a fraction. The raters separate pupils who swap the two numbers from pupils who flip the wrong one, and Claude put them together. Seven of Claude's 47 kinds have no name in the raters' list. Some can be real mistakes that the raters did not name, but we did not check that.</p>
+<p><strong>What this does not show.</strong> The labels are not perfect. When the same text appears more than once for one answer, the labels agree in only 90% of cases. The data has been public since 2025, so Claude may have seen it. The texts are typed, short, and in maths only. The app does not use this test.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
 <p>For the profile we also fixed the instructions, the checks and the rule for the app first. There were two runs, by eight agents, and we did not tune anything after them. One agent made an empty file outside its own folder and removed it. The logs show no other fault.</p>
 <p>For the new rule we fixed the design before the build, but not before we saw data. We already knew which pupils the comparison with the class picks. One of its four claims rested on only two answers, so we kept the limit of three answers as well. That removed the claim. Then two agents wrote the words in one run, and we did not tune the instructions.</p>
 <p>For the follow-up question we fixed the design and the pass rule first. A trial of the code, with other cases, then showed that a normal question often finds the cause. We kept the rule, and named five kinds of question to report as a group. Two of the 48 follow-up questions broke a number limit, and the agent corrected them once. The calculation with less regular pupils came after the main result.</p>
+<p>For the real explanations we fixed the design, the pass rule and the code before we had the data. We did not change them after that, except that the instructions for the sorting then named the files. There was one run. The counts of false names, the comparison of the two lists and the check of repeated texts came after the main result.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
@@ -748,6 +783,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <tr>
 <td data-label="Limit or risk">The pupils in the test of the follow-up question are code, and each one follows one rule.</td>
 <td data-label="Test or control that must follow">Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named.</td>
+</tr>
+<tr>
+<td data-label="Limit or risk">Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set.</td>
+<td data-label="Test or control that must follow">Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">No pupil or teacher has used it.</td>
@@ -793,6 +832,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p>Claude helped with the design of the prototype. Claude agents wrote the code and created the synthetic data. Claude also reviewed and merged the code. Claude agents did the marking runs and wrote the drafts of this paper.</p>
 <p>A person made the decisions on the product and its rules. These include that the teacher releases the feedback and that pupils do not get the answer.</p>
 <h2>Credits</h2>
+<p>The real explanations are from <a href="https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings">MAP – Charting Student Math Misunderstandings</a> by King and others (Kaggle, 2025), with data from Eedi. Its rules set the licence <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. We used it for non-commercial research. This paper and the app contain none of its texts.</p>
 <p>The question topics follow maths and science units by <a href="https://www.thenational.academy/">Oak National Academy</a>, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. The questions are our own. The handwriting is our own code. The fonts are used under the <a href="https://openfontlicense.org/">SIL Open Font Licence</a>.</p>
 </main>
 </body>

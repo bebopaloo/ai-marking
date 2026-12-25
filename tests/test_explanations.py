@@ -150,6 +150,27 @@ def test_a_list_that_says_nothing_does_not_pass():
     assert "does not pass" in ex.render(ROWS, PICKS, record, scored)
 
 
+def test_a_text_with_no_mistake_can_get_the_name_of_one():
+    record = record_that(lambda r: "k1" if r.is_mistake else r.label, lambda r: "k1")
+    scored = ex.score(ROWS, PICKS, record)
+    assert ex.named_wrongly(scored, OWN) == (0, 40)
+    assert ex.named_wrongly(scored, READY) == (40, 40)
+
+
+def test_the_usual_mix_counts_each_text_by_its_share():
+    record = record_that(lambda r: UNCLEAR, lambda r: r.label if not r.is_mistake else UNCLEAR)
+    mix = ex.usual_mix(ROWS, PICKS, ex.score(ROWS, PICKS, record))
+    share = [sum(r.is_mistake for r in ROWS if r.question == q) / 300 for q in ("1", "2")]
+    assert mix[READY] == pytest.approx(1 - sum(share) / 2)
+
+
+def test_the_same_text_can_have_two_labels():
+    first, second = ROWS[0], ROWS[1]
+    assert ex.same_text([first, first, second]) == (1, 1)
+    other = first.model_copy(update={"label": "another", "wrote": first.wrote.upper()})
+    assert ex.same_text([first, other, second, second]) == (2, 1)
+
+
 def test_the_data_must_stay_outside_the_repository():
     with pytest.raises(SystemExit, match="outside"):
         ex.main(["report", "--train", str(ex.ROOT / "data" / "train.csv")])
