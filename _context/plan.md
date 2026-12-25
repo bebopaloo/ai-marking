@@ -351,9 +351,27 @@ Results:
 - **Advice:** leave strengths across subjects out of the app. The profile shows the "did well" text of each homework in its place, with its source (mark-29, Tim agreed).
 - Code: `src/marking/strengths.py`. Report: `docs/strengths-report.md`. The app did not change.
 
+### A limit from shuffled pairs (mark-31)
+
+Tim agreed a test in code. No Claude runs, and no change in the app before Tim agrees to the result.
+
+Design, fixed before the first run:
+
+- **The rule stays:** *class, and three answers*. Only its limit changes.
+- **Old limit:** at most 5% of the mixed records get a claim.
+- **New limit:** the lowest limit where real pupils get a claim at least *twice* as often as shuffled pairs. We also report 1.5 times and 3 times.
+  To be safe with few pupils, the count of the shuffled pairs gets one extra claim. If no limit is good enough, there are no claims.
+- **What we expect:** from the old report, real pupils get about 2.5 times as many claims as mixed records with one homework. So the new limit
+  should be a little looser there, and much looser with more homework.
+- **Two sources for the limit:** 20 other year groups, as before, and also the year group itself. A school can do the second one without knowing the truth.
+- **Conditions:** the main one, more homeworks (6, 9, 12), more wrong names, own mix of mistakes, *half as many habits*, and *no habits at all*.
+  With no habits, a good limit must give almost no claims.
+- **Measures:** as before, with the true claims as the main one. No measure counts a claim about a mixed record as an error.
+- **Decision for the app, with one homework in each subject and the main conditions:** I propose the new limit only if at least 80% of its claims are
+  true, and it finds more medium habits than the old limit.
+
 ## Later
 
-- A limit for the rule that compares real pupils with shuffled ones, in place of 5% of the mixed records.
 - The hidden homework test on real data. Check the terms of TIMSS before any download.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.
