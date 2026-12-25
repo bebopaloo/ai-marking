@@ -106,6 +106,8 @@ def test_the_expected_numbers_add_up_and_the_report_shows_the_old_readings(votes
     assert "| mark-38, old readings | 9 of 25 (36%) | 59 of 63 (94%) |" in report
     assert "| mark-39, old readings, fewer careless pupils | 3 of 51 (6%) | 116 of 126 (92%) |" in report
     assert "| 1 | 76 | 33.8 |" in report  # Chance alone does not give each pupil exactly one.
+    assert "| mark-38, a false idea | 9 | 0 | 9 | 0 | 0 |" in report
+    assert "| mark-39, a false idea | 0 | 0 | 0 | 0 | 0 |" in report
     assert vote.faults_of(votes) == []
 
 

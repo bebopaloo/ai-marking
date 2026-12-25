@@ -731,6 +731,23 @@ We also report, and these cannot change the pass:
 Limits: the same as in mark-38 and mark-39. Three readers cost three times as much as one. The three readers are the same model, so this does not test
 a vote of different models. The app does not change.
 
+Results:
+
+- **The pass rule fails.** *All three:* 6 of 76 false ideas (8%, limit 5%) and 103 of 126 ideas found. *One reader:* 9.7 and 110.
+  The vote removes 4.8 points of the false ideas (interval 1.3 to 8.8) and loses 5.6 points of the ideas (2.6 to 8.7).
+- *Two of three:* 10 false ideas and 109 ideas. It changes almost nothing.
+- *One reader, with the rule of two:* 0 false ideas and 104.7 ideas. So the rule is better than the vote here, for a third of the cost.
+  But we found this rule with the mark-38 pupils, and 49 of the 51 careless pupils of mark-39 have only one wrong answer.
+- **The readers share their mistakes.** All three give a false idea to 6 careless pupils. By chance we expect 0.6. Only one pupil gets one from a single reader.
+- **The false ideas come back (added after the first score).** Mark-38: 24%, 32% and 32% in the three rounds, and 36% in the old reading.
+  Mark-39: 2%, 6% and 6%, and 0% in the old reading. Eight of the nine pupils with an old false idea get one again from two or three readers. The other 16 get none.
+  So the difference between the two tests is in the pupils and questions, and not chance between runs. We corrected this in the whitepaper.
+- We looked for what makes the mark-38 pupils harder. Homework where all three answers fit a known idea does not explain it. We do not know the cause.
+- *A named idea is true:* 103 of 113 when all three readers name it, and 15 of 27 when one or two do. The readers do not all agree for 19 of 202 pupils.
+- In mark-38 the old reading found 59 of 63 ideas, and the new ones 53 to 55. So the old number was a little too good.
+- Three of 27 agents used one shell command, and one used the Edit tool. All four reported it. No corrections.
+- Code: `src/marking/vote.py`. Data: `data/vote`. Report: `docs/vote-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.

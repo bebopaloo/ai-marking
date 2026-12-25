@@ -305,6 +305,18 @@ def trust_rows(cases: list[Case]) -> list[str]:
     return rows
 
 
+def back_rows(cases: list[Case]) -> list[str]:
+    """Do the new readers give false ideas to the same careless pupils as the old readings?"""
+    rows = []
+    for test in TESTS:
+        old = {r.pupil: not r.found for r in two_answers.readings_of(pupils_of(test), ANSWERS)}
+        for was, name in ((True, "a false idea"), (False, "no false idea")):
+            here = [c for c in cases if c.test == test and c.careless and old[c.pupil] == was]
+            counts = [sum(c.single.count(False) == n for c in here) for n in range(READERS + 1)]
+            rows.append(f"| {test}, {name} | " + " | ".join(str(n) for n in (len(here), *counts)) + " |")
+    return rows
+
+
 def render(votes: Votes) -> str:
     cases = cases_of(votes)
     low, small, helps = passes(cases)
@@ -361,6 +373,14 @@ def render(votes: Votes) -> str:
             "| Readers who give a careless pupil a false idea | Pupils | Expected by chance |",
             "|---|---|---|",
             *shared_rows(cases),
+            "",
+            "## Do the same pupils get a false idea again? (added after the first score)",
+            "",
+            "The careless pupils, by what the old reading said, and how many new readers give a false idea.",
+            "",
+            "| Old reading | Pupils | None | One | Two | Three |",
+            "|---|---|---|---|---|---|",
+            *back_rows(cases),
             "",
             "## How far can we trust a named idea?",
             "",
