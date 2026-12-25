@@ -563,7 +563,7 @@ class WrittenProfile(Model):
 
 
 class ProfileRecord(Model):
-    """Which homeworks a record joins. A mixed record joins two pupils, to measure chance."""
+    """Which homeworks a record joins. A mixed record joins two pupils, for comparison."""
 
     code: str
     maths: str = Field(description="A pupil id")
