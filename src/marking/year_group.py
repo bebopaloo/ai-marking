@@ -46,6 +46,7 @@ WRONG_NAME = {Subject.MATHS: 0.05, Subject.SCIENCE: 0.23}
 CHANCE = 0.05
 FOUND = 0.80
 GROUPS = 20
+PUPILS = 300
 DESIGNED = {f"p0{i}" for i in range(1, 7)}
 
 Rates = dict[Theme, float]
@@ -61,6 +62,7 @@ class World:
     read: tuple[int, ...] = (1, 2, 3, 4)
     known_truth: bool = False  # The pupils with no habit set the limits. A school cannot do this.
     planned: bool = True  # Fixed before the first run.
+    each: int = 50  # How many of the 300 pupils have a weak, a medium and a strong habit in both subjects.
 
     @property
     def homeworks(self) -> int:
@@ -120,22 +122,24 @@ def make_homework(rng: random.Random, subject: Subject) -> list[tuple[Rates, fro
     return questions
 
 
-def make_learners(rng: random.Random) -> list[Learner]:
+def make_learners(rng: random.Random, each: int = 50) -> list[Learner]:
     def learner(**habit) -> Learner:
         return Learner(ability=min(2.2, max(0.2, rng.gauss(1, 0.45))), **habit)
 
     both = tuple(Subject)
     learners = [
-        learner(habit=HABITS[i % 5], strength=s, subjects=both, lasts=i >= 10)
+        learner(habit=HABITS[i % 5], strength=s, subjects=both, lasts=i >= each // 5)
         for s in STRENGTHS
-        for i in range(50)
+        for i in range(each)
     ]
-    learners += [learner(habit=HABITS[i % 5], strength="strong", subjects=(both[i % 2],)) for i in range(30)]
-    return learners + [learner() for _ in range(120)]
+    learners += [
+        learner(habit=HABITS[i % 5], strength="strong", subjects=(both[i % 2],)) for i in range(each * 3 // 5)
+    ]
+    return learners + [learner() for _ in range(PUPILS - len(learners))]
 
 
 def make_year(rng: random.Random, world: World) -> list[Learner]:
-    learners = make_learners(rng)
+    learners = make_learners(rng, world.each)
     for subject in Subject:
         homeworks = [make_homework(rng, subject) for _ in range(world.homeworks)]
         usual: Counter = Counter()
@@ -263,40 +267,48 @@ def test_group(world: World, limits: dict[tuple[str, int], float], seed: str) ->
     rng = random.Random(seed)
     learners = make_year(rng, world)
     usual, records = usual_of([one.counts for one in learners]), mix(rng, learners)
-    result, hidden = {}, range(world.homeworks - HIDDEN, world.homeworks)
+    result = {}
     for (name, n), limit in limits.items():
-        rule, read, t = RULES[name], range(n), Tally(habits=dict.fromkeys(STRENGTHS, 0), found={})
-        t.mixed = len(records)
-        t.mixed_claimed = sum(bool(claims_of(scores_of(rule, r, usual, read), limit)) for r in records)
-        for one in learners:
-            claims, habit = claims_of(scores_of(rule, one.counts, usual, read), limit), one.true_habit()
-            if habit:
-                t.habits[one.strength] += 1
-                t.found[one.strength] = t.found.get(one.strength, 0) + (habit in claims)
-                if one.strength != "weak":
-                    t.kinds[habit] = t.kinds.get(habit, 0) + 1
-                    t.kinds_found[habit] = t.kinds_found.get(habit, 0) + (habit in claims)
-            elif one.subjects:
-                t.one_subject += 1
-                t.one_subject_claimed += bool(claims)
-            else:
-                t.no_habit += 1
-                t.no_habit_claimed += bool(claims)
-            for claim in claims:
-                t.claims += 1
-                t.true_claims += claim == habit
-                for s in Subject:
-                    seen = sum(one.counts[s][h][claim] for h in hidden)
-                    expected = level(one.counts, usual, s, read, claim) * sum(
-                        usual[s][h][claim] for h in hidden
-                    )
-                    t.back_seen += seen
-                    t.back_expected += expected
-                    if claim != habit:
-                        t.false_back_seen += seen
-                        t.false_back_expected += expected
-        result[name, n] = t
+        rule, read = RULES[name], range(n)
+        mixed = [bool(claims_of(scores_of(rule, r, usual, read), limit)) for r in records]
+        claims = [claims_of(scores_of(rule, one.counts, usual, read), limit) for one in learners]
+        result[name, n] = tally_of(learners, usual, read, claims, mixed)
     return result
+
+
+def tally_of(
+    learners: list[Learner], usual: Usual, read: range, claimed: list[list[Theme]], mixed: list[bool]
+) -> Tally:
+    """Compares the claims about each pupil with the truth, and with the hidden homeworks at the end."""
+    t = Tally(habits=dict.fromkeys(STRENGTHS, 0), found={}, mixed=len(mixed), mixed_claimed=sum(mixed))
+    homeworks = len(usual[Subject.MATHS])
+    hidden = range(homeworks - HIDDEN, homeworks)
+    for one, claims in zip(learners, claimed, strict=True):
+        habit = one.true_habit()
+        if habit:
+            t.habits[one.strength] += 1
+            t.found[one.strength] = t.found.get(one.strength, 0) + (habit in claims)
+            if one.strength != "weak":
+                t.kinds[habit] = t.kinds.get(habit, 0) + 1
+                t.kinds_found[habit] = t.kinds_found.get(habit, 0) + (habit in claims)
+        elif one.subjects:
+            t.one_subject += 1
+            t.one_subject_claimed += bool(claims)
+        else:
+            t.no_habit += 1
+            t.no_habit_claimed += bool(claims)
+        for claim in claims:
+            t.claims += 1
+            t.true_claims += claim == habit
+            for s in Subject:
+                seen = sum(one.counts[s][h][claim] for h in hidden)
+                expected = level(one.counts, usual, s, read, claim) * sum(usual[s][h][claim] for h in hidden)
+                t.back_seen += seen
+                t.back_expected += expected
+                if claim != habit:
+                    t.false_back_seen += seen
+                    t.false_back_expected += expected
+    return t
 
 
 def limit_for(scores: list[float]) -> float:
