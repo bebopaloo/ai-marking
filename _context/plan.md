@@ -370,6 +370,20 @@ Design, fixed before the first run:
 - **Decision for the app, with one homework in each subject and the main conditions:** I propose the new limit only if at least 80% of its claims are
   true, and it finds more medium habits than the old limit.
 
+Results:
+
+- **The new limit does not meet the rule for the app.** With one homework in each subject, *2 times* has 71% true claims and finds 24% of the
+  medium habits. The old limit has 80% and 18%. So the app keeps the old limit.
+- ***3 times* is better with more homework:** after four homeworks 88% true and 50% found, against 95% and 40%. After twelve: 89% and 79%, against 99%
+  and 61%. This comparison was planned, but it was not the main one.
+- **No habits at all:** the old limit makes about 17 false claims for 300 pupils. The new ones make none from other year groups, and at most 2 on
+  average (*2 times*) or none (*3 times*) from the year group itself.
+- **Half as many habits:** with one homework, the true claims of the old limit fall to 61%. *3 times* keeps 85%.
+- **Own year group:** a school can set the limit from its own 300 pupils. The results stay within a few points.
+- **The class that Claude marked:** *2 times* and *3 times* from the year groups give the same three claims as now. From the class alone, no limit is good enough.
+- Code: `src/marking/shuffled_limit.py`. Report: `docs/shuffled-limit-report.md`. The app did not change.
+- **For a version with more homeworks:** use *3 times*.
+
 ## Later
 
 - The hidden homework test on real data. Check the terms of TIMSS before any download.

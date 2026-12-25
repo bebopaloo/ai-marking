@@ -169,8 +169,8 @@ def decision(rows: list[Row]) -> str:
     old, new = case[OLD], case[name_of(MAIN_TIMES)]
     good = new.true_claims >= TRUE and new.medium > old.medium
     return (
-        f"The new limit has {100 * new.true_claims:.0f}% true claims and finds {100 * new.medium:.0f}% of the "
-        f"medium habits. The old limit has {100 * old.true_claims:.0f}% and {100 * old.medium:.0f}%. "
+        f"The new limit has {100 * new.true_claims:.0f}% true claims and finds {100 * new.medium:.0f}% "
+        f"of the medium habits. The old limit has {100 * old.true_claims:.0f}% and {100 * old.medium:.0f}%. "
         f"So the new limit {'meets' if good else 'does not meet'} the rule for the app."
     )
 
@@ -189,13 +189,14 @@ def render(rows: list[Row], real: list[str]) -> str:
         "",
         "Made by `python -m marking.shuffled_limit`. Code only: no AI made or read these records.",
         "",
-        f"Each result covers {GROUPS} invented year groups of {PUPILS} pupils. The rule is always the same:",
-        "more than the class in each subject, and three answers. Only the limit changes. The new limits are the",
-        "lowest ones where real pupils get a claim 1.5, 2 or 3 times as often as shuffled pairs. The main one is 2.",
+        f"Each result covers {GROUPS} invented year groups of {PUPILS} pupils. The rule stays the same:",
+        "more than the class in each subject, and three answers. Only the limit changes.",
+        "The new limits are the lowest ones where real pupils get a claim 1.5, 2 or 3 times as often",
+        "as shuffled pairs. The main one is 2.",
         '"No habit" and "Habit in one subject" show pupils who should get no claim.',
         "",
-        f"**The rule for the app** (at least {100 * TRUE:.0f}% true claims, and more medium habits found, with one "
-        f"homework): {decision(rows)}",
+        f"**The rule for the app** needs at least {100 * TRUE:.0f}% true claims and more medium habits "
+        f"found, with one homework in each subject. {decision(rows)}",
     ]
     for world in dict.fromkeys(r.world for r in rows):
         text += ["", f"## Conditions: {world}", "", HEAD]

@@ -318,6 +318,22 @@ A strength needs a definition that can fail. "Shows the steps" fits almost anybo
 
 So the profile claims no strengths across subjects. Above the claims, it shows what went well in each homework, in the words that the pupil also gets. Each text names its homework, and the screen says that it is not a claim across subjects.
 
+### A fairer limit
+
+Our limit counts a claim about a mixed record as an error, and it is not one. So we tested another way to set it. The new limit is the lowest one where real pupils get a claim clearly more often than shuffled pairs do. A school can set it from its own marks. We tested 1.5, 2 and 3 times as often, on new invented year groups, and chose 2 times as the main one before the run.
+
+| Limit | One homework: true claims | One homework: medium habits found | Four homeworks: true claims | Four homeworks: medium habits found |
+|---|---|---|---|---|
+| Old: 5% of mixed records | 80% | 18% | 95% | 40% |
+| New: 2 times | 71% | 24% | 74% | 63% |
+| New: 3 times | 86% | 15% | 88% | 50% |
+
+**The app keeps its limit.** We decided before the run that a new limit must have at least 80% true claims and find more medium habits, with one homework in each subject. The main new limit finds more, but too many of its claims are false.
+
+**With more homework, 3 times as often is better than the old limit.** It keeps close to 90% true claims, and it finds clearly more. After 12 homeworks it finds 79% of the medium habits, and the old limit finds 61%.
+
+**The new limit knows when there is nothing to find.** We also made year groups with no habits at all. The old limit still made about 17 claims for each 300 pupils, all of them false. At 2 or 3 times as often, the new limit made two or fewer. So a school that uses them can learn that its data does not support a profile. Our own class gives that answer: with 28 pupils and two homeworks, no limit is good enough.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
