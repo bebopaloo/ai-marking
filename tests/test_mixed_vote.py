@@ -68,3 +68,23 @@ def test_the_report_shows_the_same_sonnet_scores_as_the_first_vote():
     assert "| Sonnet alone | 9.7 of 76 (13%) | 110 of 126 (87%) |" in report
     assert "| Sonnet alone, with the rule of two | 0 of 76 (0%) | 104.7 of 126 (83%) |" in report
     assert "| 3 | 6 | 0 | 0 | 0 |" in report
+
+
+def test_a_false_idea_in_words_counts_even_if_the_predictions_are_correct(sonnet):
+    assert mv.names_idea("Thinks that a negative times a negative is negative.")
+    assert not mv.names_idea("The pupil knows the method but makes a slip.")
+    assert not mv.names_idea("Drops the minus sign once. The method is known.")
+    haiku = votes_of(mv.TURNS.values(), [])
+    places = [p for p in haiku.places if vote.pupil_of(p.test, p.pupil).cause == SLIP]
+    first = next(p.id for p in places if p.round == mv.TURNS[mv.HAIKU])
+    next(r for r in haiku.readings if r.item == first).cause = "Ignores the minus sign."
+    rows = mv.word_rows(mv.Bench(haiku, sonnet))
+    assert "| Haiku alone | 0 of 76 (0%) | 1 of 76 (1%) |" in rows
+    assert "| three models, two agree | 0 of 76 (0%) | 1 of 76 (1%) |" in rows
+    assert "| three models, all agree | 0 of 76 (0%) | 0 of 76 (0%) |" in rows
+
+
+def test_the_old_readings_get_the_same_count():
+    rows = mv.old_word_rows()
+    assert "| mark-38, answers only | 9 of 25 (36%) | 10 of 25 (40%) |" in rows
+    assert "| mark-39, answers only | 0 of 51 (0%) | 1 of 51 (2%) |" in rows

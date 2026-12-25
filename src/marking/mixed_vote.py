@@ -8,12 +8,23 @@ readers and the vote of three models. Code compares the readers and decides.
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
 
-from marking.claude_pupils import Reading
-from marking.follow_up import load, percent, stop_on
+from marking.claude_pupils import (
+    ANSWERS,
+    CLAUDE,
+    HOMEWORK,
+    WORKING,
+    Reading,
+    agree,
+    marked,
+    understood,
+)
+from marking.follow_up import SLIP, load, percent, stop_on
+from marking.rules import BY_ID
 from marking.rules_as_code import exact_points
-from marking.two_answers import FALSE_LIMIT, LOSS_LIMIT
+from marking.two_answers import FALSE_LIMIT, FEW, LOSS_LIMIT, TOLD
 from marking.vote import (
     ALL,
     ONE,
@@ -29,6 +40,7 @@ from marking.vote import (
     judge,
     make_places,
     mean,
+    pupils_of,
     reader_jobs,
     said_by_place,
 )
@@ -45,6 +57,8 @@ MIXED_TWO, MIXED = "three models, two agree", "three models, all agree"
 WITH_RULE = {m: f"{m} alone, with the rule of two" for m in (HAIKU, SONNET, OPUS)}
 ALONE = {m: f"{m} alone" for m in (HAIKU, SONNET, OPUS)}
 WAYS = (*ALONE.values(), *WITH_RULE.values(), SAME, MIXED_TWO, MIXED)
+# We read every cause of a careless pupil that has none of these words and predicts the correct answers.
+SLIP_WORDS = re.compile(r"slip|knows the (correct )?method|method is known|too fast|careless", re.I)
 PAIRS = ((SONNET, SONNET), (HAIKU, SONNET), (OPUS, SONNET), (HAIKU, OPUS))
 
 
@@ -53,6 +67,10 @@ class Bench:
 
     def __init__(self, mixed: Votes, sonnet: Votes):
         self.said = said_by_place(sonnet) | said_by_place(mixed)
+        self.causes: dict[tuple[str, str, int], str] = {}
+        for votes in (mixed, sonnet):  # The two files use the same item numbers.
+            causes = {r.item: r.cause for r in votes.readings}
+            self.causes |= {(p.test, p.pupil, p.round): causes[p.id] for p in votes.places}
         self.sonnets = judge(self.said, SONNETS)
         self.alone = {
             HAIKU: judge(self.said, [TURNS[HAIKU]]),
@@ -116,7 +134,10 @@ def change_rows(bench: Bench) -> list[str]:
         (MIXED, SAME),
         (MIXED, ALONE[OPUS]),
         (MIXED, WITH_RULE[SONNET]),
+        (MIXED, ALONE[HAIKU]),
         (MIXED_TWO, ALONE[SONNET]),
+        (WITH_RULE[OPUS], WITH_RULE[SONNET]),
+        (WITH_RULE[OPUS], ALONE[HAIKU]),
         (ALONE[HAIKU], ALONE[SONNET]),
         (ALONE[OPUS], ALONE[SONNET]),
     ]
@@ -168,6 +189,74 @@ def repair_rows(bench: Bench) -> list[str]:
         haiku, opus = ([not bench.alone[m][n].single[0] for n in places] for m in (HAIKU, OPUS))
         both = sum(h and o for h, o in zip(haiku, opus, strict=True))
         rows.append(f"| {count} | {len(places)} | {sum(haiku)} | {sum(opus)} | {both} |")
+    return rows
+
+
+def names_idea(cause: str) -> bool:
+    """Does the cause name a wrong idea in words?"""
+    return bool(cause) and not SLIP_WORDS.search(cause)
+
+
+def named_at_all(bench: Bench, turn: int) -> list[bool]:
+    """The careless pupils with a false idea in the predictions, or only in the words."""
+    return [
+        not c.single[0] or names_idea(bench.causes[c.test, c.pupil, turn])
+        for c in judge(bench.said, [turn])
+        if c.careless
+    ]
+
+
+def word_rows(bench: Bench) -> list[str]:
+    """The later questions do not show every false idea. So count the words too."""
+    named = {turn: named_at_all(bench, turn) for turn in (*SONNETS, *TURNS.values())}
+    trios = [(TURNS[HAIKU], turn, TURNS[OPUS]) for turn in SONNETS]
+
+    def together(turns: tuple[int, ...], needed: int) -> list[bool]:
+        return [sum(one) >= needed for one in zip(*(named[t] for t in turns), strict=True)]
+
+    def over(votes: list[list[bool]]) -> list[float]:
+        return [mean([float(v) for v in one]) for one in zip(*votes, strict=True)]
+
+    counts = {
+        ALONE[HAIKU]: [float(n) for n in named[TURNS[HAIKU]]],
+        ALONE[SONNET]: over([named[t] for t in SONNETS]),
+        ALONE[OPUS]: [float(n) for n in named[TURNS[OPUS]]],
+        SAME: [float(n) for n in together(SONNETS, 3)],
+        MIXED_TWO: over([together(t, 2) for t in trios]),
+        MIXED: over([together(t, 3) for t in trios]),
+    }
+    return [f"| {way} | {amount(bench.false(way))} | {amount(c)} |" for way, c in counts.items()]
+
+
+def old_word_rows() -> list[str]:
+    """The same count for the readings of the last two tests."""
+    rows = []
+    for test, views in (("mark-38", (ANSWERS, WORKING)), ("mark-39", (ANSWERS, WORKING, TOLD, FEW))):
+        record = pupils_of(test)
+        pupils, readings = {p.id: p for p in record.pupils}, {r.item: r for r in record.readings}
+        for view in views:
+            before, after = [], []
+            for item in record.items:
+                pupil = pupils[item.pupil]
+                if item.view != view or (pupil.player, pupil.cause) != (CLAUDE, SLIP):
+                    continue
+                form, reading = BY_ID[pupil.form], readings[item.id]
+                said = [understood(form, text) for text in reading.predictions]
+                false = not all(agree(form, said, marked(record, pupil).rule[HOMEWORK:]))
+                before.append(float(false))
+                after.append(float(false or names_idea(reading.cause)))
+            rows.append(f"| {test}, {view} | {amount(before)} | {amount(after)} |")
+    return rows
+
+
+def one_wrong_rows(bench: Bench) -> list[str]:
+    """What each model says after only one wrong answer."""
+    rows = []
+    for model, cases in bench.alone.items():
+        one = [c for c in cases if c.wrong == 1]
+        ideas = [c.found(ONE) for c in one if not c.careless]
+        careless = [1 - c.found(ONE) for c in one if c.careless]
+        rows.append(f"| {model} | {amount(careless)} | {amount(ideas)} |")
     return rows
 
 
@@ -238,6 +327,23 @@ def render(mixed: Votes, sonnet: Votes) -> str:
             f"If all three models name the same idea, it is true in "
             f"{true_if_all_agree([c for one in bench.mixes for c in one])}.",
             f"Readings that an agent had to correct: {mixed.corrected}.",
+            "",
+            "## False ideas in the words (added after the first score)",
+            "",
+            "Our score reads only the predictions. Some false ideas give three correct later answers.",
+            "This count adds the careless pupils whose cause names an idea in words. For a vote, each reader",
+            "must name an idea. We do not check that it is the same one, so the numbers can be too high.",
+            "",
+            "| Way to decide | False ideas, by prediction | By prediction or in words |",
+            "|---|---|---|",
+            *word_rows(bench),
+            *old_word_rows(),
+            "",
+            "## After only one wrong answer (added after the first score)",
+            "",
+            "| Model | False ideas | Ideas found |",
+            "|---|---|---|",
+            *one_wrong_rows(bench),
             "",
         ]
     )

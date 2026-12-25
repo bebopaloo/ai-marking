@@ -777,6 +777,22 @@ We also report, for each pair of readers, the careless pupils who get a false id
 Limits: we know the Sonnet readings already, so we know what the vote must repair. Haiku and Opus read each pupil only once.
 All three models are from the same company, and can share training data. Sonnet played the pupils. The app does not change.
 
+Results:
+
+- **The pass rule fails, but only just.** *All three models:* 0 of 76 false ideas and 97.3 of 126 ideas found (77%).
+  The loss against one Sonnet reader is 10.1 points (interval 5.6 to 14.8), and the limit is 10.
+- **Mixing helps** against three Sonnet readers: 7.9 points fewer false ideas (2.6 to 14.5).
+- **The vote is not worth its cost.** *Haiku alone* also gives 0 false ideas, and it finds 102 ideas.
+- *Opus alone:* 10 false ideas and 119 ideas (94%). It shares the mistakes of Sonnet: 8 of the 11 pupils with two or three false Sonnet readings. Haiku shares none.
+- **Best way:** *Opus with the rule of two*, 0 false ideas and 112 ideas (89%). That is 5.8 points more ideas than Sonnet with the rule (2.4 to 9.8).
+- **A gap in our score (found after the first score).** It reads only the predictions. If the later questions do not show an idea, a false idea counts as a slip.
+  With the ideas in words too: Haiku 3, Sonnet 14.7, Opus 15 and all three models 2 of 76. The order of the models does not change.
+  Mark-38: 10 and 8 of 25, not 9 and 5. Mark-39: 1, 4 and 0 of 51, and 8 of 51 in the check of the mix. We corrected the whitepaper.
+  In the next test, the later questions must show each idea that a reader names, or we must read the words from the start.
+- After one wrong answer, Haiku finds 4 of 10 real ideas, Sonnet 5.3 and Opus 7. We do not know why Haiku is more careful. Its agents used more tokens and more time.
+- Three of 18 agents used one shell command and reported it. No corrections.
+- Code: `src/marking/mixed_vote.py`. Data: `data/mixed-vote`. Report: `docs/mixed-vote-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
