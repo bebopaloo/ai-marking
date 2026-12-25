@@ -3,6 +3,9 @@
 `trial` makes one job for the player with kinds of question that do not count, and `trial-report` checks it.
 `pupils` makes the jobs of the players, `answers` saves their work and makes the jobs of the Haiku and Opus
 readers, `readings` saves what they say, and `report` scores the rules. Code decides. No AI judges another AI.
+
+The first readers could see hints about the test. So `blind` makes the same jobs again for readers that receive
+no hints and that can only read, and `blind-readings` saves what they say. Only these readings count.
 """
 
 from __future__ import annotations
@@ -81,6 +84,13 @@ For the last two fields, follow `answer_form`. If a number does not come out exa
 "15/7", or round it to 1 decimal place.
 """
 )
+WRITE_LIST = "Write `causes.json` in this folder: one JSON list"
+GIVE_LIST = "Your answer is only one JSON list, with no other text: one object for each item"
+BLIND_END = """
+Judge each pupil only from their own item. Use only the Read tool, and read no other files. Work the sums out
+yourself.
+"""
+STEPS = ["trial", "trial-report", "pupils", "answers", "readings", "blind", "blind-readings", "report"]
 
 
 class Seat(BaseModel):
@@ -106,7 +116,8 @@ class Trial(BaseModel):
     corrected: int = 0
     record: Record
     seats: list[Seat] = []
-    said: list[Said] = []
+    said: list[Said] = []  # The readers without hints.
+    hinted: list[Said] = []  # The first readers, who could see hints about the test.
 
 
 def careless_pupils(forms: list[Form], seed: str) -> list[Pupil]:
@@ -176,14 +187,21 @@ def make_seats(trial: Trial) -> list[Seat]:
     return [s.model_copy(update={"id": f"i{n:03}"}) for n, s in enumerate(seats, 1)]
 
 
-def reader_jobs(trial: Trial, jobs: Path) -> None:
+def reader_jobs(trial: Trial, jobs: Path, blind: bool = False) -> None:
+    """A blind reader can only read, so it gives the list as its answer. Its folder has a neutral name."""
     task = READER_TASK.format(view=VIEWS[ANSWERS]) + READER_FILE
+    if blind:
+        assert task.count(WRITE_LIST) == 1
+        task = task.replace(WRITE_LIST, GIVE_LIST)
     for number in sorted({s.set for s in trial.seats}):
         here = [s for s in trial.seats if s.set == number]
         views = [
             reader_view(record_of(trial, s.test), Item(id=s.id, pupil=s.pupil, view=ANSWERS)) for s in here
         ]
-        write_job(jobs / here[0].model.lower() / f"answers-{number:02}", views, task)
+        if blind:
+            write_job(jobs / f"{number:02}", views, task, end=BLIND_END)
+        else:
+            write_job(jobs / here[0].model.lower() / f"answers-{number:02}", views, task)
 
 
 def pupil_of(trial: Trial, test: str, pupil: str) -> Pupil:
@@ -208,6 +226,11 @@ def faults_of(trial: Trial) -> list[str]:
                 except (ValueError, ZeroDivisionError) as error:
                     faults.append(f"{said.item}: {error}")
     return faults
+
+
+def with_hints(trial: Trial) -> Trial:
+    """The same test, with the readings of the first readers."""
+    return trial.model_copy(update={"said": trial.hinted})
 
 
 class Case(BaseModel):
@@ -319,6 +342,22 @@ def change_rows(scores: Scores) -> list[str]:
     ]
 
 
+def hint_rows(blind: Scores, hinted: Scores) -> list[str]:
+    """What the hints change: with hints, minus without hints."""
+    rows = []
+    for model in MODELS:
+        for way in WAYS:
+            false, ideas = hinted.false(model, way), hinted.ideas(model, way)
+            cells = [
+                share(false),
+                moved(false, blind.false(model, way)),
+                share(ideas),
+                moved(ideas, blind.ideas(model, way)),
+            ]
+            rows.append(f"| {model} {way} | " + " | ".join(cells) + " |")
+    return rows
+
+
 def group_rows(scores: Scores) -> list[str]:
     """The careless pupils with two or three wrong answers, in groups."""
     groups = {
@@ -416,6 +455,15 @@ def render(trial: Trial) -> str:
             "|---|---|---|",
             *change_rows(scores),
             "",
+            "## The first run, with hints",
+            "",
+            "The first readers could see hints about the test, so their readings do not count. A plus sign means "
+            "that the number is larger with hints.",
+            "",
+            "| Way to decide | False ideas | Change by the hints | Ideas found | Change by the hints |",
+            "|---|---|---|---|---|",
+            *hint_rows(scores, Scores(with_hints(trial))),
+            "",
             "## False ideas in each group of harder slips",
             "",
             "| Group | Haiku alone | Haiku, proof rule | Opus alone | Opus, proof rule |",
@@ -443,7 +491,7 @@ def render(trial: Trial) -> str:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("step", choices=["trial", "trial-report", "pupils", "answers", "readings", "report"])
+    parser.add_argument("step", choices=STEPS)
     parser.add_argument("--jobs", type=Path)
     parser.add_argument("--new-jobs", type=Path)
     parser.add_argument("--corrected", type=int, default=0, help="work that an agent had to correct")
@@ -471,6 +519,13 @@ def main(argv: list[str] | None = None) -> None:
         print("\n".join([*PLAY, *play_lines(trial.record)]))
     elif args.step == "readings":
         jobs = sorted(args.jobs.glob("*/answers-*"))
+        trial.hinted = [s for job in jobs for s in load(list[Said], job / "causes.json")]
+        stop_on(faults_of(with_hints(trial)))
+    elif args.step == "blind":
+        reader_jobs(trial, args.new_jobs, blind=True)
+        return
+    elif args.step == "blind-readings":
+        jobs = sorted(args.jobs.glob("[0-9][0-9]"))
         trial.said = [s for job in jobs for s in load(list[Said], job / "causes.json")]
         stop_on(faults_of(trial))
     elif args.step == "report":

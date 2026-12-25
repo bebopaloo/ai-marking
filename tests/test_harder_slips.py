@@ -34,6 +34,7 @@ def trial() -> hs.Trial:
                 predictions=rule[3:],
             )
         )
+    made.hinted = made.said
     return made
 
 
@@ -67,6 +68,17 @@ def test_the_player_hears_the_number_of_slips_and_the_reader_does_not(trial, tmp
         for view in json.loads((job / "pupils.json").read_text()):
             assert set(view) == {"item", "homework", "new_questions", "answer_form"}
             assert all(set(one) == {"question", "answer"} for one in view["homework"])
+
+
+def test_a_blind_reader_gets_the_same_pupils_and_no_name_of_the_test(trial, tmp_path):
+    hs.reader_jobs(trial, tmp_path / "with")
+    hs.reader_jobs(trial, tmp_path / "blind", blind=True)
+    for job in (tmp_path / "with").glob("*/answers-*"):
+        blind = tmp_path / "blind" / job.name[-2:]
+        assert (blind / "pupils.json").read_text() == (job / "pupils.json").read_text()
+        prompt = (blind / "PROMPT.md").read_text()
+        assert "causes.json" not in prompt and "Write" not in prompt
+        assert "Your answer is only one JSON list" in prompt
 
 
 def case(wrong: int, explains: int, idea: bool = True) -> hs.Case:

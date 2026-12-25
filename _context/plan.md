@@ -827,6 +827,15 @@ makes the number of slips that we ask for.
 
 Trial result, before the run: all 12 pupils made exactly the number of slips that we asked for. We did not change the instructions.
 
+Change after the first run of the readers, before any score:
+- One Opus reader reported that it could see notes about the test. We checked the records of the agents.
+- The app copies the last messages of the user, the branch name and the last commit messages into each agent. One of these messages said "New careless pupils make two or three slips".
+- So the first run does not count for the pass rules. We keep it as the run *with hints*.
+- A second run uses a type of agent that receives none of these texts. We checked its record. Its folders have neutral names, it reads the same sets, and it can only read. It gives its answer as text.
+- The run *without hints* decides all pass rules. We report both runs, and the difference shows how much the hints matter.
+- The type of agent also changes, so a difference can also come from this.
+- Almost all readers since stage 5 received such hints. The whitepaper must say so.
+
 Limits: Sonnet invents the slips, so they can be more regular or less regular than those of real pupils. If two slips are exactly like one idea,
 nobody can tell them apart from the answers alone. The new fields can change how a reader works. The app does not change.
 
