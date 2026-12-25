@@ -499,7 +499,7 @@ The last test gave us a rule: name a wrong idea only if at least two of three an
 
 One careless pupil had no wrong homework answer, so that pupil does not count.
 
-**The rule passes, but the pass shows little.** We accepted false ideas for 5% of the careless pupils, and a loss of 10 points of the ideas found. With answers only, the rule gives no false idea and loses 4.8 points (95% interval 0.0 to 11.1). But Claude gave no false idea without the rule either. So here the rule only had a cost.
+**The rule passes, but the pass shows little.** We accepted false ideas for 5% of the careless pupils, and a loss of 10 points of the ideas found. With answers only, the rule gives no false idea and loses 4.8 points (95% interval 0.0 to 11.1). But Claude gave no false idea without the rule either. So here the rule only had a cost. Later we found that these readers had seen a message that stated the rule. The section on more slips says more about it.
 
 **The slips were not easier.** Code shows that 20 of the 51 careless pupils made a slip that is exactly the answer of a known wrong idea. Claude named none of these. In the earlier test it named 8 of 12, with the same instructions.
 
@@ -507,9 +507,9 @@ One careless pupil had no wrong homework answer, so that pupil does not count.
 
 **The share of false ideas differs much between the tests.** It was 36% in one test, and 0% and 6% in the next. One run does not show if this is chance. The next section reads the same pupils three more times. For most other tests in this paper, we did not measure how much the result changes from run to run.
 
-**What we take from this.** The rule is a safe limit: no careless pupil got a false idea with it, in both tests. Its price is 5 to 8 points of the real ideas. It is a good choice where a false name does more harm than a missed one. An instruction to Claude does the same as the rule in code.
+**What we take from this.** No careless pupil got a false idea with the rule, in both tests. But a later test shows that the rule is not safe for a pupil who makes two or three slips. Its price is 5 to 8 points of the real ideas. It is a good choice where a false name does more harm than a missed one. An instruction to Claude does the same as the rule in code.
 
-**What this does not show.** Our careless pupils made the rule easy: 49 of 51 had exactly one wrong answer. If each answer has a chance of one in three to be a slip, 37% of the careless pupils with a mistake have two or more. The rule does not protect those pupils. The limits of the last test also apply here. The app does not use the rule yet.
+**What this does not show.** Our careless pupils made the rule easy: 49 of 51 had exactly one wrong answer. If each answer has a chance of one in three to be a slip, 37% of the careless pupils with a mistake have two or more. The rule does not protect those pupils, and a later section measures this. The limits of the last test also apply here. The app does not use the rule yet.
 
 ### A vote of three readers
 
@@ -573,7 +573,40 @@ The order of the models stays the same. But the false ideas in the last three te
 
 **What we take from this.** The best way here is one strong reader, and a simple rule in code that asks for enough evidence. Opus with the rule finds 5.8 points more real ideas than Sonnet with the rule (95% interval 2.4 to 9.8). More opinions did not do better than that.
 
-**What this does not show.** Haiku and Opus read each pupil only once. The rule is easy for our careless pupils, because 74 of the 76 made exactly one mistake. A careless pupil with two slips could break it. All three models come from one company and can share training data. Sonnet played the pupils. The app does not use this.
+**What this does not show.** Haiku and Opus read each pupil only once. The rule is easy for our careless pupils, because 74 of the 76 made exactly one mistake. A careless pupil with two slips can break it, as the next section shows. The readers also saw the subject of the test. All three models come from one company and can share training data. Sonnet played the pupils. The app does not use this.
+
+### Careless pupils with more slips
+
+The rule about two wrong answers looked safe. But 74 of our 76 careless pupils had made exactly one mistake. So we tested pupils who make more.
+
+**The test.** Claude played 52 new careless pupils. Half make a slip in two of the three homework questions, and half in all three. Haiku and Opus read them, together with 25 careless pupils with one slip and the 126 pupils with a wrong idea. This time, each reader had to choose: a wrong idea, or only slips. So a false idea counts even if the later questions do not show it. The reader also gave the answers that the named idea gives in the homework. With these answers, code can apply a new rule, the *proof rule*: the idea must give exactly the pupil's answer for at least two of the wrong answers.
+
+| Way to decide | False ideas, two or three slips | False ideas, one slip | Ideas found |
+|---|---|---|---|
+| Haiku alone | 3 of 52 (6%) | 4 of 25 (16%) | 103 of 126 (82%) |
+| Haiku, and the rule about two wrong answers | 3 of 52 (6%) | 0 of 25 (0%) | 97 of 126 (77%) |
+| Haiku, and the proof rule | 2 of 52 (4%) | 0 of 25 (0%) | 97 of 126 (77%) |
+| Opus alone | 6 of 52 (12%) | 9 of 25 (36%) | 115 of 126 (91%) |
+| Opus, and the rule about two wrong answers | 6 of 52 (12%) | 0 of 25 (0%) | 109 of 126 (87%) |
+| Opus, and the proof rule | 3 of 52 (6%) | 0 of 25 (0%) | 108 of 126 (86%) |
+
+**The rule about two wrong answers does not hold.** Our limit was a false idea for 5% of these pupils. Opus with the rule gives one to 12%. The rule only counts wrong answers, so it cannot help here. Haiku alone also misses the limit, but only just.
+
+**The proof rule is better, but it does not pass.** With Opus it gives a false idea to 3 of 52 pupils, and the limit allows 2. It stops half of the false ideas, and it loses one more real idea than the older rule. The numbers are small, and the interval of this gain touches zero (0.0 to 13.5 points). Haiku with the proof rule stays within the limit, but we had planned no pass rule for it, and it finds fewer real ideas.
+
+**The last three false ideas have real evidence.** One pupil wrote 3/5, −5/3 and −1 for three gradients. The correct answers are −3/5, −5/2 and 1. Two of the answers have only the wrong sign, as if the pupil always subtracts in the wrong order. Claude played this pupil as careless. From the answers alone, nobody can know that. Here the teacher needs the working, or one more question.
+
+**More slips did not make more false ideas.** Opus gives a false idea to 36% of the pupils with one slip, and to 12% of those with two or three. These are different pupils with different questions, so the comparison is not exact. Different slips do not fit one idea, and the reader sees that. One wrong answer often fits an idea.
+
+**Our readers could see hints.** One Opus reader reported this in the first run of this test. The software that starts our agents copied our last messages, the branch name and the last commit lines into most agents. One message said that the new careless pupils make two or three slips. So we did not count that run. We ran all 18 readers again, as a type of agent that receives only its job. The numbers above come from the second run. With hints, Opus gave a false idea to 3 of 52 pupils in place of 6. It also found 4.0 points fewer real ideas (95% interval 0.8 to 7.9). The hints seem to make a reader more careful. But the type of agent also changed, so we cannot say that the hints are the only reason.
+
+**The hints can explain an old surprise.** In the first test of the rule about two wrong answers, Claude gave almost no false ideas without the rule. We now know that all 15 of those readers saw a message that stated the rule. In words, the readers with answers only gave a false idea to 1 of 51 careless pupils. Four later rounds without this message gave 8, 3, 8 and 6. So that first number was probably too good because of the hint.
+
+**What this means for the other tests.** We looked at the records of all our agents. The agents that marked the maths class, the hard test and the science homework saw no message about planned mistakes. No agent in any test saw the hidden cause of a pupil or a key in this way. But almost all readers in the tests about causes saw the subject of their test. We have not run those tests again.
+
+**What we take from this.** Ask for evidence, and not only for a number of wrong answers. Code can check if a named idea really gives the pupil's answers. Then a doubt remains for a few pupils, and a teacher or one more question must settle it.
+
+**What this does not show.** Claude invented the slips, and real slips can be more alike or less alike. Each model read each pupil only once. We found the reason for the last three false ideas after the main result. The app does not use the proof rule.
 
 ### What we changed, and when
 
@@ -603,6 +636,8 @@ For the vote of three readers, we fixed the design and the pass rule before any 
 
 For the vote of three models, we fixed the design and the pass rule before any new Claude run. We already knew the Sonnet readings. No reading needed a correction. Three of the 18 agents reported that they used one shell command to open their instructions, against the rule. Haiku gave no false ideas in the first score, and that was a surprise. So we read the causes, and found that the score misses ideas that the later questions do not show. We added the count of the words, and applied it to the old readings too. We then corrected three sentences in the sections before.
 
+For careless pupils with more slips, we fixed the design and the pass rules before any Claude run. A trial with 12 pupils and other kinds of question showed that the player makes the number of slips that we ask for. After the first run of the readers, one of them reported the hints. We had seen no score at that point. We then wrote in the plan that only a second run, without hints, counts for the pass rules. Code checked the records of the 18 new readers, and found none of the hints. No reading needed a correction. Four of these 18 agents used one shell command to open their instructions or to list their folder, against the rule. In the first run, three of the 18 readers reported this. Two of the four players also reported one shell command. The look at the older records came after the main result. We then corrected the sections before.
+
 ### Other lessons
 
 **Names for mistakes are less certain than marks.** A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.
@@ -627,7 +662,8 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Claude chooses well when it sees only an answer, but it asks too much when it sees the working. | Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time. |
 | Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing. | Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil. |
 | A homework question can hide a mistake, or give the same answer for two mistakes. | Let code check each question against the list of wrong rules before the homework. Use two questions where one cannot separate the rules. Then compare the causes with what real pupils say. |
-| A careless pupil can get the name of a wrong idea that they do not have. | Name an idea only with two or more wrong answers, and show the teacher the evidence. This loses some real ideas. Do not trust a vote of readers with the same model, because they share their mistakes. A vote of different models did better, but one careful model did as well alone. Test the rule with pupils who make two slips, and ask the pupil one more question. Ask later questions that show each idea that Claude names. Count false ideas with real pupils: predict their next answers, and compare. |
+| A careless pupil can get the name of a wrong idea that they do not have. | Name an idea only if it gives exactly the pupil's answer for two or more wrong answers, and show the teacher the evidence. This loses some real ideas, and it does not stop every false one. Do not trust a vote of readers with the same model, because they share their mistakes. A vote of different models did better, but one careful model did as well alone. When a doubt remains, ask the pupil one more question. Ask later questions that show each idea that Claude names. Count false ideas with real pupils: predict their next answers, and compare. |
+| Most agents in our tests about causes could see the subject of their test, and one group saw the rule that we tested. | Run these tests again with agents that receive only their job. Let code check the record of each agent before anyone looks at a score. |
 | Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set. | Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |

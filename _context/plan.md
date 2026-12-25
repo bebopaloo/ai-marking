@@ -839,6 +839,30 @@ Change after the first run of the readers, before any score:
 Limits: Sonnet invents the slips, so they can be more regular or less regular than those of real pupils. If two slips are exactly like one idea,
 nobody can tell them apart from the answers alone. The new fields can change how a reader works. The app does not change.
 
+Results (the run without hints):
+
+- **No pass rule holds.** False ideas for the 52 pupils with two or three slips, and ideas found of 126:
+
+  | Way | False ideas | Ideas found |
+  |---|---|---|
+  | Haiku alone | 3 (6%) | 103 |
+  | Haiku, rule of two | 3 (6%) | 97 |
+  | Haiku, proof rule | 2 (4%) | 97 |
+  | Opus alone | 6 (12%) | 115 |
+  | Opus, rule of two | 6 (12%) | 109 |
+  | Opus, proof rule | 3 (6%) | 108 |
+
+- The proof rule stops half of the false ideas of Opus, and it loses one more idea than the rule of two. It misses the limit by one pupil.
+- The last three false ideas have two answers that fit the idea exactly. Only the working or one more question can settle them.
+- For the 25 pupils with one slip, Opus alone gives 9 false ideas and Haiku 4. So one slip is harder for a reader than two or three.
+- Only 2 of the 52 new pupils have two wrong answers that fit the same known idea.
+- With hints, Opus gave 3 false ideas in place of 6, and found 4.0 points fewer ideas (0.8 to 7.9).
+- **The hints can explain mark-39.** All 15 of its first readers saw a message that stated the rule. In words, they gave 1 false idea of 51 (answers only).
+  Four rounds without this message gave 8, 3, 8 and 6. The markers of the maths class, the hard test and science saw no message about planned mistakes.
+- Code: `src/marking/harder_slips.py`. Data: `data/harder-slips`. Report: `docs/harder-slips-report.md`.
+
+**Rule for each later test:** use readers that receive only their job, in a folder with a neutral name. Code checks their records before the scores.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
