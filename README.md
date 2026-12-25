@@ -140,6 +140,12 @@ For the separate check, `marking.profile_eval --check-job <folder>` writes a job
 uv run python -m marking.year_group
 ```
 
+**Which limit should the rule have?** Code only. It writes `docs/shuffled-limit-report.md`:
+
+```sh
+uv run python -m marking.shuffled_limit
+```
+
 **Can a rule find strengths?** This test is code only too. The app does not use it. It writes `docs/strengths-report.md`:
 
 ```sh
