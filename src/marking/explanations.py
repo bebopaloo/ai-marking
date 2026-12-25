@@ -282,7 +282,9 @@ def sort_jobs(
                     ],
                 }
                 write_json(job / f"sort-{q}.json", view)
-            (job / "PROMPT.md").write_text(f"Your folder is `{job}`.\n\n{SORT_TASK}", encoding="utf-8")
+            files = ", ".join(f"`sort-{q}.json`" for q in names)
+            start = f"Your folder is `{job}`. It holds {files}.\n\n"
+            (job / "PROMPT.md").write_text(start + SORT_TASK, encoding="utf-8")
 
 
 def collect_sorted(

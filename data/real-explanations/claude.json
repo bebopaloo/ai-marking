@@ -1,0 +1,285 @@
+{
+ "model": "claude-sonnet-5-6",
+ "lists": [
+  {
+   "question": "31772",
+   "topic": "fraction of shape not shaded",
+   "kinds": [
+    {
+     "name": "Fraction left unsimplified",
+     "means": "Counts the unshaded parts out of all the parts correctly, then stops at 3/9 although the question asks for simplest form. Some think it cannot be reduced, and many do not mention simplifying at all."
+    },
+    {
+     "name": "Part compared with other part",
+     "means": "Uses the number of shaded parts as the denominator, or as the total, instead of all the parts. This gives 3/6, often explained as 3 unshaded and 6 shaded."
+    }
+   ]
+  },
+  {
+   "question": "31774",
+   "topic": "dividing a fraction by integer",
+   "kinds": [
+    {
+     "name": "Multiplies by six, not one sixth",
+     "means": "The pupil turns the division into a multiplication but leaves the six as 6/1, or multiplies only the numerator by six, and reaches 6/2 or 3. A flip rule may be named but is not applied to the divisor."
+    },
+    {
+     "name": "Reads it as half of six",
+     "means": "The pupil treats one half divided by six as finding half of six, or as one half times six, and answers 3. The explanation talks about halving six."
+    },
+    {
+     "name": "Divides the two and six",
+     "means": "The pupil divides 6 by 2, or claims that 2 divided by 6 makes 3, using the denominator as a whole number without saying it means half of six. The result is given as 3 or turned into 1/3."
+    },
+    {
+     "name": "Unsure which number to flip",
+     "means": "The pupil uses a flipping rule but reverses the order of the two numbers, flips the wrong one, or flips more than once. The final choice may or may not be correct."
+    }
+   ]
+  },
+  {
+   "question": "31777",
+   "topic": "Fraction of an amount",
+   "kinds": [
+    {
+     "name": "Finds the part not asked for",
+     "means": "The pupil gives the number for the other two fifths instead of the red three fifths. They either multiply one fifth by 2, or find the red amount and then take it away from 120."
+    },
+    {
+     "name": "Stops after finding one fifth",
+     "means": "The pupil divides 120 by 5 and gives that result as the number of red counters. The numerator of the fraction is never used."
+    },
+    {
+     "name": "Wrong size for one part",
+     "means": "The pupil takes three parts, but each part has the wrong value, such as 20. This comes from a faulty division or from splitting 120 into the wrong number of pieces."
+    },
+    {
+     "name": "Picks by number clues",
+     "means": "The pupil chooses an option because it looks suitable, for example it is large, near another number, half of 120 or in a times table. The pupil does not work out three fifths of 120."
+    }
+   ]
+  },
+  {
+   "question": "31778",
+   "topic": "equivalent fractions missing numerator",
+   "kinds": [
+    {
+     "name": "Adds or subtracts same amount",
+     "means": "Thinks fractions stay equal when the same number is added to or taken from top and bottom. Sees the gap of 5 between 10 and 15 and takes 5 from 9 to get 4."
+    },
+    {
+     "name": "Gives a part-step number as A",
+     "means": "Finds 3 as a common factor, a multiplier, 9 divided by 3, or the number of fifths, and gives 3 as A. The fraction is never turned into an equivalent one in tenths."
+    }
+   ]
+  },
+  {
+   "question": "32829",
+   "topic": "solving one-step equations",
+   "kinds": [
+    {
+     "name": "Reads 2y as 2 plus y",
+     "means": "Treats the number beside the letter as something added, so finds what must be added to 2 to make 24 and answers 22."
+    },
+    {
+     "name": "Letter is a missing digit",
+     "means": "Reads 2y as a two-digit number starting with 2, so y is the units digit that makes it match 24, giving 4. The explanation may say both sides of the equals sign must look the same."
+    },
+    {
+     "name": "Doubles instead of halving",
+     "means": "Applies the 2 to 24 by multiplying, as if y were twice 24 or 24 had to be doubled, and answers 48."
+    }
+   ]
+  },
+  {
+   "question": "32833",
+   "topic": "multiplying fraction by integer",
+   "kinds": [
+    {
+     "name": "Multiplies both parts by integer",
+     "means": "Multiplies the numerator and the denominator by 5 and gets 10/15, sometimes saying that what is done to the top must be done to the bottom. This includes cases that mention writing 5 over 1 but still multiply both parts by 5."
+    },
+    {
+     "name": "Writes integer as its reciprocal",
+     "means": "Turns 5 into 1/5 before multiplying fraction by fraction, which gives 2/15. Recognise it by 1/5, or by the 2 being multiplied by 1 while the 3 is multiplied by 5."
+    },
+    {
+     "name": "Multiplies only the denominator",
+     "means": "Believes the whole number multiplies the bottom of the fraction, so finds 3 times 5 and keeps the 2 as it is, giving 2/15. No rewriting of 5 as 1/5 is shown."
+    }
+   ]
+  },
+  {
+   "question": "32835",
+   "topic": "comparing and ordering decimals",
+   "kinds": [
+    {
+     "name": "Whole number beats any decimal",
+     "means": "The pupil believes a number with a decimal point is smaller than a whole number, even when its whole part is the same. They pick 6 because it is whole or has no point."
+    },
+    {
+     "name": "Ignores the placeholder zero",
+     "means": "The pupil drops the zero straight after the point, so 6.079 is read as 6.79 and judged bigger than 6.2."
+    },
+    {
+     "name": "More or larger digits wins",
+     "means": "The pupil judges size by how many decimal places there are or how large the digits look, or misnames the places so that a far-right digit seems large. Longer decimals are thought to be greater."
+    },
+    {
+     "name": "Fewer decimal places means bigger",
+     "means": "The pupil says that adding decimal places makes a number smaller, whatever the digits are. This can lead to the correct choice of 6.2 for a faulty reason."
+    }
+   ]
+  },
+  {
+   "question": "33471",
+   "topic": "Fraction of an amount",
+   "kinds": [
+    {
+     "name": "Answers for yellow, not green",
+     "means": "The pupil correctly finds three eighths of 24 and gives 9 as the answer. They do not take it from the total or find the other five eighths."
+    },
+    {
+     "name": "No sound method for eighths",
+     "means": "The pupil does not divide into eight equal parts and take three of them correctly. They divide by 3, stop at one eighth, estimate from a half, or combine the numbers in a way that has no meaning."
+    }
+   ]
+  },
+  {
+   "question": "33472",
+   "topic": "adding fractions, different denominators",
+   "kinds": [
+    {
+     "name": "Adds tops and bottoms separately",
+     "means": "Thinks fractions are added by adding the numerators and then adding the denominators. Gets 3/8 from 1+2 and 3+5, with no common denominator."
+    },
+    {
+     "name": "Changes denominators but not numerators",
+     "means": "Finds 15 as the common denominator, often by multiplying 3 by 5, but then adds the original numerators 1 and 2 to get 3/15. The fractions are not rewritten as equivalent fifteenths."
+    }
+   ]
+  },
+  {
+   "question": "33474",
+   "topic": "fraction of a fraction",
+   "kinds": [
+    {
+     "name": "Eating signals take away",
+     "means": "Chooses subtraction because something is eaten or taken, treating 1/3 as a third of the whole cake and not of Sally's piece. The reason is about removing 1/3 from 2/3, with no mention of finding what remains."
+    },
+    {
+     "name": "Finds the cake left over",
+     "means": "Subtracts in order to work out how much cake remains or is left, so answers a different question from how much was eaten."
+    },
+    {
+     "name": "Divides to take a part",
+     "means": "Uses division, 2/3 divided by 1/3, to find a third of the piece or Robert's share of the whole cake."
+    },
+    {
+     "name": "Adds the two fractions",
+     "means": "Puts 1/3 and 2/3 together by addition, as if combining the two amounts would give what was eaten."
+    }
+   ]
+  },
+  {
+   "question": "76870",
+   "topic": "sides of a regular polygon",
+   "kinds": [
+    {
+     "name": "Needs to see more shape",
+     "means": "Thinks the count cannot be found because the diagram shows only part of the polygon, such as two sides, or gives no side lengths. The reason rests on what is missing from the picture."
+    },
+    {
+     "name": "One angle cannot fix sides",
+     "means": "Thinks one interior angle is too little without the polygon's name, angle total or other angles, or says many numbers of sides are possible. Does not use the fact that all angles in a regular polygon are equal."
+    },
+    {
+     "name": "Wrong interior angle total",
+     "means": "Matches 144 to an incorrect angle sum, usually 720 for a pentagon or hexagon, often because 144 times 5 is 720. The method of sharing a total among the angles is there, but the total does not belong to that number of sides."
+    },
+    {
+     "name": "Polygon means fixed side count",
+     "means": "Treats the word polygon as naming a shape with one set number of sides, such as five or three, and answers from that without using the angle."
+    },
+    {
+     "name": "Judges sides from the picture",
+     "means": "Imagines or continues the drawn part into a whole shape and estimates the number of sides by eye, typically reaching 6, with no angle calculation."
+    }
+   ]
+  },
+  {
+   "question": "89443",
+   "topic": "subtracting negative numbers",
+   "kinds": [
+    {
+     "name": "Two negatives make everything positive",
+     "means": "The pupil applies a rule that two minus signs give a positive to the whole calculation or its result. They reach a positive answer, usually 13 from adding 8 and 5 or 3 from taking 5 from 8."
+    },
+    {
+     "name": "Adds sizes, keeps negative sign",
+     "means": "The pupil adds 8 and 5 because both numbers are negative or because of the subtraction, and gives -13. The second minus is not treated as turning the subtraction into an addition."
+    },
+    {
+     "name": "Works as positives, restores minus",
+     "means": "The pupil works out 8 take away 5 and then puts a minus sign on the 3 because the numbers were negative. The answer is right, but the method does not deal with subtracting a negative and fails in other cases."
+    }
+   ]
+  },
+  {
+   "question": "91695",
+   "topic": "Terms in linear sequences",
+   "kinds": [
+    {
+     "name": "Stops before pattern six",
+     "means": "The pupil sees that the patterns grow, usually by 4, but adds too few steps. Often they add one step to pattern 4 and give pattern 5 (22), or give an even smaller number such as 20."
+    },
+    {
+     "name": "Wrong step between patterns",
+     "means": "The pupil says the number of dots goes up by an amount other than 4, such as 3, 5 or 6."
+    },
+    {
+     "name": "No rule for the growth",
+     "means": "The pupil chooses a large number without using the step between patterns. They rely on its size, on the options given, or on multiplying numbers such as 6 by 6."
+    }
+   ]
+  },
+  {
+   "question": "104665",
+   "topic": "inverse proportion with workers",
+   "kinds": [
+    {
+     "name": "Treats inverse proportion as direct",
+     "means": "Thinks more people means more hours, so scales the time the same way as the number of people. Recognised by multiplying 192 by 4, or by dividing 192 by 3 and then multiplying by 12, to reach 768."
+    },
+    {
+     "name": "Divides time by original workers",
+     "means": "Divides 192 by 3 and stops at 64, taking this as the time for 12 people. The number 12 is not used, or the method is left unfinished."
+    }
+   ]
+  },
+  {
+   "question": "109465",
+   "topic": "probability scale and likelihood",
+   "kinds": [
+    {
+     "name": "Decimal looks like small chance",
+     "means": "Judges 0.9 as a low or tiny number in itself, or as near 0, so calls the event unlikely. The explanation stresses the size of the number and does not compare it properly with a half or with 1."
+    },
+    {
+     "name": "Anything short of 1 unlikely",
+     "means": "Argues from the ends of the scale only: it is above 0, so it can happen, but it is not 1, so it is unlikely. Does not use how near the value is to either end."
+    },
+    {
+     "name": "Wrong whole for the scale",
+     "means": "Measures 0.9 against a total other than 1, for example reads it as out of 10 or 100, as under 1 per cent, or compares it with larger whole numbers."
+    },
+    {
+     "name": "Near certain treated as certain",
+     "means": "Sees that 0.9 or 90 per cent is very high and so chooses certain. Does not keep certain for a probability of exactly 1."
+    }
+   ]
+  }
+ ],
+ "own": {},
+ "ready": {}
+}
