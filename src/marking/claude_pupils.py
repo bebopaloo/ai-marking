@@ -472,6 +472,53 @@ def play_rows(record: Record) -> list[str]:
     return rows
 
 
+def wrong_answers(record: Record, pupil: Pupil) -> int:
+    work = marked(record, pupil)
+    return agree(BY_ID[pupil.form], work.answers, work.correct)[:HOMEWORK].count(False)
+
+
+def later_checks(record: Record, table: Table) -> list[str]:
+    """Checks that the plan did not name before the run."""
+    pupils = {p.id: p for p in record.pupils}
+    alone = {p.id: wrong_answers(record, p) == 1 for p in record.pupils if p.player == CLAUDE}
+
+    def split(rows: list[Result]) -> str:
+        ideas = [r.found for r in rows if r.character != CARELESS]
+        slips = [r.found for r in rows if r.character == CARELESS]
+        return f"{sum(ideas)} of {len(ideas)} | {len(slips) - sum(slips)} of {len(slips)}"
+
+    rows = []
+    for way in (STRICT, WEIGHING, ANSWERS, WORKING):
+        now = table.pick(CLAUDE, way)
+        careful = [
+            r.model_copy(update={"found": pupils[r.pupil].cause == SLIP}) if alone[r.pupil] else r
+            for r in now
+        ]
+        found = sum(r.found for r in careful)
+        rows.append(f"| {way} | {split(now)} | {split(careful)} | {percent(found / len(careful))} |")
+    played = [marked(record, p) for p in record.pupils if p.player == CLAUDE]
+    played = [w for w in played if w.has_mistake()]
+
+    def share(name: str) -> str:
+        hits = [sum(agree(BY_ID[w.form], getattr(w, name), w.answers)[HOMEWORK:]) for w in played]
+        return percent(sum(hits) / (HOMEWORK * len(hits)))
+
+    return [
+        "## Checks added after the run",
+        "",
+        "For Claude's pupils: the ideas that each way finds, and the careless pupils that get a wrong idea.",
+        "The last three columns use one more rule: one wrong answer in three is always a slip.",
+        "",
+        "| Way | Ideas found | False ideas | Ideas, one more rule | False, one more rule | Cause found |",
+        "|---|---|---|---|---|---|",
+        *rows,
+        "",
+        f"Later answers that we predict if we know the true cause: {share('rule')}.",
+        f"If we always say the correct answer: {share('correct')}.",
+        "",
+    ]
+
+
 def render(record: Record) -> str:
     table = Table(record, results_of(record))
     loss, interval = table.loss(ANSWERS)
@@ -529,6 +576,7 @@ def render(record: Record) -> str:
             "|---|---|---|---|---|---|",
             *play_rows(record),
             "",
+            *later_checks(record, table),
         ]
     )
 

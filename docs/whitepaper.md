@@ -452,6 +452,35 @@ The earlier tests found the cause of a mistake after the homework. But the numbe
 
 **What this does not show.** Only our rules count, and real pupils have others. We chose the kinds of question, and most of them are easy to separate. The app does not use this yet.
 
+### Claude as pupils
+
+In the earlier tests, code played every pupil, and most pupils followed one rule every time. Real pupils are less regular. They use a wrong idea in one question, and remember the correct method in the next. So we let Claude play the pupils.
+
+**The test.** Claude played 89 pupils who each answered six questions of one kind. There is one pupil for each of our 63 wrong ideas, and 26 careless pupils who know the method but make slips. Claude got the idea in words and a character. It decided where the pupil uses the idea, and it wrote the working. Steady pupils followed their idea in 96% of the answers, mixed pupils in 72% and unsure pupils in 50%. Code played 89 regular pupils with the same causes. Then other Claude agents and code looked for the cause in three homework answers, and predicted three later answers. They did not know who played the pupil.
+
+| Way to find the cause | Regular pupils | Claude's pupils |
+|---|---|---|
+| Code: the rule must fit every answer | 83 of 89 (93%) | 46 of 88 (52%) |
+| Code: the most likely rule | 83 of 89 (93%) | 75 of 88 (85%) |
+| Claude, answers only | 87 of 89 (98%) | 75 of 88 (85%) |
+| Claude, answers and working | not tested | 80 of 88 (91%) |
+
+One of Claude's pupils had no wrong homework answer, so that pupil does not count.
+
+**This does not pass our rule.** With answers only, Claude finds the cause less often by 12.5 points (95% interval 4.6 to 20.5). We accepted a loss of 10 points. So our earlier results are probably too good for a real class.
+
+**A strict rule in code does not survive.** It finds almost every cause when a pupil is regular, and about half when a pupil is not. The other program asks which rule is most likely, and forgives an answer that does not fit. It does as well as Claude does with answers only.
+
+**The larger problem is a false idea, not a missed one.** Claude finds 59 of the 63 wrong ideas from the answers only. But it also gives a wrong idea to 9 of the 25 careless pupils. One pupil wrote 17 for the volume of a box of 3, 5 and 2 cm, after two correct answers. The working showed a slip in the last step. From the answer only, Claude named a wrong method.
+
+**The working can help.** With it, Claude gives a wrong idea to 5 careless pupils in place of 9. The gain over all the pupils is 5.7 points, but the interval includes zero (−1.1 to 12.5).
+
+**One wrong answer is not enough evidence.** After the run we tried one more rule: name a wrong idea only if at least two answers are wrong. Then no careless pupil gets a false idea, and Claude with answers only finds 92% of the causes. The price is 3 of the 59 real ideas. We found this rule with these same pupils, so it needs a test with new ones.
+
+**Even the true cause predicts only 65% of the later answers.** Claude with answers only predicts 61%. This is the score that a school can measure, because nobody knows the true cause for a real pupil. It also shows why a profile must say "often", and not "always".
+
+**What this does not show.** The same model played the pupils and read them, so both can share a wrong picture of a pupil. We chose the characters. Claude also played one idea differently from our rule. Only real pupils can answer the question. The app does not use this yet.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
@@ -471,6 +500,8 @@ For name the mistake or ask, we fixed the design, the pass rule and the code bef
 For the rules as code, we fixed the design and the pass rule before any Claude run. A trial of the code then showed that normal numbers give a doubt in only 15 of 168 cases. So we planned the doubt in half of the cases, left out one kind of question, and saved the new design before the run. Our program first refused three of Claude's lines, because it did not accept large powers or a count of true statements. We corrected the program and did not change Claude's rules. There was one run. Twelve of the 25 agents reported that they used one shell command to open their instructions, against the rule. The test with whole kinds of question and the program that asks again came after the main result.
 
 For the better homework questions, we fixed the design and the pass rule before any Claude run. We first measured with code that the largest possible gain was 12 points. That was against numbers drawn by code, which show 86%. Claude's normal questions are better than that, so the real room was only 7 points. One question was outside its limits, and its writer corrected it. A usage limit stopped the eight readers before they wrote an answer, and they then continued. There was one run. Seven of the 23 agents reported that they used one shell command to open their instructions, against the rule. The comparison of the names, and the search for better numbers in Claude's list, came after the main result.
+
+For Claude as pupils, we fixed the design and the pass rule before any Claude run. A trial with 17 pupils and other kinds of question came first. It showed that our code accepted 0.937 for 0.94, so we made the comparison exact. We did not change the instructions. There was one run, and no answer needed a correction. Three of the 20 agents reported that they used one shell command to open their instructions, against the rule. The rule about two wrong answers, and the share of later answers that the true cause predicts, came after the main result.
 
 ### Other lessons
 
@@ -496,6 +527,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Claude chooses well when it sees only an answer, but it asks too much when it sees the working. | Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time. |
 | Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing. | Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil. |
 | A homework question can hide a mistake, or give the same answer for two mistakes. | Let code check each question against the list of wrong rules before the homework. Use two questions where one cannot separate the rules. Then compare the causes with what real pupils say. |
+| A careless pupil can get the name of a wrong idea that they do not have. | Name an idea only with two or more wrong answers, and show the teacher the evidence. Count false ideas with real pupils: predict their next answers, and compare. |
 | Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set. | Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |

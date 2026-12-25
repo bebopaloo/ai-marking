@@ -145,3 +145,17 @@ def test_the_trial_uses_only_the_kinds_that_do_not_count():
     trial = cp.trial_record("test")
     assert {p.form for p in trial.pupils} == cp.LEFT_OUT
     assert not {p.form for p in trial.pupils} & {f.id for f in USED}
+
+
+def test_the_saved_run_still_gives_the_saved_report():
+    saved = Record.model_validate_json((cp.DATA / "claude.json").read_bytes())
+    report = (cp.ROOT / "docs" / "claude-pupils-report.md").read_text(encoding="utf-8")
+    assert cp.render(saved) == report
+
+
+def test_the_saved_jobs_use_the_questions_and_pupils_of_the_code():
+    saved, new = Record.model_validate_json((cp.DATA / "claude.json").read_bytes()), cp.new_record("test")
+    assert (saved.homework, saved.later) == (new.homework, new.later)
+    assert [(p.id, p.cause, p.character) for p in saved.pupils] == [
+        (p.id, p.cause, p.character) for p in new.pupils
+    ]

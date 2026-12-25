@@ -633,6 +633,21 @@ The careless pupils were correct in 61%. We did not change the instructions. The
 
 Limits: the same model plays the pupils and reads them. Our wrong ideas are well known. The app does not change.
 
+Results:
+
+- **The pass rule fails.** *Claude, answers only* finds 87 of 89 causes for regular pupils and 75 of 88 for Claude's pupils.
+  The loss is 12.5 points (interval 4.6 to 20.5), and the limit is 10.
+- *Code, strict:* 93% to 52%. *Code, weighing:* 93% to 85%. *Claude, answers and working:* 91% (+5.7 points on answers only, interval −1.1 to 12.5).
+- **The play:** steady pupils follow the idea in 96% of the answers, mixed 72%, unsure 50%. Careless pupils are correct in 61%.
+- **Most of the loss is with careless pupils.** *Claude, answers only* finds 59 of 63 ideas, but gives a false idea to 9 of 25 careless pupils.
+  With the working it is 5 of 25.
+- **Added later:** a rule that one wrong answer in three is always a slip. Then there is no false idea, and *Claude, answers only* finds 92%.
+  It loses 3 of the 59 ideas. This needs a test with new pupils.
+- **Later answers predicted:** *Claude, answers only* 61%, the true cause 65%, always correct 32%.
+- Claude played one idea differently from our rule (`nth_term`, *adds_step*). We kept that pupil.
+- Three of 20 agents used one shell command and reported it.
+- Code: `src/marking/claude_pupils.py`. Data: `data/claude-pupils`. Report: `docs/claude-pupils-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
