@@ -424,6 +424,55 @@ Results:
 - Code: `src/marking/rules.py` and `src/marking/follow_up.py`. Skill: `skills/ask-follow-up`. Data: `data/follow-up`. Report: `docs/follow-up-report.md`.
   The app did not change.
 
+### Kinds of mistake in real explanations (mark-34)
+
+Tim agreed to the download of `train.csv`, and to accept the rules on Kaggle.
+
+Facts from the Kaggle pages and the paper on the data (the *MAP* competition, 15 maths questions from Eedi):
+
+- **Licence:** the pages do not agree. The rules say CC BY-NC 4.0, and the data page says MIT. We follow the stricter one, the rules.
+- **Allowed use:** non-commercial only, which includes academic research and education.
+- **Sharing:** the rules do not let us give the data to a person or company that is not in the competition. They do not mention AI services.
+  A Claude run sends the text to Anthropic. Tim knows this, and chose to go on.
+- **Files:** `train.csv`, `test.csv` and a sample, 7.94 MB together. Columns: question, chosen option, explanation, category and kind of mistake.
+- **Real or not:** 38,095 explanations are from pupils and 14,368 are paraphrases by a model. The listed columns do not say which is which.
+  An expert could not tell them apart. So no result can claim to use the words of real pupils only.
+- **Labels:** trained raters gave each explanation one code. Where two raters coded the same text, Cohen's kappa was .70 to .90.
+
+Question: can Claude find the kinds of mistake in a set of explanations, without a list from us?
+
+Design, fixed before we see any data:
+
+1. For each question, code draws two sets of 80 explanations. Half of each set has a mistake that the raters named. Code removes texts that are
+   almost the same (60% of their groups of three letters), because a paraphrase and its source can be in different sets.
+2. One agent reads the first set, with the question and the chosen options. It writes its own list of at most six kinds of mistake.
+   It does not see the labels, their names or their number.
+3. A new agent sorts both sets with that list. It can also choose *correct* or *not clear*.
+4. Code pairs each of Claude's kinds with the label that it meets most often in the first set. Code then scores the second set. No AI judges another AI.
+5. A third agent sorts the second set with the raters' own names. Each name has a meaning in our words, from the table in the paper.
+   This shows what a ready list adds.
+
+**Main measure:** the share of the second set where the paired label is the raters' label.
+**Baseline:** code uses the chosen option only, and picks the most common label for that option in the first set.
+**Pass rule:** Claude's own list is at least 10 points better than the baseline, and the 95% interval (drawing whole questions again) stays above zero.
+We also report kappa next to the raters' .70 to .90, and which of the raters' kinds Claude did not find.
+
+Limits: the data and its labels have been public since 2025, so Claude may know them. The texts are typed, in maths only, and many are paraphrases.
+The data stays outside the repository. We save row numbers and what Claude wrote or chose, but no text and no label. The paper shows counts and our own invented examples, and no explanation from the data. The app does not change.
+
+Results:
+
+- **Claude's own list passes:** the same label as the raters for 83% of 1,200 texts, against 71% from the chosen option only. The gain is 12 points,
+  with an interval from 8 to 16. Kappa is 0.76 against 0.58.
+- **Claude's own list is as good as the raters' list:** 83% against 81%, interval −2 to +6. Code pairs the names of Claude's list first, which helps it.
+- **The gain is in the texts with no named mistake.** The option only gives a false name to 157 of 600, and Claude's list to 54. On the texts with a
+  named mistake, the option only is a little better: 86% against 83%.
+- **Not found:** `SwapDividend` (18 texts in the second set), `Firstterm` (6) and one `Incomplete` (1). Seven of Claude's 47 kinds pair with *not clear*.
+- **Added later:** with the usual share of mistakes, 83% against 64%, or 69% if the option learns from all other rows. Texts that repeat
+  have one label in 90% of cases.
+- Several agents used one shell command to list their folder, against the instructions. They reported it, and no label was in any folder.
+- Code: `src/marking/explanations.py`. Skill: `skills/find-mistakes`. Data: `data/real-explanations`. Report: `docs/real-explanations-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
@@ -434,7 +483,6 @@ Results:
   - It holds the option that the pupil chose, a code for each written answer, codes for blank and not reached, and the time on each screen.
   - It does not hold the pupil's own words or working. Only items from 2019 and before have codes for kinds of wrong answer.
   - Terms: non-commercial, educational and research use only, with attribution. No redistribution without permission from the IEA.
-- Real written explanations: 38,095 from pupils, with labels from trained raters, for 15 maths questions (the *MAP* competition on Kaggle). We did not
-  confirm the licence. The other 14,368 explanations in it are paraphrases that a model made.
+- Real written explanations in another subject, or from pupils whose texts are not public.
 - The teacher chooses a hint or a full correction.
 - Real scans of handwriting.

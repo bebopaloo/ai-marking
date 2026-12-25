@@ -2,7 +2,7 @@
 
 A short paper about a prototype. The prototype illustrates a possible solution and a route to build it. It does not prove that the approach works with real pupils.
 
-The prototype covers two Year 9 homeworks for one invented class: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it.
+The prototype covers two Year 9 homeworks for one invented class: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it. One separate test uses explanations by real pupils from a public data set, and the paper shows only its counts.
 
 ## 1. The problem
 
@@ -358,6 +358,28 @@ One homework in each subject holds too little evidence for a good profile. More 
 
 **What this does not show.** Real pupils do not use one wrong rule every time. A calculation with less regular pupils keeps most of the gain, but both questions then find fewer causes. We chose first answers that have more than one cause, and we do not know how often that happens in a real class. Our wrong rules are well known, so Claude has probably read about them. The test covers maths only, and the app does not use it yet.
 
+### Mistakes in real explanations
+
+Every pupil above is invented, and we wrote their mistakes. So we also tested Claude on the words of real pupils, with labels that other people gave.
+
+**The data.** The MAP data set holds typed explanations of 15 maths questions, from pupils on the Eedi platform. Each pupil chose an answer and wrote why. Trained raters named the mistake in each text, if there was one. Not every text is by a pupil: a model paraphrased 27% of them, and the file does not say which.
+
+**The test.** Can Claude find the kinds of mistake without a list from us? For each question, Claude read 80 explanations and wrote its own list. A new agent sorted 80 other explanations with that list. Half of the texts had a mistake that the raters named. Claude did not see the raters' labels. Code paired Claude's names with the raters' names on the first 80 texts, and scored the other 80. We compared this with a simple method that looks only at the answer that the pupil chose.
+
+| Sorted with | Same as the raters | Only texts with a named mistake |
+|---|---|---|
+| The chosen answer only | 71% | 86% |
+| Claude's own list | 83% | 83% |
+| The raters' list, used by Claude | 81% | 82% |
+
+**Claude's own list passes.** We decided before we saw the data that it must be at least 10 points better than the chosen answer. It is 12 points better, with a 95% interval from 8 to 16. It is about as good as the raters' own list: the difference is 2 points, with an interval from −2 to 6. Claude's list has some help, because code pairs its names with the raters' names first.
+
+**The gain is in what Claude does not say.** If a pupil has a known mistake, the wrong answer usually shows which one. Claude's list does not improve that. But a wrong answer does not always come from a known mistake. A pupil can choose 80 for a quarter of 20, and write only "I did it in my head". The simple method then names a mistake for 157 of the 600 texts that have none in the raters' labels. Claude does so for 54. A false name can send a pupil to the wrong lesson.
+
+**What Claude missed.** For 3 of the 15 questions, one of the raters' kinds has no match in Claude's list. The largest is in a division of a fraction. The raters separate pupils who swap the two numbers from pupils who flip the wrong one, and Claude put them together. Seven of Claude's 47 kinds have no name in the raters' list. Some can be real mistakes that the raters did not name, but we did not check that.
+
+**What this does not show.** The labels are not perfect. When the same text appears more than once for one answer, the labels agree in only 90% of cases. The data has been public since 2025, so Claude may have seen it. The texts are typed, short, and in maths only. The app does not use this test.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
@@ -369,6 +391,8 @@ For the profile we also fixed the instructions, the checks and the rule for the 
 For the new rule we fixed the design before the build, but not before we saw data. We already knew which pupils the comparison with the class picks. One of its four claims rested on only two answers, so we kept the limit of three answers as well. That removed the claim. Then two agents wrote the words in one run, and we did not tune the instructions.
 
 For the follow-up question we fixed the design and the pass rule first. A trial of the code, with other cases, then showed that a normal question often finds the cause. We kept the rule, and named five kinds of question to report as a group. Two of the 48 follow-up questions broke a number limit, and the agent corrected them once. The calculation with less regular pupils came after the main result.
+
+For the real explanations we fixed the design, the pass rule and the code before we had the data. We did not change them after that, except that the instructions for the sorting then named the files. There was one run. The counts of false names, the comparison of the two lists and the check of repeated texts came after the main result.
 
 ### Other lessons
 
@@ -391,6 +415,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | There are two homeworks, and only one long written question. Its invented answers are clearer than real ones. | Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test. |
 | A profile can present a match by chance as a habit of the pupil. The rule against this misses many habits. | Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
 | The pupils in the test of the follow-up question are code, and each one follows one rule. | Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named. |
+| Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set. | Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
 | Pupils' work is personal data about children, and UK GDPR applies. | Complete a data protection impact assessment before any real data. Set the lawful basis, retention, deletion, processor terms and where data goes. Remove names before marking. |
@@ -422,5 +447,7 @@ Claude helped with the design of the prototype. Claude agents wrote the code and
 A person made the decisions on the product and its rules. These include that the teacher releases the feedback and that pupils do not get the answer.
 
 ## Credits
+
+The real explanations are from [MAP – Charting Student Math Misunderstandings](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings) by King and others (Kaggle, 2025), with data from Eedi. Its rules set the licence [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). We used it for non-commercial research. This paper and the app contain none of its texts.
 
 The question topics follow maths and science units by [Oak National Academy](https://www.thenational.academy/), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). The questions are our own. The handwriting is our own code. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
