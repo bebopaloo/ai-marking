@@ -408,6 +408,22 @@ def perfect(cases: list[Case], numbers_of) -> float:
     return sum(separation(BY_ID[c.form], c.causes, numbers_of(c)) * len(c.causes) for c in cases) / total
 
 
+def irregular(cases: list[Case], second: dict[str, Numbers], keeps: float, slips: float) -> float:
+    """A perfect reader, when pupils are less regular. A pupil uses the wrong rule `keeps` of the time, and
+    is right otherwise. Any second answer can also hold a new slip, which tells the reader nothing."""
+    total = 0.0
+    for case in cases:
+        form = BY_ID[case.form]
+        right = pupil_answer(form, SLIP, second[case.id])
+        chance: dict[object, dict[str, float]] = {"a new slip": dict.fromkeys(case.causes, slips)}
+        for cause, answer in zip(case.causes, answers_to(form, case.causes, second[case.id]), strict=True):
+            for a, p in ((answer, keeps), (right, 1 - keeps)):
+                row = chance.setdefault(a, {})
+                row[cause] = row.get(cause, 0.0) + p * (1 - slips)
+        total += sum(max(row.values()) for row in chance.values())
+    return total / sum(len(c.causes) for c in cases)
+
+
 def drawn(cases: list[Case], seed: int = SEED) -> tuple[float, float]:
     """A perfect reader with a random question, and with the best of the random questions."""
     total, random_sum, best_sum = 0, 0.0, 0.0
@@ -448,10 +464,10 @@ def render(
         "The pupils are code. Each one has one hidden cause: a wrong rule, or a slip.",
         "",
         f"{len(cases)} cases hold {pupils} pupils. In a case, all give the same first answer.",
-        "A cause is found if the reader predicts all three of the pupil's next answers. Code checks this.",
+        "A cause is found if the reader predicts all three of the pupil's next answers. Code checks it.",
         "",
-        f"**Pass rule:** at least {100 * POINTS:.0f} points more than the practice question, with an interval "
-        f"above zero. The gain is {100 * gain:+.0f} points "
+        f"**Pass rule:** at least {100 * POINTS:.0f} points more than the practice question, with an "
+        f"interval above zero. The gain is {100 * gain:+.0f} points "
         f"(95% interval {100 * low:+.0f} to {100 * high:+.0f}). "
         f"The follow-up question {'passes' if passed else 'does not pass'}.",
         "",
@@ -496,6 +512,23 @@ def render(
                 total += 1
                 listed += pupil_answer(form, cause, numbers) in predicted
     text += [
+        "",
+        "## Less regular pupils (added after the main result)",
+        "",
+        "Code only. A perfect reader, when a pupil with a wrong rule does not always use it,",
+        "and when 1 in 10 second answers holds a new slip.",
+        "",
+        "| The pupil uses the wrong rule | Practice question | Follow-up question |",
+        "|---|---|---|",
+        *(
+            f"| {percent(keeps)} of the time | "
+            + " | ".join(
+                percent(irregular(cases, {c.id: second[arm, c.id] for c in cases}, keeps, 0.1))
+                for arm in ARMS
+            )
+            + " |"
+            for keeps in (1.0, 0.8, 0.6)
+        ),
         "",
         "## What the writer expected",
         "",

@@ -412,6 +412,18 @@ Design, fixed before the first run:
   Five forms leave more doubt after a random question (46% to 86%): *subtract*, *largest decimal*, *ratio*, *mean* and *significant figures*. We report them
   as a separate group. With 15 cases, that result is only a hint.
 
+Results:
+
+- **The follow-up question passes, but only just:** the cause is found for 141 of 146 pupils (97%), against 125 (86%) with the practice question. The gain
+  is 11 points, with an interval from 7 to 16. With no extra question it is 46 (32%).
+- **Why:** 18 of the 48 practice questions copy the feature that causes the doubt, so two causes again give one answer. No follow-up question does.
+- **Five doubtful forms:** 44 of 47 pupils against 33 of 47.
+- **Claude's own causes:** it predicted the second answer of 96 of the 98 pupils with a wrong rule, without our list.
+- **Correction:** two follow-up questions broke a number limit, and the agent corrected them once. Without those two cases the gain is also 11 points.
+- **Added later, code only:** if a pupil uses the wrong rule 80% of the time, a perfect reader finds 81% against 72%.
+- Code: `src/marking/rules.py` and `src/marking/follow_up.py`. Skill: `skills/ask-follow-up`. Data: `data/follow-up`. Report: `docs/follow-up-report.md`.
+  The app did not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.

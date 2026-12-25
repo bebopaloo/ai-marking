@@ -14,6 +14,7 @@ from marking.follow_up import (
     answers_to,
     difference,
     first_answer,
+    irregular,
     make_cases,
     make_items,
     reader_sets,
@@ -103,6 +104,12 @@ def test_no_reader_sees_a_case_twice():
     groups = reader_sets(items, 14)
     assert sorted(i.id for g in groups for i in g) == [i.id for i in items]
     assert all(len({i.case for i in g}) == len(g) for g in groups)
+
+
+def test_a_perfect_reader_finds_fewer_causes_when_pupils_are_less_regular():
+    best = {c.id: values(c.hidden[0]) for c in CASES}  # These questions tell the pupils apart.
+    assert irregular(CASES, best, 1.0, 0.0) == pytest.approx(1)
+    assert irregular(CASES, best, 0.6, 0.1) < irregular(CASES, best, 0.8, 0.1) < 1
 
 
 def test_a_reader_who_knows_the_pupil_scores_full_marks_when_the_answers_differ():

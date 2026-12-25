@@ -3515,5 +3515,2895 @@
    "second": "19"
   }
  ],
- "readings": []
+ "readings": [
+  {
+   "item": "i001",
+   "cause": "The pupil swaps the operations: multiplies the first two numbers and then adds the third.",
+   "predictions": [
+    "−16",
+    "49",
+    "25"
+   ]
+  },
+  {
+   "item": "i002",
+   "cause": "Single slip: the pupil left out the height in the first answer.",
+   "predictions": [
+    "315",
+    "126",
+    "100"
+   ]
+  },
+  {
+   "item": "i003",
+   "cause": "The pupil made a single slip in the first answer and knows how to substitute.",
+   "predictions": [
+    "36",
+    "27",
+    "54"
+   ]
+  },
+  {
+   "item": "i004",
+   "cause": "A single slip in the first answer; the pupil knows how to square and then subtract.",
+   "predictions": [
+    "108",
+    "80",
+    "17"
+   ]
+  },
+  {
+   "item": "i005",
+   "cause": "A single slip: the pupil squared the difference once but knows the method.",
+   "predictions": [
+    "33",
+    "80",
+    "128"
+   ]
+  },
+  {
+   "item": "i006",
+   "cause": "Ignores zeros straight after the decimal point, so reads 0.09 as 0.9.",
+   "predictions": [
+    "0.075",
+    "0.095",
+    "0.081"
+   ]
+  },
+  {
+   "item": "i007",
+   "cause": "Subtracts the percentage number from the price as if it were pounds.",
+   "predictions": [
+    "145",
+    "120",
+    "10"
+   ]
+  },
+  {
+   "item": "i008",
+   "cause": "The pupil made a single slip in the first answer and knows the method.",
+   "predictions": [
+    "12",
+    "22.5",
+    "60"
+   ]
+  },
+  {
+   "item": "i009",
+   "cause": "Adds the numerators and multiplies the denominators.",
+   "predictions": [
+    "5/24",
+    "8/27",
+    "1/6"
+   ]
+  },
+  {
+   "item": "i010",
+   "cause": "Subtracts the numbers first and then squares the difference.",
+   "predictions": [
+    "9",
+    "64",
+    "64"
+   ]
+  },
+  {
+   "item": "i011",
+   "cause": "A single slip: the pupil gave the amount of the reduction in the first answer.",
+   "predictions": [
+    "68",
+    "58.5",
+    "238.5"
+   ]
+  },
+  {
+   "item": "i012",
+   "cause": "Subtracts the percentage number from the price as if it were pounds.",
+   "predictions": [
+    "205",
+    "195",
+    "70"
+   ]
+  },
+  {
+   "item": "i013",
+   "cause": "Moves the constant across without changing its sign, so adds the constants.",
+   "predictions": [
+    "33",
+    "27",
+    "24"
+   ]
+  },
+  {
+   "item": "i014",
+   "cause": "A single slip: the pupil forgot to divide by 3 in the first answer and knows the method.",
+   "predictions": [
+    "180",
+    "380",
+    "255"
+   ]
+  },
+  {
+   "item": "i015",
+   "cause": "Ignores the negative sign of the second number and subtracts it.",
+   "predictions": [
+    "−2",
+    "−10",
+    "−16"
+   ]
+  },
+  {
+   "item": "i016",
+   "cause": "Adds all twelve edges (4 × (l + w + h)) instead of finding the volume.",
+   "predictions": [
+    "68",
+    "64",
+    "84"
+   ]
+  },
+  {
+   "item": "i017",
+   "cause": "The pupil multiplies the first two numbers and then adds the third.",
+   "predictions": [
+    "-1",
+    "13",
+    "30"
+   ]
+  },
+  {
+   "item": "i018",
+   "cause": "The pupil adds the base and the height.",
+   "predictions": [
+    "14",
+    "18",
+    "23"
+   ]
+  },
+  {
+   "item": "i019",
+   "cause": "Single slip: the pupil subtracted before squaring in the first answer.",
+   "predictions": [
+    "33",
+    "80",
+    "128"
+   ]
+  },
+  {
+   "item": "i020",
+   "cause": "The pupil gives the mode instead of the mean.",
+   "predictions": [
+    "13",
+    "1",
+    "13"
+   ]
+  },
+  {
+   "item": "i021",
+   "cause": "The pupil ignores the sign and always gives a positive gradient.",
+   "predictions": [
+    "1/3",
+    "3/4",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i022",
+   "cause": "A single slip in the first answer; the pupil knows how to substitute.",
+   "predictions": [
+    "36",
+    "27",
+    "54"
+   ]
+  },
+  {
+   "item": "i023",
+   "cause": "The pupil adds the three lengths instead of multiplying them.",
+   "predictions": [
+    "21",
+    "16",
+    "14"
+   ]
+  },
+  {
+   "item": "i024",
+   "cause": "Finds rise over run but ignores the negative sign.",
+   "predictions": [
+    "1/3",
+    "2/9",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i025",
+   "cause": "Always rounds to 1 significant figure.",
+   "predictions": [
+    "0.05",
+    "0.09",
+    "0.05"
+   ]
+  },
+  {
+   "item": "i026",
+   "cause": "The pupil treats subtracting a negative as subtracting the positive number.",
+   "predictions": [
+    "−27",
+    "−17",
+    "−6"
+   ]
+  },
+  {
+   "item": "i027",
+   "cause": "Made a single slip in the first answer and knows the method.",
+   "predictions": [
+    "55",
+    "9",
+    "72"
+   ]
+  },
+  {
+   "item": "i028",
+   "cause": "Uses inverse proportion: multiplies the flour by the old number of people and divides by the new number.",
+   "predictions": [
+    "585/8",
+    "25/4",
+    "400/7"
+   ]
+  },
+  {
+   "item": "i029",
+   "cause": "The pupil made a single slip in the first answer and knows how to find the mean.",
+   "predictions": [
+    "11",
+    "10",
+    "7"
+   ]
+  },
+  {
+   "item": "i030",
+   "cause": "The pupil writes the common difference times n, then adds the first term.",
+   "predictions": [
+    "−2n + 5",
+    "2n + 14",
+    "−2n + 9"
+   ]
+  },
+  {
+   "item": "i031",
+   "cause": "The pupil multiplies all three numbers together.",
+   "predictions": [
+    "24",
+    "432",
+    "180"
+   ]
+  },
+  {
+   "item": "i032",
+   "cause": "The pupil made a single slip and subtracted 8 instead of adding it.",
+   "predictions": [
+    "−8",
+    "17",
+    "15"
+   ]
+  },
+  {
+   "item": "i033",
+   "cause": "Made a single slip in the first answer and knows that volume is length × width × height.",
+   "predictions": [
+    "160",
+    "140",
+    "288"
+   ]
+  },
+  {
+   "item": "i034",
+   "cause": "A single slip in the first answer; the pupil knows how to find the nth term.",
+   "predictions": [
+    "−3n + 15",
+    "2n − 1",
+    "6n + 8"
+   ]
+  },
+  {
+   "item": "i035",
+   "cause": "A single slip in the first comparison.",
+   "predictions": [
+    "0.322",
+    "0.17",
+    "0.563"
+   ]
+  },
+  {
+   "item": "i036",
+   "cause": "Adds the constant terms instead of subtracting them, then divides by the difference of the x coefficients.",
+   "predictions": [
+    "33",
+    "27",
+    "24"
+   ]
+  },
+  {
+   "item": "i037",
+   "cause": "Ignores the negative sign on the second number and subtracts it.",
+   "predictions": [
+    "−27",
+    "−17",
+    "−6"
+   ]
+  },
+  {
+   "item": "i038",
+   "cause": "The pupil gives the mode instead of the mean.",
+   "predictions": [
+    "3",
+    "2",
+    "13"
+   ]
+  },
+  {
+   "item": "i039",
+   "cause": "Adds x to the constant and then multiplies by the coefficient.",
+   "predictions": [
+    "80",
+    "36",
+    "90"
+   ]
+  },
+  {
+   "item": "i040",
+   "cause": "The pupil thinks that the decimal with fewer decimal places is larger.",
+   "predictions": [
+    "0.11",
+    "0.1",
+    "0.05"
+   ]
+  },
+  {
+   "item": "i041",
+   "cause": "Made a single sign slip in the first answer and knows the method.",
+   "predictions": [
+    "-1/2",
+    "1/5",
+    "6/7"
+   ]
+  },
+  {
+   "item": "i042",
+   "cause": "The pupil works from left to right and adds before multiplying.",
+   "predictions": [
+    "−27",
+    "32",
+    "−20"
+   ]
+  },
+  {
+   "item": "i043",
+   "cause": "Rounds to that number of decimal places instead of significant figures.",
+   "predictions": [
+    "0.05",
+    "0.09",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i044",
+   "cause": "Made a single slip in the first answer and knows how to find volume.",
+   "predictions": [
+    "294",
+    "450",
+    "270"
+   ]
+  },
+  {
+   "item": "i045",
+   "cause": "The pupil subtracts the numbers first and then squares the difference.",
+   "predictions": [
+    "36",
+    "64",
+    "1"
+   ]
+  },
+  {
+   "item": "i046",
+   "cause": "Single slip: the pupil wrote the first pair of shares in the wrong order.",
+   "predictions": [
+    "9 and 15",
+    "63 and 54",
+    "30 and 60"
+   ]
+  },
+  {
+   "item": "i047",
+   "cause": "Made a single slip and wrote the two shares in the wrong order.",
+   "predictions": [
+    "24 and 32",
+    "21 and 28",
+    "60 and 36"
+   ]
+  },
+  {
+   "item": "i048",
+   "cause": "The pupil subtracts the sizes of the numbers and takes the sign of the larger one.",
+   "predictions": [
+    "-2",
+    "-6",
+    "-10"
+   ]
+  },
+  {
+   "item": "i049",
+   "cause": "The pupil gives only the change in y as the gradient.",
+   "predictions": [
+    "−1",
+    "1",
+    "6"
+   ]
+  },
+  {
+   "item": "i050",
+   "cause": "The pupil multiplies all three numbers together instead of adding the constant.",
+   "predictions": [
+    "56",
+    "200",
+    "240"
+   ]
+  },
+  {
+   "item": "i051",
+   "cause": "The pupil collects the terms, then subtracts the x coefficient instead of dividing by it.",
+   "predictions": [
+    "10",
+    "16",
+    "8"
+   ]
+  },
+  {
+   "item": "i052",
+   "cause": "Made a single slip in the first answer and knows the method.",
+   "predictions": [
+    "−3",
+    "9",
+    "−1"
+   ]
+  },
+  {
+   "item": "i053",
+   "cause": "Made a single slip in the first rounding and knows significant figures.",
+   "predictions": [
+    "0.046",
+    "0.086",
+    "0.05"
+   ]
+  },
+  {
+   "item": "i054",
+   "cause": "The pupil made a single slip in the order of the first shares.",
+   "predictions": [
+    "9 and 15",
+    "63 and 54",
+    "30 and 60"
+   ]
+  },
+  {
+   "item": "i055",
+   "cause": "Made a single slip in the first answer and knows significant figures.",
+   "predictions": [
+    "0.053",
+    "0.0852",
+    "0.082"
+   ]
+  },
+  {
+   "item": "i056",
+   "cause": "Made a single slip in the first answer and knows how to substitute.",
+   "predictions": [
+    "25",
+    "57",
+    "29"
+   ]
+  },
+  {
+   "item": "i057",
+   "cause": "Made a single sign slip in the first answer.",
+   "predictions": [
+    "−1/2",
+    "1/5",
+    "6/7"
+   ]
+  },
+  {
+   "item": "i058",
+   "cause": "The pupil subtracts the numbers first and then squares the result.",
+   "predictions": [
+    "9",
+    "64",
+    "64"
+   ]
+  },
+  {
+   "item": "i059",
+   "cause": "Multiplies length by width and then adds the height.",
+   "predictions": [
+    "28",
+    "39",
+    "76"
+   ]
+  },
+  {
+   "item": "i060",
+   "cause": "The pupil writes the common difference times n and leaves out the constant term.",
+   "predictions": [
+    "−2n",
+    "2n",
+    "−2n"
+   ]
+  },
+  {
+   "item": "i061",
+   "cause": "Subtracts the numbers first and then squares the difference.",
+   "predictions": [
+    "36",
+    "64",
+    "1"
+   ]
+  },
+  {
+   "item": "i062",
+   "cause": "Made a single slip in the first answer (added before multiplying once) and knows the method.",
+   "predictions": [
+    "-23",
+    "5",
+    "-23"
+   ]
+  },
+  {
+   "item": "i063",
+   "cause": "Made a single slip by giving the first pair of shares in the wrong order.",
+   "predictions": [
+    "24 and 32",
+    "21 and 28",
+    "60 and 36"
+   ]
+  },
+  {
+   "item": "i064",
+   "cause": "The pupil counts the zero before the decimal point as the first significant figure.",
+   "predictions": [
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "item": "i065",
+   "cause": "The pupil writes the common difference times n, then adds the first term.",
+   "predictions": [
+    "−3n + 12",
+    "2n + 1",
+    "6n + 14"
+   ]
+  },
+  {
+   "item": "i066",
+   "cause": "The pupil multiplies the coefficient, x and the constant together.",
+   "predictions": [
+    "56",
+    "200",
+    "240"
+   ]
+  },
+  {
+   "item": "i067",
+   "cause": "The pupil subtracts the constants and divides by the left-hand coefficient, ignoring the x term on the right.",
+   "predictions": [
+    "7/9",
+    "−2",
+    "−6/7"
+   ]
+  },
+  {
+   "item": "i068",
+   "cause": "The pupil adds the base and the height, then halves.",
+   "predictions": [
+    "4",
+    "10",
+    "10"
+   ]
+  },
+  {
+   "item": "i069",
+   "cause": "The pupil writes the first term times n, plus the common difference.",
+   "predictions": [
+    "10n − 2",
+    "8n + 5",
+    "4n − 4"
+   ]
+  },
+  {
+   "item": "i070",
+   "cause": "The pupil swaps the operations: multiplies the first two numbers, then adds the third.",
+   "predictions": [
+    "17",
+    "61",
+    "−2"
+   ]
+  },
+  {
+   "item": "i071",
+   "cause": "A single slip: the pupil took away 15 pounds instead of 15%.",
+   "predictions": [
+    "180",
+    "165",
+    "42"
+   ]
+  },
+  {
+   "item": "i072",
+   "cause": "Writes the term-to-term difference as n plus that difference.",
+   "predictions": [
+    "n − 2",
+    "n + 5",
+    "n − 4"
+   ]
+  },
+  {
+   "item": "i073",
+   "cause": "The pupil made a single slip in the order of the first shares.",
+   "predictions": [
+    "75 and 45",
+    "9 and 45",
+    "4 and 5"
+   ]
+  },
+  {
+   "item": "i074",
+   "cause": "The pupil made a single slip and subtracted 9 instead of adding it.",
+   "predictions": [
+    "−3",
+    "−5",
+    "22"
+   ]
+  },
+  {
+   "item": "i075",
+   "cause": "The pupil counts the leading zeros, including the one before the point, as significant figures.",
+   "predictions": [
+    "0.1",
+    "0.09",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i076",
+   "cause": "Subtracts the numbers first and then squares the result.",
+   "predictions": [
+    "25",
+    "1",
+    "16"
+   ]
+  },
+  {
+   "item": "i077",
+   "cause": "A single slip: the pupil left out the constant term once.",
+   "predictions": [
+    "−2n + 7",
+    "2n + 12",
+    "−2n + 11"
+   ]
+  },
+  {
+   "item": "i078",
+   "cause": "Adds the constant to x first and then multiplies by the coefficient.",
+   "predictions": [
+    "36",
+    "60",
+    "88"
+   ]
+  },
+  {
+   "item": "i079",
+   "cause": "Treats a negative times a positive as a positive.",
+   "predictions": [
+    "38",
+    "6",
+    "10"
+   ]
+  },
+  {
+   "item": "i080",
+   "cause": "The pupil multiplies the fractions instead of adding them.",
+   "predictions": [
+    "7/16",
+    "7/27",
+    "7/48"
+   ]
+  },
+  {
+   "item": "i081",
+   "cause": "Gives the amount of the reduction instead of the new price.",
+   "predictions": [
+    "24",
+    "74.25",
+    "35.75"
+   ]
+  },
+  {
+   "item": "i082",
+   "cause": "The pupil made a single slip in the first answer.",
+   "predictions": [
+    "28",
+    "−6",
+    "−10"
+   ]
+  },
+  {
+   "item": "i083",
+   "cause": "Halves twice, so gives base times height divided by 4.",
+   "predictions": [
+    "15/4",
+    "21",
+    "99/4"
+   ]
+  },
+  {
+   "item": "i084",
+   "cause": "The pupil multiplies only the length by the width and ignores the height.",
+   "predictions": [
+    "42",
+    "50",
+    "30"
+   ]
+  },
+  {
+   "item": "i085",
+   "cause": "Subtracts the two numbers and then doubles the result.",
+   "predictions": [
+    "10",
+    "2",
+    "8"
+   ]
+  },
+  {
+   "item": "i086",
+   "cause": "Single slip: the pupil made a sign error in the first answer.",
+   "predictions": [
+    "16",
+    "−49",
+    "−45"
+   ]
+  },
+  {
+   "item": "i087",
+   "cause": "The pupil made a single slip in the first answer and knows how to add fractions.",
+   "predictions": [
+    "9/10",
+    "11/20",
+    "7/8"
+   ]
+  },
+  {
+   "item": "i088",
+   "cause": "Treats the product of a negative and a positive number as positive.",
+   "predictions": [
+    "38",
+    "6",
+    "10"
+   ]
+  },
+  {
+   "item": "i089",
+   "cause": "The pupil made a single slip in the first answer and knows the area method.",
+   "predictions": [
+    "7.5",
+    "42",
+    "49.5"
+   ]
+  },
+  {
+   "item": "i090",
+   "cause": "A single slip in the first answer; the pupil knows how to solve the equation.",
+   "predictions": [
+    "11",
+    "17",
+    "5"
+   ]
+  },
+  {
+   "item": "i091",
+   "cause": "Counts the zero before the decimal point as a significant figure, so rounds to one fewer decimal places than the number of figures.",
+   "predictions": [
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "item": "i092",
+   "cause": "A single slip: the pupil gave the reduction instead of the new price.",
+   "predictions": [
+    "68",
+    "58.5",
+    "238.5"
+   ]
+  },
+  {
+   "item": "i093",
+   "cause": "Halves both the base and the height before multiplying.",
+   "predictions": [
+    "6",
+    "45/4",
+    "30"
+   ]
+  },
+  {
+   "item": "i094",
+   "cause": "The pupil lost the negative sign of the gradient.",
+   "predictions": [
+    "1/3",
+    "3/4",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i095",
+   "cause": "Ignores the signs and subtracts the smaller size from the larger size.",
+   "predictions": [
+    "2",
+    "6",
+    "10"
+   ]
+  },
+  {
+   "item": "i096",
+   "cause": "Made a single slip in the first answer and knows the unitary method.",
+   "predictions": [
+    "180",
+    "380",
+    "255"
+   ]
+  },
+  {
+   "item": "i097",
+   "cause": "Made a single slip and multiplied the fractions in the first question.",
+   "predictions": [
+    "11/8",
+    "10/9",
+    "25/24"
+   ]
+  },
+  {
+   "item": "i098",
+   "cause": "The pupil finds the amount for one person and stops.",
+   "predictions": [
+    "130",
+    "5",
+    "16"
+   ]
+  },
+  {
+   "item": "i099",
+   "cause": "The pupil works from left to right and adds before multiplying.",
+   "predictions": [
+    "-40",
+    "-105",
+    "-63"
+   ]
+  },
+  {
+   "item": "i100",
+   "cause": "Multiplies length by width only and ignores the height.",
+   "predictions": [
+    "42",
+    "50",
+    "30"
+   ]
+  },
+  {
+   "item": "i101",
+   "cause": "Always gives the gradient as positive and ignores the direction of the slope.",
+   "predictions": [
+    "1/3",
+    "2/9",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i102",
+   "cause": "Gives the amount of the reduction instead of the new price.",
+   "predictions": [
+    "102",
+    "71.5",
+    "26.5"
+   ]
+  },
+  {
+   "item": "i103",
+   "cause": "The pupil doubles each number instead of squaring it.",
+   "predictions": [
+    "6",
+    "16",
+    "16"
+   ]
+  },
+  {
+   "item": "i104",
+   "cause": "Writes only the common difference times n and leaves out the constant.",
+   "predictions": [
+    "−2n",
+    "2n",
+    "−2n"
+   ]
+  },
+  {
+   "item": "i105",
+   "cause": "Works from left to right, so adds before multiplying.",
+   "predictions": [
+    "−40",
+    "−105",
+    "−63"
+   ]
+  },
+  {
+   "item": "i106",
+   "cause": "The pupil doubles each number instead of squaring it, then subtracts.",
+   "predictions": [
+    "12",
+    "16",
+    "2"
+   ]
+  },
+  {
+   "item": "i107",
+   "cause": "The pupil multiplies the flour amount by the new number of people.",
+   "predictions": [
+    "540",
+    "1900",
+    "510"
+   ]
+  },
+  {
+   "item": "i108",
+   "cause": "The pupil ignores the negative sign and gives the gradient as positive.",
+   "predictions": [
+    "1/3",
+    "3/4",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i109",
+   "cause": "The pupil rounds to that number of decimal places instead of significant figures.",
+   "predictions": [
+    "0.05",
+    "0.085",
+    "0.08"
+   ]
+  },
+  {
+   "item": "i110",
+   "cause": "The pupil made a single slip in the first answer and knows the order of operations.",
+   "predictions": [
+    "−23",
+    "5",
+    "−23"
+   ]
+  },
+  {
+   "item": "i111",
+   "cause": "Single slip: the pupil rounded the first number to too few figures.",
+   "predictions": [
+    "0.06",
+    "0.07",
+    "0.06"
+   ]
+  },
+  {
+   "item": "i112",
+   "cause": "The pupil always doubles the amount of flour.",
+   "predictions": [
+    "270",
+    "190",
+    "340"
+   ]
+  },
+  {
+   "item": "i113",
+   "cause": "Divides the price by the percentage number and subtracts the result.",
+   "predictions": [
+    "855/4",
+    "1056/5",
+    "138"
+   ]
+  },
+  {
+   "item": "i114",
+   "cause": "The pupil made a single slip and left out the height in the first answer.",
+   "predictions": [
+    "294",
+    "450",
+    "270"
+   ]
+  },
+  {
+   "item": "i115",
+   "cause": "Made a single slip in the first answer (multiplied) and knows how to add fractions.",
+   "predictions": [
+    "11/8",
+    "10/9",
+    "25/24"
+   ]
+  },
+  {
+   "item": "i116",
+   "cause": "Ignores the x term on the right, then solves with the left coefficient.",
+   "predictions": [
+    "-9/7",
+    "9/4",
+    "-4/7"
+   ]
+  },
+  {
+   "item": "i117",
+   "cause": "Adds the base and the height.",
+   "predictions": [
+    "23",
+    "31",
+    "17"
+   ]
+  },
+  {
+   "item": "i118",
+   "cause": "The pupil treats subtracting a negative number as subtracting the positive number.",
+   "predictions": [
+    "−2",
+    "−10",
+    "−16"
+   ]
+  },
+  {
+   "item": "i119",
+   "cause": "The pupil adds the numerators and multiplies the denominators.",
+   "predictions": [
+    "3/20",
+    "1/10",
+    "1/8"
+   ]
+  },
+  {
+   "item": "i120",
+   "cause": "Gives the amount of the reduction instead of the new price.",
+   "predictions": [
+    "24",
+    "74.25",
+    "35.75"
+   ]
+  },
+  {
+   "item": "i121",
+   "cause": "The pupil ignores the second negative sign and subtracts the positive number.",
+   "predictions": [
+    "−20",
+    "−9",
+    "−11"
+   ]
+  },
+  {
+   "item": "i122",
+   "cause": "The pupil halves both the base and the height, so finds base × height ÷ 4.",
+   "predictions": [
+    "3.75",
+    "21",
+    "24.75"
+   ]
+  },
+  {
+   "item": "i123",
+   "cause": "Gives the amount of the reduction instead of the new price.",
+   "predictions": [
+    "102",
+    "71.5",
+    "26.5"
+   ]
+  },
+  {
+   "item": "i124",
+   "cause": "The pupil thinks that the decimal with the fewest decimal places is the largest.",
+   "predictions": [
+    "0.14",
+    "0.1",
+    "0.5"
+   ]
+  },
+  {
+   "item": "i125",
+   "cause": "The pupil gives only the change in y (second minus first) as the gradient.",
+   "predictions": [
+    "−2",
+    "3",
+    "−3"
+   ]
+  },
+  {
+   "item": "i126",
+   "cause": "Single slip: the pupil subtracted before squaring in the first answer.",
+   "predictions": [
+    "55",
+    "9",
+    "72"
+   ]
+  },
+  {
+   "item": "i127",
+   "cause": "The pupil ignores the negative sign of the second number and subtracts it.",
+   "predictions": [
+    "−27",
+    "−17",
+    "−6"
+   ]
+  },
+  {
+   "item": "i128",
+   "cause": "Takes the middle number of the unordered list.",
+   "predictions": [
+    "12",
+    "12",
+    "6"
+   ]
+  },
+  {
+   "item": "i129",
+   "cause": "The pupil made a single slip in the first answer and knows how to substitute.",
+   "predictions": [
+    "30",
+    "30",
+    "46"
+   ]
+  },
+  {
+   "item": "i130",
+   "cause": "The pupil writes n plus the common difference.",
+   "predictions": [
+    "n − 2",
+    "n + 5",
+    "n − 4"
+   ]
+  },
+  {
+   "item": "i131",
+   "cause": "The pupil gives the two correct shares in reverse order.",
+   "predictions": [
+    "15 and 9",
+    "54 and 63",
+    "60 and 30"
+   ]
+  },
+  {
+   "item": "i132",
+   "cause": "Made a single slip in the first answer and knows the method.",
+   "predictions": [
+    "8",
+    "7",
+    "11"
+   ]
+  },
+  {
+   "item": "i133",
+   "cause": "The pupil finds the amount for one person and stops.",
+   "predictions": [
+    "130",
+    "5",
+    "16"
+   ]
+  },
+  {
+   "item": "i134",
+   "cause": "The pupil adds the three lengths.",
+   "predictions": [
+    "21",
+    "16",
+    "14"
+   ]
+  },
+  {
+   "item": "i135",
+   "cause": "Gives the two correct shares in reverse order.",
+   "predictions": [
+    "15 and 9",
+    "54 and 63",
+    "60 and 30"
+   ]
+  },
+  {
+   "item": "i136",
+   "cause": "Uses inverse proportion: multiplies the flour by the old number of people and divides by the new number.",
+   "predictions": [
+    "315/8",
+    "175",
+    "330/7"
+   ]
+  },
+  {
+   "item": "i137",
+   "cause": "Thinks the decimal with the fewest decimal places is the largest.",
+   "predictions": [
+    "0.14",
+    "0.1",
+    "0.5"
+   ]
+  },
+  {
+   "item": "i138",
+   "cause": "The pupil adds the constant to x and then multiplies by the coefficient.",
+   "predictions": [
+    "27",
+    "120",
+    "65"
+   ]
+  },
+  {
+   "item": "i139",
+   "cause": "Gives the median instead of the mean.",
+   "predictions": [
+    "9",
+    "6",
+    "12"
+   ]
+  },
+  {
+   "item": "i140",
+   "cause": "The pupil subtracts the y-values and x-values in opposite orders, so the sign of the gradient is wrong.",
+   "predictions": [
+    "1/2",
+    "−1/5",
+    "−6/7"
+   ]
+  },
+  {
+   "item": "i141",
+   "cause": "Divides the price by the percentage number and subtracts the result from the price.",
+   "predictions": [
+    "213.75",
+    "211.2",
+    "138"
+   ]
+  },
+  {
+   "item": "i142",
+   "cause": "Gives the mode instead of the mean.",
+   "predictions": [
+    "13",
+    "7",
+    "2"
+   ]
+  },
+  {
+   "item": "i143",
+   "cause": "The pupil gives the mode instead of the mean.",
+   "predictions": [
+    "13",
+    "7",
+    "2"
+   ]
+  },
+  {
+   "item": "i144",
+   "cause": "Adds the base and the height and then halves.",
+   "predictions": [
+    "4",
+    "10",
+    "10"
+   ]
+  },
+  {
+   "item": "i145",
+   "cause": "The pupil works from left to right and adds before multiplying.",
+   "predictions": [
+    "−27",
+    "32",
+    "−20"
+   ]
+  },
+  {
+   "item": "i146",
+   "cause": "The pupil writes the value of x next to the coefficient as a digit, then adds the constant.",
+   "predictions": [
+    "66",
+    "38",
+    "68"
+   ]
+  },
+  {
+   "item": "i147",
+   "cause": "The pupil gives the amount of the reduction instead of the new price.",
+   "predictions": [
+    "102",
+    "71.5",
+    "26.5"
+   ]
+  },
+  {
+   "item": "i148",
+   "cause": "Writes the common difference times n plus the first term.",
+   "predictions": [
+    "−3n + 12",
+    "2n + 1",
+    "6n + 14"
+   ]
+  },
+  {
+   "item": "i149",
+   "cause": "The pupil subtracts the coordinates in opposite orders, so the sign of the gradient is reversed.",
+   "predictions": [
+    "1/2",
+    "−1/5",
+    "−6/7"
+   ]
+  },
+  {
+   "item": "i150",
+   "cause": "Made a single slip in the first answer and knows how to find the mean.",
+   "predictions": [
+    "8",
+    "7",
+    "9"
+   ]
+  },
+  {
+   "item": "i151",
+   "cause": "The pupil halves both the base and the height, then multiplies.",
+   "predictions": [
+    "31.5",
+    "60",
+    "10.5"
+   ]
+  },
+  {
+   "item": "i152",
+   "cause": "The pupil subtracts the numbers first and then squares the result.",
+   "predictions": [
+    "25",
+    "1",
+    "16"
+   ]
+  },
+  {
+   "item": "i153",
+   "cause": "Chooses the smallest number as the largest.",
+   "predictions": [
+    "0.02",
+    "0.085",
+    "0.02"
+   ]
+  },
+  {
+   "item": "i154",
+   "cause": "Multiplies the fractions instead of adding them.",
+   "predictions": [
+    "1/5",
+    "3/40",
+    "3/16"
+   ]
+  },
+  {
+   "item": "i155",
+   "cause": "The pupil finds one part, gives it as the first share and gives the rest of the money as the second share.",
+   "predictions": [
+    "8 and 48",
+    "7 and 42",
+    "12 and 84"
+   ]
+  },
+  {
+   "item": "i156",
+   "cause": "Gives the median instead of the mean.",
+   "predictions": [
+    "9",
+    "5",
+    "11"
+   ]
+  },
+  {
+   "item": "i157",
+   "cause": "Collects the x terms and numbers, then subtracts the coefficient instead of dividing by it.",
+   "predictions": [
+    "10",
+    "16",
+    "8"
+   ]
+  },
+  {
+   "item": "i158",
+   "cause": "Doubles the amount of flour.",
+   "predictions": [
+    "270",
+    "190",
+    "340"
+   ]
+  },
+  {
+   "item": "i159",
+   "cause": "The pupil multiplies the fractions instead of adding them.",
+   "predictions": [
+    "1/15",
+    "4/27",
+    "2/15"
+   ]
+  },
+  {
+   "item": "i160",
+   "cause": "Treats subtracting a negative number as subtracting the positive number.",
+   "predictions": [
+    "−20",
+    "−9",
+    "−11"
+   ]
+  },
+  {
+   "item": "i161",
+   "cause": "Subtracts the numbers first and then squares the difference.",
+   "predictions": [
+    "36",
+    "64",
+    "1"
+   ]
+  },
+  {
+   "item": "i162",
+   "cause": "The pupil drops the negative sign and gives the gradient as a positive value.",
+   "predictions": [
+    "1/3",
+    "2/9",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i163",
+   "cause": "Divides the total by the second ratio number for the first share and gives the remainder as the second share.",
+   "predictions": [
+    "40 and 80",
+    "10.8 and 43.2",
+    "1.8 and 7.2"
+   ]
+  },
+  {
+   "item": "i164",
+   "cause": "Adds the constant to x first and then multiplies by the coefficient.",
+   "predictions": [
+    "36",
+    "60",
+    "88"
+   ]
+  },
+  {
+   "item": "i165",
+   "cause": "The pupil gives only the change in y (second minus first) as the gradient.",
+   "predictions": [
+    "−1",
+    "1",
+    "6"
+   ]
+  },
+  {
+   "item": "i166",
+   "cause": "Single slip: the pupil left out the negative sign in the first answer.",
+   "predictions": [
+    "−1/3",
+    "−2/9",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i167",
+   "cause": "The pupil made a single slip and wrote the two shares in the wrong order.",
+   "predictions": [
+    "24 and 32",
+    "21 and 28",
+    "60 and 36"
+   ]
+  },
+  {
+   "item": "i168",
+   "cause": "A single slip: the pupil gave the amount of the reduction in the first answer and knows the method.",
+   "predictions": [
+    "136",
+    "90.75",
+    "29.25"
+   ]
+  },
+  {
+   "item": "i169",
+   "cause": "The pupil gives the mode instead of the mean.",
+   "predictions": [
+    "13",
+    "1",
+    "13"
+   ]
+  },
+  {
+   "item": "i170",
+   "cause": "The pupil ignores the x term on the right and divides the difference of the constants by the left coefficient.",
+   "predictions": [
+    "7/9",
+    "−2",
+    "−6/7"
+   ]
+  },
+  {
+   "item": "i171",
+   "cause": "The pupil thinks that the number with the fewest decimal places is the largest.",
+   "predictions": [
+    "0.02",
+    "0.6",
+    "0.02"
+   ]
+  },
+  {
+   "item": "i172",
+   "cause": "The pupil adds the three lengths instead of multiplying them.",
+   "predictions": [
+    "21",
+    "16",
+    "14"
+   ]
+  },
+  {
+   "item": "i173",
+   "cause": "Adds the constants instead of subtracting them.",
+   "predictions": [
+    "33",
+    "27",
+    "24"
+   ]
+  },
+  {
+   "item": "i174",
+   "cause": "The pupil multiplies the length by the width and then adds the height.",
+   "predictions": [
+    "28",
+    "39",
+    "76"
+   ]
+  },
+  {
+   "item": "i175",
+   "cause": "The pupil writes the term-to-term difference as \"n plus or minus the difference\".",
+   "predictions": [
+    "n − 2",
+    "n + 5",
+    "n − 4"
+   ]
+  },
+  {
+   "item": "i176",
+   "cause": "The pupil counts the zero before the point as a significant figure, so rounds one place too early.",
+   "predictions": [
+    "0.1",
+    "0.09",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i177",
+   "cause": "Adds the three lengths instead of multiplying them.",
+   "predictions": [
+    "20",
+    "24",
+    "20"
+   ]
+  },
+  {
+   "item": "i178",
+   "cause": "Gives the two shares in the reverse order.",
+   "predictions": [
+    "32 and 24",
+    "28 and 21",
+    "36 and 60"
+   ]
+  },
+  {
+   "item": "i179",
+   "cause": "The pupil writes the difference times n plus the first term.",
+   "predictions": [
+    "−2n + 5",
+    "2n + 14",
+    "−2n + 9"
+   ]
+  },
+  {
+   "item": "i180",
+   "cause": "The pupil works from left to right and ignores the order of operations.",
+   "predictions": [
+    "−40",
+    "−105",
+    "−63"
+   ]
+  },
+  {
+   "item": "i181",
+   "cause": "Subtracts the percentage number from the price as if it were pounds.",
+   "predictions": [
+    "145",
+    "120",
+    "10"
+   ]
+  },
+  {
+   "item": "i182",
+   "cause": "The pupil halves both the base and the height before multiplying.",
+   "predictions": [
+    "6",
+    "11.25",
+    "30"
+   ]
+  },
+  {
+   "item": "i183",
+   "cause": "Adds the three lengths instead of multiplying them.",
+   "predictions": [
+    "20",
+    "24",
+    "20"
+   ]
+  },
+  {
+   "item": "i184",
+   "cause": "Adds the base and the height.",
+   "predictions": [
+    "14",
+    "18",
+    "23"
+   ]
+  },
+  {
+   "item": "i185",
+   "cause": "Made a single slip in the first comparison.",
+   "predictions": [
+    "0.322",
+    "0.17",
+    "0.563"
+   ]
+  },
+  {
+   "item": "i186",
+   "cause": "A single slip in the first answer; the pupil knows how to solve the equation.",
+   "predictions": [
+    "1",
+    "−8",
+    "−6"
+   ]
+  },
+  {
+   "item": "i187",
+   "cause": "Made a single slip in the first answer by stopping at the amount for one person.",
+   "predictions": [
+    "1120",
+    "112",
+    "2310"
+   ]
+  },
+  {
+   "item": "i188",
+   "cause": "The pupil made a single slip in the first answer and knows how to substitute.",
+   "predictions": [
+    "25",
+    "57",
+    "29"
+   ]
+  },
+  {
+   "item": "i189",
+   "cause": "Made a single sign slip in the first answer and knows the method.",
+   "predictions": [
+    "−34",
+    "−14",
+    "−26"
+   ]
+  },
+  {
+   "item": "i190",
+   "cause": "The pupil writes the first term times n, plus the common difference.",
+   "predictions": [
+    "10n − 2",
+    "8n + 5",
+    "4n − 4"
+   ]
+  },
+  {
+   "item": "i191",
+   "cause": "The pupil multiplies the given mass by the new number of people.",
+   "predictions": [
+    "540",
+    "1900",
+    "510"
+   ]
+  },
+  {
+   "item": "i192",
+   "cause": "The pupil moves terms across without changing their signs, so adds the x terms and adds the numbers.",
+   "predictions": [
+    "41/11",
+    "10/7",
+    "24/13"
+   ]
+  },
+  {
+   "item": "i193",
+   "cause": "The pupil made a single slip in the first answer.",
+   "predictions": [
+    "11",
+    "17",
+    "5"
+   ]
+  },
+  {
+   "item": "i194",
+   "cause": "A single slip: the pupil stopped at the amount for one person.",
+   "predictions": [
+    "1120",
+    "112",
+    "2310"
+   ]
+  },
+  {
+   "item": "i195",
+   "cause": "Multiplies the fractions instead of adding them.",
+   "predictions": [
+    "1/5",
+    "3/40",
+    "3/16"
+   ]
+  },
+  {
+   "item": "i196",
+   "cause": "Writes the common difference times n, plus the first term.",
+   "predictions": [
+    "−3n + 12",
+    "2n + 1",
+    "6n + 14"
+   ]
+  },
+  {
+   "item": "i197",
+   "cause": "Made a single slip in the first answer and knows the method.",
+   "predictions": [
+    "30",
+    "30",
+    "46"
+   ]
+  },
+  {
+   "item": "i198",
+   "cause": "Gives the median instead of the mean.",
+   "predictions": [
+    "9",
+    "5",
+    "11"
+   ]
+  },
+  {
+   "item": "i199",
+   "cause": "Made a single slip and squared the difference in the first question.",
+   "predictions": [
+    "108",
+    "80",
+    "17"
+   ]
+  },
+  {
+   "item": "i200",
+   "cause": "The pupil adds the constant to x and then multiplies by the coefficient.",
+   "predictions": [
+    "36",
+    "60",
+    "88"
+   ]
+  },
+  {
+   "item": "i201",
+   "cause": "A single slip in the first comparison.",
+   "predictions": [
+    "0.348",
+    "0.71",
+    "0.483"
+   ]
+  },
+  {
+   "item": "i202",
+   "cause": "Made a single slip in the first answer (added) and knows the area method.",
+   "predictions": [
+    "63",
+    "120",
+    "21"
+   ]
+  },
+  {
+   "item": "i203",
+   "cause": "Adds the x coefficients and adds the constants, then divides.",
+   "predictions": [
+    "41/11",
+    "10/7",
+    "24/13"
+   ]
+  },
+  {
+   "item": "i204",
+   "cause": "A single slip: the pupil gave the mode or median in the first answer and knows how to find the mean.",
+   "predictions": [
+    "8",
+    "7",
+    "11"
+   ]
+  },
+  {
+   "item": "i205",
+   "cause": "Multiplies the fractions instead of adding them.",
+   "predictions": [
+    "1/5",
+    "3/40",
+    "3/16"
+   ]
+  },
+  {
+   "item": "i206",
+   "cause": "The pupil multiplies the coefficient, the value of x and the constant together.",
+   "predictions": [
+    "24",
+    "432",
+    "180"
+   ]
+  },
+  {
+   "item": "i207",
+   "cause": "The pupil adds the y-values and adds the x-values, then divides.",
+   "predictions": [
+    "13/15",
+    "12/11",
+    "11/2"
+   ]
+  },
+  {
+   "item": "i208",
+   "cause": "The pupil adds the base and the height to find the area.",
+   "predictions": [
+    "14",
+    "18",
+    "23"
+   ]
+  },
+  {
+   "item": "i209",
+   "cause": "The pupil multiplies only the length and the width.",
+   "predictions": [
+    "35",
+    "18",
+    "20"
+   ]
+  },
+  {
+   "item": "i210",
+   "cause": "The pupil subtracts the y values and the x values in opposite orders, so the sign is wrong.",
+   "predictions": [
+    "1/2",
+    "−1/5",
+    "−6/7"
+   ]
+  },
+  {
+   "item": "i211",
+   "cause": "The pupil gives the median instead of the mean.",
+   "predictions": [
+    "9",
+    "6",
+    "12"
+   ]
+  },
+  {
+   "item": "i212",
+   "cause": "Subtracts the numbers and then doubles the difference.",
+   "predictions": [
+    "10",
+    "2",
+    "8"
+   ]
+  },
+  {
+   "item": "i213",
+   "cause": "Gives the two shares in the reverse order.",
+   "predictions": [
+    "15 and 9",
+    "54 and 63",
+    "60 and 30"
+   ]
+  },
+  {
+   "item": "i214",
+   "cause": "The pupil adds the numerators and multiplies the denominators.",
+   "predictions": [
+    "1/10",
+    "1/9",
+    "1/10"
+   ]
+  },
+  {
+   "item": "i215",
+   "cause": "Made a single slip in the first answer and can compare decimals.",
+   "predictions": [
+    "0.348",
+    "0.71",
+    "0.483"
+   ]
+  },
+  {
+   "item": "i216",
+   "cause": "Made a single slip in the first answer and knows that volume is length × width × height.",
+   "predictions": [
+    "315",
+    "126",
+    "100"
+   ]
+  },
+  {
+   "item": "i217",
+   "cause": "Gives the median instead of the mean.",
+   "predictions": [
+    "9",
+    "6",
+    "12"
+   ]
+  },
+  {
+   "item": "i218",
+   "cause": "Made a single slip in the first answer (multiplied) and knows how to add fractions.",
+   "predictions": [
+    "8/15",
+    "8/9",
+    "11/15"
+   ]
+  },
+  {
+   "item": "i219",
+   "cause": "Ignores the signs and subtracts the smaller size from the larger size.",
+   "predictions": [
+    "3",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "item": "i220",
+   "cause": "A single slip: the pupil halved twice in the first answer.",
+   "predictions": [
+    "7.5",
+    "42",
+    "49.5"
+   ]
+  },
+  {
+   "item": "i221",
+   "cause": "A single slip: the pupil multiplied the fractions in the first answer and knows how to add them.",
+   "predictions": [
+    "9/10",
+    "11/20",
+    "7/8"
+   ]
+  },
+  {
+   "item": "i222",
+   "cause": "Made a single slip in the first answer and knows the triangle area method.",
+   "predictions": [
+    "63",
+    "120",
+    "21"
+   ]
+  },
+  {
+   "item": "i223",
+   "cause": "The pupil adds the base and the height.",
+   "predictions": [
+    "23",
+    "31",
+    "17"
+   ]
+  },
+  {
+   "item": "i224",
+   "cause": "The pupil multiplies the amount by the new number of people and does not divide by the old number.",
+   "predictions": [
+    "540",
+    "1900",
+    "510"
+   ]
+  },
+  {
+   "item": "i225",
+   "cause": "The pupil subtracts the numbers and then doubles the result.",
+   "predictions": [
+    "6",
+    "16",
+    "16"
+   ]
+  },
+  {
+   "item": "i226",
+   "cause": "The pupil counts the zero before the decimal point as the first significant figure.",
+   "predictions": [
+    "0",
+    "0.1",
+    "0"
+   ]
+  },
+  {
+   "item": "i227",
+   "cause": "The pupil gives the mode instead of the mean.",
+   "predictions": [
+    "13",
+    "7",
+    "2"
+   ]
+  },
+  {
+   "item": "i228",
+   "cause": "The pupil made a single slip in the first answer and knows how to find the mean.",
+   "predictions": [
+    "11",
+    "10",
+    "7"
+   ]
+  },
+  {
+   "item": "i229",
+   "cause": "A single slip in the first equation.",
+   "predictions": [
+    "1",
+    "−8",
+    "−6"
+   ]
+  },
+  {
+   "item": "i230",
+   "cause": "The pupil thinks the decimal with fewer digits is larger.",
+   "predictions": [
+    "0.02",
+    "0.6",
+    "0.02"
+   ]
+  },
+  {
+   "item": "i231",
+   "cause": "Adds the lengths of all twelve edges, 4 × (l + w + h).",
+   "predictions": [
+    "68",
+    "64",
+    "84"
+   ]
+  },
+  {
+   "item": "i232",
+   "cause": "Ignores zeros straight after the decimal point, so reads 0.07 as 0.7.",
+   "predictions": [
+    "0.059",
+    "0.085",
+    "0.081"
+   ]
+  },
+  {
+   "item": "i233",
+   "cause": "The pupil subtracts the percentage number from the price as if it were pounds.",
+   "predictions": [
+    "110",
+    "75",
+    "255"
+   ]
+  },
+  {
+   "item": "i234",
+   "cause": "Divides the total by the second ratio number, then gives that result and the remainder.",
+   "predictions": [
+    "40 and 80",
+    "10.8 and 43.2",
+    "1.8 and 7.2"
+   ]
+  },
+  {
+   "item": "i235",
+   "cause": "The pupil made a single slip in the first answer.",
+   "predictions": [
+    "0.159",
+    "0.69",
+    "0.676"
+   ]
+  },
+  {
+   "item": "i236",
+   "cause": "The pupil rounds to decimal places instead of significant figures.",
+   "predictions": [
+    "0.05",
+    "0.09",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i237",
+   "cause": "The pupil adds the x terms and adds the constants, then divides.",
+   "predictions": [
+    "23/11",
+    "3",
+    "14/5"
+   ]
+  },
+  {
+   "item": "i238",
+   "cause": "Made a single slip in the first answer and knows how to find the mean.",
+   "predictions": [
+    "8",
+    "7",
+    "9"
+   ]
+  },
+  {
+   "item": "i239",
+   "cause": "Adds the numerators and multiplies the denominators.",
+   "predictions": [
+    "1/10",
+    "1/9",
+    "1/10"
+   ]
+  },
+  {
+   "item": "i240",
+   "cause": "Scales in inverse proportion: multiplies by the old number of people and divides by the new number.",
+   "predictions": [
+    "585/8",
+    "25/4",
+    "400/7"
+   ]
+  },
+  {
+   "item": "i241",
+   "cause": "Adds the base and the height and then halves the sum.",
+   "predictions": [
+    "4",
+    "10",
+    "10"
+   ]
+  },
+  {
+   "item": "i242",
+   "cause": "The pupil rounds to decimal places instead of significant figures.",
+   "predictions": [
+    "0.1",
+    "0.1",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i243",
+   "cause": "The pupil adds the x terms and adds the constants, then divides.",
+   "predictions": [
+    "41/11",
+    "10/7",
+    "24/13"
+   ]
+  },
+  {
+   "item": "i244",
+   "cause": "Made a single sign slip in the first answer and knows the method.",
+   "predictions": [
+    "1/3",
+    "3/4",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i245",
+   "cause": "The pupil multiplies the fractions instead of adding them.",
+   "predictions": [
+    "1/15",
+    "4/27",
+    "2/15"
+   ]
+  },
+  {
+   "item": "i246",
+   "cause": "Made a single slip and left out the constant term in the first answer.",
+   "predictions": [
+    "−2n + 7",
+    "2n + 12",
+    "−2n + 11"
+   ]
+  },
+  {
+   "item": "i247",
+   "cause": "Made a single slip in the first answer by giving the reduction.",
+   "predictions": [
+    "136",
+    "90.75",
+    "29.25"
+   ]
+  },
+  {
+   "item": "i248",
+   "cause": "The pupil made a single slip in the first answer and knows how to find the nth term.",
+   "predictions": [
+    "12 − 2n",
+    "5n + 3",
+    "8 − 4n"
+   ]
+  },
+  {
+   "item": "i249",
+   "cause": "The pupil gives the range instead of the mean.",
+   "predictions": [
+    "11",
+    "11",
+    "5"
+   ]
+  },
+  {
+   "item": "i250",
+   "cause": "The pupil adds the constant to x and then multiplies by the coefficient.",
+   "predictions": [
+    "27",
+    "120",
+    "65"
+   ]
+  },
+  {
+   "item": "i251",
+   "cause": "Rounds to that number of decimal places instead of significant figures.",
+   "predictions": [
+    "0.1",
+    "0.1",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i252",
+   "cause": "The pupil gives the two shares in reverse order.",
+   "predictions": [
+    "45 and 75",
+    "45 and 9",
+    "5 and 4"
+   ]
+  },
+  {
+   "item": "i253",
+   "cause": "The pupil thinks that the decimal with the fewest decimal places is the largest.",
+   "predictions": [
+    "0.11",
+    "0.1",
+    "0.05"
+   ]
+  },
+  {
+   "item": "i254",
+   "cause": "Rounds to that number of decimal places instead of significant figures.",
+   "predictions": [
+    "0.05",
+    "0.085",
+    "0.08"
+   ]
+  },
+  {
+   "item": "i255",
+   "cause": "Treats a negative number times a positive number as positive.",
+   "predictions": [
+    "38",
+    "6",
+    "10"
+   ]
+  },
+  {
+   "item": "i256",
+   "cause": "Subtracts the percentage number from the price as if it were pounds.",
+   "predictions": [
+    "110",
+    "75",
+    "255"
+   ]
+  },
+  {
+   "item": "i257",
+   "cause": "The pupil thinks that the decimal with the fewest decimal places is the largest.",
+   "predictions": [
+    "0.11",
+    "0.1",
+    "0.05"
+   ]
+  },
+  {
+   "item": "i258",
+   "cause": "The pupil adds the constant to x first, then multiplies by the coefficient.",
+   "predictions": [
+    "27",
+    "120",
+    "65"
+   ]
+  },
+  {
+   "item": "i259",
+   "cause": "Gives the value of one part and then the rest of the total.",
+   "predictions": [
+    "3 and 21",
+    "9 and 108",
+    "15 and 75"
+   ]
+  },
+  {
+   "item": "i260",
+   "cause": "The pupil gives the amount of the reduction instead of the new price.",
+   "predictions": [
+    "24",
+    "74.25",
+    "35.75"
+   ]
+  },
+  {
+   "item": "i261",
+   "cause": "The pupil writes the first term times n, plus the common difference.",
+   "predictions": [
+    "12n − 3",
+    "n + 2",
+    "14n + 6"
+   ]
+  },
+  {
+   "item": "i262",
+   "cause": "Adds the numerators and multiplies the denominators.",
+   "predictions": [
+    "3/20",
+    "1/10",
+    "1/8"
+   ]
+  },
+  {
+   "item": "i263",
+   "cause": "Multiplies the fractions instead of adding them.",
+   "predictions": [
+    "7/16",
+    "7/27",
+    "7/48"
+   ]
+  },
+  {
+   "item": "i264",
+   "cause": "The pupil subtracts the constants and divides by the left coefficient, ignoring the right x term.",
+   "predictions": [
+    "-9/7",
+    "9/4",
+    "-4/7"
+   ]
+  },
+  {
+   "item": "i265",
+   "cause": "Scales in inverse proportion: multiplies by the old number of people and divides by the new number.",
+   "predictions": [
+    "315/8",
+    "175",
+    "330/7"
+   ]
+  },
+  {
+   "item": "i266",
+   "cause": "A single slip in the first answer (a lost negative sign); the pupil knows the method.",
+   "predictions": [
+    "−1/3",
+    "−2/9",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i267",
+   "cause": "The pupil thinks that a decimal with fewer digits is larger.",
+   "predictions": [
+    "0.14",
+    "0.1",
+    "0.5"
+   ]
+  },
+  {
+   "item": "i268",
+   "cause": "The pupil multiplies the fractions instead of adding them.",
+   "predictions": [
+    "7/16",
+    "7/27",
+    "7/48"
+   ]
+  },
+  {
+   "item": "i269",
+   "cause": "Adds the numerators and multiplies the denominators.",
+   "predictions": [
+    "5/24",
+    "8/27",
+    "1/6"
+   ]
+  },
+  {
+   "item": "i270",
+   "cause": "The pupil subtracts the percentage number from the price as pounds.",
+   "predictions": [
+    "205",
+    "195",
+    "70"
+   ]
+  },
+  {
+   "item": "i271",
+   "cause": "The pupil writes the value of x next to the coefficient as digits, then adds the constant.",
+   "predictions": [
+    "66",
+    "38",
+    "68"
+   ]
+  },
+  {
+   "item": "i272",
+   "cause": "The pupil multiplies only the length by the width and leaves out the height.",
+   "predictions": [
+    "35",
+    "18",
+    "20"
+   ]
+  },
+  {
+   "item": "i273",
+   "cause": "The pupil gives the two shares in reverse order.",
+   "predictions": [
+    "45 and 75",
+    "45 and 9",
+    "5 and 4"
+   ]
+  },
+  {
+   "item": "i274",
+   "cause": "The pupil rounds to decimal places instead of significant figures.",
+   "predictions": [
+    "0.05",
+    "0.09",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i275",
+   "cause": "Ignores the negative sign on the second number and subtracts it.",
+   "predictions": [
+    "−2",
+    "−10",
+    "−16"
+   ]
+  },
+  {
+   "item": "i276",
+   "cause": "Made a single slip and scaled the wrong way in the first question.",
+   "predictions": [
+    "2080",
+    "100",
+    "112"
+   ]
+  },
+  {
+   "item": "i277",
+   "cause": "The pupil made a single slip and subtracted the percentage number as pounds.",
+   "predictions": [
+    "180",
+    "165",
+    "42"
+   ]
+  },
+  {
+   "item": "i278",
+   "cause": "Made a single slip in the sign of the first answer and knows the method.",
+   "predictions": [
+    "1/3",
+    "3/4",
+    "3/2"
+   ]
+  },
+  {
+   "item": "i279",
+   "cause": "The pupil ignores the zeros after the point and compares the first non-zero digits.",
+   "predictions": [
+    "0.086",
+    "0.093",
+    "0.099"
+   ]
+  },
+  {
+   "item": "i280",
+   "cause": "The pupil adds x to the constant and then multiplies by the coefficient.",
+   "predictions": [
+    "80",
+    "36",
+    "90"
+   ]
+  },
+  {
+   "item": "i281",
+   "cause": "Made a single slip in the first answer (divided by the factor) and knows the method.",
+   "predictions": [
+    "2080",
+    "100",
+    "112"
+   ]
+  },
+  {
+   "item": "i282",
+   "cause": "The pupil finds the amount for one person and stops.",
+   "predictions": [
+    "70",
+    "28",
+    "165"
+   ]
+  },
+  {
+   "item": "i283",
+   "cause": "Works from left to right and adds before multiplying.",
+   "predictions": [
+    "-27",
+    "32",
+    "-20"
+   ]
+  },
+  {
+   "item": "i284",
+   "cause": "Gives the change in y only and does not divide by the change in x.",
+   "predictions": [
+    "−2",
+    "3",
+    "−3"
+   ]
+  },
+  {
+   "item": "i285",
+   "cause": "Moves terms across the equals sign without changing their signs, so adds both sides.",
+   "predictions": [
+    "23/11",
+    "3",
+    "14/5"
+   ]
+  },
+  {
+   "item": "i286",
+   "cause": "Multiplies the length by the width and then adds the height.",
+   "predictions": [
+    "28",
+    "39",
+    "76"
+   ]
+  },
+  {
+   "item": "i287",
+   "cause": "The pupil finds the amount for one person and stops there.",
+   "predictions": [
+    "70",
+    "28",
+    "165"
+   ]
+  },
+  {
+   "item": "i288",
+   "cause": "Subtracts the two numbers and then doubles the result.",
+   "predictions": [
+    "12",
+    "16",
+    "2"
+   ]
+  },
+  {
+   "item": "i289",
+   "cause": "The pupil swaps the operations: multiplies the first two numbers, then adds the third.",
+   "predictions": [
+    "17",
+    "61",
+    "−2"
+   ]
+  },
+  {
+   "item": "i290",
+   "cause": "Rounds to that number of decimal places instead of significant figures.",
+   "predictions": [
+    "0.05",
+    "0.085",
+    "0.08"
+   ]
+  },
+  {
+   "item": "i291",
+   "cause": "The pupil made a single slip in the first answer and knows the method.",
+   "predictions": [
+    "16",
+    "−49",
+    "−45"
+   ]
+  },
+  {
+   "item": "i292",
+   "cause": "The pupil takes the middle number of the list as written, without sorting or averaging.",
+   "predictions": [
+    "4",
+    "15",
+    "3"
+   ]
+  },
+  {
+   "item": "i293",
+   "cause": "The pupil adds the base and the height.",
+   "predictions": [
+    "23",
+    "31",
+    "17"
+   ]
+  },
+  {
+   "item": "i294",
+   "cause": "The pupil made a single slip in the first answer (reversed the order) and knows how to share in a ratio.",
+   "predictions": [
+    "75 and 45",
+    "9 and 45",
+    "4 and 5"
+   ]
+  },
+  {
+   "item": "i295",
+   "cause": "Gives the mode instead of the mean.",
+   "predictions": [
+    "13",
+    "1",
+    "13"
+   ]
+  },
+  {
+   "item": "i296",
+   "cause": "The pupil gives the two shares in reverse order.",
+   "predictions": [
+    "45 and 75",
+    "45 and 9",
+    "5 and 4"
+   ]
+  },
+  {
+   "item": "i297",
+   "cause": "Writes the value of x next to the coefficient as digits, then adds the constant.",
+   "predictions": [
+    "66",
+    "38",
+    "68"
+   ]
+  },
+  {
+   "item": "i298",
+   "cause": "Adds the three lengths instead of multiplying them.",
+   "predictions": [
+    "20",
+    "24",
+    "20"
+   ]
+  },
+  {
+   "item": "i299",
+   "cause": "The pupil subtracts the sizes of the numbers and takes the sign of the larger one.",
+   "predictions": [
+    "-8",
+    "-9",
+    "-11"
+   ]
+  },
+  {
+   "item": "i300",
+   "cause": "Multiplies the fractions instead of adding them.",
+   "predictions": [
+    "1/15",
+    "4/27",
+    "2/15"
+   ]
+  },
+  {
+   "item": "i301",
+   "cause": "Made a single slip in the first answer and knows how to subtract a negative.",
+   "predictions": [
+    "-8",
+    "17",
+    "15"
+   ]
+  },
+  {
+   "item": "i302",
+   "cause": "Adds the x coefficients and adds the constants, then divides.",
+   "predictions": [
+    "23/11",
+    "3",
+    "14/5"
+   ]
+  },
+  {
+   "item": "i303",
+   "cause": "The pupil gives one part as the first share and the rest of the money as the second.",
+   "predictions": [
+    "3 and 21",
+    "9 and 108",
+    "15 and 75"
+   ]
+  },
+  {
+   "item": "i304",
+   "cause": "Swaps the operations: multiplies the first two numbers and then adds the third.",
+   "predictions": [
+    "−16",
+    "49",
+    "25"
+   ]
+  },
+  {
+   "item": "i305",
+   "cause": "A single slip: the pupil divided 20 by 5 in the first answer and knows the method.",
+   "predictions": [
+    "−3",
+    "9",
+    "−1"
+   ]
+  },
+  {
+   "item": "i306",
+   "cause": "The pupil ignores the signs and subtracts the smaller number from the larger number.",
+   "predictions": [
+    "8",
+    "9",
+    "11"
+   ]
+  },
+  {
+   "item": "i307",
+   "cause": "The pupil halves both the base and the height before multiplying.",
+   "predictions": [
+    "31.5",
+    "60",
+    "10.5"
+   ]
+  },
+  {
+   "item": "i308",
+   "cause": "Made a single slip in the first answer (multiplied) and knows how to add fractions.",
+   "predictions": [
+    "8/15",
+    "8/9",
+    "11/15"
+   ]
+  },
+  {
+   "item": "i309",
+   "cause": "The pupil finds the amount for one person and stops there.",
+   "predictions": [
+    "70",
+    "28",
+    "165"
+   ]
+  },
+  {
+   "item": "i310",
+   "cause": "Single slip: the pupil added the height instead of multiplying by it in the first answer.",
+   "predictions": [
+    "160",
+    "140",
+    "288"
+   ]
+  },
+  {
+   "item": "i311",
+   "cause": "The pupil subtracts the numbers first and then squares the result.",
+   "predictions": [
+    "9",
+    "64",
+    "64"
+   ]
+  },
+  {
+   "item": "i312",
+   "cause": "A single slip in the first area.",
+   "predictions": [
+    "12",
+    "22.5",
+    "60"
+   ]
+  },
+  {
+   "item": "i313",
+   "cause": "Made a single slip in the first answer and knows how to find the nth term.",
+   "predictions": [
+    "−3n + 15",
+    "2n − 1",
+    "6n + 8"
+   ]
+  },
+  {
+   "item": "i314",
+   "cause": "The pupil made a single sign slip in the first answer and knows the method.",
+   "predictions": [
+    "−34",
+    "−14",
+    "−26"
+   ]
+  },
+  {
+   "item": "i315",
+   "cause": "The pupil subtracts the percentage number from the price as pounds.",
+   "predictions": [
+    "205",
+    "195",
+    "70"
+   ]
+  },
+  {
+   "item": "i316",
+   "cause": "The pupil doubles each number instead of squaring it.",
+   "predictions": [
+    "10",
+    "2",
+    "8"
+   ]
+  },
+  {
+   "item": "i317",
+   "cause": "The pupil rounds to decimal places instead of significant figures.",
+   "predictions": [
+    "0.1",
+    "0.1",
+    "0.1"
+   ]
+  },
+  {
+   "item": "i318",
+   "cause": "Single slip: the pupil chose the wrong number in the first answer.",
+   "predictions": [
+    "0.159",
+    "0.69",
+    "0.676"
+   ]
+  },
+  {
+   "item": "i319",
+   "cause": "The pupil gives the two shares in reverse order.",
+   "predictions": [
+    "32 and 24",
+    "28 and 21",
+    "36 and 60"
+   ]
+  },
+  {
+   "item": "i320",
+   "cause": "Made a single slip in the first answer and knows how to find the nth term.",
+   "predictions": [
+    "12 − 2n",
+    "5n + 3",
+    "8 − 4n"
+   ]
+  },
+  {
+   "item": "i321",
+   "cause": "The pupil made a single slip in the first answer.",
+   "predictions": [
+    "−3",
+    "−5",
+    "22"
+   ]
+  }
+ ]
 }

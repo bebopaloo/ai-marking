@@ -334,6 +334,30 @@ Our limit counts a claim about a mixed record as an error, and it is not one. So
 
 **The new limit knows when there is nothing to find.** We also made year groups with no habits at all. The old limit still made about 17 claims for each 300 pupils, all of them false. At 2 or 3 times as often, the new limit made two or fewer. So a school that uses them can learn that its data does not support a profile. Our own class gives that answer: with 28 pupils and two homeworks, no limit is good enough.
 
+### A question that finds the cause
+
+One homework in each subject holds too little evidence for a good profile. More homework helps, but it takes time. So we tested another way: Claude asks for the evidence that it needs.
+
+**The problem.** A pupil works out 9 − (−8) and writes 1, with no working. They may ignore the second minus sign. They may take the smaller number from the larger one. Or they may know the method and have made one slip. Each cause needs different help, and the answer alone cannot tell them apart.
+
+**The test.** We made 48 cases like this one, from 16 kinds of maths question. The 146 pupils are code. Each one has a hidden cause: a wrong rule, or one slip. For each case, one Claude agent wrote a normal practice question. Another wrote a follow-up question, after it thought of the possible causes. It did not see our list of rules. Then other agents read the pupil's two answers, and predicted the pupil's answers to three new questions. The cause counts as found if all three predictions are correct. So code decides, and no AI judges another AI.
+
+| Extra question | Cause found |
+|---|---|
+| None | 46 of 146 (32%) |
+| Practice question | 125 of 146 (86%) |
+| Follow-up question | 141 of 146 (97%) |
+
+**The follow-up question passes.** We decided before the run that it must find the cause for at least 10 points more pupils than the practice question. It found 11 points more, with a 95% interval from 7 to 16. So it only just passes.
+
+**Any second question helps most.** It moves the result from 32% to 86%. A teacher who can do only one thing should ask one more question.
+
+**A similar question can hide the same doubt.** In 18 of the 48 cases, two causes gave the same answer to the practice question too. Asked which is the largest of 0.646, 0.453 and 0.07, a pupil chose 0.07. The practice question was 0.528, 0.374 and 0.08. Two different wrong rules both choose 0.08. The follow-up question was 0.82, 0.095 and 0.3, where they choose different numbers. The follow-up question separated the causes in all 48 cases.
+
+**Claude thought of the causes without a list.** It predicted the second answer of 96 of the 98 pupils with a wrong rule. This matters, because a list of wrong rules for every topic is a lot of work.
+
+**What this does not show.** Real pupils do not use one wrong rule every time. A calculation with less regular pupils keeps most of the gain, but both questions then find fewer causes. We chose first answers that have more than one cause, and we do not know how often that happens in a real class. Our wrong rules are well known, so Claude has probably read about them. The test covers maths only, and the app does not use it yet.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
@@ -343,6 +367,8 @@ For science we fixed the questions, the pages, the key, the instructions and the
 For the profile we also fixed the instructions, the checks and the rule for the app first. There were two runs, by eight agents, and we did not tune anything after them. One agent made an empty file outside its own folder and removed it. The logs show no other fault.
 
 For the new rule we fixed the design before the build, but not before we saw data. We already knew which pupils the comparison with the class picks. One of its four claims rested on only two answers, so we kept the limit of three answers as well. That removed the claim. Then two agents wrote the words in one run, and we did not tune the instructions.
+
+For the follow-up question we fixed the design and the pass rule first. A trial of the code, with other cases, then showed that a normal question often finds the cause. We kept the rule, and named five kinds of question to report as a group. Two of the 48 follow-up questions broke a number limit, and the agent corrected them once. The calculation with less regular pupils came after the main result.
 
 ### Other lessons
 
@@ -364,6 +390,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
 | There are two homeworks, and only one long written question. Its invented answers are clearer than real ones. | Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test. |
 | A profile can present a match by chance as a habit of the pupil. The rule against this misses many habits. | Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
+| The pupils in the test of the follow-up question are code, and each one follows one rule. | Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
 | Pupils' work is personal data about children, and UK GDPR applies. | Complete a data protection impact assessment before any real data. Set the lawful basis, retention, deletion, processor terms and where data goes. Remove names before marking. |
