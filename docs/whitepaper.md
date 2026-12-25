@@ -426,6 +426,32 @@ We made 156 new wrong answers to 13 kinds of maths question, with pupils played 
 
 **What this does not show.** The pupils follow one rule each time, and we chose the share of doubt. The method needs questions where code can calculate the answer. It does not fit an explanation in words, or a rule about how a number looks. The app does not use this yet.
 
+### Better homework questions
+
+The earlier tests found the cause of a mistake after the homework. But the numbers in a question decide what an answer can show. For the numbers 7, 12, 9, 15, 12, the mean is 11. A pupil who takes the middle of the smallest and largest number also gets 11, so nobody sees the mistake. Can Claude choose better numbers before the homework starts?
+
+**The test.** We used the same 13 kinds of maths question and our 63 wrong rules. Three Claude agents wrote normal homework. Three others had to choose numbers that show the cause of a mistake. Three more also got Claude's own list of wrong rules. For them, code worked out the answer of each rule, showed the clashes, and let them change their numbers twice. A cause shows if the answer is wrong, and if no other rule of ours gives the same answer.
+
+| Numbers chosen by | Cause shows | Same answer as another rule, or no answer | Mistake hides |
+|---|---|---|---|
+| Claude, normal homework | 90% | 8% | 2% |
+| Claude, asked to show the cause | 91% | 7% | 2% |
+| Claude, with its list and code | 94% | 6% | 0% |
+| Code alone, with Claude's list | 92% | 5% | 3% |
+| Code alone, two questions together | 97% | 3% | 0% |
+
+**This does not pass our rule.** The gain is 3.7 points, and we asked for 5. The 95% interval, from 0 to 10.4, does not exclude zero. The reason is good news: the normal questions that Claude writes are already good. In 10 of the 13 kinds, they show every cause.
+
+**Most of the gain is in one kind of question, the mean.** There, the share goes from 60% to 100%. With its list, Claude chose 14, 3, 17, 3, 8. The mean is 9, and each wrong rule gives a different answer.
+
+**We cannot say that the names get better.** Claude read one wrong answer from each of 89 pupils and named the cause at once. It was correct for 73 pupils with the normal questions, and for 79 with the better ones. But five of the six extra pupils are in kinds where the normal questions already show every cause. So this gain can be chance.
+
+**Claude did not use the check by code.** After the first round, code showed problems in four kinds of question. The three writers changed no number, and most of them said that better numbers do not exist. Code found better numbers for three of the four kinds. So code must search for the numbers, and Claude must write the list.
+
+**Some mistakes need two questions.** In −9 − (−4), a pupil who ignores one minus sign gets −13, and so does a pupil who keeps every minus. No single question separates all the rules for a subtraction with negative numbers. Two questions that code chooses together show 97% of the causes, but two normal questions already show 94%.
+
+**What this does not show.** Only our rules count, and real pupils have others. We chose the kinds of question, and most of them are easy to separate. The app does not use this yet.
+
 ### What we changed, and when
 
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
@@ -443,6 +469,8 @@ For the real explanations we fixed the design, the pass rule and the code before
 For name the mistake or ask, we fixed the design, the pass rule and the code before the run. We already knew the class's answers. There were two runs, and no question needed a correction. Five of the 27 agents reported that they used one shell command to open their instructions, against the rule. No folder held the key. We added the results of each run and the count of questions that were not needed after the main result.
 
 For the rules as code, we fixed the design and the pass rule before any Claude run. A trial of the code then showed that normal numbers give a doubt in only 15 of 168 cases. So we planned the doubt in half of the cases, left out one kind of question, and saved the new design before the run. Our program first refused three of Claude's lines, because it did not accept large powers or a count of true statements. We corrected the program and did not change Claude's rules. There was one run. Twelve of the 25 agents reported that they used one shell command to open their instructions, against the rule. The test with whole kinds of question and the program that asks again came after the main result.
+
+For the better homework questions, we fixed the design and the pass rule before any Claude run. We first measured with code that the largest possible gain was 12 points. That was against numbers drawn by code, which show 86%. Claude's normal questions are better than that, so the real room was only 7 points. One question was outside its limits, and its writer corrected it. A usage limit stopped the eight readers before they wrote an answer, and they then continued. There was one run. Seven of the 23 agents reported that they used one shell command to open their instructions, against the rule. The comparison of the names, and the search for better numbers in Claude's list, came after the main result.
 
 ### Other lessons
 
@@ -467,6 +495,7 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | The pupils in the test of the follow-up question are code, and each one follows one rule. | Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named. |
 | Claude chooses well when it sees only an answer, but it asks too much when it sees the working. | Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time. |
 | Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing. | Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil. |
+| A homework question can hide a mistake, or give the same answer for two mistakes. | Let code check each question against the list of wrong rules before the homework. Use two questions where one cannot separate the rules. Then compare the causes with what real pupils say. |
 | Claude's own list of mistakes agrees with trained raters on typed maths texts from a public data set. | Repeat it with new explanations that no model can have seen, in other subjects. Let teachers judge the kinds that only Claude named. |
 | No pupil or teacher has used it. | Watch teachers and pupils use it. Measure the teacher's total time, and whether pupils can solve a later question unaided. |
 | Accuracy may differ by handwriting style, as the hard test shows. It may also differ by language or special educational needs. | Compare error and flag rates across these groups on real work. Agree adjustments with specialist staff. Do not release where a group fares worse. |
