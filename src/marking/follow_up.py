@@ -17,7 +17,20 @@ from statistics import mean
 
 from pydantic import BaseModel, TypeAdapter
 
-from marking.rules import BY_ID, FORMS, Answer, Form, Numbers, draw, is_valid, pupil_answer, read, show, write
+from marking.rules import (
+    BY_ID,
+    FORMS,
+    TOGETHER,
+    Answer,
+    Form,
+    Numbers,
+    draw,
+    is_valid,
+    pupil_answer,
+    read,
+    show,
+    write,
+)
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "follow-up"
@@ -220,7 +233,7 @@ def writer_jobs(cases: list[Case], jobs: Path, sets: int) -> None:
                         "case": case.id,
                         "question": write(form, numbers),
                         "form": form.text.replace("_}", "}"),
-                        "limits": form.fields,
+                        "limits": form.fields | {"together": TOGETHER.get(form.id, "No other limit.")},
                         "numbers": {k: v.replace("-", "−") for k, v in case.numbers.items()},
                         "pupil_answer": show(form, first_answer(case)),
                         "answer_form": SHAPES[form.shape],
@@ -434,7 +447,7 @@ def render(
         f"Made by `python -m marking.follow_up report`. {model} wrote the questions and read the answers.",
         "The pupils are code. Each one has one hidden cause: a wrong rule, or a slip.",
         "",
-        f"{len(cases)} cases hold {pupils} pupils. In a case, all pupils give the same first answer.",
+        f"{len(cases)} cases hold {pupils} pupils. In a case, all give the same first answer.",
         "A cause is found if the reader predicts all three of the pupil's next answers. Code checks this.",
         "",
         f"**Pass rule:** at least {100 * POINTS:.0f} points more than the practice question, with an interval "

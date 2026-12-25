@@ -483,3 +483,11 @@ FORMS = [
     ),
 ]
 BY_ID = {f.id: f for f in FORMS}
+# Limits that hold for all the numbers together.
+TOGETHER = {
+    "percent_off": "The reduction in pounds must need at most 2 decimal places.",
+    "equation": "The correct answer must be a whole number. It can be negative or 0.",
+    "ratio": "One part must be a whole number of pounds.",
+    "recipe": "The amount for one person must be a whole number of grams.",
+    "mean": "The correct mean must be a whole number.",
+}
