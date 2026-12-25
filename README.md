@@ -228,6 +228,17 @@ uv run python -m marking.mixed_vote readings --jobs <folder>
 uv run python -m marking.mixed_vote report
 ```
 
+**What happens when a careless pupil makes two or three slips?** The readers of `blind` must receive no hints: use agents of a type that gets no
+copied messages, no commit list and no `CLAUDE.md`. Their answer is the text of `causes.json`.
+
+```sh
+uv run python -m marking.harder_slips pupils --jobs <folder>
+uv run python -m marking.harder_slips answers --jobs <folder> --new-jobs <new folder>
+uv run python -m marking.harder_slips blind --new-jobs <folder>
+uv run python -m marking.harder_slips blind-readings --jobs <folder>
+uv run python -m marking.harder_slips report
+```
+
 **Can Claude find the kinds of mistake in real explanations?** This needs `train.csv` from the
 [MAP competition](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings). Accept its rules first. They permit non-commercial
 use only, and you must not share the data. Keep it outside this repository. An agent follows `PROMPT.md` in each folder, first to write the lists and then to sort:
@@ -329,6 +340,7 @@ The build fails until the two agree.
 | `data/two-answers/` | the new pupils for the rule about two wrong answers: their work, and the causes that Claude names |
 | `data/vote/` | the causes that three new readers name for the pupils of the last two tests |
 | `data/mixed-vote/` | the causes that Haiku and Opus name for the same pupils |
+| `data/harder-slips/` | the careless pupils with two or three slips: their work, and the causes that readers name with and without hints |
 | `skills/choose-numbers/`, `data/better-questions/` | the test of better homework questions: its instructions, questions and named causes |
 | `skills/write-wrong-rules/`, `data/rules-as-code/` | the test of wrong rules as code: its instructions, lists, choices and answers |
 | `skills/find-mistakes/`, `data/real-explanations/` | the test on real explanations: its instructions, row numbers and what Claude wrote |
