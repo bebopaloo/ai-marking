@@ -201,6 +201,17 @@ uv run python -m marking.claude_pupils readings --jobs <reader folder>
 uv run python -m marking.claude_pupils report
 ```
 
+**Does a wrong idea need two wrong answers?** Claude plays new pupils. The two `few` steps are the check with fewer careless pupils.
+
+```sh
+uv run python -m marking.two_answers pupils --jobs <folder>
+uv run python -m marking.two_answers answers --jobs <folder> --new-jobs <reader folder>
+uv run python -m marking.two_answers readings --jobs <reader folder>
+uv run python -m marking.two_answers few --new-jobs <check folder>
+uv run python -m marking.two_answers few-readings --jobs <check folder>
+uv run python -m marking.two_answers report
+```
+
 **Can Claude find the kinds of mistake in real explanations?** This needs `train.csv` from the
 [MAP competition](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings). Accept its rules first. They permit non-commercial
 use only, and you must not share the data. Keep it outside this repository. An agent follows `PROMPT.md` in each folder, first to write the lists and then to sort:
@@ -299,6 +310,7 @@ The build fails until the two agree.
 | `skills/ask-follow-up/`, `data/follow-up/` | the test of a follow-up question: its instructions, cases and answers |
 | `skills/name-or-ask/`, `data/name-or-ask/` | the test of name the mistake or ask: its instructions, choices and answers |
 | `data/claude-pupils/` | the pupils that Claude and code play: their work, and the causes that Claude names |
+| `data/two-answers/` | the new pupils for the rule about two wrong answers: their work, and the causes that Claude names |
 | `skills/choose-numbers/`, `data/better-questions/` | the test of better homework questions: its instructions, questions and named causes |
 | `skills/write-wrong-rules/`, `data/rules-as-code/` | the test of wrong rules as code: its instructions, lists, choices and answers |
 | `skills/find-mistakes/`, `data/real-explanations/` | the test on real explanations: its instructions, row numbers and what Claude wrote |

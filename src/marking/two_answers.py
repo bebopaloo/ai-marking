@@ -196,19 +196,19 @@ def passes(before: Score, after: Score) -> tuple[bool, bool]:
     return false <= FALSE_LIMIT, loss <= LOSS_LIMIT
 
 
-def few_results(record: Record) -> list[Result]:
-    """The readings of the check. A pupil with an idea has two."""
+def readings_of(record: Record, view: str) -> list[Result]:
+    """One result for each reading of Claude's pupils. In the check, a pupil with an idea has two."""
     pupils, readings = {p.id: p for p in record.pupils}, {r.item: r for r in record.readings}
     results = []
     for item in record.items:
-        if item.view != FEW:
-            continue
         pupil = pupils[item.pupil]
+        if item.view != view or pupil.player != CLAUDE:
+            continue
         form = BY_ID[pupil.form]
         said = [understood(form, p) for p in readings[item.id].predictions]
         found = all(agree(form, said, marked(record, pupil).rule[HOMEWORK:]))
         wrong, careless = wrong_answers(record, pupil), pupil.cause == SLIP
-        results.append(Result(pupil=pupil.id, careless=careless, way=FEW, wrong=wrong, found=found))
+        results.append(Result(pupil=pupil.id, careless=careless, way=view, wrong=wrong, found=found))
     return results
 
 
@@ -216,7 +216,7 @@ def looks_like_an_idea(record: Record) -> set[str]:
     """The careless pupils whose slips are exactly the answers of a known wrong idea."""
     lists, pupils = claude_lists(), set()
     for pupil in record.pupils:
-        if pupil.cause != SLIP or not wrong_answers(record, pupil):
+        if pupil.cause != SLIP or pupil.player != CLAUDE or not wrong_answers(record, pupil):
             continue
         form, asked = BY_ID[pupil.form], asked_of(record, pupil.form)[:HOMEWORK]
         work = marked(record, pupil)
@@ -237,16 +237,19 @@ def by_pupil(results: list[Result]) -> dict[str, float]:
 
 def mix_check(record: Record, results: list[Result]) -> list[str]:
     """What changes when the readers see fewer careless pupils."""
-    many, few = [r for r in results if r.way == ANSWERS], few_results(record)
+    many, few = [r for r in results if r.way == ANSWERS], readings_of(record, FEW)
     if not few:
         return []
     ruled = [r.with_rule() for r in few]
     names = ("Sets with 45% careless pupils", "Sets with 29% careless pupils", "The same, with the rule")
-    scores = [Score(rows) for rows in (many, few, ruled)]
+    old = Record.model_validate_json((OLD_DATA / "claude.json").read_bytes())
+    before = readings_of(old, ANSWERS)
+    sets = [("Mark-38, 28% careless pupils", before, looks_like_an_idea(old))]
     known = looks_like_an_idea(record)
+    sets += [(name, rows, known) for name, rows in zip(names, (many, few, ruled), strict=True)]
     lines = []
-    for name, rows, s in zip(names, (many, few, ruled), scores, strict=True):
-        exact = [not r.found for r in rows if r.pupil in known]
+    for name, rows, slips in sets:
+        s, exact = Score(rows), [not r.found for r in rows if r.pupil in slips]
         lines.append(f"| {name} | {share(s.false)} | {share(exact)} | {share(s.ideas)} |")
 
     def moved(after: list[Result], before: list[Result], careless: bool) -> str:

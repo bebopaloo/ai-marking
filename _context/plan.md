@@ -684,6 +684,19 @@ The instructions are the same. But we doubled the careless pupils, so 45% of the
 - We score false ideas and ideas found again, with and without the rule, and compare them with the first readings of the same pupils.
 - Fixed before the run: we say that the mix matters only if the 95% interval of the change in false ideas does not include zero.
 
+Results:
+
+- **The pass rule passes, but it shows little.** *Answers only* with the rule: 0 of 51 false ideas, and 54 of 63 ideas found.
+  Without the rule: 0 of 51 and 57 of 63. So the rule only had a cost here: 4.8 points (interval 0.0 to 11.1).
+- *Answers and working:* 1 false idea and 60 ideas, with the rule 0 and 55. *Code, weighing:* 8 and 56, with the rule 0 and 51.
+- *Told to see it twice:* 0 false ideas and 55 ideas found. An instruction does the same as the rule in code.
+- **The mix, 29% careless pupils:** 3 of 51 false ideas, +5.9 points (interval 0.0 to 13.7). It touches zero, so we cannot say that the mix matters.
+  In these sets the rule removes the 3 false ideas and loses 7.9 points of the ideas found (interval 1.6 to 15.9).
+- **Not explained:** mark-38 had 9 of 25 false ideas with the same instructions. One run does not tell how often Claude gives a false idea.
+- Our careless pupils make the rule easy: 49 of 51 have exactly one wrong answer.
+- Seven of 33 agents used one shell command and reported it.
+- Code: `src/marking/two_answers.py`. Data: `data/two-answers`. Report: `docs/two-answers-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.

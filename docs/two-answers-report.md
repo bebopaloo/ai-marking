@@ -48,6 +48,7 @@ Each pupil with an idea has two readings here. An exact slip is exactly the answ
 
 | Answers only | False ideas | False ideas, exact slips | Ideas found |
 |---|---|---|---|
+| Mark-38, 28% careless pupils | 9 of 25 (36%) | 8 of 12 (67%) | 59 of 63 (94%) |
 | Sets with 45% careless pupils | 0 of 51 (0%) | 0 of 20 (0%) | 57 of 63 (90%) |
 | Sets with 29% careless pupils | 3 of 51 (6%) | 3 of 20 (15%) | 116 of 126 (92%) |
 | The same, with the rule | 0 of 51 (0%) | 0 of 20 (0%) | 106 of 126 (84%) |
