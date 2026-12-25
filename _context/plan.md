@@ -628,6 +628,9 @@ We report the 95% interval of the loss, and the other ways next to it.
 
 One trial of the pupils' instructions comes first, with the three kinds of question that we left out in mark-36. Its pupils do not count.
 
+Trial result, before the run: 17 pupils. The *steady* pupils followed the idea in 100% of the answers where it shows, *mixed* 79% and *unsure* 71%.
+The careless pupils were correct in 67%. We did not change the instructions. The trial showed that our code accepted 0.937 for 0.94, and we corrected that.
+
 Limits: the same model plays the pupils and reads them. Our wrong ideas are well known. The app does not change.
 
 ## Later

@@ -34,6 +34,7 @@ def test_a_rounded_decimal_is_equal_but_another_fraction_is_not():
     assert cp.equal(number, (Fraction("6.67"),), (Fraction(20, 3),))
     assert not cp.equal(number, (Fraction(20, 3),), (Fraction(7),))
     assert not cp.equal(number, (Fraction("6.6"),), (Fraction("6.7"),))
+    assert not cp.equal(number, (Fraction("0.937"),), (Fraction("0.94"),))
     assert not cp.equal(fraction, (Fraction(56, 45),), (Fraction(55, 45),))
     assert not cp.equal(fraction, (Fraction(1, 3),), (Fraction(3, 10),))
     assert cp.equal(number, None, None)

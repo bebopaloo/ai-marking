@@ -1,0 +1,4109 @@
+{
+ "model": "claude-sonnet-5-6",
+ "corrected": 0,
+ "homework": {
+  "order": [
+   {
+    "a": "-1",
+    "b": "7",
+    "c": "8"
+   },
+   {
+    "a": "2",
+    "b": "7",
+    "c": "-1"
+   },
+   {
+    "a": "2",
+    "b": "-5",
+    "c": "-6"
+   }
+  ],
+  "add_fractions": [
+   {
+    "a": "7",
+    "b": "10",
+    "c": "6",
+    "d": "9"
+   },
+   {
+    "a": "4",
+    "b": "9",
+    "c": "4",
+    "d": "5"
+   },
+   {
+    "a": "2",
+    "b": "8",
+    "c": "2",
+    "d": "4"
+   }
+  ],
+  "subtract": [
+   {
+    "a": "14",
+    "b": "-6"
+   },
+   {
+    "a": "-13",
+    "b": "-14"
+   },
+   {
+    "a": "-10",
+    "b": "9"
+   }
+  ],
+  "equation": [
+   {
+    "a": "8",
+    "b": "2",
+    "c": "7",
+    "d": "21"
+   },
+   {
+    "a": "8",
+    "b": "13",
+    "c": "5",
+    "d": "4"
+   },
+   {
+    "a": "4",
+    "b": "12",
+    "c": "3",
+    "d": "18"
+   }
+  ],
+  "volume": [
+   {
+    "n": "8",
+    "w": "6",
+    "h": "2"
+   },
+   {
+    "n": "6",
+    "w": "10",
+    "h": "7"
+   },
+   {
+    "n": "3",
+    "w": "5",
+    "h": "2"
+   }
+  ],
+  "ratio": [
+   {
+    "t": "40",
+    "a": "3",
+    "b": "1"
+   },
+   {
+    "t": "108",
+    "a": "5",
+    "b": "1"
+   },
+   {
+    "t": "56",
+    "a": "5",
+    "b": "3"
+   }
+  ],
+  "recipe": [
+   {
+    "n": "4",
+    "g": "280",
+    "m": "20"
+   },
+   {
+    "n": "3",
+    "g": "180",
+    "m": "18"
+   },
+   {
+    "n": "2",
+    "g": "220",
+    "m": "5"
+   }
+  ],
+  "triangle": [
+   {
+    "b": "8",
+    "h": "9"
+   },
+   {
+    "b": "2",
+    "h": "16"
+   },
+   {
+    "b": "3",
+    "h": "13"
+   }
+  ],
+  "squares": [
+   {
+    "a": "5",
+    "b": "1"
+   },
+   {
+    "a": "11",
+    "b": "9"
+   },
+   {
+    "a": "6",
+    "b": "1"
+   }
+  ],
+  "substitute": [
+   {
+    "a": "3",
+    "b": "9",
+    "k": "7"
+   },
+   {
+    "a": "5",
+    "b": "8",
+    "k": "7"
+   },
+   {
+    "a": "5",
+    "b": "7",
+    "k": "6"
+   }
+  ],
+  "mean": [
+   {
+    "a": "10",
+    "b": "15",
+    "c": "13",
+    "d": "7",
+    "e": "10"
+   },
+   {
+    "a": "2",
+    "b": "2",
+    "c": "2",
+    "d": "2",
+    "e": "12"
+   },
+   {
+    "a": "8",
+    "b": "5",
+    "c": "1",
+    "d": "8",
+    "e": "3"
+   }
+  ],
+  "nth_term": [
+   {
+    "a": "15",
+    "d": "5"
+   },
+   {
+    "a": "2",
+    "d": "-1"
+   },
+   {
+    "a": "14",
+    "d": "5"
+   }
+  ],
+  "gradient": [
+   {
+    "p": "4",
+    "q": "9",
+    "s": "9",
+    "t": "3"
+   },
+   {
+    "p": "8",
+    "q": "3",
+    "s": "9",
+    "t": "4"
+   },
+   {
+    "p": "8",
+    "q": "6",
+    "s": "1",
+    "t": "3"
+   }
+  ]
+ },
+ "later": {
+  "order": [
+   {
+    "a": "7",
+    "b": "3",
+    "c": "-8"
+   },
+   {
+    "a": "-9",
+    "b": "-6",
+    "c": "8"
+   },
+   {
+    "a": "-9",
+    "b": "-7",
+    "c": "2"
+   }
+  ],
+  "add_fractions": [
+   {
+    "a": "6",
+    "b": "10",
+    "c": "7",
+    "d": "9"
+   },
+   {
+    "a": "4",
+    "b": "9",
+    "c": "3",
+    "d": "7"
+   },
+   {
+    "a": "2",
+    "b": "3",
+    "c": "1",
+    "d": "4"
+   }
+  ],
+  "subtract": [
+   {
+    "a": "-8",
+    "b": "-3"
+   },
+   {
+    "a": "7",
+    "b": "10"
+   },
+   {
+    "a": "15",
+    "b": "13"
+   }
+  ],
+  "equation": [
+   {
+    "a": "6",
+    "b": "17",
+    "c": "5",
+    "d": "26"
+   },
+   {
+    "a": "5",
+    "b": "11",
+    "c": "4",
+    "d": "26"
+   },
+   {
+    "a": "3",
+    "b": "2",
+    "c": "2",
+    "d": "15"
+   }
+  ],
+  "volume": [
+   {
+    "n": "5",
+    "w": "7",
+    "h": "7"
+   },
+   {
+    "n": "9",
+    "w": "6",
+    "h": "2"
+   },
+   {
+    "n": "5",
+    "w": "2",
+    "h": "2"
+   }
+  ],
+  "ratio": [
+   {
+    "t": "42",
+    "a": "1",
+    "b": "2"
+   },
+   {
+    "t": "88",
+    "a": "5",
+    "b": "3"
+   },
+   {
+    "t": "75",
+    "a": "1",
+    "b": "4"
+   }
+  ],
+  "recipe": [
+   {
+    "n": "5",
+    "g": "75",
+    "m": "3"
+   },
+   {
+    "n": "3",
+    "g": "345",
+    "m": "7"
+   },
+   {
+    "n": "7",
+    "g": "385",
+    "m": "9"
+   }
+  ],
+  "triangle": [
+   {
+    "b": "5",
+    "h": "9"
+   },
+   {
+    "b": "3",
+    "h": "10"
+   },
+   {
+    "b": "7",
+    "h": "2"
+   }
+  ],
+  "squares": [
+   {
+    "a": "7",
+    "b": "1"
+   },
+   {
+    "a": "12",
+    "b": "2"
+   },
+   {
+    "a": "11",
+    "b": "3"
+   }
+  ],
+  "substitute": [
+   {
+    "a": "6",
+    "b": "5",
+    "k": "7"
+   },
+   {
+    "a": "9",
+    "b": "9",
+    "k": "5"
+   },
+   {
+    "a": "3",
+    "b": "7",
+    "k": "7"
+   }
+  ],
+  "mean": [
+   {
+    "a": "10",
+    "b": "8",
+    "c": "12",
+    "d": "10",
+    "e": "5"
+   },
+   {
+    "a": "15",
+    "b": "7",
+    "c": "1",
+    "d": "7",
+    "e": "10"
+   },
+   {
+    "a": "5",
+    "b": "4",
+    "c": "8",
+    "d": "9",
+    "e": "9"
+   }
+  ],
+  "nth_term": [
+   {
+    "a": "1",
+    "d": "7"
+   },
+   {
+    "a": "4",
+    "d": "9"
+   },
+   {
+    "a": "-2",
+    "d": "-2"
+   }
+  ],
+  "gradient": [
+   {
+    "p": "3",
+    "q": "4",
+    "s": "6",
+    "t": "3"
+   },
+   {
+    "p": "8",
+    "q": "8",
+    "s": "6",
+    "t": "5"
+   },
+   {
+    "p": "2",
+    "q": "2",
+    "s": "9",
+    "t": "8"
+   }
+  ]
+ },
+ "pupils": [
+  {
+   "id": "p001",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p002",
+   "form": "order",
+   "cause": "left",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p003",
+   "form": "nth_term",
+   "cause": "swapped",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p004",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p005",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p006",
+   "form": "recipe",
+   "cause": "additive",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p007",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p008",
+   "form": "add_fractions",
+   "cause": "tops_only",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p009",
+   "form": "volume",
+   "cause": "edges",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p010",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p011",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p012",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p013",
+   "form": "nth_term",
+   "cause": "adds_step",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p014",
+   "form": "ratio",
+   "cause": "divides_each",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p015",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p016",
+   "form": "order",
+   "cause": "product_sign",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p017",
+   "form": "recipe",
+   "cause": "one_person",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p018",
+   "form": "nth_term",
+   "cause": "step_only",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p019",
+   "form": "equation",
+   "cause": "adds_both",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p020",
+   "form": "ratio",
+   "cause": "first_then_rest",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p021",
+   "form": "subtract",
+   "cause": "keeps_minus",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p022",
+   "form": "equation",
+   "cause": "adds_numbers",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p023",
+   "form": "ratio",
+   "cause": "last_then_rest",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p024",
+   "form": "recipe",
+   "cause": "upside",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p025",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p026",
+   "form": "triangle",
+   "cause": "around",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p027",
+   "form": "gradient",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p028",
+   "form": "mean",
+   "cause": "range",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p029",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p030",
+   "form": "order",
+   "cause": "add_sizes",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p031",
+   "form": "substitute",
+   "cause": "no_x",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p032",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p033",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p034",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p035",
+   "form": "ratio",
+   "cause": "swaps",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p036",
+   "form": "triangle",
+   "cause": "adds",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p037",
+   "form": "substitute",
+   "cause": "multiplies_all",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p038",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p039",
+   "form": "mean",
+   "cause": "median",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p040",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p041",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p042",
+   "form": "add_fractions",
+   "cause": "multiplies",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p043",
+   "form": "recipe",
+   "cause": "doubles",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p044",
+   "form": "substitute",
+   "cause": "side_by_side",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p045",
+   "form": "squares",
+   "cause": "subtracts_first",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p046",
+   "form": "mean",
+   "cause": "middle",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p047",
+   "form": "squares",
+   "cause": "last_only",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p048",
+   "form": "volume",
+   "cause": "face_plus",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p049",
+   "form": "volume",
+   "cause": "surface",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p050",
+   "form": "equation",
+   "cause": "adds_x",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p051",
+   "form": "squares",
+   "cause": "first_only",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p052",
+   "form": "mean",
+   "cause": "mode",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p053",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p054",
+   "form": "recipe",
+   "cause": "one_each",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p055",
+   "form": "triangle",
+   "cause": "halves_both",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p056",
+   "form": "nth_term",
+   "cause": "first_as_constant",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p057",
+   "form": "gradient",
+   "cause": "upside",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p058",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p059",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p060",
+   "form": "add_fractions",
+   "cause": "tops_bottoms",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p061",
+   "form": "squares",
+   "cause": "doubles",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p062",
+   "form": "add_fractions",
+   "cause": "larger_bottom",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p063",
+   "form": "gradient",
+   "cause": "rise_only",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p064",
+   "form": "nth_term",
+   "cause": "n_plus_step",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p065",
+   "form": "triangle",
+   "cause": "half_sum",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p066",
+   "form": "recipe",
+   "cause": "no_divide",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p067",
+   "form": "gradient",
+   "cause": "sign",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p068",
+   "form": "ratio",
+   "cause": "one_part",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p069",
+   "form": "substitute",
+   "cause": "adds",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p070",
+   "form": "order",
+   "cause": "first_pair",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p071",
+   "form": "triangle",
+   "cause": "no_half",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p072",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p073",
+   "form": "squares",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p074",
+   "form": "subtract",
+   "cause": "makes_plus",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p075",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p076",
+   "form": "equation",
+   "cause": "subtracts",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p077",
+   "form": "mean",
+   "cause": "midpoint",
+   "character": "steady",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p078",
+   "form": "subtract",
+   "cause": "one_minus",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p079",
+   "form": "volume",
+   "cause": "one_face",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p080",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p081",
+   "form": "subtract",
+   "cause": "sizes",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p082",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p083",
+   "form": "substitute",
+   "cause": "adds_first",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p084",
+   "form": "gradient",
+   "cause": "last_point",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p085",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p086",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p087",
+   "form": "equation",
+   "cause": "drops_x",
+   "character": "unsure",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p088",
+   "form": "volume",
+   "cause": "adds",
+   "character": "mixed",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "p089",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "Claude",
+   "work": []
+  },
+  {
+   "id": "r001",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "1410"
+    },
+    {
+     "working": [],
+     "answer": "1080"
+    },
+    {
+     "working": [],
+     "answer": "550"
+    },
+    {
+     "working": [],
+     "answer": "45"
+    },
+    {
+     "working": [],
+     "answer": "805"
+    },
+    {
+     "working": [],
+     "answer": "495"
+    }
+   ]
+  },
+  {
+   "id": "r002",
+   "form": "mean",
+   "cause": "mode",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    }
+   ]
+  },
+  {
+   "id": "r003",
+   "form": "gradient",
+   "cause": "sign",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "6/5"
+    },
+    {
+     "working": [],
+     "answer": "−1"
+    },
+    {
+     "working": [],
+     "answer": "−3/7"
+    },
+    {
+     "working": [],
+     "answer": "1/3"
+    },
+    {
+     "working": [],
+     "answer": "−3/2"
+    },
+    {
+     "working": [],
+     "answer": "−6/7"
+    }
+   ]
+  },
+  {
+   "id": "r004",
+   "form": "substitute",
+   "cause": "multiplies_all",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "189"
+    },
+    {
+     "working": [],
+     "answer": "280"
+    },
+    {
+     "working": [],
+     "answer": "210"
+    },
+    {
+     "working": [],
+     "answer": "210"
+    },
+    {
+     "working": [],
+     "answer": "405"
+    },
+    {
+     "working": [],
+     "answer": "147"
+    }
+   ]
+  },
+  {
+   "id": "r005",
+   "form": "squares",
+   "cause": "doubles",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "4"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "12"
+    },
+    {
+     "working": [],
+     "answer": "20"
+    },
+    {
+     "working": [],
+     "answer": "16"
+    }
+   ]
+  },
+  {
+   "id": "r006",
+   "form": "add_fractions",
+   "cause": "tops_bottoms",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "13/19"
+    },
+    {
+     "working": [],
+     "answer": "4/7"
+    },
+    {
+     "working": [],
+     "answer": "1/3"
+    },
+    {
+     "working": [],
+     "answer": "13/19"
+    },
+    {
+     "working": [],
+     "answer": "7/16"
+    },
+    {
+     "working": [],
+     "answer": "3/7"
+    }
+   ]
+  },
+  {
+   "id": "r007",
+   "form": "equation",
+   "cause": "adds_both",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "23/15"
+    },
+    {
+     "working": [],
+     "answer": "17/13"
+    },
+    {
+     "working": [],
+     "answer": "30/7"
+    },
+    {
+     "working": [],
+     "answer": "43/11"
+    },
+    {
+     "working": [],
+     "answer": "37/9"
+    },
+    {
+     "working": [],
+     "answer": "3.4"
+    }
+   ]
+  },
+  {
+   "id": "r008",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "26"
+    },
+    {
+     "working": [],
+     "answer": "16"
+    },
+    {
+     "working": [],
+     "answer": "19.5"
+    },
+    {
+     "working": [],
+     "answer": "22.5"
+    },
+    {
+     "working": [],
+     "answer": "15"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    }
+   ]
+  },
+  {
+   "id": "r009",
+   "form": "recipe",
+   "cause": "no_divide",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "5600"
+    },
+    {
+     "working": [],
+     "answer": "3240"
+    },
+    {
+     "working": [],
+     "answer": "1100"
+    },
+    {
+     "working": [],
+     "answer": "225"
+    },
+    {
+     "working": [],
+     "answer": "2415"
+    },
+    {
+     "working": [],
+     "answer": "3465"
+    }
+   ]
+  },
+  {
+   "id": "r010",
+   "form": "subtract",
+   "cause": "one_minus",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "−27"
+    },
+    {
+     "working": [],
+     "answer": "−19"
+    },
+    {
+     "working": [],
+     "answer": "−11"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    }
+   ]
+  },
+  {
+   "id": "r011",
+   "form": "volume",
+   "cause": "edges",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "64"
+    },
+    {
+     "working": [],
+     "answer": "92"
+    },
+    {
+     "working": [],
+     "answer": "40"
+    },
+    {
+     "working": [],
+     "answer": "76"
+    },
+    {
+     "working": [],
+     "answer": "68"
+    },
+    {
+     "working": [],
+     "answer": "36"
+    }
+   ]
+  },
+  {
+   "id": "r012",
+   "form": "squares",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "26"
+    },
+    {
+     "working": [],
+     "answer": "202"
+    },
+    {
+     "working": [],
+     "answer": "37"
+    },
+    {
+     "working": [],
+     "answer": "50"
+    },
+    {
+     "working": [],
+     "answer": "148"
+    },
+    {
+     "working": [],
+     "answer": "130"
+    }
+   ]
+  },
+  {
+   "id": "r013",
+   "form": "add_fractions",
+   "cause": "tops_only",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "13/90"
+    },
+    {
+     "working": [],
+     "answer": "8/45"
+    },
+    {
+     "working": [],
+     "answer": "1/8"
+    },
+    {
+     "working": [],
+     "answer": "13/90"
+    },
+    {
+     "working": [],
+     "answer": "1/9"
+    },
+    {
+     "working": [],
+     "answer": "1/4"
+    }
+   ]
+  },
+  {
+   "id": "r014",
+   "form": "order",
+   "cause": "first_pair",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "13"
+    },
+    {
+     "working": [],
+     "answer": "−16"
+    },
+    {
+     "working": [],
+     "answer": "13"
+    },
+    {
+     "working": [],
+     "answer": "62"
+    },
+    {
+     "working": [],
+     "answer": "65"
+    }
+   ]
+  },
+  {
+   "id": "r015",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "24"
+    },
+    {
+     "working": [],
+     "answer": "30"
+    },
+    {
+     "working": [],
+     "answer": "35"
+    },
+    {
+     "working": [],
+     "answer": "48"
+    },
+    {
+     "working": [],
+     "answer": "140"
+    },
+    {
+     "working": [],
+     "answer": "112"
+    }
+   ]
+  },
+  {
+   "id": "r016",
+   "form": "recipe",
+   "cause": "one_person",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "70"
+    },
+    {
+     "working": [],
+     "answer": "60"
+    },
+    {
+     "working": [],
+     "answer": "110"
+    },
+    {
+     "working": [],
+     "answer": "15"
+    },
+    {
+     "working": [],
+     "answer": "115"
+    },
+    {
+     "working": [],
+     "answer": "55"
+    }
+   ]
+  },
+  {
+   "id": "r017",
+   "form": "equation",
+   "cause": "adds_x",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "19/15"
+    },
+    {
+     "working": [],
+     "answer": "−9/13"
+    },
+    {
+     "working": [],
+     "answer": "6/7"
+    },
+    {
+     "working": [],
+     "answer": "9/11"
+    },
+    {
+     "working": [],
+     "answer": "5/3"
+    },
+    {
+     "working": [],
+     "answer": "2.6"
+    }
+   ]
+  },
+  {
+   "id": "r018",
+   "form": "order",
+   "cause": "product_sign",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "55"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "32"
+    },
+    {
+     "working": [],
+     "answer": "31"
+    },
+    {
+     "working": [],
+     "answer": "39"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    }
+   ]
+  },
+  {
+   "id": "r019",
+   "form": "subtract",
+   "cause": "sizes",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "3"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    }
+   ]
+  },
+  {
+   "id": "r020",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "13/10"
+    },
+    {
+     "working": [],
+     "answer": "56/45"
+    },
+    {
+     "working": [],
+     "answer": "3/4"
+    },
+    {
+     "working": [],
+     "answer": "62/45"
+    },
+    {
+     "working": [],
+     "answer": "55/63"
+    },
+    {
+     "working": [],
+     "answer": "11/12"
+    }
+   ]
+  },
+  {
+   "id": "r021",
+   "form": "ratio",
+   "cause": "swaps",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "10 and 30"
+    },
+    {
+     "working": [],
+     "answer": "18 and 90"
+    },
+    {
+     "working": [],
+     "answer": "21 and 35"
+    },
+    {
+     "working": [],
+     "answer": "28 and 14"
+    },
+    {
+     "working": [],
+     "answer": "33 and 55"
+    },
+    {
+     "working": [],
+     "answer": "60 and 15"
+    }
+   ]
+  },
+  {
+   "id": "r022",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "30"
+    },
+    {
+     "working": [],
+     "answer": "41"
+    },
+    {
+     "working": [],
+     "answer": "37"
+    },
+    {
+     "working": [],
+     "answer": "47"
+    },
+    {
+     "working": [],
+     "answer": "54"
+    },
+    {
+     "working": [],
+     "answer": "28"
+    }
+   ]
+  },
+  {
+   "id": "r023",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "94"
+    },
+    {
+     "working": [],
+     "answer": "420"
+    },
+    {
+     "working": [],
+     "answer": "30"
+    },
+    {
+     "working": [],
+     "answer": "245"
+    },
+    {
+     "working": [],
+     "answer": "108"
+    },
+    {
+     "working": [],
+     "answer": "20"
+    }
+   ]
+  },
+  {
+   "id": "r024",
+   "form": "squares",
+   "cause": "first_only",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "24"
+    },
+    {
+     "working": [],
+     "answer": "112"
+    },
+    {
+     "working": [],
+     "answer": "35"
+    },
+    {
+     "working": [],
+     "answer": "48"
+    },
+    {
+     "working": [],
+     "answer": "142"
+    },
+    {
+     "working": [],
+     "answer": "118"
+    }
+   ]
+  },
+  {
+   "id": "r025",
+   "form": "triangle",
+   "cause": "no_half",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "72"
+    },
+    {
+     "working": [],
+     "answer": "32"
+    },
+    {
+     "working": [],
+     "answer": "39"
+    },
+    {
+     "working": [],
+     "answer": "45"
+    },
+    {
+     "working": [],
+     "answer": "30"
+    },
+    {
+     "working": [],
+     "answer": "14"
+    }
+   ]
+  },
+  {
+   "id": "r026",
+   "form": "nth_term",
+   "cause": "step_only",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "5n"
+    },
+    {
+     "working": [],
+     "answer": "−n"
+    },
+    {
+     "working": [],
+     "answer": "5n"
+    },
+    {
+     "working": [],
+     "answer": "7n"
+    },
+    {
+     "working": [],
+     "answer": "9n"
+    },
+    {
+     "working": [],
+     "answer": "−2n"
+    }
+   ]
+  },
+  {
+   "id": "r027",
+   "form": "triangle",
+   "cause": "adds",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "17"
+    },
+    {
+     "working": [],
+     "answer": "18"
+    },
+    {
+     "working": [],
+     "answer": "16"
+    },
+    {
+     "working": [],
+     "answer": "14"
+    },
+    {
+     "working": [],
+     "answer": "13"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    }
+   ]
+  },
+  {
+   "id": "r028",
+   "form": "nth_term",
+   "cause": "first_as_constant",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "5n + 15"
+    },
+    {
+     "working": [],
+     "answer": "−n + 2"
+    },
+    {
+     "working": [],
+     "answer": "5n + 14"
+    },
+    {
+     "working": [],
+     "answer": "7n + 1"
+    },
+    {
+     "working": [],
+     "answer": "9n + 4"
+    },
+    {
+     "working": [],
+     "answer": "−2n − 2"
+    }
+   ]
+  },
+  {
+   "id": "r029",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "2"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "−19"
+    },
+    {
+     "working": [],
+     "answer": "−5"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    }
+   ]
+  },
+  {
+   "id": "r030",
+   "form": "ratio",
+   "cause": "first_then_rest",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "40/3 and 80/3"
+    },
+    {
+     "working": [],
+     "answer": "21.6 and 86.4"
+    },
+    {
+     "working": [],
+     "answer": "11.2 and 44.8"
+    },
+    {
+     "working": [],
+     "answer": "42 and 0"
+    },
+    {
+     "working": [],
+     "answer": "17.6 and 70.4"
+    },
+    {
+     "working": [],
+     "answer": "75 and 0"
+    }
+   ]
+  },
+  {
+   "id": "r031",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "29"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "6"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "15"
+    },
+    {
+     "working": [],
+     "answer": "13"
+    }
+   ]
+  },
+  {
+   "id": "r032",
+   "form": "ratio",
+   "cause": "one_part",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "10 and 30"
+    },
+    {
+     "working": [],
+     "answer": "18 and 90"
+    },
+    {
+     "working": [],
+     "answer": "7 and 49"
+    },
+    {
+     "working": [],
+     "answer": "14 and 28"
+    },
+    {
+     "working": [],
+     "answer": "11 and 77"
+    },
+    {
+     "working": [],
+     "answer": "15 and 60"
+    }
+   ]
+  },
+  {
+   "id": "r033",
+   "form": "equation",
+   "cause": "subtracts",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "18"
+    },
+    {
+     "working": [],
+     "answer": "−12"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "14"
+    },
+    {
+     "working": [],
+     "answer": "12"
+    }
+   ]
+  },
+  {
+   "id": "r034",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "55"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "32"
+    },
+    {
+     "working": [],
+     "answer": "−17"
+    },
+    {
+     "working": [],
+     "answer": "−57"
+    },
+    {
+     "working": [],
+     "answer": "−23"
+    }
+   ]
+  },
+  {
+   "id": "r035",
+   "form": "nth_term",
+   "cause": "n_plus_step",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "n + 5"
+    },
+    {
+     "working": [],
+     "answer": "n − 1"
+    },
+    {
+     "working": [],
+     "answer": "n + 5"
+    },
+    {
+     "working": [],
+     "answer": "n + 7"
+    },
+    {
+     "working": [],
+     "answer": "n + 9"
+    },
+    {
+     "working": [],
+     "answer": "n − 2"
+    }
+   ]
+  },
+  {
+   "id": "r036",
+   "form": "equation",
+   "cause": "adds_numbers",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "23"
+    },
+    {
+     "working": [],
+     "answer": "17/3"
+    },
+    {
+     "working": [],
+     "answer": "30"
+    },
+    {
+     "working": [],
+     "answer": "43"
+    },
+    {
+     "working": [],
+     "answer": "37"
+    },
+    {
+     "working": [],
+     "answer": "17"
+    }
+   ]
+  },
+  {
+   "id": "r037",
+   "form": "substitute",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "28"
+    },
+    {
+     "working": [],
+     "answer": "43"
+    },
+    {
+     "working": [],
+     "answer": "37"
+    },
+    {
+     "working": [],
+     "answer": "47"
+    },
+    {
+     "working": [],
+     "answer": "54"
+    },
+    {
+     "working": [],
+     "answer": "28"
+    }
+   ]
+  },
+  {
+   "id": "r038",
+   "form": "recipe",
+   "cause": "doubles",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "560"
+    },
+    {
+     "working": [],
+     "answer": "360"
+    },
+    {
+     "working": [],
+     "answer": "440"
+    },
+    {
+     "working": [],
+     "answer": "150"
+    },
+    {
+     "working": [],
+     "answer": "690"
+    },
+    {
+     "working": [],
+     "answer": "770"
+    }
+   ]
+  },
+  {
+   "id": "r039",
+   "form": "add_fractions",
+   "cause": "larger_bottom",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "13/10"
+    },
+    {
+     "working": [],
+     "answer": "8/9"
+    },
+    {
+     "working": [],
+     "answer": "1/2"
+    },
+    {
+     "working": [],
+     "answer": "13/10"
+    },
+    {
+     "working": [],
+     "answer": "7/9"
+    },
+    {
+     "working": [],
+     "answer": "3/4"
+    }
+   ]
+  },
+  {
+   "id": "r040",
+   "form": "add_fractions",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "41/30"
+    },
+    {
+     "working": [],
+     "answer": "6/5"
+    },
+    {
+     "working": [],
+     "answer": "3/4"
+    },
+    {
+     "working": [],
+     "answer": "62/45"
+    },
+    {
+     "working": [],
+     "answer": "55/63"
+    },
+    {
+     "working": [],
+     "answer": "11/12"
+    }
+   ]
+  },
+  {
+   "id": "r041",
+   "form": "recipe",
+   "cause": "additive",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "296"
+    },
+    {
+     "working": [],
+     "answer": "195"
+    },
+    {
+     "working": [],
+     "answer": "223"
+    },
+    {
+     "working": [],
+     "answer": "73"
+    },
+    {
+     "working": [],
+     "answer": "349"
+    },
+    {
+     "working": [],
+     "answer": "387"
+    }
+   ]
+  },
+  {
+   "id": "r042",
+   "form": "recipe",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "1398"
+    },
+    {
+     "working": [],
+     "answer": "1080"
+    },
+    {
+     "working": [],
+     "answer": "550"
+    },
+    {
+     "working": [],
+     "answer": "45"
+    },
+    {
+     "working": [],
+     "answer": "805"
+    },
+    {
+     "working": [],
+     "answer": "495"
+    }
+   ]
+  },
+  {
+   "id": "r043",
+   "form": "volume",
+   "cause": "one_face",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "48"
+    },
+    {
+     "working": [],
+     "answer": "60"
+    },
+    {
+     "working": [],
+     "answer": "15"
+    },
+    {
+     "working": [],
+     "answer": "35"
+    },
+    {
+     "working": [],
+     "answer": "54"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    }
+   ]
+  },
+  {
+   "id": "r044",
+   "form": "subtract",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "20"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    },
+    {
+     "working": [],
+     "answer": "−19"
+    },
+    {
+     "working": [],
+     "answer": "−5"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    }
+   ]
+  },
+  {
+   "id": "r045",
+   "form": "volume",
+   "cause": "face_plus",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "50"
+    },
+    {
+     "working": [],
+     "answer": "67"
+    },
+    {
+     "working": [],
+     "answer": "17"
+    },
+    {
+     "working": [],
+     "answer": "42"
+    },
+    {
+     "working": [],
+     "answer": "56"
+    },
+    {
+     "working": [],
+     "answer": "12"
+    }
+   ]
+  },
+  {
+   "id": "r046",
+   "form": "substitute",
+   "cause": "adds_first",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "48"
+    },
+    {
+     "working": [],
+     "answer": "75"
+    },
+    {
+     "working": [],
+     "answer": "65"
+    },
+    {
+     "working": [],
+     "answer": "72"
+    },
+    {
+     "working": [],
+     "answer": "126"
+    },
+    {
+     "working": [],
+     "answer": "42"
+    }
+   ]
+  },
+  {
+   "id": "r047",
+   "form": "mean",
+   "cause": "median",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    }
+   ]
+  },
+  {
+   "id": "r048",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "30 and 10"
+    },
+    {
+     "working": [],
+     "answer": "90 and 18"
+    },
+    {
+     "working": [],
+     "answer": "35 and 19"
+    },
+    {
+     "working": [],
+     "answer": "14 and 28"
+    },
+    {
+     "working": [],
+     "answer": "55 and 33"
+    },
+    {
+     "working": [],
+     "answer": "15 and 60"
+    }
+   ]
+  },
+  {
+   "id": "r049",
+   "form": "volume",
+   "cause": "adds",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "16"
+    },
+    {
+     "working": [],
+     "answer": "23"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "19"
+    },
+    {
+     "working": [],
+     "answer": "17"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    }
+   ]
+  },
+  {
+   "id": "r050",
+   "form": "substitute",
+   "cause": "side_by_side",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "46"
+    },
+    {
+     "working": [],
+     "answer": "65"
+    },
+    {
+     "working": [],
+     "answer": "63"
+    },
+    {
+     "working": [],
+     "answer": "72"
+    },
+    {
+     "working": [],
+     "answer": "104"
+    },
+    {
+     "working": [],
+     "answer": "44"
+    }
+   ]
+  },
+  {
+   "id": "r051",
+   "form": "gradient",
+   "cause": "adds",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "12/13"
+    },
+    {
+     "working": [],
+     "answer": "7/17"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "7/9"
+    },
+    {
+     "working": [],
+     "answer": "13/14"
+    },
+    {
+     "working": [],
+     "answer": "10/11"
+    }
+   ]
+  },
+  {
+   "id": "r052",
+   "form": "order",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "55"
+    },
+    {
+     "working": [],
+     "answer": "−15"
+    },
+    {
+     "working": [],
+     "answer": "32"
+    },
+    {
+     "working": [],
+     "answer": "−17"
+    },
+    {
+     "working": [],
+     "answer": "−57"
+    },
+    {
+     "working": [],
+     "answer": "−23"
+    }
+   ]
+  },
+  {
+   "id": "r053",
+   "form": "squares",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "24"
+    },
+    {
+     "working": [],
+     "answer": "40"
+    },
+    {
+     "working": [],
+     "answer": "37"
+    },
+    {
+     "working": [],
+     "answer": "48"
+    },
+    {
+     "working": [],
+     "answer": "140"
+    },
+    {
+     "working": [],
+     "answer": "112"
+    }
+   ]
+  },
+  {
+   "id": "r054",
+   "form": "subtract",
+   "cause": "makes_plus",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "20"
+    },
+    {
+     "working": [],
+     "answer": "27"
+    },
+    {
+     "working": [],
+     "answer": "19"
+    },
+    {
+     "working": [],
+     "answer": "11"
+    },
+    {
+     "working": [],
+     "answer": "17"
+    },
+    {
+     "working": [],
+     "answer": "28"
+    }
+   ]
+  },
+  {
+   "id": "r055",
+   "form": "volume",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "96"
+    },
+    {
+     "working": [],
+     "answer": "420"
+    },
+    {
+     "working": [],
+     "answer": "32"
+    },
+    {
+     "working": [],
+     "answer": "245"
+    },
+    {
+     "working": [],
+     "answer": "108"
+    },
+    {
+     "working": [],
+     "answer": "20"
+    }
+   ]
+  },
+  {
+   "id": "r056",
+   "form": "mean",
+   "cause": "middle",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "13"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "12"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    }
+   ]
+  },
+  {
+   "id": "r057",
+   "form": "volume",
+   "cause": "surface",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "152"
+    },
+    {
+     "working": [],
+     "answer": "344"
+    },
+    {
+     "working": [],
+     "answer": "62"
+    },
+    {
+     "working": [],
+     "answer": "238"
+    },
+    {
+     "working": [],
+     "answer": "168"
+    },
+    {
+     "working": [],
+     "answer": "48"
+    }
+   ]
+  },
+  {
+   "id": "r058",
+   "form": "ratio",
+   "cause": "last_then_rest",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "40 and 0"
+    },
+    {
+     "working": [],
+     "answer": "108 and 0"
+    },
+    {
+     "working": [],
+     "answer": "56/3 and 112/3"
+    },
+    {
+     "working": [],
+     "answer": "21 and 21"
+    },
+    {
+     "working": [],
+     "answer": "88/3 and 176/3"
+    },
+    {
+     "working": [],
+     "answer": "18.75 and 56.25"
+    }
+   ]
+  },
+  {
+   "id": "r059",
+   "form": "triangle",
+   "cause": "halves_both",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "18"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "9.75"
+    },
+    {
+     "working": [],
+     "answer": "11.25"
+    },
+    {
+     "working": [],
+     "answer": "7.5"
+    },
+    {
+     "working": [],
+     "answer": "3.5"
+    }
+   ]
+  },
+  {
+   "id": "r060",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "−6/5"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "5/7"
+    },
+    {
+     "working": [],
+     "answer": "−1/3"
+    },
+    {
+     "working": [],
+     "answer": "3/2"
+    },
+    {
+     "working": [],
+     "answer": "6/7"
+    }
+   ]
+  },
+  {
+   "id": "r061",
+   "form": "recipe",
+   "cause": "one_each",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "350"
+    },
+    {
+     "working": [],
+     "answer": "240"
+    },
+    {
+     "working": [],
+     "answer": "330"
+    },
+    {
+     "working": [],
+     "answer": "90"
+    },
+    {
+     "working": [],
+     "answer": "460"
+    },
+    {
+     "working": [],
+     "answer": "440"
+    }
+   ]
+  },
+  {
+   "id": "r062",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "5n + 10"
+    },
+    {
+     "working": [],
+     "answer": "−n + 3"
+    },
+    {
+     "working": [],
+     "answer": "5n + 8"
+    },
+    {
+     "working": [],
+     "answer": "7n − 6"
+    },
+    {
+     "working": [],
+     "answer": "9n − 5"
+    },
+    {
+     "working": [],
+     "answer": "−2n"
+    }
+   ]
+  },
+  {
+   "id": "r063",
+   "form": "nth_term",
+   "cause": "adds_step",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "5n + 20"
+    },
+    {
+     "working": [],
+     "answer": "−n + 1"
+    },
+    {
+     "working": [],
+     "answer": "5n + 19"
+    },
+    {
+     "working": [],
+     "answer": "7n + 8"
+    },
+    {
+     "working": [],
+     "answer": "9n + 13"
+    },
+    {
+     "working": [],
+     "answer": "−2n − 4"
+    }
+   ]
+  },
+  {
+   "id": "r064",
+   "form": "subtract",
+   "cause": "keeps_minus",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "−20"
+    },
+    {
+     "working": [],
+     "answer": "−27"
+    },
+    {
+     "working": [],
+     "answer": "−19"
+    },
+    {
+     "working": [],
+     "answer": "−11"
+    },
+    {
+     "working": [],
+     "answer": "−17"
+    },
+    {
+     "working": [],
+     "answer": "−28"
+    }
+   ]
+  },
+  {
+   "id": "r065",
+   "form": "gradient",
+   "cause": "upside",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "−5/6"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "7/3"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "2/3"
+    },
+    {
+     "working": [],
+     "answer": "7/6"
+    }
+   ]
+  },
+  {
+   "id": "r066",
+   "form": "ratio",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "30 and 10"
+    },
+    {
+     "working": [],
+     "answer": "90 and 18"
+    },
+    {
+     "working": [],
+     "answer": "53 and 21"
+    },
+    {
+     "working": [],
+     "answer": "14 and 28"
+    },
+    {
+     "working": [],
+     "answer": "55 and 33"
+    },
+    {
+     "working": [],
+     "answer": "15 and 60"
+    }
+   ]
+  },
+  {
+   "id": "r067",
+   "form": "gradient",
+   "cause": "rise_only",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "−6"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "−1"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "6"
+    }
+   ]
+  },
+  {
+   "id": "r068",
+   "form": "gradient",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "−6/5"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "1/7"
+    },
+    {
+     "working": [],
+     "answer": "−1/3"
+    },
+    {
+     "working": [],
+     "answer": "3/2"
+    },
+    {
+     "working": [],
+     "answer": "6/7"
+    }
+   ]
+  },
+  {
+   "id": "r069",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "11"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    }
+   ]
+  },
+  {
+   "id": "r070",
+   "form": "gradient",
+   "cause": "last_point",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "1/3"
+    },
+    {
+     "working": [],
+     "answer": "4/9"
+    },
+    {
+     "working": [],
+     "answer": "3"
+    },
+    {
+     "working": [],
+     "answer": "1/2"
+    },
+    {
+     "working": [],
+     "answer": "5/6"
+    },
+    {
+     "working": [],
+     "answer": "8/9"
+    }
+   ]
+  },
+  {
+   "id": "r071",
+   "form": "nth_term",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "5n + 10"
+    },
+    {
+     "working": [],
+     "answer": "−n + 3"
+    },
+    {
+     "working": [],
+     "answer": "5n + 10"
+    },
+    {
+     "working": [],
+     "answer": "7n − 6"
+    },
+    {
+     "working": [],
+     "answer": "9n − 5"
+    },
+    {
+     "working": [],
+     "answer": "−2n"
+    }
+   ]
+  },
+  {
+   "id": "r072",
+   "form": "order",
+   "cause": "left",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "48"
+    },
+    {
+     "working": [],
+     "answer": "−9"
+    },
+    {
+     "working": [],
+     "answer": "18"
+    },
+    {
+     "working": [],
+     "answer": "−80"
+    },
+    {
+     "working": [],
+     "answer": "−120"
+    },
+    {
+     "working": [],
+     "answer": "−32"
+    }
+   ]
+  },
+  {
+   "id": "r073",
+   "form": "triangle",
+   "cause": "half_sum",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "8.5"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    },
+    {
+     "working": [],
+     "answer": "6.5"
+    },
+    {
+     "working": [],
+     "answer": "4.5"
+    }
+   ]
+  },
+  {
+   "id": "r074",
+   "form": "substitute",
+   "cause": "no_x",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "12"
+    },
+    {
+     "working": [],
+     "answer": "13"
+    },
+    {
+     "working": [],
+     "answer": "12"
+    },
+    {
+     "working": [],
+     "answer": "11"
+    },
+    {
+     "working": [],
+     "answer": "18"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    }
+   ]
+  },
+  {
+   "id": "r075",
+   "form": "equation",
+   "cause": "drops_x",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "2.375"
+    },
+    {
+     "working": [],
+     "answer": "−1.125"
+    },
+    {
+     "working": [],
+     "answer": "1.5"
+    },
+    {
+     "working": [],
+     "answer": "1.5"
+    },
+    {
+     "working": [],
+     "answer": "3"
+    },
+    {
+     "working": [],
+     "answer": "13/3"
+    }
+   ]
+  },
+  {
+   "id": "r076",
+   "form": "squares",
+   "cause": "last_only",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "4"
+    },
+    {
+     "working": [],
+     "answer": "−70"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "6"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    }
+   ]
+  },
+  {
+   "id": "r077",
+   "form": "substitute",
+   "cause": "adds",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "19"
+    },
+    {
+     "working": [],
+     "answer": "20"
+    },
+    {
+     "working": [],
+     "answer": "18"
+    },
+    {
+     "working": [],
+     "answer": "18"
+    },
+    {
+     "working": [],
+     "answer": "23"
+    },
+    {
+     "working": [],
+     "answer": "17"
+    }
+   ]
+  },
+  {
+   "id": "r078",
+   "form": "nth_term",
+   "cause": "swapped",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "15n + 5"
+    },
+    {
+     "working": [],
+     "answer": "2n − 1"
+    },
+    {
+     "working": [],
+     "answer": "14n + 5"
+    },
+    {
+     "working": [],
+     "answer": "n + 7"
+    },
+    {
+     "working": [],
+     "answer": "4n + 9"
+    },
+    {
+     "working": [],
+     "answer": "−2n − 2"
+    }
+   ]
+  },
+  {
+   "id": "r079",
+   "form": "triangle",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "36"
+    },
+    {
+     "working": [],
+     "answer": "16"
+    },
+    {
+     "working": [],
+     "answer": "21.5"
+    },
+    {
+     "working": [],
+     "answer": "22.5"
+    },
+    {
+     "working": [],
+     "answer": "15"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    }
+   ]
+  },
+  {
+   "id": "r080",
+   "form": "ratio",
+   "cause": "divides_each",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "40/3 and 40"
+    },
+    {
+     "working": [],
+     "answer": "21.6 and 108"
+    },
+    {
+     "working": [],
+     "answer": "11.2 and 56/3"
+    },
+    {
+     "working": [],
+     "answer": "42 and 21"
+    },
+    {
+     "working": [],
+     "answer": "17.6 and 88/3"
+    },
+    {
+     "working": [],
+     "answer": "75 and 18.75"
+    }
+   ]
+  },
+  {
+   "id": "r081",
+   "form": "squares",
+   "cause": "subtracts_first",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "16"
+    },
+    {
+     "working": [],
+     "answer": "4"
+    },
+    {
+     "working": [],
+     "answer": "25"
+    },
+    {
+     "working": [],
+     "answer": "36"
+    },
+    {
+     "working": [],
+     "answer": "100"
+    },
+    {
+     "working": [],
+     "answer": "64"
+    }
+   ]
+  },
+  {
+   "id": "r082",
+   "form": "triangle",
+   "cause": "around",
+   "character": "unsure",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "34"
+    },
+    {
+     "working": [],
+     "answer": "36"
+    },
+    {
+     "working": [],
+     "answer": "32"
+    },
+    {
+     "working": [],
+     "answer": "28"
+    },
+    {
+     "working": [],
+     "answer": "26"
+    },
+    {
+     "working": [],
+     "answer": "18"
+    }
+   ]
+  },
+  {
+   "id": "r083",
+   "form": "recipe",
+   "cause": "upside",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "56"
+    },
+    {
+     "working": [],
+     "answer": "30"
+    },
+    {
+     "working": [],
+     "answer": "88"
+    },
+    {
+     "working": [],
+     "answer": "125"
+    },
+    {
+     "working": [],
+     "answer": "1035/7"
+    },
+    {
+     "working": [],
+     "answer": "2695/9"
+    }
+   ]
+  },
+  {
+   "id": "r084",
+   "form": "add_fractions",
+   "cause": "multiplies",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "7/15"
+    },
+    {
+     "working": [],
+     "answer": "16/45"
+    },
+    {
+     "working": [],
+     "answer": "1/8"
+    },
+    {
+     "working": [],
+     "answer": "7/15"
+    },
+    {
+     "working": [],
+     "answer": "4/21"
+    },
+    {
+     "working": [],
+     "answer": "1/6"
+    }
+   ]
+  },
+  {
+   "id": "r085",
+   "form": "mean",
+   "cause": "range",
+   "character": "mixed",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    },
+    {
+     "working": [],
+     "answer": "14"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    }
+   ]
+  },
+  {
+   "id": "r086",
+   "form": "mean",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "4"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    }
+   ]
+  },
+  {
+   "id": "r087",
+   "form": "order",
+   "cause": "add_sizes",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "−57"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "32"
+    },
+    {
+     "working": [],
+     "answer": "31"
+    },
+    {
+     "working": [],
+     "answer": "−57"
+    },
+    {
+     "working": [],
+     "answer": "−23"
+    }
+   ]
+  },
+  {
+   "id": "r088",
+   "form": "mean",
+   "cause": "midpoint",
+   "character": "steady",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "11"
+    },
+    {
+     "working": [],
+     "answer": "7"
+    },
+    {
+     "working": [],
+     "answer": "4.5"
+    },
+    {
+     "working": [],
+     "answer": "8.5"
+    },
+    {
+     "working": [],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "6.5"
+    }
+   ]
+  },
+  {
+   "id": "r089",
+   "form": "equation",
+   "cause": "slip",
+   "character": "careless",
+   "player": "code",
+   "work": [
+    {
+     "working": [],
+     "answer": "19"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "5"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    },
+    {
+     "working": [],
+     "answer": "15"
+    },
+    {
+     "working": [],
+     "answer": "13"
+    }
+   ]
+  }
+ ],
+ "items": [],
+ "readings": []
+}

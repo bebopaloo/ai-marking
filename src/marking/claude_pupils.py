@@ -236,11 +236,13 @@ def collect_work(record: Record, jobs: Path) -> None:
 
 
 def equal(form: Form, a: Answer, b: Answer) -> bool:
-    """The same answer. One of the two can be a decimal, rounded to one or two places."""
+    """The same answer. If one number does not come out exactly, the other can be a rounded decimal."""
     if a is None or b is None or len(a) != len(b):
         return a is b
 
     def rounds(x: Fraction, y: Fraction) -> bool:
+        if (x * 1000).denominator == 1:
+            return False
         return any(y.denominator > 1 and (y * 10**p).denominator == 1 and round(x, p) == y for p in (1, 2))
 
     if form.shape == "fraction":
