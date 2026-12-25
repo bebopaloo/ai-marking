@@ -1,0 +1,2456 @@
+{
+ "model": "claude-sonnet-5-6",
+ "corrected": 0,
+ "dropped": [],
+ "hidden": {
+  "order": [
+   {
+    "a": "7",
+    "b": "5",
+    "c": "-6"
+   },
+   {
+    "a": "6",
+    "b": "-3",
+    "c": "1"
+   },
+   {
+    "a": "-2",
+    "b": "-2",
+    "c": "-4"
+   }
+  ],
+  "add_fractions": [
+   {
+    "a": "5",
+    "b": "7",
+    "c": "3",
+    "d": "6"
+   },
+   {
+    "a": "2",
+    "b": "8",
+    "c": "2",
+    "d": "9"
+   },
+   {
+    "a": "3",
+    "b": "9",
+    "c": "2",
+    "d": "5"
+   }
+  ],
+  "subtract": [
+   {
+    "a": "-11",
+    "b": "4"
+   },
+   {
+    "a": "10",
+    "b": "5"
+   },
+   {
+    "a": "7",
+    "b": "-3"
+   }
+  ],
+  "equation": [
+   {
+    "a": "7",
+    "b": "10",
+    "c": "5",
+    "d": "12"
+   },
+   {
+    "a": "9",
+    "b": "17",
+    "c": "7",
+    "d": "19"
+   },
+   {
+    "a": "4",
+    "b": "3",
+    "c": "3",
+    "d": "17"
+   }
+  ],
+  "volume": [
+   {
+    "n": "5",
+    "w": "10",
+    "h": "8"
+   },
+   {
+    "n": "5",
+    "w": "8",
+    "h": "5"
+   },
+   {
+    "n": "7",
+    "w": "4",
+    "h": "8"
+   }
+  ],
+  "ratio": [
+   {
+    "t": "39",
+    "a": "1",
+    "b": "2"
+   },
+   {
+    "t": "100",
+    "a": "3",
+    "b": "2"
+   },
+   {
+    "t": "42",
+    "a": "6",
+    "b": "1"
+   }
+  ],
+  "recipe": [
+   {
+    "n": "5",
+    "g": "170",
+    "m": "2"
+   },
+   {
+    "n": "3",
+    "g": "135",
+    "m": "12"
+   },
+   {
+    "n": "7",
+    "g": "315",
+    "m": "3"
+   }
+  ],
+  "triangle": [
+   {
+    "b": "7",
+    "h": "4"
+   },
+   {
+    "b": "13",
+    "h": "6"
+   },
+   {
+    "b": "10",
+    "h": "6"
+   }
+  ],
+  "squares": [
+   {
+    "a": "10",
+    "b": "2"
+   },
+   {
+    "a": "11",
+    "b": "5"
+   },
+   {
+    "a": "5",
+    "b": "2"
+   }
+  ],
+  "substitute": [
+   {
+    "a": "7",
+    "b": "4",
+    "k": "3"
+   },
+   {
+    "a": "2",
+    "b": "11",
+    "k": "4"
+   },
+   {
+    "a": "9",
+    "b": "10",
+    "k": "8"
+   }
+  ],
+  "mean": [
+   {
+    "a": "13",
+    "b": "10",
+    "c": "2",
+    "d": "15",
+    "e": "10"
+   },
+   {
+    "a": "13",
+    "b": "11",
+    "c": "9",
+    "d": "8",
+    "e": "9"
+   },
+   {
+    "a": "10",
+    "b": "6",
+    "c": "1",
+    "d": "7",
+    "e": "1"
+   }
+  ],
+  "nth_term": [
+   {
+    "a": "15",
+    "d": "-1"
+   },
+   {
+    "a": "5",
+    "d": "7"
+   },
+   {
+    "a": "8",
+    "d": "5"
+   }
+  ],
+  "gradient": [
+   {
+    "p": "9",
+    "q": "5",
+    "s": "4",
+    "t": "7"
+   },
+   {
+    "p": "6",
+    "q": "8",
+    "s": "10",
+    "t": "3"
+   },
+   {
+    "p": "4",
+    "q": "10",
+    "s": "5",
+    "t": "7"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "c001",
+   "form": "substitute",
+   "numbers": {
+    "a": "7",
+    "b": "6",
+    "k": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "72"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c002",
+   "form": "equation",
+   "numbers": {
+    "a": "3",
+    "b": "11",
+    "c": "2",
+    "d": "16"
+   },
+   "cause": "drops_x",
+   "answer": [
+    "5/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c003",
+   "form": "recipe",
+   "numbers": {
+    "n": "2",
+    "g": "140",
+    "m": "6"
+   },
+   "cause": "upside",
+   "answer": [
+    "140/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c004",
+   "form": "subtract",
+   "numbers": {
+    "a": "-15",
+    "b": "-14"
+   },
+   "cause": "slip",
+   "answer": [
+    "-29"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c005",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "2",
+    "c": "4",
+    "d": "8"
+   },
+   "cause": "slip",
+   "answer": [
+    "1"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c006",
+   "form": "triangle",
+   "numbers": {
+    "b": "6",
+    "h": "13"
+   },
+   "cause": "no_half",
+   "answer": [
+    "78"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c007",
+   "form": "nth_term",
+   "numbers": {
+    "a": "7",
+    "d": "-4"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "-4"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c008",
+   "form": "equation",
+   "numbers": {
+    "a": "9",
+    "b": "2",
+    "c": "6",
+    "d": "11"
+   },
+   "cause": "slip",
+   "answer": [
+    "2"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c009",
+   "form": "mean",
+   "numbers": {
+    "a": "13",
+    "b": "2",
+    "c": "7",
+    "d": "3",
+    "e": "15"
+   },
+   "cause": "median",
+   "answer": [
+    "7"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c010",
+   "form": "equation",
+   "numbers": {
+    "a": "8",
+    "b": "6",
+    "c": "6",
+    "d": "24"
+   },
+   "cause": "slip",
+   "answer": [
+    "10"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c011",
+   "form": "mean",
+   "numbers": {
+    "a": "7",
+    "b": "1",
+    "c": "12",
+    "d": "13",
+    "e": "12"
+   },
+   "cause": "middle",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c012",
+   "form": "nth_term",
+   "numbers": {
+    "a": "0",
+    "d": "5"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "5"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c013",
+   "form": "volume",
+   "numbers": {
+    "n": "8",
+    "w": "7",
+    "h": "7"
+   },
+   "cause": "slip",
+   "answer": [
+    "329"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c014",
+   "form": "gradient",
+   "numbers": {
+    "p": "7",
+    "q": "0",
+    "s": "1",
+    "t": "7"
+   },
+   "cause": "rise_only",
+   "answer": [
+    "7"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c015",
+   "form": "triangle",
+   "numbers": {
+    "b": "14",
+    "h": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "36"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c016",
+   "form": "nth_term",
+   "numbers": {
+    "a": "5",
+    "d": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "19",
+    "-4"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c017",
+   "form": "recipe",
+   "numbers": {
+    "n": "5",
+    "g": "40",
+    "m": "2"
+   },
+   "cause": "doubles",
+   "answer": [
+    "80"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c018",
+   "form": "ratio",
+   "numbers": {
+    "t": "40",
+    "a": "1",
+    "b": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "9",
+    "30"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c019",
+   "form": "gradient",
+   "numbers": {
+    "p": "10",
+    "q": "0",
+    "s": "1",
+    "t": "5"
+   },
+   "cause": "slip",
+   "answer": [
+    "5"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c020",
+   "form": "gradient",
+   "numbers": {
+    "p": "10",
+    "q": "1",
+    "s": "9",
+    "t": "9"
+   },
+   "cause": "sign",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c021",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "15",
+    "m": "2"
+   },
+   "cause": "doubles",
+   "answer": [
+    "30"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c022",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "8",
+    "c": "4",
+    "d": "10"
+   },
+   "cause": "drops_x",
+   "answer": [
+    "1/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c023",
+   "form": "nth_term",
+   "numbers": {
+    "a": "0",
+    "d": "2"
+   },
+   "cause": "step_only",
+   "answer": [
+    "2",
+    "0"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c024",
+   "form": "order",
+   "numbers": {
+    "a": "3",
+    "b": "-9",
+    "c": "3"
+   },
+   "cause": "product_sign",
+   "answer": [
+    "30"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c025",
+   "form": "triangle",
+   "numbers": {
+    "b": "6",
+    "h": "12"
+   },
+   "cause": "slip",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c026",
+   "form": "gradient",
+   "numbers": {
+    "p": "9",
+    "q": "0",
+    "s": "3",
+    "t": "10"
+   },
+   "cause": "sign",
+   "answer": [
+    "5/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c027",
+   "form": "recipe",
+   "numbers": {
+    "n": "4",
+    "g": "40",
+    "m": "14"
+   },
+   "cause": "additive",
+   "answer": [
+    "50"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c028",
+   "form": "ratio",
+   "numbers": {
+    "t": "65",
+    "a": "4",
+    "b": "1"
+   },
+   "cause": "slip",
+   "answer": [
+    "52",
+    "11"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c029",
+   "form": "order",
+   "numbers": {
+    "a": "-4",
+    "b": "-3",
+    "c": "-9"
+   },
+   "cause": "add_sizes",
+   "answer": [
+    "-31"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c030",
+   "form": "substitute",
+   "numbers": {
+    "a": "2",
+    "b": "11",
+    "k": "9"
+   },
+   "cause": "side_by_side",
+   "answer": [
+    "40"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c031",
+   "form": "substitute",
+   "numbers": {
+    "a": "8",
+    "b": "10",
+    "k": "8"
+   },
+   "cause": "side_by_side",
+   "answer": [
+    "98"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c032",
+   "form": "mean",
+   "numbers": {
+    "a": "5",
+    "b": "11",
+    "c": "11",
+    "d": "15",
+    "e": "3"
+   },
+   "cause": "range",
+   "answer": [
+    "12"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c033",
+   "form": "ratio",
+   "numbers": {
+    "t": "120",
+    "a": "3",
+    "b": "1"
+   },
+   "cause": "one_part",
+   "answer": [
+    "30",
+    "90"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c034",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "1",
+    "b": "6",
+    "c": "5",
+    "d": "10"
+   },
+   "cause": "slip",
+   "answer": [
+    "4/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c035",
+   "form": "ratio",
+   "numbers": {
+    "t": "16",
+    "a": "3",
+    "b": "1"
+   },
+   "cause": "swaps",
+   "answer": [
+    "4",
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c036",
+   "form": "triangle",
+   "numbers": {
+    "b": "4",
+    "h": "4"
+   },
+   "cause": "halves_both",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c037",
+   "form": "squares",
+   "numbers": {
+    "a": "11",
+    "b": "6"
+   },
+   "cause": "subtracts_first",
+   "answer": [
+    "25"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c038",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "2",
+    "d": "10"
+   },
+   "cause": "slip",
+   "answer": [
+    "1/10"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c039",
+   "form": "volume",
+   "numbers": {
+    "n": "9",
+    "w": "10",
+    "h": "6"
+   },
+   "cause": "face_plus",
+   "answer": [
+    "96"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c040",
+   "form": "ratio",
+   "numbers": {
+    "t": "7",
+    "a": "6",
+    "b": "1"
+   },
+   "cause": "slip",
+   "answer": [
+    "1",
+    "6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c041",
+   "form": "triangle",
+   "numbers": {
+    "b": "8",
+    "h": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "6"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c042",
+   "form": "nth_term",
+   "numbers": {
+    "a": "1",
+    "d": "6"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c043",
+   "form": "order",
+   "numbers": {
+    "a": "-8",
+    "b": "2",
+    "c": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "-1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c044",
+   "form": "order",
+   "numbers": {
+    "a": "8",
+    "b": "7",
+    "c": "-7"
+   },
+   "cause": "slip",
+   "answer": [
+    "57"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c045",
+   "form": "triangle",
+   "numbers": {
+    "b": "3",
+    "h": "9"
+   },
+   "cause": "halves_both",
+   "answer": [
+    "27/4"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c046",
+   "form": "nth_term",
+   "numbers": {
+    "a": "1",
+    "d": "1"
+   },
+   "cause": "swapped",
+   "answer": [
+    "1",
+    "1"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c047",
+   "form": "substitute",
+   "numbers": {
+    "a": "6",
+    "b": "3",
+    "k": "9"
+   },
+   "cause": "side_by_side",
+   "answer": [
+    "72"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c048",
+   "form": "volume",
+   "numbers": {
+    "n": "2",
+    "w": "7",
+    "h": "5"
+   },
+   "cause": "one_face",
+   "answer": [
+    "14"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c049",
+   "form": "order",
+   "numbers": {
+    "a": "4",
+    "b": "-2",
+    "c": "8"
+   },
+   "cause": "product_sign",
+   "answer": [
+    "20"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c050",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "315",
+    "m": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "630"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c051",
+   "form": "ratio",
+   "numbers": {
+    "t": "45",
+    "a": "4",
+    "b": "1"
+   },
+   "cause": "divides_each",
+   "answer": [
+    "45/4",
+    "45"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c052",
+   "form": "order",
+   "numbers": {
+    "a": "-2",
+    "b": "5",
+    "c": "-3"
+   },
+   "cause": "first_pair",
+   "answer": [
+    "-13"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c053",
+   "form": "equation",
+   "numbers": {
+    "a": "7",
+    "b": "3",
+    "c": "5",
+    "d": "13"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c054",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "4",
+    "c": "4",
+    "d": "16"
+   },
+   "cause": "slip",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c055",
+   "form": "squares",
+   "numbers": {
+    "a": "11",
+    "b": "9"
+   },
+   "cause": "doubles",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c056",
+   "form": "volume",
+   "numbers": {
+    "n": "2",
+    "w": "2",
+    "h": "10"
+   },
+   "cause": "face_plus",
+   "answer": [
+    "14"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c057",
+   "form": "substitute",
+   "numbers": {
+    "a": "3",
+    "b": "12",
+    "k": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "45"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c058",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "1",
+    "b": "5",
+    "c": "5",
+    "d": "6"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "1/6"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c059",
+   "form": "squares",
+   "numbers": {
+    "a": "8",
+    "b": "5"
+   },
+   "cause": "doubles",
+   "answer": [
+    "6"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c060",
+   "form": "subtract",
+   "numbers": {
+    "a": "-14",
+    "b": "2"
+   },
+   "cause": "sizes",
+   "answer": [
+    "12"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c061",
+   "form": "gradient",
+   "numbers": {
+    "p": "8",
+    "q": "10",
+    "s": "7",
+    "t": "8"
+   },
+   "cause": "slip",
+   "answer": [
+    "-2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c062",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "4",
+    "b": "8",
+    "c": "3",
+    "d": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c063",
+   "form": "triangle",
+   "numbers": {
+    "b": "3",
+    "h": "6"
+   },
+   "cause": "around",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c064",
+   "form": "mean",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "9",
+    "d": "11",
+    "e": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "9"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c065",
+   "form": "squares",
+   "numbers": {
+    "a": "4",
+    "b": "2"
+   },
+   "cause": "doubles",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c066",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "2",
+    "d": "6"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "1/6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c067",
+   "form": "mean",
+   "numbers": {
+    "a": "14",
+    "b": "12",
+    "c": "6",
+    "d": "12",
+    "e": "1"
+   },
+   "cause": "median",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c068",
+   "form": "squares",
+   "numbers": {
+    "a": "7",
+    "b": "1"
+   },
+   "cause": "doubles",
+   "answer": [
+    "12"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c069",
+   "form": "mean",
+   "numbers": {
+    "a": "2",
+    "b": "2",
+    "c": "7",
+    "d": "7",
+    "e": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "14"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c070",
+   "form": "order",
+   "numbers": {
+    "a": "2",
+    "b": "2",
+    "c": "-9"
+   },
+   "cause": "left",
+   "answer": [
+    "-36"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c071",
+   "form": "subtract",
+   "numbers": {
+    "a": "12",
+    "b": "-10"
+   },
+   "cause": "one_minus",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c072",
+   "form": "recipe",
+   "numbers": {
+    "n": "2",
+    "g": "60",
+    "m": "7"
+   },
+   "cause": "one_person",
+   "answer": [
+    "30"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c073",
+   "form": "nth_term",
+   "numbers": {
+    "a": "-1",
+    "d": "8"
+   },
+   "cause": "n_plus_step",
+   "answer": [
+    "1",
+    "8"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c074",
+   "form": "volume",
+   "numbers": {
+    "n": "3",
+    "w": "6",
+    "h": "4"
+   },
+   "cause": "slip",
+   "answer": [
+    "71"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c075",
+   "form": "gradient",
+   "numbers": {
+    "p": "0",
+    "q": "9",
+    "s": "7",
+    "t": "10"
+   },
+   "cause": "slip",
+   "answer": [
+    "2/7"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c076",
+   "form": "triangle",
+   "numbers": {
+    "b": "14",
+    "h": "5"
+   },
+   "cause": "around",
+   "answer": [
+    "38"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c077",
+   "form": "order",
+   "numbers": {
+    "a": "7",
+    "b": "9",
+    "c": "-2"
+   },
+   "cause": "first_pair",
+   "answer": [
+    "61"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c078",
+   "form": "squares",
+   "numbers": {
+    "a": "12",
+    "b": "10"
+   },
+   "cause": "subtracts_first",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c079",
+   "form": "volume",
+   "numbers": {
+    "n": "8",
+    "w": "2",
+    "h": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "16"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c080",
+   "form": "substitute",
+   "numbers": {
+    "a": "7",
+    "b": "6",
+    "k": "6"
+   },
+   "cause": "adds",
+   "answer": [
+    "19"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c081",
+   "form": "volume",
+   "numbers": {
+    "n": "9",
+    "w": "6",
+    "h": "2"
+   },
+   "cause": "edges",
+   "answer": [
+    "68"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c082",
+   "form": "order",
+   "numbers": {
+    "a": "3",
+    "b": "-9",
+    "c": "4"
+   },
+   "cause": "add_sizes",
+   "answer": [
+    "39"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c083",
+   "form": "nth_term",
+   "numbers": {
+    "a": "7",
+    "d": "7"
+   },
+   "cause": "slip",
+   "answer": [
+    "7",
+    "7"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c084",
+   "form": "nth_term",
+   "numbers": {
+    "a": "4",
+    "d": "-4"
+   },
+   "cause": "step_only",
+   "answer": [
+    "-4",
+    "0"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c085",
+   "form": "mean",
+   "numbers": {
+    "a": "13",
+    "b": "8",
+    "c": "3",
+    "d": "14",
+    "e": "7"
+   },
+   "cause": "median",
+   "answer": [
+    "8"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c086",
+   "form": "gradient",
+   "numbers": {
+    "p": "2",
+    "q": "9",
+    "s": "1",
+    "t": "7"
+   },
+   "cause": "rise_only",
+   "answer": [
+    "-2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c087",
+   "form": "nth_term",
+   "numbers": {
+    "a": "-2",
+    "d": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "2",
+    "-5"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c088",
+   "form": "recipe",
+   "numbers": {
+    "n": "2",
+    "g": "370",
+    "m": "4"
+   },
+   "cause": "no_divide",
+   "answer": [
+    "1480"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c089",
+   "form": "equation",
+   "numbers": {
+    "a": "9",
+    "b": "14",
+    "c": "8",
+    "d": "4"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "18"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c090",
+   "form": "squares",
+   "numbers": {
+    "a": "12",
+    "b": "2"
+   },
+   "cause": "adds",
+   "answer": [
+    "148"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c091",
+   "form": "volume",
+   "numbers": {
+    "n": "3",
+    "w": "9",
+    "h": "4"
+   },
+   "cause": "edges",
+   "answer": [
+    "64"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c092",
+   "form": "substitute",
+   "numbers": {
+    "a": "6",
+    "b": "9",
+    "k": "3"
+   },
+   "cause": "adds_first",
+   "answer": [
+    "72"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c093",
+   "form": "triangle",
+   "numbers": {
+    "b": "12",
+    "h": "6"
+   },
+   "cause": "halves_both",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c094",
+   "form": "substitute",
+   "numbers": {
+    "a": "7",
+    "b": "3",
+    "k": "8"
+   },
+   "cause": "multiplies_all",
+   "answer": [
+    "168"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c095",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "270",
+    "m": "9"
+   },
+   "cause": "upside",
+   "answer": [
+    "90"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c096",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "330",
+    "m": "16"
+   },
+   "cause": "one_each",
+   "answer": [
+    "440"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c097",
+   "form": "squares",
+   "numbers": {
+    "a": "9",
+    "b": "7"
+   },
+   "cause": "subtracts_first",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c098",
+   "form": "volume",
+   "numbers": {
+    "n": "4",
+    "w": "2",
+    "h": "2"
+   },
+   "cause": "adds",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c099",
+   "form": "mean",
+   "numbers": {
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "d": "1",
+    "e": "11"
+   },
+   "cause": "slip",
+   "answer": [
+    "8"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c100",
+   "form": "equation",
+   "numbers": {
+    "a": "4",
+    "b": "3",
+    "c": "3",
+    "d": "11"
+   },
+   "cause": "adds_both",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c101",
+   "form": "gradient",
+   "numbers": {
+    "p": "2",
+    "q": "5",
+    "s": "8",
+    "t": "0"
+   },
+   "cause": "slip",
+   "answer": [
+    "-1/2"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c102",
+   "form": "squares",
+   "numbers": {
+    "a": "8",
+    "b": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c103",
+   "form": "squares",
+   "numbers": {
+    "a": "9",
+    "b": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "75"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c104",
+   "form": "squares",
+   "numbers": {
+    "a": "7",
+    "b": "5"
+   },
+   "cause": "slip",
+   "answer": [
+    "42"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c105",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "10",
+    "c": "4",
+    "d": "8"
+   },
+   "cause": "tops_bottoms",
+   "answer": [
+    "1/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c106",
+   "form": "gradient",
+   "numbers": {
+    "p": "4",
+    "q": "2",
+    "s": "2",
+    "t": "4"
+   },
+   "cause": "rise_only",
+   "answer": [
+    "2"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c107",
+   "form": "mean",
+   "numbers": {
+    "a": "13",
+    "b": "7",
+    "c": "10",
+    "d": "2",
+    "e": "3"
+   },
+   "cause": "range",
+   "answer": [
+    "11"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c108",
+   "form": "subtract",
+   "numbers": {
+    "a": "7",
+    "b": "-15"
+   },
+   "cause": "slip",
+   "answer": [
+    "21"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c109",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "6",
+    "c": "2",
+    "d": "5"
+   },
+   "cause": "slip",
+   "answer": [
+    "2/15"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c110",
+   "form": "equation",
+   "numbers": {
+    "a": "5",
+    "b": "7",
+    "c": "4",
+    "d": "26"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "33"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c111",
+   "form": "triangle",
+   "numbers": {
+    "b": "6",
+    "h": "3"
+   },
+   "cause": "no_half",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c112",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "6",
+    "c": "2",
+    "d": "7"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "2/21"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c113",
+   "form": "volume",
+   "numbers": {
+    "n": "8",
+    "w": "3",
+    "h": "4"
+   },
+   "cause": "one_face",
+   "answer": [
+    "24"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c114",
+   "form": "volume",
+   "numbers": {
+    "n": "2",
+    "w": "2",
+    "h": "2"
+   },
+   "cause": "face_plus",
+   "answer": [
+    "6"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c115",
+   "form": "mean",
+   "numbers": {
+    "a": "14",
+    "b": "12",
+    "c": "12",
+    "d": "12",
+    "e": "15"
+   },
+   "cause": "slip",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c116",
+   "form": "ratio",
+   "numbers": {
+    "t": "110",
+    "a": "4",
+    "b": "1"
+   },
+   "cause": "swaps",
+   "answer": [
+    "22",
+    "88"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c117",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "4",
+    "c": "2",
+    "d": "5"
+   },
+   "cause": "tops_only",
+   "answer": [
+    "1/5"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c118",
+   "form": "subtract",
+   "numbers": {
+    "a": "-3",
+    "b": "-1"
+   },
+   "cause": "keeps_minus",
+   "answer": [
+    "-4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c119",
+   "form": "mean",
+   "numbers": {
+    "a": "15",
+    "b": "7",
+    "c": "8",
+    "d": "13",
+    "e": "2"
+   },
+   "cause": "range",
+   "answer": [
+    "13"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c120",
+   "form": "recipe",
+   "numbers": {
+    "n": "3",
+    "g": "360",
+    "m": "9"
+   },
+   "cause": "slip",
+   "answer": [
+    "120"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c121",
+   "form": "substitute",
+   "numbers": {
+    "a": "3",
+    "b": "8",
+    "k": "6"
+   },
+   "cause": "adds_first",
+   "answer": [
+    "42"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c122",
+   "form": "squares",
+   "numbers": {
+    "a": "6",
+    "b": "4"
+   },
+   "cause": "slip",
+   "answer": [
+    "4"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c123",
+   "form": "gradient",
+   "numbers": {
+    "p": "4",
+    "q": "10",
+    "s": "6",
+    "t": "5"
+   },
+   "cause": "sign",
+   "answer": [
+    "5/2"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c124",
+   "form": "recipe",
+   "numbers": {
+    "n": "5",
+    "g": "120",
+    "m": "13"
+   },
+   "cause": "slip",
+   "answer": [
+    "314"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c125",
+   "form": "triangle",
+   "numbers": {
+    "b": "8",
+    "h": "8"
+   },
+   "cause": "slip",
+   "answer": [
+    "16"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c126",
+   "form": "ratio",
+   "numbers": {
+    "t": "81",
+    "a": "2",
+    "b": "1"
+   },
+   "cause": "slip",
+   "answer": [
+    "27",
+    "54"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c127",
+   "form": "order",
+   "numbers": {
+    "a": "6",
+    "b": "-3",
+    "c": "4"
+   },
+   "cause": "add_sizes",
+   "answer": [
+    "18"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c128",
+   "form": "substitute",
+   "numbers": {
+    "a": "2",
+    "b": "2",
+    "k": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "8"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c129",
+   "form": "triangle",
+   "numbers": {
+    "b": "5",
+    "h": "5"
+   },
+   "cause": "adds",
+   "answer": [
+    "10"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c130",
+   "form": "substitute",
+   "numbers": {
+    "a": "4",
+    "b": "2",
+    "k": "2"
+   },
+   "cause": "adds_first",
+   "answer": [
+    "16"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c131",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "2",
+    "b": "10",
+    "c": "2",
+    "d": "7"
+   },
+   "cause": "multiplies",
+   "answer": [
+    "2/35"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c132",
+   "form": "ratio",
+   "numbers": {
+    "t": "36",
+    "a": "1",
+    "b": "5"
+   },
+   "cause": "first_then_rest",
+   "answer": [
+    "36",
+    "0"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c133",
+   "form": "subtract",
+   "numbers": {
+    "a": "9",
+    "b": "-4"
+   },
+   "cause": "one_minus",
+   "answer": [
+    "5"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c134",
+   "form": "subtract",
+   "numbers": {
+    "a": "-9",
+    "b": "-11"
+   },
+   "cause": "one_minus",
+   "answer": [
+    "-20"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c135",
+   "form": "equation",
+   "numbers": {
+    "a": "7",
+    "b": "6",
+    "c": "5",
+    "d": "22"
+   },
+   "cause": "subtracts",
+   "answer": [
+    "14"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c136",
+   "form": "subtract",
+   "numbers": {
+    "a": "3",
+    "b": "12"
+   },
+   "cause": "slip",
+   "answer": [
+    "1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c137",
+   "form": "order",
+   "numbers": {
+    "a": "9",
+    "b": "-9",
+    "c": "2"
+   },
+   "cause": "slip",
+   "answer": [
+    "27"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c138",
+   "form": "recipe",
+   "numbers": {
+    "n": "5",
+    "g": "360",
+    "m": "13"
+   },
+   "cause": "slip",
+   "answer": [
+    "935"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c139",
+   "form": "subtract",
+   "numbers": {
+    "a": "-13",
+    "b": "-15"
+   },
+   "cause": "slip",
+   "answer": [
+    "-28"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c140",
+   "form": "nth_term",
+   "numbers": {
+    "a": "10",
+    "d": "-1"
+   },
+   "cause": "step_only",
+   "answer": [
+    "-1",
+    "0"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c141",
+   "form": "mean",
+   "numbers": {
+    "a": "4",
+    "b": "11",
+    "c": "2",
+    "d": "9",
+    "e": "9"
+   },
+   "cause": "median",
+   "answer": [
+    "9"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c142",
+   "form": "order",
+   "numbers": {
+    "a": "6",
+    "b": "-1",
+    "c": "-9"
+   },
+   "cause": "slip",
+   "answer": [
+    "14"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c143",
+   "form": "subtract",
+   "numbers": {
+    "a": "13",
+    "b": "-9"
+   },
+   "cause": "keeps_minus",
+   "answer": [
+    "-22"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c144",
+   "form": "ratio",
+   "numbers": {
+    "t": "108",
+    "a": "7",
+    "b": "2"
+   },
+   "cause": "swaps",
+   "answer": [
+    "24",
+    "84"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c145",
+   "form": "gradient",
+   "numbers": {
+    "p": "1",
+    "q": "0",
+    "s": "4",
+    "t": "4"
+   },
+   "cause": "last_point",
+   "answer": [
+    "1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c146",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "5",
+    "b": "10",
+    "c": "1",
+    "d": "3"
+   },
+   "cause": "tops_bottoms",
+   "answer": [
+    "6/13"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c147",
+   "form": "equation",
+   "numbers": {
+    "a": "6",
+    "b": "5",
+    "c": "4",
+    "d": "19"
+   },
+   "cause": "adds_numbers",
+   "answer": [
+    "12"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c148",
+   "form": "substitute",
+   "numbers": {
+    "a": "8",
+    "b": "6",
+    "k": "6"
+   },
+   "cause": "slip",
+   "answer": [
+    "53"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c149",
+   "form": "nth_term",
+   "numbers": {
+    "a": "3",
+    "d": "-3"
+   },
+   "cause": "slip",
+   "answer": [
+    "-3",
+    "0"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c150",
+   "form": "volume",
+   "numbers": {
+    "n": "5",
+    "w": "2",
+    "h": "3"
+   },
+   "cause": "slip",
+   "answer": [
+    "10"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c151",
+   "form": "gradient",
+   "numbers": {
+    "p": "8",
+    "q": "4",
+    "s": "5",
+    "t": "5"
+   },
+   "cause": "sign",
+   "answer": [
+    "1/3"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c152",
+   "form": "ratio",
+   "numbers": {
+    "t": "60",
+    "a": "7",
+    "b": "3"
+   },
+   "cause": "divides_each",
+   "answer": [
+    "60/7",
+    "20"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c153",
+   "form": "ratio",
+   "numbers": {
+    "t": "72",
+    "a": "5",
+    "b": "1"
+   },
+   "cause": "one_part",
+   "answer": [
+    "12",
+    "60"
+   ],
+   "doubt": true
+  },
+  {
+   "id": "c154",
+   "form": "add_fractions",
+   "numbers": {
+    "a": "4",
+    "b": "7",
+    "c": "6",
+    "d": "10"
+   },
+   "cause": "larger_bottom",
+   "answer": [
+    "1"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c155",
+   "form": "subtract",
+   "numbers": {
+    "a": "-9",
+    "b": "8"
+   },
+   "cause": "makes_plus",
+   "answer": [
+    "17"
+   ],
+   "doubt": false
+  },
+  {
+   "id": "c156",
+   "form": "subtract",
+   "numbers": {
+    "a": "1",
+    "b": "5"
+   },
+   "cause": "makes_plus",
+   "answer": [
+    "6"
+   ],
+   "doubt": false
+  }
+ ],
+ "lists": [],
+ "choices": {},
+ "readings": {}
+}

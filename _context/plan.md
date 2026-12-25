@@ -518,9 +518,12 @@ causes if it first writes the possible wrong rules as code, and code tests each 
 
 Design, fixed before any Claude run:
 
-1. **New cases:** 168 wrong answers that no test used before, 12 for each of 14 kinds of question from mark-33. Code draws normal textbook numbers.
-   In each 12, 8 pupils have a wrong rule from our list and 4 have a slip, near the share in the class. Doubt is not planned: it comes from the numbers.
-   Two kinds are left out (largest decimal, significant figures), because their rules look at digits and are not arithmetic.
+1. **New cases:** 156 wrong answers that no test used before, 12 for each of 13 kinds of question from mark-33. Code draws normal textbook numbers.
+   In each 12, 8 pupils have a wrong rule from our list and 4 have a slip, near the share in the class.
+   Half of the cases are *in doubt*: two or more of our wrong rules give the pupil's answer, and a slip can give it too. The others are *clear*.
+   We changed this after a trial of the code, and before any Claude run: with free numbers, only 15 of 168 cases had a doubt, too few for a test.
+   Three kinds are left out. The rules for the largest decimal and for significant figures look at digits, and are not arithmetic.
+   A percentage off a price almost never gives a doubt with normal numbers.
 2. **The list:** for each kind of question, one agent writes the correct method and at most 10 wrong rules, with the most common first. It sees no pupil and
    none of our rules. Each rule is one line in a small language for arithmetic. Our own program reads it, so no code from Claude runs on the computer.
 3. **Name or ask:** as in mark-35, with the same instructions. Claude sees the answer only.
@@ -534,7 +537,7 @@ Design, fixed before any Claude run:
 If *rules as code* asks more pupils, *name or ask* first gets the same number of extra questions, for pupils that it named, at random.
 We count each of those as a cause found. This favours *name or ask*, so more questions alone cannot give a pass.
 
-We also report how many of our rules Claude's list holds, and how many cases have a doubt that the list shows.
+We report the clear cases and the cases in doubt apart, because half in doubt is more than in a real class. We also report how many of our rules Claude's list holds, and how many cases have a doubt that the list shows.
 
 Limits: the pupils follow one rule each time, and our rules are well known. Maths only, with answers that code can calculate. The app does not change.
 
