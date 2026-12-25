@@ -95,6 +95,7 @@ class Reading(BaseModel):
 class Record(BaseModel):
     model: str
     hidden: dict[str, list[dict[str, str]]]
+    corrected: int = 0
     tried: list[list[list[Written]]] = []  # For each writer with code: each round.
     questions: dict[str, list[list[Written]]] = {}  # For each way: each writer.
     items: list[Item] = []
@@ -412,6 +413,7 @@ def render(record: Record) -> str:
             *map(row, singles + pairs),
             "",
             "The largest number is the middle value over the 39 questions.",
+            f"Questions outside the limits that a writer had to correct: {record.corrected}.",
             "",
             "## Each kind of question: the share of our rules that show",
             "",
@@ -436,6 +438,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("step", choices=["questions", "check", "names", "readings", "report"])
     parser.add_argument("--jobs", type=Path)
     parser.add_argument("--new-jobs", type=Path)
+    parser.add_argument("--corrected", type=int, default=0, help="questions that a writer had to correct")
     parser.add_argument("--model", default="claude-sonnet-5-6")
     args = parser.parse_args(argv)
     file, lists = DATA / "claude.json", claude_lists()
@@ -448,6 +451,7 @@ def main(argv: list[str] | None = None) -> None:
     else:
         record = Record.model_validate_json(file.read_bytes())
     if args.step == "check":
+        record.corrected += args.corrected
         if not record.tried:
             record.questions = {arm: collect(args.jobs, FOLDERS[arm]) for arm in (NORMAL, THINK)}
             record.tried = [[] for _ in range(WRITERS)]
