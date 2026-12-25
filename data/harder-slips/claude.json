@@ -1,0 +1,882 @@
+{
+ "player": "claude-sonnet-5-6",
+ "corrected": 0,
+ "record": {
+  "model": "claude-sonnet-5-6",
+  "corrected": 0,
+  "homework": {
+   "order": [
+    {
+     "a": "-7",
+     "b": "8",
+     "c": "-1"
+    },
+    {
+     "a": "6",
+     "b": "6",
+     "c": "5"
+    },
+    {
+     "a": "-6",
+     "b": "-1",
+     "c": "-6"
+    }
+   ],
+   "add_fractions": [
+    {
+     "a": "2",
+     "b": "3",
+     "c": "1",
+     "d": "9"
+    },
+    {
+     "a": "3",
+     "b": "8",
+     "c": "1",
+     "d": "9"
+    },
+    {
+     "a": "5",
+     "b": "9",
+     "c": "3",
+     "d": "8"
+    }
+   ],
+   "subtract": [
+    {
+     "a": "-1",
+     "b": "12"
+    },
+    {
+     "a": "11",
+     "b": "-14"
+    },
+    {
+     "a": "3",
+     "b": "11"
+    }
+   ],
+   "equation": [
+    {
+     "a": "5",
+     "b": "12",
+     "c": "3",
+     "d": "28"
+    },
+    {
+     "a": "5",
+     "b": "17",
+     "c": "2",
+     "d": "2"
+    },
+    {
+     "a": "7",
+     "b": "4",
+     "c": "4",
+     "d": "1"
+    }
+   ],
+   "volume": [
+    {
+     "n": "4",
+     "w": "2",
+     "h": "4"
+    },
+    {
+     "n": "8",
+     "w": "2",
+     "h": "9"
+    },
+    {
+     "n": "8",
+     "w": "7",
+     "h": "7"
+    }
+   ],
+   "ratio": [
+    {
+     "t": "90",
+     "a": "5",
+     "b": "4"
+    },
+    {
+     "t": "20",
+     "a": "4",
+     "b": "1"
+    },
+    {
+     "t": "36",
+     "a": "5",
+     "b": "7"
+    }
+   ],
+   "recipe": [
+    {
+     "n": "3",
+     "g": "120",
+     "m": "16"
+    },
+    {
+     "n": "5",
+     "g": "365",
+     "m": "15"
+    },
+    {
+     "n": "2",
+     "g": "190",
+     "m": "9"
+    }
+   ],
+   "triangle": [
+    {
+     "b": "13",
+     "h": "12"
+    },
+    {
+     "b": "2",
+     "h": "4"
+    },
+    {
+     "b": "11",
+     "h": "5"
+    }
+   ],
+   "squares": [
+    {
+     "a": "11",
+     "b": "5"
+    },
+    {
+     "a": "9",
+     "b": "8"
+    },
+    {
+     "a": "11",
+     "b": "7"
+    }
+   ],
+   "substitute": [
+    {
+     "a": "8",
+     "b": "11",
+     "k": "8"
+    },
+    {
+     "a": "7",
+     "b": "12",
+     "k": "5"
+    },
+    {
+     "a": "9",
+     "b": "5",
+     "k": "2"
+    }
+   ],
+   "mean": [
+    {
+     "a": "5",
+     "b": "13",
+     "c": "15",
+     "d": "5",
+     "e": "7"
+    },
+    {
+     "a": "9",
+     "b": "9",
+     "c": "10",
+     "d": "15",
+     "e": "2"
+    },
+    {
+     "a": "4",
+     "b": "5",
+     "c": "9",
+     "d": "1",
+     "e": "1"
+    }
+   ],
+   "nth_term": [
+    {
+     "a": "8",
+     "d": "4"
+    },
+    {
+     "a": "0",
+     "d": "-4"
+    },
+    {
+     "a": "6",
+     "d": "-1"
+    }
+   ],
+   "gradient": [
+    {
+     "p": "7",
+     "q": "2",
+     "s": "2",
+     "t": "5"
+    },
+    {
+     "p": "2",
+     "q": "7",
+     "s": "4",
+     "t": "2"
+    },
+    {
+     "p": "8",
+     "q": "4",
+     "s": "6",
+     "t": "2"
+    }
+   ]
+  },
+  "later": {
+   "order": [
+    {
+     "a": "4",
+     "b": "2",
+     "c": "-9"
+    },
+    {
+     "a": "3",
+     "b": "5",
+     "c": "8"
+    },
+    {
+     "a": "-7",
+     "b": "3",
+     "c": "8"
+    }
+   ],
+   "add_fractions": [
+    {
+     "a": "2",
+     "b": "3",
+     "c": "5",
+     "d": "6"
+    },
+    {
+     "a": "7",
+     "b": "9",
+     "c": "4",
+     "d": "5"
+    },
+    {
+     "a": "1",
+     "b": "10",
+     "c": "6",
+     "d": "8"
+    }
+   ],
+   "subtract": [
+    {
+     "a": "-15",
+     "b": "14"
+    },
+    {
+     "a": "12",
+     "b": "-7"
+    },
+    {
+     "a": "-12",
+     "b": "3"
+    }
+   ],
+   "equation": [
+    {
+     "a": "8",
+     "b": "18",
+     "c": "4",
+     "d": "10"
+    },
+    {
+     "a": "9",
+     "b": "9",
+     "c": "7",
+     "d": "7"
+    },
+    {
+     "a": "9",
+     "b": "18",
+     "c": "7",
+     "d": "16"
+    }
+   ],
+   "volume": [
+    {
+     "n": "4",
+     "w": "9",
+     "h": "10"
+    },
+    {
+     "n": "3",
+     "w": "10",
+     "h": "7"
+    },
+    {
+     "n": "6",
+     "w": "2",
+     "h": "7"
+    }
+   ],
+   "ratio": [
+    {
+     "t": "70",
+     "a": "6",
+     "b": "1"
+    },
+    {
+     "t": "30",
+     "a": "4",
+     "b": "6"
+    },
+    {
+     "t": "54",
+     "a": "2",
+     "b": "1"
+    }
+   ],
+   "recipe": [
+    {
+     "n": "6",
+     "g": "300",
+     "m": "20"
+    },
+    {
+     "n": "5",
+     "g": "160",
+     "m": "11"
+    },
+    {
+     "n": "5",
+     "g": "270",
+     "m": "8"
+    }
+   ],
+   "triangle": [
+    {
+     "b": "8",
+     "h": "14"
+    },
+    {
+     "b": "9",
+     "h": "6"
+    },
+    {
+     "b": "9",
+     "h": "12"
+    }
+   ],
+   "squares": [
+    {
+     "a": "10",
+     "b": "1"
+    },
+    {
+     "a": "6",
+     "b": "3"
+    },
+    {
+     "a": "7",
+     "b": "6"
+    }
+   ],
+   "substitute": [
+    {
+     "a": "3",
+     "b": "12",
+     "k": "7"
+    },
+    {
+     "a": "6",
+     "b": "4",
+     "k": "6"
+    },
+    {
+     "a": "2",
+     "b": "12",
+     "k": "8"
+    }
+   ],
+   "mean": [
+    {
+     "a": "6",
+     "b": "1",
+     "c": "2",
+     "d": "2",
+     "e": "14"
+    },
+    {
+     "a": "1",
+     "b": "5",
+     "c": "14",
+     "d": "11",
+     "e": "14"
+    },
+    {
+     "a": "9",
+     "b": "9",
+     "c": "10",
+     "d": "12",
+     "e": "5"
+    }
+   ],
+   "nth_term": [
+    {
+     "a": "-1",
+     "d": "-2"
+    },
+    {
+     "a": "15",
+     "d": "-3"
+    },
+    {
+     "a": "1",
+     "d": "-4"
+    }
+   ],
+   "gradient": [
+    {
+     "p": "7",
+     "q": "8",
+     "s": "3",
+     "t": "10"
+    },
+    {
+     "p": "7",
+     "q": "5",
+     "s": "10",
+     "t": "0"
+    },
+    {
+     "p": "5",
+     "q": "8",
+     "s": "10",
+     "t": "5"
+    }
+   ]
+  },
+  "pupils": [
+   {
+    "id": "s001",
+    "form": "recipe",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s002",
+    "form": "substitute",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s003",
+    "form": "triangle",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s004",
+    "form": "order",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s005",
+    "form": "nth_term",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s006",
+    "form": "squares",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s007",
+    "form": "substitute",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s008",
+    "form": "mean",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s009",
+    "form": "order",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s010",
+    "form": "subtract",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s011",
+    "form": "recipe",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s012",
+    "form": "recipe",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s013",
+    "form": "mean",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s014",
+    "form": "equation",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s015",
+    "form": "ratio",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s016",
+    "form": "nth_term",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s017",
+    "form": "volume",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s018",
+    "form": "triangle",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s019",
+    "form": "order",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s020",
+    "form": "add_fractions",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s021",
+    "form": "squares",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s022",
+    "form": "triangle",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s023",
+    "form": "nth_term",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s024",
+    "form": "add_fractions",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s025",
+    "form": "substitute",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s026",
+    "form": "equation",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s027",
+    "form": "substitute",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s028",
+    "form": "subtract",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s029",
+    "form": "squares",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s030",
+    "form": "gradient",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s031",
+    "form": "squares",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s032",
+    "form": "add_fractions",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s033",
+    "form": "gradient",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s034",
+    "form": "volume",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s035",
+    "form": "order",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s036",
+    "form": "subtract",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s037",
+    "form": "add_fractions",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s038",
+    "form": "ratio",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s039",
+    "form": "ratio",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s040",
+    "form": "volume",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s041",
+    "form": "ratio",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s042",
+    "form": "nth_term",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s043",
+    "form": "gradient",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s044",
+    "form": "mean",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s045",
+    "form": "gradient",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s046",
+    "form": "volume",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s047",
+    "form": "equation",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s048",
+    "form": "subtract",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s049",
+    "form": "triangle",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s050",
+    "form": "mean",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s051",
+    "form": "recipe",
+    "cause": "slip",
+    "character": "two slips",
+    "player": "Claude",
+    "work": []
+   },
+   {
+    "id": "s052",
+    "form": "equation",
+    "cause": "slip",
+    "character": "three slips",
+    "player": "Claude",
+    "work": []
+   }
+  ],
+  "items": [],
+  "readings": []
+ },
+ "seats": [],
+ "said": []
+}

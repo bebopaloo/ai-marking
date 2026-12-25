@@ -825,6 +825,8 @@ We also report how many of the new pupils have two wrong answers that fit the sa
 One trial of the play comes first, with the three kinds of question that we left out in mark-36. Its pupils do not count. It must show that the player
 makes the number of slips that we ask for.
 
+Trial result, before the run: all 12 pupils made exactly the number of slips that we asked for. We did not change the instructions.
+
 Limits: Sonnet invents the slips, so they can be more regular or less regular than those of real pupils. If two slips are exactly like one idea,
 nobody can tell them apart from the answers alone. The new fields can change how a reader works. The app does not change.
 
