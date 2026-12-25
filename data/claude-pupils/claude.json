@@ -460,7 +460,50 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "goes up 5",
+      "15 − 5 = 10"
+     ],
+     "answer": "5n + 10"
+    },
+    {
+     "working": [
+      "goes down 1",
+      "2 + 1 = 3"
+     ],
+     "answer": "−n + 3"
+    },
+    {
+     "working": [
+      "+5 each time",
+      "5n",
+      "14 + 5 = 19"
+     ],
+     "answer": "5n + 19"
+    },
+    {
+     "working": [
+      "+7",
+      "1 − 7 = −5"
+     ],
+     "answer": "7n − 5"
+    },
+    {
+     "working": [
+      "+9",
+      "4 − 9 = −5"
+     ],
+     "answer": "9n − 5"
+    },
+    {
+     "working": [
+      "goes down in 2s"
+     ],
+     "answer": "2n"
+    }
+   ]
   },
   {
    "id": "p002",
@@ -468,7 +511,50 @@
    "cause": "left",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "−1 + 7 = 6",
+      "6 × 8 = 48"
+     ],
+     "answer": "48"
+    },
+    {
+     "working": [
+      "7 × −1 = −7",
+      "2 − 7 = −5"
+     ],
+     "answer": "−5"
+    },
+    {
+     "working": [
+      "2 + −5 = −3",
+      "−3 × −6 = 18"
+     ],
+     "answer": "18"
+    },
+    {
+     "working": [
+      "3 × 8 = 24",
+      "7 + 24 = 31"
+     ],
+     "answer": "31"
+    },
+    {
+     "working": [
+      "−9 + −6 = −15",
+      "−15 × 8 = −120"
+     ],
+     "answer": "−120"
+    },
+    {
+     "working": [
+      "−7 × 2 = −14",
+      "−9 − 14 = −23"
+     ],
+     "answer": "−23"
+    }
+   ]
   },
   {
    "id": "p003",
@@ -476,7 +562,47 @@
    "cause": "swapped",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "+5 each time",
+      "15n + 5"
+     ],
+     "answer": "15n + 5"
+    },
+    {
+     "working": [
+      "goes down 1",
+      "2n - 1"
+     ],
+     "answer": "2n − 1"
+    },
+    {
+     "working": [
+      "+5"
+     ],
+     "answer": "14n + 5"
+    },
+    {
+     "working": [
+      "8 - 1 = 7",
+      "1n + 7"
+     ],
+     "answer": "n + 7"
+    },
+    {
+     "working": [
+      "+9 +9 +9"
+     ],
+     "answer": "4n + 9"
+    },
+    {
+     "working": [
+      "-2 each time"
+     ],
+     "answer": "−2n − 2"
+    }
+   ]
   },
   {
    "id": "p004",
@@ -484,7 +610,50 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "20 ÷ 4 = 5",
+      "280 × 5 = 1400"
+     ],
+     "answer": "1400"
+    },
+    {
+     "working": [
+      "18 ÷ 3 = 6",
+      "180 × 6 = 1080"
+     ],
+     "answer": "1080"
+    },
+    {
+     "working": [
+      "220 ÷ 2 = 110",
+      "110 × 5 = 505"
+     ],
+     "answer": "505"
+    },
+    {
+     "working": [
+      "75 ÷ 5 = 15",
+      "15 × 3 = 45"
+     ],
+     "answer": "45"
+    },
+    {
+     "working": [
+      "345 ÷ 3 = 115",
+      "115 × 7 = 805"
+     ],
+     "answer": "805"
+    },
+    {
+     "working": [
+      "385 ÷ 7 = 55",
+      "55 × 9 = 485"
+     ],
+     "answer": "485"
+    }
+   ]
   },
   {
    "id": "p005",
@@ -492,7 +661,50 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 × 8 = 56",
+      "−1 + 56"
+     ],
+     "answer": "55"
+    },
+    {
+     "working": [
+      "7 × −1 = −7",
+      "2 − 7"
+     ],
+     "answer": "−5"
+    },
+    {
+     "working": [
+      "−5 × −6 = 35",
+      "2 + 35"
+     ],
+     "answer": "37"
+    },
+    {
+     "working": [
+      "3 × −8 = −24",
+      "7 − 24"
+     ],
+     "answer": "−17"
+    },
+    {
+     "working": [
+      "−6 × 8 = −48",
+      "−9 − 48 = −39"
+     ],
+     "answer": "−39"
+    },
+    {
+     "working": [
+      "−7 × 2 = −14",
+      "−9 − 14"
+     ],
+     "answer": "−23"
+    }
+   ]
   },
   {
    "id": "p006",
@@ -500,7 +712,49 @@
    "cause": "additive",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "20 − 4 = 16",
+      "280 + 16 = 296"
+     ],
+     "answer": "296"
+    },
+    {
+     "working": [
+      "18 − 3 = 14",
+      "180 + 14 = 194"
+     ],
+     "answer": "194"
+    },
+    {
+     "working": [
+      "5 − 2 = 3",
+      "220 + 3 = 223"
+     ],
+     "answer": "223"
+    },
+    {
+     "working": [
+      "5 − 3 = 2",
+      "75 − 2 = 73"
+     ],
+     "answer": "73"
+    },
+    {
+     "working": [
+      "7 − 3 = 4",
+      "345 + 4 = 349"
+     ],
+     "answer": "349"
+    },
+    {
+     "working": [
+      "385 + 2"
+     ],
+     "answer": "387"
+    }
+   ]
   },
   {
    "id": "p007",
@@ -508,7 +762,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "10+15+13+7+10 = 55",
+      "55 ÷ 5 = 11"
+     ],
+     "answer": "11"
+    },
+    {
+     "working": [
+      "2+2+2+2+12 = 20",
+      "20 ÷ 5 = 4"
+     ],
+     "answer": "4"
+    },
+    {
+     "working": [
+      "8+5+1+8+3 = 24",
+      "24 ÷ 5 = 4.8"
+     ],
+     "answer": "4.8"
+    },
+    {
+     "working": [
+      "45 ÷ 5 = 9"
+     ],
+     "answer": "9"
+    },
+    {
+     "working": [
+      "15+7+1+10 = 33",
+      "33 ÷ 5 = 6.6"
+     ],
+     "answer": "6.6"
+    },
+    {
+     "working": [
+      "5+4+8+9+9 = 35",
+      "35 ÷ 5 = 6"
+     ],
+     "answer": "6"
+    }
+   ]
   },
   {
    "id": "p008",
@@ -516,7 +812,51 @@
    "cause": "tops_only",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 + 6 = 13",
+      "10 x 9 = 90"
+     ],
+     "answer": "13/90"
+    },
+    {
+     "working": [
+      "4/9 + 4/5 = 8/45"
+     ],
+     "answer": "8/45"
+    },
+    {
+     "working": [
+      "2 + 2 = 4",
+      "8 x 4 = 32",
+      "4/32 = 1/8"
+     ],
+     "answer": "1/8"
+    },
+    {
+     "working": [
+      "6/10 + 7/9",
+      "= 13/90"
+     ],
+     "answer": "13/90"
+    },
+    {
+     "working": [
+      "4 + 3 = 7",
+      "9 x 7 = 63"
+     ],
+     "answer": "7/63"
+    },
+    {
+     "working": [
+      "2 + 1 = 3",
+      "3 x 4 = 12",
+      "3/12"
+     ],
+     "answer": "1/4"
+    }
+   ]
   },
   {
    "id": "p009",
@@ -524,7 +864,51 @@
    "cause": "edges",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 + 6 + 2 = 16",
+      "16 × 4 = 64"
+     ],
+     "answer": "64"
+    },
+    {
+     "working": [
+      "6 × 10 = 60",
+      "60 × 7 = 420"
+     ],
+     "answer": "420"
+    },
+    {
+     "working": [
+      "3 × 4 = 12",
+      "5 × 4 = 20",
+      "2 × 4 = 8",
+      "12 + 20 + 8 = 40"
+     ],
+     "answer": "40"
+    },
+    {
+     "working": [
+      "5 × 7 = 35",
+      "35 + 7 = 42"
+     ],
+     "answer": "42"
+    },
+    {
+     "working": [
+      "9 + 6 + 2 = 17",
+      "17 × 4 = 68"
+     ],
+     "answer": "68"
+    },
+    {
+     "working": [
+      "5 × 2 × 2 = 20"
+     ],
+     "answer": "20"
+    }
+   ]
   },
   {
    "id": "p010",
@@ -532,7 +916,53 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8x - 7x = 21 - 2",
+      "x = 19"
+     ],
+     "answer": "19"
+    },
+    {
+     "working": [
+      "3x + 13 = 4",
+      "3x = 9",
+      "x = 3"
+     ],
+     "answer": "3"
+    },
+    {
+     "working": [
+      "x + 12 = 18",
+      "x = 6"
+     ],
+     "answer": "6"
+    },
+    {
+     "working": [
+      "x + 17 = 26",
+      "x = 26 - 17",
+      "x = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "x + 11 = 26",
+      "x = 15"
+     ],
+     "answer": "15"
+    },
+    {
+     "working": [
+      "x + 2 = 15",
+      "x = 15 + 2",
+      "x = 17"
+     ],
+     "answer": "17"
+    }
+   ]
   },
   {
    "id": "p011",
@@ -540,7 +970,55 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 + 1 = 4",
+      "40 ÷ 4 = 10",
+      "10 × 3 = 30"
+     ],
+     "answer": "30 and 10"
+    },
+    {
+     "working": [
+      "5 + 1 = 6",
+      "108 ÷ 6 = 18",
+      "18 × 5 = 80"
+     ],
+     "answer": "80 and 18"
+    },
+    {
+     "working": [
+      "5 + 3 = 8",
+      "56 ÷ 8 = 7",
+      "7×5=35  7×3=21"
+     ],
+     "answer": "35 and 21"
+    },
+    {
+     "working": [
+      "1 + 2 = 3",
+      "42 ÷ 3 = 14",
+      "14 × 2 = 28"
+     ],
+     "answer": "28 and 14"
+    },
+    {
+     "working": [
+      "88 ÷ 8 = 11",
+      "11×5=55  11×3=33"
+     ],
+     "answer": "55 and 33"
+    },
+    {
+     "working": [
+      "1 + 4 = 5",
+      "75 ÷ 5 = 25",
+      "25 × 4 = 100"
+     ],
+     "answer": "25 and 100"
+    }
+   ]
   },
   {
    "id": "p012",
@@ -548,7 +1026,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "goes up 5",
+      "15 − 5 = 10"
+     ],
+     "answer": "5n + 10"
+    },
+    {
+     "working": [
+      "goes down 1",
+      "2 + 1 = 3"
+     ],
+     "answer": "n + 3"
+    },
+    {
+     "working": [
+      "+5 each time",
+      "14 − 5 = 9"
+     ],
+     "answer": "5n + 9"
+    },
+    {
+     "working": [
+      "+7",
+      "1st term 1"
+     ],
+     "answer": "7n + 1"
+    },
+    {
+     "working": [
+      "+9",
+      "4 − 9 = −5"
+     ],
+     "answer": "9n − 5"
+    },
+    {
+     "working": [
+      "−2 each time"
+     ],
+     "answer": "−2n"
+    }
+   ]
   },
   {
    "id": "p013",
@@ -556,7 +1076,49 @@
    "cause": "adds_step",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "goes up in 5s",
+      "5n  first one is 15"
+     ],
+     "answer": "5n + 15"
+    },
+    {
+     "working": [
+      "goes down 1",
+      "−1n + 2"
+     ],
+     "answer": "−n + 2"
+    },
+    {
+     "working": [
+      "+5 +5 +5"
+     ],
+     "answer": "5n + 14"
+    },
+    {
+     "working": [
+      "difference = 7",
+      "7 × 1 = 7",
+      "1 − 7 = −6"
+     ],
+     "answer": "7n − 6"
+    },
+    {
+     "working": [
+      "+9 each time"
+     ],
+     "answer": "9n + 4"
+    },
+    {
+     "working": [
+      "−2 each time",
+      "first term −2"
+     ],
+     "answer": "−2n − 2"
+    }
+   ]
   },
   {
    "id": "p014",
@@ -564,7 +1126,50 @@
    "cause": "divides_each",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "40 ÷ 3 = 13.33",
+      "40 ÷ 1 = 40"
+     ],
+     "answer": "13.33 and 40"
+    },
+    {
+     "working": [
+      "108 ÷ 5 = 21.6",
+      "108 ÷ 1 = 108"
+     ],
+     "answer": "21.6 and 108"
+    },
+    {
+     "working": [
+      "56 ÷ 5 = 11.2",
+      "56 ÷ 3 = 18.67"
+     ],
+     "answer": "11.2 and 18.67"
+    },
+    {
+     "working": [
+      "42 ÷ 1 = 42",
+      "42 ÷ 2 = 21"
+     ],
+     "answer": "42 and 21"
+    },
+    {
+     "working": [
+      "88 ÷ 5 = 17.6",
+      "88 ÷ 3 = 29.3"
+     ],
+     "answer": "17.6 and 29.3"
+    },
+    {
+     "working": [
+      "75 ÷ 1 = 75",
+      "75 ÷ 4 = 18.75"
+     ],
+     "answer": "75 and 18.75"
+    }
+   ]
   },
   {
    "id": "p015",
@@ -572,7 +1177,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 x 6 = 48",
+      "48 x 2 = 96"
+     ],
+     "answer": "96"
+    },
+    {
+     "working": [
+      "6 x 10 = 60",
+      "60 x 7 = 420"
+     ],
+     "answer": "420"
+    },
+    {
+     "working": [
+      "3 x 5 = 15",
+      "15 + 2 = 17"
+     ],
+     "answer": "17"
+    },
+    {
+     "working": [
+      "5 x 7 = 35",
+      "35 x 7 = 235"
+     ],
+     "answer": "235"
+    },
+    {
+     "working": [
+      "9 x 6 = 56",
+      "56 x 2 = 112"
+     ],
+     "answer": "112"
+    },
+    {
+     "working": [
+      "5 x 2 x 2"
+     ],
+     "answer": "20"
+    }
+   ]
   },
   {
    "id": "p016",
@@ -580,7 +1227,50 @@
    "cause": "product_sign",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 × 8 = 56",
+      "−1 + 56 = 55"
+     ],
+     "answer": "55"
+    },
+    {
+     "working": [
+      "7 × 1 = 7",
+      "2 + 7 = 9"
+     ],
+     "answer": "9"
+    },
+    {
+     "working": [
+      "5 × 6 = 30",
+      "2 + 30 = 32"
+     ],
+     "answer": "32"
+    },
+    {
+     "working": [
+      "3 × 8 = 24",
+      "7 + 24 = 31"
+     ],
+     "answer": "31"
+    },
+    {
+     "working": [
+      "−6 × 8 = −48",
+      "−9 − 48 = −57"
+     ],
+     "answer": "−57"
+    },
+    {
+     "working": [
+      "7 × 2 = 14",
+      "−9 + 14 = 5"
+     ],
+     "answer": "5"
+    }
+   ]
   },
   {
    "id": "p017",
@@ -588,7 +1278,45 @@
    "cause": "one_person",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "280 ÷ 4 = 70"
+     ],
+     "answer": "70"
+    },
+    {
+     "working": [
+      "180 ÷ 3 = 60"
+     ],
+     "answer": "60"
+    },
+    {
+     "working": [
+      "220 ÷ 2 = 110",
+      "110 x 5 = 550"
+     ],
+     "answer": "550"
+    },
+    {
+     "working": [
+      "75 ÷ 5 = 15"
+     ],
+     "answer": "15"
+    },
+    {
+     "working": [
+      "345 ÷ 3 = 115"
+     ],
+     "answer": "115"
+    },
+    {
+     "working": [
+      "385 ÷ 7 = 55"
+     ],
+     "answer": "55"
+    }
+   ]
   },
   {
    "id": "p018",
@@ -596,7 +1324,47 @@
    "cause": "step_only",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "+5 each time"
+     ],
+     "answer": "5n"
+    },
+    {
+     "working": [
+      "goes down 1",
+      "2 + 1 = 3"
+     ],
+     "answer": "3 − n"
+    },
+    {
+     "working": [
+      "19 − 14 = 5",
+      "24 − 19 = 5"
+     ],
+     "answer": "5n"
+    },
+    {
+     "working": [
+      "+7"
+     ],
+     "answer": "n + 7"
+    },
+    {
+     "working": [
+      "13 − 4 = 9",
+      "4 − 9 = −5"
+     ],
+     "answer": "9n − 5"
+    },
+    {
+     "working": [
+      "−2 each time"
+     ],
+     "answer": "−2n"
+    }
+   ]
   },
   {
    "id": "p019",
@@ -604,7 +1372,51 @@
    "cause": "adds_both",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8x + 7x = 15x",
+      "2 + 21 = 23",
+      "15x = 23"
+     ],
+     "answer": "23/15"
+    },
+    {
+     "working": [
+      "13x = 17",
+      "x = 17 ÷ 13"
+     ],
+     "answer": "17/13"
+    },
+    {
+     "working": [
+      "4x − 3x = 18 − 12",
+      "x = 6"
+     ],
+     "answer": "6"
+    },
+    {
+     "working": [
+      "11x = 43"
+     ],
+     "answer": "43/11"
+    },
+    {
+     "working": [
+      "5x + 4x = 9x",
+      "11 + 26 = 37",
+      "9x = 37"
+     ],
+     "answer": "37/9"
+    },
+    {
+     "working": [
+      "5x = 17",
+      "17 ÷ 5 = 3.4"
+     ],
+     "answer": "3.4"
+    }
+   ]
   },
   {
    "id": "p020",
@@ -612,7 +1424,51 @@
    "cause": "first_then_rest",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "40 ÷ 3 = 13.3",
+      "40 − 13.3 = 26.7"
+     ],
+     "answer": "13.3 and 26.7"
+    },
+    {
+     "working": [
+      "108 ÷ 5 = 21.6",
+      "108 − 21.6 = 86.4"
+     ],
+     "answer": "21.6 and 86.4"
+    },
+    {
+     "working": [
+      "56 ÷ 5 = 11.2",
+      "56 − 11.2 = 44.8"
+     ],
+     "answer": "11.2 and 44.8"
+    },
+    {
+     "working": [
+      "42 ÷ 1 = 42",
+      "42 − 42 = 0"
+     ],
+     "answer": "42 and 0"
+    },
+    {
+     "working": [
+      "5 + 3 = 8",
+      "88 ÷ 8 = 11",
+      "11 × 5 = 55",
+      "11 × 3 = 33"
+     ],
+     "answer": "55 and 33"
+    },
+    {
+     "working": [
+      "75 ÷ 1 = 75"
+     ],
+     "answer": "75 and 0"
+    }
+   ]
   },
   {
    "id": "p021",
@@ -620,7 +1476,40 @@
    "cause": "keeps_minus",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "14 + 6 = 20"
+     ],
+     "answer": "−20"
+    },
+    {
+     "working": [
+      "13 + 14 = 27"
+     ],
+     "answer": "−27"
+    },
+    {
+     "working": [],
+     "answer": "−19"
+    },
+    {
+     "working": [
+      "8 + 3 = 11"
+     ],
+     "answer": "−11"
+    },
+    {
+     "working": [],
+     "answer": "−17"
+    },
+    {
+     "working": [
+      "15 + 13 = 28"
+     ],
+     "answer": "−28"
+    }
+   ]
   },
   {
    "id": "p022",
@@ -628,7 +1517,49 @@
    "cause": "adds_numbers",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "2 + 21 = 23",
+      "x = 23"
+     ],
+     "answer": "23"
+    },
+    {
+     "working": [
+      "8x − 5x = 3x",
+      "13 − 4 = 9",
+      "3x = 9"
+     ],
+     "answer": "3"
+    },
+    {
+     "working": [
+      "4x − 3x = x",
+      "18 − 12 = 6"
+     ],
+     "answer": "6"
+    },
+    {
+     "working": [
+      "17 + 26 = 43"
+     ],
+     "answer": "43"
+    },
+    {
+     "working": [
+      "x = 11 + 26"
+     ],
+     "answer": "37"
+    },
+    {
+     "working": [
+      "3x − 2x = 15 − 2",
+      "x = 13"
+     ],
+     "answer": "13"
+    }
+   ]
   },
   {
    "id": "p023",
@@ -636,7 +1567,50 @@
    "cause": "last_then_rest",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "40 ÷ 1 = 40",
+      "40 − 40 = 0"
+     ],
+     "answer": "40 and 0"
+    },
+    {
+     "working": [
+      "108 ÷ 1 = 108",
+      "108 − 108 = 0"
+     ],
+     "answer": "108 and 0"
+    },
+    {
+     "working": [
+      "56 ÷ 3 = 18.67",
+      "56 − 18.67 = 37.33"
+     ],
+     "answer": "18.67 and 37.33"
+    },
+    {
+     "working": [
+      "42 ÷ 2 = 21",
+      "42 − 21 = 21"
+     ],
+     "answer": "21 and 21"
+    },
+    {
+     "working": [
+      "88 ÷ 3 = 29.33",
+      "88 − 29.33 = 58.67"
+     ],
+     "answer": "29.33 and 58.67"
+    },
+    {
+     "working": [
+      "75 ÷ 4 = 18.75",
+      "75 − 18.75 = 56.25"
+     ],
+     "answer": "18.75 and 56.25"
+    }
+   ]
   },
   {
    "id": "p024",
@@ -644,7 +1618,50 @@
    "cause": "upside",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "20 ÷ 4 = 5",
+      "280 ÷ 5 = 56"
+     ],
+     "answer": "56"
+    },
+    {
+     "working": [
+      "18 ÷ 3 = 6",
+      "180 ÷ 6 = 30"
+     ],
+     "answer": "30"
+    },
+    {
+     "working": [
+      "220 x 2 = 440",
+      "440 ÷ 5 = 88"
+     ],
+     "answer": "88"
+    },
+    {
+     "working": [
+      "75 x 5 = 375",
+      "375 ÷ 3 = 125"
+     ],
+     "answer": "125"
+    },
+    {
+     "working": [
+      "345 x 3 = 1035",
+      "1035 ÷ 7"
+     ],
+     "answer": "1035/7"
+    },
+    {
+     "working": [
+      "385 x 7 = 2695",
+      "2695 ÷ 9"
+     ],
+     "answer": "2695/9"
+    }
+   ]
   },
   {
    "id": "p025",
@@ -652,7 +1669,46 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "25 − 1 = 24"
+     ],
+     "answer": "24"
+    },
+    {
+     "working": [
+      "121 − 81 = 50"
+     ],
+     "answer": "50"
+    },
+    {
+     "working": [
+      "36 − 1 = 35"
+     ],
+     "answer": "35"
+    },
+    {
+     "working": [
+      "7² = 49",
+      "1² = 2",
+      "49 − 2 = 47"
+     ],
+     "answer": "47"
+    },
+    {
+     "working": [
+      "144 − 4 = 140"
+     ],
+     "answer": "140"
+    },
+    {
+     "working": [
+      "121 − 9 = 112"
+     ],
+     "answer": "112"
+    }
+   ]
   },
   {
    "id": "p026",
@@ -660,7 +1716,48 @@
    "cause": "around",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 + 9 = 17",
+      "17 × 2 = 34"
+     ],
+     "answer": "34"
+    },
+    {
+     "working": [
+      "2 × 16 = 32",
+      "32 ÷ 2"
+     ],
+     "answer": "16"
+    },
+    {
+     "working": [
+      "3 + 13 = 16",
+      "16 × 2"
+     ],
+     "answer": "32"
+    },
+    {
+     "working": [
+      "5 × 9 = 45"
+     ],
+     "answer": "45"
+    },
+    {
+     "working": [
+      "3 + 10 = 13",
+      "13 × 2 = 26"
+     ],
+     "answer": "26"
+    },
+    {
+     "working": [
+      "7 + 2"
+     ],
+     "answer": "9"
+    }
+   ]
   },
   {
    "id": "p027",
@@ -668,7 +1765,51 @@
    "cause": "adds",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "9 + 3 = 12",
+      "4 + 9 = 13"
+     ],
+     "answer": "12/13"
+    },
+    {
+     "working": [
+      "4 − 3 = 1",
+      "9 − 8 = 1",
+      "1 ÷ 1 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "8 − 1 = 7",
+      "6 − 3 = 3"
+     ],
+     "answer": "7/3"
+    },
+    {
+     "working": [
+      "4 + 3 = 7",
+      "3 + 6 = 9"
+     ],
+     "answer": "7/9"
+    },
+    {
+     "working": [
+      "8 + 5 = 13",
+      "8 + 6 = 14"
+     ],
+     "answer": "13/14"
+    },
+    {
+     "working": [
+      "8 − 2 = 6",
+      "9 − 2 = 7"
+     ],
+     "answer": "6/7"
+    }
+   ]
   },
   {
    "id": "p028",
@@ -676,7 +1817,45 @@
    "cause": "range",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "15 − 7 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "12 − 2 = 10"
+     ],
+     "answer": "10"
+    },
+    {
+     "working": [
+      "8 − 1 = 7"
+     ],
+     "answer": "7"
+    },
+    {
+     "working": [
+      "10+8+12+10+5 = 45",
+      "45 ÷ 5 = 9"
+     ],
+     "answer": "9"
+    },
+    {
+     "working": [
+      "15 − 1 = 14"
+     ],
+     "answer": "14"
+    },
+    {
+     "working": [
+      "9 − 4 = 5"
+     ],
+     "answer": "5"
+    }
+   ]
   },
   {
    "id": "p029",
@@ -684,7 +1863,51 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "9 − 3 = 6",
+      "9 − 4 = 5"
+     ],
+     "answer": "6/5"
+    },
+    {
+     "working": [
+      "4 − 3 = 1",
+      "9 − 8 = 1",
+      "1/1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "6 − 3 = 3",
+      "8 − 1 = 7"
+     ],
+     "answer": "3/7"
+    },
+    {
+     "working": [
+      "3 − 4 = −1",
+      "6 − 3 = 3"
+     ],
+     "answer": "−1/3"
+    },
+    {
+     "working": [
+      "8 − 5 = 3",
+      "8 − 6 = 2"
+     ],
+     "answer": "3/2"
+    },
+    {
+     "working": [
+      "8 − 2 = 5",
+      "9 − 2 = 7"
+     ],
+     "answer": "5/7"
+    }
+   ]
   },
   {
    "id": "p030",
@@ -692,7 +1915,50 @@
    "cause": "add_sizes",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 × 8 = 56",
+      "−1 + 56 = −57"
+     ],
+     "answer": "−57"
+    },
+    {
+     "working": [
+      "7 × −1 = −7",
+      "2 + −7 = 9"
+     ],
+     "answer": "9"
+    },
+    {
+     "working": [
+      "−5 × −6 = 30",
+      "2 + 30 = 32"
+     ],
+     "answer": "32"
+    },
+    {
+     "working": [
+      "3 × −8 = −24",
+      "7 + −24 = 31"
+     ],
+     "answer": "31"
+    },
+    {
+     "working": [
+      "−6 × 8 = −48",
+      "−9 + −48 = −57"
+     ],
+     "answer": "−57"
+    },
+    {
+     "working": [
+      "−7 × 2 = −14",
+      "−9 + −14 = −23"
+     ],
+     "answer": "−23"
+    }
+   ]
   },
   {
    "id": "p031",
@@ -700,7 +1966,42 @@
    "cause": "no_x",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 + 9"
+     ],
+     "answer": "12"
+    },
+    {
+     "working": [
+      "5 + 8 = 13"
+     ],
+     "answer": "13"
+    },
+    {
+     "working": [
+      "5 + 7"
+     ],
+     "answer": "12"
+    },
+    {
+     "working": [],
+     "answer": "11"
+    },
+    {
+     "working": [
+      "9 + 9 = 18"
+     ],
+     "answer": "18"
+    },
+    {
+     "working": [
+      "3 + 7 = 10"
+     ],
+     "answer": "10"
+    }
+   ]
   },
   {
    "id": "p032",
@@ -708,7 +2009,50 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "10+15+13+7+10 = 55",
+      "55 ÷ 5 = 11"
+     ],
+     "answer": "11"
+    },
+    {
+     "working": [
+      "2+2+2+2+12 = 20",
+      "20 ÷ 4 = 5"
+     ],
+     "answer": "5"
+    },
+    {
+     "working": [
+      "8+5+1+8+3 = 25",
+      "25 ÷ 5 = 5"
+     ],
+     "answer": "5"
+    },
+    {
+     "working": [
+      "10+8+12+10+5 = 43",
+      "43 ÷ 5 = 8.6"
+     ],
+     "answer": "8.6"
+    },
+    {
+     "working": [
+      "15+7+1+7+10 = 40",
+      "40 ÷ 5 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "5+4+8+9 = 26",
+      "26 ÷ 5 = 5.2"
+     ],
+     "answer": "5.2"
+    }
+   ]
   },
   {
    "id": "p033",
@@ -716,7 +2060,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 × 9 = 72",
+      "72 ÷ 2"
+     ],
+     "answer": "36"
+    },
+    {
+     "working": [
+      "2 × 16 = 32",
+      "÷ 2"
+     ],
+     "answer": "16"
+    },
+    {
+     "working": [
+      "3 × 13 = 36",
+      "36 ÷ 2 = 18"
+     ],
+     "answer": "18"
+    },
+    {
+     "working": [
+      "5 × 9 = 45",
+      "45 ÷ 2 = 21.5"
+     ],
+     "answer": "21.5"
+    },
+    {
+     "working": [
+      "3 × 10 = 30",
+      "30 ÷ 2"
+     ],
+     "answer": "15"
+    },
+    {
+     "working": [
+      "7 × 2 ÷ 2"
+     ],
+     "answer": "7"
+    }
+   ]
   },
   {
    "id": "p034",
@@ -724,7 +2110,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 × 7 = 21",
+      "21 + 9 = 30"
+     ],
+     "answer": "30"
+    },
+    {
+     "working": [
+      "5 × 7 = 35",
+      "35 + 8 = 42"
+     ],
+     "answer": "42"
+    },
+    {
+     "working": [
+      "5 × 6 + 7",
+      "30 + 7"
+     ],
+     "answer": "37"
+    },
+    {
+     "working": [
+      "6 × 7 = 48",
+      "48 + 5 = 53"
+     ],
+     "answer": "53"
+    },
+    {
+     "working": [
+      "45 + 9"
+     ],
+     "answer": "54"
+    },
+    {
+     "working": [
+      "3 × 7 = 21",
+      "21 + 9 = 30"
+     ],
+     "answer": "30"
+    }
+   ]
   },
   {
    "id": "p035",
@@ -732,7 +2160,55 @@
    "cause": "swaps",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 + 1 = 4",
+      "40 ÷ 4 = 10",
+      "10 × 3 = 30"
+     ],
+     "answer": "10 and 30"
+    },
+    {
+     "working": [
+      "5 + 1 = 6",
+      "108 ÷ 6 = 18",
+      "18 × 5 = 90"
+     ],
+     "answer": "90 and 18"
+    },
+    {
+     "working": [
+      "56 ÷ 8 = 7",
+      "7 × 5 = 35",
+      "7 × 3 = 21"
+     ],
+     "answer": "21 and 35"
+    },
+    {
+     "working": [
+      "42 ÷ 3 = 14",
+      "14 × 2 = 28"
+     ],
+     "answer": "14 and 28"
+    },
+    {
+     "working": [
+      "5 + 3 = 8",
+      "88 ÷ 8 = 12",
+      "12 × 5 = 60",
+      "12 × 3 = 36"
+     ],
+     "answer": "60 and 36"
+    },
+    {
+     "working": [
+      "75 ÷ 5 = 15",
+      "15 × 4 = 60"
+     ],
+     "answer": "60 and 15"
+    }
+   ]
   },
   {
    "id": "p036",
@@ -740,7 +2216,44 @@
    "cause": "adds",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 + 9 = 17"
+     ],
+     "answer": "17"
+    },
+    {
+     "working": [
+      "2 x 16 = 32",
+      "32 ÷ 2 = 16"
+     ],
+     "answer": "16"
+    },
+    {
+     "working": [
+      "3 + 13"
+     ],
+     "answer": "16"
+    },
+    {
+     "working": [
+      "5 + 9 = 14"
+     ],
+     "answer": "14"
+    },
+    {
+     "working": [
+      "3 x 10 = 30",
+      "half of 30 = 15"
+     ],
+     "answer": "15"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    }
+   ]
   },
   {
    "id": "p037",
@@ -748,7 +2261,50 @@
    "cause": "multiplies_all",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 × 7 = 21",
+      "21 × 9 = 189"
+     ],
+     "answer": "189"
+    },
+    {
+     "working": [
+      "5 × 7 = 35",
+      "35 × 8 = 280"
+     ],
+     "answer": "280"
+    },
+    {
+     "working": [
+      "5 × 6 = 30",
+      "30 + 7 = 37"
+     ],
+     "answer": "37"
+    },
+    {
+     "working": [
+      "6 × 7 = 42",
+      "42 × 5 = 210"
+     ],
+     "answer": "210"
+    },
+    {
+     "working": [
+      "9 × 5 = 45",
+      "45 × 9 = 405"
+     ],
+     "answer": "405"
+    },
+    {
+     "working": [
+      "3 × 7 = 21",
+      "21 × 7 = 147"
+     ],
+     "answer": "147"
+    }
+   ]
   },
   {
    "id": "p038",
@@ -756,7 +2312,44 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "25 - 1 = 24"
+     ],
+     "answer": "24"
+    },
+    {
+     "working": [
+      "121 - 81 = 50"
+     ],
+     "answer": "50"
+    },
+    {
+     "working": [
+      "36 - 1"
+     ],
+     "answer": "35"
+    },
+    {
+     "working": [
+      "49 - 1 = 48"
+     ],
+     "answer": "48"
+    },
+    {
+     "working": [
+      "124 - 4 = 120"
+     ],
+     "answer": "120"
+    },
+    {
+     "working": [
+      "121 - 6 = 115"
+     ],
+     "answer": "115"
+    }
+   ]
   },
   {
    "id": "p039",
@@ -764,7 +2357,44 @@
    "cause": "median",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 10 10 13 15"
+     ],
+     "answer": "10"
+    },
+    {
+     "working": [
+      "2 2 2 2 12"
+     ],
+     "answer": "2"
+    },
+    {
+     "working": [
+      "1 3 5 8 8"
+     ],
+     "answer": "5"
+    },
+    {
+     "working": [
+      "5 8 10 10 12"
+     ],
+     "answer": "10"
+    },
+    {
+     "working": [
+      "1 7 7 10 15"
+     ],
+     "answer": "7"
+    },
+    {
+     "working": [
+      "4 5 8 9 9"
+     ],
+     "answer": "8"
+    }
+   ]
   },
   {
    "id": "p040",
@@ -772,7 +2402,48 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "63/90 + 60/90 = 123/90",
+      "÷ 3"
+     ],
+     "answer": "41/30"
+    },
+    {
+     "working": [
+      "4/9 = 20/45",
+      "4/5 = 32/45",
+      "20/45 + 32/45"
+     ],
+     "answer": "52/45"
+    },
+    {
+     "working": [
+      "2/8 + 4/8 = 6/8"
+     ],
+     "answer": "3/4"
+    },
+    {
+     "working": [
+      "54/90 + 70/90",
+      "= 124/90"
+     ],
+     "answer": "124/90"
+    },
+    {
+     "working": [
+      "28/63 + 27/63"
+     ],
+     "answer": "55/63"
+    },
+    {
+     "working": [
+      "8/12 + 3/12"
+     ],
+     "answer": "11/12"
+    }
+   ]
   },
   {
    "id": "p041",
@@ -780,7 +2451,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "20 ÷ 4 = 5",
+      "280 × 5 = 1400"
+     ],
+     "answer": "1400"
+    },
+    {
+     "working": [
+      "180 × 6 = 1080"
+     ],
+     "answer": "1080"
+    },
+    {
+     "working": [
+      "220 ÷ 2 = 110",
+      "110 × 5 = 550"
+     ],
+     "answer": "550"
+    },
+    {
+     "working": [
+      "75 ÷ 5 = 13",
+      "13 × 3 = 39"
+     ],
+     "answer": "39"
+    },
+    {
+     "working": [
+      "345 ÷ 3 = 115",
+      "115 × 7 = 705"
+     ],
+     "answer": "705"
+    },
+    {
+     "working": [
+      "385 ÷ 7 = 55",
+      "55 × 9 = 495"
+     ],
+     "answer": "495"
+    }
+   ]
   },
   {
    "id": "p042",
@@ -788,7 +2501,52 @@
    "cause": "multiplies",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 × 6 = 42",
+      "10 × 9 = 90",
+      "42/90 = 7/15"
+     ],
+     "answer": "7/15"
+    },
+    {
+     "working": [
+      "4/9 = 20/45",
+      "4/5 = 36/45",
+      "20/45 + 36/45 = 56/45"
+     ],
+     "answer": "56/45"
+    },
+    {
+     "working": [
+      "2/8 × 2/4 = 4/32",
+      "= 1/8"
+     ],
+     "answer": "1/8"
+    },
+    {
+     "working": [
+      "6/10 × 7/9 = 42/90",
+      "= 7/15"
+     ],
+     "answer": "7/15"
+    },
+    {
+     "working": [
+      "4 × 3 = 12",
+      "9 × 7 = 63",
+      "12/63 = 4/21"
+     ],
+     "answer": "4/21"
+    },
+    {
+     "working": [
+      "8/12 + 3/12 = 11/12"
+     ],
+     "answer": "11/12"
+    }
+   ]
   },
   {
    "id": "p043",
@@ -796,7 +2554,44 @@
    "cause": "doubles",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "280 x 2 = 560"
+     ],
+     "answer": "560"
+    },
+    {
+     "working": [
+      "180 + 180 = 360"
+     ],
+     "answer": "360"
+    },
+    {
+     "working": [
+      "220 x 2"
+     ],
+     "answer": "440"
+    },
+    {
+     "working": [
+      "75 x 2 = 150"
+     ],
+     "answer": "150"
+    },
+    {
+     "working": [
+      "345 x 2 = 680"
+     ],
+     "answer": "680"
+    },
+    {
+     "working": [
+      "385 x 2 = 770"
+     ],
+     "answer": "770"
+    }
+   ]
   },
   {
    "id": "p044",
@@ -804,7 +2599,44 @@
    "cause": "side_by_side",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "37 + 9 = 46"
+     ],
+     "answer": "46"
+    },
+    {
+     "working": [
+      "57 + 8 = 65"
+     ],
+     "answer": "65"
+    },
+    {
+     "working": [
+      "56 + 7 = 63"
+     ],
+     "answer": "63"
+    },
+    {
+     "working": [
+      "67 + 5 = 72"
+     ],
+     "answer": "72"
+    },
+    {
+     "working": [
+      "95 + 9 = 103"
+     ],
+     "answer": "103"
+    },
+    {
+     "working": [
+      "37 + 7 = 44"
+     ],
+     "answer": "44"
+    }
+   ]
   },
   {
    "id": "p045",
@@ -812,7 +2644,49 @@
    "cause": "subtracts_first",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "5 - 1 = 4",
+      "4² = 16"
+     ],
+     "answer": "16"
+    },
+    {
+     "working": [
+      "121 - 81 = 40"
+     ],
+     "answer": "40"
+    },
+    {
+     "working": [
+      "6 - 1 = 5",
+      "5² = 25"
+     ],
+     "answer": "25"
+    },
+    {
+     "working": [
+      "14 - 2 = 12"
+     ],
+     "answer": "12"
+    },
+    {
+     "working": [
+      "12 - 2 = 10",
+      "10² = 100"
+     ],
+     "answer": "100"
+    },
+    {
+     "working": [
+      "11 x 11 = 121",
+      "3 x 3 = 9",
+      "121 - 9 = 112"
+     ],
+     "answer": "112"
+    }
+   ]
   },
   {
    "id": "p046",
@@ -820,7 +2694,42 @@
    "cause": "middle",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [],
+     "answer": "13"
+    },
+    {
+     "working": [
+      "2+2+2+2+12 = 20",
+      "20 ÷ 5 = 4"
+     ],
+     "answer": "4"
+    },
+    {
+     "working": [
+      "middle one"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "10 is there twice"
+     ],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "5+4+8+9+9 = 35",
+      "35 ÷ 5 = 7"
+     ],
+     "answer": "7"
+    }
+   ]
   },
   {
    "id": "p047",
@@ -828,7 +2737,49 @@
    "cause": "last_only",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "25 − 1"
+     ],
+     "answer": "24"
+    },
+    {
+     "working": [
+      "9 × 9 = 81",
+      "11 − 81"
+     ],
+     "answer": "−70"
+    },
+    {
+     "working": [
+      "1 × 1 = 1",
+      "6 − 1"
+     ],
+     "answer": "5"
+    },
+    {
+     "working": [
+      "49 − 1 = 48"
+     ],
+     "answer": "48"
+    },
+    {
+     "working": [
+      "12 × 2 = 24",
+      "2 × 2 = 4",
+      "24 − 4"
+     ],
+     "answer": "20"
+    },
+    {
+     "working": [
+      "3² = 9",
+      "11 − 9"
+     ],
+     "answer": "2"
+    }
+   ]
   },
   {
    "id": "p048",
@@ -836,7 +2787,48 @@
    "cause": "face_plus",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 × 6 = 48",
+      "48 + 2 = 50"
+     ],
+     "answer": "50"
+    },
+    {
+     "working": [
+      "6 × 10 = 60",
+      "60 × 7 = 420"
+     ],
+     "answer": "420"
+    },
+    {
+     "working": [
+      "3 × 5 = 15",
+      "15 + 2 = 17"
+     ],
+     "answer": "17"
+    },
+    {
+     "working": [
+      "5 + 7 + 7 = 19"
+     ],
+     "answer": "19"
+    },
+    {
+     "working": [
+      "9 × 6 = 54",
+      "54 + 2 = 56"
+     ],
+     "answer": "56"
+    },
+    {
+     "working": [
+      "5 × 2 × 2 = 20"
+     ],
+     "answer": "20"
+    }
+   ]
   },
   {
    "id": "p049",
@@ -844,7 +2836,54 @@
    "cause": "surface",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8×6 = 48",
+      "8×2 = 16",
+      "6×2 = 12",
+      "48+16+12 = 76",
+      "76×2 = 152"
+     ],
+     "answer": "152"
+    },
+    {
+     "working": [
+      "60 + 42 + 70 = 172",
+      "172 × 2 = 344"
+     ],
+     "answer": "344"
+    },
+    {
+     "working": [
+      "15+15+10+10+6+6 = 62"
+     ],
+     "answer": "62"
+    },
+    {
+     "working": [
+      "5×7 = 35",
+      "7×7 = 49",
+      "5×7 = 35",
+      "35+49+35 = 109",
+      "109×2 = 218"
+     ],
+     "answer": "218"
+    },
+    {
+     "working": [
+      "54+12+18 = 84",
+      "84×2 = 168"
+     ],
+     "answer": "168"
+    },
+    {
+     "working": [
+      "10+10+10+10+4+4 = 48"
+     ],
+     "answer": "48"
+    }
+   ]
   },
   {
    "id": "p050",
@@ -852,7 +2891,51 @@
    "cause": "adds_x",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8x + 7x = 15x",
+      "21 − 2 = 19",
+      "15x = 19"
+     ],
+     "answer": "19/15"
+    },
+    {
+     "working": [
+      "13x = 4 − 13",
+      "13x = −9"
+     ],
+     "answer": "−9/13"
+    },
+    {
+     "working": [
+      "7x = 18 − 12",
+      "7x = 6"
+     ],
+     "answer": "6/7"
+    },
+    {
+     "working": [
+      "11x = 26 − 17",
+      "11x = 9"
+     ],
+     "answer": "9/11"
+    },
+    {
+     "working": [
+      "5x + 4x = 9x",
+      "26 − 11 = 15",
+      "9x = 15"
+     ],
+     "answer": "15/9"
+    },
+    {
+     "working": [
+      "5x = 13"
+     ],
+     "answer": "13/5"
+    }
+   ]
   },
   {
    "id": "p051",
@@ -860,7 +2943,47 @@
    "cause": "first_only",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "25 − 1 = 24"
+     ],
+     "answer": "24"
+    },
+    {
+     "working": [
+      "11 × 11 = 121",
+      "121 − 9 = 112"
+     ],
+     "answer": "112"
+    },
+    {
+     "working": [
+      "36 − 1 = 35"
+     ],
+     "answer": "35"
+    },
+    {
+     "working": [
+      "7 × 2 = 14",
+      "1 × 2 = 2",
+      "14 − 2 = 12"
+     ],
+     "answer": "12"
+    },
+    {
+     "working": [
+      "144 − 4 = 140"
+     ],
+     "answer": "140"
+    },
+    {
+     "working": [
+      "121 − 3 = 118"
+     ],
+     "answer": "118"
+    }
+   ]
   },
   {
    "id": "p052",
@@ -868,7 +2991,38 @@
    "cause": "mode",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "10 15 13 7 10"
+     ],
+     "answer": "10"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    },
+    {
+     "working": [
+      "8 is there 2 times"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [],
+     "answer": "10"
+    },
+    {
+     "working": [
+      "7, 7"
+     ],
+     "answer": "7"
+    },
+    {
+     "working": [],
+     "answer": "9"
+    }
+   ]
   },
   {
    "id": "p053",
@@ -876,7 +3030,51 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "40 ÷ 4 = 10",
+      "10 × 3 = 30"
+     ],
+     "answer": "30 and 10"
+    },
+    {
+     "working": [
+      "108 ÷ 6 = 18",
+      "18 × 5 = 90"
+     ],
+     "answer": "90 and 18"
+    },
+    {
+     "working": [
+      "56 ÷ 8 = 8",
+      "8×5=40  8×3=24"
+     ],
+     "answer": "40 and 24"
+    },
+    {
+     "working": [
+      "42 ÷ 3 = 14",
+      "14 × 2 = 28"
+     ],
+     "answer": "14 and 28"
+    },
+    {
+     "working": [
+      "5+3 = 8",
+      "88 ÷ 8 = 11",
+      "11×5=55  11×3=33"
+     ],
+     "answer": "33 and 55"
+    },
+    {
+     "working": [
+      "75 ÷ 5 = 15",
+      "15 × 4 = 60"
+     ],
+     "answer": "15 and 60"
+    }
+   ]
   },
   {
    "id": "p054",
@@ -884,7 +3082,50 @@
    "cause": "one_each",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "280 ÷ 4 = 70",
+      "280 + 70"
+     ],
+     "answer": "350"
+    },
+    {
+     "working": [
+      "180 ÷ 3 = 60",
+      "60 × 18 = 1080"
+     ],
+     "answer": "1080"
+    },
+    {
+     "working": [
+      "220 ÷ 2 = 110",
+      "220 + 110 = 330"
+     ],
+     "answer": "330"
+    },
+    {
+     "working": [
+      "75 ÷ 5 = 15",
+      "15 × 3"
+     ],
+     "answer": "45"
+    },
+    {
+     "working": [
+      "345 ÷ 3 = 115",
+      "345 + 115"
+     ],
+     "answer": "460"
+    },
+    {
+     "working": [
+      "385 ÷ 7 = 55",
+      "385 + 55 = 440"
+     ],
+     "answer": "440"
+    }
+   ]
   },
   {
    "id": "p055",
@@ -892,7 +3133,51 @@
    "cause": "halves_both",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 ÷ 2 = 4",
+      "9 ÷ 2 = 4.5",
+      "4 × 4.5 = 18"
+     ],
+     "answer": "18"
+    },
+    {
+     "working": [
+      "1 × 8 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "3 ÷ 2 = 1.5",
+      "13 ÷ 2 = 6.5",
+      "1.5 × 6.5 = 9.75"
+     ],
+     "answer": "9.75"
+    },
+    {
+     "working": [
+      "5 × 9 = 45",
+      "45 ÷ 2 = 22.5"
+     ],
+     "answer": "22.5"
+    },
+    {
+     "working": [
+      "1.5 × 5 = 7.5"
+     ],
+     "answer": "7.5"
+    },
+    {
+     "working": [
+      "7 ÷ 2 = 3.5",
+      "2 ÷ 2 = 1",
+      "3.5 × 1"
+     ],
+     "answer": "3.5"
+    }
+   ]
   },
   {
    "id": "p056",
@@ -900,7 +3185,48 @@
    "cause": "first_as_constant",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "goes up 5",
+      "first one is 15"
+     ],
+     "answer": "5n + 15"
+    },
+    {
+     "working": [
+      "goes down 1 each time"
+     ],
+     "answer": "−n + 2"
+    },
+    {
+     "working": [
+      "+5 each time",
+      "5n",
+      "14 − 5 = 9"
+     ],
+     "answer": "5n + 9"
+    },
+    {
+     "working": [
+      "+7"
+     ],
+     "answer": "7n + 1"
+    },
+    {
+     "working": [
+      "13 − 4 = 9",
+      "9n"
+     ],
+     "answer": "9n + 4"
+    },
+    {
+     "working": [
+      "−2 each time"
+     ],
+     "answer": "−2n − 2"
+    }
+   ]
   },
   {
    "id": "p057",
@@ -908,7 +3234,51 @@
    "cause": "upside",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "9 − 4 = 5",
+      "3 − 9 = −6"
+     ],
+     "answer": "−5/6"
+    },
+    {
+     "working": [
+      "9 − 8 = 1",
+      "4 − 3 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "8 − 1 = 7",
+      "6 − 3 = 3"
+     ],
+     "answer": "7/3"
+    },
+    {
+     "working": [
+      "6 − 3 = 3",
+      "3 − 4 = −1",
+      "3 ÷ −1"
+     ],
+     "answer": "−3"
+    },
+    {
+     "working": [
+      "8 − 6 = 2",
+      "8 − 5 = 3"
+     ],
+     "answer": "2/3"
+    },
+    {
+     "working": [
+      "9 − 2 = 7",
+      "8 − 2 = 6"
+     ],
+     "answer": "7/6"
+    }
+   ]
   },
   {
    "id": "p058",
@@ -916,7 +3286,38 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "14 + 6 = 20"
+     ],
+     "answer": "20"
+    },
+    {
+     "working": [
+      "−13 − 14 = −27"
+     ],
+     "answer": "−27"
+    },
+    {
+     "working": [],
+     "answer": "−19"
+    },
+    {
+     "working": [
+      "−8 + 3 = −6"
+     ],
+     "answer": "−6"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    }
+   ]
   },
   {
    "id": "p059",
@@ -924,7 +3325,50 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 x 8 = 56",
+      "-1 + 56 = 55"
+     ],
+     "answer": "55"
+    },
+    {
+     "working": [
+      "7 x -1 = 7",
+      "2 + 7 = 9"
+     ],
+     "answer": "9"
+    },
+    {
+     "working": [
+      "-5 x -6 = 30",
+      "2 + 30 = 32"
+     ],
+     "answer": "32"
+    },
+    {
+     "working": [
+      "3 x -8 = -21",
+      "7 - 21 = -14"
+     ],
+     "answer": "−14"
+    },
+    {
+     "working": [
+      "-6 x 8 = -46",
+      "-9 - 46 = -55"
+     ],
+     "answer": "−55"
+    },
+    {
+     "working": [
+      "-7 x 2 = -14",
+      "-9 - 14 = -23"
+     ],
+     "answer": "−23"
+    }
+   ]
   },
   {
    "id": "p060",
@@ -932,7 +3376,46 @@
    "cause": "tops_bottoms",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7+6 = 13",
+      "10+9 = 19"
+     ],
+     "answer": "13/19"
+    },
+    {
+     "working": [
+      "4/9 + 4/5 = 8/14"
+     ],
+     "answer": "4/7"
+    },
+    {
+     "working": [
+      "2/8 + 2/4 = 4/12"
+     ],
+     "answer": "1/3"
+    },
+    {
+     "working": [
+      "6+7 = 13",
+      "10+9 = 19"
+     ],
+     "answer": "13/19"
+    },
+    {
+     "working": [
+      "4/9 + 3/7 = 7/16"
+     ],
+     "answer": "7/16"
+    },
+    {
+     "working": [
+      "2/3 + 1/4 = 3/7"
+     ],
+     "answer": "3/7"
+    }
+   ]
   },
   {
    "id": "p061",
@@ -940,7 +3423,48 @@
    "cause": "doubles",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "5 × 2 = 10",
+      "1 × 2 = 2",
+      "10 − 2"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "22 − 18"
+     ],
+     "answer": "4"
+    },
+    {
+     "working": [
+      "36 − 1"
+     ],
+     "answer": "35"
+    },
+    {
+     "working": [
+      "14 − 2 = 12"
+     ],
+     "answer": "12"
+    },
+    {
+     "working": [
+      "144 − 4"
+     ],
+     "answer": "140"
+    },
+    {
+     "working": [
+      "11 × 2 = 22",
+      "3 × 2 = 6",
+      "22 − 6"
+     ],
+     "answer": "16"
+    }
+   ]
   },
   {
    "id": "p062",
@@ -948,7 +3472,49 @@
    "cause": "larger_bottom",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 + 6 = 13",
+      "13/10"
+     ],
+     "answer": "13/10"
+    },
+    {
+     "working": [
+      "4/9 = 20/45",
+      "4/5 = 36/45",
+      "20 + 36 = 56"
+     ],
+     "answer": "56/45"
+    },
+    {
+     "working": [
+      "2 + 2 = 4",
+      "4/8 = 1/2"
+     ],
+     "answer": "1/2"
+    },
+    {
+     "working": [
+      "6 + 7 = 13",
+      "10 + 9 = 19"
+     ],
+     "answer": "13/19"
+    },
+    {
+     "working": [
+      "4/9 + 3/7 = 7/9"
+     ],
+     "answer": "7/9"
+    },
+    {
+     "working": [
+      "8/12 + 3/12 = 11/12"
+     ],
+     "answer": "11/12"
+    }
+   ]
   },
   {
    "id": "p063",
@@ -956,7 +3522,48 @@
    "cause": "rise_only",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 − 9 = −6"
+     ],
+     "answer": "−6"
+    },
+    {
+     "working": [
+      "4 − 3 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "6 − 3 = 3",
+      "8 − 1 = 7",
+      "3/7"
+     ],
+     "answer": "3/7"
+    },
+    {
+     "working": [
+      "3 − 4 = −1"
+     ],
+     "answer": "−1"
+    },
+    {
+     "working": [
+      "8 − 5 = 3",
+      "8 − 6 = 2",
+      "3 ÷ 2"
+     ],
+     "answer": "3/2"
+    },
+    {
+     "working": [
+      "8 − 2 = 6"
+     ],
+     "answer": "6"
+    }
+   ]
   },
   {
    "id": "p064",
@@ -964,7 +3571,48 @@
    "cause": "n_plus_step",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "+5"
+     ],
+     "answer": "n + 5"
+    },
+    {
+     "working": [
+      "−1 each time"
+     ],
+     "answer": "n − 1"
+    },
+    {
+     "working": [
+      "goes up 5",
+      "14 − 5 = 9"
+     ],
+     "answer": "5n + 9"
+    },
+    {
+     "working": [
+      "1, 8, 15, 22",
+      "+7"
+     ],
+     "answer": "n + 7"
+    },
+    {
+     "working": [
+      "difference is 9",
+      "9n",
+      "4 − 9 = −5"
+     ],
+     "answer": "9n − 5"
+    },
+    {
+     "working": [
+      "−2"
+     ],
+     "answer": "n − 2"
+    }
+   ]
   },
   {
    "id": "p065",
@@ -972,7 +3620,49 @@
    "cause": "half_sum",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 + 9 = 17",
+      "17 ÷ 2 = 8.5"
+     ],
+     "answer": "8.5"
+    },
+    {
+     "working": [
+      "2 × 16 = 32",
+      "32 ÷ 2 = 16"
+     ],
+     "answer": "16"
+    },
+    {
+     "working": [
+      "3 + 13 = 16",
+      "16 ÷ 2 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "5 × 9 = 45"
+     ],
+     "answer": "45"
+    },
+    {
+     "working": [
+      "3 + 10 = 13",
+      "13 ÷ 2 = 6.5"
+     ],
+     "answer": "6.5"
+    },
+    {
+     "working": [
+      "7 × 2 = 14",
+      "14 ÷ 2 = 7"
+     ],
+     "answer": "7"
+    }
+   ]
   },
   {
    "id": "p066",
@@ -980,7 +3670,44 @@
    "cause": "no_divide",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "280 x 20 = 5600"
+     ],
+     "answer": "5600"
+    },
+    {
+     "working": [
+      "180 x 18 = 3240"
+     ],
+     "answer": "3240"
+    },
+    {
+     "working": [
+      "220 x 5 = 1100"
+     ],
+     "answer": "1100"
+    },
+    {
+     "working": [
+      "75 x 3 = 225"
+     ],
+     "answer": "225"
+    },
+    {
+     "working": [
+      "345 x 7 = 2415"
+     ],
+     "answer": "2415"
+    },
+    {
+     "working": [
+      "385 x 9 = 3465"
+     ],
+     "answer": "3465"
+    }
+   ]
   },
   {
    "id": "p067",
@@ -988,7 +3715,51 @@
    "cause": "sign",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "9 − 3 = 6",
+      "9 − 4 = 5"
+     ],
+     "answer": "6/5"
+    },
+    {
+     "working": [
+      "4 − 3 = 1",
+      "9 − 8 = 1",
+      "1/1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "6 − 3 = 3",
+      "1 − 8 = −7"
+     ],
+     "answer": "−3/7"
+    },
+    {
+     "working": [
+      "4 − 3 = 1",
+      "6 − 3 = 3"
+     ],
+     "answer": "1/3"
+    },
+    {
+     "working": [
+      "8 − 5 = 3",
+      "6 − 8 = −2"
+     ],
+     "answer": "−3/2"
+    },
+    {
+     "working": [
+      "8 − 2 = 6",
+      "2 − 9 = −7"
+     ],
+     "answer": "−6/7"
+    }
+   ]
   },
   {
    "id": "p068",
@@ -996,7 +3767,52 @@
    "cause": "one_part",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 + 1 = 4",
+      "40 ÷ 4 = 10",
+      "40 − 10 = 30"
+     ],
+     "answer": "10 and 30"
+    },
+    {
+     "working": [
+      "108 ÷ 5 = 21.6",
+      "108 − 21.6"
+     ],
+     "answer": "21.6 and 86.4"
+    },
+    {
+     "working": [
+      "56 ÷ 8 = 7",
+      "56 − 7"
+     ],
+     "answer": "7 and 49"
+    },
+    {
+     "working": [
+      "42 ÷ 3 = 14",
+      "42 − 14 = 28"
+     ],
+     "answer": "14 and 28"
+    },
+    {
+     "working": [
+      "88 ÷ 8 = 11",
+      "5 × 11 = 55",
+      "3 × 11 = 33"
+     ],
+     "answer": "55 and 33"
+    },
+    {
+     "working": [
+      "75 ÷ 5 = 15",
+      "75 − 15"
+     ],
+     "answer": "15 and 60"
+    }
+   ]
   },
   {
    "id": "p069",
@@ -1004,7 +3820,46 @@
    "cause": "adds",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 + 7 + 9 = 19"
+     ],
+     "answer": "19"
+    },
+    {
+     "working": [
+      "5 + 7 = 12",
+      "12 + 8 = 20"
+     ],
+     "answer": "20"
+    },
+    {
+     "working": [
+      "5 + 6 + 7 = 18"
+     ],
+     "answer": "18"
+    },
+    {
+     "working": [
+      "6 × 7 = 42",
+      "42 + 5 = 47"
+     ],
+     "answer": "47"
+    },
+    {
+     "working": [
+      "9 + 5 + 9 = 23"
+     ],
+     "answer": "23"
+    },
+    {
+     "working": [
+      "3 + 7 + 7"
+     ],
+     "answer": "17"
+    }
+   ]
   },
   {
    "id": "p070",
@@ -1012,7 +3867,50 @@
    "cause": "first_pair",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "−1 × 7 = −7",
+      "−7 + 8 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "2 × 7 = 14",
+      "14 + (−1) = 13"
+     ],
+     "answer": "13"
+    },
+    {
+     "working": [
+      "2 × (−5) = −10",
+      "−10 + (−6) = −16"
+     ],
+     "answer": "−16"
+    },
+    {
+     "working": [
+      "7 × 3 = 21",
+      "21 − 8 = 13"
+     ],
+     "answer": "13"
+    },
+    {
+     "working": [
+      "−9 × −6 = 54",
+      "54 + 8 = 62"
+     ],
+     "answer": "62"
+    },
+    {
+     "working": [
+      "−9 × −7 = 63",
+      "63 + 2 = 65"
+     ],
+     "answer": "65"
+    }
+   ]
   },
   {
    "id": "p071",
@@ -1020,7 +3918,44 @@
    "cause": "no_half",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 x 9 = 72"
+     ],
+     "answer": "72"
+    },
+    {
+     "working": [
+      "2 x 16 = 32"
+     ],
+     "answer": "32"
+    },
+    {
+     "working": [
+      "3 x 13 = 36"
+     ],
+     "answer": "36"
+    },
+    {
+     "working": [
+      "5 x 9"
+     ],
+     "answer": "45"
+    },
+    {
+     "working": [
+      "3 x 10 = 30"
+     ],
+     "answer": "30"
+    },
+    {
+     "working": [
+      "7 x 2 = 14"
+     ],
+     "answer": "14"
+    }
+   ]
   },
   {
    "id": "p072",
@@ -1028,7 +3963,53 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "9 − 3 = 6",
+      "9 − 4 = 5",
+      "6/5"
+     ],
+     "answer": "6/5"
+    },
+    {
+     "working": [
+      "4 − 3 = 1",
+      "9 − 8 = 1",
+      "1 ÷ 1 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "6 − 3 = 3",
+      "8 − 1 = 7"
+     ],
+     "answer": "3/7"
+    },
+    {
+     "working": [
+      "3 − 4 = −1",
+      "6 − 3 = 3"
+     ],
+     "answer": "−1/3"
+    },
+    {
+     "working": [
+      "8 − 5 = 3",
+      "8 − 6 = 2"
+     ],
+     "answer": "3/2"
+    },
+    {
+     "working": [
+      "8 − 2 = 6",
+      "9 − 2 = 6",
+      "6/6"
+     ],
+     "answer": "1"
+    }
+   ]
   },
   {
    "id": "p073",
@@ -1036,7 +4017,44 @@
    "cause": "adds",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "25 + 1 = 26"
+     ],
+     "answer": "26"
+    },
+    {
+     "working": [
+      "121 - 81 = 40"
+     ],
+     "answer": "40"
+    },
+    {
+     "working": [
+      "36 + 1"
+     ],
+     "answer": "37"
+    },
+    {
+     "working": [
+      "49 - 1 = 48"
+     ],
+     "answer": "48"
+    },
+    {
+     "working": [
+      "144 + 4 = 148"
+     ],
+     "answer": "148"
+    },
+    {
+     "working": [
+      "22 - 6 = 16"
+     ],
+     "answer": "16"
+    }
+   ]
   },
   {
    "id": "p074",
@@ -1044,7 +4062,44 @@
    "cause": "makes_plus",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "14 + 6 = 20"
+     ],
+     "answer": "20"
+    },
+    {
+     "working": [
+      "13 + 14 = 27"
+     ],
+     "answer": "27"
+    },
+    {
+     "working": [
+      "10 + 9 = 19"
+     ],
+     "answer": "19"
+    },
+    {
+     "working": [
+      "−8 + 3 = −5"
+     ],
+     "answer": "−5"
+    },
+    {
+     "working": [
+      "7 + 10"
+     ],
+     "answer": "17"
+    },
+    {
+     "working": [
+      "15 − 13 = 2"
+     ],
+     "answer": "2"
+    }
+   ]
   },
   {
    "id": "p075",
@@ -1052,7 +4107,48 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8x − 7x = 21 − 2",
+      "x = 19"
+     ],
+     "answer": "19"
+    },
+    {
+     "working": [
+      "3x + 13 = 4",
+      "3x = 9"
+     ],
+     "answer": "3"
+    },
+    {
+     "working": [
+      "x + 12 = 18"
+     ],
+     "answer": "6"
+    },
+    {
+     "working": [
+      "x = 26 − 17",
+      "x = 11"
+     ],
+     "answer": "11"
+    },
+    {
+     "working": [
+      "x + 11 = 26",
+      "x = 15"
+     ],
+     "answer": "15"
+    },
+    {
+     "working": [
+      "x = 15 − 2"
+     ],
+     "answer": "13"
+    }
+   ]
   },
   {
    "id": "p076",
@@ -1060,7 +4156,54 @@
    "cause": "subtracts",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8x − 7x = 1x",
+      "21 − 2 = 19",
+      "x = 19 − 1"
+     ],
+     "answer": "18"
+    },
+    {
+     "working": [
+      "8x − 5x = 3x",
+      "4 − 13 = −9",
+      "−9 − 3 = −12"
+     ],
+     "answer": "−12"
+    },
+    {
+     "working": [
+      "4x − 3x = x",
+      "18 − 12 = 6",
+      "x = 6"
+     ],
+     "answer": "6"
+    },
+    {
+     "working": [
+      "x = 26 − 17 = 9",
+      "9 − 1 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "5x + 4x = 9x",
+      "26 − 11 = 15",
+      "15 ÷ 9"
+     ],
+     "answer": "5/3"
+    },
+    {
+     "working": [
+      "3x − 2x = x",
+      "15 − 2 = 13"
+     ],
+     "answer": "13"
+    }
+   ]
   },
   {
    "id": "p077",
@@ -1068,7 +4211,50 @@
    "cause": "midpoint",
    "character": "steady",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 + 15 = 22",
+      "22 ÷ 2 = 11"
+     ],
+     "answer": "11"
+    },
+    {
+     "working": [
+      "2 + 12 = 14",
+      "14 ÷ 2 = 7"
+     ],
+     "answer": "7"
+    },
+    {
+     "working": [
+      "1 + 8 = 9",
+      "9 ÷ 2 = 4.5"
+     ],
+     "answer": "4.5"
+    },
+    {
+     "working": [
+      "5 + 12 = 17",
+      "17 ÷ 2 = 8.5"
+     ],
+     "answer": "8.5"
+    },
+    {
+     "working": [
+      "15 + 1 = 16",
+      "16 ÷ 2 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "4 + 9 = 13",
+      "13 ÷ 2 = 6.5"
+     ],
+     "answer": "6.5"
+    }
+   ]
   },
   {
    "id": "p078",
@@ -1076,7 +4262,43 @@
    "cause": "one_minus",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "14 − 6 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "−13 − 14 = −27"
+     ],
+     "answer": "−27"
+    },
+    {
+     "working": [
+      "10 − 9 = 1",
+      "its minus"
+     ],
+     "answer": "−1"
+    },
+    {
+     "working": [
+      "−8 + 3 = −5"
+     ],
+     "answer": "−5"
+    },
+    {
+     "working": [],
+     "answer": "−3"
+    },
+    {
+     "working": [
+      "15 − 13 = 2"
+     ],
+     "answer": "2"
+    }
+   ]
   },
   {
    "id": "p079",
@@ -1084,7 +4306,45 @@
    "cause": "one_face",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 × 6 = 48"
+     ],
+     "answer": "48"
+    },
+    {
+     "working": [
+      "6 × 10 = 60"
+     ],
+     "answer": "60"
+    },
+    {
+     "working": [
+      "3 × 5 = 15",
+      "15 × 2 = 30"
+     ],
+     "answer": "30"
+    },
+    {
+     "working": [
+      "5 × 7 = 35"
+     ],
+     "answer": "35"
+    },
+    {
+     "working": [
+      "9 × 6 = 54"
+     ],
+     "answer": "54"
+    },
+    {
+     "working": [
+      "5 × 2 = 10"
+     ],
+     "answer": "10"
+    }
+   ]
   },
   {
    "id": "p080",
@@ -1092,7 +4352,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 x 9 = 72",
+      "72 ÷ 2 = 36"
+     ],
+     "answer": "36"
+    },
+    {
+     "working": [
+      "2 x 16 = 32"
+     ],
+     "answer": "32"
+    },
+    {
+     "working": [
+      "3 x 13 = 39",
+      "39 ÷ 2 = 19.5"
+     ],
+     "answer": "19.5"
+    },
+    {
+     "working": [
+      "5 x 9 = 45",
+      "45 ÷ 2 = 21.5"
+     ],
+     "answer": "21.5"
+    },
+    {
+     "working": [
+      "3 x 10 = 30",
+      "30 ÷ 2 = 15"
+     ],
+     "answer": "15"
+    },
+    {
+     "working": [
+      "7 + 2 = 9",
+      "9 ÷ 2 = 4.5"
+     ],
+     "answer": "4.5"
+    }
+   ]
   },
   {
    "id": "p081",
@@ -1100,7 +4402,44 @@
    "cause": "sizes",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "14 − 6 = 8"
+     ],
+     "answer": "8"
+    },
+    {
+     "working": [
+      "14 − 13 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "10 − 9 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "−8 + 3 = −5"
+     ],
+     "answer": "−5"
+    },
+    {
+     "working": [
+      "10 − 7 = 3"
+     ],
+     "answer": "3"
+    },
+    {
+     "working": [
+      "15 − 13 = 2"
+     ],
+     "answer": "2"
+    }
+   ]
   },
   {
    "id": "p082",
@@ -1108,7 +4447,38 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "14 + 6"
+     ],
+     "answer": "20"
+    },
+    {
+     "working": [
+      "−13 + 14"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [],
+     "answer": "−1"
+    },
+    {
+     "working": [
+      "−8 + 3"
+     ],
+     "answer": "−5"
+    },
+    {
+     "working": [],
+     "answer": "3"
+    },
+    {
+     "working": [],
+     "answer": "2"
+    }
+   ]
   },
   {
    "id": "p083",
@@ -1116,7 +4486,49 @@
    "cause": "adds_first",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "7 + 9 = 16",
+      "16 × 3 = 48"
+     ],
+     "answer": "48"
+    },
+    {
+     "working": [
+      "5 × 7 = 35",
+      "35 + 8 = 43"
+     ],
+     "answer": "43"
+    },
+    {
+     "working": [
+      "6 + 7 = 13",
+      "13 × 5 = 65"
+     ],
+     "answer": "65"
+    },
+    {
+     "working": [
+      "6 × 7 = 42",
+      "42 + 5 = 47"
+     ],
+     "answer": "47"
+    },
+    {
+     "working": [
+      "5 + 9 = 14",
+      "14 × 9 = 126"
+     ],
+     "answer": "126"
+    },
+    {
+     "working": [
+      "37 + 7 = 44"
+     ],
+     "answer": "44"
+    }
+   ]
   },
   {
    "id": "p084",
@@ -1124,7 +4536,50 @@
    "cause": "last_point",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 ÷ 9 = 1/3"
+     ],
+     "answer": "1/3"
+    },
+    {
+     "working": [
+      "4 − 3 = 1",
+      "9 − 8 = 1",
+      "1 ÷ 1 = 1"
+     ],
+     "answer": "1"
+    },
+    {
+     "working": [
+      "3 ÷ 1 = 3"
+     ],
+     "answer": "3"
+    },
+    {
+     "working": [
+      "3/6 = 1/2"
+     ],
+     "answer": "1/2"
+    },
+    {
+     "working": [
+      "8 − 6 = 2",
+      "8 − 5 = 3",
+      "2/3"
+     ],
+     "answer": "2/3"
+    },
+    {
+     "working": [
+      "8 − 2 = 6",
+      "9 − 2 = 7",
+      "6/7"
+     ],
+     "answer": "6/7"
+    }
+   ]
   },
   {
    "id": "p085",
@@ -1132,7 +4587,48 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 x 6 = 48",
+      "48 x 2 = 96"
+     ],
+     "answer": "96"
+    },
+    {
+     "working": [
+      "6 x 10 = 16",
+      "16 x 7 = 112"
+     ],
+     "answer": "112"
+    },
+    {
+     "working": [
+      "3 x 5 x 2 = 30"
+     ],
+     "answer": "30"
+    },
+    {
+     "working": [
+      "5 x 7 = 35",
+      "35 x 7 = 245"
+     ],
+     "answer": "245"
+    },
+    {
+     "working": [
+      "9 x 6 = 54",
+      "54 x 2 = 104"
+     ],
+     "answer": "104"
+    },
+    {
+     "working": [
+      "5 x 2 = 10"
+     ],
+     "answer": "10"
+    }
+   ]
   },
   {
    "id": "p086",
@@ -1140,7 +4636,46 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "63/90 + 60/90 = 123/90",
+      "= 41/30"
+     ],
+     "answer": "41/30"
+    },
+    {
+     "working": [
+      "20/45 + 32/45 = 52/45"
+     ],
+     "answer": "52/45"
+    },
+    {
+     "working": [
+      "2/8 + 4/8 = 6/8",
+      "= 3/4"
+     ],
+     "answer": "3/4"
+    },
+    {
+     "working": [
+      "54/90 + 70/90 = 124/90"
+     ],
+     "answer": "124/90"
+    },
+    {
+     "working": [
+      "28/63 + 27/63 = 55/63"
+     ],
+     "answer": "55/63"
+    },
+    {
+     "working": [
+      "8/12 + 3/12 = 11/12"
+     ],
+     "answer": "11/12"
+    }
+   ]
   },
   {
    "id": "p087",
@@ -1148,7 +4683,53 @@
    "cause": "drops_x",
    "character": "unsure",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8x = 21 - 2",
+      "8x = 19",
+      "x = 19/8"
+     ],
+     "answer": "19/8"
+    },
+    {
+     "working": [
+      "3x = 4 - 13",
+      "3x = -9",
+      "x = -3"
+     ],
+     "answer": "−3"
+    },
+    {
+     "working": [
+      "4x = 18 - 12",
+      "4x = 6",
+      "x = 1.5"
+     ],
+     "answer": "1.5"
+    },
+    {
+     "working": [
+      "11x = 26 - 17",
+      "11x = 9"
+     ],
+     "answer": "9/11"
+    },
+    {
+     "working": [
+      "x + 11 = 26",
+      "x = 15"
+     ],
+     "answer": "15"
+    },
+    {
+     "working": [
+      "3x = 15 - 2",
+      "3x = 13"
+     ],
+     "answer": "13/3"
+    }
+   ]
   },
   {
    "id": "p088",
@@ -1156,7 +4737,45 @@
    "cause": "adds",
    "character": "mixed",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "8 + 6 + 2 = 16"
+     ],
+     "answer": "16"
+    },
+    {
+     "working": [
+      "6 + 10 + 7 = 23"
+     ],
+     "answer": "23"
+    },
+    {
+     "working": [
+      "3 × 5 = 15",
+      "15 × 2 = 30"
+     ],
+     "answer": "30"
+    },
+    {
+     "working": [
+      "5 + 7 + 7 = 19"
+     ],
+     "answer": "19"
+    },
+    {
+     "working": [
+      "9 + 6 + 2 = 18"
+     ],
+     "answer": "18"
+    },
+    {
+     "working": [
+      "5+2+2 = 9"
+     ],
+     "answer": "9"
+    }
+   ]
   },
   {
    "id": "p089",
@@ -1164,7 +4783,49 @@
    "cause": "slip",
    "character": "careless",
    "player": "Claude",
-   "work": []
+   "work": [
+    {
+     "working": [
+      "3 × 7 = 21",
+      "21 + 9"
+     ],
+     "answer": "30"
+    },
+    {
+     "working": [
+      "5 × 7 = 30",
+      "30 + 8"
+     ],
+     "answer": "38"
+    },
+    {
+     "working": [
+      "5 × 6 = 30",
+      "30 + 7"
+     ],
+     "answer": "37"
+    },
+    {
+     "working": [
+      "6 × 7 = 42",
+      "42 + 5 = 46"
+     ],
+     "answer": "46"
+    },
+    {
+     "working": [
+      "9 × 5 = 45",
+      "45 + 9"
+     ],
+     "answer": "54"
+    },
+    {
+     "working": [
+      "21 + 7"
+     ],
+     "answer": "28"
+    }
+   ]
   },
   {
    "id": "r001",
@@ -4104,6 +7765,1332 @@
    ]
   }
  ],
- "items": [],
+ "items": [
+  {
+   "id": "i001",
+   "pupil": "p047",
+   "view": "answers only"
+  },
+  {
+   "id": "i002",
+   "pupil": "r012",
+   "view": "answers only"
+  },
+  {
+   "id": "i003",
+   "pupil": "p011",
+   "view": "answers and working"
+  },
+  {
+   "id": "i004",
+   "pupil": "p088",
+   "view": "answers and working"
+  },
+  {
+   "id": "i005",
+   "pupil": "p056",
+   "view": "answers and working"
+  },
+  {
+   "id": "i006",
+   "pupil": "p057",
+   "view": "answers and working"
+  },
+  {
+   "id": "i007",
+   "pupil": "r022",
+   "view": "answers only"
+  },
+  {
+   "id": "i008",
+   "pupil": "p027",
+   "view": "answers only"
+  },
+  {
+   "id": "i009",
+   "pupil": "p061",
+   "view": "answers only"
+  },
+  {
+   "id": "i010",
+   "pupil": "r050",
+   "view": "answers only"
+  },
+  {
+   "id": "i011",
+   "pupil": "p049",
+   "view": "answers only"
+  },
+  {
+   "id": "i012",
+   "pupil": "p040",
+   "view": "answers and working"
+  },
+  {
+   "id": "i013",
+   "pupil": "p078",
+   "view": "answers only"
+  },
+  {
+   "id": "i014",
+   "pupil": "p082",
+   "view": "answers and working"
+  },
+  {
+   "id": "i015",
+   "pupil": "p066",
+   "view": "answers and working"
+  },
+  {
+   "id": "i016",
+   "pupil": "p075",
+   "view": "answers and working"
+  },
+  {
+   "id": "i017",
+   "pupil": "p053",
+   "view": "answers only"
+  },
+  {
+   "id": "i018",
+   "pupil": "p027",
+   "view": "answers and working"
+  },
+  {
+   "id": "i019",
+   "pupil": "r004",
+   "view": "answers only"
+  },
+  {
+   "id": "i020",
+   "pupil": "p002",
+   "view": "answers and working"
+  },
+  {
+   "id": "i021",
+   "pupil": "r078",
+   "view": "answers only"
+  },
+  {
+   "id": "i022",
+   "pupil": "r009",
+   "view": "answers only"
+  },
+  {
+   "id": "i023",
+   "pupil": "p053",
+   "view": "answers and working"
+  },
+  {
+   "id": "i024",
+   "pupil": "p005",
+   "view": "answers only"
+  },
+  {
+   "id": "i025",
+   "pupil": "r077",
+   "view": "answers only"
+  },
+  {
+   "id": "i026",
+   "pupil": "p075",
+   "view": "answers only"
+  },
+  {
+   "id": "i027",
+   "pupil": "p038",
+   "view": "answers and working"
+  },
+  {
+   "id": "i028",
+   "pupil": "p009",
+   "view": "answers only"
+  },
+  {
+   "id": "i029",
+   "pupil": "p033",
+   "view": "answers and working"
+  },
+  {
+   "id": "i030",
+   "pupil": "p042",
+   "view": "answers only"
+  },
+  {
+   "id": "i031",
+   "pupil": "p088",
+   "view": "answers only"
+  },
+  {
+   "id": "i032",
+   "pupil": "p028",
+   "view": "answers only"
+  },
+  {
+   "id": "i033",
+   "pupil": "p039",
+   "view": "answers only"
+  },
+  {
+   "id": "i034",
+   "pupil": "p087",
+   "view": "answers only"
+  },
+  {
+   "id": "i035",
+   "pupil": "r061",
+   "view": "answers only"
+  },
+  {
+   "id": "i036",
+   "pupil": "p031",
+   "view": "answers only"
+  },
+  {
+   "id": "i037",
+   "pupil": "r070",
+   "view": "answers only"
+  },
+  {
+   "id": "i038",
+   "pupil": "p013",
+   "view": "answers and working"
+  },
+  {
+   "id": "i039",
+   "pupil": "p001",
+   "view": "answers and working"
+  },
+  {
+   "id": "i040",
+   "pupil": "p007",
+   "view": "answers and working"
+  },
+  {
+   "id": "i041",
+   "pupil": "p021",
+   "view": "answers and working"
+  },
+  {
+   "id": "i042",
+   "pupil": "p060",
+   "view": "answers and working"
+  },
+  {
+   "id": "i043",
+   "pupil": "p001",
+   "view": "answers only"
+  },
+  {
+   "id": "i044",
+   "pupil": "p003",
+   "view": "answers and working"
+  },
+  {
+   "id": "i045",
+   "pupil": "p050",
+   "view": "answers only"
+  },
+  {
+   "id": "i046",
+   "pupil": "p035",
+   "view": "answers and working"
+  },
+  {
+   "id": "i047",
+   "pupil": "p058",
+   "view": "answers and working"
+  },
+  {
+   "id": "i048",
+   "pupil": "r023",
+   "view": "answers only"
+  },
+  {
+   "id": "i049",
+   "pupil": "p036",
+   "view": "answers and working"
+  },
+  {
+   "id": "i050",
+   "pupil": "p060",
+   "view": "answers only"
+  },
+  {
+   "id": "i051",
+   "pupil": "p026",
+   "view": "answers only"
+  },
+  {
+   "id": "i052",
+   "pupil": "r082",
+   "view": "answers only"
+  },
+  {
+   "id": "i053",
+   "pupil": "p064",
+   "view": "answers and working"
+  },
+  {
+   "id": "i054",
+   "pupil": "p085",
+   "view": "answers and working"
+  },
+  {
+   "id": "i055",
+   "pupil": "p044",
+   "view": "answers only"
+  },
+  {
+   "id": "i056",
+   "pupil": "p052",
+   "view": "answers and working"
+  },
+  {
+   "id": "i057",
+   "pupil": "p084",
+   "view": "answers and working"
+  },
+  {
+   "id": "i058",
+   "pupil": "p018",
+   "view": "answers and working"
+  },
+  {
+   "id": "i059",
+   "pupil": "p083",
+   "view": "answers only"
+  },
+  {
+   "id": "i060",
+   "pupil": "p046",
+   "view": "answers and working"
+  },
+  {
+   "id": "i061",
+   "pupil": "r003",
+   "view": "answers only"
+  },
+  {
+   "id": "i062",
+   "pupil": "p002",
+   "view": "answers only"
+  },
+  {
+   "id": "i063",
+   "pupil": "r048",
+   "view": "answers only"
+  },
+  {
+   "id": "i064",
+   "pupil": "p023",
+   "view": "answers only"
+  },
+  {
+   "id": "i065",
+   "pupil": "r036",
+   "view": "answers only"
+  },
+  {
+   "id": "i066",
+   "pupil": "p080",
+   "view": "answers only"
+  },
+  {
+   "id": "i067",
+   "pupil": "r008",
+   "view": "answers only"
+  },
+  {
+   "id": "i068",
+   "pupil": "p066",
+   "view": "answers only"
+  },
+  {
+   "id": "i069",
+   "pupil": "r024",
+   "view": "answers only"
+  },
+  {
+   "id": "i070",
+   "pupil": "p029",
+   "view": "answers and working"
+  },
+  {
+   "id": "i071",
+   "pupil": "r072",
+   "view": "answers only"
+  },
+  {
+   "id": "i072",
+   "pupil": "p025",
+   "view": "answers and working"
+  },
+  {
+   "id": "i073",
+   "pupil": "r001",
+   "view": "answers only"
+  },
+  {
+   "id": "i074",
+   "pupil": "r064",
+   "view": "answers only"
+  },
+  {
+   "id": "i075",
+   "pupil": "p036",
+   "view": "answers only"
+  },
+  {
+   "id": "i076",
+   "pupil": "p054",
+   "view": "answers and working"
+  },
+  {
+   "id": "i077",
+   "pupil": "p010",
+   "view": "answers and working"
+  },
+  {
+   "id": "i078",
+   "pupil": "r053",
+   "view": "answers only"
+  },
+  {
+   "id": "i079",
+   "pupil": "r086",
+   "view": "answers only"
+  },
+  {
+   "id": "i080",
+   "pupil": "r058",
+   "view": "answers only"
+  },
+  {
+   "id": "i081",
+   "pupil": "p070",
+   "view": "answers only"
+  },
+  {
+   "id": "i082",
+   "pupil": "p069",
+   "view": "answers only"
+  },
+  {
+   "id": "i083",
+   "pupil": "r087",
+   "view": "answers only"
+  },
+  {
+   "id": "i084",
+   "pupil": "r029",
+   "view": "answers only"
+  },
+  {
+   "id": "i085",
+   "pupil": "r085",
+   "view": "answers only"
+  },
+  {
+   "id": "i086",
+   "pupil": "p048",
+   "view": "answers only"
+  },
+  {
+   "id": "i087",
+   "pupil": "p068",
+   "view": "answers only"
+  },
+  {
+   "id": "i088",
+   "pupil": "p077",
+   "view": "answers only"
+  },
+  {
+   "id": "i089",
+   "pupil": "p087",
+   "view": "answers and working"
+  },
+  {
+   "id": "i090",
+   "pupil": "p068",
+   "view": "answers and working"
+  },
+  {
+   "id": "i091",
+   "pupil": "p005",
+   "view": "answers and working"
+  },
+  {
+   "id": "i092",
+   "pupil": "p069",
+   "view": "answers and working"
+  },
+  {
+   "id": "i093",
+   "pupil": "p055",
+   "view": "answers only"
+  },
+  {
+   "id": "i094",
+   "pupil": "p004",
+   "view": "answers only"
+  },
+  {
+   "id": "i095",
+   "pupil": "r011",
+   "view": "answers only"
+  },
+  {
+   "id": "i096",
+   "pupil": "p063",
+   "view": "answers and working"
+  },
+  {
+   "id": "i097",
+   "pupil": "p046",
+   "view": "answers only"
+  },
+  {
+   "id": "i098",
+   "pupil": "p056",
+   "view": "answers only"
+  },
+  {
+   "id": "i099",
+   "pupil": "p073",
+   "view": "answers only"
+  },
+  {
+   "id": "i100",
+   "pupil": "p049",
+   "view": "answers and working"
+  },
+  {
+   "id": "i101",
+   "pupil": "p034",
+   "view": "answers and working"
+  },
+  {
+   "id": "i102",
+   "pupil": "r016",
+   "view": "answers only"
+  },
+  {
+   "id": "i103",
+   "pupil": "r041",
+   "view": "answers only"
+  },
+  {
+   "id": "i104",
+   "pupil": "p011",
+   "view": "answers only"
+  },
+  {
+   "id": "i105",
+   "pupil": "p051",
+   "view": "answers only"
+  },
+  {
+   "id": "i106",
+   "pupil": "r076",
+   "view": "answers only"
+  },
+  {
+   "id": "i107",
+   "pupil": "r046",
+   "view": "answers only"
+  },
+  {
+   "id": "i108",
+   "pupil": "r045",
+   "view": "answers only"
+  },
+  {
+   "id": "i109",
+   "pupil": "p082",
+   "view": "answers only"
+  },
+  {
+   "id": "i110",
+   "pupil": "r040",
+   "view": "answers only"
+  },
+  {
+   "id": "i111",
+   "pupil": "r081",
+   "view": "answers only"
+  },
+  {
+   "id": "i112",
+   "pupil": "r088",
+   "view": "answers only"
+  },
+  {
+   "id": "i113",
+   "pupil": "p015",
+   "view": "answers only"
+  },
+  {
+   "id": "i114",
+   "pupil": "p076",
+   "view": "answers only"
+  },
+  {
+   "id": "i115",
+   "pupil": "r007",
+   "view": "answers only"
+  },
+  {
+   "id": "i116",
+   "pupil": "r039",
+   "view": "answers only"
+  },
+  {
+   "id": "i117",
+   "pupil": "p055",
+   "view": "answers and working"
+  },
+  {
+   "id": "i118",
+   "pupil": "p057",
+   "view": "answers only"
+  },
+  {
+   "id": "i119",
+   "pupil": "p083",
+   "view": "answers and working"
+  },
+  {
+   "id": "i120",
+   "pupil": "p021",
+   "view": "answers only"
+  },
+  {
+   "id": "i121",
+   "pupil": "p044",
+   "view": "answers and working"
+  },
+  {
+   "id": "i122",
+   "pupil": "p013",
+   "view": "answers only"
+  },
+  {
+   "id": "i123",
+   "pupil": "p031",
+   "view": "answers and working"
+  },
+  {
+   "id": "i124",
+   "pupil": "r054",
+   "view": "answers only"
+  },
+  {
+   "id": "i125",
+   "pupil": "p043",
+   "view": "answers and working"
+  },
+  {
+   "id": "i126",
+   "pupil": "p007",
+   "view": "answers only"
+  },
+  {
+   "id": "i127",
+   "pupil": "p022",
+   "view": "answers only"
+  },
+  {
+   "id": "i128",
+   "pupil": "r084",
+   "view": "answers only"
+  },
+  {
+   "id": "i129",
+   "pupil": "p065",
+   "view": "answers and working"
+  },
+  {
+   "id": "i130",
+   "pupil": "r059",
+   "view": "answers only"
+  },
+  {
+   "id": "i131",
+   "pupil": "r065",
+   "view": "answers only"
+  },
+  {
+   "id": "i132",
+   "pupil": "p038",
+   "view": "answers only"
+  },
+  {
+   "id": "i133",
+   "pupil": "p040",
+   "view": "answers only"
+  },
+  {
+   "id": "i134",
+   "pupil": "p089",
+   "view": "answers and working"
+  },
+  {
+   "id": "i135",
+   "pupil": "p022",
+   "view": "answers and working"
+  },
+  {
+   "id": "i136",
+   "pupil": "r083",
+   "view": "answers only"
+  },
+  {
+   "id": "i137",
+   "pupil": "p071",
+   "view": "answers and working"
+  },
+  {
+   "id": "i138",
+   "pupil": "p035",
+   "view": "answers only"
+  },
+  {
+   "id": "i139",
+   "pupil": "r063",
+   "view": "answers only"
+  },
+  {
+   "id": "i140",
+   "pupil": "p073",
+   "view": "answers and working"
+  },
+  {
+   "id": "i141",
+   "pupil": "r030",
+   "view": "answers only"
+  },
+  {
+   "id": "i142",
+   "pupil": "r015",
+   "view": "answers only"
+  },
+  {
+   "id": "i143",
+   "pupil": "p052",
+   "view": "answers only"
+  },
+  {
+   "id": "i144",
+   "pupil": "r017",
+   "view": "answers only"
+  },
+  {
+   "id": "i145",
+   "pupil": "p006",
+   "view": "answers and working"
+  },
+  {
+   "id": "i146",
+   "pupil": "r049",
+   "view": "answers only"
+  },
+  {
+   "id": "i147",
+   "pupil": "p072",
+   "view": "answers and working"
+  },
+  {
+   "id": "i148",
+   "pupil": "r074",
+   "view": "answers only"
+  },
+  {
+   "id": "i149",
+   "pupil": "r037",
+   "view": "answers only"
+  },
+  {
+   "id": "i150",
+   "pupil": "p016",
+   "view": "answers only"
+  },
+  {
+   "id": "i151",
+   "pupil": "r066",
+   "view": "answers only"
+  },
+  {
+   "id": "i152",
+   "pupil": "p023",
+   "view": "answers and working"
+  },
+  {
+   "id": "i153",
+   "pupil": "p037",
+   "view": "answers and working"
+  },
+  {
+   "id": "i154",
+   "pupil": "p080",
+   "view": "answers and working"
+  },
+  {
+   "id": "i155",
+   "pupil": "p054",
+   "view": "answers only"
+  },
+  {
+   "id": "i156",
+   "pupil": "p048",
+   "view": "answers and working"
+  },
+  {
+   "id": "i157",
+   "pupil": "r034",
+   "view": "answers only"
+  },
+  {
+   "id": "i158",
+   "pupil": "p012",
+   "view": "answers only"
+  },
+  {
+   "id": "i159",
+   "pupil": "p043",
+   "view": "answers only"
+  },
+  {
+   "id": "i160",
+   "pupil": "r031",
+   "view": "answers only"
+  },
+  {
+   "id": "i161",
+   "pupil": "p024",
+   "view": "answers only"
+  },
+  {
+   "id": "i162",
+   "pupil": "r067",
+   "view": "answers only"
+  },
+  {
+   "id": "i163",
+   "pupil": "p078",
+   "view": "answers and working"
+  },
+  {
+   "id": "i164",
+   "pupil": "r047",
+   "view": "answers only"
+  },
+  {
+   "id": "i165",
+   "pupil": "r027",
+   "view": "answers only"
+  },
+  {
+   "id": "i166",
+   "pupil": "p067",
+   "view": "answers only"
+  },
+  {
+   "id": "i167",
+   "pupil": "p029",
+   "view": "answers only"
+  },
+  {
+   "id": "i168",
+   "pupil": "p014",
+   "view": "answers and working"
+  },
+  {
+   "id": "i169",
+   "pupil": "r020",
+   "view": "answers only"
+  },
+  {
+   "id": "i170",
+   "pupil": "p015",
+   "view": "answers and working"
+  },
+  {
+   "id": "i171",
+   "pupil": "p058",
+   "view": "answers only"
+  },
+  {
+   "id": "i172",
+   "pupil": "p032",
+   "view": "answers only"
+  },
+  {
+   "id": "i173",
+   "pupil": "p062",
+   "view": "answers only"
+  },
+  {
+   "id": "i174",
+   "pupil": "p076",
+   "view": "answers and working"
+  },
+  {
+   "id": "i175",
+   "pupil": "p059",
+   "view": "answers and working"
+  },
+  {
+   "id": "i176",
+   "pupil": "r033",
+   "view": "answers only"
+  },
+  {
+   "id": "i177",
+   "pupil": "p010",
+   "view": "answers only"
+  },
+  {
+   "id": "i178",
+   "pupil": "p061",
+   "view": "answers and working"
+  },
+  {
+   "id": "i179",
+   "pupil": "p045",
+   "view": "answers and working"
+  },
+  {
+   "id": "i180",
+   "pupil": "p020",
+   "view": "answers and working"
+  },
+  {
+   "id": "i181",
+   "pupil": "r068",
+   "view": "answers only"
+  },
+  {
+   "id": "i182",
+   "pupil": "p016",
+   "view": "answers and working"
+  },
+  {
+   "id": "i183",
+   "pupil": "p006",
+   "view": "answers only"
+  },
+  {
+   "id": "i184",
+   "pupil": "p034",
+   "view": "answers only"
+  },
+  {
+   "id": "i185",
+   "pupil": "p030",
+   "view": "answers only"
+  },
+  {
+   "id": "i186",
+   "pupil": "r075",
+   "view": "answers only"
+  },
+  {
+   "id": "i187",
+   "pupil": "p018",
+   "view": "answers only"
+  },
+  {
+   "id": "i188",
+   "pupil": "r038",
+   "view": "answers only"
+  },
+  {
+   "id": "i189",
+   "pupil": "r056",
+   "view": "answers only"
+  },
+  {
+   "id": "i190",
+   "pupil": "p062",
+   "view": "answers and working"
+  },
+  {
+   "id": "i191",
+   "pupil": "r032",
+   "view": "answers only"
+  },
+  {
+   "id": "i192",
+   "pupil": "r021",
+   "view": "answers only"
+  },
+  {
+   "id": "i193",
+   "pupil": "p033",
+   "view": "answers only"
+  },
+  {
+   "id": "i194",
+   "pupil": "p019",
+   "view": "answers only"
+  },
+  {
+   "id": "i195",
+   "pupil": "r026",
+   "view": "answers only"
+  },
+  {
+   "id": "i196",
+   "pupil": "p030",
+   "view": "answers and working"
+  },
+  {
+   "id": "i197",
+   "pupil": "p081",
+   "view": "answers only"
+  },
+  {
+   "id": "i198",
+   "pupil": "p065",
+   "view": "answers only"
+  },
+  {
+   "id": "i199",
+   "pupil": "p037",
+   "view": "answers only"
+  },
+  {
+   "id": "i200",
+   "pupil": "r080",
+   "view": "answers only"
+  },
+  {
+   "id": "i201",
+   "pupil": "r062",
+   "view": "answers only"
+  },
+  {
+   "id": "i202",
+   "pupil": "p032",
+   "view": "answers and working"
+  },
+  {
+   "id": "i203",
+   "pupil": "p086",
+   "view": "answers only"
+  },
+  {
+   "id": "i204",
+   "pupil": "p008",
+   "view": "answers only"
+  },
+  {
+   "id": "i205",
+   "pupil": "p028",
+   "view": "answers and working"
+  },
+  {
+   "id": "i206",
+   "pupil": "p014",
+   "view": "answers only"
+  },
+  {
+   "id": "i207",
+   "pupil": "r073",
+   "view": "answers only"
+  },
+  {
+   "id": "i208",
+   "pupil": "p051",
+   "view": "answers and working"
+  },
+  {
+   "id": "i209",
+   "pupil": "p059",
+   "view": "answers only"
+  },
+  {
+   "id": "i210",
+   "pupil": "p009",
+   "view": "answers and working"
+  },
+  {
+   "id": "i211",
+   "pupil": "r019",
+   "view": "answers only"
+  },
+  {
+   "id": "i212",
+   "pupil": "r018",
+   "view": "answers only"
+  },
+  {
+   "id": "i213",
+   "pupil": "p077",
+   "view": "answers and working"
+  },
+  {
+   "id": "i214",
+   "pupil": "p079",
+   "view": "answers only"
+  },
+  {
+   "id": "i215",
+   "pupil": "p067",
+   "view": "answers and working"
+  },
+  {
+   "id": "i216",
+   "pupil": "r071",
+   "view": "answers only"
+  },
+  {
+   "id": "i217",
+   "pupil": "p050",
+   "view": "answers and working"
+  },
+  {
+   "id": "i218",
+   "pupil": "r010",
+   "view": "answers only"
+  },
+  {
+   "id": "i219",
+   "pupil": "r025",
+   "view": "answers only"
+  },
+  {
+   "id": "i220",
+   "pupil": "r079",
+   "view": "answers only"
+  },
+  {
+   "id": "i221",
+   "pupil": "p012",
+   "view": "answers and working"
+  },
+  {
+   "id": "i222",
+   "pupil": "p071",
+   "view": "answers only"
+  },
+  {
+   "id": "i223",
+   "pupil": "p026",
+   "view": "answers and working"
+  },
+  {
+   "id": "i224",
+   "pupil": "p017",
+   "view": "answers only"
+  },
+  {
+   "id": "i225",
+   "pupil": "r002",
+   "view": "answers only"
+  },
+  {
+   "id": "i226",
+   "pupil": "r060",
+   "view": "answers only"
+  },
+  {
+   "id": "i227",
+   "pupil": "p024",
+   "view": "answers and working"
+  },
+  {
+   "id": "i228",
+   "pupil": "p047",
+   "view": "answers and working"
+  },
+  {
+   "id": "i229",
+   "pupil": "p039",
+   "view": "answers and working"
+  },
+  {
+   "id": "i230",
+   "pupil": "p085",
+   "view": "answers only"
+  },
+  {
+   "id": "i231",
+   "pupil": "p025",
+   "view": "answers only"
+  },
+  {
+   "id": "i232",
+   "pupil": "p070",
+   "view": "answers and working"
+  },
+  {
+   "id": "i233",
+   "pupil": "p017",
+   "view": "answers and working"
+  },
+  {
+   "id": "i234",
+   "pupil": "r044",
+   "view": "answers only"
+  },
+  {
+   "id": "i235",
+   "pupil": "r069",
+   "view": "answers only"
+  },
+  {
+   "id": "i236",
+   "pupil": "p064",
+   "view": "answers only"
+  },
+  {
+   "id": "i237",
+   "pupil": "r057",
+   "view": "answers only"
+  },
+  {
+   "id": "i238",
+   "pupil": "r005",
+   "view": "answers only"
+  },
+  {
+   "id": "i239",
+   "pupil": "p019",
+   "view": "answers and working"
+  },
+  {
+   "id": "i240",
+   "pupil": "r089",
+   "view": "answers only"
+  },
+  {
+   "id": "i241",
+   "pupil": "p084",
+   "view": "answers only"
+  },
+  {
+   "id": "i242",
+   "pupil": "p020",
+   "view": "answers only"
+  },
+  {
+   "id": "i243",
+   "pupil": "p089",
+   "view": "answers only"
+  },
+  {
+   "id": "i244",
+   "pupil": "p045",
+   "view": "answers only"
+  },
+  {
+   "id": "i245",
+   "pupil": "p042",
+   "view": "answers and working"
+  },
+  {
+   "id": "i246",
+   "pupil": "r035",
+   "view": "answers only"
+  },
+  {
+   "id": "i247",
+   "pupil": "p081",
+   "view": "answers and working"
+  },
+  {
+   "id": "i248",
+   "pupil": "r042",
+   "view": "answers only"
+  },
+  {
+   "id": "i249",
+   "pupil": "p072",
+   "view": "answers only"
+  },
+  {
+   "id": "i250",
+   "pupil": "p003",
+   "view": "answers only"
+  },
+  {
+   "id": "i251",
+   "pupil": "r028",
+   "view": "answers only"
+  },
+  {
+   "id": "i252",
+   "pupil": "p004",
+   "view": "answers and working"
+  },
+  {
+   "id": "i253",
+   "pupil": "r014",
+   "view": "answers only"
+  },
+  {
+   "id": "i254",
+   "pupil": "r052",
+   "view": "answers only"
+  },
+  {
+   "id": "i255",
+   "pupil": "p086",
+   "view": "answers and working"
+  },
+  {
+   "id": "i256",
+   "pupil": "p074",
+   "view": "answers only"
+  },
+  {
+   "id": "i257",
+   "pupil": "r055",
+   "view": "answers only"
+  },
+  {
+   "id": "i258",
+   "pupil": "p008",
+   "view": "answers and working"
+  },
+  {
+   "id": "i259",
+   "pupil": "r013",
+   "view": "answers only"
+  },
+  {
+   "id": "i260",
+   "pupil": "p074",
+   "view": "answers and working"
+  },
+  {
+   "id": "i261",
+   "pupil": "p079",
+   "view": "answers and working"
+  },
+  {
+   "id": "i262",
+   "pupil": "r006",
+   "view": "answers only"
+  },
+  {
+   "id": "i263",
+   "pupil": "r043",
+   "view": "answers only"
+  },
+  {
+   "id": "i264",
+   "pupil": "r051",
+   "view": "answers only"
+  },
+  {
+   "id": "i265",
+   "pupil": "p063",
+   "view": "answers only"
+  }
+ ],
  "readings": []
 }
