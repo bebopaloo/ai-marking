@@ -370,6 +370,51 @@ def largest(record: Record, arm: str) -> float:
     )
 
 
+def later_checks(record: Record, lists: dict[str, RuleList]) -> list[str]:
+    """Checks that the plan did not name before the run."""
+    before, after = named(record, NORMAL), named(record, CHECKED)
+    kinds, rng = [f.id for f in USED], random.Random(SEED)
+
+    def more_found(chosen: list[str]) -> float:
+        return sum(after[k][1] - before[k][1] for k in chosen) / sum(before[k][0] for k in chosen)
+
+    again = sorted(more_found(rng.choices(kinds, k=len(kinds))) for _ in range(4000))
+    moved = sum(
+        w.numbers != tried[0][n].numbers
+        for tried in record.tried
+        for later in tried[1:]
+        for n, w in enumerate(later)
+    )
+    rows, sums = [], [0.0] * 5
+    for n, form in enumerate(USED):
+        rules = lists[form.id]
+        row = [
+            float(mean(list_score(rules, [values(w[n].numbers)]) for w in record.questions[arm]))
+            for arm in (NORMAL, THINK, CHECKED)
+        ]
+        draws = random.Random(f"{SEED}-{form.id}-best")
+        row.append(float(max(list_score(rules, [draw(form, draws)]) for _ in range(DRAWS))))
+        row.insert(0, float(len(rules.rules)))
+        sums = [a + b for a, b in zip(sums, row, strict=True)]
+        rows.append(f"| {form.id} | " + " | ".join(f"{v:.3g}" for v in row) + " |")
+    return [
+        "## Checks added after the run",
+        "",
+        f"- Causes that Claude names at once, Claude and code against normal: "
+        f"{exact_points(more_found(kinds), (again[100], again[3899]))}.",
+        f"- Numbers that a writer changed after code showed the clashes: {moved} questions.",
+        "",
+        "How many rules of Claude's own list show with one question (mean of three writers)?",
+        f"The last column is the best of {DRAWS} questions that code draws.",
+        "",
+        f"| Kind | Rules in the list | {NORMAL} | {THINK} | {CHECKED} | best drawn |",
+        "|---|---|---|---|---|---|",
+        *rows,
+        "| all | " + " | ".join([f"{sums[0]:g}", *(percent(v / sums[0]) for v in sums[1:])]) + " |",
+        "",
+    ]
+
+
 def render(record: Record) -> str:
     lists = claude_lists()
     scores = all_scores(record, lists)
@@ -429,6 +474,7 @@ def render(record: Record) -> str:
             "|---|---|---|---|---|",
             *naming,
             "",
+            *later_checks(record, lists),
         ]
     )
 

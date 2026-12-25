@@ -26,6 +26,7 @@ def writer(seed: str, clever: bool) -> list[Written]:
 def record() -> Record:
     normal, clever = ([writer(f"{c}{i}", c) for i in range(3)] for c in (False, True))
     made = Record(model="test", hidden=HIDDEN, questions={NORMAL: normal, THINK: normal, CHECKED: clever})
+    made.tried = [[w, w] for w in clever]
     made.items = bq.reader_items(made)
     for item in made.items:  # This reader always believes the first cause.
         form = BY_ID[item.form]
@@ -132,3 +133,9 @@ def test_the_share_counts_each_rule_once():
     scores = {f.id: bq.Score(shows=1 if f.id == "recipe" else 0, hides=0) for f in USED}
     rules = sum(len(f.wrong) for f in USED)
     assert bq.total(scores) == pytest.approx(float(Fraction(6, rules)))
+
+
+def test_the_saved_run_still_gives_the_saved_report():
+    saved = Record.model_validate_json((bq.DATA / "claude.json").read_bytes())
+    report = (bq.ROOT / "docs" / "better-questions-report.md").read_text(encoding="utf-8")
+    assert bq.render(saved) == report
