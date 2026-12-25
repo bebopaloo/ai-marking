@@ -1,0 +1,5902 @@
+{
+ "model": "claude-sonnet-5-6",
+ "corrected": 0,
+ "hidden": {
+  "q1": [
+   {
+    "a": "-9",
+    "b": "2",
+    "c": "-4"
+   },
+   {
+    "a": "-5",
+    "b": "8",
+    "c": "-5"
+   },
+   {
+    "a": "-7",
+    "b": "6",
+    "c": "-8"
+   }
+  ],
+  "q3": [
+   {
+    "a": "3",
+    "b": "8",
+    "c": "2"
+   },
+   {
+    "a": "8",
+    "b": "8",
+    "c": "5"
+   },
+   {
+    "a": "4",
+    "b": "8",
+    "c": "3"
+   }
+  ],
+  "q4": [
+   {
+    "a": "8",
+    "b": "3",
+    "c": "7",
+    "d": "8"
+   },
+   {
+    "a": "8",
+    "b": "2",
+    "c": "7",
+    "d": "42"
+   },
+   {
+    "a": "8",
+    "b": "11",
+    "c": "6",
+    "d": "17"
+   }
+  ],
+  "q5": [
+   {
+    "t": "12",
+    "a": "4",
+    "b": "2"
+   },
+   {
+    "t": "168",
+    "a": "2",
+    "b": "6"
+   },
+   {
+    "t": "72",
+    "a": "6",
+    "b": "2"
+   }
+  ],
+  "q6": [
+   {
+    "n": "2",
+    "g": "670",
+    "m": "8"
+   },
+   {
+    "n": "2",
+    "g": "230",
+    "m": "9"
+   },
+   {
+    "n": "4",
+    "g": "40",
+    "m": "20"
+   }
+  ],
+  "q7": [
+   {
+    "p": "110",
+    "r": "60"
+   },
+   {
+    "p": "170",
+    "r": "70"
+   },
+   {
+    "p": "220",
+    "r": "20"
+   }
+  ],
+  "q8": [
+   {
+    "k": "3",
+    "m": "2"
+   },
+   {
+    "k": "3",
+    "m": "8"
+   },
+   {
+    "k": "7",
+    "m": "2"
+   }
+  ],
+  "q9": [
+   {
+    "a": "12",
+    "b": "5"
+   },
+   {
+    "a": "24",
+    "b": "32"
+   },
+   {
+    "a": "24",
+    "b": "10"
+   }
+  ],
+  "q10": [
+   {
+    "p": "9",
+    "q": "3/2",
+    "r": "20",
+    "s": "1"
+   },
+   {
+    "p": "5",
+    "q": "4",
+    "r": "8",
+    "s": "7/2"
+   },
+   {
+    "p": "3",
+    "q": "3",
+    "r": "18",
+    "s": "2"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "c01",
+   "question": "q1",
+   "lines": [
+    "3 × −2 = 6",
+    "−7 + 6 = −1"
+   ],
+   "cause": "product_sign",
+   "pupils": [
+    "p01",
+    "p12",
+    "p23",
+    "p26"
+   ]
+  },
+  {
+   "id": "c02",
+   "question": "q1",
+   "lines": [
+    "3 × −2 = −6",
+    "−7 + −6 = −12"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p14"
+   ]
+  },
+  {
+   "id": "c03",
+   "question": "q1",
+   "lines": [
+    "3 × −2 = −6",
+    "−7 + −6 = −14"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p30"
+   ]
+  },
+  {
+   "id": "c04",
+   "question": "q1",
+   "lines": [
+    "3 × −2 = −6",
+    "−7 + −6 = −15"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p15",
+    "p24"
+   ]
+  },
+  {
+   "id": "c05",
+   "question": "q1",
+   "lines": [
+    "−7 + 3 = 4",
+    "4 × −2 = −8"
+   ],
+   "cause": "left_drops_minus",
+   "pupils": [
+    "p29"
+   ]
+  },
+  {
+   "id": "c06",
+   "question": "q1",
+   "lines": [
+    "−7 + 3 = −10",
+    "−10 × −2 = 20"
+   ],
+   "cause": "left_adds_sizes",
+   "pupils": [
+    "p22",
+    "p25"
+   ]
+  },
+  {
+   "id": "c07",
+   "question": "q1",
+   "lines": [
+    "−7 + 3 = −4",
+    "−4 × −2 = 8"
+   ],
+   "cause": "left",
+   "pupils": [
+    "p07"
+   ]
+  },
+  {
+   "id": "c08",
+   "question": "q3",
+   "lines": [
+    "3x + 12 + 2x",
+    "5x + 12"
+   ],
+   "cause": "plus",
+   "pupils": [
+    "p01",
+    "p18"
+   ]
+  },
+  {
+   "id": "c09",
+   "question": "q3",
+   "lines": [
+    "3x − 12 + 2x",
+    "5x + 12"
+   ],
+   "cause": "plus",
+   "pupils": [
+    "p26",
+    "p27"
+   ]
+  },
+  {
+   "id": "c10",
+   "question": "q3",
+   "lines": [
+    "3x − 12 + 2x",
+    "5x − 10"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p28"
+   ]
+  },
+  {
+   "id": "c11",
+   "question": "q3",
+   "lines": [
+    "3x − 12 + 2x",
+    "5x − 12",
+    "= −7x"
+   ],
+   "cause": "joins",
+   "pupils": [
+    "p08"
+   ]
+  },
+  {
+   "id": "c12",
+   "question": "q3",
+   "lines": [
+    "3x − 12 + 2x",
+    "5x − 14"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p14"
+   ]
+  },
+  {
+   "id": "c13",
+   "question": "q3",
+   "lines": [
+    "3x − 12 + 2x",
+    "x − 12"
+   ],
+   "cause": "minus_x",
+   "pupils": [
+    "p20",
+    "p23"
+   ]
+  },
+  {
+   "id": "c14",
+   "question": "q3",
+   "lines": [
+    "3x − 4 + 2x",
+    "5x − 4"
+   ],
+   "cause": "first_only",
+   "pupils": [
+    "p09"
+   ]
+  },
+  {
+   "id": "c15",
+   "question": "q4",
+   "lines": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 3"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p14",
+    "p24",
+    "p30"
+   ]
+  },
+  {
+   "id": "c16",
+   "question": "q4",
+   "lines": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 4"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p27",
+    "p29"
+   ]
+  },
+  {
+   "id": "c17",
+   "question": "q4",
+   "lines": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 15",
+    "x = 6"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p02"
+   ]
+  },
+  {
+   "id": "c18",
+   "question": "q4",
+   "lines": [
+    "5x + 3 = 2x + 18",
+    "3x + 3 = 18",
+    "3x = 21",
+    "x = 7"
+   ],
+   "cause": "adds_numbers",
+   "pupils": [
+    "p13"
+   ]
+  },
+  {
+   "id": "c19",
+   "question": "q4",
+   "lines": [
+    "5x + 3 = 2x + 18",
+    "7x + 3 = 18",
+    "7x = 15",
+    "x = 15 ÷ 7"
+   ],
+   "cause": "adds_x",
+   "pupils": [
+    "p01",
+    "p19",
+    "p26"
+   ]
+  },
+  {
+   "id": "c20",
+   "question": "q5",
+   "lines": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12"
+   ],
+   "cause": "one_part",
+   "pupils": [
+    "p12",
+    "p13",
+    "p28"
+   ]
+  },
+  {
+   "id": "c21",
+   "question": "q5",
+   "lines": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £32"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p02"
+   ]
+  },
+  {
+   "id": "c22",
+   "question": "q5",
+   "lines": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £34"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p14",
+    "p30"
+   ]
+  },
+  {
+   "id": "c23",
+   "question": "q5",
+   "lines": [
+    "2 + 3 = 5",
+    "60 ÷ 5 = 12",
+    "£24 and £38"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p11"
+   ]
+  },
+  {
+   "id": "c24",
+   "question": "q5",
+   "lines": [
+    "60 ÷ 2 = 30",
+    "60 ÷ 3 = 20",
+    "£30 and £20"
+   ],
+   "cause": "each",
+   "pupils": [
+    "p05"
+   ]
+  },
+  {
+   "id": "c25",
+   "question": "q5",
+   "lines": [
+    "60 ÷ 2 = 30",
+    "60 − 30 = 30",
+    "£30 and £30"
+   ],
+   "cause": "first_then_rest",
+   "pupils": [
+    "p27"
+   ]
+  },
+  {
+   "id": "c26",
+   "question": "q6",
+   "lines": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 705 g"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p02"
+   ]
+  },
+  {
+   "id": "c27",
+   "question": "q6",
+   "lines": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 7500 g"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p29"
+   ]
+  },
+  {
+   "id": "c28",
+   "question": "q6",
+   "lines": [
+    "300 ÷ 4 = 75",
+    "75 × 10 = 850 g"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p20"
+   ]
+  },
+  {
+   "id": "c29",
+   "question": "q6",
+   "lines": [
+    "4 + 6 = 10",
+    "300 + 6 = 306 g"
+   ],
+   "cause": "additive",
+   "pupils": [
+    "p05",
+    "p16",
+    "p17",
+    "p24"
+   ]
+  },
+  {
+   "id": "c30",
+   "question": "q7",
+   "lines": [
+    "15% of 80 = 12",
+    "80 + 12 = 92",
+    "£92"
+   ],
+   "cause": "increases",
+   "pupils": [
+    "p12",
+    "p13",
+    "p30"
+   ]
+  },
+  {
+   "id": "c31",
+   "question": "q7",
+   "lines": [
+    "15% of 80 = 12",
+    "80 − 12 = 78",
+    "£78"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p20",
+    "p29"
+   ]
+  },
+  {
+   "id": "c32",
+   "question": "q8",
+   "lines": [
+    "6x = 270",
+    "x = 45"
+   ],
+   "cause": "total_270",
+   "pupils": [
+    "p16",
+    "p23"
+   ]
+  },
+  {
+   "id": "c33",
+   "question": "q8",
+   "lines": [
+    "6x = 90",
+    "x = 15"
+   ],
+   "cause": "total_90",
+   "pupils": [
+    "p07",
+    "p10",
+    "p15"
+   ]
+  },
+  {
+   "id": "c34",
+   "question": "q8",
+   "lines": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 3"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p14"
+   ]
+  },
+  {
+   "id": "c35",
+   "question": "q8",
+   "lines": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 35"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p13",
+    "p19",
+    "p20",
+    "p29",
+    "p30"
+   ]
+  },
+  {
+   "id": "c36",
+   "question": "q8",
+   "lines": [
+    "x + 2x + 3x = 6x",
+    "6x = 180",
+    "x = 36"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p26"
+   ]
+  },
+  {
+   "id": "c37",
+   "question": "q9",
+   "lines": [
+    "6 + 8 = 14",
+    "14 cm"
+   ],
+   "cause": "adds",
+   "pupils": [
+    "p05",
+    "p28"
+   ]
+  },
+  {
+   "id": "c38",
+   "question": "q9",
+   "lines": [
+    "6 × 2 + 8 × 2 = 28",
+    "√28 = 5.3 cm"
+   ],
+   "cause": "doubles",
+   "pupils": [
+    "p24"
+   ]
+  },
+  {
+   "id": "c39",
+   "question": "q9",
+   "lines": [
+    "6² + 8² = 36 + 64",
+    "= 100"
+   ],
+   "cause": "no_root",
+   "pupils": [
+    "p07",
+    "p15"
+   ]
+  },
+  {
+   "id": "c40",
+   "question": "q9",
+   "lines": [
+    "6² + 8² = 36 + 64",
+    "= 100",
+    "100 cm"
+   ],
+   "cause": "no_root",
+   "pupils": [
+    "p22"
+   ]
+  },
+  {
+   "id": "c41",
+   "question": "q10",
+   "lines": [
+    "3 + 2 = 5",
+    "5 + 1.5 = 6.5",
+    "6.5 miles"
+   ],
+   "cause": "one_mile",
+   "pupils": [
+    "p07",
+    "p13",
+    "p25"
+   ]
+  },
+  {
+   "id": "c42",
+   "question": "q10",
+   "lines": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 2 miles"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p12",
+    "p24",
+    "p27"
+   ]
+  },
+  {
+   "id": "c43",
+   "question": "q10",
+   "lines": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 2",
+    "m = 5 miles"
+   ],
+   "cause": "slip",
+   "pupils": [
+    "p30"
+   ]
+  },
+  {
+   "id": "c44",
+   "question": "q10",
+   "lines": [
+    "3 + 2m = 5 + 1.5m",
+    "0.5m = 8",
+    "m = 16 miles"
+   ],
+   "cause": "adds_fixed",
+   "pupils": [
+    "p20",
+    "p21"
+   ]
+  },
+  {
+   "id": "c45",
+   "question": "q10",
+   "lines": [
+    "3 + 2m = 5 + 1.5m",
+    "3.5m = 2",
+    "m = 2 ÷ 3.5"
+   ],
+   "cause": "adds_miles",
+   "pupils": [
+    "p18"
+   ]
+  },
+  {
+   "id": "c46",
+   "question": "q10",
+   "lines": [
+    "3 + 2m = 5 + 1.5m",
+    "3.5m = 8",
+    "m = 8 ÷ 3.5"
+   ],
+   "cause": "adds_both",
+   "pupils": [
+    "p01",
+    "p28"
+   ]
+  },
+  {
+   "id": "c47",
+   "question": "q10",
+   "lines": [
+    "5m = 6.5m",
+    "m = 1.5"
+   ],
+   "cause": "joins",
+   "pupils": [
+    "p08"
+   ]
+  }
+ ],
+ "first": [
+  {
+   "id": "i001",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i002",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i003",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i004",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i005",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i006",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i007",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i008",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x + 12",
+   "cases": [
+    "c08",
+    "c09"
+   ]
+  },
+  {
+   "id": "i009",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i010",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "−7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i011",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i012",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i013",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i014",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i015",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i016",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i017",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i018",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i019",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i020",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i021",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i022",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i023",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i024",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i025",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i026",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i027",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i028",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i029",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "£92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i030",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "£78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i031",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i032",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i033",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i034",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i035",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i036",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i037",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i038",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i039",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i040",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i041",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i042",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i043",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i044",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i045",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i046",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i047",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i048",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i049",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i050",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i051",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i052",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i053",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i054",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x + 12",
+   "cases": [
+    "c08",
+    "c09"
+   ]
+  },
+  {
+   "id": "i055",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i056",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "−7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i057",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i058",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i059",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i060",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i061",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i062",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i063",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i064",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i065",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i066",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i067",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i068",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i069",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i070",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i071",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i072",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i073",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i074",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i075",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "£92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i076",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "£78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i077",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i078",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i079",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i080",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i081",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i082",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i083",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i084",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i085",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i086",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i087",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i088",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i089",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i090",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i091",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i092",
+   "run": 1,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i093",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i094",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i095",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i096",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i097",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i098",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i099",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i100",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x + 12",
+   "cases": [
+    "c08",
+    "c09"
+   ]
+  },
+  {
+   "id": "i101",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i102",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "−7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i103",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i104",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i105",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i106",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i107",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i108",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i109",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i110",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i111",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i112",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i113",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i114",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i115",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i116",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i117",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i118",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i119",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i120",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i121",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q7",
+   "shown": "£92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i122",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q7",
+   "shown": "£78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i123",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i124",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i125",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i126",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i127",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i128",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i129",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i130",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i131",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i132",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i133",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i134",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i135",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i136",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i137",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i138",
+   "run": 1,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i139",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = 6 / −7 + 6 = −1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i140",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i141",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i142",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i143",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−7 + 3 = 4 / 4 × −2 = −8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i144",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−7 + 3 = −10 / −10 × −2 = 20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i145",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−7 + 3 = −4 / −4 × −2 = 8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i146",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x + 12 + 2x / 5x + 12",
+   "cases": [
+    "c08"
+   ]
+  },
+  {
+   "id": "i147",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x + 12",
+   "cases": [
+    "c09"
+   ]
+  },
+  {
+   "id": "i148",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i149",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 12 / = −7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i150",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i151",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i152",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 4 + 2x / 5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i153",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i154",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i155",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i156",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 21 / x = 7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i157",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 7x + 3 = 18 / 7x = 15 / x = 15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i158",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i159",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i160",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i161",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i162",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 ÷ 3 = 20 / £30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i163",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 − 30 = 30 / £30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i164",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i165",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i166",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i167",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "4 + 6 = 10 / 300 + 6 = 306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i168",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 + 12 = 92 / £92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i169",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 − 12 = 78 / £78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i170",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "6x = 270 / x = 45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i171",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "6x = 90 / x = 15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i172",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i173",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i174",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i175",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6 + 8 = 14 / 14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i176",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6 × 2 + 8 × 2 = 28 / √28 = 5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i177",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i178",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100 / 100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i179",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2 = 5 / 5 + 1.5 = 6.5 / 6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i180",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i181",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i182",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 8 / m = 16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i183",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 2 / m = 2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i184",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 8 / m = 8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i185",
+   "run": 1,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "5m = 6.5m / m = 1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i186",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = 6 / −7 + 6 = −1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i187",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i188",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i189",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i190",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−7 + 3 = 4 / 4 × −2 = −8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i191",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−7 + 3 = −10 / −10 × −2 = 20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i192",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−7 + 3 = −4 / −4 × −2 = 8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i193",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x + 12 + 2x / 5x + 12",
+   "cases": [
+    "c08"
+   ]
+  },
+  {
+   "id": "i194",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x + 12",
+   "cases": [
+    "c09"
+   ]
+  },
+  {
+   "id": "i195",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i196",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 12 / = −7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i197",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i198",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i199",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 4 + 2x / 5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i200",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i201",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i202",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i203",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 21 / x = 7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i204",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 7x + 3 = 18 / 7x = 15 / x = 15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i205",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i206",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i207",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i208",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i209",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 ÷ 3 = 20 / £30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i210",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 − 30 = 30 / £30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i211",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i212",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i213",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i214",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "4 + 6 = 10 / 300 + 6 = 306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i215",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 + 12 = 92 / £92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i216",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 − 12 = 78 / £78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i217",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "6x = 270 / x = 45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i218",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "6x = 90 / x = 15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i219",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i220",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i221",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i222",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6 + 8 = 14 / 14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i223",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6 × 2 + 8 × 2 = 28 / √28 = 5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i224",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i225",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100 / 100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i226",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2 = 5 / 5 + 1.5 = 6.5 / 6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i227",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i228",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i229",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 8 / m = 16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i230",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 2 / m = 2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i231",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 8 / m = 8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i232",
+   "run": 1,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "5m = 6.5m / m = 1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i233",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i234",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i235",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i236",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i237",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i238",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i239",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i240",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x + 12",
+   "cases": [
+    "c08",
+    "c09"
+   ]
+  },
+  {
+   "id": "i241",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i242",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "−7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i243",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i244",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i245",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i246",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i247",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i248",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i249",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i250",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i251",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i252",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i253",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i254",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i255",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i256",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "£30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i257",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i258",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i259",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i260",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i261",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "£92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i262",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "£78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i263",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i264",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i265",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i266",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i267",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i268",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i269",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i270",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i271",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i272",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i273",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i274",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i275",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i276",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i277",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i278",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i279",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i280",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i281",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i282",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i283",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i284",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i285",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i286",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x + 12",
+   "cases": [
+    "c08",
+    "c09"
+   ]
+  },
+  {
+   "id": "i287",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i288",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "−7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i289",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i290",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i291",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i292",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i293",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i294",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i295",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i296",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i297",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i298",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i299",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i300",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i301",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i302",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "£30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i303",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i304",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i305",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i306",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i307",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "£92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i308",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "£78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i309",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i310",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i311",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i312",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i313",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i314",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i315",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i316",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i317",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i318",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i319",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i320",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i321",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i322",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i323",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i324",
+   "run": 2,
+   "view": "answer only",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i325",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i326",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i327",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i328",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i329",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "−8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i330",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i331",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q1",
+   "shown": "8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i332",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x + 12",
+   "cases": [
+    "c08",
+    "c09"
+   ]
+  },
+  {
+   "id": "i333",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i334",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "−7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i335",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i336",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i337",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q3",
+   "shown": "5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i338",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i339",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i340",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i341",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i342",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q4",
+   "shown": "15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i343",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i344",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i345",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i346",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i347",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i348",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q5",
+   "shown": "£30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i349",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i350",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i351",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i352",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q6",
+   "shown": "306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i353",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q7",
+   "shown": "£92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i354",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q7",
+   "shown": "£78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i355",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i356",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i357",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i358",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i359",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q8",
+   "shown": "36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i360",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i361",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i362",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i363",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q9",
+   "shown": "100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i364",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i365",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i366",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i367",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i368",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i369",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i370",
+   "run": 2,
+   "view": "answer only",
+   "arm": "always ask",
+   "question": "q10",
+   "shown": "1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i371",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = 6 / −7 + 6 = −1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i372",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i373",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i374",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i375",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−7 + 3 = 4 / 4 × −2 = −8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i376",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−7 + 3 = −10 / −10 × −2 = 20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i377",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q1",
+   "shown": "−7 + 3 = −4 / −4 × −2 = 8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i378",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x + 12 + 2x / 5x + 12",
+   "cases": [
+    "c08"
+   ]
+  },
+  {
+   "id": "i379",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x + 12",
+   "cases": [
+    "c09"
+   ]
+  },
+  {
+   "id": "i380",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i381",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 12 / = −7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i382",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i383",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i384",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q3",
+   "shown": "3x − 4 + 2x / 5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i385",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i386",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i387",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i388",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 21 / x = 7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i389",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 7x + 3 = 18 / 7x = 15 / x = 15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i390",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i391",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i392",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i393",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i394",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 ÷ 3 = 20 / £30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i395",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 − 30 = 30 / £30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i396",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i397",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i398",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i399",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q6",
+   "shown": "4 + 6 = 10 / 300 + 6 = 306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i400",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 + 12 = 92 / £92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i401",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 − 12 = 78 / £78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i402",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "6x = 270 / x = 45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i403",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "6x = 90 / x = 15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i404",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i405",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i406",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i407",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6 + 8 = 14 / 14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i408",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6 × 2 + 8 × 2 = 28 / √28 = 5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i409",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i410",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100 / 100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i411",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2 = 5 / 5 + 1.5 = 6.5 / 6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i412",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i413",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i414",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 8 / m = 16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i415",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 2 / m = 2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i416",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 8 / m = 8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i417",
+   "run": 2,
+   "view": "with working",
+   "arm": "name at once",
+   "question": "q10",
+   "shown": "5m = 6.5m / m = 1.5",
+   "cases": [
+    "c47"
+   ]
+  },
+  {
+   "id": "i418",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = 6 / −7 + 6 = −1",
+   "cases": [
+    "c01"
+   ]
+  },
+  {
+   "id": "i419",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −12",
+   "cases": [
+    "c02"
+   ]
+  },
+  {
+   "id": "i420",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −14",
+   "cases": [
+    "c03"
+   ]
+  },
+  {
+   "id": "i421",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "3 × −2 = −6 / −7 + −6 = −15",
+   "cases": [
+    "c04"
+   ]
+  },
+  {
+   "id": "i422",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−7 + 3 = 4 / 4 × −2 = −8",
+   "cases": [
+    "c05"
+   ]
+  },
+  {
+   "id": "i423",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−7 + 3 = −10 / −10 × −2 = 20",
+   "cases": [
+    "c06"
+   ]
+  },
+  {
+   "id": "i424",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q1",
+   "shown": "−7 + 3 = −4 / −4 × −2 = 8",
+   "cases": [
+    "c07"
+   ]
+  },
+  {
+   "id": "i425",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x + 12 + 2x / 5x + 12",
+   "cases": [
+    "c08"
+   ]
+  },
+  {
+   "id": "i426",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x + 12",
+   "cases": [
+    "c09"
+   ]
+  },
+  {
+   "id": "i427",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 10",
+   "cases": [
+    "c10"
+   ]
+  },
+  {
+   "id": "i428",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 12 / = −7x",
+   "cases": [
+    "c11"
+   ]
+  },
+  {
+   "id": "i429",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / 5x − 14",
+   "cases": [
+    "c12"
+   ]
+  },
+  {
+   "id": "i430",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 12 + 2x / x − 12",
+   "cases": [
+    "c13"
+   ]
+  },
+  {
+   "id": "i431",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q3",
+   "shown": "3x − 4 + 2x / 5x − 4",
+   "cases": [
+    "c14"
+   ]
+  },
+  {
+   "id": "i432",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 3",
+   "cases": [
+    "c15"
+   ]
+  },
+  {
+   "id": "i433",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 4",
+   "cases": [
+    "c16"
+   ]
+  },
+  {
+   "id": "i434",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 15 / x = 6",
+   "cases": [
+    "c17"
+   ]
+  },
+  {
+   "id": "i435",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 3x + 3 = 18 / 3x = 21 / x = 7",
+   "cases": [
+    "c18"
+   ]
+  },
+  {
+   "id": "i436",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q4",
+   "shown": "5x + 3 = 2x + 18 / 7x + 3 = 18 / 7x = 15 / x = 15 ÷ 7",
+   "cases": [
+    "c19"
+   ]
+  },
+  {
+   "id": "i437",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12",
+   "cases": [
+    "c20"
+   ]
+  },
+  {
+   "id": "i438",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £32",
+   "cases": [
+    "c21"
+   ]
+  },
+  {
+   "id": "i439",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £34",
+   "cases": [
+    "c22"
+   ]
+  },
+  {
+   "id": "i440",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "2 + 3 = 5 / 60 ÷ 5 = 12 / £24 and £38",
+   "cases": [
+    "c23"
+   ]
+  },
+  {
+   "id": "i441",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 ÷ 3 = 20 / £30 and £20",
+   "cases": [
+    "c24"
+   ]
+  },
+  {
+   "id": "i442",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q5",
+   "shown": "60 ÷ 2 = 30 / 60 − 30 = 30 / £30 and £30",
+   "cases": [
+    "c25"
+   ]
+  },
+  {
+   "id": "i443",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 705 g",
+   "cases": [
+    "c26"
+   ]
+  },
+  {
+   "id": "i444",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 7500 g",
+   "cases": [
+    "c27"
+   ]
+  },
+  {
+   "id": "i445",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "300 ÷ 4 = 75 / 75 × 10 = 850 g",
+   "cases": [
+    "c28"
+   ]
+  },
+  {
+   "id": "i446",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q6",
+   "shown": "4 + 6 = 10 / 300 + 6 = 306 g",
+   "cases": [
+    "c29"
+   ]
+  },
+  {
+   "id": "i447",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 + 12 = 92 / £92",
+   "cases": [
+    "c30"
+   ]
+  },
+  {
+   "id": "i448",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q7",
+   "shown": "15% of 80 = 12 / 80 − 12 = 78 / £78",
+   "cases": [
+    "c31"
+   ]
+  },
+  {
+   "id": "i449",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "6x = 270 / x = 45",
+   "cases": [
+    "c32"
+   ]
+  },
+  {
+   "id": "i450",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "6x = 90 / x = 15",
+   "cases": [
+    "c33"
+   ]
+  },
+  {
+   "id": "i451",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 3",
+   "cases": [
+    "c34"
+   ]
+  },
+  {
+   "id": "i452",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 35",
+   "cases": [
+    "c35"
+   ]
+  },
+  {
+   "id": "i453",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q8",
+   "shown": "x + 2x + 3x = 6x / 6x = 180 / x = 36",
+   "cases": [
+    "c36"
+   ]
+  },
+  {
+   "id": "i454",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6 + 8 = 14 / 14 cm",
+   "cases": [
+    "c37"
+   ]
+  },
+  {
+   "id": "i455",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6 × 2 + 8 × 2 = 28 / √28 = 5.3 cm",
+   "cases": [
+    "c38"
+   ]
+  },
+  {
+   "id": "i456",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100",
+   "cases": [
+    "c39"
+   ]
+  },
+  {
+   "id": "i457",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q9",
+   "shown": "6² + 8² = 36 + 64 / = 100 / 100 cm",
+   "cases": [
+    "c40"
+   ]
+  },
+  {
+   "id": "i458",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2 = 5 / 5 + 1.5 = 6.5 / 6.5 miles",
+   "cases": [
+    "c41"
+   ]
+  },
+  {
+   "id": "i459",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 2 miles",
+   "cases": [
+    "c42"
+   ]
+  },
+  {
+   "id": "i460",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 2 / m = 5 miles",
+   "cases": [
+    "c43"
+   ]
+  },
+  {
+   "id": "i461",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 0.5m = 8 / m = 16 miles",
+   "cases": [
+    "c44"
+   ]
+  },
+  {
+   "id": "i462",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 2 / m = 2 ÷ 3.5",
+   "cases": [
+    "c45"
+   ]
+  },
+  {
+   "id": "i463",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "3 + 2m = 5 + 1.5m / 3.5m = 8 / m = 8 ÷ 3.5",
+   "cases": [
+    "c46"
+   ]
+  },
+  {
+   "id": "i464",
+   "run": 2,
+   "view": "with working",
+   "arm": "name or ask",
+   "question": "q10",
+   "shown": "5m = 6.5m / m = 1.5",
+   "cases": [
+    "c47"
+   ]
+  }
+ ],
+ "choices": [],
+ "second": [],
+ "readings": []
+}
