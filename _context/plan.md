@@ -556,6 +556,36 @@ Results:
 - Code: `src/marking/rules_as_code.py`, `src/marking/rule_language.py`. Skill: `skills/write-wrong-rules`. Data: `data/rules-as-code`.
   Report: `docs/rules-as-code-report.md`.
 
+### Better questions (mark-37)
+
+Question: the last tests found the cause of a mistake after the homework. Can Claude choose the numbers of a homework question so that the first answer
+shows the cause? Then a wrong rule gives an answer that is not correct, and that no other wrong rule gives.
+
+What we measured before the design, with code only and our 63 wrong rules (13 kinds of question, as in mark-36):
+
+- One question with normal numbers shows the cause for 85% of the rules. For 6%, the wrong rule gives the correct answer, so nobody sees the mistake.
+- The best single question for each kind shows 97%. So the largest possible gain is 12 points. Most of it is in three kinds: order of operations,
+  subtraction with negative numbers, and the mean. Two normal questions together show 94%, and three show 97%.
+
+Design, fixed before any Claude run:
+
+1. **Normal:** Claude writes one normal homework question of each kind. It hears nothing about mistakes.
+2. **Claude alone:** Claude chooses numbers so that each likely wrong rule gives a different answer. It has no list and no code.
+3. **Claude and code:** Claude also gets its own list of wrong rules from mark-36. Code works out the answer of each rule, and shows which rules clash.
+   Claude can change its numbers twice. Code keeps the attempt where most rules of the list show.
+4. **Code alone:** code tries 300 sets of normal numbers and keeps the best one for the same list.
+5. Three separate agents for each of the first three ways, so 39 questions for each way. No agent sees our rules.
+6. **Main score, by code:** the share of our rules that show their cause. The mean over the 39 questions, weighted by the rules of each kind.
+7. **Second score:** Claude reads one wrong answer for each pupil and names the cause at once, with no extra question. The pupils have each of our rules once,
+   and two have a slip. This is for *normal* and *Claude and code* only, with one question of each kind. A mistake that gives the correct answer counts as not found.
+
+**Pass rule**, for the main score: *Claude and code* is at least 5 points better than *normal*, and the 95% interval (drawing whole kinds again) is above zero.
+
+We also report the size of the numbers, because a question that shows every cause can be too hard. For the same reason we report pairs: two normal questions,
+and two that code chooses together.
+
+Limits: only our rules count, and real pupils have others. The kinds of question are easy for code. The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
