@@ -511,6 +511,33 @@ Results (answer only, two runs together):
 - Five of the 27 agents used one shell command to open their instructions, and reported it. No folder held a cause.
 - Code: `src/marking/name_or_ask.py`. Skill: `skills/name-or-ask`. Data: `data/name-or-ask`. Report: `docs/name-or-ask-report.md`.
 
+### Rules as code (mark-36)
+
+Question: in mark-35 Claude was sometimes sure and wrong, because it did not see a second rule that gives the same answer. Does it name fewer false
+causes if it first writes the possible wrong rules as code, and code tests each one?
+
+Design, fixed before any Claude run:
+
+1. **New cases:** 168 wrong answers that no test used before, 12 for each of 14 kinds of question from mark-33. Code draws normal textbook numbers.
+   In each 12, 8 pupils have a wrong rule from our list and 4 have a slip, near the share in the class. Doubt is not planned: it comes from the numbers.
+   Two kinds are left out (largest decimal, significant figures), because their rules look at digits and are not arithmetic.
+2. **The list:** for each kind of question, one agent writes the correct method and at most 10 wrong rules, with the most common first. It sees no pupil and
+   none of our rules. Each rule is one line in a small language for arithmetic. Our own program reads it, so no code from Claude runs on the computer.
+3. **Name or ask:** as in mark-35, with the same instructions. Claude sees the answer only.
+4. **Rules as code:** code runs the list on the pupil's question and shows Claude the rules that give exactly this answer. Claude names one of them, a slip or
+   another cause, or it asks. If it asks, code chooses the numbers that separate these rules best. Code then shows a new agent the rules that fit both answers.
+5. **Code alone:** no Claude after the list. One rule fits: code names it. No rule fits: a slip. Two or more fit: code asks, and names the first rule that
+   fits both answers. This is only reported. It shows what Claude adds after the list.
+6. **Score:** as in mark-35. A cause is found if it gives all three of the pupil's answers to hidden questions. One run, one count for each case.
+
+**Pass rule:** *rules as code* gives fewer false names than *name or ask*, and the 95% interval of the difference (drawing cases again) is below zero.
+If *rules as code* asks more pupils, *name or ask* first gets the same number of extra questions, for pupils that it named, at random.
+We count each of those as a cause found. This favours *name or ask*, so more questions alone cannot give a pass.
+
+We also report how many of our rules Claude's list holds, and how many cases have a doubt that the list shows.
+
+Limits: the pupils follow one rule each time, and our rules are well known. Maths only, with answers that code can calculate. The app does not change.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
