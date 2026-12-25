@@ -11,6 +11,7 @@ import math
 from collections import Counter
 from collections.abc import Callable
 from fractions import Fraction
+from functools import lru_cache
 
 MAX_LENGTH = 300
 MAX_POWER = 30
@@ -135,16 +136,21 @@ def _value(node: ast.AST, numbers: dict[str, Fraction]):
     raise RuleError(f"{type(node).__name__} is not in the language")
 
 
-def run(line: str, numbers: dict[str, Fraction]) -> tuple[Fraction, ...] | None:
-    """The answer of a rule: one number or more. None if it gives no answer for these numbers."""
+@lru_cache(maxsize=2000)
+def _tree(line: str) -> ast.AST:
     if len(line) > MAX_LENGTH:
         raise RuleError("the line is too long")
     try:
-        tree = ast.parse(line.strip(), mode="eval")
+        return ast.parse(line.strip(), mode="eval").body
     except (SyntaxError, ValueError, RecursionError, MemoryError) as error:
         raise RuleError(f"cannot read {line!r}") from error
+
+
+def run(line: str, numbers: dict[str, Fraction]) -> tuple[Fraction, ...] | None:
+    """The answer of a rule: one number or more. None if it gives no answer for these numbers."""
+    tree = _tree(line)
     try:
-        found = _value(tree.body, numbers)
+        found = _value(tree, numbers)
         return tuple(_number(v) for v in (found if isinstance(found, list) else [found]))
     except (NoAnswer, ZeroDivisionError):
         return None

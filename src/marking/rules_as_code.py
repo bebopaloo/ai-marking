@@ -27,7 +27,6 @@ from marking.name_or_ask import (
     START,
     TASKS,
     VIEWS,
-    points,
     same,
     write_job,
 )
@@ -289,6 +288,7 @@ class Bench:
         self.cases = {c.id: c for c in record.cases}
         self.lists = {x.form: x for x in record.lists}
         self.choices = {(a, c.item): c for a, found in record.choices.items() for c in found}
+        self.chosen: dict[tuple, Numbers] = {}
         self.readings = {(a, c.item): c for a, found in record.readings.items() for c in found}
 
     def first(self, case: Case) -> tuple[Numbers, Answer]:
@@ -305,8 +305,14 @@ class Bench:
         if arm == CHOOSE:
             return values(self.choices[arm, case.id].numbers)
         avoid = [values(case.numbers), *self.hidden(case)]
-        form = BY_ID[case.form]
-        return best_question(form, self.lists[case.form], self.fit(case), avoid, f"{SEED}-{case.id}")
+        return self.best(self.lists[case.form], self.fit(case), avoid, f"{SEED}-{case.id}")
+
+    def best(self, rules: RuleList, fit: list[Rule], avoid: list[Numbers], seed: str) -> Numbers:
+        """Each question is chosen once, because the choice is slow."""
+        key = (seed, *(r.id for r in fit))
+        if key not in self.chosen:
+            self.chosen[key] = best_question(BY_ID[rules.form], rules, fit, avoid, seed)
+        return self.chosen[key]
 
     def both(self, arm: str, case: Case) -> list[tuple[Numbers, Answer]]:
         numbers = self.question(arm, case)
@@ -316,6 +322,28 @@ class Bench:
         rules = self.lists[case.form]
         code = rules.correct if rule == SLIP else next(r.code for r in rules.rules if r.id == rule)
         return [run(code, h) for h in self.hidden(case)]
+
+    def patient(self, case: Case, limit: int) -> tuple[int, str]:
+        """Code alone, but it asks until one cause is left: the number of questions, and the rule it names."""
+        rules, form = self.lists[case.form], BY_ID[case.form]
+        left = self.fit(case)
+        if len(left) < 2:
+            return 0, left[0].id if left else SLIP
+        slip_left, used = True, [values(case.numbers), *self.hidden(case)]
+        for asked in range(1, limit + 1):
+            seed = f"{SEED}-{case.id}" + (f"-{asked}" if asked > 1 else "")
+            numbers = self.best(rules, left, used, seed)
+            answer = pupil_answer(form, case.cause, numbers)
+            slip_left = slip_left and answer == run(rules.correct, numbers)
+            left = fits(rules.model_copy(update={"rules": left}), [(numbers, answer)])
+            used.append(numbers)
+            if len(left) + slip_left < 2:
+                break
+        return asked, SLIP if slip_left or not left else left[0].id
+
+    def is_found(self, case: Case, rule: str) -> bool:
+        true = [pupil_answer(BY_ID[case.form], case.cause, h) for h in self.hidden(case)]
+        return all(map(same, self.by_rule(case, rule), true))
 
     def predicted(self, case: Case, said: Choice) -> list[Answer]:
         if said.rule != OTHER:
@@ -500,19 +528,25 @@ class Table:
     def false(self, arm: str, cases: list[str] | None = None) -> float:
         return self.share(arm, lambda r: not r.found, cases)
 
-    def helped(self, cases: list[str] | None = None) -> float:
-        """The false names of name or ask, after it gets as many questions as rules as code."""
+    def helped(self, cases: list[str] | None = None, arm: str = CODE) -> float:
+        """The false names of name or ask, after it gets as many questions as the other way to work."""
         named = 1 - self.asked(CHOOSE, cases)
-        more = max(0.0, self.asked(CODE, cases) - self.asked(CHOOSE, cases))
+        more = max(0.0, self.asked(arm, cases) - self.asked(CHOOSE, cases))
         false_named = self.share(CHOOSE, lambda r: not r.found and not r.asked, cases)
         return self.false(CHOOSE, cases) - (false_named * more / named if named else 0)
 
-    def fewer(self, cases: list[str] | None = None) -> float:
-        return self.false(CODE, cases) - self.helped(cases)
+    def fewer(self, cases: list[str] | None = None, arm: str = CODE) -> float:
+        return self.false(arm, cases) - self.helped(cases, arm)
 
-    def interval(self, value) -> tuple[float, float]:
-        rng = random.Random(SEED)
-        again = sorted(value(rng.choices(self.cases, k=len(self.cases))) for _ in range(4000))
+    def interval(self, value, kinds: dict[str, str] | None = None) -> tuple[float, float]:
+        """Draws the cases again, or whole kinds of question if the kind of each case is given."""
+        groups: dict[str, list[str]] = {}
+        for case in self.cases:
+            groups.setdefault(kinds[case] if kinds else case, []).append(case)
+        rng, names = random.Random(SEED), list(groups)
+        again = sorted(
+            value([c for g in rng.choices(names, k=len(names)) for c in groups[g]]) for _ in range(4000)
+        )
         return again[100], again[3899]
 
 
@@ -528,6 +562,45 @@ def coverage(record: Record) -> tuple[int, int]:
             total += 1
             found += ours in claude
     return found, total
+
+
+def exact_points(value: float, interval: tuple[float, float]) -> str:
+    low, high = interval
+    return f"{100 * value:+.1f} points (95% interval {100 * low:+.1f} to {100 * high:+.1f})"
+
+
+def later_checks(bench: Bench, table: Table) -> list[str]:
+    """Checks that the plan did not name before the run."""
+    kinds = {c.id: c.form for c in bench.record.cases}
+
+    def alone(cases: list[str] | None = None) -> float:
+        return table.fewer(cases, ALONE)
+
+    rows = []
+    for limit in (1, 2, 3):
+        found = [
+            (asked, bench.is_found(c, rule))
+            for c in bench.record.cases
+            for asked, rule in [bench.patient(c, limit)]
+        ]
+        rows.append(
+            f"| {limit} | {sum(asked > 0 for asked, _ in found)} | {sum(asked for asked, _ in found)} | "
+            f"{sum(not ok for _, ok in found)} |"
+        )
+    return [
+        "## Checks added after the run",
+        "",
+        f"- Rules as code, if we draw whole kinds of question again: "
+        f"{exact_points(table.fewer(), table.interval(table.fewer, kinds))}.",
+        f"- Code alone in place of rules as code: {exact_points(alone(), table.interval(alone))}.",
+        "",
+        "Code alone, if it can ask one pupil more than one question:",
+        "",
+        "| Questions for each pupil, at most | Pupils asked | Questions | Number of false names |",
+        "|---|---|---|---|",
+        *rows,
+        "",
+    ]
 
 
 def render(record: Record) -> str:
@@ -561,7 +634,7 @@ def render(record: Record) -> str:
             "",
             f"**Pass rule:** rules as code {'passes' if high < 0 else 'does not pass'}. After name "
             "or ask gets as many questions, the difference",
-            f"in false names is {points(table.fewer(), (low, high))}.",
+            f"in false names is {exact_points(table.fewer(), (low, high))}.",
             "",
             "| Cases | Way to work | Pupils asked | Cause found | False name | Number of false names |",
             "|---|---|---|---|---|---|",
@@ -579,6 +652,7 @@ def render(record: Record) -> str:
             f"{fit[2]}.",
             f"Lines or questions that an agent had to correct: {record.corrected}.",
             "",
+            *later_checks(bench, table),
         ]
     )
 

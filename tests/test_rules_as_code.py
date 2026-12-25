@@ -180,3 +180,24 @@ def test_fewer_questions_get_no_gift():
     found = table([(True, True)] * 5 + [(False, False)] * 5, [(False, True)] * 10)
     assert found.helped() == 0.5
     assert found.fewer() == -0.5
+
+
+def test_the_saved_run_still_gives_the_saved_report():
+    record = Record.model_validate_json((rc.DATA / "claude.json").read_bytes())
+    report = (rc.ROOT / "docs" / "rules-as-code-report.md").read_text(encoding="utf-8")
+    assert rc.render(record) == report
+
+
+def test_one_question_is_the_same_as_code_alone():
+    bench = Bench(Record.model_validate_json((rc.DATA / "claude.json").read_bytes()))
+    for case in bench.record.cases:
+        asked, rule = bench.patient(case, 1)
+        assert (asked == 1, rule) == bench.alone(case)
+
+
+def test_the_list_shows_the_doubt_that_claude_missed_in_the_class():
+    """In mark-35, Claude always named only one of these two rules for £60 in the ratio 2 : 3."""
+    record = Record.model_validate_json((rc.DATA / "claude.json").read_bytes())
+    ratio = next(x for x in record.lists if x.form == "ratio")
+    fit = rc.fits(ratio, [(values({"t": "60", "a": "2", "b": "3"}), (30, 30))])
+    assert [r.code for r in fit] == ["[t/a, t-t/a]", "[t/2, t/2]"]
