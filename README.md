@@ -146,6 +146,17 @@ uv run python -m marking.year_group
 uv run python -m marking.shuffled_limit
 ```
 
+**Does a follow-up question find the cause of a mistake?** Code makes the pupils. Claude writes the questions and reads the answers. An agent follows
+`PROMPT.md` in each folder, first for the questions and then for the readers:
+
+```sh
+uv run python -m marking.follow_up cases --jobs <folder> --sets 2
+uv run python -m marking.follow_up questions --jobs <folder>
+uv run python -m marking.follow_up readers --jobs <new folder> --sets 14
+uv run python -m marking.follow_up readings --jobs <new folder>
+uv run python -m marking.follow_up report
+```
+
 **Can a rule find strengths?** This test is code only too. The app does not use it. It writes `docs/strengths-report.md`:
 
 ```sh

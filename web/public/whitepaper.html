@@ -670,11 +670,43 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>The app keeps its limit.</strong> We decided before the run that a new limit must have at least 80% true claims and find more medium habits, with one homework in each subject. The main new limit finds more, but too many of its claims are false.</p>
 <p><strong>With more homework, 3 times as often is better than the old limit.</strong> It keeps close to 90% true claims, and it finds clearly more. After 12 homeworks it finds 79% of the medium habits, and the old limit finds 61%.</p>
 <p><strong>The new limit knows when there is nothing to find.</strong> We also made year groups with no habits at all. The old limit still made about 17 claims for each 300 pupils, all of them false. At 2 or 3 times as often, the new limit made two or fewer. So a school that uses them can learn that its data does not support a profile. Our own class gives that answer: with 28 pupils and two homeworks, no limit is good enough.</p>
+<h3>A question that finds the cause</h3>
+<p>One homework in each subject holds too little evidence for a good profile. More homework helps, but it takes time. So we tested another way: Claude asks for the evidence that it needs.</p>
+<p><strong>The problem.</strong> A pupil works out 9 − (−8) and writes 1, with no working. They may ignore the second minus sign. They may take the smaller number from the larger one. Or they may know the method and have made one slip. Each cause needs different help, and the answer alone cannot tell them apart.</p>
+<p><strong>The test.</strong> We made 48 cases like this one, from 16 kinds of maths question. The 146 pupils are code. Each one has a hidden cause: a wrong rule, or one slip. For each case, one Claude agent wrote a normal practice question. Another wrote a follow-up question, after it thought of the possible causes. It did not see our list of rules. Then other agents read the pupil's two answers, and predicted the pupil's answers to three new questions. The cause counts as found if all three predictions are correct. So code decides, and no AI judges another AI.</p>
+<table>
+<thead>
+<tr>
+<th>Extra question</th>
+<th>Cause found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Extra question">None</td>
+<td data-label="Cause found">46 of 146 (32%)</td>
+</tr>
+<tr>
+<td data-label="Extra question">Practice question</td>
+<td data-label="Cause found">125 of 146 (86%)</td>
+</tr>
+<tr>
+<td data-label="Extra question">Follow-up question</td>
+<td data-label="Cause found">141 of 146 (97%)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The follow-up question passes.</strong> We decided before the run that it must find the cause for at least 10 points more pupils than the practice question. It found 11 points more, with a 95% interval from 7 to 16. So it only just passes.</p>
+<p><strong>Any second question helps most.</strong> It moves the result from 32% to 86%. A teacher who can do only one thing should ask one more question.</p>
+<p><strong>A similar question can hide the same doubt.</strong> In 18 of the 48 cases, two causes gave the same answer to the practice question too. Asked which is the largest of 0.646, 0.453 and 0.07, a pupil chose 0.07. The practice question was 0.528, 0.374 and 0.08. Two different wrong rules both choose 0.08. The follow-up question was 0.82, 0.095 and 0.3, where they choose different numbers. The follow-up question separated the causes in all 48 cases.</p>
+<p><strong>Claude thought of the causes without a list.</strong> It predicted the second answer of 96 of the 98 pupils with a wrong rule. This matters, because a list of wrong rules for every topic is a lot of work.</p>
+<p><strong>What this does not show.</strong> Real pupils do not use one wrong rule every time. A calculation with less regular pupils keeps most of the gain, but both questions then find fewer causes. We chose first answers that have more than one cause, and we do not know how often that happens in a real class. Our wrong rules are well known, so Claude has probably read about them. The test covers maths only, and the app does not use it yet.</p>
 <h3>What we changed, and when</h3>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
 <p>For the profile we also fixed the instructions, the checks and the rule for the app first. There were two runs, by eight agents, and we did not tune anything after them. One agent made an empty file outside its own folder and removed it. The logs show no other fault.</p>
 <p>For the new rule we fixed the design before the build, but not before we saw data. We already knew which pupils the comparison with the class picks. One of its four claims rested on only two answers, so we kept the limit of three answers as well. That removed the claim. Then two agents wrote the words in one run, and we did not tune the instructions.</p>
+<p>For the follow-up question we fixed the design and the pass rule first. A trial of the code, with other cases, then showed that a normal question often finds the cause. We kept the rule, and named five kinds of question to report as a group. Two of the 48 follow-up questions broke a number limit, and the agent corrected them once. The calculation with less regular pupils came after the main result.</p>
 <h3>Other lessons</h3>
 <p><strong>Names for mistakes are less certain than marks.</strong> A mark follows the scheme. The kind of mistake is a judgement. When a pupil added numbers that they should have used in an equation, the runs did not always choose the same name. Themes should guide a teacher, not label a pupil.</p>
 <p><strong>The marker is careful with patterns.</strong> In the class with every paper marked, it reported the sign errors, the arithmetic slips and the missing working. It did not report the pupil who left the last two questions blank, or the pupil with one unusual method. Our instructions ask for at least three examples, so that is correct behaviour. It also missed one real pattern: a pupil who used adding or simple dividing in three questions that needed a different method.</p>
@@ -712,6 +744,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <tr>
 <td data-label="Limit or risk">A profile can present a match by chance as a habit of the pupil. The rule against this misses many habits.</td>
 <td data-label="Test or control that must follow">Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them.</td>
+</tr>
+<tr>
+<td data-label="Limit or risk">The pupils in the test of the follow-up question are code, and each one follows one rule.</td>
+<td data-label="Test or control that must follow">Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named.</td>
 </tr>
 <tr>
 <td data-label="Limit or risk">No pupil or teacher has used it.</td>
