@@ -4,8 +4,8 @@
 `pupils` makes the jobs of the players, `answers` saves their work and makes the jobs of the Haiku and Opus
 readers, `readings` saves what they say, and `report` scores the rules. Code decides. No AI judges another AI.
 
-The first readers could see hints about the test. So `blind` makes the same jobs again for readers that receive
-no hints and that can only read, and `blind-readings` saves what they say. Only these readings count.
+The first readers could see hints about the test. So `blind` makes the same jobs again for readers that
+receive no hints and that can only read, and `blind-readings` saves what they say. Only these readings count.
 """
 
 from __future__ import annotations
@@ -457,8 +457,8 @@ def render(trial: Trial) -> str:
             "",
             "## The first run, with hints",
             "",
-            "The first readers could see hints about the test, so their readings do not count. A plus sign means "
-            "that the number is larger with hints.",
+            "The first readers could see hints about the test, so their readings do not count. A plus sign "
+            "means that the number is larger with hints.",
             "",
             "| Way to decide | False ideas | Change by the hints | Ideas found | Change by the hints |",
             "|---|---|---|---|---|",
