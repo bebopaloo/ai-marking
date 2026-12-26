@@ -862,7 +862,7 @@ Results (the run without hints):
 - Code: `src/marking/harder_slips.py`. Data: `data/harder-slips`. Report: `docs/harder-slips-report.md`.
 
 **Rule for each later test:** use readers that receive only their job, in a folder with a neutral name. Code checks their records before the scores.
-The type of agent is not enough: the readers must also start in a turn that the user did not start (see mark-43).
+The type of agent is not enough: the readers must also start after a summary of the session, before the user names the test again (see mark-43).
 
 ### Two wrong answers, without hints (mark-43)
 
@@ -893,9 +893,12 @@ We report all other ways with the same numbers, and each false idea, so that a p
 Change after the first new run, before any score:
 - The check of the records found a hint. All 24 readers received the last message of the user: "New readers without hints read the pupils of the
   two-wrong-answers test. No new pupils". It names the test, but it does not state the rule.
-- The app adds this message to each agent that starts in the same turn as the message. The clean readers of mark-42 started in a later turn.
 - So this run does not count for the questions. We keep it as the run *with a weak hint*, and we report it.
-- All 24 jobs run again, with readers that start in a later turn. One reader starts first, and code checks its record before the others start.
+- We first thought that only the turn matters, and started one more reader in a later turn. It received the message too, so we do not use its reading.
+- The records of all agents show the true cause. The app copies every message of the user since the last summary of the session into each new agent.
+  The clean readers of mark-42 started just after such a summary. The type of agent only removes the branch, the commits and `CLAUDE.md`.
+- All 24 jobs run again after the next summary, when no message of the user names the test. One reader starts first, and code checks its record
+  before the others start. Until then, the four questions have no answer.
 - This gives one more fact: the run with the weak hint and the clean run use the same type of agent, so only the message differs between them.
 
 Limits: one new run, so chance between runs stays in each change. The type of agent changes together with the hints, so we cannot separate the two.

@@ -1,8 +1,7 @@
-
 import pytest
 
 from marking import no_hints as nh
-from marking.claude_pupils import ANSWERS, asked_of, marked
+from marking.claude_pupils import ANSWERS, Reading, asked_of, marked
 from marking.follow_up import SLIP
 from marking.rules import BY_ID, show
 from marking.two_answers import FEW, FOLDERS, few_jobs, reader_jobs, reading_faults
@@ -14,8 +13,8 @@ def record():
     return pupils_of("mark-39")
 
 
-def same(record) -> nh.Repeat:
-    return nh.Repeat(model="test", readings=[r.model_copy(deep=True) for r in record.readings])
+def same(record) -> list[Reading]:
+    return [r.model_copy(deep=True) for r in record.readings]
 
 
 def test_the_new_readers_get_the_same_sets_and_no_name_of_the_way(record, tmp_path):
@@ -54,7 +53,7 @@ def test_readers_who_name_an_idea_for_every_slip_change_the_verdict(record):
     repeat = same(record)
     pupils = {p.id: p for p in record.pupils}
     where = {i.id: i for i in record.items}
-    for reading in repeat.readings:
+    for reading in repeat:
         item = where[reading.item]
         if item.view in FOLDERS and pupils[item.pupil].cause == SLIP:
             reading.cause = "adds the denominators"
@@ -63,12 +62,19 @@ def test_readers_who_name_an_idea_for_every_slip_change_the_verdict(record):
     assert found.careful and found.helps  # The later answers are correct, so only the words show it.
     assert all(new.words[ANSWERS].values()) and not any(new.later[ANSWERS].values())
     assert sum(nh.ruled(new.record, new.words[ANSWERS]).values()) == 2  # Two pupils have two wrong answers.
-    assert "| words only |" in nh.render(record, repeat)
+    report = nh.render(record, nh.Repeat(model="test", runs={nh.CLEAN: repeat}))
+    assert "| words only |" in report and "**2. The first readers were too careful:** yes." in report
+
+
+def test_a_run_with_a_hint_answers_no_question(record):
+    report = nh.render(record, nh.Repeat(model="test", runs={nh.WEAK: same(record)}))
+    assert "The four questions have no answer yet" in report
+    assert "too careful" not in report and "## The run with a weak hint" in report
 
 
 def test_a_missing_reading_is_a_fault(record):
     repeat = same(record)
-    repeat.readings.pop()
+    repeat.pop()
     assert reading_faults(nh.again(record, repeat))
     assert not reading_faults(nh.again(record, same(record)))
 
@@ -77,7 +83,7 @@ def test_the_true_answers_of_each_pupil_are_no_false_idea(record):
     repeat = same(record)
     pupils = {p.id: p for p in record.pupils}
     items = {i.id: i for i in record.items}
-    for reading in repeat.readings:
+    for reading in repeat:
         pupil = pupils[items[reading.item].pupil]
         form = BY_ID[pupil.form]
         assert len(asked_of(record, pupil.form)) == 6

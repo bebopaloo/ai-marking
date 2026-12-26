@@ -1,8 +1,11 @@
 """Repeats the readings of the rule about two wrong answers, with readers that receive no hints.
 
 The first readers could see a message that stated the rule. `jobs` makes the same 24 jobs again, for readers
-that receive only their job and that can only read. `readings` saves what they say, and `report` compares both
-runs. The pupils, the sets and the instructions do not change. Code decides. No AI judges another AI.
+that can only read. `readings` saves what they say, and `report` compares the runs. The pupils, the sets and
+the instructions do not change. Code decides. No AI judges another AI.
+
+The first new readers still saw a message that names the test. This is the run with a weak hint, and it does
+not count. Only a clean run, where the readers receive only their job, answers the four questions.
 """
 
 from __future__ import annotations
@@ -47,6 +50,7 @@ from marking.vote import Votes, pupils_of
 ROOT = Path(__file__).resolve().parents[2]
 FILE = DATA / "no-hints.json"
 SEED = 4301
+OLD, WEAK, CLEAN = "the rule as a hint", "a weak hint", "no hints"
 VIEWS = {
     ANSWERS: "answers only",
     WORKING: "answers and working",
@@ -58,7 +62,7 @@ VIEWS = {
 class Repeat(BaseModel):
     model: str
     corrected: int = 0
-    readings: list[Reading]
+    runs: dict[str, list[Reading]]  # The run with a weak hint, and the clean run.
 
 
 def blind_prompt(prompt: str) -> str:
@@ -81,9 +85,9 @@ def blind_jobs(record: Record, jobs: Path) -> None:
             write_job(jobs / f"{n:02}", views, prompt, end=BLIND_END)
 
 
-def again(record: Record, repeat: Repeat) -> Record:
+def again(record: Record, readings: list[Reading]) -> Record:
     """The same pupils, with the readings of the new readers."""
-    return record.model_copy(update={"readings": repeat.readings, "model": repeat.model})
+    return record.model_copy(update={"readings": readings})
 
 
 def ruled(record: Record, false: dict[str, bool]) -> dict[str, bool]:
@@ -138,29 +142,34 @@ def verdict(new: Run, old: Run) -> Verdict:
     return Verdict(few=few, small=small, careful=low > 0, helps=high < 0, mix=left > 0 or right < 0)
 
 
-def score_rows(new: Run, old: Run) -> list[str]:
+def score_rows(runs: dict[str, Run]) -> list[str]:
     rows = []
     for view, name in VIEWS.items():
         for rule in (False, True):
-            cells = [f"{name}{', with the rule' if rule else ''}"]
-            for run in (old, new):
+            for hint, run in runs.items():
                 words = run.words[view]
-                cells += [
+                cells = [
+                    f"{name}{', with the rule' if rule else ''}",
+                    hint,
                     share(run.score(view, rule).false),
                     share(list((ruled(run.record, words) if rule else words).values())),
                     share([r.found for r in run.ideas(view, rule)]),
                 ]
-            rows.append("| " + " | ".join(cells) + " |")
+                rows.append("| " + " | ".join(cells) + " |")
     return rows
 
 
-def hint_rows(new: Run, old: Run) -> list[str]:
-    """Without hints, minus with hints."""
+def hint_rows(runs: dict[str, Run]) -> list[str]:
+    """Each run, minus the run before it."""
+    names = list(runs)
     return [
-        f"| {name} | {exact_points(*difference(new.later[view], old.later[view]))} | "
-        f"{exact_points(*difference(new.words[view], old.words[view]))} | "
-        f"{ideas_moved(new.ideas(view), old.ideas(view))} |"
+        f"| {name} | {after}, against {before} | "
+        f"{exact_points(*difference(runs[after].later[view], runs[before].later[view]))} | "
+        f"{exact_points(*difference(runs[after].words[view], runs[before].words[view]))} | "
+        f"{ideas_moved(runs[after].ideas(view), runs[before].ideas(view))} |"
         for view, name in VIEWS.items()
+        for n, after in enumerate(names)
+        for before in names[:n]
     ]
 
 
@@ -174,17 +183,17 @@ def rule_rows(new: Run) -> list[str]:
     return rows
 
 
-def slip_rows(new: Run, old: Run) -> list[str]:
+def slip_rows(runs: dict[str, Run]) -> list[str]:
     """The careless pupils whose slip is exactly the answer of a known idea, and the others."""
-    exact = looks_like_an_idea(new.record)
     rows = []
-    for name, inside in (("exactly like a known idea", True), ("the others", False)):
+    for hint, run in runs.items():
+        exact = looks_like_an_idea(run.record)
         cells = [
             share([f for p, f in run.words[view].items() if (p in exact) == inside])
             for view in (ANSWERS, FEW)
-            for run in (old, new)
+            for inside in (True, False)
         ]
-        rows.append(f"| {name} | " + " | ".join(cells) + " |")
+        rows.append(f"| {hint} | " + " | ".join(cells) + " |")
     return rows
 
 
@@ -209,58 +218,92 @@ def false_rows(new: Run) -> list[str]:
     return rows
 
 
-def render(record: Record, repeat: Repeat) -> str:
-    old, new = Run(record), Run(again(record, repeat))
-    v = verdict(new, old)
-    votes = [Votes.model_validate_json((d / "claude.json").read_bytes()) for d in (MIXED_DATA, SONNET_DATA)]
-    rounds = [row for row in round_word_rows(Bench(*votes)) if row.startswith("| mark-39")]
+def answers(runs: dict[str, Run]) -> list[str]:
+    """The four questions. Only the clean run can answer them."""
+    if CLEAN not in runs:
+        return ["**The four questions have no answer yet.** Only a run without hints can answer them."]
+    v = verdict(runs[CLEAN], runs[OLD])
 
     def said(ok: bool) -> str:
         return "yes" if ok else "no"
 
+    return [
+        f"**1. The pass rule still holds:** {said(v.few and v.small)}. "
+        f"At most {percent(FALSE_LIMIT)} false ideas: {said(v.few)}. "
+        f"A loss of at most {100 * LOSS_LIMIT:.0f} points: {said(v.small)}.",
+        f"**2. The first readers were too careful:** {said(v.careful)}.",
+        f"**3. The rule of two removes false ideas:** {said(v.helps)}.",
+        f"**4. The mix of pupils matters:** {said(v.mix)}.",
+    ]
+
+
+def details(hint: str, new: Run) -> list[str]:
+    return [
+        f"## The run with {hint}",
+        "",
+        "What the rule of two changes:",
+        "",
+        "| Way | False ideas, words | Ideas found |",
+        "|---|---|---|",
+        *rule_rows(new),
+        "",
+        "The mix: sets with 29% careless pupils, against sets with 45%.",
+        "",
+        f"- False ideas, later: {exact_points(*difference(new.later[FEW], new.later[ANSWERS]))}.",
+        f"- False ideas, words: {exact_points(*difference(new.words[FEW], new.words[ANSWERS]))}.",
+        f"- Ideas found: {ideas_moved(new.ideas(FEW), new.ideas(ANSWERS))}.",
+        "",
+        "Each false idea:",
+        "",
+        "| Way | The wrong answers | The cause that it names | Seen in |",
+        "|---|---|---|---|",
+        *false_rows(new),
+        "",
+    ]
+
+
+def render(record: Record, repeat: Repeat) -> str:
+    new = {hint: Run(again(record, repeat.runs[hint])) for hint in (WEAK, CLEAN) if hint in repeat.runs}
+    runs = {OLD: Run(record), **new}
+    votes = [Votes.model_validate_json((d / "claude.json").read_bytes()) for d in (MIXED_DATA, SONNET_DATA)]
+    rounds = [row for row in round_word_rows(Bench(*votes)) if row.startswith("| mark-39")]
     return "\n".join(
         [
             "# Report on the rule about two wrong answers, without hints",
             "",
-            f"Made by `python -m marking.no_hints report`. 24 new readers ({repeat.model}) read the same "
-            "pupils in the same sets, with the same instructions.",
-            "The first readers could see hints about the test. The new readers received only their job.",
+            f"Made by `python -m marking.no_hints report`. New readers ({repeat.model}) read the same pupils "
+            "in the same 24 sets, with the same instructions.",
             "",
-            f"**1. The pass rule still holds:** {said(v.few and v.small)}. "
-            f"At most {percent(FALSE_LIMIT)} false ideas: {said(v.few)}. "
-            f"A loss of at most {100 * LOSS_LIMIT:.0f} points: {said(v.small)}.",
-            f"**2. The first readers were too careful:** {said(v.careful)}.",
-            f"**3. The rule of two removes false ideas:** {said(v.helps)}.",
-            f"**4. The mix of pupils matters:** {said(v.mix)}.",
+            *answers(runs),
+            "",
+            f"- *{OLD}*: the first readers saw a message that stated the rule. For the sets with 29% careless "
+            "pupils, they saw only the branch name and the last commits.",
+            f"- *{WEAK}*: the readers saw a message that names the test, but not the rule.",
+            f"- *{CLEAN}*: the readers received only their job.",
             "",
             "Two counts of false ideas: *later* reads the predicted later answers. *Words* also counts a "
             "wrong idea that the cause names only in words.",
             "",
-            "| Way | With hints: later | words | ideas found | Without hints: later | words | ideas found |",
-            "|---|---|---|---|---|---|---|",
-            *score_rows(new, old),
+            "| Way | The readers saw | False ideas, later | False ideas, words | Ideas found |",
+            "|---|---|---|---|---|",
+            *score_rows(runs),
             "",
-            "## What changes without hints",
+            "## What changes between the runs",
             "",
-            "A plus sign means that the number is larger without hints.",
+            "A plus sign means that the number is larger in the first of the two runs.",
             "",
-            "| Way | False ideas, later | False ideas, words | Ideas found |",
-            "|---|---|---|---|",
-            *hint_rows(new, old),
+            "| Way | Runs | False ideas, later | False ideas, words | Ideas found |",
+            "|---|---|---|---|---|",
+            *hint_rows(runs),
             "",
-            "## What the rule of two changes, without hints",
+            "## Slips that look like an idea",
             "",
-            "| Way | False ideas, words | Ideas found |",
-            "|---|---|---|",
-            *rule_rows(new),
+            "False ideas in words, for a slip that is exactly the answer of a known idea, and for the others.",
             "",
-            "## The mix, without hints",
-            "",
-            "Sets with 29% careless pupils, against sets with 45%.",
-            "",
-            f"- False ideas, later: {exact_points(*difference(new.later[FEW], new.later[ANSWERS]))}.",
-            f"- False ideas, words: {exact_points(*difference(new.words[FEW], new.words[ANSWERS]))}.",
-            f"- Ideas found: {ideas_moved(new.ideas(FEW), new.ideas(ANSWERS))}.",
+            "| The readers saw | 45% careless, like an idea | the others | 29% careless, like an idea "
+            "| the others |",
+            "|---|---|---|---|---|",
+            *slip_rows(runs),
             "",
             "## The other readings of these careless pupils",
             "",
@@ -270,20 +313,7 @@ def render(record: Record, repeat: Repeat) -> str:
             "|---|---|---|",
             *rounds,
             "",
-            "## Slips that look like an idea",
-            "",
-            "False ideas in words. The first two numbers are for sets with 45% careless pupils.",
-            "",
-            "| Slip | With hints | Without hints | 29%, with hints | 29%, without hints |",
-            "|---|---|---|---|---|",
-            *slip_rows(new, old),
-            "",
-            "## Each false idea of the new readers",
-            "",
-            "| Way | The wrong answers | The cause that it names | Seen in |",
-            "|---|---|---|---|",
-            *false_rows(new),
-            "",
+            *(line for hint, run in new.items() for line in details(hint, run)),
             f"Work that an agent had to correct: {repeat.corrected}.",
             "",
         ]
@@ -294,6 +324,7 @@ def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("step", choices=["jobs", "readings", "report"])
     parser.add_argument("--jobs", type=Path)
+    parser.add_argument("--hint", choices=[WEAK, CLEAN], default=CLEAN, help="what the readers saw")
     parser.add_argument("--corrected", type=int, default=0, help="work that an agent had to correct")
     parser.add_argument("--model", default="claude-sonnet-5-6")
     args = parser.parse_args(argv)
@@ -303,8 +334,13 @@ def main(argv: list[str] | None = None) -> None:
     elif args.step == "readings":
         jobs = sorted(args.jobs.glob("[0-9][0-9]"))
         readings = [r for job in jobs for r in load(list[Reading], job / "causes.json")]
-        repeat = Repeat(model=args.model, corrected=args.corrected, readings=readings)
-        stop_on(reading_faults(again(record, repeat)))
+        stop_on(reading_faults(again(record, readings)))
+        old = Repeat.model_validate_json(FILE.read_bytes()) if FILE.exists() else Repeat(model="", runs={})
+        repeat = Repeat(
+            model=args.model,
+            corrected=old.corrected + args.corrected,
+            runs=old.runs | {args.hint: readings},
+        )
         FILE.write_text(repeat.model_dump_json(indent=1) + "\n", encoding="utf-8")
     else:
         report = render(record, Repeat.model_validate_json(FILE.read_bytes()))
