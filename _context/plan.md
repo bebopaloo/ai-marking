@@ -1078,6 +1078,10 @@ names list held every prescribed pattern.
 - **Known limits:** one homework in each subject. Claude writes the answers, and the writers know the kinds of mistake (not the pupils or the plan). The app copies Tim's last
   message into each agent. It says that patterns can be planned or not, and it names none of the new ones.
 
+**Check of the key, before the marking.** Opus marked 411 different typed answers without the key. 409 marks agree. The two others are in `religious-studies-4`, and by
+the text of the scheme the key was wrong in both. We corrected them. For the one in question 6, the key accepts both marks. The files are in `data/ten/key-check-4/`.
+The first drafts for French and Spanish had too few `language` mistakes, because our brief asked for two. The two writers added four answers before the check.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.

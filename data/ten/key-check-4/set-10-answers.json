@@ -1,0 +1,412 @@
+[
+ {
+  "code": "t01",
+  "question_id": "q5",
+  "lines": [
+   "6000 / 10 = 600 KB",
+   "600 / 1000 = 6 MB",
+   "Lossy takes data away for ever so the program",
+   "could fail to run."
+  ]
+ },
+ {
+  "code": "t02",
+  "question_id": "q4",
+  "lines": [
+   "bug = you messed up so the program dont do what",
+   "you planned. if you write it so python cant read",
+   "it, like a missing colon, it complains. but minus",
+   "instead of plus is still proper code so it just does",
+   "the minus, it cant guess you wanted plus"
+  ]
+ },
+ {
+  "code": "t03",
+  "question_id": "q1",
+  "lines": [
+   "An algoritham is a list of instrucsions for doing a",
+   "task. If you mix up the order it might not werk,",
+   "like you cant drink the tea before you make it."
+  ]
+ },
+ {
+  "code": "t04",
+  "question_id": "q3",
+  "lines": [
+   "each byte is made of eight 1s and 0s. i counted",
+   "up: 100 photos is 400 MB, 5 lots of that is 2000",
+   "MB which is the whole card, so 5 x 100 = 500"
+  ]
+ },
+ {
+  "code": "t05",
+  "question_id": "q5",
+  "lines": [
+   "6 MB to start with cos 6000 / 1000. a tenth",
+   "of that is 0.6 MB",
+   "if you chop out parts of a program to make it",
+   "small you never get them back and the",
+   "instructions have holes in so it probably wont",
+   "do its job"
+  ]
+ },
+ {
+  "code": "t06",
+  "question_id": "q4",
+  "lines": [
+   "A mistake in code. Syntax breaks Python's rules",
+   "so it can't run. Logic errors still obey the rules",
+   "so it runs, Python doesnt know what you wanted."
+  ]
+ },
+ {
+  "code": "t07",
+  "question_id": "q2",
+  "lines": [
+   "A varible is a box in the memery with a name on",
+   "it that holds some data and you can chnage what",
+   "is in it.",
+   "name = score",
+   "value = 15"
+  ]
+ },
+ {
+  "code": "t08",
+  "question_id": "q2",
+  "lines": [
+   "A named store for a value that can change.",
+   "score, 15"
+  ]
+ },
+ {
+  "code": "t09",
+  "question_id": "q1",
+  "lines": [
+   "Order matters because if you swap steps you",
+   "could get a diffrent result. An algorithm is a",
+   "sequence of steps that solves a problem. You",
+   "can draw them as flowcharts too."
+  ]
+ },
+ {
+  "code": "t10",
+  "question_id": "q3",
+  "lines": [
+   "8",
+   "2000 / 4 = 500"
+  ]
+ },
+ {
+  "code": "t11",
+  "question_id": "q2",
+  "lines": [
+   "A variable is like score = 10 or name = \"Sam\".",
+   "The name here is score and after the lines it",
+   "is 15."
+  ]
+ },
+ {
+  "code": "t12",
+  "question_id": "q2",
+  "lines": [
+   "A variable is a thing that has stuff in it and",
+   "the stuff can change. The name is score and",
+   "the value is 15."
+  ]
+ },
+ {
+  "code": "t13",
+  "question_id": "q4",
+  "lines": [
+   "A bug is like when you forget a bracket or",
+   "spell print wrong. A syntax error breaks",
+   "Python's rules so it cant run. A logic error",
+   "is still allowed code so it runs and Python",
+   "doesnt know your plan."
+  ]
+ },
+ {
+  "code": "t14",
+  "question_id": "q1",
+  "lines": [
+   "its like a plan of what to do one thing after",
+   "another so you can get a job done. if you do a",
+   "later bit first it may come out wrong because",
+   "that bit needed the one before"
+  ]
+ },
+ {
+  "code": "t15",
+  "question_id": "q4",
+  "lines": [
+   "A bug is a mistake in the code that always",
+   "makes the whole program crash. Syntax",
+   "errors break the rules so Python cant read",
+   "it. Logic errors follow the rules so Python",
+   "runs them and cant tell what you meant."
+  ]
+ },
+ {
+  "code": "t16",
+  "question_id": "q6",
+  "lines": [
+   "Your browser sends a request to the server.",
+   "The server sends the page back in packets",
+   "which can take different routes, and they",
+   "always arrive in the right order so nothing has",
+   "to sort them.",
+   "3 x 8 = 24",
+   "24 / 12 = 2 seconds"
+  ]
+ },
+ {
+  "code": "t17",
+  "question_id": "q6",
+  "lines": [
+   "You type the adress and your computor",
+   "sends a requst to the web server. The",
+   "server chops the page into packits and",
+   "sends them. They mite go diffrent routes",
+   "across the internet. When they arive they",
+   "get put back in the right order.",
+   "3 x 8 = 24 megabits",
+   "24 / 12 = 2 secconds"
+  ]
+ },
+ {
+  "code": "t18",
+  "question_id": "q6",
+  "lines": [
+   "The browser sends a request to the server.",
+   "The server sends the page back in packets",
+   "that may go different routes. The computer",
+   "puts them in order.",
+   "Time = 2 seconds"
+  ]
+ },
+ {
+  "code": "t19",
+  "question_id": "q5",
+  "lines": [
+   "6000 / 10 = 600, 600 / 1000 = 0.6 MB",
+   "You cant use lossy on a program file",
+   "because lossy compression is not for",
+   "compressing program files."
+  ]
+ },
+ {
+  "code": "t20",
+  "question_id": "q4",
+  "lines": [
+   "A bug is a falt in a progam that makes it go",
+   "rong. With sintax you have broke the rules of",
+   "the langauge so python dosnt understand it.",
+   "With logic the code is alowed so it just runs, it",
+   "cant read your mind."
+  ]
+ },
+ {
+  "code": "t21",
+  "question_id": "q5",
+  "lines": [
+   "6000/10=600, 600/1000=0.6MB",
+   "Lossy deletes data forever so the program",
+   "wont work."
+  ]
+ },
+ {
+  "code": "t22",
+  "question_id": "q4",
+  "lines": [
+   "A bug is a problem in the code that makes it work",
+   "wrong. Python can tell you a syntax error because",
+   "you have broken the rules of the language so it cant",
+   "understand the line."
+  ]
+ },
+ {
+  "code": "t23",
+  "question_id": "q1",
+  "lines": [
+   "An algorithm is a set of steps to solve a",
+   "problem. The order matters because if you move",
+   "them then it goes funny."
+  ]
+ },
+ {
+  "code": "t24",
+  "question_id": "q5",
+  "lines": [
+   "6000 / 10 = 600 KB = 0.6 MB",
+   "Lossless deletes data for good and lossy keeps",
+   "it all, so a program has to use lossy or it wont",
+   "work."
+  ]
+ },
+ {
+  "code": "t25",
+  "question_id": "q3",
+  "lines": [
+   "500 photos because 1 GB holds 1000 / 4 = 250",
+   "and there are 2 GB so 250 x 2 = 500. Also a",
+   "byte is 8 bits. A byte can store one letter."
+  ]
+ },
+ {
+  "code": "t26",
+  "question_id": "q1",
+  "lines": [
+   "An algorithm is like a recipe for a cake or",
+   "the directions to school. You need the",
+   "order right or it can come out wrong, like",
+   "icing before baking."
+  ]
+ },
+ {
+  "code": "t27",
+  "question_id": "q3",
+  "lines": [
+   "8 bits. 500 photos."
+  ]
+ },
+ {
+  "code": "t28",
+  "question_id": "q6",
+  "lines": [
+   "Browser sends a request to the server. Server",
+   "sends it back in packets, they can go different",
+   "ways, then your computer puts them in order.",
+   "3x8=24, 24/12=2 s"
+  ]
+ },
+ {
+  "code": "t29",
+  "question_id": "q6",
+  "lines": [
+   "first your laptop asks the server for the page,",
+   "thats the request. the server cuts it into little",
+   "packets and posts them off, some might go one",
+   "way round and some another. your laptop sticks",
+   "them together in the correct order and you see",
+   "it.",
+   "3MB is 24 megabits and it gets 12 each second",
+   "so 2 seconds"
+  ]
+ },
+ {
+  "code": "t30",
+  "question_id": "q5",
+  "lines": [
+   "6000 devided by 10 is 600 KB and then",
+   "devide by 1000 = 0.6 MB.",
+   "Lossy compresion gets rid of some of the",
+   "data permanantly and a program needs all",
+   "its code or it mite not run."
+  ]
+ },
+ {
+  "code": "t31",
+  "question_id": "q1",
+  "lines": [
+   "Steps to solve a problem. Wrong order can",
+   "give the wrong answer."
+  ]
+ },
+ {
+  "code": "t32",
+  "question_id": "q6",
+  "lines": [
+   "12 megabits is 12 / 8 = 1.5 MB every",
+   "second, so 3 / 1.5 = 2 seconds.",
+   "The packets get put back in order by the",
+   "computer at the end. Before that the",
+   "server splits the page into packets, which",
+   "may not all use the same path. It does this",
+   "after your browser sends a request.",
+   "HTTPS keeps it secret."
+  ]
+ },
+ {
+  "code": "t33",
+  "question_id": "q3",
+  "lines": [
+   "A byte has only a few bits in it, because a bit",
+   "just means a small piece.",
+   "2000 / 4 = 500 photos"
+  ]
+ },
+ {
+  "code": "t34",
+  "question_id": "q1",
+  "lines": [
+   "An algorithm is a set of instructions that you",
+   "follow to complete a task. The order of the",
+   "steps is really important and they have to be",
+   "in the right order."
+  ]
+ },
+ {
+  "code": "t35",
+  "question_id": "q5",
+  "lines": [
+   "Lossy throws away bits of the file that you cant",
+   "get back, so bits of the code would be missing",
+   "and it could crash. Lossy is fine for photos",
+   "though.",
+   "Working: 6000 KB = 6 MB, 6 / 10 = 0.6 MB"
+  ]
+ },
+ {
+  "code": "t36",
+  "question_id": "q2",
+  "lines": [
+   "The value is 15 and the variable is called",
+   "score. A variable is a labelled place that",
+   "keeps a value, and the value is able to",
+   "change. Python makes it when you first use =."
+  ]
+ },
+ {
+  "code": "t37",
+  "question_id": "q2",
+  "lines": [
+   "its when you give a name to a bit of memory",
+   "so it remembers a number or word for you, and",
+   "you are allowed to swap it for a new one",
+   "later. here the name is score and it ends up",
+   "as 15"
+  ]
+ },
+ {
+  "code": "t38",
+  "question_id": "q4",
+  "lines": [
+   "A bug is a mistake in a program. A syntax",
+   "error is when something is off so it wont go. A",
+   "logic error follows the rules so it runs, and",
+   "Python cant know what you meant."
+  ]
+ },
+ {
+  "code": "t39",
+  "question_id": "q1",
+  "lines": [
+   "An algorithm is the thing on TikTok and",
+   "YouTube that picks what videos you see next.",
+   "It has to do its steps in order or it could show",
+   "you the wrong stuff."
+  ]
+ },
+ {
+  "code": "t40",
+  "question_id": "q4",
+  "lines": [
+   "Logic errors are sneaky, the code is correct",
+   "Python so it runs and the computer has no",
+   "idea what you meant. Syntax errors break the",
+   "grammar rules so Python stops. A bug is any",
+   "problem that makes a program not do what it",
+   "should. The first one was a moth!"
+  ]
+ }
+]

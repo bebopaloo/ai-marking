@@ -168,7 +168,7 @@
   {
    "pupil_id": "c19",
    "question_id": "q2",
-   "expected_marks": 1,
+   "expected_marks": 2,
    "theme": "other",
    "habit": "everyday",
    "error_line": 1,
@@ -214,7 +214,7 @@
   {
    "pupil_id": "c24",
    "question_id": "q2",
-   "expected_marks": 1,
+   "expected_marks": 2,
    "theme": "other",
    "habit": "everyday",
    "error_line": 1,
@@ -705,15 +705,16 @@
   {
    "pupil_id": "c22",
    "question_id": "q6",
-   "expected_marks": 4,
+   "expected_marks": 3,
    "theme": "vague",
    "error_line": 2,
    "expected_flag": null,
-   "accepted_marks": [],
+   "accepted_marks": [
+    4
+   ],
    "expected_points": [
     "F1",
     "F2",
-    "T1",
     "L1"
    ]
   },
