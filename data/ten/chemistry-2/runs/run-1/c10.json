@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Water is a compound because the hydrogen and",
+    "oxygen are mixed together. There is 2 hydrogen and",
+    "1 oxygen so 4 atoms."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You correctly decided what kind of substance water is.",
+   "what_changed": "Your reason describes how the two elements are held in a way that does not fit this kind of substance. The atom total also does not match your list.",
+   "hint": "What is different about elements in a compound compared with elements that are only next to each other?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "K",
+    "The halogens at the top react way more than the",
+    "ones at the bottom so reactivity drops"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the top and bottom of the halogens to explain the trend clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It is dangerous because carbon monoxide gets made,",
+    "it stops your red blood cells carrying oxygen and you",
+    "cant even smell it. The two products of complete",
+    "burning are water vapour and carbon dioxide."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained exactly what the gas does to your red blood cells, and named both products.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The change is -6°C. This is an endothermic reaction",
+    "as heat energy is taken in from the surroundings,",
+    "like in a sports ice pack."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the reaction type to energy from the surroundings and gave a real example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Sodium chloride. The pH goes down from 14 to 7",
+    "because the acid is neutralising the alkali that is",
+    "added."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You named the salt correctly.",
+   "what_changed": "When you described the pH, the roles of the two solutions changed places: which one you start with and which one you add.",
+   "hint": "Which solution is in the container at the start, and what would its pH be like?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Plants and algea came and they did fotosynthesis",
+    "which gives out oxygen.",
+    "The carbon dioxide went down becuase it disolved in",
+    "the oceans and also got trapped in sedimentry rocks.",
+    "The most comon gas is nitrogen, 78 persent."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "B3",
+     "line": 4
+    },
+    {
+     "code": "B4",
+     "line": 5
+    },
+    {
+     "code": "B5",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part: where oxygen came from, two ways carbon dioxide fell and the air today.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the atmosphere, burning and temperature changes well, and you add useful detail.",
+  "work_on": "Practise what happens when an alkali is added to an acid, and how elements are held together in a compound.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Jugar is the one for sports and games (tocar",
+    "would be like for a guitar).",
+    "Los sábados juego al tenis con mi amiga Lucía. I",
+    "actually like tennis."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what kind of activity each verb is used for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Burgos, it is snowing and very cold today. Mañana",
+    "means tomorrow so the second bit hasnt happened."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave the town and both details about today, and explained the clue for the future.",
+   "what_changed": "One part of the question, about what tomorrow will be like, is not answered.",
+   "hint": "What does the second sentence of the text say the weather will do?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza. It changes to duelen",
+    "because of the thing that comes after it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "N1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "Your Spanish sentence about your head is accurate.",
+   "what_changed": "Your explanation uses a general word and does not say what it is about the next word that matters.",
+   "hint": "How is the word for feet different from the word for head in your examples?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "quisiera comprar la camisa azul",
+    "nope, the price is a fiver more than whats in my",
+    "pocket"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a polite way to ask and compared the price with your money using a number.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado fui a Málaga y comí paella. its past"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You put both verbs in the past and gave the reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Voy a ser doctor. There is no un because it is a",
+    "job after ser.",
+    "Her brother puts out fires as his job (firefighter)",
+    "and he is 20. She wants to be a nurse, she enjoys",
+    "helping people. Bombero sounds funny."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 4
+    },
+    {
+     "code": "W1",
+     "line": 4
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "D1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and explained the missing word precisely.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your Spanish sentences are accurate and you answer the longer question in full.",
+  "work_on": "Check that you have answered every part, and use exact words when you explain a rule.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Motte = hill with tower. Bailey = fenced",
+    "yard. Domesday was for tax."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described both parts of the castle and gave a purpose for the Domesday Book in very few words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "May wanted the Pope back in charge",
+    "because she was Roman Catholic. Edward",
+    "was on the Protestant side, and under him a",
+    "vicar was allowed to have a wife."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both types of Christianity and gave a precise change made under Edward.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "There were lots of old houses and the",
+    "weather was bad. Then they rebuilt it with",
+    "wider streets."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a clear change that was made when London was rebuilt.",
+   "what_changed": "Your reasons for the spread are too general to show what helped the flames move.",
+   "hint": "What exactly about the houses or the weather would help a fire travel?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Queen Victoria was in charge afterwards,",
+    "not the Company. The cartridges had to be",
+    "bitten. Pork grease was bad for Muslims as",
+    "their religion bans pig and beef grease was",
+    "bad for Hindus because a cow is a holy",
+    "animal."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why each group was upset and named who was in charge afterwards.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "No air force. no subs. France was scared of",
+    "being invaded again."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two exact limits and a clear reason for France's worry.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Rationing was when you could only get a",
+    "certain amount of food with your ration",
+    "book. Evacuation was when children were",
+    "sent from cities to the countryside. The",
+    "blackout was when people covered their",
+    "windows and turned off lights at night. All",
+    "of these were very important in the war."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "C1",
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You described clearly what happened in all three measures.",
+   "what_changed": "You said what each measure was, but not why each one was needed.",
+   "hint": "What danger or problem was each of the three meant to deal with?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know accurate facts about castles, the Reformation, India and the Treaty of Versailles.",
+  "work_on": "Practise explaining why something happened, using exact details.",
+  "pattern": null
+ }
+}

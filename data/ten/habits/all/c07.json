@@ -1,0 +1,142 @@
+{
+ "record": "r850",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Verb forms go wrong in French and Spanish",
+   "text": "In French and Spanish writing, the verb often has the wrong person, tense or ending, or is not changed at all. This repeats across all three homeworks in both languages.",
+   "mistakes": [
+    "verb_form",
+    "idea"
+   ],
+   "evidence": [
+    {
+     "subject": "french",
+     "question_id": "q2",
+     "note": "\"nous avez\" for \"nous avons\"."
+    },
+    {
+     "subject": "french",
+     "question_id": "q3",
+     "note": "\"j'ai allé\" uses avoir, although the explanation says aller takes être."
+    },
+    {
+     "subject": "french",
+     "question_id": "q5",
+     "note": "\"Je n'aimer pas\": infinitive left unchanged."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q3",
+     "note": "\"Je me lever\": infinitive left unchanged."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q4",
+     "note": "\"J'ai porté\" (past) for \"Je porte\"."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q6",
+     "note": "\"J'ai visité\" (past) for \"Je vais visiter\"."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q3",
+     "note": "\"J'avais\" (past) for \"J'ai\"."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q4",
+     "note": "\"Je veux\" for \"Je voudrais\"."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q6",
+     "note": "\"je travaillerais\" for \"je travaillerai\"."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q2",
+     "note": "\"mi hermana me levanto\": first-person form used for the sister."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q3",
+     "note": "\"juegan\" (present) for \"jugaron\"."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q5",
+     "note": "\"vamos a viajamos\": the verb after \"a\" is conjugated."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q1",
+     "note": "\"Mi hermana tienes\" for \"tiene\"."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q3",
+     "note": "\"es útiles\" for \"son útiles\"."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q6",
+     "note": "\"quiero trabajo\" for \"quiero trabajar\"."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q4",
+     "note": "\"Me gusta comprar\" for \"Quisiera comprar\"."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q5",
+     "note": "\"voy\" and \"como\" (present) for \"fui\" and \"comí\"."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q6",
+     "note": "\"Voy estar\" for \"Voy a ser\"."
+    }
+   ],
+   "try_next": "Before writing, ask the pupil to mark who does each verb and when, then check each ending."
+  },
+  {
+   "title": "General words stand where exact detail is needed",
+   "text": "In history, geography, biology and French, some answers use words such as \"stuff\", \"different\" or \"truc\" at the point that needs the exact detail.",
+   "mistakes": [
+    "vague"
+   ],
+   "evidence": [
+    {
+     "subject": "history",
+     "question_id": "q1",
+     "note": "\"all the stuff that happened before\" does not say why the army was weaker."
+    },
+    {
+     "subject": "geography",
+     "question_id": "q1",
+     "note": "\"rocks get different\" does not say what changes."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q1",
+     "note": "\"changes the pressure\" does not say whether it rises or falls."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q5",
+     "note": "\"un truc\" replaces \"un film\"."
+    },
+    {
+     "subject": "geography-3",
+     "question_id": "q1",
+     "note": "\"a type of skin that helps it\" does not say how water loss falls."
+    }
+   ],
+   "try_next": "Ask \"What exactly changes, and how?\" and have the pupil replace one general word."
+  }
+ ]
+}

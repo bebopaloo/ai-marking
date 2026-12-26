@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "A baby cant choose to believe in Jesus. They do",
+    "believers baptism where you walk down into the pool",
+    "and your whole body goes under the [?] and you",
+    "come up new."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the word after 'goes under the' is unclear. It looks like 'vine', which does not fit the sentence. Please check that it can be read as the water (point A3, awarded here).",
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear reason, named the kind of baptism and described what happens to the body.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Before dawn its suhur. The meal to break the fast is",
+    "called Id-ul-Fitr and they have it every night. They",
+    "fast because it is that month."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named the meal eaten before dawn correctly.",
+   "what_changed": "The name you gave for the evening meal belongs to something else. Your reason for fasting says when it happens, not why.",
+   "hint": "What do you think a Muslim might learn or feel by going without food all day?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ark, bimah. The yad is used because the words are in",
+    "Hebrew which is read backwards so you would lose",
+    "your place without it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named both the cupboard and the platform correctly.",
+   "what_changed": "The reason for the yad turned to finding your place, which is not the main reason it is used.",
+   "hint": "What could happen to a hand-written scroll if many readers used their fingers on it?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Its called a karra and the little sword is a kirpaan.",
+    "When a Sikh goes to do something bad they see it on",
+    "their wrist and it stops them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both items and explained clearly how the bracelet affects what a Sikh does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Ganesha, Lakshmi and the others are like faces of",
+    "the one God. That God is Brahman. Many Hindus have",
+    "a shrine at home too."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the supreme spirit and explained how the gods link to it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "You should fight back to defend the familys who live",
+    "there. the Quran says you can fight people who",
+    "attack you. But on the other hand vilence only",
+    "makes more vilence and the Bible says blessed are",
+    "the peacemakers. I think they should try talking",
+    "first because less peopel would get hurt."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both sides with a teaching for each, then your own view with a reason.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give full, balanced arguments and explain how beliefs affect what people do.",
+  "work_on": "Practise the names of the meals in Ramadan and the reasons behind religious practices.",
+  "pattern": null
+ }
+}

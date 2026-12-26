@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "-3x + 12 = 27",
+    "-3x = 15",
+    "x = -5",
+    "chek: -5 - 4 = -9 and -3 times -9 is 27 so its write",
+    "becuse both sids are the same"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You put your value back into the left side and showed each step of the check.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "square root of 64 is 8",
+    "cube root of -64 is -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You found both roots correctly.",
+   "what_changed": "You gave the two values, but the part that asks you to explain is not there yet.",
+   "hint": "What happens to the sign when you multiply your cube root by itself, one step at a time?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "0.85",
+    "£51",
+    "0.15 is just the bit taken off"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what 0.15 stands for in this sale.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "nth term is take 4 off each time",
+    "no, -47 then -51"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You showed the terms on each side of -50 to back up your decision.",
+   "what_changed": "Your first line says how to get from one term to the next, but an nth term is a rule that uses the position n.",
+   "hint": "How could you work out the 100th term without writing all the terms before it?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "P(blue) = 0.3",
+    "P(not red) = 0.5",
+    "because evry countr is eether blue or it isnt so",
+    "togethr thats all of them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that every counter is in one group or the other, so together they cover them all.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "acros = 8",
+    "down = 6",
+    "8 squared + 6 squared = 100",
+    "squar root is 10km",
+    "there and bak is 20km",
+    "yes becuse 20 is less then 22 so it has enuff"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    },
+    {
+     "code": "F1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled each step and compared both distances to give your decision.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You solve equations and check them well, and your working for the boat trip is clear and complete.",
+  "work_on": "Practise writing a rule that uses n for a sequence, and check that you answer every 'explain' part of a question.",
+  "pattern": null
+ }
+}

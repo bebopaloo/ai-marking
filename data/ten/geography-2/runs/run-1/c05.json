@@ -1,0 +1,170 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "pucking is the first. the second is",
+    "attrition where the rocks scrape the valley",
+    "and it goes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named the process where ice pulls pieces of rock away.",
+   "what_changed": "The name you chose for the scraping process belongs to a different kind of erosion, and the effect on the rock is not finished.",
+   "hint": "Which erosion word in your notes means wearing away like sandpaper, and what would that do to a surface?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "the pointy end lets rain pour away so the",
+    "leaf can get more sunlight to make its",
+    "food. the roots at the bottom act like",
+    "props so the tree doesnt fall"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what both features do and why losing water helps the leaf.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "push drought, pull jobs, young people have",
+    "babies"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a push factor, a pull factor and linked young people to babies.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The town ground is different so the water",
+    "acts differently on it. Trees take in water",
+    "through their roots. It is called soaking."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained that tree roots take in water.",
+   "what_changed": "When you wrote about the town, the words did not say how the ground is different or what the water does.",
+   "hint": "What is a town's ground made of, and what happens to rain that lands on it?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "500m is half a km, half of 6 = 3",
+    "and the church square is 2467"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a neat shortcut with the scale and gave the grid reference correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Burning fuels gives out carbon dioxide",
+    "which traps heat from the Earth. The sea",
+    "level rising makes the glaciers melt. The",
+    "government could plant more trees."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You explained clearly that carbon dioxide traps heat coming from the Earth.",
+   "what_changed": "Where you wrote about the sea and the glaciers, the cause and the effect changed places.",
+   "hint": "Which has to happen first, and what does it then do to the other?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know how plants cope in the rainforest, why cities grow and how to use a map scale.",
+  "work_on": "Learn the exact names for processes, say exactly what is different or what happens, and check which thing causes which.",
+  "pattern": null
+ }
+}

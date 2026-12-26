@@ -1,0 +1,25 @@
+{
+  "record": "r373",
+  "model": "claude-sonnet-5-6",
+  "habits": [
+    {
+      "title": "Uses general words instead of the exact detail",
+      "text": "Across most subjects, answers lose marks by using words such as \"stuff\", \"something\", \"a few\" or \"better\". The exact word, number or property is not given.",
+      "mistakes": ["vague"],
+      "evidence": [
+        {"subject": "maths-3", "question_id": "q6", "note": "\"The number for it is bigger\" does not name either speed."},
+        {"subject": "physics-3", "question_id": "q5", "note": "\"Sunny facing\" and \"more heat\" do not say tilted or more direct."},
+        {"subject": "chemistry-3", "question_id": "q3", "note": "Blue is \"better\" at moving, with no property such as solubility."},
+        {"subject": "biology-3", "question_id": "q3", "note": "Blood group is \"the other kind\" and \"not like that\"."},
+        {"subject": "biology-3", "question_id": "q4", "note": "The vaccine holds \"something from the illness\", not a dead or weakened pathogen."},
+        {"subject": "history-3", "question_id": "q5", "note": "\"A small army\" and \"not many ships\" give no number or exact limit."},
+        {"subject": "geography-3", "question_id": "q3", "note": "The push factor is \"stuff in the village being bad\"."},
+        {"subject": "religious-studies-3", "question_id": "q3", "note": "Matzah is for \"what happened when they left\", with no event named."},
+        {"subject": "french-3", "question_id": "q6", "note": "Gives \"a job with animals\" and does not name vet."},
+        {"subject": "spanish-3", "question_id": "q6", "note": "\"Helping with things\" does not say that the help is for people."},
+        {"subject": "computer-science-3", "question_id": "q4", "note": "Step 2 runs \"a few times\" instead of an exact count."}
+      ],
+      "try_next": "Give back one answer with the general words circled and ask for an exact word or number for each."
+    }
+  ]
+}

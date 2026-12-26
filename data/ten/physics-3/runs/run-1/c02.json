@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Increase the current. Put more turns on the",
+    "coil. The crane uses an electromagnet and",
+    "not a permanent one because it is better for",
+    "the job in a scrapyard."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave two clear changes that make the electromagnet stronger.",
+   "what_changed": "In the last part, you said the electromagnet suits the job but not why it does.",
+   "hint": "What must the crane do with the scrap once it has moved it, and what lets this magnet do that?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "half of 1.5 is 0.75 so thats how long to get",
+    "to the wall.",
+    "255 ÷ 0.75 = 340 m/s",
+    "You cant use 255 with the whole 1.5 s as",
+    "that time is for the trip there and the trip",
+    "home"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched the time to the right part of the journey and explained why.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "work = 200 x 3 = 600 joules",
+    "power = 600 / 5 = 120 watts"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both calculations and named the unit for each answer.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "54 ÷ 20 = 2.7 grams per cubic centimetre",
+    "in a gas the particles have big gaps so you",
+    "can push them together. in a solid they are",
+    "tightly packed so there is no room"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the space between particles to explain both the gas and the solid.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "In summer England is on the side that is",
+    "angled at the Sun, so the rays come down",
+    "steeper and dont get spread over as much",
+    "ground.",
+    "One lap of the sun = a year, one turn = a",
+    "day."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "R1",
+    "R2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how the angle of the rays changes the area of ground they cover.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Wind is renewable and that means it wont run",
+    "out. It is better because it makes no carbon",
+    "dioxide and that is really important for our",
+    "planet. A disadvantage is that they are",
+    "noisy."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "A1",
+    "R1",
+    "A2",
+    "A3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You said clearly what renewable means.",
+   "what_changed": "You said the climate point is important, and named a drawback, but did not follow either one through to what it causes.",
+   "hint": "What happens to the planet because of that gas, and how would the drawback affect people in the village?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are clearly set out with units, and you explain echoes, particles and seasons with good detail.",
+  "work_on": "When a question asks why something matters, say what it actually causes or does.",
+  "pattern": null
+ }
+}

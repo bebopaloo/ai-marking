@@ -1,0 +1,142 @@
+{
+ "pupil_id": "c03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Karim is a chatty person. Léa doesn't really",
+    "talk much. Karim likes Léa a lot, they are",
+    "good friends."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You described what Karim is like accurately.",
+   "what_changed": "You said that Léa does not talk much and that Karim likes her, but not why for either.",
+   "hint": "Which French words come after « parce qu' » and « car », and what do they tell you?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "He picks spring over summer coz summer is",
+    "boiling, way too hot. Sunday = sunshine",
+    "(Saturday it rained)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the season, a clear reason and Sunday's weather.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "J'ai mal à la tête.",
+    "She can't play as she has done something to",
+    "her arm."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "Your French sentence is accurate, with both accents.",
+   "what_changed": "In part (b), « done something » does not say exactly what happened to her arm.",
+   "hint": "What does the word « cassé » tell you about Nina's arm?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Bonjour madame! Je voudrais un litre de lait",
+    "et un kilo de pommes, s'il vous plaît. Merci!"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote an accurate and very polite request.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Nous avons visiter un château.",
+    "He was disappointed because it was closed."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote « a castle » correctly in French.",
+   "what_changed": "The verb after « avons » was left in the wrong form. In part (b), you used « it » without saying what was closed.",
+   "hint": "What form does a verb need after « avons » when you talk about the past?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Can you start by finding the job word in the sentence about Sami?"
+  }
+ ],
+ "summary": {
+  "did_well": "You wrote polite, accurate French at the market and understood the weather reading well.",
+  "work_on": "Practise giving the exact cause in 'why' answers, and check the verb form in past tense sentences.",
+  "pattern": {
+   "text": "Answers that need a cause or exact detail leave it out or use general words such as 'it' and 'something'.",
+   "question_ids": [
+    "q1",
+    "q3",
+    "q5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "x - 4 = -9",
+    "x = -5",
+    "-3 x -9 = 27 which is 27"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You put your value back into the left side and compared the result with 27.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "sqrt 64 = 8",
+    "cube root = -4",
+    "-4 x -4 = -16, -16 x -4 = -64"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You found both roots and tried to show why by multiplying step by step.",
+   "what_changed": "A sign went wrong partway through your multiplying on the last line.",
+   "hint": "What sign do you get when you multiply two negative numbers together?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "sale price £51 (you save £9 which is quite good)",
+    "multiplier = 0.85",
+    "if you did x 0.15 you would only get the £9 not",
+    "what you pay"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You clearly explained the difference between the amount taken off and the amount you pay.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "21 - 4n",
+    "21 - 4n = -50",
+    "4n = -71",
+    "n = -17.75 so yes if you go backwards"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You wrote a correct nth term and set up an equation to test −50.",
+   "what_changed": "A sign changed when you rearranged your equation, and this led to your decision.",
+   "hint": "If you check each side of your equation after moving the terms, do the signs still balance?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "not red is blue + green = 5 out of 10",
+    "blue is 3 out of 10 (green is 2/10)",
+    "the 3 blue and the 7 others make up the whole",
+    "bag, no counter is missed or counted twice"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that every counter is included once, with none missed or counted twice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "half the fuel is 11 km for each way.",
+    "from -3 to 5 is 8 steps. from 2 to -4 is 6 steps.",
+    "its the 3 4 5 triangle times 2, but check: 8x8 +",
+    "6x6 = 100, so the slanty line is 10. 10 is under",
+    "11 so it gets there and home"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "F1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared one way with half the fuel, and checked your triangle idea with squares.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear reasons, and your distance working was checked carefully.",
+  "work_on": "Practise keeping track of signs when you multiply negatives and rearrange equations.",
+  "pattern": null
+ }
+}

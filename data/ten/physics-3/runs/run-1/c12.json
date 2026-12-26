@@ -1,0 +1,169 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "More current, more turns. you can switch it off to drop",
+    "the scrap"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked switching the magnet off to what happens to the scrap.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its not 255 because the clap goes to the wall and then",
+    "returns to her, so it goes double. Echos are just",
+    "reflected sound.",
+    "speed = 340 m/s (510 m in 1.5 s)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the whole journey of the sound and gave a unit with your speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Work is 200 x 3 which is 600 energy things."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You chose the right two numbers to multiply for the work done.",
+   "what_changed": "After your number, the words do not name a unit, and the answer stops before the second part of the question.",
+   "hint": "What is the proper name of the unit for work, and what else does the question ask you to find?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "2.7 g/cm3",
+    "gas particles far apart, solid ones already touching"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared how the particles are spaced in a gas and in a solid.",
+   "what_changed": null,
+   "hint": "How could you write out the calculation so that someone can see how you got your density?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "England is tilted towards the sun in June so the days are",
+    "longer. The orbit takes a year. It spins once every",
+    "month."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You said which way England is tilted in June and what that does to the days.",
+   "what_changed": "The time you gave for one spin of the Earth is not right.",
+   "hint": "What do you see happen each time the Earth turns round once on its axis?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The Wind one is renewable because it cant run out. It is",
+    "good as it has no carbon dioxide which makes a hole in",
+    "the ozone layer. It is not reliable, if there is no wind",
+    "the lights go off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "R1",
+    "A2",
+    "A3",
+    "R3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "R3",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You showed what a lack of wind would mean for people: the lights go off.",
+   "what_changed": "The explanation of why carbon dioxide matters links it to the wrong problem in the atmosphere.",
+   "hint": "What does carbon dioxide do to the heat around the Earth?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain causes well, such as why an echo travels further and why June days are longer. You know how particles are spaced in gases and solids.",
+  "work_on": "Name units with their proper scientific words and answer every part of a question. Check what carbon dioxide does in the atmosphere.",
+  "pattern": null
+ }
+}

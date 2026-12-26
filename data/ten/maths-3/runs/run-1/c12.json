@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - 20 = -2",
+    "p squared is positive because -3 x -3 is a minus times a",
+    "minus which is a plus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You explained clearly why the square of a negative number comes out positive.",
+   "what_changed": "A sign was lost in your third line, when you brought your two parts together.",
+   "hint": "How does your third line compare with the sign you found in your second line?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "= 3x(2x + 5)",
+    "then I do 3x times 2x which is 6x² and 3x times -5 which",
+    "is -15x if thats what I started with then im right"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You explained well how to check by multiplying each term in the bracket.",
+   "what_changed": "A sign inside the bracket in your first line does not match the check you described.",
+   "hint": "If you multiply out exactly what you wrote in your first line, do you get the question back?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3/7 of 84 = 36",
+    "36 ÷ 4 = 9",
+    "9 junior girls"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You found the number of juniors and labelled the number of girls correctly.",
+   "what_changed": "Your answer stops after one of the two groups the question asks about.",
+   "hint": "Which other group does the question ask you to count?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "x < -3",
+    "-3 gives 11 and 11 isnt more than 11"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the solution and explained clearly why the boundary value does not count.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "in order the middle one is 0 thats the median. from -4 up",
+    "to 8 is 12 steps so range 12. the mode is right at the",
+    "bottom of the list, 5 of the 7 days were warmer than it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the median and range in your own words and compared the mode with the other days.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "18 / 1.5 = 12km/h",
+    "18 / 15 = 1.2 so 72 minutes",
+    "home at 12:17",
+    "Sam was faster on the way back because the number for",
+    "it is bigger"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "M1",
+    "A1",
+    "M2",
+    "A2",
+    "A3"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 4,
+   "went_well": "You worked out the speed, the time for the journey home and the arrival time correctly.",
+   "what_changed": "Your explanation does not say which numbers you are comparing.",
+   "hint": "Which two values, with their units, could you put side by side to support your choice?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed good understanding of inequalities, averages and speed.",
+  "work_on": "Practise keeping signs when you move from one line to the next, and finishing every part with exact details.",
+  "pattern": null
+ }
+}

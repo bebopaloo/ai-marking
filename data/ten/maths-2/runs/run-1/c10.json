@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "i shared 27 by -3, so the bracket has to be -9. 4",
+    "more than -9 is -5. so x is -5. if i take 4 off -5",
+    "and times by -3 i land on 27 again, thats the",
+    "number we wanted so it fits"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each step in words and checked that your value gives the number you wanted.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "square root of 64 is 8",
+    "cube root of -64 is -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You worked out both roots and wrote clearly which is which.",
+   "what_changed": "The question also asks you to explain the sign, and that part is not there yet.",
+   "hint": "What happens to the sign each time you multiply by another negative number?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10% is 6 and 5% is 3 so 9 off, 60 - 9 = 51",
+    "multiplier 0.85",
+    "because 100 take away 15 is 85, that is the share",
+    "you keep"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built up the percentage in easy parts and explained what share you keep.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "nth term = -4n + 21",
+    "no becuse it gos -43, -47, -51 so it jumps strait",
+    "past -50"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You listed the terms on each side of −50 to back up your decision.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "blue 30%, not red 50%",
+    "you cant pick one that is neither, something from",
+    "those two is certain to happen and certain is 1"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that one of the two must happen, and linked certain to 1.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "8 and 6",
+    "64 + 36 = 100",
+    "root = 10",
+    "20 < 22 yes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "F1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each step in order and compared the two distances to reach your decision.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You showed strong working and clear reasons, especially for the sequence and probability questions.",
+  "work_on": "When a question asks you to explain why, check that you have written the reason.",
+  "pattern": null
+ }
+}

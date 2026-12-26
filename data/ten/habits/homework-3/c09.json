@@ -1,0 +1,20 @@
+{
+ "record": "r369",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "General words replace the exact word or detail",
+   "text": "Several answers that lost marks use phrases such as \"stuff\", \"the other one\", \"just better\" or \"different\" where an exact name or effect is needed. This shows in chemistry, biology, geography, religious studies and computer science.",
+   "mistakes": ["vague"],
+   "evidence": [
+    {"subject": "chemistry-3", "question_id": "q4", "note": "'It is more reactive than the other one' names neither metal."},
+    {"subject": "biology-3", "question_id": "q2", "note": "'The stuff moves into the raisin' does not name water."},
+    {"subject": "geography-3", "question_id": "q2", "note": "Flat land is used because 'its just better'."},
+    {"subject": "religious-studies-3", "question_id": "q6", "note": "Reason given as 'stuff that could happen'."},
+    {"subject": "computer-science-3", "question_id": "q3", "note": "Unarmed alarm 'will be different', with no result stated."},
+    {"subject": "computer-science-3", "question_id": "q4", "note": "Decision shape called 'the pointy shape one'."}
+   ],
+   "try_next": "Ask the pupil to circle \"stuff\", \"one\" or \"better\" and write the exact word above each."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "compound",
+    "you've got 2 kinds of atom stuck to each",
+    "other by chemical bonds so it isnt just one",
+    "element",
+    "2 H and 1 O so thats three altogether"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that different kinds of atom are held by chemical bonds, and counted them clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Lithium, sodium, potassium: the most",
+    "reactive is potassium.",
+    "For group 7 it goes more reactive down",
+    "the group, and group 1 is the one that",
+    "goes less reactive."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You correctly picked the most reactive of the three Group 1 metals.",
+   "what_changed": "When you described the trends, the patterns for the two groups changed places.",
+   "hint": "How does your choice of the most reactive Group 1 metal, and where it sits in the group, help you check each trend?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It is dangerous because carbon monoxide",
+    "gets made, it stops your red blood cells",
+    "carrying oxygen and you cant even smell",
+    "it. The two products of complete burning",
+    "are water vapour and carbon dioxide."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained exactly what the gas does to your red blood cells, and named both products.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The change is -6 °C. This is an endothermic",
+    "reaction as heat energy is taken in from",
+    "the surroundings, like in a sports ice pack."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the reaction type to energy from the surroundings and gave a real example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Sodium cloride",
+    "The ph increses becuase the alkali is",
+    "nutralising the acid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the salt, gave the direction of the pH change and explained why.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Plants breathed out oxygen.",
+    "Carbon dioxide dissolved in the sea.",
+    "The most common gas is nitrogen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B4"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B4",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named a source of the oxygen, one way carbon dioxide decreased and the most common gas.",
+   "what_changed": "You described the oxygen as coming from breathing, which is not the process that added it. Some things the question asks for are also missing.",
+   "hint": "What process do plants use to make food, and have you answered every number the question asks for?"
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear and accurate answers about compounds, burning, temperature changes and neutralisation.",
+  "work_on": "Practise the reactivity trends in different groups, use the science names for processes and check that you answer every part.",
+  "pattern": null
+ }
+}

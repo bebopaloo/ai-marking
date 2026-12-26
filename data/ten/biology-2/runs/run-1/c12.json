@@ -1,0 +1,164 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "diaphragm goes down and there is more space in the",
+    "chest. this changes the pressure so the air has to",
+    "come in"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You described the movement of the diaphragm and what happens to the space in the chest.",
+   "what_changed": "When you got to the pressure, you said that something happens to it but not exactly what.",
+   "hint": "What exactly happens to the pressure inside the chest when there is more space?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The biceps is the one that contracts when you bend",
+    "it. Muscles need to be in pairs because each muscle",
+    "pushes the bone one way and pulls it the other."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You named the muscle that contracts when the arm bends.",
+   "what_changed": "One of the muscles the question asks for is missing, and the reason for pairs uses a wrong idea about what muscles can do.",
+   "hint": "Which other muscle does the question ask you to name, and in which directions can a muscle really move a bone by itself?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "pollination, fertilisation, seed"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both processes in the right order and said what the ovule becomes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "It makes the messages going round your brain",
+    "sluggish. so if a kid runs into the road it is ages",
+    "before your foot hits the brake. Drinking for years",
+    "can wreck your heart."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your example of a child in the road shows clearly why the delay is dangerous.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "starch to sugar. its denatured"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both substances and used the right science word for what boiling does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Space and mates. The greys hunt and eat the red",
+    "squirrels so there are less reds and less are born.",
+    "The hawks will go down because they have lost their",
+    "food."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F2",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave two good things that animals compete for and explained what happens to the hawks and why.",
+   "what_changed": "Your reason for the fall in red squirrels uses an idea about how the two kinds affect each other that is not right.",
+   "hint": "What do both kinds of squirrel need from the wood that the greys might be better at getting?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know many key science words and your driving example was very clear.",
+  "work_on": "Answer every part of a question, and say exactly how something changes.",
+  "pattern": null
+ }
+}

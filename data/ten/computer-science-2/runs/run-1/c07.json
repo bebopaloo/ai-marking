@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "binary: 10100010",
+    "hexadecimal: 2A",
+    "because it saves memory in the computer"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 2,
+   "went_well": "You added the two binary numbers correctly.",
+   "what_changed": "The order went wrong when you wrote the hexadecimal. Your reason is about the computer, but the question asks why programmers write it this way.",
+   "hint": "Which group of four bits gives the digit on the left, and who has to read the number?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "new line is if score > 49:",
+    "it printed fail before as 50 > 50 is false",
+    "(they are equal). else is what runs when",
+    "its false"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the two values are equal and linked this to the else part running.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "4 is what len gives and fish is what",
+    "pets[2] gives.",
+    "the index goes 0,1,2,3 so number 2 is",
+    "third. rat gets put on the end"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked each output to its line of code and listed the index numbers.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "binary search",
+    "linear search",
+    "binary search sorts the list as it goes so",
+    "if its already sorted it doesnt crash"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You named both searches correctly.",
+   "what_changed": "The explanation changed direction when you described what binary search does to the list while it runs.",
+   "hint": "After binary search looks at the middle item, what can the order of the list tell it?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "clock speed is how many cycles happen in a",
+    "second so a higher one gets through more",
+    "instructions in the same time.",
+    "control unit = signals",
+    "ALU = maths (it does logic too)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what clock speed measures and then linked it to how much gets done in the same time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "A school has to only collect what it needs",
+    "and let you see what it has on you.",
+    "The game one is the Copyright, Designs",
+    "and Patents Act as Sam has no right from",
+    "the company to make copies.",
+    "The password one is Computer Misuse Act",
+    "1990. it is unauthorised access even if",
+    "nothing gets changed."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 7
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both laws in full, explained each one and gave two different data rules.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the names of the laws, the CPU parts and the searches, and you explain Python code clearly.",
+  "work_on": "Practise turning binary into hexadecimal, and explaining how binary search uses a sorted list.",
+  "pattern": null
+ }
+}

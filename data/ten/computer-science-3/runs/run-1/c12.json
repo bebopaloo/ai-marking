@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "100 bytes. 8 bits means more bits for every pixel so more",
+    "data"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You explained that more bits for every pixel means more data.",
+   "what_changed": null,
+   "hint": "Which steps could you write down to show how you got your number of bytes?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "price and number are the parameters (the empty boxes in",
+    "the def line). 4 and 6 are the arguments that get put in",
+    "them on the screen you see twenty five"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the difference between parameters and arguments in your own words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "yes it's armed and one of them (window) is open which is",
+    "enough for OR. not armed = no alarm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both parts of the reason and covered what happens when it is not armed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "step 4 is a decision box. n goes 1 3 5 7 and then 9 which",
+    "stops it. step 2 happens 4 times and the total at the",
+    "end is 16. the start and end are ovals"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You followed the value of n through the loop to see when it stops.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "GRJ. it is easy to break as everyone knows the shift is",
+    "always 3 in every caesar cipher so there is no key at all"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You encrypted the word correctly.",
+   "what_changed": "Your explanation rests on a belief about the shift that does not hold for this kind of cipher.",
+   "hint": "If someone chose a different shift, how could a stranger still find the message?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Marks come back faster so pupils get feedback sooner.",
+    "Risk: unfair marks as it copies any bias teachers had in",
+    "the old marking. Teachers check some marks because a",
+    "person can spot unfair ones and change them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 3
+    },
+    {
+     "code": "M2",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a benefit, a risk and a way to reduce it, each with a clear reason.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You trace programs and logic accurately and explain the AI question clearly.",
+  "work_on": "Practise explaining what makes a cipher weak, and write down your steps in calculations.",
+  "pattern": null
+ }
+}

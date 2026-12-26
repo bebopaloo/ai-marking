@@ -1,0 +1,29 @@
+{
+ "record": "r458",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Puts paired things the wrong way round",
+   "text": "In many subjects, the answers have the right items but exchange their places, such as two names, two days, two verbs, or cause and effect. This happens in languages, geography, computer science, history, chemistry and biology.",
+   "mistakes": ["swap"],
+   "evidence": [
+    {"subject": "geography", "question_id": "q5", "note": "Country X and country Y changed places when using the GNI figures."},
+    {"subject": "french", "question_id": "q6", "note": "Explains the near future with the description of a different tense."},
+    {"subject": "spanish", "question_id": "q4", "note": "Ana and Luis are matched to the wrong times."},
+    {"subject": "computer-science", "question_id": "q3", "note": "The two search checks are given in reverse order."},
+    {"subject": "chemistry-2", "question_id": "q5", "note": "Starting solution and added solution change roles in the pH description."},
+    {"subject": "biology-2", "question_id": "q4", "note": "Cause and effect are reversed for slow reactions and the nervous system."},
+    {"subject": "history-2", "question_id": "q3", "note": "Spanish and English change places over the fire ships."},
+    {"subject": "geography-2", "question_id": "q4", "note": "Reasons for town and forest are attached to the wrong places."},
+    {"subject": "geography-2", "question_id": "q5", "note": "Grid reference order is reversed, and the unit conversion goes the wrong way."},
+    {"subject": "spanish-2", "question_id": "q1", "note": "The two verbs are in each other's places."},
+    {"subject": "spanish-2", "question_id": "q3", "note": "The two verbs are in each other's places."},
+    {"subject": "computer-science-2", "question_id": "q3", "note": "The two outputs are in the wrong order."},
+    {"subject": "computer-science-2", "question_id": "q6", "note": "The two laws are matched to the wrong acts."},
+    {"subject": "french-3", "question_id": "q3", "note": "Cause and result change places around « because »."},
+    {"subject": "spanish-3", "question_id": "q2", "note": "Weather details are attached to the wrong days."}
+   ],
+   "try_next": "Before writing, ask for a two-column pairing of each item with its partner, then check the answer against it."
+  }
+ ]
+}

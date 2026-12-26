@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "first floor, next to the dining room. they",
+    "prefer the bedroom to the kitchen"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You found the correct floor from the French text.",
+   "what_changed": "The room next to the bedroom was understood as a different room. Your lines also do not say why the writer likes the bedroom more.",
+   "hint": "What does the word 'bains' in the French text remind you of?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Il y a une bibliothèque dans ma ville, mais il",
+    "n'y a pas de piscine. That is sad because I",
+    "like swimming."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote both halves correctly, with the accent and the negative.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je me lève à sept temps et puis mon frère",
+    "douche"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You wrote 'I get up' correctly, with the accent.",
+   "what_changed": "The word used for the clock time does not fit here, and the verb about your brother is missing a small part.",
+   "hint": "Which French word do you use when you tell the time on a clock?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Je porte une chemise blanche.",
+    "The shirt is a 'she' word in French, so white",
+    "gets the girl ending. che on the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote an accurate sentence and explained why the colour changes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "samedi, je suis allée au cinéma avec Lucie.",
+    "nous avons regardé un film!!",
+    "(it was good)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You formed both past tense verbs correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Je vais visiter l'Espagne parce que j'adore le",
+    "soleil.",
+    "The sister is going to work in a shop. Sam",
+    "wants to be a doctor so that is why they are",
+    "picking science, starting next year."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "D1",
+     "line": 1
+    },
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You understood Sam's plans fully and wrote your French sentence accurately.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You handle negatives, past tense verbs and adjective endings well.",
+  "work_on": "Practise words for rooms in the house and the phrases for telling the time and daily routine.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "20x10=200 pixles",
+    "200x4=800 bits",
+    "800 divided by 8 = 100 bytes",
+    "it gets biger because every pixle has to save",
+    "8 bits not 4 so theres more bits all together"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out every step of your calculation and gave a clear reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The parameters are cost and total. The",
+    "function gives back 24 and then the 1 is",
+    "added on so it prints 25"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You showed how the program gets to the number it prints.",
+   "what_changed": "The names you chose as parameters are not the ones the function takes in, and the question also asks about arguments.",
+   "hint": "Which names sit inside the brackets on the def line, and what is put there when the function is called?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "it will beep. AND means the alarm has to be",
+    "switched on which it is. then for the other",
+    "part just one way in being open will do and",
+    "the window is. switch it off (unarmed) and it",
+    "stays quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each part of the logic clearly, including what happens when it is switched off.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The output is 4 and step 2 runs 16 times.",
+    "Step 4 is a choice so it is a square shape"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You saw that step 4 is where a choice is made.",
+   "what_changed": "The numbers for the output and for the count of runs have ended up in each other's places, and the shape does not match a choice.",
+   "hint": "Which of your two numbers is a running total, and which counts the trips round the loop?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "GRJ. only 25 keys so you can just try all of",
+    "them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear weakness and said how someone could use it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "good: everyone gets judged the same way",
+    "even late on friday when a teacher is tired",
+    "thats better for pupils.",
+    "bad: say the teachers used to give neat",
+    "writers more marks. the computer picks up",
+    "that habit and messy people lose out.",
+    "fix: hide the handwriting and type everything",
+    "before it learns. then it cant tell who was",
+    "neat so it cant reward it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "R2",
+     "line": 5
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "M2",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a clear example of a marking habit and showed how your fix stops it.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You gave strong explanations for file size, the alarm logic, the cipher and AI marking.",
+  "work_on": "Practise the words used for parts of a function, trace loops step by step, and learn the flowchart shapes.",
+  "pattern": null
+ }
+}

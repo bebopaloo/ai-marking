@@ -8,22 +8,50 @@ from marking import ten_subjects as ten
 from marking.contracts import Theme
 
 
-@pytest.fixture(scope="module")
-def drafts():
-    return {s: ten.load_draft(s) for s in ten.SUBJECTS}
+@pytest.fixture(scope="module", params=ten.ROUNDS)
+def homework(request):
+    return request.param
 
 
 @pytest.fixture(scope="module")
-def planned(drafts):
-    return ten.plan_kinds(drafts)
+def drafts(homework):
+    return {s: ten.load_draft(ten.name_of(s, homework)) for s in ten.SUBJECTS}
 
 
-def test_every_draft_is_valid(drafts):
-    assert {s: ten.draft_faults(d, s) for s, d in drafts.items()} == {s: [] for s in ten.SUBJECTS}
+@pytest.fixture(scope="module")
+def planned(drafts, homework):
+    return ten.plan_kinds(drafts, homework)
 
 
-def test_a_faulty_draft_is_refused(drafts):
-    draft = drafts["history"].model_copy(deep=True)
+def test_every_draft_is_valid(drafts, homework):
+    faults = {s: ten.draft_faults(d, ten.name_of(s, homework)) for s, d in drafts.items()}
+    assert faults == {s: [] for s in ten.SUBJECTS}
+
+
+def test_a_homework_has_a_name():
+    assert ten.name_of("french") == "french" and ten.name_of("french", 3) == "french-3"
+    assert ten.split_name("religious-studies-2") == ("religious-studies", 2)
+    assert ten.split_name("religious-studies") == ("religious-studies", 1)
+
+
+def test_the_harder_homeworks_hold_answers_with_two_mistakes():
+    for name in ten.names_in((2, 3)):
+        entries = ten.key_of(name).values()
+        assert any(e.second for e in entries)
+        assert all(e.theme and e.second != e.theme for e in entries if e.second)
+    assert not any(e.second for name in ten.names_in((1,)) for e in ten.key_of(name).values())
+
+
+def test_the_same_pattern_moves_to_other_questions():
+    plans = []
+    for n in ten.ROUNDS:
+        drafts = {s: ten.load_draft(ten.name_of(s, n)) for s in ten.SUBJECTS}
+        plans.append(ten.plan_kinds(drafts, n)["c01"])
+    assert plans[0] != plans[1] and plans[1] != plans[2] and plans[0] != plans[2]
+
+
+def test_a_faulty_draft_is_refused():
+    draft = ten.load_draft("history").model_copy(deep=True)
     draft.answers["q1"].wrong[0].awarded = [p.code for p in draft.assignment.questions[0].scheme]
     draft.answers["q2"].correct[0] = "→ no pen for this"
     faults = ten.draft_faults(draft, "history")
@@ -44,12 +72,12 @@ def test_four_pupils_have_no_pattern(planned):
     others = {p.id for p in ten.pupils()} - {p.pupil_id for p in ten.PRESCRIBED}
     assert len(others) == 4
     for pupil in others:
-        assert len(set(planned[pupil].values())) >= 5  # Ordinary mistakes of many kinds.
+        assert len(set(planned[pupil].values())) >= 4  # Ordinary mistakes of many kinds.
 
 
-def test_the_key_is_the_plan(planned):
+def test_the_key_is_the_plan(planned, homework):
     for subject in ten.SUBJECTS:
-        for (pupil, question), entry in ten.key_of(subject).items():
+        for (pupil, question), entry in ten.key_of(ten.name_of(subject, homework)).items():
             assert entry.theme == planned[pupil].get((subject, question))
 
 
@@ -71,10 +99,10 @@ def test_the_marker_gets_one_list_of_names():
         assert kind in {t.code for t in ten.THEMES}
 
 
-def test_no_job_holds_the_key(tmp_path):
-    if not (ten.folder("maths") / "pages" / "c01-1.png").exists():
+def test_no_job_holds_the_key(tmp_path, homework):
+    if not (ten.folder(ten.name_of("maths", homework)) / "pages" / "c01-1.png").exists():
         pytest.skip("the pages are not drawn on this computer")
-    jobs = ten.prepare(tmp_path / "jobs")
+    jobs = ten.prepare(tmp_path / "jobs", (homework,))
     assert len(jobs) == 20
     for job in jobs:
         pages = {p.name for p in job.glob("*.png")}

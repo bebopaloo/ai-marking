@@ -1,0 +1,21 @@
+{
+ "record": "r425",
+ "model": "Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Leaves out one part of multi-part questions",
+   "text": "In maths, chemistry, biology, history and geography, several answers cover one part of the question and leave another part, name or explanation unanswered.",
+   "mistakes": ["half_answer", "no_reason", "vague"],
+   "evidence": [
+    {"subject": "maths-2", "question_id": "q2", "note": "Gives both roots but no explanation of the negative cube root."},
+    {"subject": "chemistry-2", "question_id": "q1", "note": "Does not say how many atoms are in a molecule."},
+    {"subject": "biology-2", "question_id": "q2", "note": "Names the biceps but not the muscle that relaxes."},
+    {"subject": "history-2", "question_id": "q1", "note": "Does not say what Magna Carta said about the king and law."},
+    {"subject": "history-2", "question_id": "q2", "note": "Names King Richard II but not the rebel leader."},
+    {"subject": "history-2", "question_id": "q4", "note": "Names both sides but gives no reason for the quarrel."},
+    {"subject": "geography-2", "question_id": "q2", "note": "Covers drip tips but not buttress roots."}
+   ],
+   "try_next": "Ask the pupil to underline each thing the question asks for and tick each one after answering."
+  }
+ ]
+}

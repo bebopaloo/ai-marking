@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The king then sealed it because the barons were",
+    "cross about the high taxes."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a clear reason why the barons were angry.",
+   "what_changed": "You wrote \"The king\" without saying which one. The part about the king and the law is also missing.",
+   "hint": "Which king was this, and what did the charter say about whether the law applied to him?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "People were angry because a poor farmer paid just",
+    "as much as a rich lord. The king who met them was",
+    "Richard II."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why the tax was unfair and named the king.",
+   "what_changed": "One of the two people the question asks you to name is missing.",
+   "hint": "Who was at the front of the rebels when they met the king?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "1588. the captains got so worried about catching",
+    "fire that they chopped the ropes holding them in",
+    "place and drifted off. after that they werent in the",
+    "right place to pick up the army from the netherlands"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in your own words what the Spanish did and why it spoiled their plan.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The people who fought for the king were cavaliers",
+    "and the people for Parliament were Roundheads."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You named both sides correctly.",
+   "what_changed": "Your answer stops after the two names, but the question also asks about the quarrel.",
+   "hint": "What did Charles do that Parliament was unhappy about?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "in 1807 they stoped the buying and selling of slaves",
+    "and in 1833 slavry its self was banned in the empire.",
+    "the revolts showed people that slaves realy wanted to",
+    "be free"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said exactly what each Act ended and explained what the revolts showed people.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "In 1928 women finally got equal voting. Before that",
+    "in 1918 it was only women over 30 (with property).",
+    "The suffragettes, led by Pankhurst, chained",
+    "themselves to railings and went on hunger strike.",
+    "While Fawcetts suffragists wrote to MPs. The war was",
+    "a big reason because women worked in factories",
+    "making shells so people could see they deserved a",
+    "say."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 5
+    },
+    {
+     "code": "F2",
+     "line": 3
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used detailed examples for both groups and explained how war work changed views.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain reasons well, and your answers about slavery and votes for women were detailed and accurate.",
+  "work_on": "Before you move on, check each part of the question has its own answer, and name people instead of using titles.",
+  "pattern": {
+   "text": "Three answers leave out a part the question asks for: the king's name and the law point, the rebel leader, and the reason for the quarrel.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q4"
+   ]
+  }
+ }
+}

@@ -1,0 +1,5086 @@
+{
+ "assignment": {
+  "id": "ten-maths-3",
+  "title": "Homework 3: Numbers, inequalities, averages and speed",
+  "class_name": "9T Maths",
+  "teacher": "Ms Hart",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Negative substitution",
+    "text": "p = −3 and q = −5. Work out the value of 2p² − 4q and show your working. Then explain why p² is positive although p is negative.",
+    "topic": "substitution with negative numbers",
+    "marks": 3,
+    "answer": "38. p² is −3 × −3, and a negative times a negative is positive.",
+    "worked": [
+     "p² = −3 × −3 = 9",
+     "2p² = 18",
+     "4q = 4 × −5 = −20",
+     "18 − (−20) = 38"
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "2p² = 18, seen or clearly used (for example 18 + 20). 9 alone is not enough. 36 or −18 does not earn it."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Final value 38. No follow-through: any other final value does not earn it."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Says that squaring multiplies −3 by itself AND that a negative times a negative is positive (−3 × −3 = 9, or 'minus times minus is plus'). Not enough: 'square numbers are always positive', 'two negatives make a positive' with no mention of multiplying or squaring, or 'the minus goes'."
+     }
+    ],
+    "practice": {
+     "text": "Work out 3a² when a = −2.",
+     "accepted": [
+      "12"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Factorise fully",
+    "text": "Factorise fully 6x² − 15x. Then explain how you can check that your answer is correct.",
+    "topic": "factorising",
+    "marks": 3,
+    "answer": "3x(2x − 5). Expand the brackets and see that you get 6x² − 15x.",
+    "worked": [
+     "3 and x are in both terms.",
+     "6x² ÷ 3x = 2x",
+     "−15x ÷ 3x = −5",
+     "3x(2x − 5)",
+     "Check: expand to get 6x² − 15x."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "3x written as the factor outside a bracket. 3(...) or x(...) does not earn it."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "The bracket is exactly (2x − 5), or (2x + −5), with 3x outside. No mark for a bracket with any other factor outside."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Says to expand or multiply out the brackets (or to multiply 3x by each term inside) to get back the first expression; or to put the same number, not 0, into both and compare. Not enough: 'do it backwards', 'check it', 'times it' or 'work it out again' without saying that the brackets are multiplied out."
+     }
+    ],
+    "practice": {
+     "text": "Factorise 4y + 10. What number goes outside the bracket?",
+     "accepted": [
+      "2"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Juniors in a club",
+    "text": "A club has 84 members. 3/7 of the members are juniors. 1/4 of the juniors are girls and the rest are boys. How many junior girls and how many junior boys are there?",
+    "topic": "fractions of amounts",
+    "marks": 3,
+    "answer": "9 junior girls and 27 junior boys.",
+    "worked": [
+     "84 ÷ 7 = 12",
+     "12 × 3 = 36 juniors",
+     "36 ÷ 4 = 9 girls",
+     "36 − 9 = 27 boys"
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Finds the number of juniors: 36, or shows 84 ÷ 7 × 3 (even if the arithmetic then goes wrong)."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "9, clearly given as the number of girls. A number with no label of girls or boys does not earn it. No follow-through."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "27, clearly given as the number of boys. A number with no label of girls or boys does not earn it. No follow-through."
+     }
+    ],
+    "practice": {
+     "text": "What is 2/5 of 30?",
+     "accepted": [
+      "12"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Solving an inequality",
+    "text": "Solve the inequality 5 − 2x > 11. Then explain why x = −3 is not one of the solutions.",
+    "topic": "inequalities",
+    "marks": 3,
+    "answer": "x < −3. When x = −3, 5 − 2x is 11, which is not greater than 11.",
+    "worked": [
+     "5 − 2x > 11",
+     "−2x > 6",
+     "Divide by −2 and turn the sign: x < −3",
+     "5 − 2 × −3 = 11, and 11 is not greater than 11."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "A correct first step: −2x > 11 − 5, −2x > 6, 5 − 11 > 2x, −6 > 2x or 2x < −6 (even if later arithmetic goes wrong); or finds the boundary −3 from 5 − 2x = 11."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "x < −3 (or −3 > x). x > −3, −3 < x, x = −3 or −3 alone do not earn it."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Says that x = −3 makes 5 − 2x equal to 11, which is not greater than 11; or that −3 is not less than −3 because < does not include the number itself. Not enough: 'it does not work', 'it is on the edge', 'it is the same as it' with no mention of 11 or of equal to −3 / less than."
+     }
+    ],
+    "practice": {
+     "text": "Solve x + 4 < 1. x is less than which number?",
+     "accepted": [
+      "-3",
+      "−3",
+      "minus 3",
+      "negative 3"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Noon temperatures",
+    "text": "Noon temperatures in °C on seven days: 3, −4, 5, −1, −4, 8, 0. Work out the median and the range. The mode is −4. Explain why the mode does not show a typical temperature here.",
+    "topic": "averages from a list",
+    "marks": 3,
+    "answer": "Median 0, range 12. −4 is the lowest temperature, so most days were warmer.",
+    "worked": [
+     "In order: −4, −4, −1, 0, 3, 5, 8",
+     "Median = 0",
+     "Range = 8 − (−4) = 12",
+     "−4 is the lowest value, so it is not typical."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Median = 0, labelled as the median or given first in the order of the question."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Range = 12, as one number. '−4 to 8' is not enough."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Says that −4 is the lowest (coldest) temperature, or that most days were warmer than −4. Not enough: 'it only comes up twice', 'it is not the middle', 'it is negative', 'it is not a good average' or words about where 'it' is with no mention of lowest, coldest or warmer."
+     }
+    ],
+    "practice": {
+     "text": "Find the median of −2, 6 and 1.",
+     "accepted": [
+      "1"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Cycling to the lake",
+    "text": "Sam leaves at 09:15 and cycles 18 km to a lake in 1 hour 30 minutes. Sam rests for 20 minutes, then cycles home the same way at 15 km/h. Work out Sam's speed going there and the time Sam gets home. Was Sam faster going or coming home? Explain.",
+    "topic": "speed, distance and time",
+    "marks": 6,
+    "answer": "12 km/h going; home at 12:17; faster coming home, because 15 km/h is more than 12 km/h.",
+    "worked": [
+     "1 hour 30 minutes = 1.5 hours",
+     "18 ÷ 1.5 = 12 km/h",
+     "18 ÷ 15 = 1.2 hours = 1 hour 12 minutes",
+     "09:15 + 1 h 30 + 20 min + 1 h 12 = 12:17",
+     "15 km/h is more than 12 km/h, so faster coming home."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Uses 1.5 hours or 90 minutes correctly to find the speed going: 18 ÷ 1.5, or 18 ÷ 90 × 60. 18 ÷ 1.3 does not earn it."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Speed going = 12 km/h (12 with no unit is accepted; a wrong unit is not). It must be given as the speed going."
+     },
+     {
+      "code": "M2",
+      "marks": 1,
+      "text": "18 ÷ 15 for the time home, or 1.2 hours."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Time home = 72 minutes or 1 hour 12 minutes (seen, or shown by arrival 12:17). 1.2 hours left unchanged or changed wrongly does not earn it."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Arrives 12:17. Follow-through: also earned for a correct total of 09:15 + 90 min + 20 min + their time home, if their time home came from 18 ÷ 15."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Says which journey was faster AND compares both: 15 km/h with the speed going, or 72 minutes with 90 minutes for the same distance. Follow-through from their speed or time. Not enough: 'because 15 is faster' or 'the number is bigger' with no second value."
+     }
+    ],
+    "practice": {
+     "text": "A car travels 100 km in 2 hours. What is its speed in km/h?",
+     "accepted": [
+      "50"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "You solved the inequality, the averages question and the club question with clear working.",
+    "work_on": "Practise reading what a power applies to, checking divisions, and backing up every explanation the question asks for.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "You worked well with negative numbers, factorising and the bike journey.",
+    "work_on": "In explanations, say exactly what happens and why. Check which label belongs to each measure.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "You showed strong work with negative numbers, factorising and inequalities.",
+    "work_on": "Practise finding a fraction of an amount and finding speed from distance and time. Try every question, even if you only write a first step.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You chose correct methods and gave clear reasons in your explanations.",
+    "work_on": "Give exact details for every part a question asks for, including clock times, and write digits clearly.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You showed clear working and strong explanations across the homework.",
+    "work_on": "When you compare two things, name the values you are comparing.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "Your calculations for fractions, averages and journey times were set out well.",
+    "work_on": "In explanations, name the exact step or value that makes something true. Check which way round things go before you finish.",
+    "pattern": {
+     "text": "Written explanations stay general ('just are', 'backwards', 'just doesnt work') and do not give the mathematical detail.",
+     "question_ids": [
+      "q1",
+      "q2",
+      "q4"
+     ]
+    }
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You showed clear working and gave a reason wherever a question asked for one.",
+    "work_on": "Keep checking spelling and writing units next to speeds, so your answers are as clear as your maths.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "You reasoned very clearly about the bike journey and explained your ideas in words.",
+    "work_on": "Check each plus and minus sign when you copy, move or subtract negative numbers.",
+    "pattern": {
+     "text": "Minus signs are lost or added when working with negative terms.",
+     "question_ids": [
+      "q1",
+      "q2",
+      "q4",
+      "q5"
+     ]
+    }
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You showed clear working and gave good explanations in every question.",
+    "work_on": "When you write out a list of numbers again, check that each sign has been copied.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You showed clear working and gave good explanations for negative numbers, inequalities and averages.",
+    "work_on": "Practise checking multiplications, and answering the part that asks how to check your work.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You showed your working and your journey calculations were set out in clear steps.",
+    "work_on": "Name the exact thing you mean instead of 'them', 'it' or 'other ones', and check signs when you subtract.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You showed good understanding of inequalities, averages and speed.",
+    "work_on": "Practise keeping signs when you move from one line to the next, and finishing every part with exact details.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2p² means (2 x -3)² = (-6)² = 36",
+    "36 + 20 = 56",
+    "positive because minus times minus is plus"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly why the square of a negative number comes out positive.",
+    "what_changed": "The thinking changed in your first line, where you decided what 2p² means.",
+    "hint": "In 2p², which part does the little 2 belong to?"
+   },
+   "crop": "ten/maths-3/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.2875,
+     "w": 0.5116,
+     "h": 0.1083
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4437,
+     "w": 0.2179,
+     "h": 0.0854
+    },
+    {
+     "x": 0.075,
+     "y": 0.5813,
+     "w": 0.6616,
+     "h": 0.1167
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "3x(2x - 5)",
+    "3x because 3 and x go into both terms"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You factorised fully and said why your common factor works for both terms.",
+    "what_changed": "Your sentence explains your choice of factor, but not how to check the finished answer.",
+    "hint": "Starting from your answer, what could you do to see whether you get back to where you began?"
+   },
+   "crop": "ten/maths-3/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.2625,
+     "w": 0.1795,
+     "h": 0.1125
+    },
+    {
+     "x": 0.1018,
+     "y": 0.45,
+     "w": 0.6429,
+     "h": 0.1167
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "split 84 into 7 groups of 12, juniors get",
+    "3 groups so thats 36. halve it and halve it",
+    "again for the girls = 9. boys are three",
+    "quarters so 3 x 9 = 27"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained each step in words and labelled both of your answers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3385,
+     "w": 0.6616,
+     "h": 0.1135
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4885,
+     "w": 0.692,
+     "h": 0.0981
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6173,
+     "w": 0.6402,
+     "h": 0.1231
+    },
+    {
+     "x": 0.0938,
+     "y": 0.775,
+     "w": 0.4,
+     "h": 0.0904
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first I pretend its = so 5 - 2x = 11, x =",
+    "-3. then test -4 which gives 13, thats",
+    "bigger than 11 so the answers are",
+    "everything below -3, x<-3. -3 itself only",
+    "makes exactly 11 and we need more than",
+    "11"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the boundary, tested a value and explained clearly why the boundary itself does not count.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.287,
+     "w": 0.542,
+     "h": 0.0905
+    },
+    {
+     "x": 0.0634,
+     "y": 0.3907,
+     "w": 0.5,
+     "h": 0.1148
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5077,
+     "w": 0.4527,
+     "h": 0.1104
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6336,
+     "w": 0.55,
+     "h": 0.1148
+    },
+    {
+     "x": 0.0929,
+     "y": 0.755,
+     "w": 0.5661,
+     "h": 0.117
+    },
+    {
+     "x": 0.0804,
+     "y": 0.8985,
+     "w": 0.033,
+     "h": 0.064
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-4 -4 -1 0 3 5 8",
+    "meidan = 0",
+    "range = 8 - -4 = 12",
+    "the mode is the lowist temprature so its",
+    "not typicle"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You put the list in order first and explained why the mode is not typical.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3826,
+     "w": 0.242,
+     "h": 0.0828
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5213,
+     "w": 0.1562,
+     "h": 0.0626
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6353,
+     "w": 0.2929,
+     "h": 0.0984
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7472,
+     "w": 0.5589,
+     "h": 0.1096
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8792,
+     "w": 0.1455,
+     "h": 0.1029
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "18 ÷ 1.5 = 13 km/h",
+    "18 ÷ 15 = 1.2 = 72 min",
+    "home at 12:17",
+    "faster on the way home, no reason needed",
+    "its obvious"
+   ],
+   "theme": "slip",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You turned the time for the journey home into minutes and found the arrival time correctly.",
+    "what_changed": "The division in your first line went wrong, and your last part gives a choice without comparing any values.",
+    "hint": "How could you use multiplication to test the result of your first division?"
+   },
+   "crop": "ten/maths-3/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3765,
+     "w": 0.3304,
+     "h": 0.0812
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5026,
+     "w": 0.4089,
+     "h": 0.0829
+    },
+    {
+     "x": 0.0964,
+     "y": 0.6149,
+     "w": 0.2393,
+     "h": 0.095
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7409,
+     "w": 0.692,
+     "h": 0.1174
+    },
+    {
+     "x": 0.0741,
+     "y": 0.8808,
+     "w": 0.1759,
+     "h": 0.076
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "p sqared is -3 x -3 = 9",
+    "9 x 2 = 18",
+    "-4 x -5 = 20",
+    "18 + 20 = 38",
+    "its positive becudse a negitive times a",
+    "negitive makes a positive"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed every step and linked your reason to multiplying two negative numbers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.2305,
+     "w": 0.3973,
+     "h": 0.1115
+    },
+    {
+     "x": 0.0991,
+     "y": 0.368,
+     "w": 0.167,
+     "h": 0.0985
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4907,
+     "w": 0.208,
+     "h": 0.0892
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6245,
+     "w": 0.2036,
+     "h": 0.1041
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7398,
+     "w": 0.6089,
+     "h": 0.1041
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8717,
+     "w": 0.4125,
+     "h": 0.1097
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "3x(2x - 5)",
+    "to check you multiply the brakets out again",
+    "and you should get 6x² - 15x"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You said exactly how to check and what you should get back.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3033,
+     "w": 0.1571,
+     "h": 0.1374
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5071,
+     "w": 0.6679,
+     "h": 0.1588
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6469,
+     "w": 0.4634,
+     "h": 0.1517
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "boys = 27",
+    "girls = 9",
+    "because 3/7 of 84 is 36 and a quarter of",
+    "that is 9. the other 48 members are not",
+    "juniors"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You labelled both groups and explained where the number of juniors came from.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3385,
+     "w": 0.1518,
+     "h": 0.0904
+    },
+    {
+     "x": 0.0902,
+     "y": 0.4673,
+     "w": 0.1321,
+     "h": 0.1192
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6,
+     "w": 0.7205,
+     "h": 0.1192
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7385,
+     "w": 0.6723,
+     "h": 0.1269
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8923,
+     "w": 0.1143,
+     "h": 0.0808
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5 - 2x > 11",
+    "-2x > 6",
+    "x < -3",
+    "-3 isnt a solution because when you try it, it",
+    "doesnt work"
+   ],
+   "theme": "vague",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You solved the inequality correctly and turned the sign when you divided by a negative number.",
+    "what_changed": "Your reason says it 'doesnt work' but does not say what happens when you try it.",
+    "hint": "When you put that value into the left side, what do you get and how does it compare with the right side?"
+   },
+   "crop": "ten/maths-3/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.2936,
+     "w": 0.1607,
+     "h": 0.1032
+    },
+    {
+     "x": 0.0696,
+     "y": 0.445,
+     "w": 0.1152,
+     "h": 0.1032
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5872,
+     "w": 0.1054,
+     "h": 0.1216
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6858,
+     "w": 0.7205,
+     "h": 0.195
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8509,
+     "w": 0.1812,
+     "h": 0.1216
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "median = 12",
+    "range = 0",
+    "mode isnt typical because its just not a",
+    "good one"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": null,
+    "what_changed": "The two measures have been given each other's labels. Your reason also does not say what makes the mode unusual.",
+    "hint": "Which of these measures is about the middle of the ordered list, and which is about how spread out it is?"
+   },
+   "crop": "ten/maths-3/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4141,
+     "w": 0.1848,
+     "h": 0.1012
+    },
+    {
+     "x": 0.083,
+     "y": 0.5718,
+     "w": 0.1571,
+     "h": 0.0941
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6588,
+     "w": 0.6571,
+     "h": 0.1765
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8635,
+     "w": 0.1366,
+     "h": 0.1224
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "A3",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "A1",
+     "line": 7
+    },
+    {
+     "code": "M2",
+     "line": 5
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "C1",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sam was faster on the way home. It took 72",
+    "minutes but going took 90 minutes and its",
+    "the same 18km. Also Sam had a 20 min rest",
+    "which doesnt count for speed.",
+    "72 came from 18 ÷ 15 x 60",
+    "got home 12:17",
+    "going speed 18 ÷ 1.5 = 12 km/h"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared the two journey times over the same distance and explained why the rest does not count.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3306,
+     "w": 0.6884,
+     "h": 0.1102
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4214,
+     "w": 0.6393,
+     "h": 0.1183
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5284,
+     "w": 0.6473,
+     "h": 0.0875
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6078,
+     "w": 0.458,
+     "h": 0.0989
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7034,
+     "w": 0.4,
+     "h": 0.0859
+    },
+    {
+     "x": 0.0723,
+     "y": 0.8023,
+     "w": 0.2116,
+     "h": 0.0859
+    },
+    {
+     "x": 0.0714,
+     "y": 0.9028,
+     "w": 0.4643,
+     "h": 0.0859
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is positive because when you times two",
+    "negative numbers you get a positive, and -3 x",
+    "-3 is that. Also q is negative too.",
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - -20 = 38"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the sign of the square and showed each step of your calculation clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.2389,
+     "w": 0.6045,
+     "h": 0.1105
+    },
+    {
+     "x": 0.0955,
+     "y": 0.3957,
+     "w": 0.6438,
+     "h": 0.0802
+    },
+    {
+     "x": 0.0893,
+     "y": 0.4884,
+     "w": 0.4857,
+     "h": 0.1123
+    },
+    {
+     "x": 0.092,
+     "y": 0.6381,
+     "w": 0.1464,
+     "h": 0.0713
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7594,
+     "w": 0.1982,
+     "h": 0.0802
+    },
+    {
+     "x": 0.0982,
+     "y": 0.893,
+     "w": 0.1991,
+     "h": 0.0677
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "3x(2x - 5)",
+    "expand it, the brackets I mean"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You factorised fully and named a way to check your answer.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.303,
+     "w": 0.1589,
+     "h": 0.1139
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4989,
+     "w": 0.4554,
+     "h": 0.1071
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "juniors = 84 ÷ 3 x 7 = 196",
+    "girls = 196 ÷ 4 = 49",
+    "boys = 147"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You labelled juniors, girls and boys, so your steps are easy to follow.",
+    "what_changed": "The thinking changed in your first line, where you used the two numbers of the fraction.",
+    "hint": "Can the number of juniors be bigger than the number of members in the whole club?"
+   },
+   "crop": "ten/maths-3/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.38,
+     "w": 0.3848,
+     "h": 0.1023
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5324,
+     "w": 0.2866,
+     "h": 0.1023
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6722,
+     "w": 0.167,
+     "h": 0.1127
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-2x > 6",
+    "x < -3",
+    "-3 is not a soloution becuase x has to be less",
+    "then -3 and -3 isnt less than itsself. it is",
+    "equal"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You solved the inequality and explained clearly why the boundary value is not included.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3096,
+     "w": 0.0938,
+     "h": 0.0803
+    },
+    {
+     "x": 0.083,
+     "y": 0.4518,
+     "w": 0.0938,
+     "h": 0.078
+    },
+    {
+     "x": 0.092,
+     "y": 0.5872,
+     "w": 0.65,
+     "h": 0.0986
+    },
+    {
+     "x": 0.0625,
+     "y": 0.7225,
+     "w": 0.5893,
+     "h": 0.1422
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8601,
+     "w": 0.0777,
+     "h": 0.1078
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "What could you do to the list of temperatures first to make the middle one easier to find?"
+   },
+   "crop": "ten/maths-3/crops/c03-q5.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "M2",
+     "A2",
+     "A3",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "C1",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "speed going = 18 x 1.5 = 27 km/h",
+    "time back = 18 ÷ 15 = 1.2 hours = 72 min",
+    "90 + 20 + 72 = 182 mins so home at 12:17",
+    "going was faster because 27 km/h is more",
+    "than 15 km/h"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You found the time for the journey home and the arrival time correctly.",
+    "what_changed": "The thinking changed in your first line, in how you linked distance and time to find speed.",
+    "hint": "What does a speed in km per hour tell you about one hour of the ride?"
+   },
+   "crop": "ten/maths-3/crops/c03-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3533,
+     "w": 0.4616,
+     "h": 0.0827
+    },
+    {
+     "x": 0.1,
+     "y": 0.483,
+     "w": 0.6054,
+     "h": 0.094
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5754,
+     "w": 0.6107,
+     "h": 0.081
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7099,
+     "w": 0.6054,
+     "h": 0.0875
+    },
+    {
+     "x": 0.0714,
+     "y": 0.8282,
+     "w": 0.1866,
+     "h": 0.0746
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "18 + 20 = 38",
+    "minus x minus = plus"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You handled both negative values correctly and gave a rule about multiplying two minus numbers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3021,
+     "w": 0.2116,
+     "h": 0.0729
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4521,
+     "w": 0.3036,
+     "h": 0.1083
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "= 3x(2x + -5)",
+    "then I do 3x times 2x which is 6x² and 3x",
+    "times -5 which is -15x, if thats what I",
+    "started with then im right"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You checked by multiplying the outside term by each term in the bracket, one at a time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.2729,
+     "w": 0.2125,
+     "h": 0.1
+    },
+    {
+     "x": 0.0696,
+     "y": 0.4313,
+     "w": 0.6196,
+     "h": 0.1292
+    },
+    {
+     "x": 0.0938,
+     "y": 0.5792,
+     "w": 0.5652,
+     "h": 0.1083
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7583,
+     "w": 0.3866,
+     "h": 0.1042
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "unreadable",
+    "detail": "Part of the answer is unreadable: Line 2: the second digit of the number of boys is unclear (it could be a 7 or a 0). The teacher should check it for A2."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "36 juniors",
+    "9 grls 2[?] boys"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the number of juniors first and labelled your groups.",
+    "what_changed": "One digit in your number of boys is hard to read, so your teacher will check it.",
+    "hint": "Can you write your number of boys clearly and check that your two groups fit with your number of juniors?"
+   },
+   "crop": "ten/maths-3/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3558,
+     "w": 0.1473,
+     "h": 0.0808
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4769,
+     "w": 0.2196,
+     "h": 0.1154
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "x < -3",
+    "-3 gives 11 and 11 isnt more than 11"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You put the value back into the expression to show why it does not satisfy the inequality.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3429,
+     "w": 0.0955,
+     "h": 0.1169
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5558,
+     "w": 0.5286,
+     "h": 0.1299
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "in order the middle one is 0 thats the",
+    "median, from -4 up to 8 is 12 steps so",
+    "range 12. the mode is right at the bottom",
+    "of the list, 5 of the 7 days were warmer",
+    "than it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You counted how many days were warmer than the mode, which makes your reason very clear.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3445,
+     "w": 0.5509,
+     "h": 0.0966
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5084,
+     "w": 0.5339,
+     "h": 0.105
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6303,
+     "w": 0.6089,
+     "h": 0.1029
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7332,
+     "w": 0.5982,
+     "h": 0.105
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8739,
+     "w": 0.092,
+     "h": 0.0924
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "18 ÷ 1.5 = 12",
+    "18 ÷ 15 = 1.2",
+    "Sam gets back after a while and was faster",
+    "coming home as 15 is more than 12"
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You chose the right divisions for both journeys and compared the two speeds.",
+    "what_changed": "When you wrote about Sam getting back, the answer stopped giving an exact time.",
+    "hint": "What does your result for the journey home measure, and how could you use it with the clock times?"
+   },
+   "crop": "ten/maths-3/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3501,
+     "w": 0.1973,
+     "h": 0.0729
+    },
+    {
+     "x": 0.0634,
+     "y": 0.483,
+     "w": 0.1902,
+     "h": 0.0632
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5705,
+     "w": 0.6786,
+     "h": 0.0972
+    },
+    {
+     "x": 0.0857,
+     "y": 0.718,
+     "w": 0.4723,
+     "h": 0.0762
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "squaring means the number times itself so",
+    "its -3 lots of -3, both have a minus and",
+    "when you multiply them the minuses cancel",
+    "to a plus. so you get 9, doubled is 18, then",
+    "take away -20 which is like adding 20.",
+    "answer 38"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what squaring means and why the two minus signs give a positive result.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.246,
+     "w": 0.6866,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0679,
+     "y": 0.3761,
+     "w": 0.6179,
+     "h": 0.107
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4884,
+     "w": 0.6661,
+     "h": 0.1052
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6328,
+     "w": 0.7241,
+     "h": 0.107
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7576,
+     "w": 0.6321,
+     "h": 0.1319
+    },
+    {
+     "x": 0.0643,
+     "y": 0.8895,
+     "w": 0.1643,
+     "h": 0.082
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "You can check by expanding.",
+    "3x(2x - 5)",
+    "btw 3 is the highest number that goes into",
+    "6 and 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You factorised fully, named a way to check and explained your choice of number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3121,
+     "w": 0.4393,
+     "h": 0.1276
+    },
+    {
+     "x": 0.0679,
+     "y": 0.492,
+     "w": 0.1732,
+     "h": 0.1025
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6333,
+     "w": 0.7089,
+     "h": 0.1412
+    },
+    {
+     "x": 0.0714,
+     "y": 0.836,
+     "w": 0.1402,
+     "h": 0.0888
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "split 84 into 7 groups of 12, juniors get 3",
+    "groups so thats 36. halve it and halve it",
+    "again for the girls = 9. boys are three",
+    "quarters so 3 x 9 = 27"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained each step in words and labelled both of your answers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3549,
+     "w": 0.717,
+     "h": 0.1775
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5303,
+     "w": 0.6607,
+     "h": 0.1127
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6889,
+     "w": 0.6098,
+     "h": 0.1378
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8309,
+     "w": 0.3777,
+     "h": 0.1127
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first I pretend its = so 5 - 2x = 11, x = -3.",
+    "then test -4 which gives 13, thats bigger",
+    "than 11 so the answers are everything below",
+    "-3. x<-3. -3 itself only makes exactly 11 and",
+    "we need more than 11"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the boundary, tested a value and explained clearly why the boundary itself does not count.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.304,
+     "w": 0.6455,
+     "h": 0.1401
+    },
+    {
+     "x": 0.0795,
+     "y": 0.4608,
+     "w": 0.6357,
+     "h": 0.1686
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5891,
+     "w": 0.6491,
+     "h": 0.152
+    },
+    {
+     "x": 0.0946,
+     "y": 0.7268,
+     "w": 0.6804,
+     "h": 0.1259
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8456,
+     "w": 0.3223,
+     "h": 0.1188
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "-4 -4 -1 0 3 5 8",
+    "meidan = 0",
+    "range = 8 - -4 = 12",
+    "the mode is the lowist temprature so its",
+    "not typicle"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You put the list in order first and explained why the mode is not typical.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3536,
+     "w": 0.2339,
+     "h": 0.1236
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5076,
+     "w": 0.1598,
+     "h": 0.0803
+    },
+    {
+     "x": 0.075,
+     "y": 0.6291,
+     "w": 0.2866,
+     "h": 0.0954
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7527,
+     "w": 0.6295,
+     "h": 0.141
+    },
+    {
+     "x": 0.0723,
+     "y": 0.898,
+     "w": 0.1589,
+     "h": 0.0889
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "18 / 1.5 = 12km/h",
+    "18 / 15 = 1.2 so 72 minutes",
+    "home at 12:17",
+    "Sam was faster on the way back because",
+    "the number for it is bigger"
+   ],
+   "theme": "vague",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You worked out the speed, the time for the journey home and the arrival time correctly.",
+    "what_changed": "Your explanation does not say which numbers you are comparing.",
+    "hint": "Which two values, with their units, could you put side by side to support your choice?"
+   },
+   "crop": "ten/maths-3/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3702,
+     "w": 0.2777,
+     "h": 0.0838
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4858,
+     "w": 0.4393,
+     "h": 0.0854
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6097,
+     "w": 0.2125,
+     "h": 0.0838
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7303,
+     "w": 0.667,
+     "h": 0.1039
+    },
+    {
+     "x": 0.067,
+     "y": 0.8526,
+     "w": 0.4295,
+     "h": 0.1039
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "M1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-3 x -3 = 9 and 9 x 2 = 18",
+    "-4 x -5 = 20",
+    "18 + 20 = 36",
+    "it is positive because square numbers just",
+    "are"
+   ],
+   "theme": "slip",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You worked out the squared part first and dealt with the two negative numbers in each multiplication.",
+    "what_changed": "The last addition went wrong. Your explanation also stops before saying what squaring does to a negative number.",
+    "hint": "If you add your last two numbers again, one digit at a time, what do you notice?"
+   },
+   "crop": "ten/maths-3/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.286,
+     "w": 0.4482,
+     "h": 0.106
+    },
+    {
+     "x": 0.067,
+     "y": 0.416,
+     "w": 0.2214,
+     "h": 0.094
+    },
+    {
+     "x": 0.0643,
+     "y": 0.576,
+     "w": 0.2268,
+     "h": 0.086
+    },
+    {
+     "x": 0.0768,
+     "y": 0.724,
+     "w": 0.6589,
+     "h": 0.148
+    },
+    {
+     "x": 0.0679,
+     "y": 0.9,
+     "w": 0.0545,
+     "h": 0.058
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "3x(2x - 5)",
+    "to check it you do it all backwards and see",
+    "if you get the same thing"
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You factorised the expression fully.",
+    "what_changed": "Your check says 'backwards' but does not say what you actually do to your answer.",
+    "hint": "Which operation would you carry out on the brackets when you go backwards?"
+   },
+   "crop": "ten/maths-3/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3075,
+     "w": 0.1741,
+     "h": 0.1071
+    },
+    {
+     "x": 0.092,
+     "y": 0.4738,
+     "w": 0.7116,
+     "h": 0.1276
+    },
+    {
+     "x": 0.0625,
+     "y": 0.6333,
+     "w": 0.4375,
+     "h": 0.1276
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "boys = 27",
+    "girls = 9",
+    "because 3/7 of 84 is 36 and a quarter of",
+    "that is 9. the other 48 members are not",
+    "juniors"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You labelled both groups and explained where the number of juniors came from.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3185,
+     "w": 0.1768,
+     "h": 0.1056
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4389,
+     "w": 0.1482,
+     "h": 0.1352
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6056,
+     "w": 0.7125,
+     "h": 0.1185
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7333,
+     "w": 0.6839,
+     "h": 0.1407
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8907,
+     "w": 0.1107,
+     "h": 0.0852
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "M1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-2x > 6",
+    "-3 < x",
+    "-3 isnt included because it just doesnt",
+    "work"
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "Your first step, collecting the numbers on one side, was correct.",
+    "what_changed": "When you divided to leave x on its own, the inequality ended up facing the wrong way. Your reason also does not say what goes wrong at that value.",
+    "hint": "If you try a number from your solution in the first inequality, is the statement true?"
+   },
+   "crop": "ten/maths-3/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3534,
+     "w": 0.1232,
+     "h": 0.0902
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5363,
+     "w": 0.1071,
+     "h": 0.0877
+    },
+    {
+     "x": 0.083,
+     "y": 0.6667,
+     "w": 0.7071,
+     "h": 0.1629
+    },
+    {
+     "x": 0.1,
+     "y": 0.8421,
+     "w": 0.075,
+     "h": 0.1203
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "median 0 range 12",
+    "-4 is the coldest one"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You labelled both values and gave a clear reason about the mode being the coldest.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4077,
+     "w": 0.2938,
+     "h": 0.1298
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5649,
+     "w": 0.3429,
+     "h": 0.1344
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 5
+    },
+    {
+     "code": "A2",
+     "line": 5
+    },
+    {
+     "code": "A3",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "18 ÷ 1.5 = 12 and the other speed is 15",
+    "so going there was 15 km/h and coming home",
+    "was 12 km/h, Sam was faster going because",
+    "15 > 12",
+    "18 ÷ 15 = 1.2 = 1 hr 12",
+    "home at 12:17"
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You turned the decimal time into hours and minutes and found the arrival time.",
+    "what_changed": "When you matched the speeds to the journeys, they went the wrong way round.",
+    "hint": "Which of the two speeds did you have to work out, and which journey did that calculation describe?"
+   },
+   "crop": "ten/maths-3/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3219,
+     "w": 0.6598,
+     "h": 0.1406
+    },
+    {
+     "x": 0.0866,
+     "y": 0.45,
+     "w": 0.7402,
+     "h": 0.1328
+    },
+    {
+     "x": 0.0625,
+     "y": 0.5703,
+     "w": 0.6973,
+     "h": 0.1187
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6687,
+     "w": 0.1161,
+     "h": 0.0828
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7797,
+     "w": 0.3589,
+     "h": 0.0781
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8969,
+     "w": 0.2295,
+     "h": 0.0766
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is positive because when you times two",
+    "negative numbers you get a positive, and",
+    "-3 x -3 is that. Also q is negative too.",
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - -20 = 38"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed each part of the calculation on its own line and linked your explanation to multiplying two negative numbers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.2424,
+     "w": 0.7366,
+     "h": 0.0909
+    },
+    {
+     "x": 0.1027,
+     "y": 0.3815,
+     "w": 0.7071,
+     "h": 0.082
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5009,
+     "w": 0.6696,
+     "h": 0.0963
+    },
+    {
+     "x": 0.083,
+     "y": 0.6239,
+     "w": 0.1804,
+     "h": 0.0873
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7594,
+     "w": 0.2295,
+     "h": 0.0766
+    },
+    {
+     "x": 0.0732,
+     "y": 0.877,
+     "w": 0.2366,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "3x(2x - 5)",
+    "expand it, the brackets I mean"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You factorised fully and said that expanding the brackets is the way to check.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3189,
+     "w": 0.2018,
+     "h": 0.1002
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4761,
+     "w": 0.5062,
+     "h": 0.1162
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "84 devided by 7 is 12, times 3 is 36",
+    "juinors",
+    "quater of 36 = 9 grils",
+    "36 - 9 = 27 boys"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the number of juniors first and then labelled both of your groups.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3779,
+     "w": 0.6375,
+     "h": 0.1127
+    },
+    {
+     "x": 0.067,
+     "y": 0.5303,
+     "w": 0.1214,
+     "h": 0.1044
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6827,
+     "w": 0.3848,
+     "h": 0.1044
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8309,
+     "w": 0.2964,
+     "h": 0.1148
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-2x > 6",
+    "x < -3",
+    "-3 is not a soloution becuase x has to be",
+    "less then -3 and -3 isnt less tdan itsself,",
+    "it is equel"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why a number cannot be less than itself.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3243,
+     "w": 0.1187,
+     "h": 0.0885
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4865,
+     "w": 0.0946,
+     "h": 0.0688
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6044,
+     "w": 0.6607,
+     "h": 0.1253
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7396,
+     "w": 0.6161,
+     "h": 0.1302
+    },
+    {
+     "x": 0.083,
+     "y": 0.8771,
+     "w": 0.1589,
+     "h": 0.1032
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Most of the days were hotter than -4 so it",
+    "doesnt show a normal day.",
+    "range = 12",
+    "median = 0",
+    "the mean would be 1"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared the mode with the other days to show why it is not typical.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3982,
+     "w": 0.6491,
+     "h": 0.1275
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5056,
+     "w": 0.3839,
+     "h": 0.1096
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6465,
+     "w": 0.1688,
+     "h": 0.085
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7472,
+     "w": 0.167,
+     "h": 0.0962
+    },
+    {
+     "x": 0.075,
+     "y": 0.8837,
+     "w": 0.3187,
+     "h": 0.0872
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "A3",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "C1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "1 hour 30 = 1.5 howers",
+    "speed = 18 / 1.5 = 12",
+    "18 / 15 = 1.2 = 1 hour 12 minits",
+    "9:15 + 1:30 = 10:45",
+    "rest till 11:05",
+    "home at 12:17",
+    "he was faster comming home becuase",
+    "15km/h is more then 12km/h"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out the times step by step and compared both speeds in your explanation.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3344,
+     "w": 0.333,
+     "h": 0.0704
+    },
+    {
+     "x": 0.0866,
+     "y": 0.408,
+     "w": 0.3312,
+     "h": 0.0752
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5008,
+     "w": 0.5018,
+     "h": 0.0736
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5856,
+     "w": 0.2964,
+     "h": 0.0624
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6592,
+     "w": 0.1884,
+     "h": 0.0672
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7504,
+     "w": 0.2071,
+     "h": 0.0576
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8304,
+     "w": 0.5321,
+     "h": 0.0816
+    },
+    {
+     "x": 0.0768,
+     "y": 0.9152,
+     "w": 0.4054,
+     "h": 0.0624
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - 20 = -2",
+    "p squared is positive because -3 x -3 is a minus",
+    "times a minus which is a plus"
+   ],
+   "theme": "sign",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You explained clearly what happens when a minus is multiplied by a minus.",
+    "what_changed": "A minus sign got lost when you put your two parts together in the last calculation.",
+    "hint": "When the number you are taking away is itself negative, how should you write that subtraction?"
+   },
+   "crop": "ten/maths-3/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.2639,
+     "w": 0.1696,
+     "h": 0.0918
+    },
+    {
+     "x": 0.0795,
+     "y": 0.4015,
+     "w": 0.1902,
+     "h": 0.086
+    },
+    {
+     "x": 0.075,
+     "y": 0.5277,
+     "w": 0.1982,
+     "h": 0.1128
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7151,
+     "w": 0.7795,
+     "h": 0.1358
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7973,
+     "w": 0.417,
+     "h": 0.1166
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-3x(2x - 5)",
+    "check: work it out again"
+   ],
+   "theme": "sign",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You found that an x can be taken outside the bracket.",
+    "what_changed": "The sign in front of your outside term does not fit the expression you started with. Your check does not say what to do with the brackets.",
+    "hint": "If you multiply your outside term by each term in the bracket, do the signs match the question?"
+   },
+   "crop": "ten/maths-3/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.2882,
+     "w": 0.1732,
+     "h": 0.1179
+    },
+    {
+     "x": 0.0688,
+     "y": 0.4585,
+     "w": 0.3884,
+     "h": 0.1179
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "36 juniors",
+    "9 girls 27 boys"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the number of juniors and labelled both groups.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3474,
+     "w": 0.1607,
+     "h": 0.1104
+    },
+    {
+     "x": 0.0714,
+     "y": 0.502,
+     "w": 0.2446,
+     "h": 0.1165
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-2x > -6",
+    "x < 3",
+    "-3 isnt a solution as it is on the edge"
+   ],
+   "theme": "sign",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You turned the inequality sign round when you divided by a negative number.",
+    "what_changed": "A sign changed when you moved the number to the other side. Your reason does not say what value the expression takes.",
+    "hint": "What do you get on the right when you take the same number away from both sides?"
+   },
+   "crop": "ten/maths-3/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.3434,
+     "w": 0.1286,
+     "h": 0.1153
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5388,
+     "w": 0.092,
+     "h": 0.1153
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7068,
+     "w": 0.5679,
+     "h": 0.1579
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-4, -4, -1 0, 3, 5, 8",
+    "median = 0",
+    "range = 8 - 4 = 4",
+    "-4 is the coldest temperature so it isnt typical"
+   ],
+   "theme": "sign",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You put the temperatures in order and gave a clear reason about the coldest one.",
+    "what_changed": "In the range, the sign of the lowest temperature got lost.",
+    "hint": "Which two numbers from your ordered list are you subtracting, exactly as they are written there?"
+   },
+   "crop": "ten/maths-3/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4032,
+     "w": 0.2946,
+     "h": 0.123
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5695,
+     "w": 0.1616,
+     "h": 0.0888
+    },
+    {
+     "x": 0.0652,
+     "y": 0.697,
+     "w": 0.2848,
+     "h": 0.1185
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8041,
+     "w": 0.7045,
+     "h": 0.1822
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "A3",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "A2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "C1",
+     "line": 6
+    }
+   ],
+   "flag": {
+    "reason": "method_not_in_scheme",
+    "detail": "The method is not in the mark scheme: Unitary method: splits 90 minutes into three half hours to get the speed, and splits the 18 km home into 15 km (one hour) and 3 km (a fifth of an hour, 12 minutes). It is valid and complete, so each scheme point is matched to the equivalent step."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "in half an hour Sam goes 6km because 90 mins is",
+    "3 half hours and 18 ÷ 3 = 6, so 12 km every",
+    "hour. coming back 15km takes an hour and the",
+    "last 3km is a fifth of 15 so 12 more minutes.",
+    "altogether 90 + 20 + 72 = 182 mins which is 3",
+    "hours 2 mins. 9:15 goes to 12:17. going home was",
+    "quicker as Sam did 15 in an hour not 12"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You broke the journey into easy parts and explained each one clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3203,
+     "w": 0.7259,
+     "h": 0.1281
+    },
+    {
+     "x": 0.0652,
+     "y": 0.3797,
+     "w": 0.6813,
+     "h": 0.1359
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5016,
+     "w": 0.7179,
+     "h": 0.1109
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5875,
+     "w": 0.6723,
+     "h": 0.0969
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7078,
+     "w": 0.7054,
+     "h": 0.1016
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7891,
+     "w": 0.7214,
+     "h": 0.1125
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8844,
+     "w": 0.5938,
+     "h": 0.0953
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "squaring means the number times itself so its -3",
+    "lots of -3, both have a minus and when you",
+    "multiply them the minuses cancel to a plus. so",
+    "you get 9, doubled is 18, then take away -20",
+    "which is like adding 20. answer 38"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what squaring means and why the two minus signs give a positive result.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.2734,
+     "w": 0.6714,
+     "h": 0.0822
+    },
+    {
+     "x": 0.0813,
+     "y": 0.3843,
+     "w": 0.6312,
+     "h": 0.0975
+    },
+    {
+     "x": 0.0938,
+     "y": 0.5564,
+     "w": 0.6732,
+     "h": 0.1071
+    },
+    {
+     "x": 0.0946,
+     "y": 0.675,
+     "w": 0.658,
+     "h": 0.1128
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8184,
+     "w": 0.4964,
+     "h": 0.0956
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "You can check by expanding.",
+    "3x(2x - 5)",
+    "btw 3 is the highest number that goes into 6 and",
+    "15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You factorised fully, named a way to check and explained your choice of number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3188,
+     "w": 0.4062,
+     "h": 0.107
+    },
+    {
+     "x": 0.075,
+     "y": 0.4432,
+     "w": 0.142,
+     "h": 0.1179
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5983,
+     "w": 0.7196,
+     "h": 0.1201
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7838,
+     "w": 0.0375,
+     "h": 0.0917
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "split 84 into 7 groups of 12, juniors get 3",
+    "groups so thats 36. halve it and halve it again",
+    "for the girls = 9. boys are three quarters so 3 x",
+    "9 = 27"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained each step in words and labelled both of your answers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3614,
+     "w": 0.608,
+     "h": 0.1124
+    },
+    {
+     "x": 0.0732,
+     "y": 0.494,
+     "w": 0.6884,
+     "h": 0.1124
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6305,
+     "w": 0.7071,
+     "h": 0.1205
+    },
+    {
+     "x": 0.083,
+     "y": 0.8032,
+     "w": 0.0946,
+     "h": 0.0763
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first I pretend its = so 5 - 2x = 11, x = -3. then",
+    "test -4 which gives 13, thats bigger than 11 so",
+    "the answers are everything below -3, x<-3. -3",
+    "itself only makes exactly 11 and we need more",
+    "than 11"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the boundary, tested a value and explained clearly why the boundary itself does not count.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3017,
+     "w": 0.6214,
+     "h": 0.1188
+    },
+    {
+     "x": 0.067,
+     "y": 0.4489,
+     "w": 0.6232,
+     "h": 0.1211
+    },
+    {
+     "x": 0.067,
+     "y": 0.5819,
+     "w": 0.5893,
+     "h": 0.114
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7245,
+     "w": 0.6054,
+     "h": 0.1164
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8741,
+     "w": 0.0955,
+     "h": 0.0879
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-4 4 -1 0 3 5 8",
+    "meidan = 0",
+    "range = 8 - -4 = 12",
+    "the mode is the lowist temprature so its not",
+    "typicle"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You put the values in order first and explained why the mode is not typical.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.3623,
+     "w": 0.233,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0696,
+     "y": 0.4989,
+     "w": 0.1482,
+     "h": 0.0781
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6204,
+     "w": 0.2723,
+     "h": 0.0998
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7484,
+     "w": 0.5866,
+     "h": 0.0868
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8959,
+     "w": 0.0804,
+     "h": 0.0868
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "A3",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "C1",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "18 ÷ 1.5 = 12 km/h",
+    "18 ÷ 15 = 1.2 h = 72 min",
+    "home at 12:17",
+    "faster coming home, 15 beats 12"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You worked out both parts of the journey and compared the two speeds to support your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3585,
+     "w": 0.2777,
+     "h": 0.0787
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4807,
+     "w": 0.3705,
+     "h": 0.0737
+    },
+    {
+     "x": 0.1027,
+     "y": 0.6013,
+     "w": 0.1973,
+     "h": 0.0787
+    },
+    {
+     "x": 0.1,
+     "y": 0.7521,
+     "w": 0.4848,
+     "h": 0.0854
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "p squared is -3 x -3 = 9",
+    "9 x 2 = 18",
+    "-4 x -5 = 20",
+    "18 + 20 = 38",
+    "its positive because a negitive times a negitive makes a",
+    "posative"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed each step and explained why the square comes out positive.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.2371,
+     "w": 0.3027,
+     "h": 0.1159
+    },
+    {
+     "x": 0.0982,
+     "y": 0.3761,
+     "w": 0.142,
+     "h": 0.0838
+    },
+    {
+     "x": 0.067,
+     "y": 0.4831,
+     "w": 0.1696,
+     "h": 0.0945
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6203,
+     "w": 0.1804,
+     "h": 0.082
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7273,
+     "w": 0.6839,
+     "h": 0.1248
+    },
+    {
+     "x": 0.0821,
+     "y": 0.9002,
+     "w": 0.0866,
+     "h": 0.0749
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "3x(2x - 5)",
+    "3x because 3 and x go into both terms"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You factorised fully and said why your common factor works for both terms.",
+    "what_changed": "Your sentence explains your choice of factor, but not how to check the finished answer.",
+    "hint": "Starting from your answer, what could you do to see whether you get back to where you began?"
+   },
+   "crop": "ten/maths-3/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3189,
+     "w": 0.1304,
+     "h": 0.1025
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4875,
+     "w": 0.4821,
+     "h": 0.123
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "M1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "84 ÷ 7 = 12",
+    "12 x 3 = 32",
+    "girls 32 ÷ 4 = 8",
+    "boys 24"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the right steps and labelled the girls and the boys.",
+    "what_changed": "A multiplication in your second line went wrong, and the later numbers were built on it.",
+    "hint": "How could you check your second line by adding in groups?"
+   },
+   "crop": "ten/maths-3/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3653,
+     "w": 0.1696,
+     "h": 0.0939
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5094,
+     "w": 0.1741,
+     "h": 0.119
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6848,
+     "w": 0.2259,
+     "h": 0.1169
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8246,
+     "w": 0.1027,
+     "h": 0.1315
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "If you put -3 in you get 5 + 6 = 11 which is not bigger",
+    "than 11.",
+    "solving it: 5 - 11 > 2x",
+    "-6 > 2x",
+    "-3 > x",
+    "I checked with -4 and that gives 13 so it works"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the value does not work, solved the inequality and then tested another value.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.2601,
+     "w": 0.6062,
+     "h": 0.1343
+    },
+    {
+     "x": 0.083,
+     "y": 0.3881,
+     "w": 0.075,
+     "h": 0.1023
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5117,
+     "w": 0.2357,
+     "h": 0.0959
+    },
+    {
+     "x": 0.0705,
+     "y": 0.6503,
+     "w": 0.0893,
+     "h": 0.0746
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7548,
+     "w": 0.0804,
+     "h": 0.0896
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8571,
+     "w": 0.508,
+     "h": 0.1215
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "median 0 range 12",
+    "-4 is the coldest one"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both values with labels and said what makes the mode unusual here.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.414,
+     "w": 0.2134,
+     "h": 0.1622
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6029,
+     "w": 0.2643,
+     "h": 0.1211
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 6
+    }
+   ],
+   "flag": {
+    "reason": "unreadable",
+    "detail": "Part of the answer is unreadable: Line 5: the first digit of the minutes in the arrival time is unclear. It decides point A3. Please check it; A3 is not awarded until then."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "18 ÷ 1.5 = 12 km/h",
+    "18 ÷ 15 = 1.2 hours = 72 mins",
+    "9:15 + 90 mins = 10:45",
+    "10:45 + 20 = 11:05",
+    "11:05 + 72 = 12:[?]7",
+    "faster coming home because 15 is more than 12"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out the journey in clear stages and compared the two speeds.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3534,
+     "w": 0.2348,
+     "h": 0.0804
+    },
+    {
+     "x": 0.083,
+     "y": 0.4372,
+     "w": 0.3893,
+     "h": 0.0955
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5544,
+     "w": 0.2946,
+     "h": 0.0955
+    },
+    {
+     "x": 0.0982,
+     "y": 0.67,
+     "w": 0.2223,
+     "h": 0.0955
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7806,
+     "w": 0.2348,
+     "h": 0.0754
+    },
+    {
+     "x": 0.0982,
+     "y": 0.866,
+     "w": 0.5982,
+     "h": 0.1189
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - 20 = -2",
+    "p squared is positive because -3 x -3 is a minus",
+    "times a minus which is a plus"
+   ],
+   "theme": "sign",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You explained clearly what happens when a minus is multiplied by a minus.",
+    "what_changed": "A minus sign got lost when you put your two parts together in the last calculation.",
+    "hint": "When the number you are taking away is itself negative, how should you write that subtraction?"
+   },
+   "crop": "ten/maths-3/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.2562,
+     "w": 0.1759,
+     "h": 0.0822
+    },
+    {
+     "x": 0.067,
+     "y": 0.3958,
+     "w": 0.2027,
+     "h": 0.088
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5373,
+     "w": 0.1902,
+     "h": 0.0899
+    },
+    {
+     "x": 0.0884,
+     "y": 0.696,
+     "w": 0.692,
+     "h": 0.0899
+    },
+    {
+     "x": 0.075,
+     "y": 0.8394,
+     "w": 0.3884,
+     "h": 0.0822
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "3x(2x - 5)",
+    "expand it, the brackets I mean"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You factorised fully and said that expanding the brackets is the way to check.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.2926,
+     "w": 0.1446,
+     "h": 0.0983
+    },
+    {
+     "x": 0.0759,
+     "y": 0.441,
+     "w": 0.4054,
+     "h": 0.1332
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "M1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "84 ÷ 7 = 12 x 3 = 36 juniors",
+    "36 ÷ 4 = 9 and 36 - 9 = 25",
+    "so its 9 of them and 25 of the other ones"
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You found the number of juniors correctly and showed how you did it.",
+    "what_changed": "Your final line does not say which group is which. There is also a slip in your subtraction.",
+    "hint": "Which words from the question could name each of your groups, and do the two groups add back to your number of juniors?"
+   },
+   "crop": "ten/maths-3/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3514,
+     "w": 0.4464,
+     "h": 0.1064
+    },
+    {
+     "x": 0.0661,
+     "y": 0.494,
+     "w": 0.4625,
+     "h": 0.1004
+    },
+    {
+     "x": 0.1,
+     "y": 0.6647,
+     "w": 0.6429,
+     "h": 0.0924
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "-2x > 6",
+    "x < -3",
+    "-3 is not a soloution becuase x has to be less",
+    "then -3 and -3 isnt less than itsself, it is equel"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why a number cannot be less than itself.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3403,
+     "w": 0.1098,
+     "h": 0.1065
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5247,
+     "w": 0.1062,
+     "h": 0.0987
+    },
+    {
+     "x": 0.1,
+     "y": 0.6364,
+     "w": 0.667,
+     "h": 0.1481
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8442,
+     "w": 0.6598,
+     "h": 0.1143
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "median 0. range 12",
+    "the mode isnt typical because of where it is",
+    "compared to the other ones"
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You labelled both of your values clearly.",
+    "what_changed": "Your reason says 'where it is' but does not say where that is.",
+    "hint": "If you put the temperatures in order, what can you say about the place of the mode?"
+   },
+   "crop": "ten/maths-3/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4329,
+     "w": 0.2643,
+     "h": 0.0988
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5741,
+     "w": 0.6188,
+     "h": 0.1271
+    },
+    {
+     "x": 0.0821,
+     "y": 0.76,
+     "w": 0.3937,
+     "h": 0.1176
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "A3",
+     "C1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "C1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "1 hour 30 = 1.5 howers",
+    "speed = 18 / 1.5 = 12",
+    "18 / 15 = 1.2 = 1 hour 12 minits",
+    "9:15 + 1:30 = 10:45",
+    "rest til 11:05",
+    "home at 12:17",
+    "he was faster comming home becuase 15km/h is",
+    "more then 12km/h"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out the times step by step and compared both speeds in your explanation.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3024,
+     "w": 0.2955,
+     "h": 0.0644
+    },
+    {
+     "x": 0.083,
+     "y": 0.3982,
+     "w": 0.2848,
+     "h": 0.0689
+    },
+    {
+     "x": 0.0902,
+     "y": 0.4835,
+     "w": 0.4098,
+     "h": 0.0584
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5734,
+     "w": 0.2607,
+     "h": 0.0599
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6557,
+     "w": 0.1634,
+     "h": 0.0584
+    },
+    {
+     "x": 0.0643,
+     "y": 0.744,
+     "w": 0.1848,
+     "h": 0.0659
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8144,
+     "w": 0.5795,
+     "h": 0.0793
+    },
+    {
+     "x": 0.1,
+     "y": 0.8937,
+     "w": 0.2223,
+     "h": 0.0808
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - 20 = -2",
+    "p squared is positive because -3 x -3 is a minus times a",
+    "minus which is a plus"
+   ],
+   "theme": "sign",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You explained clearly why the square of a negative number comes out positive.",
+    "what_changed": "A sign was lost in your third line, when you brought your two parts together.",
+    "hint": "How does your third line compare with the sign you found in your second line?"
+   },
+   "crop": "ten/maths-3/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.2409,
+     "w": 0.1429,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0634,
+     "y": 0.3843,
+     "w": 0.1723,
+     "h": 0.1185
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5258,
+     "w": 0.1652,
+     "h": 0.0956
+    },
+    {
+     "x": 0.083,
+     "y": 0.6902,
+     "w": 0.7027,
+     "h": 0.1205
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8126,
+     "w": 0.2661,
+     "h": 0.1166
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "= 3x(2x + 5)",
+    "then I do 3x times 2x which is 6x² and 3x times -5 which",
+    "is -15x if thats what I started with then im right"
+   ],
+   "theme": "sign",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained well how to check by multiplying each term in the bracket.",
+    "what_changed": "A sign inside the bracket in your first line does not match the check you described.",
+    "hint": "If you multiply out exactly what you wrote in your first line, do you get the question back?"
+   },
+   "crop": "ten/maths-3/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.2904,
+     "w": 0.183,
+     "h": 0.107
+    },
+    {
+     "x": 0.0848,
+     "y": 0.441,
+     "w": 0.7527,
+     "h": 0.19
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6026,
+     "w": 0.6116,
+     "h": 0.155
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "3/7 of 84 = 36",
+    "36 ÷ 4 = 9",
+    "9 junior girls"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the number of juniors and labelled the number of girls correctly.",
+    "what_changed": "Your answer stops after one of the two groups the question asks about.",
+    "hint": "Which other group does the question ask you to count?"
+   },
+   "crop": "ten/maths-3/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3534,
+     "w": 0.1911,
+     "h": 0.1024
+    },
+    {
+     "x": 0.0946,
+     "y": 0.498,
+     "w": 0.1384,
+     "h": 0.1104
+    },
+    {
+     "x": 0.075,
+     "y": 0.6486,
+     "w": 0.1696,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "x < -3",
+    "-3 gives 11 and 11 isnt more than 11"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave the solution and explained clearly why the boundary value does not count.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3534,
+     "w": 0.0759,
+     "h": 0.1053
+    },
+    {
+     "x": 0.1,
+     "y": 0.5439,
+     "w": 0.4491,
+     "h": 0.1529
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "in order the middle one is 0 thats the median. from -4 up",
+    "to 8 is 12 steps so range 12. the mode is right at the",
+    "bottom of the list, 5 of the 7 days were warmer than it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the median and range in your own words and compared the mode with the other days.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths-3/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.369,
+     "w": 0.7321,
+     "h": 0.1936
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5581,
+     "w": 0.6821,
+     "h": 0.1663
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7289,
+     "w": 0.6982,
+     "h": 0.18
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "M2",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "18 / 1.5 = 12km/h",
+    "18 / 15 = 1.2 so 72 minutes",
+    "home at 12:17",
+    "Sam was faster on the way back because the number for",
+    "it is bigger"
+   ],
+   "theme": "vague",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You worked out the speed, the time for the journey home and the arrival time correctly.",
+    "what_changed": "Your explanation does not say which numbers you are comparing.",
+    "hint": "Which two values, with their units, could you put side by side to support your choice?"
+   },
+   "crop": "ten/maths-3/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.3359,
+     "w": 0.2089,
+     "h": 0.0797
+    },
+    {
+     "x": 0.092,
+     "y": 0.4484,
+     "w": 0.342,
+     "h": 0.1062
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5703,
+     "w": 0.1625,
+     "h": 0.0766
+    },
+    {
+     "x": 0.0732,
+     "y": 0.6906,
+     "w": 0.7429,
+     "h": 0.0969
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7812,
+     "w": 0.1625,
+     "h": 0.1094
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": null
+}

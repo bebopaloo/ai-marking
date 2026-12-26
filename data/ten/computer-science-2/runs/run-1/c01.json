@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Hex is used because there are less digits",
+    "so you dont make as many mistakes",
+    "copying it.",
+    "The answer is A2, in binary 10100010. (in",
+    "normal numbers thats 162)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the number of digits to making fewer copying mistakes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "it prints Fail becuase 50 is not bigger",
+    "then 50 its the same",
+    "if score >= 50:"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the two values are the same and wrote a full new if line.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "fish then 4",
+    "becuase python starts counting at 0 so",
+    "pets[2] is the thrid one"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both outputs in order and explained where Python starts counting.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "the half one",
+    "linear search",
+    "because the order shows which side the",
+    "item is on so the other side can go"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained clearly how the order shows which side can be left out.",
+   "what_changed": "For the first search you described what it does, but did not use its proper name.",
+   "hint": "What is the proper name of the search that works by halving the list?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "ALU",
+    "CU",
+    "more instructions per second"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both parts and included time in your reason about clock speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Sam breaks the Computer Mouse Act",
+    "because they got in without permission",
+    "Copying the game breaks copyright law",
+    "because the owner did not allow it. The",
+    "school must keep data secure and keep it",
+    "up to date."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You explained why both acts break the law and gave two different data rules.",
+   "what_changed": "One word in the name of the first law is not the right one.",
+   "hint": "If you read the name of your first law again, does each word describe what Sam did with the computer?"
+  }
+ ],
+ "summary": {
+  "did_well": "You give good reasons, especially for the Python code, the searches and the two acts by Sam.",
+  "work_on": "Use the exact names of searches and laws, and check them after you write them.",
+  "pattern": null
+ }
+}
