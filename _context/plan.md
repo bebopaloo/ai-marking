@@ -976,6 +976,10 @@ Tim chose the order: ten subjects with one homework each, then a report, then ho
 - **Known limits:** the names list holds every prescribed pattern, so the marker looks for them. The agents also see Tim's last messages, which say
   that pupils can have prescribed patterns. Both can help to find patterns. The second can also make more false claims for c09 to c12.
 
+**The check of the keys (before the marking runs).** An Opus agent for each subject marked 388 typed answers and agreed with the key on 384 marks. By the
+text of the scheme, the key was wrong for two answers (maths q6, religious studies q3), and we corrected it. For two answers in physics, a second mark
+is also fair. In 379 answers the points and the name of the mistake were both the same. Most other names differ between a slip and a wrong idea. These keys stay fixed.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.

@@ -1,9 +1,10 @@
-import { href } from '../shared/route';
+import { href, useSubject } from '../shared/route';
 import { useStore } from '../shared/store';
 import { answerHref, handBackHref, Heading, look, useShowCurrent } from './common';
 
 export function PupilsScreen({ pupilId }: { pupilId?: string }) {
   const { model } = useStore();
+  const ten = useSubject().startsWith('ten/');
   const result = model.results.pupils.find((p) => p.pupil.id === pupilId) ?? model.results.pupils[0];
   const list = useShowCurrent(result?.pupil.id ?? '');
   if (!result) return <Heading>Work by pupil</Heading>;
@@ -50,7 +51,7 @@ export function PupilsScreen({ pupilId }: { pupilId?: string }) {
               </div>
             </div>
           )}
-          <div className="row"><a className="btn" href={href('profile', pupil.id)}>See both subjects together</a></div>
+          <div className="row"><a className="btn" href={ten ? `#/ten/patterns/${pupil.id}` : href('profile', pupil.id)}>{ten ? 'See all ten subjects together' : 'See both subjects together'}</a></div>
           <div>
             <h3>Answers</h3>
             <div className="t-answers">

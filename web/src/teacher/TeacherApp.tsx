@@ -68,7 +68,7 @@ export function TeacherApp() {
       screen = <HandBackScreen key={paper.pupil.id} paper={paper} />;
     } else if (answer) {
       tab = null; // One answer belongs to no tab.
-      screen = <AnswerScreen key={answerName(model, answer)} answer={answer} back={from === 'profile' && first ? { href: href('profile', first), label: 'Back to the profile' } : cameFrom.current} />;
+      screen = <AnswerScreen key={answerName(model, answer)} answer={answer} back={from === 'profile' && first ? { href: href('profile', first), label: 'Back to the profile' } : from === 'ten' && first ? { href: `#/ten/patterns/${first}`, label: 'Back to the patterns' } : cameFrom.current} />;
     }
   }
 

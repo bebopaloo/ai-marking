@@ -1,5 +1,8 @@
 // Mirrors src/marking/contracts.py. Change both files together.
-export type Theme = 'sign' | 'slip' | 'ratio_parts' | 'additive' | 'stopped_early' | 'angle_fact' | 'blank' | 'order' | 'unlike_terms' | 'no_working' | 'idea' | 'no_reason' | 'missing_idea' | 'formula' | 'unit' | 'other';
+import type { TenSubject } from './route';
+
+export type Theme = 'sign' | 'slip' | 'ratio_parts' | 'additive' | 'stopped_early' | 'angle_fact' | 'blank' | 'order' | 'unlike_terms' | 'no_working' | 'idea' | 'no_reason' | 'missing_idea' | 'formula' | 'unit' | 'other'
+  | 'half_answer' | 'vague' | 'swap' | 'verb_form' | 'language';
 export type FlagReason = 'runs_disagree' | 'unreadable' | 'method_not_in_scheme';
 export interface Question {
   id: string; number: number; title: string; text: string; topic: string; marks: number; answer: string; worked: string[];
@@ -62,4 +65,16 @@ export interface Claim {
 export interface Profiles {
   model: string; profiles: { pupil_id: string; claims: Claim[] }[]; no_profile: string[]; limit: number;
   test: { mixed: number; mixed_with_claim: number; real: number; real_with_claim: number };
+}
+
+// Ten subjects, and the habits that repeat across them.
+export interface TenAnswer { subject: TenSubject; question_id: string; marks: number; of: number; theme: Theme | null; flagged: boolean; crop: string | null }
+export interface TenClaim {
+  title: string; text: string; mistakes: Theme[]; evidence: { subject: TenSubject; question_id: string; note: string }[]; try_next: string;
+  subjects: TenSubject[]; seen: number; expected: number;
+}
+export interface TenPupil { id: string; name: string; planned: string | null; planned_kind: Theme | null; found: boolean; claims: TenClaim[]; answers: TenAnswer[] }
+export interface TenData {
+  model: string; names: Record<string, string>; pupils: TenPupil[];
+  subjects: { id: TenSubject; name: string; answers: number; right: number; flagged: number; missed: number }[];
 }

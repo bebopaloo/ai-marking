@@ -15,15 +15,16 @@ interface Store {
 }
 const Ctx = createContext<Store | null>(null);
 // Each homework has its own checks and its own release.
-const SAVE: Record<Subject, string> = { maths: 'marked-work-session', science: 'marked-work-session-science' };
+const PREFIX = 'marked-work-';
+const saveName = (subject: Subject) => (subject === 'maths' ? `${PREFIX}session` : `${PREFIX}session-${subject}`);
 
 // The teacher's changes stay in this browser tab. A blocked or damaged store starts a new session.
 export const PROFILE_SAVE = 'marked-work-profile';
 export const loadSession = (subject: Subject): Session => {
-  try { const raw = sessionStorage.getItem(SAVE[subject]); return raw ? { ...emptySession, ...JSON.parse(raw) } : emptySession; } catch { return emptySession; }
+  try { const raw = sessionStorage.getItem(saveName(subject)); return raw ? { ...emptySession, ...JSON.parse(raw) } : emptySession; } catch { return emptySession; }
 };
-const save = (subject: Subject, s: Session) => { try { sessionStorage.setItem(SAVE[subject], JSON.stringify(s)); } catch { /* the app still works without storage */ } };
-const clear = () => { try { [...Object.values(SAVE), PROFILE_SAVE].forEach((k) => sessionStorage.removeItem(k)); } catch { /* as above */ } };
+const save = (subject: Subject, s: Session) => { try { sessionStorage.setItem(saveName(subject), JSON.stringify(s)); } catch { /* the app still works without storage */ } };
+const clear = () => { try { Object.keys(sessionStorage).filter((k) => k.startsWith(PREFIX)).forEach((k) => sessionStorage.removeItem(k)); } catch { /* as above */ } };
 
 /** Give it the subject as a key too, so that a switch loads the other session. */
 export function StoreProvider({ results, subject = 'maths', initial, children }: { results: Results; subject?: Subject; initial?: Session; children: ReactNode }) {

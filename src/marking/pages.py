@@ -327,16 +327,20 @@ def render_pages(
     return boxes
 
 
-def crop_page(page_path: Path, boxes: list[AnswerBox], crops: Path) -> None:
+def crop_page(
+    page_path: Path, boxes: list[AnswerBox], crops: Path, width: int = CROP_WIDTH, quality: int = 88
+) -> None:
     with Image.open(page_path) as page:
         for b in boxes:
             crop = page.crop((b.box.x, b.box.y, b.box.x + b.box.w, b.box.y + b.box.h))
-            size = (CROP_WIDTH, round(crop.height * CROP_WIDTH / crop.width))
+            size = (width, round(crop.height * width / crop.width))
             crop = crop.resize(size, Image.Resampling.LANCZOS)
-            crop.save(crops / f"{b.pupil_id}-{b.question_id}.webp", quality=88)
+            crop.save(crops / f"{b.pupil_id}-{b.question_id}.webp", quality=quality)
 
 
-def crop_answers(pages_dir: Path | str, out_dir: Path | str) -> None:
+def crop_answers(
+    pages_dir: Path | str, out_dir: Path | str, width: int = CROP_WIDTH, quality: int = 88
+) -> None:
     """Write <out_dir>/crops/<pupil>-<question>.webp for every box in <pages_dir>/boxes.json."""
     pages_dir, crops = Path(pages_dir), Path(out_dir) / "crops"
     crops.mkdir(parents=True, exist_ok=True)
@@ -344,7 +348,8 @@ def crop_answers(pages_dir: Path | str, out_dir: Path | str) -> None:
     for box in BOXES.validate_json((pages_dir / "boxes.json").read_bytes()):
         by_page.setdefault(f"{box.pupil_id}-{box.page}.png", []).append(box)
     with ProcessPoolExecutor() as pool:
-        list(pool.map(crop_page, (pages_dir / n for n in by_page), by_page.values(), repeat(crops)))
+        paths = (pages_dir / n for n in by_page)
+        list(pool.map(crop_page, paths, by_page.values(), repeat(crops), repeat(width), repeat(quality)))
 
 
 def main() -> None:

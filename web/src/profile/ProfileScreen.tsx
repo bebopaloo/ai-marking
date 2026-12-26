@@ -1,27 +1,27 @@
 import { useState } from 'react';
 import { AnswerPage } from '../shared/AnswerPage';
 import { ClassModel } from '../shared/model';
-import { hrefIn, useRoute, type Subject } from '../shared/route';
+import { hrefIn, useRoute } from '../shared/route';
 import { loadSession, PROFILE_SAVE } from '../shared/store';
-import type { Cited, Profiles, Results } from '../shared/types';
+import type { Cited, Profiles, Results, SubjectName } from '../shared/types';
 import { useData } from '../shared/useData';
 import { count, Heading, useShowCurrent } from '../teacher/common';
 import '../teacher/teacher.css';
 import { claimsOf, emptyProfileSession, type Models, type ProfileSession, type ShownClaim } from './model';
 import './profile.css';
 
-const NAMES: Record<Subject, string> = { maths: 'Maths', science: 'Science' };
+const NAMES: Record<SubjectName, string> = { maths: 'Maths', science: 'Science' };
 const load = (): ProfileSession => {
   try { const raw = sessionStorage.getItem(PROFILE_SAVE); return raw ? { ...emptyProfileSession, ...JSON.parse(raw) } : emptyProfileSession; } catch { return emptyProfileSession; }
 };
 
-export function ProfileScreen({ homeworks }: { homeworks: Record<Subject, Results> }) {
+export function ProfileScreen({ homeworks }: { homeworks: Record<SubjectName, Results> }) {
   const { data, error } = useData<Profiles>('profile.json');
   if (error) return <Heading sub={`The data file is missing. (${error})`}>The profiles did not load</Heading>;
   return data ? <Loaded data={data} homeworks={homeworks} /> : <Heading>Both subjects</Heading>;
 }
 
-export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<Subject, Results> }) {
+export function Loaded({ data, homeworks }: { data: Profiles; homeworks: Record<SubjectName, Results> }) {
   const [, asked] = useRoute();
   // The teacher's marks in both homeworks decide which answers still count as evidence.
   const [models] = useState<Models>(() => ({

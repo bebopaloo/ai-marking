@@ -34,6 +34,7 @@ from marking.ten_subjects import (
     PRESCRIBED,
     SEED,
     SUBJECTS,
+    THEMES,
     Prescribed,
     dump,
     key_of,
@@ -391,6 +392,52 @@ def mark_rows(homeworks: Homeworks) -> dict[str, dict[str, int]]:
     return rows
 
 
+def app_data(homeworks: Homeworks, checked: dict[str, list[Checked]], score: WayScore, model: str) -> dict:
+    """What the app shows. The class is invented, so the app may also say what we planned."""
+    prescribed, rows = {p.pupil_id: p for p in PRESCRIBED}, mark_rows(homeworks)
+    full = {(s, q.id): q.marks for s, r in homeworks.items() for q in r.assignment.questions}
+    return {
+        "model": model,
+        "subjects": [
+            {"id": s, "name": name, **{k: rows[s][k] for k in ("answers", "right", "flagged", "missed")}}
+            for s, name in SUBJECTS.items()
+        ],
+        "names": {t.code: t.name for t in THEMES},
+        "pupils": [
+            {
+                "id": p.id,
+                "name": p.name,
+                "planned": prescribed[p.id].text if p.id in prescribed else None,
+                "planned_kind": prescribed[p.id].kind if p.id in prescribed else None,
+                "found": p.id in score.found,
+                "claims": [
+                    {
+                        **c.habit.model_dump(mode="json"),
+                        "subjects": c.subjects,
+                        "seen": c.seen,
+                        "expected": c.expected,
+                    }
+                    for c in checked[p.id]
+                    if not c.faults
+                ],
+                "answers": [
+                    {
+                        "subject": s,
+                        "question_id": q,
+                        "marks": a.suggested_marks,
+                        "of": full[s, q],
+                        "theme": a.theme,
+                        "flagged": a.flag is not None,
+                        "crop": a.crop,
+                    }
+                    for (s, q), a in answers_of(homeworks, p.id).items()
+                ],
+            }
+            for p in pupils()
+        ],
+    }
+
+
 def write_results() -> dict:
     homeworks, keys = load_homeworks(), keys_by_pupil()
     marks = mark_rows(homeworks)
@@ -400,7 +447,10 @@ def write_results() -> dict:
         records = load_records(run)
         checked = check_all(records, homeworks)
         ways[f"first-{run}"] = score_way(first_version(records, homeworks), keys).model_dump()
-        ways[f"joined-{run}"] = score_way(joined(checked), keys).model_dump()
+        score = score_way(joined(checked), keys)
+        ways[f"joined-{run}"] = score.model_dump()
+        if run == 1:
+            dump(APP / "patterns.json", app_data(homeworks, checked, score, records["c01"].model))
         claims[run] = {p: [c.model_dump(mode="json") for c in cs] for p, cs in checked.items()}
     out = {
         "marks": marks,

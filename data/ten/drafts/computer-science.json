@@ -1,0 +1,654 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 1: Binary, code and staying safe",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Binary and bytes",
+    "text": "Change the binary number 00101101 into denary. Say how many bytes there are in 16 bits. Explain why computers use binary.",
+    "topic": "Binary",
+    "marks": 3,
+    "answer": "45; 2 bytes; the circuits in a computer have only two states, on and off.",
+    "worked": [
+     "32 + 8 + 4 + 1 = 45.",
+     "8 bits make 1 byte, so 16 bits are 2 bytes.",
+     "Transistors are switches that are only on or off, shown by 1 and 0."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Gives 45."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says there are 2 bytes in 16 bits."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says the computer's circuits, transistors or switches have only two states (on or off). 'Computers only understand binary' or 'it is easier' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "How many bits are there in 3 bytes?",
+     "accepted": [
+      "24",
+      "twenty four",
+      "twenty-four"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Loop and total",
+    "text": "Code: total = 0 / for i in range(1, 5): /     total = total + i / print(total) / print(i). What is printed first and what is printed second? Explain why i never reaches 5.",
+    "topic": "Python variables and loops",
+    "marks": 3,
+    "answer": "First 10, then 4. range(1, 5) stops before 5.",
+    "worked": [
+     "i takes the values 1, 2, 3 and 4.",
+     "total becomes 1 + 2 + 3 + 4 = 10.",
+     "The last value of i is 4 because range does not include the end number."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says the first number printed is 10."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the second number printed is 4."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says range stops before the end number, or does not include 5. 'The loop stops at 4' with no mention of the range rule is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the last number that range(2, 7) gives?",
+     "accepted": [
+      "6",
+      "six"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Binary search",
+    "text": "A binary search looks for 9 in this list: 4, 9, 15, 23, 31, 38, 42. Which number does it check first, and which second? Explain why the list must be in order.",
+    "topic": "Algorithms",
+    "marks": 3,
+    "answer": "First 23, then 9. In a sorted list the search knows which half the target is in, so it can throw away the other half.",
+    "worked": [
+     "The middle item of the seven is 23.",
+     "9 is less than 23, so keep 4, 9, 15.",
+     "The middle of these is 9.",
+     "This only works if the numbers are in order."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says 23 is checked first."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says 9 is checked second."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that in an ordered list you know which half the target must be in (or which half to throw away), by comparing it with the middle. 'Or it will not work' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which search checks items one by one from the start of a list?",
+     "accepted": [
+      "linear",
+      "linear search",
+      "a linear search",
+      "serial search"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "RAM and storage",
+    "text": "Sam saves a story, types one more line, and then the power fails. Explain why the saved part is still there but the new line is lost. Name one device that could hold the saved part.",
+    "topic": "Hardware",
+    "marks": 3,
+    "answer": "The new line was only in RAM, which loses its contents without power. The saved part is in secondary storage, which keeps data without power, such as an SSD.",
+    "worked": [
+     "Unsaved work is held in RAM.",
+     "RAM is volatile, so it is wiped when the power goes.",
+     "Saving copies the work to secondary storage, which is non-volatile.",
+     "An SSD, hard drive or memory stick is such a device."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says the new line was only in RAM, and RAM loses its data when the power goes off (is volatile). RAM must be named."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the saved part is in secondary storage (or storage, or a named storage device), which keeps data without power (is non-volatile). 'Because it was saved' alone is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Names a secondary storage device: hard drive, SSD, memory stick, USB drive, SD card, CD or DVD. RAM, ROM, 'the computer' or 'a device' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the word for memory that loses its data when the power is off?",
+     "accepted": [
+      "volatile",
+      "volatile memory"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "LAN and WAN",
+    "text": "What size of area does a LAN cover, and what size of area does a WAN cover? Give one reason why a school connects its computers in a network.",
+    "topic": "Networks",
+    "marks": 3,
+    "answer": "A LAN covers a small area such as one building or site. A WAN covers a large area such as a country or the world. A network lets computers share files or printers.",
+    "worked": [
+     "LAN means local area network: one site.",
+     "WAN means wide area network: a large geographical area.",
+     "A school network lets people share files, printers or an internet connection."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says a LAN covers a small area, such as one building, school or site."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says a WAN covers a large area, such as many towns, a country or the world."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Gives a use of a network: share files, share printers or other hardware, share an internet connection, log in on any computer, or manage or back up centrally. 'So they are connected' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which type of network is the internet, LAN or WAN?",
+     "accepted": [
+      "WAN",
+      "a WAN",
+      "wide area network"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "A fake email",
+    "text": "An email that claims to be from school asks Jo to click a link and type a password. Name this kind of attack. Give two signs that it may be fake. Give two things Jo should do. Explain why the attacker wants the password.",
+    "topic": "Staying safe online",
+    "marks": 6,
+    "answer": "Phishing. Signs: strange sender address, spelling mistakes, urgent threats, odd link. Do: not click the link, tell a teacher or IT, delete or report it. The attacker wants to get into Jo's account.",
+    "worked": [
+     "This is phishing.",
+     "Check the sender address, the spelling, the greeting and where the link goes.",
+     "Do not click or type anything; report it to a trusted adult.",
+     "With the password the attacker can log in as Jo and take information or send messages."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the attack as phishing. 'Hacking', 'a scam' or 'a virus' is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Gives one correct sign: odd sender address, spelling or grammar mistakes, urgent or threatening words, a strange link, no name in the greeting, or an unexpected request for a password."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Gives a second, different correct sign from the same list."
+     },
+     {
+      "code": "A4",
+      "marks": 1,
+      "text": "Gives one correct action: do not click the link, do not type the password, tell a teacher, parent or IT staff, report it, delete it, or check with the school another way. Replying to the email is not correct."
+     },
+     {
+      "code": "A5",
+      "marks": 1,
+      "text": "Gives a second, different correct action from the same list."
+     },
+     {
+      "code": "A6",
+      "marks": 1,
+      "text": "Says the attacker wants to log in to Jo's account, or to use it to take data or money, or to send messages as Jo. 'To hack Jo' or 'to steal it' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the name for a fake message that tries to trick you into giving your password?",
+     "accepted": [
+      "phishing",
+      "phishing email",
+      "a phishing email"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "45\n2 bytes\nComputers use binary because the transistors inside can only be on or off, so 1 is on and 0 is off.",
+    "00101101 = 32+8+4+1 = 45. 16 bits is 2 bytes. The circuits only have two states, on and off.",
+    "denary is 45, there are 2 bytes. This is because a computer is made of lots of tiny switches that are either on or off.",
+    "a) 45\nb) 2\nc) the electric circuits in it can only be in 2 states which are on and off"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "32 + 8 + 4 + 1 = ¦46\n2 bytes\nbecause the transistors can only be on or off",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "45 and there are 2 bytes in 16 bits",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "45. Computers use binary because their switches only have two states, on and off.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "45, 2 bytes. Because of ¦the way the stuff inside them works.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "45\n2 bytes\nbecause ¦binary numbers are shorter than normal numbers so they take less space",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦101101 in denary is one hundred and one thousand one hundred and one\n2 bytes\nthe switches inside are only on or off",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "First it prints 10 then it prints 4. i never gets to 5 because range stops before the last number.",
+    "10\n4\nrange(1, 5) does not include the 5, it only goes 1 2 3 4.",
+    "first = 10 (1+2+3+4), second = 4. This is because the end number in a range is not included.",
+    "It prints 10 and after that 4. The range goes up to but not including 5."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "1+2+3+4 = ¦11 so first it prints 11 and then 4. range stops before 5.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "First it prints ¦4 and second it prints 10. range does not include the 5.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "10 then 4",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "It prints 10 first. i never gets to 5 because range stops before the end number.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "10 then 4. It doesnt get to 5 because of ¦how that thing works.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "It prints ¦15 then 5 because range(1, 5) goes 1 2 3 4 5.",
+     "awarded": []
+    },
+    {
+     "kind": "idea",
+     "text": "first it prints ¦0 because total = 0 at the start, then 4. range stops before 5.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "It checks 23 first and then 9. It has to be in order so it knows which half 9 is in and can get rid of the other half.",
+    "first 23\nsecond 9\nBecause if the middle number is bigger than what you want you know it must be on the left, which only works if sorted.",
+    "23 then 9. In order means everything smaller is before the middle and bigger is after, so you can throw away half each time.",
+    "The first one is 23 (the middle) and the next is 9. The list needs to be sorted so comparing with the middle tells you which side to look."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "first 23, then ¦8. It must be in order so you know which half to get rid of.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "It checks ¦9 first and 23 second. Its sorted so you know which half to throw away.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "23 first and then 9",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "It checks 23 first. It has to be in order so you know which half the number is in.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "23 then 9. It has to be in order so ¦it can do the thing properly.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "It checks ¦4 first then 9, because it goes along one at a time. It needs to be in order so you know which half to throw away.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "23 then 9. It has to be in order because ¦computers can only read numbers that go up.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "The new line was only in RAM which gets wiped when the power goes off. The saved part is on the hard drive which keeps data with no power.",
+    "RAM is volatile so the unsaved line is lost. Saving puts it in secondary storage which is non-volatile. Device: SSD",
+    "When you save it goes to storage and that stays even with no power. The last line was still in the RAM and RAM forgets everything when turned off. It could be on a memory stick.",
+    "saved part = on a USB stick, it doesnt need power to keep the data\nnew line = in RAM, RAM loses it all when power fails"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "The new line was in ¦storage which loses data when the power goes off. The saved part is in RAM which keeps it with no power. It could be on an SSD.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "The saved part is still there and the new line is lost. It could be on a hard drive.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The new line was only in RAM and RAM is wiped with no power. The saved part is in storage which keeps data without power.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "The new line was only in RAM which is wiped when power goes. The saved bit is in storage that keeps data with no power. It could be on ¦a thing you plug in.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The new line was in RAM which loses data with no power. The saved part is in storage which keeps it. It could be on the ¦CPU.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The new line was lost because ¦the computer deletes the newest thing when it crashes. The saved part is in storage which keeps data with no power, like a hard drive.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "A LAN covers a small area like one school. A WAN covers a big area like the whole world. A school has a network so people can share files.",
+    "LAN = one building or site\nWAN = large area, across countries\nReason: so all the computers can use the same printer.",
+    "LAN is local so its only a small place. WAN is wide so it goes over a whole country. Schools use it so you can log in on any computer and get your work.",
+    "A LAN is for a small area and a WAN is for a very large area. The school can share one internet connection with all the computers."
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "A LAN covers ¦a whole country or the world and a WAN covers one building. Schools network so they can share printers.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "A LAN covers a small area like one school. Schools use a network to share files.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "A LAN is a small area like a building. A WAN is a big area like a country.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A LAN covers a small area and a WAN covers a big area. Schools have a network so they can ¦do stuff together.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "A LAN is a small area and a WAN is a large area. A school uses a network ¦to make each computer's processor faster.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "LAN is ¦a network with no wires and WAN is a network with wires. Schools use it to share files.",
+     "awarded": [
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "This is phishing. Signs are a weird email address and spelling mistakes. Jo should not click the link and should tell a teacher. The attacker wants the password so they can log into Jo's account.",
+    "Phishing\nSign 1: it says do it now or your account will be deleted\nSign 2: it says Dear student not Jo\nDo: delete it, report it to IT\nWhy: to get into Jo's account and take personal information",
+    "Its a phishing email. It might be fake if the link goes to a strange website or the sender is not the real school address. Jo should not type the password in and should ask a parent. The attacker wants it to send messages pretending to be Jo.",
+    "phishing. bad grammar and a strange link. report it and dont click on it. they want to sign in as Jo and steal Jo's data"
+   ],
+   "wrong": [
+    {
+     "kind": "half_answer",
+     "text": "This is phishing. A sign is spelling mistakes. Jo should not click the link and should tell a teacher. The attacker wants to log in to Jo's account.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "This is phishing. Signs are a weird sender address and spelling mistakes. Jo should not click the link. The attacker wants to log into Jo's account.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A6"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "phishing. Signs: strange address and bad spelling. Jo should not click the link and should tell a teacher.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Its ¦one of them scam things. Signs are a weird address and spelling mistakes. Jo should not click it and should tell a teacher. The attacker wants to log into Jo's account.",
+     "awarded": [
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "This is phishing. Signs are a weird address and bad spelling. Jo should not click the link and should tell a teacher. The attacker wants it so they can ¦do stuff with it.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "This is ¦a denial of service attack. Signs are a weird address and bad spelling. Jo should not click the link and should tell a teacher. The attacker wants to log in to Jo's account.",
+     "awarded": [
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "This is phishing. Signs are a weird address and bad spelling. Jo should not click the link and should ¦reply to the email to ask if it is real. The attacker wants to log into Jo's account.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A6"
+     ]
+    }
+   ]
+  }
+ }
+}

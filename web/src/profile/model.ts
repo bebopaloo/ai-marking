@@ -1,9 +1,8 @@
 // Pure rules for the claims of a profile. No React here.
 import type { ClassModel } from '../shared/model';
-import type { Subject } from '../shared/route';
-import type { Cited, Claim } from '../shared/types';
+import type { Cited, Claim, SubjectName } from '../shared/types';
 
-export type Models = Record<Subject, ClassModel>;
+export type Models = Record<SubjectName, ClassModel>;
 /** What the teacher did with the claims. The key is the pupil and the place of the claim. */
 export interface ProfileSession { words: Record<string, { title: string; text: string }>; deleted: string[] }
 export const emptyProfileSession: ProfileSession = { words: {}, deleted: [] };

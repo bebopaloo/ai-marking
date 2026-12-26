@@ -1,0 +1,269 @@
+{
+ "id": "ten-maths-1",
+ "title": "Homework 1: Algebra, number and shape",
+ "class_name": "9T Maths",
+ "teacher": "Ms Hart",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Solve and check",
+   "text": "Solve 7x + 9 = 3x − 11. Show your working. Then check your answer: put it into both sides of the equation and write the value of each side.",
+   "topic": "Equations with negatives",
+   "marks": 3,
+   "answer": "x = −5; both sides equal −26",
+   "worked": [
+    "Subtract 3x from both sides: 4x + 9 = −11.",
+    "Subtract 9 from both sides: 4x = −20.",
+    "Divide by 4: x = −5.",
+    "Left side: 7 × −5 + 9 = −26. Right side: 3 × −5 − 11 = −26."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Collects the x terms by subtraction: 4x (or −4x) with a single x term left. The number may be wrong. 10x does not earn it."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "x = −5. No other value earns this mark."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "Puts their own x into both sides and gives both values correctly as numbers. 'They are the same' with no values is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Solve 5x + 8 = 2x − 7. What is x?",
+    "accepted": [
+     "-5",
+     "−5",
+     "x = -5",
+     "x = −5"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Expand and name",
+   "text": "Expand and simplify 5(2x − 3) − 2(x − 4). Then say if your answer is an expression or an equation, and give a reason.",
+   "topic": "Expanding brackets",
+   "marks": 3,
+   "answer": "8x − 7; an expression, because it has no equals sign",
+   "worked": [
+    "5(2x − 3) = 10x − 15.",
+    "−2(x − 4) = −2x + 8.",
+    "Collect like terms: 8x − 7.",
+    "It is an expression because there is no equals sign."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "At least three of the four terms 10x, −15, −2x, +8 are correct."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "8x − 7."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Says 'expression' AND that it has no equals sign (or does not say that two things are equal). 'Expression' alone is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Expand and simplify 4(x − 2) − 3(x − 5). What is the answer?",
+    "accepted": [
+     "x + 7",
+     "x+7",
+     "7 + x"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "Subtracting fractions",
+   "text": "Work out 2/3 − 4/5. Give your answer as a fraction. Then explain why the two fractions need the same denominator before you subtract.",
+   "topic": "Fractions",
+   "marks": 3,
+   "answer": "−2/15; thirds and fifths are parts of different sizes",
+   "worked": [
+    "Use the denominator 15.",
+    "2/3 = 10/15 and 4/5 = 12/15.",
+    "10/15 − 12/15 = −2/15.",
+    "Thirds and fifths are different sizes, so the parts must be the same size before you subtract."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Uses a common denominator of 15 (or a multiple of 15) for both fractions."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "−2/15 or an equal fraction."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "The denominator gives the size of the parts: thirds and fifths are different sizes, so they must be the same before you subtract. 'They are different' about the parts or denominators is enough only with these words; 'it gives the wrong answer' is not."
+    }
+   ],
+   "practice": {
+    "text": "Work out 1/2 − 4/5. Give the answer as a fraction.",
+    "accepted": [
+     "-3/10",
+     "−3/10"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "Sharing money",
+   "text": "Sam and Priya share £72 in the ratio 5 : 3, in that order. Work out how much each of them gets. Then write the fraction of the money that Priya gets.",
+   "topic": "Ratio",
+   "marks": 3,
+   "answer": "Sam £45, Priya £27; Priya gets 3/8",
+   "worked": [
+    "There are 5 + 3 = 8 parts.",
+    "One part is 72 ÷ 8 = £9.",
+    "Sam gets 5 × 9 = £45 and Priya gets 3 × 9 = £27.",
+    "Priya gets 3/8 of the money."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Divides 72 by 8 (the total number of parts)."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Sam £45 and Priya £27, each with the right name."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "Priya's fraction is 3/8 (or 27/72 or an equal fraction)."
+    }
+   ],
+   "practice": {
+    "text": "Share £40 in the ratio 3 : 5. How many pounds is the smaller share?",
+    "accepted": [
+     "15",
+     "£15"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "Gradient of line",
+   "text": "A straight line goes through A (1, 7) and B (4, −5). Work out the gradient of the line. Then say if the line goes up or down from left to right, and give a reason.",
+   "topic": "Straight line gradient",
+   "marks": 3,
+   "answer": "−4; it goes down because the gradient is negative",
+   "worked": [
+    "Change in y: −5 − 7 = −12.",
+    "Change in x: 4 − 1 = 3.",
+    "Gradient = −12 ÷ 3 = −4.",
+    "The gradient is negative, so the line goes down."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Divides the change in y by the change in x, this way up. Small errors in the two changes are allowed."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Gradient −4."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Gives a direction with a correct reason: down because their gradient is negative or because y falls from 7 to −5 (or up if their gradient is positive, because it is positive). A direction alone is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A line goes through (2, 9) and (5, 3). What is its gradient?",
+    "accepted": [
+     "-2",
+     "−2"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "Equal areas",
+   "text": "A rectangle is 6 cm wide and (x + 2) cm long. A triangle has base 8 cm and height (x + 7) cm. The two areas are equal. Form an equation and solve it for x. Then work out the area of the rectangle, with units. Explain why the formula for a triangle's area has a half in it.",
+   "topic": "Area",
+   "marks": 6,
+   "answer": "x = 8; area 60 cm²; a triangle is half of a rectangle with the same base and height",
+   "worked": [
+    "Rectangle: 6(x + 2) = 6x + 12.",
+    "Triangle: 8(x + 7) ÷ 2 = 4x + 28.",
+    "6x + 12 = 4x + 28, so 2x = 16 and x = 8.",
+    "Area = 6 × 10 = 60 cm².",
+    "A triangle fills half of the rectangle with the same base and height."
+   ],
+   "scheme": [
+    {
+     "code": "E1",
+     "marks": 1,
+     "text": "Rectangle area 6(x + 2) or 6x + 12."
+    },
+    {
+     "code": "E2",
+     "marks": 1,
+     "text": "Triangle area 8(x + 7) ÷ 2 or 4(x + 7) or 4x + 28."
+    },
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Puts their two areas equal and collects the x terms correctly on one side (such as 2x = a number)."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "x = 8."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Area 60 cm², with the unit cm². 60 or 60 cm is not enough."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "A triangle is half of a rectangle (or parallelogram) with the same base and height. 'The formula says so' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A triangle has base 10 cm and height 7 cm. What is its area in cm²?",
+    "accepted": [
+     "35",
+     "35 cm²",
+     "35cm²"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}

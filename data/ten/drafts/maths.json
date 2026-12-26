@@ -1,0 +1,709 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 1: Algebra, number and shape",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Solve and check",
+    "text": "Solve 7x + 9 = 3x − 11. Show your working. Then check your answer: put it into both sides of the equation and write the value of each side.",
+    "topic": "Equations with negatives",
+    "marks": 3,
+    "answer": "x = −5; both sides equal −26",
+    "worked": [
+     "Subtract 3x from both sides: 4x + 9 = −11.",
+     "Subtract 9 from both sides: 4x = −20.",
+     "Divide by 4: x = −5.",
+     "Left side: 7 × −5 + 9 = −26. Right side: 3 × −5 − 11 = −26."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Collects the x terms by subtraction: 4x (or −4x) with a single x term left. The number may be wrong. 10x does not earn it."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "x = −5. No other value earns this mark."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Puts their own x into both sides and gives both values correctly as numbers. 'They are the same' with no values is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Solve 5x + 8 = 2x − 7. What is x?",
+     "accepted": [
+      "-5",
+      "−5",
+      "x = -5",
+      "x = −5"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Expand and name",
+    "text": "Expand and simplify 5(2x − 3) − 2(x − 4). Then say if your answer is an expression or an equation, and give a reason.",
+    "topic": "Expanding brackets",
+    "marks": 3,
+    "answer": "8x − 7; an expression, because it has no equals sign",
+    "worked": [
+     "5(2x − 3) = 10x − 15.",
+     "−2(x − 4) = −2x + 8.",
+     "Collect like terms: 8x − 7.",
+     "It is an expression because there is no equals sign."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "At least three of the four terms 10x, −15, −2x, +8 are correct."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "8x − 7."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Says 'expression' AND that it has no equals sign (or does not say that two things are equal). 'Expression' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Expand and simplify 4(x − 2) − 3(x − 5). What is the answer?",
+     "accepted": [
+      "x + 7",
+      "x+7",
+      "7 + x"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Subtracting fractions",
+    "text": "Work out 2/3 − 4/5. Give your answer as a fraction. Then explain why the two fractions need the same denominator before you subtract.",
+    "topic": "Fractions",
+    "marks": 3,
+    "answer": "−2/15; thirds and fifths are parts of different sizes",
+    "worked": [
+     "Use the denominator 15.",
+     "2/3 = 10/15 and 4/5 = 12/15.",
+     "10/15 − 12/15 = −2/15.",
+     "Thirds and fifths are different sizes, so the parts must be the same size before you subtract."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Uses a common denominator of 15 (or a multiple of 15) for both fractions."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "−2/15 or an equal fraction."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "The denominator gives the size of the parts: thirds and fifths are different sizes, so they must be the same before you subtract. 'They are different' about the parts or denominators is enough only with these words; 'it gives the wrong answer' is not."
+     }
+    ],
+    "practice": {
+     "text": "Work out 1/2 − 4/5. Give the answer as a fraction.",
+     "accepted": [
+      "-3/10",
+      "−3/10"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Sharing money",
+    "text": "Sam and Priya share £72 in the ratio 5 : 3, in that order. Work out how much each of them gets. Then write the fraction of the money that Priya gets.",
+    "topic": "Ratio",
+    "marks": 3,
+    "answer": "Sam £45, Priya £27; Priya gets 3/8",
+    "worked": [
+     "There are 5 + 3 = 8 parts.",
+     "One part is 72 ÷ 8 = £9.",
+     "Sam gets 5 × 9 = £45 and Priya gets 3 × 9 = £27.",
+     "Priya gets 3/8 of the money."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Divides 72 by 8 (the total number of parts)."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Sam £45 and Priya £27, each with the right name."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Priya's fraction is 3/8 (or 27/72 or an equal fraction)."
+     }
+    ],
+    "practice": {
+     "text": "Share £40 in the ratio 3 : 5. How many pounds is the smaller share?",
+     "accepted": [
+      "15",
+      "£15"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Gradient of line",
+    "text": "A straight line goes through A (1, 7) and B (4, −5). Work out the gradient of the line. Then say if the line goes up or down from left to right, and give a reason.",
+    "topic": "Straight line gradient",
+    "marks": 3,
+    "answer": "−4; it goes down because the gradient is negative",
+    "worked": [
+     "Change in y: −5 − 7 = −12.",
+     "Change in x: 4 − 1 = 3.",
+     "Gradient = −12 ÷ 3 = −4.",
+     "The gradient is negative, so the line goes down."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Divides the change in y by the change in x, this way up. Small errors in the two changes are allowed."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Gradient −4."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Gives a direction with a correct reason: down because their gradient is negative or because y falls from 7 to −5 (or up if their gradient is positive, because it is positive). A direction alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A line goes through (2, 9) and (5, 3). What is its gradient?",
+     "accepted": [
+      "-2",
+      "−2"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Equal areas",
+    "text": "A rectangle is 6 cm wide and (x + 2) cm long. A triangle has base 8 cm and height (x + 7) cm. The two areas are equal. Form an equation and solve it for x. Then work out the area of the rectangle, with units. Explain why the formula for a triangle's area has a half in it.",
+    "topic": "Area",
+    "marks": 6,
+    "answer": "x = 8; area 60 cm²; a triangle is half of a rectangle with the same base and height",
+    "worked": [
+     "Rectangle: 6(x + 2) = 6x + 12.",
+     "Triangle: 8(x + 7) ÷ 2 = 4x + 28.",
+     "6x + 12 = 4x + 28, so 2x = 16 and x = 8.",
+     "Area = 6 × 10 = 60 cm².",
+     "A triangle fills half of the rectangle with the same base and height."
+    ],
+    "scheme": [
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "Rectangle area 6(x + 2) or 6x + 12."
+     },
+     {
+      "code": "E2",
+      "marks": 1,
+      "text": "Triangle area 8(x + 7) ÷ 2 or 4(x + 7) or 4x + 28."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Puts their two areas equal and collects the x terms correctly on one side (such as 2x = a number)."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "x = 8."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Area 60 cm², with the unit cm². 60 or 60 cm is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "A triangle is half of a rectangle (or parallelogram) with the same base and height. 'The formula says so' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A triangle has base 10 cm and height 7 cm. What is its area in cm²?",
+     "accepted": [
+      "35",
+      "35 cm²",
+      "35cm²"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "7x − 3x + 9 = −11\n4x = −20\nx = −5\nleft: 7 × −5 + 9 = −26\nright: 3 × −5 − 11 = −26",
+    "4x + 9 = −11\n4x = −11 − 9\n4x = −20\nx = −5\ncheck\n−35 + 9 = −26\n−15 − 11 = −26\nboth −26",
+    "take 3x off both sides\n4x + 9 = −11\ntake off 9\n4x = −20\ndivide by 4\nx = −5\nLHS = −26 and RHS = −26",
+    "9 + 11 = −4x\n20 = −4x\nx = −5\n7x + 9 = −26\n3x − 11 = −26"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "4x + 9 = −11\n4x = −20\nx = −5\nleft: 7 × −5 + 9 = −26\nright: 3 × −5 − 11 = ¦−24",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "4x + 9 = −11\n4x = ¦20\nx = 5\nleft: 7 × 5 + 9 = 44\nright: 3 × 5 − 11 = 4",
+     "awarded": [
+      "M1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "4x + 9 = −11\n4x = −20\nx = ¦4 ÷ −20\nx = −0.2\nleft: 7 × −0.2 + 9 = 7.6\nright: 3 × −0.2 − 11 = −11.6",
+     "awarded": [
+      "M1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "4x + 9 = −11\n4x = −20\nx = −5",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "4x + 9 = −11\n4x = −20\nx = −5\ni checked it and both sides come to ¦the same thing",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦10x + 9 = −11\n10x = −20\nx = −2\nleft: 7 × −2 + 9 = −5\nright: 3 × −2 − 11 = −17",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "4x + 9 = −11\n4x = −20\nx = −5\ncheck\nleft: ¦7 + −5 + 9 = 11\nright: 3 + −5 − 11 = −13",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "10x − 15 − 2x + 8\n= 8x − 7\nits an expression because there is no equals sign",
+    "5(2x − 3) = 10x − 15\n−2(x − 4) = −2x + 8\n8x − 7\nexpression, it doesnt have = in it",
+    "10x − 2x = 8x\n−15 + 8 = −7\n8x − 7\nThis is an expression. An equation needs an equals sign and this has none.",
+    "10x − 15 − 2x + 8 = 8x − 7\nthe answer 8x − 7 is an expression as it is not equal to anything"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "10x − ¦12 − 2x + 8\n= 8x − 4\nexpression because there is no equals sign",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "10x − 15 − 2x ¦− 8\n= 8x − 23\nexpression because there is no equals sign",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "10x − 15 − 2x + 8\n= 8x − 7\nits an ¦equation because it has no equals sign. an expression is the one with an equals sign",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "10x − 15 − 2x + 8\n= 8x − 7\nit is an expression",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "10x − 15 − 2x + 8\n= 8x − 7",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "10x − 15 − 2x + 8\n= 8x − 7\nexpression because it hasnt got ¦the sign thing",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦10x − 3 − 2x + 4\n= 8x + 1\nexpression because there is no equals sign",
+     "awarded": [
+      "R1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "10x − 15 − 2x + 8\n= 8x − 7\nits an ¦equation because it has letters and numbers in it",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "10/15 − 12/15 = −2/15\nbecause thirds and fifths are different sizes so you have to make them the same size first",
+    "2/3 = 10/15\n4/5 = 12/15\nanswer −2/15\nThe denominator tells you how big the pieces are. 3 and 5 make different size pieces.",
+    "LCM is 15\n10/15 − 12/15\n= −2/15\nyou cant take thirds from fifths, the parts are not the same size",
+    "20/30 − 24/30 = −4/30\nthe bottom number is the size of each part, it has to be the same size part for both before you subtract"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "10/15 − ¦13/15 = −3/15\nbecause thirds and fifths are different sizes so they need to be the same first",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "10/15 − 12/15 = ¦2/15\nbecause thirds and fifths are different sizes so they need to be the same first",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "10/15 − 12/15 = ¦15/−2\nbecause thirds and fifths are different sizes so they need to be the same first",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "10/15 − 12/15 = −2/15\nyou have to make the denominators the same or you get the wrong answer",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "10/15 − 12/15 = −2/15\nbecause ¦they are not the same things so it doesnt work",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦2/8 − 4/8 = −2/8\nbecause thirds and fifths are different sizes so they need to be the same first",
+     "awarded": [
+      "R1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "10/15 − 12/15 = −2/15\nbecause the denominator shows ¦how many parts you take away, so it has to match",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "5 + 3 = 8\n72 ÷ 8 = 9\nSam = 5 × 9 = £45\nPriya = 3 × 9 = £27\nPriya gets 3/8",
+    "8 parts altogether\neach part is £9\nsam gets £45 and priya gets £27\nfraction for priya is 27/72",
+    "72 ÷ 8 = 9\n9 × 5 = 45\n9 × 3 = 27\nso Sam has £45, Priya has £27\nPriya has 3/8 of it",
+    "total parts 8, one part 72 ÷ 8 = £9\nSam £45\nPriya £27\ncheck 45 + 27 = 72\nPriya = 3/8"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "72 ÷ 8 = 9\nSam = 5 × 9 = ¦£40\nPriya = 3 × 9 = £27\nPriya gets 3/8",
+     "awarded": [
+      "M1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "72 ÷ 8 = 9\nSam = ¦£27\nPriya = £45\nPriya gets 3/8",
+     "awarded": [
+      "M1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "5 + 3 = 8\n72 ÷ 8 = 9\nSam = £45\nPriya = £27",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "72 ÷ 8 = 9\nSam = £45\nPriya = £27\nPriya gets ¦a bit of it, less than half",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Sam = ¦72 ÷ 5 = £14.40\nPriya = 72 ÷ 3 = £24\nPriya gets 3/8",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "72 ÷ 8 = 9\nSam = £45\nPriya = £27\nPriya gets ¦3/5 of the money",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "−5 − 7 = −12\n4 − 1 = 3\n−12 ÷ 3 = −4\nit goes down because the gradient is negative",
+    "gradient = change in y / change in x\n= −12/3 = −4\ngoes down, y gets smaller from 7 to −5 as x gets bigger",
+    "y goes down 12 when x goes along 3\n−12 ÷ 3 = −4\nso the line slopes down as the gradient is a minus number",
+    "m = (−5 − 7) ÷ (4 − 1) = −4\nDown. A negative gradient means it goes downhill from left to right."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "−5 − 7 = −12\n4 − 1 = ¦2\n−12 ÷ 2 = −6\nit goes down because the gradient is negative",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "−5 − 7 = ¦12\n4 − 1 = 3\n12 ÷ 3 = 4\nit goes up because the gradient is positive",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "−5 − 7 = −12\n4 − 1 = 3\ngradient = ¦3 ÷ −12 = −0.25\nit goes down because the gradient is negative",
+     "awarded": [
+      "R1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "−5 − 7 = −12\n4 − 1 = 3\n−12 ÷ 3 = −4\nit goes down",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "−5 − 7 = −12\n4 − 1 = 3\n−12 ÷ 3 = −4",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "−12 ÷ 3 = −4\nit goes down because of ¦how the number is",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "gradient = ¦−5 − 7 = −12\nit goes down because the gradient is negative",
+     "awarded": [
+      "R1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "−12 ÷ 3 = −4\nit goes ¦up because a negative gradient goes up from left to right",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "rectangle = 6(x + 2) = 6x + 12\ntriangle = 8(x + 7) ÷ 2 = 4x + 28\n6x + 12 = 4x + 28\n2x = 16\nx = 8\narea = 6 × 10 = 60 cm²\nhalf because a triangle is half of a rectangle with the same base and height",
+    "6 × (x + 2) = 6x + 12\n1/2 × 8 × (x + 7) = 4x + 28\nso 6x + 12 = 4x + 28\n6x − 4x = 28 − 12\nx = 8\nArea is 60 cm²\nIf you draw a box round a triangle with the same base and height the triangle is only half of the box.",
+    "6x + 12 = 4(x + 7)\n6x + 12 = 4x + 28\n2x + 12 = 28\n2x = 16, x = 8\nlength is 10 so area = 60 cm²\ntwo of the same triangle fit together to make a parallelogram with that base and height so one is half",
+    "areas\nrect 6x + 12\ntri 4x + 28\n2x = 16\nx = 8\n6 × 8 + 12 = 60 cm²\nthe half is there because base × height gives a whole rectangle and the triangle is half of it"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "6x + 12\n8(x + 7) ÷ 2 = 4x + ¦24\n6x + 12 = 4x + 24\n2x = 12\nx = 6\narea = 6 × 8 = 48 cm²\na triangle is half of a rectangle with the same base and height",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "6x + 12\n4x + 28\n2x = 16\nx = 8\narea = 6 × 10 = ¦70 cm²\na triangle is half of a rectangle with the same base and height",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "A1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "6x + 12\n4x + 28\n6x + 12 = 4x + 28\n2x = 28 ¦+ 12\n2x = 40\nx = 20\narea = 6 × 22 = 132 cm²\na triangle is half of a rectangle with the same base and height",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "rectangle = ¦6(x + 2) ÷ 2 = 3x + 6\ntriangle = 8(x + 7) = 8x + 56\n3x + 6 = 8x + 56\n−5x = 50\nx = −10\narea = 3 × −10 + 6 = −24 cm²\na triangle is half of a rectangle with the same base and height",
+     "awarded": [
+      "M1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "6x + 12 = 4x + 28\n2x = 16\nx = 8\narea = 60 cm²\nthere is a half because the formula is half × base × height",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "6x + 12 = 4x + 28\n2x = 16\nx = 8\na triangle is half of a rectangle with the same base and height",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "A1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "6x + 12 = 4x + 28\n2x = 16\nx = 8\narea = 60 cm²\nthe half is because a triangle is only half of ¦the other thing",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "6x + 12 = 4x + 28\n2x = 16\nx = 8\narea = 6 × 10 = ¦60 cm\na triangle is half of a rectangle with the same base and height",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "A1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "6x + 12 = 4x + 28\n2x = 16\nx = 8\narea = 60 cm²\nthere is a half because a triangle has ¦3 sides and that is less than a rectangle",
+     "awarded": [
+      "E1",
+      "E2",
+      "M1",
+      "A1",
+      "A2"
+     ]
+    }
+   ]
+  }
+ }
+}

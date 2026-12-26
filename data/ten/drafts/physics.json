@@ -1,0 +1,678 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 1: Forces, energy and waves",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Who is faster",
+    "text": "A cyclist travels 180 m in 30 s. A runner travels 60 m in 12 s. Work out the speed of the cyclist and the speed of the runner, in m/s. Who is faster? Give a reason.",
+    "topic": "speed",
+    "marks": 3,
+    "answer": "Cyclist 6 m/s, runner 5 m/s. The cyclist is faster because their speed is greater.",
+    "worked": [
+     "Speed = distance ÷ time.",
+     "Cyclist: 180 ÷ 30 = 6 m/s.",
+     "Runner: 60 ÷ 12 = 5 m/s.",
+     "6 m/s is greater than 5 m/s, so the cyclist is faster."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Cyclist's speed is 6 (m/s)."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Runner's speed is 5 (m/s)."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says the cyclist is faster AND gives the reason: the cyclist's speed is greater (6 is more than 5), or they go more metres each second. 'Cyclist' alone, 'it is more' or 'they go further' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A car travels 100 m in 5 s. What is its speed in m/s?",
+     "accepted": [
+      "20",
+      "20 m/s"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Weight on the Moon",
+    "text": "An astronaut has a mass of 70 kg. On the Moon, gravitational field strength is 1.6 N/kg. Calculate the astronaut's weight on the Moon. Say what happens to their mass on the Moon, and give a reason.",
+    "topic": "forces",
+    "marks": 3,
+    "answer": "Weight = 112 N. The mass stays 70 kg because the amount of matter in the astronaut does not change.",
+    "worked": [
+     "Weight = mass × gravitational field strength.",
+     "70 × 1.6 = 112 N.",
+     "The mass stays at 70 kg, because the astronaut is made of the same amount of matter."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Weight on the Moon is 112 (N)."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Says the mass stays the same (70 kg)."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "Reason: the astronaut has the same amount of matter (or the same number of particles or atoms). 'Same stuff' or 'mass does not change' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the weight in newtons of a 5 kg bag on Earth, where g is 10 N/kg?",
+     "accepted": [
+      "50",
+      "50 N"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Float or sink",
+    "text": "A metal block has a mass of 240 g and a volume of 30 cm³. Calculate its density and give the unit. The density of water is 1 g/cm³. Will the block float or sink in water? Explain why.",
+    "topic": "density",
+    "marks": 3,
+    "answer": "8 g/cm³. It sinks because it is more dense than water.",
+    "worked": [
+     "Density = mass ÷ volume.",
+     "240 ÷ 30 = 8 g/cm³.",
+     "8 is greater than 1, so the block is more dense than water and it sinks."
+    ],
+    "scheme": [
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Density is 8."
+     },
+     {
+      "code": "C2",
+      "marks": 1,
+      "text": "Gives the unit g/cm³ (or grams per cubic centimetre)."
+     },
+     {
+      "code": "C3",
+      "marks": 1,
+      "text": "Says it sinks because its density is greater than the density of water (or 8 is more than 1 for density). 'It is heavier' or 'it is more than water' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A solid has a mass of 20 g and a volume of 10 cm³. What is its density in g/cm³?",
+     "accepted": [
+      "2",
+      "2 g/cm³",
+      "2 g/cm3"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "A falling ball",
+    "text": "A ball is dropped from a high window. Name the energy store that empties and the energy store that fills as it falls. Explain why the ball's kinetic energy just before landing is less than the energy that left the first store.",
+    "topic": "energy transfers",
+    "marks": 3,
+    "answer": "The gravitational potential store empties and the kinetic store fills. Air resistance transfers some energy to the thermal store of the air and ball.",
+    "worked": [
+     "The ball loses height, so its gravitational potential store empties.",
+     "It speeds up, so its kinetic store fills.",
+     "Air resistance transfers some of the energy to the thermal store of the air and the ball."
+    ],
+    "scheme": [
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "The gravitational potential (energy) store empties."
+     },
+     {
+      "code": "D2",
+      "marks": 1,
+      "text": "The kinetic (energy) store fills."
+     },
+     {
+      "code": "D3",
+      "marks": 1,
+      "text": "Gives air resistance (friction with the air, or the ball hitting air particles) as the reason that some energy goes elsewhere. 'Some energy is lost' or 'because of the air stuff' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which energy store fills when a car speeds up?",
+     "accepted": [
+      "kinetic",
+      "kinetic store",
+      "kinetic energy"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Removing a lamp",
+    "text": "Circuit A has two lamps in series with a battery. Circuit B has two lamps in parallel with a battery. One lamp is removed from each circuit. Say what happens to the other lamp in circuit A and in circuit B. Explain why this happens in circuit A.",
+    "topic": "electric circuits",
+    "marks": 3,
+    "answer": "In A the other lamp goes out. In B it stays on. A series circuit has only one loop, so removing a lamp breaks it and no current flows.",
+    "worked": [
+     "In circuit A the other lamp goes out.",
+     "In circuit B the other lamp stays on.",
+     "A series circuit has only one path. Removing a lamp makes a gap, so current cannot flow."
+    ],
+    "scheme": [
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "Circuit A: the other lamp goes out."
+     },
+     {
+      "code": "E2",
+      "marks": 1,
+      "text": "Circuit B: the other lamp stays on."
+     },
+     {
+      "code": "E3",
+      "marks": 1,
+      "text": "Reason for A: there is only one loop or path, and it is now broken (a gap), so current cannot flow. Must say that the current stops or the circuit is broken. 'It can't get through' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "In which type of circuit is there only one path for the current: series or parallel?",
+     "accepted": [
+      "series"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Echo and sound",
+    "text": "A girl stands 170 m from a wall. She claps and hears the echo 1.0 s later. Calculate the speed of sound, showing the distance the sound travels. Name the type of wave that sound is, and describe how the air particles move. Explain why sound cannot travel through space.",
+    "topic": "waves",
+    "marks": 6,
+    "answer": "Distance 340 m, speed 340 m/s. Sound is a longitudinal wave: particles vibrate parallel to the direction of travel. Space has no particles to pass on the vibrations.",
+    "worked": [
+     "The sound goes to the wall and back: 2 × 170 = 340 m.",
+     "Speed = 340 ÷ 1.0 = 340 m/s.",
+     "Sound is a longitudinal wave.",
+     "The air particles vibrate back and forth, parallel to the direction the wave travels.",
+     "Space is a vacuum, so there are no particles to pass on the vibrations."
+    ],
+    "scheme": [
+     {
+      "code": "F1",
+      "marks": 1,
+      "text": "The sound travels 340 m (there and back)."
+     },
+     {
+      "code": "F2",
+      "marks": 1,
+      "text": "Speed is 340 (m/s), from distance ÷ time."
+     },
+     {
+      "code": "F3",
+      "marks": 1,
+      "text": "Sound is a longitudinal wave."
+     },
+     {
+      "code": "F4",
+      "marks": 1,
+      "text": "The particles vibrate (oscillate, move back and forth). 'They move' is not enough."
+     },
+     {
+      "code": "F5",
+      "marks": 1,
+      "text": "The vibration is parallel to (in the same direction as) the direction the wave travels."
+     },
+     {
+      "code": "F6",
+      "marks": 1,
+      "text": "Space has no particles, or no air, or is a vacuum, so nothing can pass on the vibrations. 'There is no stuff' or 'nothing to carry it' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is sound a longitudinal wave or a transverse wave?",
+     "accepted": [
+      "longitudinal",
+      "longitudinal wave"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "cyclist 180 ÷ 30 = 6 m/s\nrunner 60 ÷ 12 = 5 m/s\nthe cyclist is faster because 6 m/s is more than 5 m/s",
+    "The cyclist goes 6 m/s and the runner goes 5 m/s. The cyclist is faster as their speed is bigger.",
+    "180/30 = 6\n60/12 = 5\nCyclist is quicker because they go 6 metres every second and the runner only goes 5.",
+    "Speed = distance ÷ time\nCyclist = 6 m/s\nRunner = 5 m/s\nCyclist wins because 6 is greater than 5."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "180 ÷ 30 = 6 m/s\n60 ÷ 12 = ¦4 m/s\nthe cyclist is faster because 6 m/s is more than 4 m/s",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "speed = time ÷ distance\ncyclist ¦30 ÷ 180 = 0.17 m/s\nrunner 12 ÷ 60 = 0.2 m/s\nrunner is faster because 0.2 is more than 0.17",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "cyclist = 6 m/s\nrunner = 5 m/s\nThe cyclist is faster.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "cyclist 180 ÷ 30 = 6 m/s\nrunner 60 ÷ 12 = 5 m/s",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "cyclist 6 m/s\nrunner 5 m/s\nthe cyclist is faster because ¦it is more",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "speed = distance x time\ncyclist ¦180 x 30 = 5400 m/s\nrunner 60 x 12 = 720 m/s\ncyclist is faster because 5400 is more",
+     "awarded": [],
+     "also": [
+      1
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "cyclist 180 ÷ 30 = 6 m/s\nrunner 60 ÷ 12 = 5 m/s\nthe ¦runner is faster because they took less time",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "70 x 1.6 = 112 N\nThe mass stays 70 kg because they still have the same amount of matter.",
+    "Weight = 112 N. Their mass doesnt change because the astronaut is made of the same number of atoms.",
+    "weight = mass x g = 70 x 1.6 = 112 newtons\nmass is the same, 70 kg, as there is the same amount of matter in them",
+    "112 N\nMass stays the same because they still have all the same particles in their body on the moon."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "70 x 1.6 = ¦102 N\nThe mass stays 70 kg because they still have the same amount of matter.",
+     "awarded": [
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "The ¦mass on the moon is 70 x 1.6 = 112 kg. The weight stays 70 N because they have the same amount of matter.",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "weight = 70 x 1.6 = 112 N\nTheir mass stays the same, 70 kg.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "weight = mass x g\n70 x 1.6 = 112 N",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Their mass stays at 70 kg because they are still made of the same amount of matter.",
+     "awarded": [
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "70 x 1.6 = 112 N\nmass stays 70 kg because they still have the same ¦stuff",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "70 x 1.6 = 112 N\nTheir mass ¦gets smaller on the moon because there is less gravity pulling on them.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "weight = ¦70 ÷ 1.6 = 43.75 N\nmass stays 70 kg because they have the same amount of matter",
+     "awarded": [
+      "B2",
+      "B3"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "240 ÷ 30 = 8 g/cm³\nIt will sink because it is more dense than water.",
+    "density = mass ÷ volume = 8 g/cm³\nsinks as 8 g/cm³ is a bigger density than 1 g/cm³",
+    "The density is 8 grams per cubic centimetre. The block sinks because its density is higher than waters density.",
+    "240/30 = 8 g/cm³\nSink. The density of the metal (8) is more than the density of water (1)."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "240 ÷ 30 = ¦6 g/cm³\nIt will sink because it is more dense than water.",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "density = ¦30 ÷ 240 = 0.125 g/cm³\nIt will float because it is less dense than water.",
+     "awarded": [
+      "C2"
+     ],
+     "also": [
+      2
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "240 ÷ 30 = 8 g/cm³\nThe block will sink.",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "density = mass ÷ volume\n240 ÷ 30 = 8 g/cm³",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "240 ÷ 30 = 8\nIt sinks because it is more dense than water.",
+     "awarded": [
+      "C1",
+      "C3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "240 ÷ 30 = 8 g/cm³\nit sinks because ¦it is more than the water",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "240 ÷ 30 = 8 g/cm³\nIt sinks because ¦metal is heavy and heavy things always sink.",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "density = ¦240 x 30 = 7200 g/cm³\nIt will sink because it is more dense than water.",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "The gravitational potential store empties and the kinetic store fills.\nSome energy goes to the air as heat because of air resistance.",
+    "gravitational potential goes down, kinetic goes up\nair resistance acts on the ball so some energy ends up in the thermal store",
+    "Empties = gravitational potential energy\nFills = kinetic energy\nIt is less because friction with the air warms up the air and ball.",
+    "The GPE store empties into the kinetic store. Not all of it gets there because the ball hits air particles on the way and heats them."
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "The ¦kinetic store empties and the gravitational potential store fills.\nSome energy goes to heat because of air resistance.",
+     "awarded": [
+      "D3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "The gravitational potential store empties and the kinetic store fills. Not all of the energy gets to the kinetic store.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The gravitational potential store empties.\nThe kinetic energy is less because of air resistance.",
+     "awarded": [
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "gravitational potential empties\nkinetic fills",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "gravitational potential empties and kinetic fills\nit is less because some goes into ¦stuff around it",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The ¦chemical store empties and the kinetic store fills.\nIt is less because air resistance turns some into heat.",
+     "awarded": [
+      "D2",
+      "D3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "gravitational potential empties and kinetic fills\nIt is less because ¦energy gets used up and destroyed when things fall.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "A: the other lamp goes off\nB: the other lamp stays on\nIn A there is only one loop so it is broken and no current can flow.",
+    "In circuit A the lamp goes out but in B it stays lit. This is because series has one path and taking a lamp out leaves a gap so the current stops.",
+    "A goes out. B stays on.\nA goes out because removing the lamp breaks the circuit so current cant flow round.",
+    "circuit A = other bulb turns off\ncircuit B = other bulb still works\nwhy: A is one single loop and now it is broken"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "A: the other lamp ¦stays on\nB: the other lamp goes out\nbecause B is one single loop so taking a lamp out stops the current.",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "In circuit A the other lamp goes out. In circuit B the other lamp stays on.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "In circuit A the other lamp goes out because there is only one loop, so it is broken and no current flows.",
+     "awarded": [
+      "E1",
+      "E3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A goes out and B stays on\nin A its because ¦it cant get round any more",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "A goes out and B ¦goes out too\nA goes out because the one loop is broken so no current flows.",
+     "awarded": [
+      "E1",
+      "E3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "A goes out and B stays on\nA goes out because ¦the first lamp used to make the electricity for the second one.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "distance = 2 x 170 = 340 m\nspeed = 340 ÷ 1.0 = 340 m/s\nSound is a longitudinal wave. The particles vibrate parallel to the way the wave goes.\nIt cant go in space because there are no particles to pass it on.",
+    "The sound goes there and back so 340 m. 340 ÷ 1 = 340 m/s.\nIt is a longitudinal wave. The air particles move back and forth in the same direction as the wave travels.\nSpace is a vacuum so there is nothing to vibrate.",
+    "170 + 170 = 340 m\n340/1.0 = 340 m/s\nlongitudinal\nparticles oscillate in the same direction that the sound is going\nno air in space so the vibrations cant be passed along",
+    "Speed = distance / time = 340 / 1.0 = 340 m/s (340 m because to the wall and back).\nSound waves are longitudinal, the particles vibrate parallel to the direction of the wave.\nSound needs particles and space doesnt have any."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "distance = 2 x 170 = 340 m\nspeed = 340 ÷ 1.0 = ¦34 m/s\nSound is a longitudinal wave. The particles vibrate parallel to the way the wave goes.\nIt cant go in space because there are no particles to pass it on.",
+     "awarded": [
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "distance = 2 x 170 = 340 m\nspeed = time ÷ distance = ¦1.0 ÷ 340 = 0.0029 m/s\nSound is a longitudinal wave. The particles vibrate parallel to the way the wave goes.\nIt cant go in space because there are no particles to pass it on.",
+     "awarded": [
+      "F1",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "distance = 2 x 170 = 340 m\nspeed = 340 ÷ 1.0 = 340 m/s\nSound is a longitudinal wave. The particles vibrate parallel to the way the wave goes.\nSound cannot travel through space.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Sound is a longitudinal wave. The particles vibrate parallel to the way the wave goes.\nIt cant go in space because there are no particles to pass it on.",
+     "awarded": [
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "distance = 2 x 170 = 340 m\nspeed = 340 ÷ 1.0 = 340 m/s\nSound is a longitudinal wave. The particles vibrate parallel to the way the wave goes.\nIt cant go in space because there is no ¦stuff there.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "speed = distance ÷ time = ¦170 ÷ 1.0 = 170 m/s\nthe sound goes 170 m\nSound is a longitudinal wave. The particles vibrate parallel to the way the wave goes.\nIt cant go in space because there are no particles to pass it on.",
+     "awarded": [
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "distance = 2 x 170 = 340 m\nspeed = 340 ÷ 1.0 = 340 m/s\nSound is a longitudinal wave. The particles ¦travel all the way from her to the wall and back.\nIt cant go in space because there are no particles to pass it on.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F6"
+     ]
+    }
+   ]
+  }
+ }
+}
