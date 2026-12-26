@@ -863,6 +863,35 @@ Results (the run without hints):
 
 **Rule for each later test:** use readers that receive only their job, in a folder with a neutral name. Code checks their records before the scores.
 
+### Two wrong answers, without hints (mark-43)
+
+Question: all 15 first readers of mark-39 saw a message that stated the rule. They gave almost no false ideas. What do readers say who receive only their job?
+
+What the old readers saw, from their records: the 15 first readers saw the message, the branch name and the last commits. The nine readers of the mix
+check saw the branch name and the last commits, but not the message.
+
+Design, fixed before any new Claude run:
+
+1. **The same pupils and the same sets.** No pupil plays again. The 24 jobs hold the same items in the same order as in mark-39: five sets for each of
+   *answers only*, *answers and working* and *told to see it twice*, and the nine sets of the mix check with 29% careless pupils.
+2. **The same instructions and the same model** (Sonnet). Two things change: a reader gives its list as its answer, because it can only read. And it is a type
+   of agent that receives no hints. The folders have numbers in a mixed order, so a name does not show the way.
+3. **Before the scores,** code checks the record of each reader for the hints.
+4. **Two counts of false ideas.** *Later answers* is the count of mark-39: the three predicted answers are not those of the correct method.
+   *Words* also counts a cause that names a wrong idea in words, as in mark-41. We use *words* for questions 2 and 3, because it misses less.
+
+Questions and rules, fixed before the run:
+- **1. Does the pass rule of mark-39 still hold?** *Answers only* with the rule of two gives a false idea to at most 5% of the careless pupils (*later answers*),
+  and the rule loses at most 10 points of the ideas found.
+- **2. Were the first readers too careful?** Yes, only if *answers only* now gives more false ideas, and the 95% interval of the change does not include zero.
+- **3. Does the rule of two help?** Yes, only if it removes false ideas from *answers only*, and the 95% interval of the change does not include zero.
+- **4. Does the mix matter?** The same rule as in mark-39: the interval of the change in false ideas (*later answers*) does not include zero.
+
+We report all other ways with the same numbers, and each false idea, so that a person can judge it.
+
+Limits: one new run, so chance between runs stays in each change. The type of agent changes together with the hints, so we cannot separate the two.
+We found the reason for this test after we saw the scores of mark-39 and mark-40. The careless pupils are still easy for the rule: 49 of 51 have one wrong answer.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
