@@ -1,8 +1,11 @@
-"""Ten subjects, one homework each, for a new class of 12 pupils. Eight pupils have a prescribed pattern.
+"""Ten subjects, three homeworks each, for a new class of 12 pupils. Eight pupils have a prescribed pattern.
 
 A Claude agent for each subject writes a draft: the homework, its mark scheme, right answers, and wrong
 answers of each kind. The agent does not know the pupils or the patterns. Code then gives the answers to the
 pupils, so that each pattern has the planned number of examples, and it writes the answer key.
+
+Homework 2 and 3 are harder: less clear answers and messier writing. A homework has a name such as `french`
+(homework 1), `french-2` or `french-3`.
 
 Run: uv run python -m marking.ten_subjects check|build|prepare|collect|results ...
 """
@@ -15,6 +18,8 @@ import random
 import shutil
 import sys
 from collections import Counter
+from collections.abc import Iterable
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from pydantic import Field, TypeAdapter, ValidationError
@@ -44,7 +49,8 @@ APP = ROOT / "web" / "public" / "data" / "ten"
 NAMES = ROOT / "skills" / "names-any-subject" / "NAMES.md"
 SEED = 2044
 LINE = 25.5  # The width of a line of writing in digit heights, as in the science homework.
-HOMEWORK = 1
+ROUNDS = (1, 2, 3)
+SECONDS = 12  # Wrong answers with two kinds of mistake that each harder homework needs.
 
 SUBJECTS = {
     "maths": "Maths",
@@ -60,6 +66,21 @@ SUBJECTS = {
 }
 LANGUAGES = ("french", "spanish")
 CREDIT = "The questions are our own. No real pupil wrote these answers."
+
+
+def name_of(subject: str, homework: int = 1) -> str:
+    return subject if homework == 1 else f"{subject}-{homework}"
+
+
+def split_name(name: str) -> tuple[str, int]:
+    """The subject and the number of the homework."""
+    subject, _, number = name.rpartition("-")
+    return (subject, int(number)) if number.isdigit() else (name, 1)
+
+
+def names_in(rounds: Iterable[int]) -> list[str]:
+    return [name_of(s, n) for n in rounds for s in SUBJECTS]
+
 
 ACROSS = (Theme.SLIP, Theme.NO_REASON, Theme.BLANK, Theme.HALF_ANSWER, Theme.VAGUE, Theme.SWAP)
 WRITTEN = (Theme.SLIP, Theme.SWAP, Theme.NO_REASON, Theme.HALF_ANSWER, Theme.VAGUE)  # In every draft.
@@ -140,6 +161,7 @@ class Wrong(Model):
     kind: Theme
     text: str
     awarded: list[str]
+    second: Theme | None = Field(None, description="Another kind of mistake in the same answer")
     also: list[int] = Field(default_factory=list, description="Other marks that a fair marker could give")
 
 
@@ -165,8 +187,8 @@ def kinds_needed(subject: str) -> dict[Theme, int]:
     return need
 
 
-def draft_faults(draft: Draft, subject: str) -> list[str]:
-    faults = []
+def draft_faults(draft: Draft, name: str) -> list[str]:
+    faults, (subject, homework) = [], split_name(name)
     questions = draft.assignment.questions
     if [q.id for q in questions] != [f"q{n}" for n in range(1, 7)] or [q.number for q in questions] != list(
         range(1, 7)
@@ -208,17 +230,22 @@ def draft_faults(draft: Draft, subject: str) -> list[str]:
                 )
             if w.text.count("¦") != (0 if w.kind in NO_LINE else 1):
                 faults.append(f"{name}: wrong number of ¦ signs in {w.text[:40]!r}")
+            if w.second in (w.kind, Theme.BLANK):
+                faults.append(f"{name}: second must be another kind, and not blank")
             if w.kind == Theme.BLANK or not w.text.strip():
                 faults.append(f"{name}: do not write blank answers")
         possible.update({w.kind for w in texts.wrong})
     for kind, least in kinds_needed(subject).items():
         if possible[kind] < least:
             faults.append(f"{kind.value}: possible in {possible[kind]} questions, but it needs {least}")
+    both = sum(w.second is not None for texts in draft.answers.values() for w in texts.wrong)
+    if homework > 1 and both < SECONDS:
+        faults.append(f"{both} wrong answers have a second kind of mistake, but the homework needs {SECONDS}")
     return faults
 
 
-def load_draft(subject: str) -> Draft:
-    return Draft.model_validate_json((DATA / "drafts" / f"{subject}.json").read_bytes())
+def load_draft(name: str) -> Draft:
+    return Draft.model_validate_json((DATA / "drafts" / f"{name}.json").read_bytes())
 
 
 # The class
@@ -228,15 +255,21 @@ def pupils() -> list[Pupil]:
     return [Pupil(id=f"c{n:02}", name=name) for n, name in enumerate(PUPILS, 1)]
 
 
-def writers() -> list[Writer]:
-    """Neat hands only. The hard test covers messy writing."""
-    return [Writer(pupil_id=p.id, hand=f"ten-{p.id}", legibility=1 + n % 2) for n, p in enumerate(pupils())]
+LEVELS = {1: (1, 2), 2: (3, 3), 3: (3, 4)}  # How messy the writing is, for the odd and the even pupils.
+
+
+def writers(homework: int = 1) -> list[Writer]:
+    """Homework 1 is neat. Homework 2 is untidy, and homework 3 is untidy or messy."""
+    levels = LEVELS[homework]
+    return [
+        Writer(pupil_id=p.id, hand=f"ten-{p.id}", legibility=levels[n % 2]) for n, p in enumerate(pupils())
+    ]
 
 
 Slot = tuple[str, str]  # A subject and a question.
 
 
-def plan_kinds(drafts: dict[str, Draft]) -> dict[str, dict[Slot, Theme]]:
+def plan_kinds(drafts: dict[str, Draft], homework: int = 1) -> dict[str, dict[Slot, Theme]]:
     """Which mistake each pupil makes, and where. Prescribed examples first, then ordinary mistakes."""
     can: dict[Slot, set[Theme]] = {
         (s, q): {w.kind for w in texts.wrong} | ({Theme.BLANK} if q in BLANKS else set())
@@ -246,7 +279,7 @@ def plan_kinds(drafts: dict[str, Draft]) -> dict[str, dict[Slot, Theme]]:
     prescribed = {p.pupil_id: p for p in PRESCRIBED}
     planned: dict[str, dict[Slot, Theme]] = {}
     for pupil in pupils():
-        rng = random.Random(f"{SEED}-{HOMEWORK}-{pupil.id}")
+        rng = random.Random(f"{SEED}-{homework}-{pupil.id}")
         mine: dict[Slot, Theme] = {}
         pattern = prescribed.get(pupil.id)
         if pattern:
@@ -297,25 +330,25 @@ def wrap(text: str, hand: Hand) -> tuple[list[str], int | None]:
 
 
 def build_subject(
-    subject: str, draft: Draft, planned: dict[str, dict[Slot, Theme]]
+    subject: str, draft: Draft, planned: dict[str, dict[Slot, Theme]], homework: int = 1
 ) -> tuple[list[PupilAnswer], AnswerKey]:
-    hands = {w.pupil_id: make_hand(w.hand, w.legibility) for w in writers()}
+    hands = {w.pupil_id: make_hand(w.hand, w.legibility) for w in writers(homework)}
     answers, entries = [], []
     for q in draft.assignment.questions:
         texts = draft.answers[q.id]
-        order = random.Random(f"{SEED}-{subject}-{q.id}")
+        order = random.Random(f"{SEED}-{name_of(subject, homework)}-{q.id}")
         right = order.sample(texts.correct, len(texts.correct))
         for n, pupil in enumerate(pupils()):
             kind = planned[pupil.id].get((subject, q.id))
             lines: list[str] = []
-            error, awarded, also = None, [], []
+            error, awarded, also, second = None, [], [], None
             if kind is None:
                 lines, _ = wrap(right[n % len(right)], hands[pupil.id])
                 awarded = [p.code for p in q.scheme]
             elif kind != Theme.BLANK:
                 wrong = order.choice([w for w in texts.wrong if w.kind == kind])
                 lines, error = wrap(wrong.text, hands[pupil.id])
-                awarded, also = wrong.awarded, wrong.also
+                awarded, also, second = wrong.awarded, wrong.also, wrong.second
             answers.append(PupilAnswer(pupil_id=pupil.id, question_id=q.id, lines=lines))
             entries.append(
                 KeyEntry(
@@ -323,6 +356,7 @@ def build_subject(
                     question_id=q.id,
                     expected_marks=len(awarded),
                     theme=kind,
+                    second=second,
                     error_line=error,
                     accepted_marks=also,
                     expected_points=awarded if q.marks >= LONG_MARKS else None,
@@ -348,14 +382,14 @@ def dump(path: Path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def folder(subject: str) -> Path:
-    return DATA / subject
+def folder(name: str) -> Path:
+    return DATA / name
 
 
-def assignment_of(subject: str, draft: Draft) -> Assignment:
+def assignment_of(subject: str, draft: Draft, homework: int = 1) -> Assignment:
     return draft.assignment.model_copy(
         update={
-            "id": f"ten-{subject}-{HOMEWORK}",
+            "id": f"ten-{subject}-{homework}",
             "class_name": f"9T {SUBJECTS[subject]}" if len(SUBJECTS[subject]) < 10 else "9T",
             "teacher": TEACHERS[subject],
             "credit": CREDIT,
@@ -363,22 +397,32 @@ def assignment_of(subject: str, draft: Draft) -> Assignment:
     )
 
 
-def build() -> None:
+def build(homework: int = 1) -> None:
     """Writes the homeworks, the answers and the keys, and draws the pages and the crops."""
-    drafts = {s: load_draft(s) for s in SUBJECTS}
-    if faults := [f"{s}: {f}" for s, d in drafts.items() for f in draft_faults(d, s)]:
+    drafts = {s: load_draft(name_of(s, homework)) for s in SUBJECTS}
+    if faults := [f"{s}: {f}" for s, d in drafts.items() for f in draft_faults(d, name_of(s, homework))]:
         raise ValueError("\n".join(faults))
-    planned = plan_kinds(drafts)
+    planned = plan_kinds(drafts, homework)
     dump(DATA / "pupils.json", [p.model_dump(mode="json") for p in pupils()])
-    dump(DATA / "writers.json", [w.model_dump(mode="json") for w in writers()])
+    dump(
+        DATA / f"{name_of('writers', homework)}.json", [w.model_dump(mode="json") for w in writers(homework)]
+    )
+    jobs = []
     for subject, draft in drafts.items():
-        assignment = assignment_of(subject, draft)
-        answers, key = build_subject(subject, draft, planned)
-        dump(folder(subject) / "assignment.json", assignment.model_dump(mode="json"))
-        dump(folder(subject) / "answers.json", [a.model_dump(mode="json") for a in answers])
-        dump(folder(subject) / "key.json", key.model_dump(mode="json"))
-        pages.render_pages(assignment, pupils(), answers, writers(), folder(subject) / "pages")
-        pages.crop_answers(folder(subject) / "pages", APP / subject, width=720, quality=70)
+        assignment, name = assignment_of(subject, draft, homework), name_of(subject, homework)
+        answers, key = build_subject(subject, draft, planned, homework)
+        dump(folder(name) / "assignment.json", assignment.model_dump(mode="json"))
+        dump(folder(name) / "answers.json", [a.model_dump(mode="json") for a in answers])
+        dump(folder(name) / "key.json", key.model_dump(mode="json"))
+        jobs.append((name, assignment, answers, writers(homework)))
+    with ProcessPoolExecutor(max_workers=6) as pool:
+        list(pool.map(draw, jobs))
+
+
+def draw(job: tuple[str, Assignment, list[PupilAnswer], list[Writer]]) -> None:
+    name, assignment, answers, hands = job
+    pages.render_pages(assignment, pupils(), answers, hands, folder(name) / "pages")
+    pages.crop_answers(folder(name) / "pages", APP / name, width=720, quality=70)
 
 
 # Marking
@@ -406,20 +450,20 @@ When all the files are there, reply with one line: the number of files that you 
 """
 
 
-def prepare(jobs: Path, run: int = 1, size: int = 6) -> list[Path]:
+def prepare(jobs: Path, rounds: Iterable[int] = (1,), run: int = 1, size: int = 6) -> list[Path]:
     """One job folder for each subject and group of pupils. It never holds the key or the planned answers."""
     if jobs.exists() and any(jobs.iterdir()):
         raise ValueError(f"{jobs} is not empty")
     rng, out = random.Random(f"{SEED}-jobs-{run}"), []
     ids = [p.id for p in pupils()]
     groups = []
-    for subject in SUBJECTS:
+    for name in names_in(rounds):
         order = rng.sample(ids, len(ids))
-        groups += [(subject, order[i : i + size]) for i in range(0, len(order), size)]
-    for number, (subject, group) in enumerate(groups, 1):
+        groups += [(name, order[i : i + size]) for i in range(0, len(order), size)]
+    for number, (name, group) in enumerate(groups, 1):
         job = jobs / f"set-{number:02}"
         (job / "marked").mkdir(parents=True)
-        parsed = Assignment.model_validate_json((folder(subject) / "assignment.json").read_bytes())
+        parsed = Assignment.model_validate_json((folder(name) / "assignment.json").read_bytes())
         (job / "SKILL.md").write_text(any_subject_skill(), encoding="utf-8")
         (job / "assignment.json").write_text(parsed.model_dump_json(indent=1), encoding="utf-8")
         (job / "schema.json").write_text(json.dumps(MarkedPaper.model_json_schema(), indent=1))
@@ -428,7 +472,7 @@ def prepare(jobs: Path, run: int = 1, size: int = 6) -> list[Path]:
         )
         for pupil in group:
             for n in (1, 2):
-                shutil.copyfile(folder(subject) / "pages" / f"{pupil}-{n}.png", job / f"{pupil}-{n}.png")
+                shutil.copyfile(folder(name) / "pages" / f"{pupil}-{n}.png", job / f"{pupil}-{n}.png")
         out.append(job)
     return out
 
@@ -438,9 +482,9 @@ def collect(jobs: Path, run: int = 1) -> dict[str, list[str]]:
     report = {}
     for job in sorted(jobs.glob("set-*")):
         assignment = Assignment.model_validate_json((job / "assignment.json").read_bytes())
-        subject = assignment.id.removeprefix("ten-").rsplit("-", 1)[0]
+        homework = name_of(*split_name(assignment.id.removeprefix("ten-")))
         for pupil in sorted({p.name.split("-")[0] for p in job.glob("*.png")}):
-            name = f"{job.name} {subject} {pupil}"
+            name = f"{job.name} {homework} {pupil}"
             try:
                 paper = MarkedPaper.model_validate_json((job / "marked" / f"{pupil}.json").read_bytes())
             except FileNotFoundError:
@@ -451,7 +495,7 @@ def collect(jobs: Path, run: int = 1) -> dict[str, list[str]]:
                 continue
             report[name] = runner._faults(paper, assignment, pupil, run)
             if not report[name]:
-                out = folder(subject) / "runs" / f"run-{run}" / f"{pupil}.json"
+                out = folder(homework) / "runs" / f"run-{run}" / f"{pupil}.json"
                 out.parent.mkdir(parents=True, exist_ok=True)
                 out.write_text(paper.model_dump_json(indent=1) + "\n", encoding="utf-8")
     return report
@@ -487,85 +531,86 @@ has a fault, add one line for each.
 """
 
 
-def typed_answers(subject: str) -> dict[str, tuple[KeyEntry, list[str]]]:
+def typed_answers(name: str) -> dict[str, tuple[KeyEntry, list[str]]]:
     """One example of each different answer that a pupil gives, without the blank ones."""
-    answers = TypeAdapter(list[PupilAnswer]).validate_json((folder(subject) / "answers.json").read_bytes())
-    key, seen, different = key_of(subject), set(), []
+    answers = TypeAdapter(list[PupilAnswer]).validate_json((folder(name) / "answers.json").read_bytes())
+    key, seen, different = key_of(name), set(), []
     for a in answers:
         words = (a.question_id, " ".join(a.lines))
         if a.lines and words not in seen:
             seen.add(words)
             different.append((key[a.pupil_id, a.question_id], a.lines))
-    random.Random(f"{SEED}-typed-{subject}").shuffle(different)
+    random.Random(f"{SEED}-typed-{name}").shuffle(different)
     return {f"t{n:02}": pair for n, pair in enumerate(different, 1)}
 
 
-def prepare_key_check(jobs: Path) -> None:
+def prepare_key_check(jobs: Path, rounds: Iterable[int] = (1,)) -> None:
     if jobs.exists() and any(jobs.iterdir()):
         raise ValueError(f"{jobs} is not empty")
-    for n, subject in enumerate(SUBJECTS, 1):
+    for n, name in enumerate(names_in(rounds), 1):
         job = jobs / f"set-{n:02}"
         job.mkdir(parents=True)
-        shutil.copyfile(folder(subject) / "assignment.json", job / "assignment.json")
+        shutil.copyfile(folder(name) / "assignment.json", job / "assignment.json")
         (job / "SKILL.md").write_text(any_subject_skill(), encoding="utf-8")
         (job / "PROMPT.md").write_text(KEY_PROMPT, encoding="utf-8")
         typed = [
             {"code": c, "question_id": e.question_id, "lines": lines}
-            for c, (e, lines) in typed_answers(subject).items()
+            for c, (e, lines) in typed_answers(name).items()
         ]
         dump(job / "answers.json", typed)
 
 
-def compare_key(jobs: Path) -> list[str]:
-    """The answers where the second marker does not agree with the key."""
-    out = []
-    for n, subject in enumerate(SUBJECTS, 1):
+def compare_key(jobs: Path, rounds: Iterable[int] = (1,)) -> list[str]:
+    """The answers where the second marker does not agree with the key. A different mark comes first."""
+    marks_differ, names_differ, counts = [], [], []
+    for n, name in enumerate(names_in(rounds), 1):
         marks = TypeAdapter(list[TypedMark]).validate_json((jobs / f"set-{n:02}" / "marks.json").read_bytes())
-        typed, by_code = typed_answers(subject), {m.code: m for m in marks}
+        typed, by_code, draft = typed_answers(name), {m.code: m for m in marks}, load_draft(name)
         if set(typed) != set(by_code):
-            out.append(f"{subject}: the codes do not match")
+            counts.append(f"{name}: the codes do not match")
             continue
-        scheme = {q.id: q for q in load_draft(subject).assignment.questions}
+        scheme = {q.id: q for q in draft.assignment.questions}
         planned = {
-            (q, " ".join(w.text.replace("¦", "").split())): w.awarded
-            for q, texts in load_draft(subject).answers.items()
+            (q, " ".join(w.text.replace("¦", "").split())): w
+            for q, texts in draft.answers.items()
             for w in texts.wrong
         }
-        same = 0
+        same = fair = 0
         for code, (entry, lines) in typed.items():
             mark = by_code[code]
-            awarded = planned.get((entry.question_id, " ".join(" ".join(lines).split())))
-            if awarded is None:
-                awarded = [p.code for p in scheme[entry.question_id].scheme]
-            if set(mark.awarded) == set(awarded) and mark.theme == entry.theme:
-                same += 1
+            wrong = planned.get((entry.question_id, " ".join(" ".join(lines).split())))
+            awarded = wrong.awarded if wrong else [p.code for p in scheme[entry.question_id].scheme]
+            good_mark = len(set(mark.awarded)) in {entry.expected_marks, *entry.accepted_marks}
+            good_name = mark.theme == entry.theme or (entry.second and mark.theme == entry.second)
+            fair += good_mark
+            same += bool(good_mark and good_name)
+            if good_mark and good_name:
                 continue
-            out.append(
-                f"{subject} {code} {entry.question_id}: key {awarded} {entry.theme}, "
+            (names_differ if good_mark else marks_differ).append(
+                f"{name} {code} {entry.question_id}: key {awarded} {entry.theme}"
+                f"{f' and {entry.second}' if entry.second else ''}, "
                 f"checker {mark.awarded} {mark.theme}. {mark.note}\n    {' / '.join(lines)}"
             )
-        out.append(f"{subject}: {same} of {len(typed)} the same")
-    return out
+        counts.append(f"{name}: {len(typed)} answers, {fair} fair marks, {same} with the name too")
+    return ["MARKS", *marks_differ, "NAMES", *names_differ, "COUNTS", *counts]
 
 
-def results_of(subject: str) -> Results:
-    boxes = TypeAdapter(list[AnswerBox]).validate_json(
-        (folder(subject) / "pages" / "boxes.json").read_bytes()
-    )
+def results_of(name: str) -> Results:
+    boxes = TypeAdapter(list[AnswerBox]).validate_json((folder(name) / "pages" / "boxes.json").read_bytes())
     built = results.build_results(
-        Assignment.model_validate_json((folder(subject) / "assignment.json").read_bytes()),
+        Assignment.model_validate_json((folder(name) / "assignment.json").read_bytes()),
         pupils(),
-        results.load_runs(folder(subject) / "runs"),
+        results.load_runs(folder(name) / "runs"),
         boxes,
-        APP / subject / "crops",
+        APP / name / "crops",
         seed=SEED,
-        crop_folder=f"ten/{subject}/crops",
+        crop_folder=f"ten/{name}/crops",
     )
     return built.model_copy(update={"themes": THEMES})
 
 
-def key_of(subject: str) -> dict[tuple[str, str], KeyEntry]:
-    key = AnswerKey.model_validate_json((folder(subject) / "key.json").read_bytes())
+def key_of(name: str) -> dict[tuple[str, str], KeyEntry]:
+    key = AnswerKey.model_validate_json((folder(name) / "key.json").read_bytes())
     return {(e.pupil_id, e.question_id): e for e in key.entries}
 
 
@@ -573,28 +618,33 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
     check = commands.add_parser("check", help="check one draft")
-    check.add_argument("subject", choices=SUBJECTS)
+    check.add_argument("name", choices=names_in(ROUNDS))
     check.add_argument("file", type=Path)
-    commands.add_parser("build", help="make the answers, keys and pages from the drafts")
+    build_parser = commands.add_parser("build", help="make the answers, keys and pages from the drafts")
+    build_parser.add_argument("--homework", type=int, nargs="+", choices=ROUNDS, default=ROUNDS)
     for name in ("prepare", "collect", "prepare-key-check", "compare-key"):
-        commands.add_parser(name).add_argument("--jobs", type=Path, required=True)
+        sub = commands.add_parser(name)
+        sub.add_argument("--jobs", type=Path, required=True)
+        if name != "collect":
+            sub.add_argument("--homework", type=int, nargs="+", choices=ROUNDS, required=True)
     commands.add_parser("results", help="write the files for the app")
     args = parser.parse_args(argv)
     if args.command == "check":
         try:
-            faults = draft_faults(Draft.model_validate_json(args.file.read_bytes()), args.subject)
+            faults = draft_faults(Draft.model_validate_json(args.file.read_bytes()), args.name)
         except ValidationError as error:
             faults = [f"{'.'.join(map(str, e['loc']))}: {e['msg']}" for e in error.errors()]
         print("\n".join(faults) or "The draft is valid.")
         return 1 if faults else 0
     if args.command == "build":
-        build()
+        for homework in args.homework:
+            build(homework)
     elif args.command == "prepare":
-        print(f"{len(prepare(args.jobs))} job folders")
+        print(f"{len(prepare(args.jobs, args.homework))} job folders")
     elif args.command == "prepare-key-check":
-        prepare_key_check(args.jobs)
+        prepare_key_check(args.jobs, args.homework)
     elif args.command == "compare-key":
-        print("\n".join(compare_key(args.jobs)))
+        print("\n".join(compare_key(args.jobs, args.homework)))
     elif args.command == "collect":
         report = collect(args.jobs)
         for name, faults in report.items():
@@ -604,8 +654,10 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Saved {len(report) - bad} of {len(report)} papers")
         return 1 if bad else 0
     else:
-        for subject in SUBJECTS:
-            (APP / f"{subject}.json").write_text(results_of(subject).model_dump_json(indent=1) + "\n")
+        for name in names_in(ROUNDS):
+            if not (folder(name) / "runs").exists():
+                continue
+            (APP / f"{name}.json").write_text(results_of(name).model_dump_json(indent=1) + "\n")
     return 0
 
 

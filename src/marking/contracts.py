@@ -160,6 +160,9 @@ class KeyEntry(Model):
     question_id: str
     expected_marks: int
     theme: Theme | None = None
+    second: Theme | None = Field(
+        None, exclude_if=lambda v: v is None, description="Another kind of mistake in the same answer"
+    )
     error_line: int | None = Field(None, description="1-based line where the mistake starts")
     expected_flag: FlagReason | None = None
     accepted_marks: list[int] = Field(
