@@ -1,0 +1,752 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework: Cells, health and the body",
+  "class_name": "9S",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Cheek cell width",
+    "text": "Under a microscope, the image of a cheek cell is 24 mm wide. The magnification is 400. Calculate the real width of the cell. Give your answer in micrometres. (1 mm = 1000 micrometres)",
+    "topic": "magnification",
+    "marks": 3,
+    "answer": "60 micrometres",
+    "worked": [
+     "real size = image size ÷ magnification",
+     "24 ÷ 400 = 0.06 mm",
+     "0.06 x 1000 = 60 micrometres"
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Divides the image size by the magnification (24 ÷ 400 or 24000 ÷ 400). A miscopied number still earns this. A fully correct answer with no working earns it. Multiplying, or dividing the magnification by the size, is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The number 60, even if the unit written after it is wrong or missing, or 0.06 if it is clearly given in mm. A value 10, 100 or 1000 times too big or too small, or from a miscopied number, is not enough."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "Gives the unit micrometres (um) with the final answer, even if the number is wrong. mm is accepted only with 0.06. No unit, mm with any other number, or another unit is not enough."
+     }
+    ],
+    "practice": {
+     "text": "An image is 20 mm wide at a magnification of 100. What is the real width in millimetres?",
+     "accepted": [
+      "0.2",
+      "0.2 mm",
+      ".2"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Drugs and medicines",
+    "text": "What does the word 'drug' mean in biology? Then explain why it would be wrong to call every drug a medicine.",
+    "topic": "drugs and medicines",
+    "marks": 3,
+    "answer": "A drug is a substance that changes how the body works. Only some drugs treat or prevent illness; others do not.",
+    "worked": [
+     "A drug is a chemical (substance).",
+     "It changes the way the body or mind works.",
+     "A medicine is a drug used to treat or prevent illness or its symptoms, and some drugs are not used for this."
+    ],
+    "scheme": [
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "A drug is a substance or chemical. 'Thing', 'stuff', a named example, or 'something illegal' is not enough."
+     },
+     {
+      "code": "D2",
+      "marks": 1,
+      "text": "It changes how the body or mind works (affects body processes or chemical reactions in the body). 'Makes you better' or 'harms you' alone is not enough, because it is not true of every drug. Examples alone are not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Only some drugs are medicines: some drugs are not used to treat, cure or prevent illness or ease symptoms (they may be taken for pleasure, or only harm). Repeating that not every drug is a medicine is not enough. Saying that all other drugs are illegal or harmful is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is nicotine a drug? Answer yes or no.",
+     "accepted": [
+      "yes",
+      "Yes"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Bacteria and antibiotics",
+    "text": "A pupil says, 'Bacteria make you ill.' How far is this true? Then explain why antibiotics will not cure a cold.",
+    "topic": "bacteria and disease",
+    "marks": 3,
+    "answer": "Only some bacteria cause disease. A cold is caused by a virus, and antibiotics kill bacteria but not viruses.",
+    "worked": [
+     "Only some bacteria cause disease; many are harmless or useful.",
+     "A cold is caused by a virus.",
+     "Antibiotics kill bacteria or stop them growing, but do not work on viruses."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Only some bacteria make you ill (or most are harmless, or some are useful). 'Yes, it is true', 'all bacteria make you ill' or 'no bacteria make you ill' is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "A cold is caused by a virus. 'A germ', 'something else' or 'bacteria' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Antibiotics work on (kill or stop) bacteria and not on viruses. 'They do not work on viruses' is enough. 'They do not work on colds' or 'they cannot cure it' is not enough. This mark can be earned if the answer names another non-bacterial cause and says antibiotics only work on bacteria."
+     }
+    ],
+    "practice": {
+     "text": "What type of microorganism causes a cold?",
+     "accepted": [
+      "virus",
+      "a virus",
+      "viruses"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Faster rabbits",
+    "text": "What does 'adaptation' mean in biology? Some rabbits in a group run faster than others. Foxes hunt them. Explain why, after many generations, more of the rabbits are fast.",
+    "topic": "adaptation and natural selection",
+    "marks": 3,
+    "answer": "An adaptation is a feature that helps a living thing survive where it lives. Faster rabbits are more likely to survive and breed, and they pass on their genes.",
+    "worked": [
+     "An adaptation is a feature that helps an organism survive in its environment.",
+     "Faster rabbits are more likely to escape the foxes, survive and breed.",
+     "They pass the genes for being fast on to their offspring."
+    ],
+    "scheme": [
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "An adaptation is a feature (or behaviour) of a living thing that helps it survive or reproduce where it lives. An example alone, 'getting used to something' or a change made during one life by practice is not enough."
+     },
+     {
+      "code": "N1",
+      "marks": 1,
+      "text": "Faster rabbits are more likely to survive (and so breed), or more of them survive than slow ones. 'All fast rabbits survive' or 'all slow rabbits die' is not enough. Survival of slow rabbits is not enough. It must be the rabbits: writing that foxes are the ones more likely to survive is not enough."
+     },
+     {
+      "code": "N2",
+      "marks": 1,
+      "text": "The survivors breed and pass on the genes (or the inherited feature) for speed to their young. 'They have babies' with no passing on, 'they pass on stuff' or passing on speed gained by practice is not enough. Genes passed on by the slow rabbits are not enough. This mark can be earned after a wrong N1 if genes or speed are passed to the young and the speed was not gained by practice."
+     }
+    ],
+    "practice": {
+     "text": "What do parents pass to their offspring that controls inherited features?",
+     "accepted": [
+      "genes",
+      "gene",
+      "DNA"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Gases in lungs",
+    "text": "What does 'diffusion' mean? Then say which way oxygen moves and which way carbon dioxide moves between the air sacs (alveoli) and the blood.",
+    "topic": "diffusion in the lungs",
+    "marks": 3,
+    "answer": "Diffusion is the spreading of particles from a high to a lower concentration. Oxygen moves from the alveoli into the blood; carbon dioxide from the blood into the alveoli.",
+    "worked": [
+     "Diffusion: net movement of particles from a higher to a lower concentration.",
+     "Oxygen moves from the alveoli into the blood.",
+     "Carbon dioxide moves from the blood into the alveoli."
+    ],
+    "scheme": [
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "Particles (or molecules, or a gas or substance) move or spread from where there is a higher concentration (more of them) to where there is a lower concentration. An example alone, 'spreading out' alone, breathing, or low to high is not enough."
+     },
+     {
+      "code": "W1",
+      "marks": 1,
+      "text": "Oxygen moves from the alveoli (air sacs, lungs) into the blood."
+     },
+     {
+      "code": "W2",
+      "marks": 1,
+      "text": "Carbon dioxide moves from the blood into the alveoli (air sacs, lungs). 'Out of the body' is enough only if it says it leaves the blood. Another gas, such as carbon monoxide or nitrogen, is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which gas moves from the blood into the alveoli?",
+     "accepted": [
+      "carbon dioxide",
+      "Carbon dioxide"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Snack and running",
+    "text": "Sam eats a 50 g snack bar. 100 g of the bar has 1800 kJ of energy. Running uses 60 kJ each minute. Work out the energy in Sam's bar, with its unit, and how many minutes of running use it up. Then explain why Sam's heart beats faster when running.",
+    "topic": "exercise, heart rate and energy in food",
+    "marks": 6,
+    "answer": "900 kJ; 15 minutes. Muscles respire more, so the heart pumps blood faster to bring more oxygen and glucose and remove more carbon dioxide.",
+    "worked": [
+     "50 g is half of 100 g, so 1800 ÷ 2 = 900 kJ",
+     "900 ÷ 60 = 15 minutes",
+     "Running muscles need more energy, so they respire more.",
+     "The heart pumps faster to carry more oxygen and glucose to the muscles.",
+     "It also takes more carbon dioxide away."
+    ],
+    "scheme": [
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Energy in the bar is 900 (kJ). A value from a miscopied number or 10 times too big or small is not enough."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "Gives kJ (or kilojoules) with the energy in the bar, even if the number is wrong. J, g, calories or no unit is not enough (900000 J earns C1 and U1)."
+     },
+     {
+      "code": "C2",
+      "marks": 1,
+      "text": "15 minutes, or the answer's own energy in the bar correctly divided by 60 (follow-through from a wrong C1 earns this). No unit is needed."
+     },
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "The muscles need more energy, or respire more, when running. 'Sam has lots of energy', 'the heart needs energy because it is running' or 'because Sam is running' is not enough."
+     },
+     {
+      "code": "E2",
+      "marks": 1,
+      "text": "The faster heartbeat takes more (or faster) oxygen or glucose in the blood to the muscles. 'Pumps more blood' alone, 'stuff', or oxygen taken away from muscles is not enough."
+     },
+     {
+      "code": "E3",
+      "marks": 1,
+      "text": "The blood takes carbon dioxide away from the muscles faster (more is removed). Carbon dioxide taken to the muscles is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A food has 800 kJ in 100 g. How many kJ are in 50 g?",
+     "accepted": [
+      "400",
+      "400 kJ",
+      "400kJ"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "60 micrometres",
+    "i did 24 divded by 400 wich is 0.06 milimeters\nthen times 1000 = 60 micrometers",
+    "Real width = 60 um\nbecause 24 mm = 24000 um and 24000 / 400 = 60.\nCheek cells are animal cells so they have no cell wall.",
+    "The picture is 400 times bigger than the real thing so I shrink it back. 24 split into 400 parts is 0.06 of a mm, which is 60 of the tiny micro ones (micrometres)."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "real = image ÷ magnification\n¦42 ÷ 400 = 0.105 mm\n= 105 micrometres",
+     "awarded": [
+      "M1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "You have to divide to get the real size\n¦400 ÷ 24 = 16.7\nso the cell is 16.7 micrometres",
+     "awarded": [
+      "U1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "habit": "power_of_ten",
+     "text": "24 ÷ 400 = 0.06 mm\n0.06 x 1000 = ¦600 micrometres",
+     "awarded": [
+      "M1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "habit": "power_of_ten",
+     "text": "24 mm = ¦2400 micrometres\n2400 ÷ 400 = 6\nanswer 6 micrometres",
+     "awarded": [
+      "M1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "image ÷ magnification\n24 ÷ 400 = 0.06\n0.06 x 1000 = ¦60 mm",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "24000 divided by 400 = ¦60",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "To find the real size you times by the magnification\n¦24 x 400 = 9600\n9600 micrometres",
+     "awarded": [
+      "U1"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "A chemical that changes how your body works. Some drugs don't treat any illness.",
+    "a drug is a substanse that effects the way your body werks. its wrong because only some drugs are medisins that treat illnes, others like nicotene dont",
+    "Not every drug is a medicine because some are just taken for fun and dont cure or help any illness.\nA drug is a chemical which changes what your body or brain does.",
+    "Its any substance you put in you that alters how your body or mind behaves. Medicines are the ones used to make ill people better or stop pain, but there are others, like alcohol, that arent for that at all."
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "A drug is a chemical that changes how your body works.\nIt is wrong because ¦medicines are not drugs, they are natural things that heal you.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A drug is ¦something that does stuff to you.\nNot all are medicines because some drugs dont treat any illness.",
+     "awarded": [
+      "R1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "A drug is ¦like caffeine, nicotine or paracetamol.\nNot every drug is a medicine as some of them dont treat an illness.",
+     "awarded": [
+      "R1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "A drug is a chemical that changes the way the body works.\nIt is wrong to call them all medicines because ¦not every drug is a medicine, some drugs are just drugs.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "A drug is a chemical that changes how your body works.\nMedicines help illness but ¦all the other drugs are illegal and harm you.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "A drug is ¦an illegal thing that dealers sell and people get addicted to.\nMedicines come from a chemist so they are not the same.",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "A drug is a substance that changes how the body works. It would be wrong to call every drug a medicine.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "Only some do. A cold is a virus and antibiotics dont kill viruses.",
+    "not realy true becuase lots of bacterea are harmless. colds are cuased by a virus and antibiotics only kill bacterea",
+    "Antibiotics wont work on a cold as it is a virus, and they only attack bacteria.\nAbout the pupil: some bacteria do make you ill but others are good, like the ones in your gut. Also washing hands helps stop colds.",
+    "Its partly true. A few kinds give you diseases but loads of them do no harm or even help us make yoghurt. The medicine is made to destroy bacteria, and a cold comes from a virus which it cant touch."
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "Only some bacteria make you ill.\nAntibiotics dont cure a cold because a cold is caused by ¦bacteria and antibiotics only kill viruses.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "¦All bacteria make you ill so it is true.\nA cold is caused by a virus and antibiotics only kill bacteria not viruses.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Antibiotics will not cure a cold because colds are caused by a virus. Antibiotics kill bacteria but they do not work on viruses.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "It is only partly true because just some bacteria cause disease. Antibiotics will not cure a cold.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "Some bacteria make you ill but lots are fine.\nAntibiotics will not cure a cold because ¦they are not able to make a cold get better.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Only some bacteria are harmful.\nA cold is caused by ¦a different sort of thing and antibiotics dont work on that sort.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Only some bacteria make you ill, lots are useful.\nA cold is a virus. Antibiotics cant cure it because ¦your body has got used to them so they stop working.",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "Some bacteria cause disease but most dont.\nA cold is caused by a virus, and antibiotics kill bacteria but not ¦bacteria.",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "A feature that helps it survive. Fast ones are more likely to live, breed and pass on the fast genes.",
+    "adaptaion is a feture that helps an animal survive in its habbitat. the faster rabits usualy get away from the foxs so they have babys and give them there genes for speed",
+    "The quick rabbits have a better chance of not being eaten. So they breed more and their young inherit being fast. This happens again and again.\nAn adaptation means a characteristic that helps something live in its environment. Foxes are predators.",
+    "Adaptation: something about a creature's body or behaviour that suits it to where it lives so it can stay alive. Slow bunnies get caught more often, so it is mostly speedy ones left to be mums and dads, and their kits get the speedy genes."
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "An adaptation is a feature that helps something survive.\n¦The slower rabbits are more likely to escape and the fast ones get eaten. The survivors breed and pass their genes to their babies.",
+     "awarded": [
+      "D1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "An adaptation is a feature that helps an animal survive.\n¦All the fast rabbits live and all the slow ones get eaten. The fast ones pass their genes to their young.",
+     "awarded": [
+      "D1",
+      "N2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "An adaptation is ¦like a camel having a hump or a cactus having spines.\nFast rabbits are more likely to survive and breed, and pass on their genes.",
+     "awarded": [
+      "N1",
+      "N2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "Adaptation means ¦when a book gets made into a film, or changing something.\nFaster rabbits are more likely to get away and have babies which get their genes.",
+     "awarded": [
+      "N1",
+      "N2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "An adaptation is a feature that helps a living thing survive.\nMore rabbits are fast after many generations because ¦the group of rabbits gets faster over the generations.",
+     "awarded": [
+      "D1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "An adaptation is a feature that helps you survive.\nThe rabbits ¦practise running from foxes so their legs get stronger, then they pass this on to their babies.",
+     "awarded": [
+      "D1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "An adaptation is a feature that helps an animal survive. Fast rabbits are more likely to get away and they give ¦their stuff to the babies.",
+     "awarded": [
+      "D1",
+      "N1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The faster rabbits are more likely to escape from the foxes so they survive to breed. They pass the genes for running fast on to their offspring.",
+     "awarded": [
+      "N1",
+      "N2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "An adaptation is a feature that helps a living thing survive where it lives. After many generations there are more fast rabbits and fewer slow ones.",
+     "awarded": [
+      "D1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "An adaptation is a feature that helps survival.\nThe faster ¦foxes are more likely to get away, so they breed and pass on the genes for speed.",
+     "awarded": [
+      "D1",
+      "N2"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "Particles going from high to low concentration. Oxygen into the blood, carbon dioxide out of the blood into the air sacs.",
+    "difusion is when particels move from a high consentration to a low one. oxigen goes from the alveolie into the blood and carbon dioxide gos from the blood to the alveolie",
+    "CO2 leaves the blood and goes into the alveoli so you can breathe it out. O2 does the opposite, air sac to blood.\nDiffusion is molecules spreading from where theres lots to where theres less. Alveoli have very thin walls.",
+    "It's where stuff like gas particles drift from a crowded place to a less crowded place. In the lungs the blood picks up oxygen from the little air bags and dumps its carbon dioxide into them."
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "Diffusion is particles moving from high to low concentration.\nOxygen moves ¦from the blood into the alveoli and carbon dioxide moves from the alveoli into the blood.",
+     "awarded": [
+      "D1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "Diffusion is ¦like when you spray deodorant and can smell it across the room.\nOxygen goes into the blood and carbon dioxide goes into the alveoli.",
+     "awarded": [
+      "W1",
+      "W2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "Diffusion means ¦calming a situation down, like stopping an argument.\nOxygen goes from the air sacs to the blood and carbon dioxide goes the other way.",
+     "awarded": [
+      "W1",
+      "W2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "Diffusion is ¦when something diffuses from one place to another.\nOxygen goes into the blood and carbon dioxide goes into the alveoli.",
+     "awarded": [
+      "W1",
+      "W2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Diffusion is when particles move ¦from low concentration to high concentration.\nOxygen goes into the blood and carbon dioxide goes into the air sacs.",
+     "awarded": [
+      "W1",
+      "W2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Diffusion is particles moving from a high to a low concentration.\nOxygen goes into the blood and ¦the other gas goes the other way.",
+     "awarded": [
+      "D1",
+      "W1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Diffusion is when molecules spread from a higher concentration to a lower one. Oxygen moves from the alveoli into the blood.",
+     "awarded": [
+      "D1",
+      "W1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "Diffusion is particles spreading from high to low concentration.\nOxygen goes from the alveoli into the blood and carbon ¦monoxide goes from the blood into the alveoli.",
+     "awarded": [
+      "D1",
+      "W1"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "900 kJ\n15 minutes\nMuscles need more energy so the heart gets more oxygen to them and takes carbon dioxide away quicker.",
+    "1800 / 2 = 900 kj\n900 / 60 = 15 mins\nwhen you run your mussles respire more so your hart pumps faster to get them more oxgen and glucose and to get rid of the carbon dyoxide",
+    "The heart speeds up to shift the waste carbon dioxide out of the muscles quicker, and to deliver extra glucose and oxygen, because the muscles are respiring faster. Sam also breathes faster.\nBar = 900 kilojoules, so Sam runs for a quarter of an hour.",
+    "One gram is 18 kJ so 50 grams is 50 x 18 = 900 kJ. 60 goes into 900 fifteen times so 15 min.\nSam's legs are working hard and have to get more energy out of food. So the blood has to go round faster, dropping off more oxygen at the legs and collecting more of the carbon dioxide they make."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "¦1600 ÷ 2 = 800 kJ\n800 ÷ 60 = 13.3 minutes\nThe muscles respire more so the heart pumps faster to bring more oxygen and glucose and to take away more carbon dioxide.",
+     "awarded": [
+      "U1",
+      "C2",
+      "E1",
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "slip",
+     "habit": "power_of_ten",
+     "text": "Energy in bar = ¦9000 kJ\n9000 ÷ 60 = 150 minutes\nHis muscles need more energy so the heart beats faster to get more oxygen to them and remove more carbon dioxide.",
+     "awarded": [
+      "U1",
+      "C2",
+      "E1",
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "50 g is half so 1800 ÷ 2 = ¦900\n900 ÷ 60 = 15 minutes\nMuscles are respiring more so the heart pumps blood faster, taking more oxygen to them and more carbon dioxide away.",
+     "awarded": [
+      "C1",
+      "C2",
+      "E1",
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "900 kJ, 15 minutes.\nThe muscles need more energy so the heart beats faster. The blood takes more ¦carbon dioxide to the muscles and takes the oxygen away from them.",
+     "awarded": [
+      "C1",
+      "U1",
+      "C2",
+      "E1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "900 kJ\n15 minutes\nSams heart beats faster when running because ¦running makes the heart rate go up, so it has to beat quicker than before.",
+     "awarded": [
+      "C1",
+      "U1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "The bar has 900 kJ and it takes 15 minutes.\nThe heart beats faster because Sam ¦is full of energy from the snack and feels lively and excited.",
+     "awarded": [
+      "C1",
+      "U1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "900 kJ and 15 minutes\nThe muscles are respiring more, so the heart beats faster to get ¦more stuff to them and take the bad stuff away.",
+     "awarded": [
+      "C1",
+      "U1",
+      "C2",
+      "E1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The bar has 900 kJ.\nWhen Sam runs the muscles need more energy so they respire more. The heart beats faster to take more oxygen and glucose to the muscles and to remove more carbon dioxide.",
+     "awarded": [
+      "C1",
+      "U1",
+      "E1",
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "900 kJ\n15 minutes\nWhen Sam runs the heart beats faster and pumps more blood round the body.",
+     "awarded": [
+      "C1",
+      "U1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "900 kJ, 15 mins.\nMuscles need more energy when running. The heart beats faster because ¦it makes the oxygen for the muscles and takes carbon dioxide away from them.",
+     "awarded": [
+      "C1",
+      "U1",
+      "C2",
+      "E1",
+      "E3"
+     ]
+    }
+   ]
+  }
+ }
+}

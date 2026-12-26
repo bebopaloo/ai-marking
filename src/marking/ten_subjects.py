@@ -237,9 +237,8 @@ def kinds_needed(subject: str, homework: int = 1) -> dict[str, int]:
         listed = [k.value for k in WRITTEN] + [
             p.what for p in NEW_PRESCRIBED if not p.habit and subject in p.subjects
         ]
-        return dict.fromkeys([*listed, *(h for h, where in HABITS.items() if subject in where)], 2) | {
-            "idea": 5
-        }
+        need = dict.fromkeys([*listed, *(h for h, where in HABITS.items() if subject in where)], 2)
+        return need | {"idea": 5} | ({"language": 3} if subject in LANGUAGES else {})
     need = dict.fromkeys(WRITTEN, 3) | {Theme.IDEA: 6}
     if subject == "maths":
         need[Theme.SIGN] = 4

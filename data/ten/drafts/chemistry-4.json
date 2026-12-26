@@ -1,0 +1,751 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework: Reactions and materials",
+  "class_name": "9S",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "What catalysts do",
+    "text": "What does the word catalyst mean in chemistry? A factory uses the same lump of catalyst for months: explain why it lasts. Then say which reactions one catalyst can speed up.",
+    "topic": "What a catalyst is",
+    "marks": 3,
+    "answer": "A catalyst speeds up a reaction and is not used up. One catalyst works only for certain reactions.",
+    "worked": [
+     "A catalyst makes a reaction faster.",
+     "It is not used up, so the same lump can work again and again.",
+     "Each catalyst speeds up only some reactions."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that a catalyst speeds up a reaction (makes it faster or increases its rate). 'Helps', 'starts', 'changes' or 'causes' a reaction is not enough. An example of a catalyst alone is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says that the catalyst is not used up (or is chemically unchanged at the end). 'It lasts', 'it can be used again' or 'it does not run out' only repeats the question and is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that one catalyst speeds up only some (certain, particular) reactions, that different reactions need different catalysts, or that it cannot speed up all of them. 'All', 'any' or 'every reaction' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is a catalyst used up in the reaction that it speeds up? Answer yes or no.",
+     "accepted": [
+      "no",
+      "No"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Salt solution strength",
+    "text": "A pupil dissolves 6 g of salt in water to make 250 cm3 of solution. Calculate the concentration of the solution in grams per cubic decimetre. Show your working.",
+    "topic": "Concentration of a solution",
+    "marks": 3,
+    "answer": "24 g/dm3",
+    "worked": [
+     "1 dm3 = 1000 cm3, so 250 cm3 = 0.25 dm3.",
+     "Concentration = mass divided by volume = 6 divided by 0.25.",
+     "Concentration = 24 g/dm3."
+    ],
+    "scheme": [
+     {
+      "code": "W1",
+      "marks": 1,
+      "text": "Shows mass divided by volume with a change of volume unit: 6 ÷ 0.25, 6 × 4 (with 1000 ÷ 250 = 4), or 6 ÷ 250 × 1000. W1 is still earned if the conversion or the arithmetic has a slip, when this method is shown. The conversion alone, a multiplication of mass by volume, or volume divided by mass is not enough. A result with no working is not enough."
+     },
+     {
+      "code": "N1",
+      "marks": 1,
+      "text": "Gives the number 24. A different number earns nothing, even if it follows correctly from an earlier slip."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "Writes the unit g/dm3 (g per dm3, grams per cubic decimetre) with the final value, even if the number is wrong. 'g', 'g/cm3', 'dm3' or no unit is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A solution has 10 g of salt in 0.5 dm3. What is its concentration in g/dm3? Give the number.",
+     "accepted": [
+      "20"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Why alloys are hard",
+    "text": "What is an alloy? Explain why an alloy is usually harder than the pure metal that it is made from.",
+    "topic": "What an alloy is and why it is hard",
+    "marks": 3,
+    "answer": "A mixture of a metal with other elements. Different sized atoms distort the layers, so the layers cannot slide easily.",
+    "worked": [
+     "An alloy is a mixture of a metal with one or more other elements.",
+     "The other atoms are a different size, so they distort the layers.",
+     "The layers cannot slide over each other easily."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that an alloy is a mixture of a metal with at least one other element (or a mixture of metals). 'A compound', 'metals chemically joined' or 'a strong metal' is not enough. An example such as steel or brass alone is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says that the atoms are different sizes, or that the added atoms distort or break up the regular layers. 'It has different atoms' with no mention of size or layers is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Says that the layers (or atoms) cannot slide over each other easily. 'It is stronger', 'it is harder to bend' or 'the atoms are tighter' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is an alloy a mixture or a compound?",
+     "accepted": [
+      "mixture",
+      "a mixture"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Polymers and landfill",
+    "text": "What is a polymer? Then think about plastic waste buried in landfill. How far is it true that plastics do not rot away there? Give a reason.",
+    "topic": "Polymers and plastics waste",
+    "marks": 3,
+    "answer": "A long molecule made of many small molecules joined. Most plastics do not rot, though some do, because microbes cannot break them down.",
+    "worked": [
+     "A polymer is a very long molecule made from many small molecules (monomers) joined together.",
+     "Most plastics do not rot, but some special biodegradable plastics do.",
+     "Microbes cannot break down the molecules of most plastics."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that a polymer is a long (large) molecule made of many small molecules or monomers joined together. 'A plastic' or an example such as poly(ethene) alone is not enough. 'Lots of molecules' with no idea of joining is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Gives the limit: MOST (or normal, or ordinary) plastics do not rot, or take hundreds of years, OR some biodegradable plastics do rot. 'Plastics do not rot', 'it is true', 'never' or 'no plastic rots' with no limit is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Gives the reason: microbes (bacteria, fungi, decomposers) cannot break the plastic down, or can do so only very slowly. 'Because it is plastic', 'because it is not biodegradable' or 'because it does not rot' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the name of the small molecules that join to make a polymer?",
+     "accepted": [
+      "monomer",
+      "monomers"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Making copper sulfate",
+    "text": "A pupil makes a salt from copper oxide and sulfuric acid. What is the salt called? Explain why the pupil adds copper oxide until some is left over, and say how to remove the extra.",
+    "topic": "Making a salt from an acid and a metal oxide",
+    "marks": 3,
+    "answer": "Copper sulfate. Extra is added so that all the acid is used up. Filter it off.",
+    "worked": [
+     "The salt is copper sulfate.",
+     "Adding extra copper oxide makes sure all the acid reacts.",
+     "Filter the mixture to remove the copper oxide that is left."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the salt as copper sulfate (copper sulphate). 'Copper chloride', 'sulfuric acid', 'sodium chloride' or 'salt' is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says that this makes sure all the acid reacts (is used up or neutralised, so no acid is left). 'So the reaction works', 'to get more' or 'so there is some left over' is not enough. Saying that all the copper oxide is used up is not enough."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Says to filter (filtration, filter paper and funnel). The extra copper oxide stays in the paper. 'Evaporate', 'sieve', 'take it out' or a filtration that keeps the salt in the paper is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which method removes an unreacted solid from a solution?",
+     "accepted": [
+      "filtration",
+      "filtering",
+      "filter"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Marble chips rate",
+    "text": "Marble chips in hydrochloric acid give 48 cm3 of gas in 2 minutes. Calculate the mean rate of reaction in cm3 per second. Show your working. Then use ideas about particles to explain why warmer acid makes the reaction faster.",
+    "topic": "Rate of a reaction experiment",
+    "marks": 6,
+    "answer": "0.4 cm3/s. Warm particles move faster, collide more often, and more collisions have enough energy to react.",
+    "worked": [
+     "2 minutes = 120 seconds.",
+     "Rate = 48 divided by 120 = 0.4 cm3/s.",
+     "In warmer acid the particles have more energy and move faster.",
+     "They collide more often.",
+     "More of the collisions have enough energy to react."
+    ],
+    "scheme": [
+     {
+      "code": "W1",
+      "marks": 1,
+      "text": "Shows 48 divided by the time with minutes changed to seconds: 48 ÷ 120, or 48 ÷ 2 then ÷ 60. A slip in the conversion or arithmetic is allowed if this method is shown. 48 ÷ 2 alone, or a result with no working, is not enough."
+     },
+     {
+      "code": "N1",
+      "marks": 1,
+      "text": "Gives the number 0.4. A different number earns nothing, even if it follows from an earlier slip."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "Writes the unit cm3/s (cm3 per second) with the final rate, even if the number is wrong. 'cm3', 's', 'cm3 per minute' or no unit is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says that the particles move faster or have more (kinetic) energy. 'The acid is hotter' or 'particles are more active' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Says that the particles collide more often (more frequent collisions, more collisions each second, or more collisions). 'They collide' alone is not enough."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "Says that more of the collisions have enough energy to react, or that a bigger share of collisions are successful, or that they hit with more energy so more of them react. 'More collisions' alone, or particles having more energy with no link to whether collisions react, is not enough. Saying that all or every collision causes a reaction does not earn this mark."
+     }
+    ],
+    "practice": {
+     "text": "A reaction gives 30 cm3 of gas in 60 seconds. What is the mean rate in cm3 per second? Give the number.",
+     "accepted": [
+      "0.5"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "makes a reaction faster. not used up. only some reactions",
+    "A catalist speeds up a reacshun.\nIt lasts becuase it dosnt get used up.\nOne catalyst only works for certain reactions.",
+    "Each one only works on particular reactions, not any old one. It lasts for months as it is still there unchanged at the end. It means something that increases the rate. Factories like them because they save money.",
+    "its a thing that gets the chemicals to react quicker but it doesnt get eaten up in it, so you still have the same lump after. and you need a different one for different reactions"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "A catalyst makes a reaction faster. It lasts because ¦the reactants are not used up and the catalyst gets used up very slowly. One catalyst only works for some reactions.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "A catalyst speeds up a reaction and is not used up.\nOne catalyst can speed up ¦any reaction you put it in.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "A catalyst makes reactions go faster and doesnt get used up, so it lasts for months. It can speed up ¦every single reaction.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "A catalyst is ¦like iron in the Haber process. It lasts because it is not used up. It only works for some reactions.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "It speeds up reactions. It lasts for months because ¦it is long lasting so it can keep being used for a long time. Only certain reactions.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "A catalyst is ¦a person or event that sparks off a big change. It lasts because it isnt used up. It only works for some reactions.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "A catalyst is something that speeds up a reaction. It lasts for months because it is not used up in the reaction.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A catalyst ¦does something to a reaction. It isnt used up so it lasts. It only works on certain reactions.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "6 / 0.25 = 24 g/dm3",
+    "250cm3 = 0.25 dm3\n6 devided by 0.25 = 24\nconsentration is 24 g/dm3",
+    "Answer = 24 grams per dm3.\nBecause 1000 / 250 = 4 and 4 x 6 = 24.\nIt would taste salty.",
+    "a quarter of a dm3 has 6g in it so a whole dm3 needs four lots, 6+6+6+6 = 24 grams in every cubic decimetre"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "250 cm3 = 0.25 dm3\n6 ÷ 0.25 = ¦26 g/dm3",
+     "awarded": [
+      "W1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "power_of_ten",
+     "text": "250 cm3 = ¦2.5 dm3\n6 ÷ 2.5 = 2.4 g/dm3",
+     "awarded": [
+      "W1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "power_of_ten",
+     "text": "6 ÷ 250 = 0.024\n0.024 x 1000 = ¦240\n240 g/dm3",
+     "awarded": [
+      "W1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "250 cm3 is 0.25 dm3\n6 ÷ 0.25 = 24 ¦g",
+     "awarded": [
+      "W1",
+      "N1"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦24 g/dm3",
+     "awarded": [
+      "N1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "250 cm3 = 0.25 dm3\n¦6 x 0.25 = 1.5 g/dm3",
+     "awarded": [
+      "U1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "250 cm3 = 0.25 dm3\nconcentration = ¦0.25 ÷ 6 = 0.042 g/dm3",
+     "awarded": [
+      "U1"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "mixture of a metal and other elements. different size atoms so layers cant slide",
+    "An aloy is a mixtur of metals.\nThe atoms are diffrent sizes so the layers cant slyde over eachother.",
+    "It is harder because the layers cannot move past each other easily. That is because some atoms are bigger and bend the rows. An alloy is a metal mixed with another element, like steel which is used for bridges.",
+    "its when you blend a metal with something else without them reacting. the odd sized bits mess up the neat rows, so the rows get stuck and cant glide"
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "An alloy is ¦a compound made when two metals react. The atoms are different sizes so the layers cant slide over each other.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "An alloy is a mixture of metals. In ¦the alloy the atoms are all the same size so layers slide, but in the pure metal different sizes stop them sliding.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "An alloy is ¦something like bronze or steel. It is harder because the different sized atoms stop the layers sliding.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "An alloy is a mixture of a metal with other elements. It is harder because ¦it is a tougher material so it has more hardness than the pure metal.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "An alloy is a mix of metals. It is harder because ¦it is more difficult to make, you have to melt two things and get the amounts right.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "An alloy is a mixture of a metal and another element. It is harder because the layers cannot slide over each other.",
+     "awarded": [
+      "A1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The atoms in an alloy are different sizes, which distorts the layers so they cannot slide over each other easily.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "An alloy is a mixture of metals. The ¦things in it are different so it cant move about as much.",
+     "awarded": [
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "long molecule made of lots of small ones. mostly true. bacteria cant break it down",
+    "A polimer is a big long molicule made of monomers joined up.\nMost plastics dont rot becuase microbs cant brake them down.",
+    "Mostly true, but some new biodegradable bags do rot. The reason is decomposers cannot digest normal plastic. A polymer is a chain of many monomers. Some plastic ends up in the sea too.",
+    "its a giant chain where loads of little units are linked. ordinary plastic stays there for hundreds of years as nothing living can eat it, only special ones go away"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "A polymer is ¦a small molecule, and lots of them join to make a long monomer. Most plastics dont rot because microbes cant break them down.",
+     "awarded": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "A polymer is a long chain made of monomers. Most plastics dont rot, because ¦there is no sunlight to melt them under the soil.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "A polymer is many monomers joined in a long chain. ¦No plastic ever rots at all, because bacteria cant break it down.",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "A polymer is ¦poly(ethene), which carrier bags are made of. Most plastic doesnt rot as microbes cant break it down.",
+     "awarded": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "A polymer is a long molecule of joined monomers. Most plastic doesnt rot because ¦it isnt the sort of thing that rots away.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "A polymer is a long molecule made from lots of monomers. It is mostly true, most plastics stay there for hundreds of years but a few can rot.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Most plastics do not rot in landfill but biodegradable ones do. This is because microbes cannot break down ordinary plastic.",
+     "awarded": [
+      "A2",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A polymer is ¦lots of stuff put together. Most plastics dont rot since bacteria cant break them down.",
+     "awarded": [
+      "A2",
+      "B1"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "copper sulfate, so all acid is used up, filter",
+    "coper sulphate\nso that all of the acid gets used up\nthen you filtre it with filter paper",
+    "You filter it to get the extra black powder out. You add too much so no acid is left in there. The salt is copper sulfate and it makes blue crystals.",
+    "the salt is copper sulfate. keep tipping in the oxide so there isnt any acid still hanging about, then pour it through paper in a funnel and the black bits get caught"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "Copper sulfate. You add extra so all the acid reacts. Then filter, and ¦the copper sulfate stays in the paper while the extra copper oxide goes through.",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The salt is copper sulfate. Extra is added so all the acid is used up. To get rid of the extra you ¦evaporate it off.",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "The salt is ¦sodium chloride, the normal salt you put on food. You add extra so all the acid reacts, then filter.",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "Copper sulfate. You add it till some is left ¦so that there is extra copper oxide left over in the beaker. Then filter it.",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "The salt is copper sulfate. Add copper oxide until no more will react and some sits at the bottom, then filter it off.",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "It is copper sulfate. You keep adding copper oxide to make sure that all of the acid has reacted.",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Copper sulfate. You add extra so ¦it all gets used up properly. Then you filter the extra off.",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Copper sulfate. You add extra so ¦all the copper oxide gets used up. Then filter.",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "48 / 120 = 0.4 cm3/s\nparticles move faster, hit more often and more hits have enough energy",
+    "2 mins = 120 secs\n48 devided by 120 = 0.4 cm3 per secend\nThe particals have more enery and move quiker so they colide more offen and more of the colisions are sucessful.",
+    "When its warm more collisions have enough energy to react. Also they collide more frequently because the particles are zooming about faster. The gas is carbon dioxide.\nRate: 48 / 2 = 24, 24 / 60 = 0.4 cm3/s",
+    "2x60=120, and 120 goes into 48 nought point four times, so 0.4 cm3 every second.\nheat gives the bits more energy so they whizz round and bump into each other more times a second, and the bumps are harder so a bigger share actually react"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "2 minutes = 120 s\n48 ÷ 120 = ¦0.6 cm3/s\nThe particles move faster so they collide more often, and more of the collisions have enough energy to react.",
+     "awarded": [
+      "W1",
+      "U1",
+      "B1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "power_of_ten",
+     "text": "2 min = 120 s\n48 ÷ 120 = ¦4 cm3/s\nWarm particles have more energy and move faster. They collide more often and more collisions have enough energy to react.",
+     "awarded": [
+      "W1",
+      "U1",
+      "B1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "48 ÷ 120 = 0.4 ¦cm3\nThe particles have more energy so they move faster, hit each other more often and more of the hits are successful.",
+     "awarded": [
+      "W1",
+      "N1",
+      "B1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦0.4 cm3/s\nParticles move faster when warm so they collide more often and more of the collisions have enough energy.",
+     "awarded": [
+      "N1",
+      "U1",
+      "B1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "48 ÷ 120 = 0.4 cm3/s\nWhen it is warmer the particles ¦get bigger, so they collide more often.",
+     "awarded": [
+      "W1",
+      "N1",
+      "U1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "48 ÷ 120 = 0.4 cm3/s\nThe particles move faster and collide more often. ¦Every collision makes a reaction, so it is quicker.",
+     "awarded": [
+      "W1",
+      "N1",
+      "U1",
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "48 ÷ 120 = 0.4 cm3/s\nWarm acid is faster because ¦the heat speeds up the reaction so it reacts at a quicker rate.",
+     "awarded": [
+      "W1",
+      "N1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "2 minutes is 120 seconds.\n48 ÷ 120 = 0.4 cm3/s",
+     "awarded": [
+      "W1",
+      "N1",
+      "U1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "48 ÷ 120 = 0.4 cm3/s\nIn warm acid there are more collisions each second and more of them are successful.",
+     "awarded": [
+      "W1",
+      "N1",
+      "U1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "48 ÷ 120 = 0.4 cm3/s\nThe ¦things have more energy so they hit more often, and more of the hits have enough energy to react.",
+     "awarded": [
+      "W1",
+      "N1",
+      "U1",
+      "B2",
+      "B3"
+     ]
+    }
+   ]
+  }
+ }
+}

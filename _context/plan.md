@@ -1066,6 +1066,7 @@ names list held every prescribed pattern.
 - **A pattern is found** if a claim that the rule keeps cites at least three planned examples, these are at least half of its cited answers, the subjects are right,
   **and** the words say the planned pattern. An Opus judge decides the last part. It sees the words of each claim, with no pupil and no evidence, and a list of
   16 patterns (these eight, and the eight of the first class). It picks one, or none.
+  The subjects are right if there are at least three, for a pattern in more than three subjects. For the languages, they must be French and Spanish only.
 - **A claim is genuine** if the pupil's work supports it, planned or not. A second Opus judge reads each cited answer as the pupil wrote it, and says if it shows
   the claim. A claim needs three such answers, and three quarters of all that it cites.
 - We also report what Claude proposes before the rule. The difference shows what the rule loses when a habit has no name.

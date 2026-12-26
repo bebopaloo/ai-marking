@@ -1,0 +1,787 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework: Energy and motion",
+  "class_name": "9S",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Work done",
+    "text": "What does 'work done' mean in physics? Then calculate the work done when a force of 40 N moves a box 250 cm in the direction of the force. Give the unit.",
+    "topic": "Work done and energy transfer",
+    "marks": 3,
+    "answer": "The energy transferred when a force moves an object. 40 x 2.5 = 100 J.",
+    "worked": [
+     "Work done is the energy transferred when a force moves something.",
+     "250 cm = 2.5 m",
+     "40 x 2.5 = 100",
+     "The unit is the joule, J."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The meaning, in words: the energy transferred when a force moves something, or force multiplied by the distance moved in the direction of the force. A calculation or an example alone is not enough. Effort, a job, or 'how hard you push' is not enough. 'It' or 'stuff' moved, in place of energy, is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "The number 100 (or 0.1 if the unit is kJ). 10000, 1000, 10 and other numbers do not earn it."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "The unit J, joules or Nm (kJ only with 0.1) on the work done. It is earned even if the number is wrong. N, W or no unit is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the work done, in joules, when a force of 20 N moves a crate 3 m in the direction of the force?",
+     "accepted": [
+      "60",
+      "60 J"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Bell in vacuum",
+    "text": "A bell rings inside a glass jar. All the air is pumped out, leaving a vacuum. What is a vacuum? Explain why you can still see the bell but cannot hear it.",
+    "topic": "What a vacuum is and how sound needs a medium",
+    "marks": 3,
+    "answer": "A space with no particles. Sound needs particles to pass on vibrations, but light does not.",
+    "worked": [
+     "A vacuum is a space with no particles in it.",
+     "Sound is a vibration, and it needs particles to pass it on, so it cannot cross a vacuum.",
+     "Light does not need particles, so it can cross the vacuum and you see the bell."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "A vacuum is a space with no particles, no matter or nothing at all in it. 'No air' or 'no oxygen' alone is not enough. An example, such as space, is not enough. A vacuum cleaner or suction is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Sound cannot be heard because it needs particles (a medium, or a material) to pass on its vibrations, and there are none. 'Sound needs particles' (or 'needs a medium') is enough, with or without the words 'vibrations' or 'there are none'. 'No air so you cannot hear', 'sound cannot travel in a vacuum' or 'it needs something' is not enough."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "You can see the bell because light does not need particles (or a medium), or light can travel through a vacuum. 'Because the jar is glass' or 'you can see it because it is visible' is not enough. A claim that all waves need particles does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "Can sound travel through a vacuum? Answer yes or no.",
+     "accepted": [
+      "no",
+      "No"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Cost of heating",
+    "text": "A 2500 W heater is used for 3 hours. Electricity costs 30p for each kilowatt-hour (kWh). Calculate the cost of using the heater. Show your working and give the unit.",
+    "topic": "Electrical power and the cost of energy",
+    "marks": 3,
+    "answer": "2.5 kW x 3 h = 7.5 kWh; 7.5 x 30p = 225p (£2.25).",
+    "worked": [
+     "2500 W = 2.5 kW",
+     "Energy = power x time = 2.5 x 3 = 7.5 kWh",
+     "Cost = 7.5 x 30 = 225p = £2.25"
+    ],
+    "scheme": [
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "Working that shows a correct method: power in kW multiplied by 3 hours, then multiplied by 30p (7.5 x 30 is enough). If units are written in the working, power must be in kW or W and energy in kWh: swapped labels lose this mark. Any right method earns it, such as the cost of one hour three times. W not changed to kW (2500 x 3 x 30) does not earn it unless it is then divided by 1000. A wrong conversion (such as 0.25 kW) loses this mark. A result with no working does not earn it."
+     },
+     {
+      "code": "D2",
+      "marks": 1,
+      "text": "The number 225 in pence, or 2.25 in pounds. The number earns this mark even if the unit is missing or wrong. 225000, 22.5 and other numbers do not earn it."
+     },
+     {
+      "code": "D3",
+      "marks": 1,
+      "text": "A money unit that fits the size of the number: p or pence with 225, £ or pounds with 2.25. For a wrong number, p, pence, £ or pounds earns it, unless the digits are 225 with £ or 2.25 with p. kWh, W or no unit is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A 2 kW kettle is used for 2 hours. How many kilowatt-hours of energy does it transfer?",
+     "accepted": [
+      "4",
+      "4 kWh"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Acceleration",
+    "text": "What does acceleration mean? A cyclist speeds up from 3 m/s to 15 m/s in 4 s. Calculate the acceleration. Show your working and give the unit.",
+    "topic": "The meaning of acceleration, with a calculation",
+    "marks": 3,
+    "answer": "The change in velocity each second. (15 - 3) / 4 = 3 m/s².",
+    "worked": [
+     "Acceleration is how much the velocity changes each second.",
+     "Change in velocity = 15 - 3 = 12 m/s",
+     "Acceleration = 12 / 4 = 3 m/s²"
+    ],
+    "scheme": [
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "The meaning: the change in velocity (or speed) each second, per unit of time, or the rate of change of velocity (or speed). 'How fast it goes', 'speeding up' or 'change in speed' with no time is not enough. An example or the accelerator pedal is not enough."
+     },
+     {
+      "code": "C2",
+      "marks": 1,
+      "text": "Working that shows the change in speed divided by the time: (15 - 3) / 4, or 12 / 4. A slip in the subtraction keeps the mark if 15 - 3 is shown. A result with no working does not earn it. 15 / 4 does not earn it."
+     },
+     {
+      "code": "C3",
+      "marks": 1,
+      "text": "3 with the unit m/s² (also m/s/s or metres per second squared). 3 with m/s or no unit is not enough. A wrong number does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "A car speeds up by 10 m/s in 5 s. What is its acceleration in m/s²?",
+     "accepted": [
+      "2",
+      "2 m/s²",
+      "2 m/s2"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Renewable resources",
+    "text": "What does 'renewable energy resource' mean? Name one renewable resource that does not depend on the weather. Explain why a wind farm cannot supply a town with electricity all the time.",
+    "topic": "Renewable energy resources",
+    "marks": 3,
+    "answer": "One that will not run out. Tides. The wind does not blow all the time.",
+    "worked": [
+     "A renewable resource is replaced as fast as it is used, so it will not run out.",
+     "Tidal, geothermal and biofuel do not depend on the weather.",
+     "A wind farm only generates when the wind blows, and sometimes it does not."
+    ],
+    "scheme": [
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "The meaning: it will not run out, or it is replaced (replenished) as fast as it is used. 'Can be used again', 'it is good for the environment' or an example alone is not enough. The meaning of non-renewable given for renewable is not enough."
+     },
+     {
+      "code": "E2",
+      "marks": 1,
+      "text": "Names tidal (tides), geothermal or biofuel (biomass, wood). Wind, solar, waves and hydroelectric do not earn it. A fossil fuel or nuclear does not earn it."
+     },
+     {
+      "code": "E3",
+      "marks": 1,
+      "text": "The reason with its limit: a wind farm generates only when the wind blows, or the wind does not always blow, or the wind speed changes and is sometimes too low or too high. 'Because it is not reliable' or 'it cannot make power all the time' alone is not enough. 'There is never enough wind' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is coal a renewable or a non-renewable energy resource?",
+     "accepted": [
+      "non-renewable",
+      "nonrenewable",
+      "non renewable"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Stopping distance",
+    "text": "A car travels at 20 m/s. The driver's reaction time is 0.7 s and the braking distance is 38 m. Calculate the stopping distance. Show your working and give the unit. Then say which part of the stopping distance an icy road changes, and explain why.",
+    "topic": "Stopping distance of a car",
+    "marks": 6,
+    "answer": "20 x 0.7 = 14 m; 14 + 38 = 52 m. Ice increases only the braking distance, because there is less friction.",
+    "worked": [
+     "Thinking distance = speed x reaction time = 20 x 0.7 = 14 m",
+     "Stopping distance = thinking distance + braking distance = 14 + 38 = 52 m",
+     "An icy road makes the braking distance longer. It does not change the thinking distance.",
+     "This is because there is less friction between the tyres and the road."
+    ],
+    "scheme": [
+     {
+      "code": "F1",
+      "marks": 1,
+      "text": "Working for the method: 20 x 0.7 (speed x reaction time), and its result added to 38. Both steps must be shown. '14 + 38' with no 20 x 0.7 is not enough. A result with no working does not earn it."
+     },
+     {
+      "code": "F2",
+      "marks": 1,
+      "text": "Thinking distance of 14 written on its own line or inside a sum such as 14 + 38. A bare total of 52 does not earn it. 140, 1.4 and other numbers do not earn it."
+     },
+     {
+      "code": "F3",
+      "marks": 1,
+      "text": "Stopping distance of 52. No follow-through: a total from a wrong thinking distance or a wrong addition does not earn it."
+     },
+     {
+      "code": "F4",
+      "marks": 1,
+      "text": "The unit m or metres on the final stopping distance. It is earned even if the number is wrong. m/s or no unit is not enough."
+     },
+     {
+      "code": "F5",
+      "marks": 1,
+      "text": "Ice makes the braking distance longer, and only that part: naming the braking distance is enough if the answer does not say that the thinking distance changes too. 'The stopping distance gets longer' alone is not enough. 'Both parts' or 'every part' does not earn it."
+     },
+     {
+      "code": "F6",
+      "marks": 1,
+      "text": "The reason: less friction (or less grip) between the tyres and the road; 'less friction' or 'less grip' alone is enough. 'Because it is icy', 'it is slippery' or 'the car slides' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A car has a thinking distance of 9 m and a braking distance of 14 m. What is its stopping distance in metres?",
+     "accepted": [
+      "23",
+      "23 m"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "Energy transferred by a force. 100 J",
+    "work done is the enrgy that gets transfered when a force moves sumthing\n250cm = 2.5m\n40 x 2.5 = 100 joules",
+    "40 x 2.5 = 100 Nm\nbecause 250 cm is 2.5 metres.\nWork done means force times the distance it moves the way the force pushes. A joule is a small amount.",
+    "its how much energy gets passed on when you shove something along. every metre is 40 J and there is two and a half metres so thats 100 J"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Work done is the energy transferred when a force moves an object.\n250 cm = 2.5 m\n40 x 2.5 = ¦90 J",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Work done is ¦the force used to move something.\n2.5 m x 40 N = 100 J",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "it is the energy transferred when a force moves something\n40 x 2.5 = 100 ¦N",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "40 x 2.5 = 100 J\n(250 cm is 2.5 m)",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Work done is when a force moves and ¦stuff gets moved across.\n40 x 2.5 = 100 J",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Work done is the energy transferred by a force.\nwork = ¦force divided by distance = 40 / 2.5 = 16 J",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "¦Work done is like when you push a box across the floor or lift your bag up.\n40 x 2.5 = 100 J",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "Work done means ¦how much effort you put into a job, like how hard it feels.\n40 x 2.5 = 100 J",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "power_of_ten",
+     "text": "Work done is the energy transferred when a force moves something.\n40 x 250 = ¦10000 J",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "Space with no particles. Sound needs particles, light doesnt.",
+    "A vaccum is where there is no particals at all. Sound is vibrashons that need particles to pass them on so you cant hear it. Light can travel threw a vacuum.",
+    "You can see it because light can go through a vacuum, thats how sunlight gets to us. You cant hear it as sound has to have a medium and there isnt one. A vacuum is a space with no matter in.",
+    "its a completely empty space, nothing in it. the noise has to get handed on from one particle to the next and there arent any to do it. light can cross by itself without any help"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "A vacuum is a space with no particles. ¦Light needs particles to travel but sound does not, the bell is just too quiet through the glass.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "A vacuum is a space with ¦no gravity in it. Sound needs particles to carry the vibrations and there are none. Light can travel without particles.",
+     "awarded": [
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "A vacuum is a space with no particles in it. You can see the bell but you cant hear it because sound cannot go through a vacuum and light can.",
+     "awarded": [
+      "B1",
+      "B3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Sound is vibrations and needs particles to pass them on, there are none so you hear nothing. Light doesnt need particles so you still see the bell.",
+     "awarded": [
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A vacuum has no particles in it. Sound needs ¦something to get along and theres nothing like that in there. Light can travel through a vacuum.",
+     "awarded": [
+      "B1",
+      "B3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "¦A vacuum is like outer space. Sound needs particles to pass on the vibrations so you cant hear it. Light doesnt need particles.",
+     "awarded": [
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "A vacuum is ¦a thing that sucks, like a hoover sucks up the air and the noise. Sound needs particles to travel. Light can go through empty space.",
+     "awarded": [
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "A vacuum has no particles in it. You cant hear the bell ¦because its sound is not able to be heard in there. Light can travel through a vacuum.",
+     "awarded": [
+      "B1",
+      "B3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "A vacuum is a space with no particles. Sound needs particles to vibrate so you cant hear it. ¦All waves need particles, but you see the bell because the glass is clear.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "2.5 x 3 x 30 = 225p",
+    "2500 wats = 2.5 kW\n2.5 x 3 = 7.5 kilowat hours\n7.5 x 30 = 225 pense",
+    "cost = £2.25\nI got it from 2.5 kW times 3 hours = 7.5 kWh and then times £0.30. So its quite expensive to leave on.",
+    "each hour it uses 2.5 kWh which is 75p\n75 + 75 + 75 = 225p"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "2500 W = 2.5 kW\n2.5 x 3 = 7.5 kWh\n7.5 x 30 = ¦215p",
+     "awarded": [
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "2500 W = 2.5 ¦kWh\n2.5 kWh x 3 = 7.5 kW\n7.5 x 30 = 225p",
+     "awarded": [
+      "D2",
+      "D3"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "2500 / 1000 = 2.5\n2.5 x 3 = 7.5\n7.5 x 30 = ¦£225",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "2.5 kW x 3 h = 7.5 kWh\n7.5 x 30 = 225 ¦kWh",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦£2.25",
+     "awarded": [
+      "D2",
+      "D3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "2500 W = 2.5 kW\nenergy = power ¦divided by time = 2.5 / 3 = 0.83 kWh\n0.83 x 30 = 25p",
+     "awarded": [
+      "D3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "power_of_ten",
+     "text": "2500 x 3 = ¦7500 kWh\n7500 x 30 = 225000p",
+     "awarded": [
+      "D3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "power_of_ten",
+     "text": "2500 W = ¦0.25 kW\n0.25 x 3 = 0.75 kWh\n0.75 x 30 = 22.5p",
+     "awarded": [
+      "D3"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "Change in speed each second. 12/4 = 3 m/s²",
+    "accelaration is how much the velosity changes every secund\n15 - 3 = 12\n12 / 4 = 3 m/s/s",
+    "(15 - 3) ÷ 4 = 3 metres per second squared\nAcceleration is the rate of change of velocity. It can be negative if you slow down.",
+    "its how many m/s your speed goes up by in one second. he gains 12 m/s and it takes 4 s, 12 shared by 4 is 3 m/s²"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Acceleration is the change in velocity each second.\n15 - 3 = ¦13\n13 / 4 = 3.25 m/s²",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "the rate of change of speed\n(15 - 3) / 4 = 3 ¦m/s",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦3 m/s²\nacceleration means the change in velocity every second",
+     "awarded": [
+      "C1",
+      "C3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "15 - 3 = 12\n12 / 4 = 3 m/s²",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Acceleration is how much ¦it changes each second.\n(15 - 3) / 4 = 3 m/s²",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Acceleration is ¦how fast something is moving.\n(15 - 3) / 4 = 3 m/s²",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Acceleration is the change in velocity each second.\n¦15 / 4 = 3.75 m/s²",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "¦Acceleration is like when a car sets off from traffic lights and goes quicker and quicker.\n(15 - 3) / 4 = 3 m/s²",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "everyday",
+     "text": "Acceleration is ¦when you put your foot down on the accelerator pedal.\n12 / 4 = 3 m/s²",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "Wont run out. Tidal. Wind isnt always blowing.",
+    "renewible means it gets replased as fast as we use it\ngeothermel\nthe wind dosent blow all the time so sometimes the turbins stop",
+    "A wind farm only works when there is wind, and on still days there is none. Biofuel doesnt depend on the weather. Renewable = it will not run out. Wind turbines are very tall.",
+    "its a source of energy we can never use up. the heat from rocks under the ground (that doesnt care if its sunny or not). for the wind one, on calm days the blades dont turn so the town gets nothing from it"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "Renewable means it ¦will run out one day and non-renewable means it will never run out. Tidal. The wind does not blow all the time.",
+     "awarded": [
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "It will not run out.\n¦Solar\nA wind farm cant do it all the time because the wind does not always blow.",
+     "awarded": [
+      "E1",
+      "E3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Renewable means it ¦can be recycled and used again.\nGeothermal.\nThe wind isnt always blowing so the turbines sometimes stop.",
+     "awarded": [
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "A renewable resource is one that will not run out. Tidal does not depend on weather. A wind farm can not give the town electricity all of the time.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Renewable means it will never run out.\nThe wind farm cant supply all the time as the wind doesnt always blow.",
+     "awarded": [
+      "E1",
+      "E3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "It will not run out. Tides.\nThe wind farm cant do it all the time because ¦things change and it isnt always right for it.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "example",
+     "text": "¦Renewable is like wind and solar and hydro.\nGeothermal\nThe wind does not blow all the time.",
+     "awarded": [
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "It is one that will not run out. Tidal.\nA wind farm cant supply it all the time ¦because it is not able to give electricity at every time.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "It will not run out. Geothermal.\nThe wind farm cant supply all the time because there is ¦never enough wind to power a whole town.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "20 x 0.7 = 14\n14 + 38 = 52 m\nbraking distance, less friction",
+    "thinking distanse = 20 x 0.7 = 14m\nstoping distance = 14 + 38 = 52 metres\nThe ice makes the braking distanse longer becuase there is less frction between the tyres and road.",
+    "Ice changes the braking distance because the tyres cant grip the road as well. The thinking distance stays the same. Also drivers should slow down.\n20 x 0.7 = 14\n38 + 14 = 52 m",
+    "in the 0.7 s before he hits the brake the car still goes 20 metres every second, so 0.7 x 20 = 14 m. add the 38 m of braking and it takes 52 m to stop. on ice only the bit after the brake is pressed gets longer, as there is hardly any grip for the tyres."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "thinking distance = 20 x 0.7 = 14 m\n14 + 38 = ¦42 m\nThe ice makes the braking distance longer because there is less friction between tyres and road.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "20 x 0.7 = 14 m\n14 + 38 = 52 m\nThe icy road makes the ¦thinking distance longer and the braking distance stays the same, because there is less friction on the tyres.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦52 m\nAn icy road changes the braking distance. It gets longer because there is less grip between the tyres and the road.",
+     "awarded": [
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "unit",
+     "text": "20 x 0.7 = 14\n14 + 38 = 52 ¦m/s\nIce increases the braking distance as there is less friction between the tyres and the road.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Thinking distance = 20 x 0.7 = 14 m\nStopping distance = 14 + 38 = 52 m\nOn an icy road the braking distance gets longer, but the thinking distance stays the same.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "20 x 0.7 = 14\n14 + 38 = 52 m\nThe braking distance gets longer on ice because there is ¦more friction between the tyres and the road so the car slides.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "power_of_ten",
+     "text": "20 x 0.7 = ¦140 m\n140 + 38 = 178 m\nIce makes the braking distance longer because there is less grip for the tyres.",
+     "awarded": [
+      "F1",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "20 x 0.7 = 14 m\n14 + 38 = 52 m\nThe braking distance gets longer ¦because the road is icy and ice on the road makes it take longer to brake.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "always",
+     "text": "20 x 0.7 = 14\n14 + 38 = 52 m\nIce makes ¦every part of the stopping distance longer, thinking and braking, because there is less friction.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F6"
+     ]
+    }
+   ]
+  }
+ }
+}

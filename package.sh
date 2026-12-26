@@ -24,7 +24,8 @@ faults = []
 
 files = {p.relative_to(dist).as_posix(): p for p in dist.rglob("*") if not p.is_dir()}
 needed = {"index.html", "whitepaper.html", "whitepaper.pdf", "data/results.json", "data/hard-test.json",
-          "data/verify.json", "data/science.json", "data/profile.json", "data/ten/patterns.json"}
+          "data/verify.json", "data/science.json", "data/profile.json", "data/ten/patterns.json",
+          "data/ten/patterns-4.json"}
 ten_subjects = sorted(p.stem for p in (root / "data" / "ten" / "drafts").glob("*.json"))
 needed |= {f"data/ten/{subject}.json" for subject in ten_subjects}
 faults += [f"missing: {name}" for name in sorted(needed - set(files))]

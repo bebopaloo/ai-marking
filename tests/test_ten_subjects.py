@@ -8,7 +8,7 @@ from marking import ten_subjects as ten
 from marking.contracts import Theme
 
 
-@pytest.fixture(scope="module", params=ten.ROUNDS)
+@pytest.fixture(scope="module", params=ten.EVERY)
 def homework(request):
     return request.param
 
@@ -59,8 +59,8 @@ def test_a_faulty_draft_is_refused():
     assert any("cannot write →" in f for f in faults)
 
 
-def test_each_pattern_has_its_planned_examples(planned):
-    for p in ten.PRESCRIBED:
+def test_each_pattern_has_its_planned_examples(planned, homework):
+    for p in ten.prescribed_in(homework):
         places = [slot for slot, kind in planned[p.pupil_id].items() if ten.is_example(p, slot, kind)]
         # An ordinary mistake can be of the same kind, so there can be one or two more.
         assert p.examples <= len(places) <= p.examples + 2
@@ -68,8 +68,8 @@ def test_each_pattern_has_its_planned_examples(planned):
             assert max(Counter(s for s, _ in places).values()) <= 2, "one homework must not show the pattern"
 
 
-def test_four_pupils_have_no_pattern(planned):
-    others = {p.id for p in ten.pupils()} - {p.pupil_id for p in ten.PRESCRIBED}
+def test_four_pupils_have_no_pattern(planned, homework):
+    others = {p.id for p in ten.pupils(homework)} - {p.pupil_id for p in ten.prescribed_in(homework)}
     assert len(others) == 4
     for pupil in others:
         assert len(set(planned[pupil].values())) >= 4  # Ordinary mistakes of many kinds.
@@ -78,7 +78,21 @@ def test_four_pupils_have_no_pattern(planned):
 def test_the_key_is_the_plan(planned, homework):
     for subject in ten.SUBJECTS:
         for (pupil, question), entry in ten.key_of(ten.name_of(subject, homework)).items():
-            assert entry.theme == planned[pupil].get((subject, question))
+            assert (entry.habit or entry.theme) == planned[pupil].get((subject, question))
+
+
+def test_the_second_class_is_new():
+    first, second = ({p.id for p in ten.pupils(n)} for n in (1, ten.NEW))
+    assert len(second) == 12 and not first & second
+    assert not {p.name for p in ten.pupils()} & {p.name for p in ten.pupils(ten.NEW)}
+    assert not {p.what for p in ten.PRESCRIBED} & {p.what for p in ten.NEW_PRESCRIBED}
+    unnamed = {p.habit for p in ten.NEW_PRESCRIBED if p.habit}
+    assert unnamed == set(ten.HABITS) and not unnamed & {t.code.value for t in ten.THEMES}
+
+
+def test_the_marker_does_not_see_the_private_names():
+    skill = ten.any_subject_skill()
+    assert not any(f"`{habit}`" in skill for habit in ten.HABITS)
 
 
 def test_the_wrong_line_is_marked_after_the_wrap():
@@ -100,7 +114,8 @@ def test_the_marker_gets_one_list_of_names():
 
 
 def test_no_job_holds_the_key(tmp_path, homework):
-    if not (ten.folder(ten.name_of("maths", homework)) / "pages" / "c01-1.png").exists():
+    first = ten.pupils(homework)[0].id
+    if not (ten.folder(ten.name_of("maths", homework)) / "pages" / f"{first}-1.png").exists():
         pytest.skip("the pages are not drawn on this computer")
     jobs = ten.prepare(tmp_path / "jobs", (homework,))
     assert len(jobs) == 20
@@ -111,4 +126,6 @@ def test_no_job_holds_the_key(tmp_path, homework):
             "PROMPT.md", "SKILL.md", "assignment.json", "marked", "schema.json",
         }  # fmt: skip
         words = "".join((job / n).read_text() for n in ("PROMPT.md", "SKILL.md", "assignment.json"))
-        assert not any(w in words for w in ("prescribed", "expected_marks", "planned", *ten.PUPILS))
+        assert not any(
+            w in words for w in ("prescribed", "expected_marks", "planned", *ten.PUPILS, *ten.NEW_PUPILS)
+        )

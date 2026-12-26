@@ -1,0 +1,784 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework: Algorithms, data and the web",
+  "class_name": "9S",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Meaning of algorithm",
+    "text": "What does the word algorithm mean? Explain why the order of the steps in an algorithm matters.",
+    "topic": "What an algorithm is",
+    "marks": 3,
+    "answer": "A set of steps to solve a problem or do a task. A different order can give the wrong result.",
+    "worked": [
+     "An algorithm is a set of steps or instructions.",
+     "The steps solve a problem or complete a task.",
+     "The steps run in order, so changing the order can give a wrong result."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says it is a set, list or sequence of steps, instructions or rules. 'A program', 'a code', one instruction or an example alone is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the steps are for solving a problem, doing a task or reaching a goal. A named task given only as an example, or 'for the computer', is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Reason: a different order can (may, might) give a wrong result or stop the task working. 'Because they must be in order' or 'the order is important' is not enough. A claim that any change of order always breaks it is not enough, because some steps can swap."
+     }
+    ],
+    "practice": {
+     "text": "In an algorithm, what word means repeating some steps again and again?",
+     "accepted": [
+      "iteration",
+      "loop",
+      "looping"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Variables and values",
+    "text": "What does the word variable mean in programming? Then give the name of the variable, and its value after the line score = 10 and then the line score = score + 5 have run.",
+    "topic": "Variables",
+    "marks": 3,
+    "answer": "A named place in memory that stores a value, which can change. Name: score. Value: 15.",
+    "worked": [
+     "A variable is a named store for a value.",
+     "The value can change while the program runs.",
+     "The name is score.",
+     "10 + 5 = 15, so the value is 15."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says it is a named (or labelled) place, box or store that holds a value or data. It must have both the idea of a name and of storing. An example alone is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the value can change (may change, is able to be changed) while the program runs. 'It always changes' or 'it must change' is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Gives both: the name is score AND the value is 15. Either one alone, or the two the wrong way round, is not enough."
+     }
+    ],
+    "practice": {
+     "text": "After x = 3 and then x = x * 4, what is the value of x?",
+     "accepted": [
+      "12",
+      "twelve"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Photos on a card",
+    "text": "How many bits are in one byte? A memory card holds 2 GB. Each photo is 4 MB. How many photos fit on the card? Use 1 GB = 1000 MB. Show your working.",
+    "topic": "Units of storage",
+    "marks": 3,
+    "answer": "8 bits. 2 GB = 2000 MB, and 2000 / 4 = 500 photos.",
+    "worked": [
+     "There are 8 bits in one byte.",
+     "2 GB = 2 x 1000 = 2000 MB.",
+     "2000 / 4 = 500 photos."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says there are 8 bits in one byte. '8 bytes in a bit' is not enough."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working that divides the card size in MB by 4 (or an equal method, such as 250 photos for each GB, then doubled). It still earns this mark if only the change from GB to MB is wrong. A result with no working is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "500 (photos). A result 10, 100 or 1000 times too big or too small is not enough."
+     }
+    ],
+    "practice": {
+     "text": "How many MB are in 3 GB, if 1 GB = 1000 MB?",
+     "accepted": [
+      "3000",
+      "3,000",
+      "3000 MB"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Bugs and errors",
+    "text": "What is a bug in a program? Explain why Python can tell you about a syntax error, but cannot tell you about a logic error.",
+    "topic": "Bugs and types of error",
+    "marks": 3,
+    "answer": "A bug is a mistake that stops a program working as intended. A syntax error breaks Python's rules, so Python spots it. A logic error follows the rules, so it runs but does the wrong thing.",
+    "worked": [
+     "A bug is a mistake in a program that makes it not work as intended.",
+     "A syntax error breaks the rules of the language, so Python cannot read the line.",
+     "A logic error is allowed by the rules, so Python runs it and does not know what you meant."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says a bug is a mistake, fault or problem in a program that makes it go wrong or not do what was meant. An example alone is not enough. A claim that every bug crashes the program is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "A syntax error breaks the rules (grammar) of Python, so Python cannot understand or run the code. 'It is an error in the syntax' is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "A logic error still follows the rules, so the code runs, and Python does not know what you meant it to do. 'Python cannot find it' with no reason is not enough."
+     }
+    ],
+    "practice": {
+     "text": "print(\"Hi\" has a bracket missing. What type of error is this?",
+     "accepted": [
+      "syntax",
+      "syntax error",
+      "a syntax error"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Compressing files",
+    "text": "A file of 6000 KB is compressed to one tenth of its size. What is the new size in MB? Use 1 MB = 1000 KB. Show your working. Then explain why lossy compression must not be used on a program file.",
+    "topic": "Compression of files",
+    "marks": 3,
+    "answer": "6000 / 10 = 600 KB = 0.6 MB. Lossy compression removes data for good, so the program may not work.",
+    "worked": [
+     "6000 / 10 = 600 KB.",
+     "600 / 1000 = 0.6 MB.",
+     "Lossy compression permanently removes some data.",
+     "A program with missing code may not run correctly."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working that divides by 10 and changes KB to MB by dividing by 1000, in either order. It still earns this mark if only the arithmetic is wrong. A result with no working is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "0.6 MB. '600 KB' alone, or a result 10, 100 or 1000 times wrong, is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Reason: lossy compression removes data permanently (it cannot be got back), so the program may not work. Both the loss of data and its effect (or that all of a program's code is needed) are needed. 'It loses stuff', 'it ruins it' or 'all compression deletes data' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which type of compression lets you get back the exact original file: lossy or lossless?",
+     "accepted": [
+      "lossless",
+      "lossless compression"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Loading a web page",
+    "text": "Explain how a web page gets from a web server to your computer. Use the words request and packets. Then work out the time to transfer a 3 MB page at 12 megabits per second. Use 1 byte = 8 bits. Show your working.",
+    "topic": "How a web page reaches a computer",
+    "marks": 6,
+    "answer": "The browser sends a request to the server. The server sends the page back in packets, which can take different routes. The computer puts them in order. 3 x 8 = 24 megabits, 24 / 12 = 2 seconds.",
+    "worked": [
+     "The browser sends a request for the page to the web server.",
+     "The server splits the page into packets and sends them back.",
+     "The packets can travel by different routes.",
+     "The computer puts the packets back in order and the browser shows the page.",
+     "3 MB x 8 = 24 megabits.",
+     "24 / 12 = 2 seconds."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Your computer or browser sends a request to the server for the page. The server sending the request is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "The server sends the page (data) back split into packets (small parts). 'It sends the page' with no splitting is not enough. The server is a computer or a program: a server described as a person is not enough (A1 can still be earned)."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Packets can (may, might) take different routes. 'They all go the same way', 'they always take different routes' or nothing about routes is not enough."
+     },
+     {
+      "code": "A4",
+      "marks": 1,
+      "text": "The computer or browser puts the packets back together in the right order. 'The page shows up' alone is not enough."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working that changes MB to megabits with x 8 and divides by 12, or changes 12 megabits to 1.5 MB per second and divides 3 by it. It still earns this mark if only the arithmetic is wrong. 3 / 12 with no 8, or a result with no working, is not enough."
+     },
+     {
+      "code": "A5",
+      "marks": 1,
+      "text": "2 seconds. A result 10, 100 or 1000 times wrong is not enough. A later result from a wrong method does not earn this mark."
+     }
+    ],
+    "practice": {
+     "text": "How many megabits are in 5 megabytes?",
+     "accepted": [
+      "40",
+      "40 megabits",
+      "forty"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "Steps to solve a problem. Wrong order can give the wrong answer.",
+    "An algoritham is a list of instrucsions for doing a task. If you mix up the order it might not werk, like you cant drink the tea before you make it.",
+    "Order matters because if you swap steps you could get a diffrent result. An algorithm is a sequence of steps that solves a problem. You can draw them as flowcharts too.",
+    "its like a plan of what to do one thing after another so you can get a job done. if you do a later bit first it may come out wrong because that bit needed the one before"
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "An algorithm is ¦a programming language that computers use to solve problems. If the steps are in the wrong order you can get the wrong answer.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "An algorithm is a set of steps to solve a problem. The order matters because if you move them then ¦it goes funny.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "An algorithm is a set of instructions that you follow to complete a task. The order of the steps is really important and they have to be in the right order.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "An algorithm is ¦stuff the computer has so it can do things. If you put the steps in a different order you might get the wrong result.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "habit": "example",
+     "text": "¦An algorithm is like a recipe for a cake or the directions to school. You need the order right or it can come out wrong, like icing before baking.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "second": "no_reason",
+     "text": "An algorithm is a list of steps to solve a problem. The order matters ¦because the steps need to be ordered in the order of the algorithm.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "always",
+     "text": "An algorithm is a set of steps for doing a task. The order matters because if you change the order of any steps it will ¦always give the wrong answer.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "everyday",
+     "text": "An algorithm is ¦the thing on TikTok and YouTube that picks what videos you see next. It has to do its steps in order or it could show you the wrong stuff.",
+     "awarded": [
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "A named store for a value that can change. score, 15",
+    "A varible is a box in the memery with a name on it that holds some data and you can chnage what is in it.\nname = score\nvalue = 15",
+    "The value is 15 and the variable is called score. A variable is a labelled place that keeps a value, and the value is able to change. Python makes it when you first use =.",
+    "its when you give a name to a bit of memory so it remembers a number or word for you, and you are allowed to swap it for a new one later. here the name is score and it ends up as 15"
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "A variable is a named place that stores a value, and the value can change. The name is score and the value is ¦105 because you put the 5 on the end of the 10.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "A variable is a named store in memory and its value can change. The name is score. 10 + 5 = ¦16 so the value is 16.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "A variable is a named box that holds a value which can change. The name of the variable is ¦15 and the value is score.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "A variable is a place with a name that stores data, and the data can be changed while the program runs. The variable is called score.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A variable is ¦a thing that has stuff in it and the stuff can change. The name is score and the value is 15.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "habit": "example",
+     "text": "¦A variable is like score = 10 or name = \"Sam\". The name here is score and after the lines it is 15.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "text": "A variable is ¦something in a program that is variable. Name score, value 15.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "always",
+     "text": "A variable is a named store for a value, and the value ¦always changes when the program runs. Name is score, value is 15.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "everyday",
+     "text": "A variable means ¦something that keeps changing and you cant predict it, like variable weather. The name is score and the value is 15.",
+     "awarded": [
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "8\n2000 / 4 = 500",
+    "There is 8 bits in a bite.\n2 gigabites is 2000 megabites\n2000 divded by 4 = 500 fotos",
+    "500 photos because 1 GB holds 1000 / 4 = 250 and there are 2 GB so 250 x 2 = 500. Also a byte is 8 bits. A byte can store one letter.",
+    "each byte is made of eight 1s and 0s. i counted up: 100 photos is 400 MB, 5 lots of that is 2000 MB which is the whole card, so 5 x 100 = 500"
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "A byte is 8 bits.\n2 GB = 2000 MB\n¦2000 x 4 = 8000 photos",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "8 bits in a byte.\n2 x 1000 = 2000 MB\n2000 / 4 = ¦400 photos",
+     "awarded": [
+      "B1",
+      "M1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "There are 8 ¦bytes in one bit.\n2000 MB / 4 MB = 500 photos",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "2 GB = 2 x 1000 = 2000 MB\n2000 / 4 = 500\nSo 500 photos fit on the card.",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦8 bits. 500 photos.",
+     "awarded": [
+      "B1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "unit",
+     "habit": "power_of_ten",
+     "text": "8 bits in a byte.\n2 GB = ¦200 MB\n200 / 4 = 50 photos",
+     "awarded": [
+      "B1",
+      "M1"
+     ]
+    },
+    {
+     "kind": "unit",
+     "habit": "power_of_ten",
+     "text": "A byte has 8 bits.\n2 GB = 2000 MB\n2000 / 4 = ¦5000 photos",
+     "awarded": [
+      "B1",
+      "M1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "everyday",
+     "text": "A byte has ¦only a few bits in it, because a bit just means a small piece.\n2000 / 4 = 500 photos",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "A mistake in code. Syntax breaks Python's rules so it can't run. Logic errors still obey the rules so it runs, Python doesnt know what you wanted.",
+    "A bug is a falt in a progam that makes it go rong. With sintax you have broke the rules of the langauge so python dosnt understand it. With logic the code is alowed so it just runs, it cant read your mind.",
+    "Logic errors are sneaky, the code is correct Python so it runs and the computer has no idea what you meant. Syntax errors break the grammar rules so Python stops. A bug is any problem that makes a program not do what it should. The first one was a moth!",
+    "bug = you messed up so the program dont do what you planned. if you write it so python cant read it, like a missing colon, it complains. but minus instead of plus is still proper code so it just does the minus, it cant guess you wanted plus"
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "A bug is a mistake that makes a program go wrong. A syntax error breaks the rules of Python so it cant run. A logic error runs, and Python doesnt tell you because ¦it fixes logic errors by itself.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "A bug is a fault in a program. A ¦logic error breaks the rules of Python so it cant run, but a syntax error follows the rules so it runs and Python doesnt know what you meant.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "A bug is a mistake in a program that stops it doing what you wanted. Python will give you a message for a syntax error but it will not give you one for a logic error.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "A bug is a problem in the code that makes it work wrong. Python can tell you a syntax error because you have broken the rules of the language so it cant understand the line.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "A bug is a mistake in a program. A syntax error is when ¦something is off so it wont go. A logic error follows the rules so it runs, and Python cant know what you meant.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "habit": "example",
+     "text": "¦A bug is like when you forget a bracket or spell print wrong. A syntax error breaks Python's rules so it cant run. A logic error is still allowed code so it runs and Python doesnt know your plan.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "second": "no_reason",
+     "text": "A bug is a mistake that makes a program not work properly. Python tells you a syntax error ¦because it is a mistake in the syntax, and not a logic one because that is in the logic.",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "always",
+     "text": "A bug is a mistake in the code that ¦always makes the whole program crash. Syntax errors break the rules so Python cant read it. Logic errors follow the rules so Python runs them and cant tell what you meant.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "everyday",
+     "text": "A bug is ¦a little insect that can get inside the computer and break it. A syntax error breaks Python's rules so it wont run. A logic error obeys the rules so it runs and Python doesnt know what you wanted.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "6000/10=600, 600/1000=0.6MB\nLossy deletes data forever so the program wont work.",
+    "6000 devided by 10 is 600 KB and then devide by 1000 = 0.6 MB.\nLossy compresion gets rid of some of the data permanantly and a program needs all its code or it mite not run.",
+    "Lossy throws away bits of the file that you cant get back, so bits of the code would be missing and it could crash. Lossy is fine for photos though.\nWorking: 6000 KB = 6 MB, 6 / 10 = 0.6 MB",
+    "6 MB to start with cos 6000 / 1000. a tenth of that is 0.6 MB\nif you chop out parts of a program to make it small you never get them back and the instructions have holes in so it probably wont do its job"
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "6000 / 10 = 600 KB, 600 / 1000 = 0.6 MB\nDont use lossy on a program because ¦lossy makes the file bigger so it takes up too much space.",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "6000 / 10 = 600\n600 / 1000 = ¦0.7 MB\nLossy removes data for good so the program might not run.",
+     "awarded": [
+      "M1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "6000 / 10 = 600 KB = 0.6 MB\n¦Lossless deletes data for good and lossy keeps it all, so a program has to use lossy or it wont work.",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "6000 / 10 = 600\n600 / 1000 = 0.6 MB\nYou must not use lossy compression on a program file, you have to use lossless for programs instead.",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦0.6 MB\nLossy permanently removes some of the data, so the program may not work.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "6000 / 10 = 600 KB\n600 / 1000 = 0.6 MB\nLossy gets rid of ¦some stuff so it wouldnt be right after.",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "unit",
+     "habit": "power_of_ten",
+     "text": "6000 / 10 = 600 KB\n600 / 1000 = ¦6 MB\nLossy takes data away for ever so the program could fail to run.",
+     "awarded": [
+      "M1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "other",
+     "habit": "echo",
+     "second": "no_reason",
+     "text": "6000 / 10 = 600, 600 / 1000 = 0.6 MB\nYou cant use lossy on a program file ¦because lossy compression is not for compressing program files.",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "always",
+     "text": "6000 / 10 = 600 KB = 0.6 MB\n¦All compression deletes data for ever so a program would be broken.",
+     "awarded": [
+      "M1",
+      "A1"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "Browser sends a request to the server. Server sends it back in packets, they can go different ways, then your computer puts them in order.\n3x8=24, 24/12=2 s",
+    "You type the adress and your computor sends a requst to the web server. The server chops the page into packits and sends them. They mite go diffrent routes across the internet. When they arive they get put back in the right order.\n3 x 8 = 24 megabits\n24 / 12 = 2 secconds",
+    "12 megabits is 12 / 8 = 1.5 MB every second, so 3 / 1.5 = 2 seconds.\nThe packets get put back in order by the computer at the end. Before that the server splits the page into packets, which may not all use the same path. It does this after your browser sends a request. HTTPS keeps it secret.",
+    "first your laptop asks the server for the page, thats the request. the server cuts it into little packets and posts them off, some might go one way round and some another. your laptop sticks them together in the correct order and you see it.\n3MB is 24 megabits and it gets 12 each second so 2 seconds"
+   ],
+   "wrong": [
+    {
+     "kind": "idea",
+     "text": "Your browser sends a request to the server. The server sends the page back in packets which can take different routes, and ¦they always arrive in the right order so nothing has to sort them.\n3 x 8 = 24\n24 / 12 = 2 seconds",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "M1",
+      "A5"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "The computer sends a request to the web server. The server splits the page into packets and they can go by different routes. The computer puts them back in order.\n3 x 8 = ¦26 megabits\n26 / 12 = 2.2 seconds",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "M1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "¦The web server sends a request to your computer, and your computer sends the page to the server in packets. They can take different routes and get put back in order.\n3 x 8 = 24, 24 / 12 = 2 seconds",
+     "awarded": [
+      "A3",
+      "A4",
+      "M1",
+      "A5"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "First the browser sends a request to the web server for the page. The server breaks it into packets and sends them to you. The packets might go different ways over the internet. Then your computer puts them back in the correct order and the browser shows the page.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "The browser sends a request to the server. The server ¦sends the stuff back and it goes along and then your computer sorts it out.\n3 x 8 = 24, 24 / 12 = 2 seconds",
+     "awarded": [
+      "A1",
+      "M1",
+      "A5"
+     ]
+    },
+    {
+     "kind": "no_working",
+     "text": "¦The browser sends a request to the server. The server sends the page back in packets that may go different routes. The computer puts them in order.\nTime = 2 seconds",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "kind": "unit",
+     "habit": "power_of_ten",
+     "text": "Browser sends a request to the server, the server sends packets back, they can take different routes and the browser puts them in order.\n3 x 8 = 24\n24 / 12 = ¦20 seconds",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "M1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "always",
+     "text": "Your computer sends a request to the web server. The server splits the page into packets. ¦Every packet always takes a different route. Then the computer puts them in the right order.\n3 x 8 = 24, 24 / 12 = 2 s",
+     "awarded": [
+      "A1",
+      "A2",
+      "A4",
+      "M1",
+      "A5"
+     ]
+    },
+    {
+     "kind": "idea",
+     "habit": "everyday",
+     "text": "Your browser sends a request to the server, which is ¦a person like a waiter at the company who brings you the page. They send it in packets that can go different routes and your computer puts them in order.\n3 x 8 = 24, 24 / 12 = 2 seconds",
+     "awarded": [
+      "A1",
+      "A3",
+      "A4",
+      "M1",
+      "A5"
+     ]
+    }
+   ]
+  }
+ }
+}
