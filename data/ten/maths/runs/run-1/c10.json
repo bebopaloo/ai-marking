@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = 20",
+    "x = 5",
+    "left: 7 × 5 + 9 = 44",
+    "right: 3 × 5 − 11 = 4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You collected the x terms and checked your value carefully in both sides.",
+   "what_changed": "A sign got lost when you moved the number across in your second line.",
+   "hint": "Your two sides came out different, so what happens to the signs when you take 9 from both sides?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "5(2x − 3) = 10x − 15",
+    "−2(x − 4) = −2x + 8",
+    "8x − 7",
+    "expression, it doesnt have = in it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded each bracket on its own line and gave a clear reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "LCM is 15",
+    "10/15 − 12/15",
+    "= −2/15",
+    "you cant take thirds from fifths, the parts are",
+    "not the same size"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the parts are different sizes, which is the key idea.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5 + 3 = 8",
+    "72 ÷ 8 = 9",
+    "Sam = 5 × 9 = £45",
+    "Priya = 3 × 9 = £27",
+    "Priya gets 3/8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each step of the sharing clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "gradient = −5 − 7 = −12",
+    "it goes down because the gradient is negative"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You linked the direction of the line to the sign of your gradient.",
+   "what_changed": "Your gradient only uses how the height changes between the two points.",
+   "hint": "What else changes as you go from A to B, and how could the gradient use it?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "areas",
+    "rect 6x + 12",
+    "tri 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "6 × 8 + 12 = 60 cm²",
+    "the half is there because base × height gives a",
+    "whole rectangle and the triangle is half of it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "E1",
+    "E2",
+    "M1",
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 2
+    },
+    {
+     "code": "E2",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "A2",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You solved the whole area problem, with the right unit and a clear reason for the half.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your ideas clearly and your area and ratio work is well set out.",
+  "work_on": "Watch the signs when you move numbers, and revise what a gradient compares.",
+  "pattern": null
+ }
+}

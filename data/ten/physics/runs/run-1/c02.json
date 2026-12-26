@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "cyclist 180 ÷ 30 = 6 m/s",
+    "runner 60 ÷ 12 = 5 m/s",
+    "the cyclist is faster because 6 m/s is",
+    "more than 5 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both divisions and compared the two speeds clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Weight = 112 N. Their mass doesnt",
+    "change because the astronaut is made",
+    "of the same number of atoms."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You gave a precise reason about the mass, using the number of atoms.",
+   "what_changed": null,
+   "hint": "Which calculation could you write down to show where your weight came from?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "density = mass ÷ volume",
+    "240 ÷ 30 = 8 g/cm³"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You wrote the rule for density, showed your working and gave the unit.",
+   "what_changed": "Your answer stops after the density, but the question asks for more.",
+   "hint": "Can you read the end of the question again and find what else it asks you to decide and explain?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The gravitational potential store",
+    "empties and the kinetic store fills. Not",
+    "all of the energy gets to the kinetic",
+    "store."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named both energy stores correctly.",
+   "what_changed": "You said what happens to the energy, but not why it happens.",
+   "hint": "What is the ball moving through as it falls, and what might that do?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A: the other lamp goes off",
+    "B: the other lamp stays on",
+    "In A there is only one loop so it is",
+    "broken and no current can flow."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the single loop to the current not flowing.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Speed = distance / time = 340 / 1.0 =",
+    "340 m/s (340 m because to the wall and",
+    "back).",
+    "Sound waves are longitudinal, the",
+    "particles vibrate parallel to the",
+    "direction of the wave.",
+    "Sound needs particles and space",
+    "doesnt have any."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 5
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why the distance is there and back, and described the particle movement precisely.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key ideas well and explain circuits and sound clearly.",
+  "work_on": "Check that you have answered every part of a question, including any reason it asks for.",
+  "pattern": null
+ }
+}

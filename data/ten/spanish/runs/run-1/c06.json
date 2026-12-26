@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Vivo en un pueblo pequeño.",
+    "Mi primo vive en una ciudad grande."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right verb form for each person and described both places well.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Me acuesto a las siete y mi hermana se",
+    "levanta a las ocho."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You wrote the part about your sister and both times correctly.",
+   "what_changed": "The first verb you chose means a different daily action from the one in the question.",
+   "hint": "What does your first verb mean, and is that what happens at seven in the English sentence?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ayer jugué al fútbol y mis amigos",
+    "jugaron al tenis."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You used the past tense correctly for both people.",
+   "what_changed": "The two sports changed places between you and your friends.",
+   "hint": "In the English sentence, who played which sport?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Ana says what she usually does. Luis is",
+    "in the past as comí has the -í ending",
+    "which is preterite."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise reason by pointing to the verb ending.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "En verano vamos a viajar a España",
+    "porque hace calor."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built the near future correctly and gave the reason well.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Last year Sofia went to Italy by plane.",
+    "This year she is going to France by",
+    "train because it is cheaper. You know it",
+    "is the future because voy a ir means I",
+    "am going to go."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part, including how the verb shows the future.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You use the past and near future well, and you understand a longer Spanish text.",
+  "work_on": "Check the meaning of each verb you choose, and check who does what before you finish.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Respiration = mitochondria. Control =",
+    "nucleus. The muscle needs more energy than",
+    "other cells so it has more mitochondria."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the extra energy a muscle needs to the number of mitochondria it has.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Amylase breaks down starch and protease",
+    "breaks down protein. They are broken down",
+    "so they weigh less and dont make you heavy."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You matched amylase and protease to the foods they break down.",
+   "what_changed": "The reason given for breaking food down is about weight, which is not what digestion is for.",
+   "hint": "Where does food need to get to from your gut, and what could stop a large piece getting there?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The producer is the grass and the primary",
+    "consumer is the rabbit. If foxes die then",
+    "less rabbits get eaten so there are more of",
+    "them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both parts of the food chain and explained that fewer rabbits get eaten.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "sperm = 23",
+    "fertilised egg = 46",
+    "It only has half so that when it joins the egg",
+    "the number doesnt double."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that having half means the number does not double when the sperm joins the egg.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "away = artery",
+    "back = vein",
+    "The artery wall is thick so it doesnt burst",
+    "from the high pressure."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the thick wall stops the artery bursting under high pressure.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "light process = photosynthesis, gas in =",
+    "carbon dioxide, food = glucose",
+    "all the time = respiration, gas in = oxygen",
+    "The oxygen falls because at night there is",
+    "no photosynthesis to make more while",
+    "respiration carries on using it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each process clearly and explained why oxygen falls at night.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your answers are clear and well organised, with strong reasons for muscle cells, chromosomes, arteries and pondweed.",
+  "work_on": "Practise explaining why food has to be broken down, thinking about where it needs to go.",
+  "pattern": null
+ }
+}

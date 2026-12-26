@@ -1,0 +1,5265 @@
+{
+ "assignment": {
+  "id": "ten-maths-1",
+  "title": "Homework 1: Algebra, number and shape",
+  "class_name": "9T Maths",
+  "teacher": "Ms Hart",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Solve and check",
+    "text": "Solve 7x + 9 = 3x − 11. Show your working. Then check your answer: put it into both sides of the equation and write the value of each side.",
+    "topic": "Equations with negatives",
+    "marks": 3,
+    "answer": "x = −5; both sides equal −26",
+    "worked": [
+     "Subtract 3x from both sides: 4x + 9 = −11.",
+     "Subtract 9 from both sides: 4x = −20.",
+     "Divide by 4: x = −5.",
+     "Left side: 7 × −5 + 9 = −26. Right side: 3 × −5 − 11 = −26."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Collects the x terms by subtraction: 4x (or −4x) with a single x term left. The number may be wrong. 10x does not earn it."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "x = −5. No other value earns this mark."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Puts their own x into both sides and gives both values correctly as numbers. 'They are the same' with no values is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Solve 5x + 8 = 2x − 7. What is x?",
+     "accepted": [
+      "-5",
+      "−5",
+      "x = -5",
+      "x = −5"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Expand and name",
+    "text": "Expand and simplify 5(2x − 3) − 2(x − 4). Then say if your answer is an expression or an equation, and give a reason.",
+    "topic": "Expanding brackets",
+    "marks": 3,
+    "answer": "8x − 7; an expression, because it has no equals sign",
+    "worked": [
+     "5(2x − 3) = 10x − 15.",
+     "−2(x − 4) = −2x + 8.",
+     "Collect like terms: 8x − 7.",
+     "It is an expression because there is no equals sign."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "At least three of the four terms 10x, −15, −2x, +8 are correct."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "8x − 7."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Says 'expression' AND that it has no equals sign (or does not say that two things are equal). 'Expression' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Expand and simplify 4(x − 2) − 3(x − 5). What is the answer?",
+     "accepted": [
+      "x + 7",
+      "x+7",
+      "7 + x"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Subtracting fractions",
+    "text": "Work out 2/3 − 4/5. Give your answer as a fraction. Then explain why the two fractions need the same denominator before you subtract.",
+    "topic": "Fractions",
+    "marks": 3,
+    "answer": "−2/15; thirds and fifths are parts of different sizes",
+    "worked": [
+     "Use the denominator 15.",
+     "2/3 = 10/15 and 4/5 = 12/15.",
+     "10/15 − 12/15 = −2/15.",
+     "Thirds and fifths are different sizes, so the parts must be the same size before you subtract."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Uses a common denominator of 15 (or a multiple of 15) for both fractions."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "−2/15 or an equal fraction."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "The denominator gives the size of the parts: thirds and fifths are different sizes, so they must be the same before you subtract. 'They are different' about the parts or denominators is enough only with these words; 'it gives the wrong answer' is not."
+     }
+    ],
+    "practice": {
+     "text": "Work out 1/2 − 4/5. Give the answer as a fraction.",
+     "accepted": [
+      "-3/10",
+      "−3/10"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Sharing money",
+    "text": "Sam and Priya share £72 in the ratio 5 : 3, in that order. Work out how much each of them gets. Then write the fraction of the money that Priya gets.",
+    "topic": "Ratio",
+    "marks": 3,
+    "answer": "Sam £45, Priya £27; Priya gets 3/8",
+    "worked": [
+     "There are 5 + 3 = 8 parts.",
+     "One part is 72 ÷ 8 = £9.",
+     "Sam gets 5 × 9 = £45 and Priya gets 3 × 9 = £27.",
+     "Priya gets 3/8 of the money."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Divides 72 by 8 (the total number of parts)."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Sam £45 and Priya £27, each with the right name."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Priya's fraction is 3/8 (or 27/72 or an equal fraction)."
+     }
+    ],
+    "practice": {
+     "text": "Share £40 in the ratio 3 : 5. How many pounds is the smaller share?",
+     "accepted": [
+      "15",
+      "£15"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Gradient of line",
+    "text": "A straight line goes through A (1, 7) and B (4, −5). Work out the gradient of the line. Then say if the line goes up or down from left to right, and give a reason.",
+    "topic": "Straight line gradient",
+    "marks": 3,
+    "answer": "−4; it goes down because the gradient is negative",
+    "worked": [
+     "Change in y: −5 − 7 = −12.",
+     "Change in x: 4 − 1 = 3.",
+     "Gradient = −12 ÷ 3 = −4.",
+     "The gradient is negative, so the line goes down."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Divides the change in y by the change in x, this way up. Small errors in the two changes are allowed."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Gradient −4."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Gives a direction with a correct reason: down because their gradient is negative or because y falls from 7 to −5 (or up if their gradient is positive, because it is positive). A direction alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A line goes through (2, 9) and (5, 3). What is its gradient?",
+     "accepted": [
+      "-2",
+      "−2"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Equal areas",
+    "text": "A rectangle is 6 cm wide and (x + 2) cm long. A triangle has base 8 cm and height (x + 7) cm. The two areas are equal. Form an equation and solve it for x. Then work out the area of the rectangle, with units. Explain why the formula for a triangle's area has a half in it.",
+    "topic": "Area",
+    "marks": 6,
+    "answer": "x = 8; area 60 cm²; a triangle is half of a rectangle with the same base and height",
+    "worked": [
+     "Rectangle: 6(x + 2) = 6x + 12.",
+     "Triangle: 8(x + 7) ÷ 2 = 4x + 28.",
+     "6x + 12 = 4x + 28, so 2x = 16 and x = 8.",
+     "Area = 6 × 10 = 60 cm².",
+     "A triangle fills half of the rectangle with the same base and height."
+    ],
+    "scheme": [
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "Rectangle area 6(x + 2) or 6x + 12."
+     },
+     {
+      "code": "E2",
+      "marks": 1,
+      "text": "Triangle area 8(x + 7) ÷ 2 or 4(x + 7) or 4x + 28."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Puts their two areas equal and collects the x terms correctly on one side (such as 2x = a number)."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "x = 8."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Area 60 cm², with the unit cm². 60 or 60 cm is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "A triangle is half of a rectangle (or parallelogram) with the same base and height. 'The formula says so' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A triangle has base 10 cm and height 7 cm. What is its area in cm²?",
+     "accepted": [
+      "35",
+      "35 cm²",
+      "35cm²"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "Your working is clear and complete, and your explanations are precise. You check your answers.",
+    "work_on": "Check each multiplication when you expand brackets in longer questions.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "Your working in algebra, ratio and gradient is clear and accurate.",
+    "work_on": "Check that you have answered every part of a question, and practise explaining why in full.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "You showed clear working when solving equations, expanding brackets, sharing in a ratio and finding a gradient.",
+    "work_on": "Check each line of your calculations carefully, and have a go at the start of longer questions.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You show clear algebra and give strong reasons for your ideas.",
+    "work_on": "Read to the end of each question and tick off every part it asks for.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "Your algebra is clear and well set out, and you often give good reasons.",
+    "work_on": "Check your arithmetic at the end, and name the exact thing you mean when you explain.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You set out your algebra clearly, and your work on the area problem was complete and well explained.",
+    "work_on": "Practise setting up the gradient division, and say why when a question asks for an explanation.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You explain your reasons clearly, and your work on fractions, gradient and area is strong.",
+    "work_on": "Take care when you move terms across an equals sign and when you multiply out brackets.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "You know the methods for algebra, ratio and area, and your explanations are clear.",
+    "work_on": "Practise keeping track of plus and minus signs, especially when numbers move across an equals sign.",
+    "pattern": {
+     "text": "Signs are changed or lost in calculations and when numbers move across an equals sign.",
+     "question_ids": [
+      "q1",
+      "q3",
+      "q5",
+      "q6"
+     ]
+    }
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You set out your working clearly, and your work on area, ratio and gradient is very strong.",
+    "work_on": "Practise choosing a common denominator, and check that you have done every part of each question.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You explain your ideas clearly and your area and ratio work is well set out.",
+    "work_on": "Watch the signs when you move numbers, and revise what a gradient compares.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You show clear working and your ratio, gradient and area methods are well set out.",
+    "work_on": "Watch signs when you move numbers, and check your multiplications.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You work carefully through algebra, fractions, ratio and gradient, and your steps are easy to follow.",
+    "work_on": "Read each question to the end so that you do every part, and use exact words when you explain. Try to make a start on longer questions.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "7x − 3x + 9 = −11",
+    "4x = −20",
+    "x = −5",
+    "left: 7 × −5 + 9 = −26",
+    "right: 3 × −5 − 11 = −26"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You solved step by step and checked both sides with values.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3721,
+     "w": 0.3045,
+     "h": 0.0719
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4989,
+     "w": 0.1545,
+     "h": 0.0698
+    },
+    {
+     "x": 0.075,
+     "y": 0.6321,
+     "w": 0.1143,
+     "h": 0.0655
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7463,
+     "w": 0.3777,
+     "h": 0.0867
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8774,
+     "w": 0.4143,
+     "h": 0.1036
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 2x = 8x",
+    "−15 + 8 = −7",
+    "8x − 7",
+    "This is an expression. An equation",
+    "needs an equals sign and this has",
+    "none."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You collected like terms neatly and gave a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.2733,
+     "w": 0.2437,
+     "h": 0.0725
+    },
+    {
+     "x": 0.1018,
+     "y": 0.3996,
+     "w": 0.2321,
+     "h": 0.0704
+    },
+    {
+     "x": 0.1,
+     "y": 0.5176,
+     "w": 0.1179,
+     "h": 0.0725
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6315,
+     "w": 0.5768,
+     "h": 0.1077
+    },
+    {
+     "x": 0.0786,
+     "y": 0.7516,
+     "w": 0.5607,
+     "h": 0.1077
+    },
+    {
+     "x": 0.0723,
+     "y": 0.9068,
+     "w": 0.075,
+     "h": 0.0497
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2/3 = 10/15",
+    "4/5 = 12/15",
+    "answer −2/15",
+    "The denominator tells you how big the",
+    "pieces are. 3 and 5 make different",
+    "size pieces."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what the denominator tells you about the size of the pieces.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3327,
+     "w": 0.2089,
+     "h": 0.0669
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4455,
+     "w": 0.208,
+     "h": 0.065
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5564,
+     "w": 0.2357,
+     "h": 0.0688
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6616,
+     "w": 0.6232,
+     "h": 0.1052
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7744,
+     "w": 0.575,
+     "h": 0.0937
+    },
+    {
+     "x": 0.075,
+     "y": 0.912,
+     "w": 0.1848,
+     "h": 0.0707
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "total parts 8, one part 72 ÷ 8 = £9",
+    "Sam £45",
+    "Priya £27",
+    "check 45 + 27 = 72",
+    "Priya = 3/8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You checked that the two shares add up to the total.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4009,
+     "w": 0.5018,
+     "h": 0.0943
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5236,
+     "w": 0.1232,
+     "h": 0.0731
+    },
+    {
+     "x": 0.0696,
+     "y": 0.6486,
+     "w": 0.1384,
+     "h": 0.0896
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7594,
+     "w": 0.2857,
+     "h": 0.0778
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8892,
+     "w": 0.1643,
+     "h": 0.0943
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "−5 − 7 = −12",
+    "4 − 1 = 3",
+    "−12 ÷ 3 = −4",
+    "it goes down because the gradient is",
+    "negative"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed both changes and gave a clear reason for the direction.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4033,
+     "w": 0.1946,
+     "h": 0.0708
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5259,
+     "w": 0.1321,
+     "h": 0.0684
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6439,
+     "w": 0.1938,
+     "h": 0.0708
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7642,
+     "w": 0.5134,
+     "h": 0.0991
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8915,
+     "w": 0.117,
+     "h": 0.092
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "6x + 12",
+    "8(x + 7) ÷ 2 = 4x + 24",
+    "6x + 12 = 4x + 24",
+    "2x = 12",
+    "x = 6",
+    "area = 6 × 8 = 48 cm²",
+    "a triangle is half of a rectangle with",
+    "the same base and height"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You set the two areas equal, carried your method through and explained the half clearly.",
+    "what_changed": "A number changed when you simplified the triangle's area.",
+    "hint": "Can you check each multiplication when you expand the triangle's bracket?"
+   },
+   "crop": "ten/maths/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3937,
+     "w": 0.1089,
+     "h": 0.0476
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4698,
+     "w": 0.3187,
+     "h": 0.0508
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5508,
+     "w": 0.258,
+     "h": 0.0444
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6222,
+     "w": 0.1116,
+     "h": 0.0492
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7048,
+     "w": 0.0723,
+     "h": 0.0397
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7714,
+     "w": 0.2955,
+     "h": 0.0524
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8508,
+     "w": 0.4911,
+     "h": 0.0667
+    },
+    {
+     "x": 0.0732,
+     "y": 0.9254,
+     "w": 0.3232,
+     "h": 0.0603
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "9 + 11 = −4x",
+    "20 = −4x",
+    "x = −5",
+    "7x + 9 = −26",
+    "3x − 11 = −26"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You solved the equation and gave the value of each side as a check.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3212,
+     "w": 0.2152,
+     "h": 0.0785
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4635,
+     "w": 0.1598,
+     "h": 0.073
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5912,
+     "w": 0.1214,
+     "h": 0.0748
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7354,
+     "w": 0.2295,
+     "h": 0.0785
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8595,
+     "w": 0.2268,
+     "h": 0.0821
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5(2x − 3) = 10x − 15",
+    "−2(x − 4) = −2x + 8",
+    "8x − 7",
+    "expression, it doesnt have = in it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded each bracket separately and gave a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3011,
+     "w": 0.3482,
+     "h": 0.1079
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4742,
+     "w": 0.3589,
+     "h": 0.1079
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6517,
+     "w": 0.1179,
+     "h": 0.0787
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7933,
+     "w": 0.5875,
+     "h": 0.1371
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "because the denominator shows how",
+    "many parts you take away, so it has to",
+    "match"
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You changed both fractions to the same denominator and subtracted correctly.",
+    "what_changed": "Your explanation gives the bottom number a different job from the one it has in a fraction.",
+    "hint": "In a fraction, what does the bottom number tell you about each piece?"
+   },
+   "crop": "ten/maths/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.367,
+     "w": 0.3705,
+     "h": 0.0948
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5196,
+     "w": 0.6429,
+     "h": 0.099
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6784,
+     "w": 0.7411,
+     "h": 0.1216
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8309,
+     "w": 0.1143,
+     "h": 0.0887
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5 + 3 = 8",
+    "72 ÷ 8 = 9",
+    "Sam = 5 × 9 = £45",
+    "Priya = 3 × 9 = £27",
+    "Priya gets 3/8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed every step, starting with the total number of parts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.3769,
+     "w": 0.1527,
+     "h": 0.0843
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5011,
+     "w": 0.1661,
+     "h": 0.0776
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6297,
+     "w": 0.2973,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7539,
+     "w": 0.3232,
+     "h": 0.1042
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8869,
+     "w": 0.2295,
+     "h": 0.0953
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "−5 − 7 = −12",
+    "4 − 1 = 3",
+    "−12 ÷ 3 = −4",
+    "it goes down"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed both changes clearly and divided them.",
+    "what_changed": "You gave a direction but did not say why.",
+    "hint": "Which part of your working tells you which way the line goes?"
+   },
+   "crop": "ten/maths/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4183,
+     "w": 0.2125,
+     "h": 0.0965
+    },
+    {
+     "x": 0.083,
+     "y": 0.5718,
+     "w": 0.1393,
+     "h": 0.0941
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7129,
+     "w": 0.2098,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8589,
+     "w": 0.2054,
+     "h": 0.1188
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 1
+    },
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6x + 12 = 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "a triangle is half of a rectangle with",
+    "the same base and height"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You formed and solved the equation well and explained the half clearly.",
+    "what_changed": "One part that the question asks for, about the rectangle, is not there.",
+    "hint": "Have you done everything the question asks after finding x?"
+   },
+   "crop": "ten/maths/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.4103,
+     "w": 0.3295,
+     "h": 0.0753
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5256,
+     "w": 0.1259,
+     "h": 0.0721
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6554,
+     "w": 0.0964,
+     "h": 0.0609
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7676,
+     "w": 0.6991,
+     "h": 0.0946
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8862,
+     "w": 0.4821,
+     "h": 0.0913
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = −20",
+    "x = −5",
+    "left: 7 × −5 + 9 = −26",
+    "right: 3 × −5 − 11 = −24"
+   ],
+   "theme": "slip",
+   "error_line": 5,
+   "feedback": {
+    "went_well": "You collected the x terms clearly and solved the equation correctly.",
+    "what_changed": "The value of the right side slipped in your last line of checking.",
+    "hint": "Can you work out the right side again, one step at a time?"
+   },
+   "crop": "ten/maths/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3285,
+     "w": 0.1902,
+     "h": 0.0766
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4726,
+     "w": 0.1411,
+     "h": 0.0639
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6004,
+     "w": 0.1018,
+     "h": 0.0675
+    },
+    {
+     "x": 0.092,
+     "y": 0.7372,
+     "w": 0.3518,
+     "h": 0.0712
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8723,
+     "w": 0.3759,
+     "h": 0.0839
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 15 − 2x + 8 = 8x − 7",
+    "the answer 8x − 7 is an expression as it",
+    "is not equal to anything"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded both brackets correctly and gave a clear reason for your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3191,
+     "w": 0.4393,
+     "h": 0.0966
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4989,
+     "w": 0.6411,
+     "h": 0.1079
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6607,
+     "w": 0.3946,
+     "h": 0.1101
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "you have to make the denominators the",
+    "same or you get the wrong answer"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You changed both fractions to the same denominator and subtracted them correctly.",
+    "what_changed": "Your explanation says what happens if you do not do it, but not why.",
+    "hint": "What does the denominator tell you about each piece of a whole?"
+   },
+   "crop": "ten/maths/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.3753,
+     "w": 0.3438,
+     "h": 0.0866
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5443,
+     "w": 0.6116,
+     "h": 0.0825
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6928,
+     "w": 0.5634,
+     "h": 0.0907
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "8 parts altogether",
+    "each part is £9",
+    "sam gets £45 and priya gets £27",
+    "fraction for priya is 27/72"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the total number of parts first and gave each person the right share.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4293,
+     "w": 0.2848,
+     "h": 0.1031
+    },
+    {
+     "x": 0.083,
+     "y": 0.5707,
+     "w": 0.2357,
+     "h": 0.1031
+    },
+    {
+     "x": 0.092,
+     "y": 0.7218,
+     "w": 0.5259,
+     "h": 0.1151
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8729,
+     "w": 0.4491,
+     "h": 0.1127
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "gradient = change in y / change in x",
+    "= −12/3 = −4",
+    "goes down, y gets smaller from 7 to −5 as",
+    "x gets bigger"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You wrote the gradient rule first and explained the direction using how y changes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c03-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.4293,
+     "w": 0.5804,
+     "h": 0.1127
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5707,
+     "w": 0.2089,
+     "h": 0.0911
+    },
+    {
+     "x": 0.0866,
+     "y": 0.729,
+     "w": 0.6598,
+     "h": 0.1031
+    },
+    {
+     "x": 0.092,
+     "y": 0.8777,
+     "w": 0.208,
+     "h": 0.1007
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Can you start by writing an expression for the area of each shape?"
+   },
+   "crop": "ten/maths/crops/c03-q6.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = −11 − 9",
+    "4x = −20",
+    "x = −5",
+    "check",
+    "−35 + 9 = −26",
+    "−15 − 11 = −26",
+    "both −26"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed each step and checked both sides with their values.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.2689,
+     "w": 0.2,
+     "h": 0.051
+    },
+    {
+     "x": 0.0804,
+     "y": 0.3632,
+     "w": 0.1884,
+     "h": 0.0495
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4529,
+     "w": 0.1366,
+     "h": 0.051
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5487,
+     "w": 0.0982,
+     "h": 0.0464
+    },
+    {
+     "x": 0.0848,
+     "y": 0.643,
+     "w": 0.0804,
+     "h": 0.0479
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7295,
+     "w": 0.2348,
+     "h": 0.051
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8238,
+     "w": 0.2286,
+     "h": 0.051
+    },
+    {
+     "x": 0.0652,
+     "y": 0.9134,
+     "w": 0.1411,
+     "h": 0.0541
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 15 − 2x + 8",
+    "= 8x − 7"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded both brackets correctly and simplified them.",
+    "what_changed": "Your answer stops before the second part of the question.",
+    "hint": "What else does the question ask you to say about your answer?"
+   },
+   "crop": "ten/maths/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3586,
+     "w": 0.2866,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0696,
+     "y": 0.548,
+     "w": 0.1384,
+     "h": 0.0859
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "20/30 − 24/30 = −4/30",
+    "the bottom number is the size of each",
+    "part, it has to be the same size part",
+    "for both before you subtract"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the bottom number tells the size of each part.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3876,
+     "w": 0.4188,
+     "h": 0.1009
+    },
+    {
+     "x": 0.0938,
+     "y": 0.539,
+     "w": 0.6438,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6995,
+     "w": 0.5973,
+     "h": 0.1216
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8624,
+     "w": 0.4991,
+     "h": 0.1032
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "72 ÷ 8 = 9",
+    "9 × 5 = 45",
+    "9 × 3 = 27",
+    "so Sam has £45, Priya has £27",
+    "Priya has 3/8 of it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found one part first and then gave each person their share.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3858,
+     "w": 0.1554,
+     "h": 0.0665
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5122,
+     "w": 0.1652,
+     "h": 0.0665
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6386,
+     "w": 0.1562,
+     "h": 0.0687
+    },
+    {
+     "x": 0.067,
+     "y": 0.7605,
+     "w": 0.4527,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8914,
+     "w": 0.275,
+     "h": 0.0843
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "y goes down 12 when x goes along 3",
+    "−12 ÷ 3 = −4",
+    "so the line slopes down as the",
+    "gradient is a minus number"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described both changes in words and linked the slope to the sign.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.4183,
+     "w": 0.5607,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5767,
+     "w": 0.1982,
+     "h": 0.0842
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7228,
+     "w": 0.4839,
+     "h": 0.1064
+    },
+    {
+     "x": 0.0652,
+     "y": 0.8614,
+     "w": 0.417,
+     "h": 0.1114
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 1
+    },
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6x + 12 = 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "a triangle is half of a rectangle with",
+    "the same base and height"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You formed the equation, solved it and explained the half clearly.",
+    "what_changed": "One part that the question asks for, after solving for x, is not there.",
+    "hint": "Which other thing does the question ask you to work out once you know x?"
+   },
+   "crop": "ten/maths/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4151,
+     "w": 0.3116,
+     "h": 0.0625
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5433,
+     "w": 0.1179,
+     "h": 0.0513
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6603,
+     "w": 0.0857,
+     "h": 0.0529
+    },
+    {
+     "x": 0.0857,
+     "y": 0.774,
+     "w": 0.6125,
+     "h": 0.0769
+    },
+    {
+     "x": 0.0991,
+     "y": 0.883,
+     "w": 0.4393,
+     "h": 0.0769
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "7x − 3x + 9 = −11",
+    "4x = −20",
+    "x = −5",
+    "left: 7 × −5 + 9 = −26",
+    "right: 3 × −5 − 11 = −26"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You solved the equation step by step and checked both sides.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3441,
+     "w": 0.308,
+     "h": 0.0779
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4753,
+     "w": 0.1518,
+     "h": 0.0779
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6217,
+     "w": 0.1062,
+     "h": 0.0665
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7471,
+     "w": 0.3964,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0893,
+     "y": 0.884,
+     "w": 0.425,
+     "h": 0.1008
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 2x = 8x",
+    "−15 + 8 = −7",
+    "8x − 7",
+    "This is an expression. An equation",
+    "needs an equals sign and this has none."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You grouped like terms carefully and gave a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.2901,
+     "w": 0.2277,
+     "h": 0.0823
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4362,
+     "w": 0.2268,
+     "h": 0.0823
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5802,
+     "w": 0.1179,
+     "h": 0.0782
+    },
+    {
+     "x": 0.0714,
+     "y": 0.7243,
+     "w": 0.6125,
+     "h": 0.1337
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8745,
+     "w": 0.7241,
+     "h": 0.1132
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "because they are not the same things",
+    "so it doesnt work"
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You changed both fractions to the same denominator and subtracted them correctly.",
+    "what_changed": "Your explanation uses the word \"things\", so it does not say exactly what is not the same.",
+    "hint": "What exactly is different about the pieces in the two fractions?"
+   },
+   "crop": "ten/maths/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3833,
+     "w": 0.3884,
+     "h": 0.1071
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5396,
+     "w": 0.675,
+     "h": 0.1392
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7152,
+     "w": 0.3161,
+     "h": 0.0878
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "total parts 8, one part 72 ÷ 8 = £9",
+    "Sam £45",
+    "Priya £27",
+    "check 45 + 27 = 72",
+    "Priya = 3/8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You checked that the two shares add back to the total.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.3982,
+     "w": 0.558,
+     "h": 0.1053
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5126,
+     "w": 0.1321,
+     "h": 0.087
+    },
+    {
+     "x": 0.0964,
+     "y": 0.6453,
+     "w": 0.1464,
+     "h": 0.0915
+    },
+    {
+     "x": 0.0946,
+     "y": 0.7574,
+     "w": 0.3036,
+     "h": 0.0915
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8856,
+     "w": 0.1777,
+     "h": 0.0984
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "−5 − 7 = −12",
+    "4 − 1 = 3",
+    "−12 ÷ 3 = −4",
+    "it goes down because the gradient is",
+    "negative"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found both changes, the gradient and a clear reason for the direction.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3982,
+     "w": 0.1812,
+     "h": 0.0801
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5172,
+     "w": 0.1259,
+     "h": 0.0755
+    },
+    {
+     "x": 0.075,
+     "y": 0.643,
+     "w": 0.1866,
+     "h": 0.0778
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7689,
+     "w": 0.5813,
+     "h": 0.1167
+    },
+    {
+     "x": 0.0723,
+     "y": 0.8993,
+     "w": 0.1214,
+     "h": 0.0824
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6x + 12",
+    "4x + 28",
+    "2x = 16",
+    "x = 8",
+    "area = 6 × 10 = 70 cm²",
+    "a triangle is half of a rectangle with",
+    "the same base and height"
+   ],
+   "theme": "slip",
+   "error_line": 5,
+   "feedback": {
+    "went_well": "You formed both areas, solved the equation and explained the half clearly.",
+    "what_changed": "A multiplication slipped when you worked out the area.",
+    "hint": "Can you check your multiplication in the area line?"
+   },
+   "crop": "ten/maths/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.4198,
+     "w": 0.1009,
+     "h": 0.0496
+    },
+    {
+     "x": 0.0938,
+     "y": 0.5008,
+     "w": 0.1071,
+     "h": 0.0529
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5868,
+     "w": 0.0982,
+     "h": 0.0496
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6694,
+     "w": 0.0679,
+     "h": 0.0496
+    },
+    {
+     "x": 0.067,
+     "y": 0.7554,
+     "w": 0.3232,
+     "h": 0.0579
+    },
+    {
+     "x": 0.0848,
+     "y": 0.838,
+     "w": 0.5482,
+     "h": 0.076
+    },
+    {
+     "x": 0.0955,
+     "y": 0.914,
+     "w": 0.3634,
+     "h": 0.076
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "9 + 11 = −4x",
+    "20 = −4x",
+    "x = −5",
+    "7x + 9 = −26",
+    "3x − 11 = −26"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You moved the terms carefully, solved for x and checked both sides.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3266,
+     "w": 0.2277,
+     "h": 0.0803
+    },
+    {
+     "x": 0.067,
+     "y": 0.4617,
+     "w": 0.1866,
+     "h": 0.073
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6022,
+     "w": 0.1295,
+     "h": 0.0675
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7336,
+     "w": 0.2446,
+     "h": 0.073
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8668,
+     "w": 0.267,
+     "h": 0.073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5(2x − 3) = 10x − 15",
+    "−2(x − 4) = −2x + 8",
+    "8x − 7",
+    "expression, it doesnt have = in it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded each bracket on its own line and gave a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3079,
+     "w": 0.3982,
+     "h": 0.1034
+    },
+    {
+     "x": 0.092,
+     "y": 0.4742,
+     "w": 0.3768,
+     "h": 0.0989
+    },
+    {
+     "x": 0.0625,
+     "y": 0.6472,
+     "w": 0.1268,
+     "h": 0.0876
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8292,
+     "w": 0.6393,
+     "h": 0.1146
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "you have to make the denominators the",
+    "same or you get the wrong answer"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You changed both fractions to the same denominator and subtracted them correctly.",
+    "what_changed": "Your explanation says what happens if you do not do it, but not why.",
+    "hint": "What does the denominator tell you about each piece of a whole?"
+   },
+   "crop": "ten/maths/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3649,
+     "w": 0.4223,
+     "h": 0.099
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5155,
+     "w": 0.7679,
+     "h": 0.1196
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6742,
+     "w": 0.6402,
+     "h": 0.1175
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5 + 3 = 8",
+    "72 ÷ 8 = 9",
+    "Sam = 5 × 9 = £45",
+    "Priya = 3 × 9 = £27",
+    "Priya gets 3/8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step of the sharing clearly and named who gets what.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.4092,
+     "w": 0.1411,
+     "h": 0.0726
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5327,
+     "w": 0.1518,
+     "h": 0.0751
+    },
+    {
+     "x": 0.083,
+     "y": 0.6489,
+     "w": 0.2759,
+     "h": 0.0799
+    },
+    {
+     "x": 0.1,
+     "y": 0.7579,
+     "w": 0.2955,
+     "h": 0.1041
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8765,
+     "w": 0.2205,
+     "h": 0.109
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "−5 − 7 = −12",
+    "4 − 1 = 3",
+    "gradient = 3 ÷ −12 = −0.25",
+    "it goes down because the gradient is",
+    "negative"
+   ],
+   "theme": "swap",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You found both changes correctly and linked the direction to the sign of your gradient.",
+    "what_changed": "When you divided to find the gradient, the two changes went in the wrong places.",
+    "hint": "Which change does the gradient measure for each step of the other one?"
+   },
+   "crop": "ten/maths/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4092,
+     "w": 0.1777,
+     "h": 0.0751
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5278,
+     "w": 0.1286,
+     "h": 0.0775
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6513,
+     "w": 0.3902,
+     "h": 0.0896
+    },
+    {
+     "x": 0.0866,
+     "y": 0.7651,
+     "w": 0.5277,
+     "h": 0.1114
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8814,
+     "w": 0.1196,
+     "h": 0.0969
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 2
+    },
+    {
+     "code": "E2",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "A2",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "areas",
+    "rect 6x + 12",
+    "tri 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "6 × 8 + 12 = 60 cm²",
+    "the half is there because base × height",
+    "gives a whole rectangle and the triangle",
+    "is half of it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You formed both areas, solved the equation, used the right unit and explained the half well.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3951,
+     "w": 0.0723,
+     "h": 0.0306
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4533,
+     "w": 0.1705,
+     "h": 0.0444
+    },
+    {
+     "x": 0.0625,
+     "y": 0.5222,
+     "w": 0.1518,
+     "h": 0.0444
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5865,
+     "w": 0.1071,
+     "h": 0.0444
+    },
+    {
+     "x": 0.0982,
+     "y": 0.657,
+     "w": 0.0688,
+     "h": 0.0429
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7228,
+     "w": 0.2679,
+     "h": 0.0521
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7917,
+     "w": 0.5321,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8622,
+     "w": 0.5179,
+     "h": 0.0613
+    },
+    {
+     "x": 0.0964,
+     "y": 0.9311,
+     "w": 0.1545,
+     "h": 0.0429
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x + 9 = −11",
+    "10x = −20",
+    "x = −2",
+    "left: 7 × −2 + 9 = −5",
+    "right: 3 × −2 − 11 = −17"
+   ],
+   "theme": "sign",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You put your value into both sides and worked out each side correctly.",
+    "what_changed": "The change happened when you brought the x terms together on one side.",
+    "hint": "What must you do to both sides to remove the x term on the right?"
+   },
+   "crop": "ten/maths/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3212,
+     "w": 0.2795,
+     "h": 0.0858
+    },
+    {
+     "x": 0.1027,
+     "y": 0.4635,
+     "w": 0.1955,
+     "h": 0.073
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6004,
+     "w": 0.1187,
+     "h": 0.0693
+    },
+    {
+     "x": 0.083,
+     "y": 0.7336,
+     "w": 0.4027,
+     "h": 0.0748
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8741,
+     "w": 0.4661,
+     "h": 0.0803
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 3 − 2x + 4",
+    "= 8x + 1",
+    "expression because there is no equals",
+    "sign"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a clear reason why your answer is an expression.",
+    "what_changed": "When you expanded, the number outside each bracket did not reach every term inside.",
+    "hint": "Which terms inside each bracket does the number outside need to multiply?"
+   },
+   "crop": "ten/maths/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3101,
+     "w": 0.3429,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4854,
+     "w": 0.1616,
+     "h": 0.0899
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6607,
+     "w": 0.7304,
+     "h": 0.1169
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8247,
+     "w": 0.0777,
+     "h": 0.0944
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "because thirds and fifths are",
+    "different sizes so you have to make",
+    "them the same size first"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You subtracted correctly and explained that the pieces are different sizes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3691,
+     "w": 0.475,
+     "h": 0.0948
+    },
+    {
+     "x": 0.067,
+     "y": 0.5278,
+     "w": 0.6089,
+     "h": 0.0969
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6784,
+     "w": 0.6732,
+     "h": 0.1072
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8371,
+     "w": 0.4554,
+     "h": 0.0825
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "72 ÷ 8 = 9",
+    "Sam = £45",
+    "Priya = £27",
+    "Priya gets 3/5 of the money"
+   ],
+   "theme": "idea",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You found the value of one part and shared the money correctly.",
+    "what_changed": "The change happened when you chose the bottom number of Priya's fraction.",
+    "hint": "How many parts is the whole amount of money split into?"
+   },
+   "crop": "ten/maths/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4183,
+     "w": 0.192,
+     "h": 0.104
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5668,
+     "w": 0.1929,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7178,
+     "w": 0.2143,
+     "h": 0.1139
+    },
+    {
+     "x": 0.0741,
+     "y": 0.8465,
+     "w": 0.4902,
+     "h": 0.1386
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "gradient = change in y / change in x",
+    "= −12/3 = −4",
+    "goes down, y gets smaller from 7 to",
+    "−5 as x gets bigger"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You wrote the rule for gradient and explained how y changes as x gets bigger.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.4356,
+     "w": 0.6339,
+     "h": 0.1312
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5743,
+     "w": 0.233,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7302,
+     "w": 0.6125,
+     "h": 0.1114
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8639,
+     "w": 0.358,
+     "h": 0.1213
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 1
+    },
+    {
+     "code": "M1",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "A2",
+     "line": 5
+    },
+    {
+     "code": "R1",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6x + 12 = 4(x + 7)",
+    "6x + 12 = 4x + 28",
+    "2x + 12 = 28",
+    "2x = 16, x = 8",
+    "length is 10 so area = 60 cm²",
+    "two of the same triangle fit together",
+    "to make a parallelogram with that",
+    "base and height so one is half"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You formed and solved the equation well and explained the half using two triangles.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3731,
+     "w": 0.283,
+     "h": 0.0567
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4507,
+     "w": 0.3036,
+     "h": 0.0507
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5313,
+     "w": 0.2196,
+     "h": 0.0522
+    },
+    {
+     "x": 0.0741,
+     "y": 0.6104,
+     "w": 0.2295,
+     "h": 0.0552
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6925,
+     "w": 0.4777,
+     "h": 0.0582
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7701,
+     "w": 0.5857,
+     "h": 0.0672
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8493,
+     "w": 0.5259,
+     "h": 0.0642
+    },
+    {
+     "x": 0.0768,
+     "y": 0.9299,
+     "w": 0.4866,
+     "h": 0.0567
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = 20",
+    "x = 5",
+    "left: 7 × 5 + 9 = 44",
+    "right: 3 × 5 − 11 = 4"
+   ],
+   "theme": "sign",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You collected the x terms well and worked out both sides of your check.",
+    "what_changed": "A sign changed when you moved the number across.",
+    "hint": "When you compare your two check values, what do they tell you about your second line?"
+   },
+   "crop": "ten/maths/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3248,
+     "w": 0.2125,
+     "h": 0.0803
+    },
+    {
+     "x": 0.0795,
+     "y": 0.4653,
+     "w": 0.133,
+     "h": 0.0748
+    },
+    {
+     "x": 0.075,
+     "y": 0.5949,
+     "w": 0.092,
+     "h": 0.073
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7299,
+     "w": 0.3625,
+     "h": 0.1022
+    },
+    {
+     "x": 0.0652,
+     "y": 0.8631,
+     "w": 0.3429,
+     "h": 0.1004
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 15 − 2x + 8",
+    "= 8x − 7",
+    "its an expression because there is no",
+    "equals sign"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded both brackets correctly and gave a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.3101,
+     "w": 0.2973,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0688,
+     "y": 0.4719,
+     "w": 0.1473,
+     "h": 0.0944
+    },
+    {
+     "x": 0.1,
+     "y": 0.6652,
+     "w": 0.6893,
+     "h": 0.0989
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8135,
+     "w": 0.1911,
+     "h": 0.1124
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = 2/15",
+    "because thirds and fifths are different",
+    "sizes so they need to be the same first"
+   ],
+   "theme": "sign",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You chose a good common denominator and explained why the pieces must match.",
+    "what_changed": "The sign of the result went wrong when you subtracted.",
+    "hint": "Which of your two fractions is bigger, and what does that mean for the result?"
+   },
+   "crop": "ten/maths/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3588,
+     "w": 0.3518,
+     "h": 0.1031
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5155,
+     "w": 0.7375,
+     "h": 0.0948
+    },
+    {
+     "x": 0.0723,
+     "y": 0.6845,
+     "w": 0.7196,
+     "h": 0.1072
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "72 ÷ 8 = 9",
+    "9 × 5 = 45",
+    "9 × 3 = 27",
+    "so Sam has £45, Priya has £27",
+    "Priya has 3/8 of it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed clear steps and matched each amount to the right name.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4092,
+     "w": 0.1402,
+     "h": 0.0751
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5254,
+     "w": 0.142,
+     "h": 0.0775
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6489,
+     "w": 0.1411,
+     "h": 0.0726
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7651,
+     "w": 0.4125,
+     "h": 0.1138
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8789,
+     "w": 0.2616,
+     "h": 0.1065
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "−5 − 7 = 12",
+    "4 − 1 = 3",
+    "12 ÷ 3 = 4",
+    "it goes up because the gradient is",
+    "positive"
+   ],
+   "theme": "sign",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You divided the changes the right way up and linked the direction to your gradient.",
+    "what_changed": "A sign was lost when you found the change in y.",
+    "hint": "If you start at −5 and take away 7, which way do you move on a number line?"
+   },
+   "crop": "ten/maths/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4092,
+     "w": 0.1473,
+     "h": 0.0823
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5375,
+     "w": 0.1116,
+     "h": 0.0702
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6441,
+     "w": 0.1375,
+     "h": 0.0775
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7772,
+     "w": 0.4536,
+     "h": 0.1017
+    },
+    {
+     "x": 0.067,
+     "y": 0.8959,
+     "w": 0.1009,
+     "h": 0.0823
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 8
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6x + 12",
+    "4x + 28",
+    "6x + 12 = 4x + 28",
+    "2x = 28 + 12",
+    "2x = 40",
+    "x = 20",
+    "area = 6 × 22 = 132 cm²",
+    "a triangle is half of a rectangle with the",
+    "same base and height"
+   ],
+   "theme": "sign",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You wrote both areas correctly, set them equal and explained the half clearly.",
+    "what_changed": "A sign changed when you moved a number to the other side.",
+    "hint": "What operation must you do to both sides to remove the number next to the x term?"
+   },
+   "crop": "ten/maths/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3783,
+     "w": 0.0902,
+     "h": 0.0459
+    },
+    {
+     "x": 0.0652,
+     "y": 0.4426,
+     "w": 0.1009,
+     "h": 0.0521
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5191,
+     "w": 0.2321,
+     "h": 0.0459
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5835,
+     "w": 0.1607,
+     "h": 0.049
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6539,
+     "w": 0.0991,
+     "h": 0.049
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7243,
+     "w": 0.0866,
+     "h": 0.0444
+    },
+    {
+     "x": 0.0946,
+     "y": 0.7856,
+     "w": 0.3045,
+     "h": 0.0551
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8637,
+     "w": 0.5384,
+     "h": 0.0658
+    },
+    {
+     "x": 0.0946,
+     "y": 0.9357,
+     "w": 0.2518,
+     "h": 0.0551
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = −20",
+    "x = −5"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step of solving on its own line.",
+    "what_changed": "Your work stops after solving, so the check the question asks for is not there.",
+    "hint": "What does the second part of the question ask you to do with your value of x?"
+   },
+   "crop": "ten/maths/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3711,
+     "w": 0.2018,
+     "h": 0.0784
+    },
+    {
+     "x": 0.0813,
+     "y": 0.5216,
+     "w": 0.1429,
+     "h": 0.0763
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6784,
+     "w": 0.1027,
+     "h": 0.0742
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 15 − 2x + 8",
+    "= 8x − 7",
+    "its an equation because it has no equals",
+    "sign. an expression is the one with an",
+    "equals sign"
+   ],
+   "theme": "swap",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You expanded both brackets correctly and collected the terms.",
+    "what_changed": "When you explained your choice, the meanings of the two words changed places.",
+    "hint": "Which of the two words sounds like it is linked to 'equals'?"
+   },
+   "crop": "ten/maths/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.2756,
+     "w": 0.2723,
+     "h": 0.0748
+    },
+    {
+     "x": 0.075,
+     "y": 0.4232,
+     "w": 0.1321,
+     "h": 0.0709
+    },
+    {
+     "x": 0.0982,
+     "y": 0.565,
+     "w": 0.6848,
+     "h": 0.0945
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7126,
+     "w": 0.5946,
+     "h": 0.0925
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8681,
+     "w": 0.1812,
+     "h": 0.0866
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2/8 − 4/8 = −2/8",
+    "because thirds and fifths are different",
+    "sizes so they need to be the same first"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly that thirds and fifths are different sizes.",
+    "what_changed": "The change happened when you chose the new denominator and rewrote the two fractions.",
+    "hint": "Which numbers are in both the 3 times table and the 5 times table?"
+   },
+   "crop": "ten/maths/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3711,
+     "w": 0.2804,
+     "h": 0.0825
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5196,
+     "w": 0.642,
+     "h": 0.0804
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6722,
+     "w": 0.6179,
+     "h": 0.099
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "total parts 8, one part 72 ÷ 8 = £9",
+    "Sam £45",
+    "Priya £27",
+    "check 45 + 27 = 72",
+    "Priya = 3/8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You checked that the two shares add up to the total.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3986,
+     "w": 0.4491,
+     "h": 0.0896
+    },
+    {
+     "x": 0.067,
+     "y": 0.5259,
+     "w": 0.1116,
+     "h": 0.0708
+    },
+    {
+     "x": 0.067,
+     "y": 0.6415,
+     "w": 0.1268,
+     "h": 0.0896
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7642,
+     "w": 0.2536,
+     "h": 0.0684
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8844,
+     "w": 0.142,
+     "h": 0.092
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "−5 − 7 = −12",
+    "4 − 1 = 3",
+    "−12 ÷ 3 = −4",
+    "it goes down because the gradient is",
+    "negative"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed both changes and gave a clear reason for the direction.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4009,
+     "w": 0.1714,
+     "h": 0.0731
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5189,
+     "w": 0.1295,
+     "h": 0.0731
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6439,
+     "w": 0.1705,
+     "h": 0.0731
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7642,
+     "w": 0.4875,
+     "h": 0.092
+    },
+    {
+     "x": 0.1018,
+     "y": 0.9009,
+     "w": 0.1027,
+     "h": 0.0755
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "A2",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "rectangle = 6(x + 2) = 6x + 12",
+    "triangle = 8(x + 7) ÷ 2 = 4x + 28",
+    "6x + 12 = 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "area = 6 × 10 = 60 cm²",
+    "half because a triangle is half of a",
+    "rectangle with the same base and height"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You built both areas, solved the equation, included the units and explained the half.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3905,
+     "w": 0.3616,
+     "h": 0.0619
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4667,
+     "w": 0.3875,
+     "h": 0.0619
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5444,
+     "w": 0.2062,
+     "h": 0.0492
+    },
+    {
+     "x": 0.1,
+     "y": 0.6238,
+     "w": 0.0893,
+     "h": 0.046
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7016,
+     "w": 0.0643,
+     "h": 0.0413
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7683,
+     "w": 0.2902,
+     "h": 0.0524
+    },
+    {
+     "x": 0.0875,
+     "y": 0.854,
+     "w": 0.4437,
+     "h": 0.054
+    },
+    {
+     "x": 0.1027,
+     "y": 0.9317,
+     "w": 0.4857,
+     "h": 0.0524
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = 20",
+    "x = 5",
+    "left: 7 × 5 + 9 = 44",
+    "right: 3 × 5 − 11 = 4"
+   ],
+   "theme": "sign",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You collected the x terms and checked your value carefully in both sides.",
+    "what_changed": "A sign got lost when you moved the number across in your second line.",
+    "hint": "Your two sides came out different, so what happens to the signs when you take 9 from both sides?"
+   },
+   "crop": "ten/maths/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.346,
+     "w": 0.1812,
+     "h": 0.0684
+    },
+    {
+     "x": 0.0982,
+     "y": 0.481,
+     "w": 0.1152,
+     "h": 0.0684
+    },
+    {
+     "x": 0.067,
+     "y": 0.616,
+     "w": 0.0839,
+     "h": 0.0684
+    },
+    {
+     "x": 0.0946,
+     "y": 0.751,
+     "w": 0.3009,
+     "h": 0.076
+    },
+    {
+     "x": 0.0955,
+     "y": 0.884,
+     "w": 0.3125,
+     "h": 0.1008
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5(2x − 3) = 10x − 15",
+    "−2(x − 4) = −2x + 8",
+    "8x − 7",
+    "expression, it doesnt have = in it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded each bracket on its own line and gave a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3185,
+     "w": 0.3045,
+     "h": 0.1054
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5082,
+     "w": 0.2848,
+     "h": 0.0913
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6815,
+     "w": 0.0982,
+     "h": 0.082
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8337,
+     "w": 0.4554,
+     "h": 0.1311
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "LCM is 15",
+    "10/15 − 12/15",
+    "= −2/15",
+    "you cant take thirds from fifths, the parts are",
+    "not the same size"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the parts are different sizes, which is the key idea.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3403,
+     "w": 0.1393,
+     "h": 0.0779
+    },
+    {
+     "x": 0.0705,
+     "y": 0.4753,
+     "w": 0.1893,
+     "h": 0.0779
+    },
+    {
+     "x": 0.0643,
+     "y": 0.616,
+     "w": 0.1054,
+     "h": 0.0703
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7338,
+     "w": 0.6786,
+     "h": 0.1122
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8745,
+     "w": 0.2571,
+     "h": 0.0817
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5 + 3 = 8",
+    "72 ÷ 8 = 9",
+    "Sam = 5 × 9 = £45",
+    "Priya = 3 × 9 = £27",
+    "Priya gets 3/8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step of the sharing clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3982,
+     "w": 0.1286,
+     "h": 0.0709
+    },
+    {
+     "x": 0.083,
+     "y": 0.508,
+     "w": 0.1455,
+     "h": 0.0755
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6407,
+     "w": 0.2313,
+     "h": 0.0732
+    },
+    {
+     "x": 0.0705,
+     "y": 0.7643,
+     "w": 0.2393,
+     "h": 0.0892
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8741,
+     "w": 0.1786,
+     "h": 0.1121
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "gradient = −5 − 7 = −12",
+    "it goes down because the gradient is negative"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You linked the direction of the line to the sign of your gradient.",
+    "what_changed": "Your gradient only uses how the height changes between the two points.",
+    "hint": "What else changes as you go from A to B, and how could the gradient use it?"
+   },
+   "crop": "ten/maths/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4504,
+     "w": 0.333,
+     "h": 0.1349
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6387,
+     "w": 0.6679,
+     "h": 0.1603
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 2
+    },
+    {
+     "code": "E2",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "A2",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "areas",
+    "rect 6x + 12",
+    "tri 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "6 × 8 + 12 = 60 cm²",
+    "the half is there because base × height gives a",
+    "whole rectangle and the triangle is half of it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You solved the whole area problem, with the right unit and a clear reason for the half.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.4022,
+     "w": 0.0589,
+     "h": 0.0293
+    },
+    {
+     "x": 0.083,
+     "y": 0.4622,
+     "w": 0.1411,
+     "h": 0.0462
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5362,
+     "w": 0.1357,
+     "h": 0.0493
+    },
+    {
+     "x": 0.0982,
+     "y": 0.621,
+     "w": 0.0866,
+     "h": 0.0431
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7011,
+     "w": 0.0625,
+     "h": 0.0385
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7612,
+     "w": 0.242,
+     "h": 0.0555
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8444,
+     "w": 0.5518,
+     "h": 0.0693
+    },
+    {
+     "x": 0.0652,
+     "y": 0.9168,
+     "w": 0.5054,
+     "h": 0.074
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = 20",
+    "x = 5",
+    "left: 7 × 5 + 9 = 44",
+    "right: 3 × 5 − 11 = 4"
+   ],
+   "theme": "sign",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You collected the x terms and checked your value carefully in both sides.",
+    "what_changed": "A sign got lost when you moved the number across in your second line.",
+    "hint": "Your two sides came out different, so what happens to the signs when you take 9 from both sides?"
+   },
+   "crop": "ten/maths/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3303,
+     "w": 0.2125,
+     "h": 0.0639
+    },
+    {
+     "x": 0.067,
+     "y": 0.4599,
+     "w": 0.1339,
+     "h": 0.0712
+    },
+    {
+     "x": 0.0929,
+     "y": 0.6004,
+     "w": 0.0929,
+     "h": 0.0657
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7318,
+     "w": 0.3357,
+     "h": 0.073
+    },
+    {
+     "x": 0.075,
+     "y": 0.865,
+     "w": 0.3393,
+     "h": 0.0876
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 15 − 2x + 8 = 8x − 7",
+    "the answer 8x − 7 is an expression as it is",
+    "not equal to anything"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded both brackets correctly and gave a clear reason for your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3056,
+     "w": 0.458,
+     "h": 0.0921
+    },
+    {
+     "x": 0.0759,
+     "y": 0.4787,
+     "w": 0.6571,
+     "h": 0.0966
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6472,
+     "w": 0.3482,
+     "h": 0.1011
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "you have to make the denominators the same",
+    "or you get the wrong answer"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You changed both fractions to the same denominator and subtracted them correctly.",
+    "what_changed": "Your explanation says what happens if you do not do it, but not why.",
+    "hint": "What does the denominator tell you about each piece of a whole?"
+   },
+   "crop": "ten/maths/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3629,
+     "w": 0.3768,
+     "h": 0.0825
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5237,
+     "w": 0.7152,
+     "h": 0.099
+    },
+    {
+     "x": 0.1,
+     "y": 0.6845,
+     "w": 0.458,
+     "h": 0.0907
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "8 parts altogether",
+    "each part is £9",
+    "sam gets £45 and priya gets £27",
+    "fraction for priya is 27/72"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found the total number of parts first and gave each person the right share.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.4282,
+     "w": 0.2536,
+     "h": 0.104
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5693,
+     "w": 0.2277,
+     "h": 0.1089
+    },
+    {
+     "x": 0.1,
+     "y": 0.698,
+     "w": 0.4857,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8589,
+     "w": 0.3821,
+     "h": 0.1089
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "gradient = change in y / change in x",
+    "= −12/3 = −4",
+    "goes down, y gets smaller from 7 to −5 as x",
+    "gets bigger"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You wrote the gradient rule first and explained the direction using how y changes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4183,
+     "w": 0.5152,
+     "h": 0.1139
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5644,
+     "w": 0.2,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0821,
+     "y": 0.703,
+     "w": 0.6759,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0804,
+     "y": 0.8762,
+     "w": 0.1527,
+     "h": 0.0916
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "M1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6x + 12",
+    "8(x + 7) ÷ 2 = 4x + 24",
+    "6x + 12 = 4x + 24",
+    "2x = 12",
+    "x = 6",
+    "area = 6 × 8 = 48 cm²",
+    "a triangle is half of a rectangle with the",
+    "same base and height"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You set the two areas equal, carried your method through and explained the half clearly.",
+    "what_changed": "A multiplication slipped when you expanded the bracket for the triangle.",
+    "hint": "Can you check each multiplication when you open the bracket?"
+   },
+   "crop": "ten/maths/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3746,
+     "w": 0.1045,
+     "h": 0.0463
+    },
+    {
+     "x": 0.083,
+     "y": 0.4478,
+     "w": 0.3054,
+     "h": 0.0582
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5299,
+     "w": 0.242,
+     "h": 0.0463
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6119,
+     "w": 0.1,
+     "h": 0.0448
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6955,
+     "w": 0.0714,
+     "h": 0.0388
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7582,
+     "w": 0.3036,
+     "h": 0.0567
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8448,
+     "w": 0.5179,
+     "h": 0.0582
+    },
+    {
+     "x": 0.1,
+     "y": 0.9284,
+     "w": 0.2795,
+     "h": 0.0507
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = −20",
+    "x = −5"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step of solving on its own line.",
+    "what_changed": "Your work stops after solving, so the check the question asks for is not there.",
+    "hint": "What does the second part of the question ask you to do with your value of x?"
+   },
+   "crop": "ten/maths/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3518,
+     "w": 0.1857,
+     "h": 0.0791
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5079,
+     "w": 0.1411,
+     "h": 0.0771
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6443,
+     "w": 0.1,
+     "h": 0.0771
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10x − 15 − 2x + 8",
+    "= 8x − 7",
+    "its an expression because there is no equals",
+    "sign"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You expanded both brackets correctly and gave a clear reason for your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.2961,
+     "w": 0.2661,
+     "h": 0.0923
+    },
+    {
+     "x": 0.0848,
+     "y": 0.4657,
+     "w": 0.125,
+     "h": 0.0794
+    },
+    {
+     "x": 0.0938,
+     "y": 0.618,
+     "w": 0.6473,
+     "h": 0.133
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7768,
+     "w": 0.0598,
+     "h": 0.1094
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "because they are not the same things so it",
+    "doesnt work"
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You changed both fractions to the same denominator and subtracted correctly.",
+    "what_changed": "In your explanation, the word 'things' does not say exactly what is not the same.",
+    "hint": "What does the bottom number of a fraction tell you about each piece?"
+   },
+   "crop": "ten/maths/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3518,
+     "w": 0.3125,
+     "h": 0.0889
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4881,
+     "w": 0.6661,
+     "h": 0.1423
+    },
+    {
+     "x": 0.075,
+     "y": 0.6344,
+     "w": 0.1804,
+     "h": 0.1047
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "72 ÷ 8 = 9",
+    "9 x 5 = 45",
+    "9 x 3 = 27",
+    "so Sam has £45, Priya has £27",
+    "Priya has 3/8 of it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed clear steps and matched each amount to the right name.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3814,
+     "w": 0.1393,
+     "h": 0.0776
+    },
+    {
+     "x": 0.1,
+     "y": 0.5055,
+     "w": 0.1437,
+     "h": 0.0798
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6253,
+     "w": 0.1348,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0625,
+     "y": 0.7583,
+     "w": 0.4062,
+     "h": 0.1153
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8736,
+     "w": 0.258,
+     "h": 0.1086
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "y goes down 12 when x goes along 3",
+    "−12 ÷ 3 = −4",
+    "so the line slopes down as the gradient is a",
+    "minus number"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found how y and x change and linked your reason to the gradient.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/maths/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.4183,
+     "w": 0.4893,
+     "h": 0.1485
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5693,
+     "w": 0.1634,
+     "h": 0.0866
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7079,
+     "w": 0.5866,
+     "h": 0.1485
+    },
+    {
+     "x": 0.0643,
+     "y": 0.8639,
+     "w": 0.1821,
+     "h": 0.1015
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Can you start by writing an expression for the area of the rectangle?"
+   },
+   "crop": "ten/maths/crops/c12-q6.webp",
+   "line_boxes": []
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": null
+}

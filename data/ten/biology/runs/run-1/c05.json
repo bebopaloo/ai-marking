@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Respiration happens in the lungs, in the",
+    "cells there. The nucleus controls the",
+    "cell. A muscle cell needs lots of energy",
+    "to contract."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained clearly why a muscle cell needs energy.",
+   "what_changed": "The first line places respiration in an organ, but the question asks about a part inside a cell.",
+   "hint": "Which tiny parts inside a cell have you learned about, and what job does each one do?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Amylase breaks down starch and",
+    "protease breaks down protein. Big",
+    "molecules are too big to get into the",
+    "blood so they are made small."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that big molecules cannot get into the blood, so they must be made small.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The producer is grass and the primary",
+    "consumer is the rabbit. The number",
+    "goes up because it changes things in",
+    "the food chain."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You named the producer and the primary consumer correctly.",
+   "what_changed": "Your explanation says that things change, but it does not say exactly what changes for the rabbits.",
+   "hint": "What happens to rabbits in the field when there are foxes about?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "23 in the sperm and 46 in the fertilised",
+    "egg. The egg gives 23 and the sperm",
+    "gives 23 so the baby gets 46",
+    "altogether."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed how the sperm and the egg together give the full number.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Blood goes out in arteries and comes",
+    "back in veins. Arteries need a thick wall",
+    "to stand the high pressure of the",
+    "blood."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You connected the thick wall of arteries to the high pressure of the blood.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The process that needs light is",
+    "photosynthesis. It takes in carbon",
+    "dioxide and makes glucose. Respiration",
+    "happens all the time and takes in",
+    "oxygen. At night there is no light so",
+    "photosynthesis stops and no new",
+    "oxygen is made, but respiration still",
+    "uses it up."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part in order and explained why the oxygen falls at night.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You write full explanations, and your pondweed answer was clear and complete.",
+  "work_on": "Practise what each part of a cell does, and name exactly what changes when you explain an effect.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "denary is 45, there are 2 bytes. This",
+    "is because a computer is made of",
+    "lots of tiny switches that are either",
+    "on or off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained binary by talking about tiny switches and their two states.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "First it prints 10 then it prints 4. i",
+    "never gets to 5 because range stops",
+    "before the last number."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both outputs in order and explained the range rule.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It checks 23 first and then 9. It has",
+    "to be in order so it knows which half 9",
+    "is in and can get rid of the other half."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that an ordered list lets the search throw away half of it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The new line was only in RAM which",
+    "gets wiped when the power goes off.",
+    "The saved part is on the hard drive",
+    "which keeps data with no power."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You clearly contrasted RAM with the hard drive when the power goes off.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A LAN covers a whole country or the",
+    "world and a WAN covers one building.",
+    "Schools network so they can share",
+    "printers."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a good reason why a school uses a network: sharing printers.",
+   "what_changed": "The descriptions of the two types of network got attached to the wrong names.",
+   "hint": "What do the first letters of LAN and WAN stand for, and what does that tell you about each one?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "This is phishing. Signs are a weird",
+    "email address and spelling mistakes.",
+    "Jo should not click the link and should",
+    "tell a teacher. The attacker wants the",
+    "password so they can log into Jo's",
+    "account."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part of the question, including why the attacker wants the password.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your explanations are clear and give reasons, such as how RAM differs from a hard drive.",
+  "work_on": "Practise matching each network name to its meaning, and check which way round pairs go.",
+  "pattern": null
+ }
+}

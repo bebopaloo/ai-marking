@@ -1,0 +1,5007 @@
+{
+ "assignment": {
+  "id": "ten-biology-1",
+  "title": "Homework 1: Cells and living things",
+  "class_name": "9T Biology",
+  "teacher": "Mrs Leigh",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Parts of cells",
+    "text": "Name the part of a cell where respiration happens, and the part that controls the cell. Explain why a muscle cell has many of the first part.",
+    "topic": "cells",
+    "marks": 3,
+    "answer": "Respiration happens in the mitochondria and the nucleus controls the cell. A muscle cell needs a lot of energy to contract.",
+    "worked": [
+     "Respiration happens in the mitochondria.",
+     "The nucleus controls the cell.",
+     "Muscles need a lot of energy from respiration to contract."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the mitochondria as the place of respiration."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Names the nucleus as the part that controls the cell."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says a muscle cell needs a lot of energy, for example to contract or move. 'It does a lot of work' without energy is not enough. 'To make energy' with no mention of the muscle needing a lot is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which part of a plant cell is filled with cell sap?",
+     "accepted": [
+      "vacuole",
+      "the vacuole"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Digestive enzymes",
+    "text": "Amylase and protease are enzymes that digest food. Say what each one breaks down. Explain why large food molecules must be broken down.",
+    "topic": "digestion",
+    "marks": 3,
+    "answer": "Amylase breaks down starch and protease breaks down protein. Large molecules are too big to be absorbed into the blood.",
+    "worked": [
+     "Amylase breaks down starch into sugars.",
+     "Protease breaks down protein into amino acids.",
+     "Small molecules can pass through the wall of the small intestine into the blood."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says amylase breaks down starch. 'Carbohydrate' is accepted. 'Sugar' is not accepted."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says protease breaks down protein."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says large molecules are too big to be absorbed, or that they must be small to pass into the blood. 'So they can be digested' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which type of enzyme breaks down fats?",
+     "accepted": [
+      "lipase"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "A food chain",
+    "text": "In a field, rabbits eat grass and foxes eat the rabbits. Name the producer and the primary consumer. Explain why the number of rabbits may go up if many foxes die.",
+    "topic": "food chains",
+    "marks": 3,
+    "answer": "The producer is grass and the primary consumer is the rabbit. Fewer rabbits are eaten, so more survive and breed.",
+    "worked": [
+     "Grass makes its own food, so it is the producer.",
+     "The rabbit eats the producer, so it is the primary consumer.",
+     "With fewer foxes, fewer rabbits are eaten."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names grass as the producer."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Names the rabbit as the primary consumer."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says fewer rabbits are eaten, hunted or killed, or that there are fewer predators to eat them. 'Because the foxes died' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What do we call an animal that hunts and eats other animals?",
+     "accepted": [
+      "predator",
+      "a predator"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Chromosome numbers",
+    "text": "A human body cell has 46 chromosomes. How many are in a sperm cell, and how many are in a fertilised egg? Explain why a sperm cell has that number.",
+    "topic": "inheritance",
+    "marks": 3,
+    "answer": "A sperm cell has 23 and a fertilised egg has 46. The sperm joins an egg with 23, so the new cell has 46.",
+    "worked": [
+     "A sperm cell has half the number: 23.",
+     "A fertilised egg has 23 + 23 = 46.",
+     "Halving means the number does not double when sperm and egg join."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Gives 23 for the sperm cell."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Gives 46 for the fertilised egg."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says the sperm joins with an egg (which also has 23) to make the full number of 46, or so that the number does not double. 'Because it is a sex cell' or 'it has half' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "How many chromosomes are in a human egg cell?",
+     "accepted": [
+      "23",
+      "twenty three",
+      "twenty-three"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Blood vessels",
+    "text": "Which type of blood vessel carries blood away from the heart, and which type carries it back? Explain why the first type has a thick wall.",
+    "topic": "the heart and blood",
+    "marks": 3,
+    "answer": "Arteries carry blood away and veins carry it back. Arteries have thick walls because the blood in them is at high pressure.",
+    "worked": [
+     "Arteries carry blood away from the heart.",
+     "Veins carry blood back to the heart.",
+     "The heart pumps blood into the arteries at high pressure."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says arteries carry blood away from the heart."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says veins carry blood back to the heart."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says the blood in arteries is at high pressure, so the wall must cope with it or not burst. 'To be strong' without pressure is not enough. Give this mark for the reason even if the vessel is named wrongly."
+     }
+    ],
+    "practice": {
+     "text": "Which tiny blood vessels let oxygen pass into the body cells?",
+     "accepted": [
+      "capillaries",
+      "capillary",
+      "the capillaries"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Pondweed day and night",
+    "text": "Pondweed grows in a tank. Name the process that needs light, the gas it takes in and the food it makes. Name the process that goes on all the time and the gas it takes in. Explain why the oxygen in the water falls at night.",
+    "topic": "photosynthesis and respiration",
+    "marks": 6,
+    "answer": "Photosynthesis needs light, takes in carbon dioxide and makes glucose. Respiration goes on all the time and takes in oxygen. At night there is no light, so no oxygen is made but it is still used.",
+    "worked": [
+     "Photosynthesis needs light.",
+     "It takes in carbon dioxide.",
+     "It makes glucose.",
+     "Respiration happens all the time.",
+     "Respiration takes in oxygen.",
+     "At night photosynthesis stops, so oxygen is used up and not replaced."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names photosynthesis as the process that needs light."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the process that needs light takes in carbon dioxide, even if the process is named wrongly."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says the process that needs light makes glucose, even if the process is named wrongly. 'Sugar' is accepted. 'Food' alone is not enough."
+     },
+     {
+      "code": "A4",
+      "marks": 1,
+      "text": "Names respiration as the process that goes on all the time."
+     },
+     {
+      "code": "A5",
+      "marks": 1,
+      "text": "Says the process that goes on all the time takes in oxygen, even if the process is named wrongly."
+     },
+     {
+      "code": "A6",
+      "marks": 1,
+      "text": "Says that at night photosynthesis stops (no light), so no oxygen is made to replace what respiration uses. 'Because it is dark' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which green substance in leaves takes in light?",
+     "accepted": [
+      "chlorophyll"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "You know about cell parts, digestion and the two processes in pondweed very well, and you give clear reasons.",
+    "work_on": "Practise the names of the roles in a food chain, and check every question has an answer and each number fits your explanation.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "You know the names of cell parts, enzymes, blood vessels and processes well, and your long answer about pondweed was clear and complete.",
+    "work_on": "When a question asks why, check that your answer gives the exact reason and names the detail that matters.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "You gave clear explanations with reasons in your first five answers, using the correct science words.",
+    "work_on": "Have a go at the longer question. Split it into its parts and answer one part at a time.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You give clear reasons, especially about cells, digestion and chromosomes.",
+    "work_on": "Check that every part of a question has an answer, and say exactly what changes when you explain an effect.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You write full explanations, and your pondweed answer was clear and complete.",
+    "work_on": "Practise what each part of a cell does, and name exactly what changes when you explain an effect.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You give clear reasons, and your pondweed answer was complete and well explained.",
+    "work_on": "When you write two numbers or names, read back to check that each one is with the right thing.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You know the science words well, and your answer about the pondweed covered every part clearly.",
+    "work_on": "When a question says 'explain why', check that your answer gives the reason as well as the fact.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "Your explanations about muscle cells, chromosomes, arteries and pondweed were clear and detailed.",
+    "work_on": "Practise the words used in food chains, and when you explain why, name the exact thing that happens.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You know the cell parts, chromosome numbers and the processes in pondweed very well.",
+    "work_on": "Practise matching each enzyme to its food, and check that every explain part gives a reason that fits.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You give clear, correct reasons about muscles, digestion, food chains, arteries and pondweed.",
+    "work_on": "When you explain why, swap general words for the exact thing you mean and say what happens to it.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "Your answers are clear and well organised, with strong reasons for muscle cells, chromosomes, arteries and pondweed.",
+    "work_on": "Practise explaining why food has to be broken down, thinking about where it needs to go.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You give clear reasons, and your pondweed answer was complete and well explained.",
+    "work_on": "Practise the words used for food chains, and try every question, even if you are not sure.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mitochondria",
+    "nucleus",
+    "Muscles need a lot of energy so they",
+    "can contract, and mitochondria release",
+    "it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained well that muscles need lots of energy to contract and that mitochondria release it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3358,
+     "w": 0.2107,
+     "h": 0.0807
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4765,
+     "w": 0.1295,
+     "h": 0.0694
+    },
+    {
+     "x": 0.075,
+     "y": 0.6079,
+     "w": 0.6339,
+     "h": 0.0976
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7448,
+     "w": 0.6813,
+     "h": 0.0807
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8874,
+     "w": 0.0286,
+     "h": 0.0657
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase breaks down starch and",
+    "protease breaks down protein. Big",
+    "molecules are too big to get into the",
+    "blood so they are made small."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You matched both enzymes correctly and explained why big molecules cannot stay big.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.37,
+     "w": 0.5768,
+     "h": 0.1163
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5328,
+     "w": 0.6312,
+     "h": 0.1247
+    },
+    {
+     "x": 0.1,
+     "y": 0.6871,
+     "w": 0.692,
+     "h": 0.1142
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8393,
+     "w": 0.55,
+     "h": 0.1184
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is the rabbit and the",
+    "primary consumer is the grass. If",
+    "foxes die less rabbits get eaten so",
+    "there are more."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained that fewer rabbits get eaten when foxes die, so there are more of them.",
+    "what_changed": "The two food chain roles got attached to the wrong living things at the start.",
+    "hint": "Which of these two living things makes its own food, and which one has to eat?"
+   },
+   "crop": "ten/biology/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3742,
+     "w": 0.6009,
+     "h": 0.1099
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5328,
+     "w": 0.5973,
+     "h": 0.1142
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6871,
+     "w": 0.6393,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0938,
+     "y": 0.8436,
+     "w": 0.2598,
+     "h": 0.0951
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A sperm has 23 and the fertilised egg",
+    "has 48. The sperm has half so when it",
+    "joins the egg the number doesnt",
+    "double."
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained that the sperm has half, so the number does not double when it joins the egg.",
+    "what_changed": "The number for the fertilised egg does not match the rest of your explanation.",
+    "hint": "Can you check your number for the fertilised egg against the number in a body cell?"
+   },
+   "crop": "ten/biology/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.412,
+     "w": 0.6339,
+     "h": 0.1229
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5566,
+     "w": 0.6545,
+     "h": 0.1253
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7036,
+     "w": 0.5348,
+     "h": 0.1253
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8578,
+     "w": 0.1196,
+     "h": 0.094
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Which blood vessels have you heard of, and which way does the blood move in each one?"
+   },
+   "crop": "ten/biology/crops/c01-q5.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The process that needs light is",
+    "photosynthesis. It takes in carbon",
+    "dioxide and makes glucose.",
+    "Respiration happens all the time and",
+    "takes in oxygen. At night there is no",
+    "light so photosynthesis stops and no",
+    "new oxygen is made, but respiration",
+    "still uses it up."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained fully why oxygen falls at night: none is made, but it is still used up.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.322,
+     "w": 0.4795,
+     "h": 0.0755
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4037,
+     "w": 0.5312,
+     "h": 0.077
+    },
+    {
+     "x": 0.0964,
+     "y": 0.49,
+     "w": 0.4214,
+     "h": 0.077
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5778,
+     "w": 0.575,
+     "h": 0.0724
+    },
+    {
+     "x": 0.0741,
+     "y": 0.661,
+     "w": 0.5661,
+     "h": 0.0724
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7442,
+     "w": 0.5723,
+     "h": 0.074
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8382,
+     "w": 0.542,
+     "h": 0.0678
+    },
+    {
+     "x": 0.0732,
+     "y": 0.9199,
+     "w": 0.2357,
+     "h": 0.0663
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "Respiration happens in the",
+    "mitochondria and the nucleus controls",
+    "the cell. A muscle cell has lots of",
+    "mitochondria."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both cell parts correctly and linked each one to its job.",
+    "what_changed": "The last part says what a muscle cell has, but not why it needs so many.",
+    "hint": "What does a muscle do that makes it need so much from these parts?"
+   },
+   "crop": "ten/biology/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3509,
+     "w": 0.5179,
+     "h": 0.1176
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5132,
+     "w": 0.7018,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6491,
+     "w": 0.6357,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0795,
+     "y": 0.8174,
+     "w": 0.2429,
+     "h": 0.0872
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase works on starch. Protease",
+    "works on protein. The food has to be",
+    "small enough to go through the gut",
+    "wall into the blood."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You matched each enzyme to its food and explained clearly why size matters for getting into the blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3651,
+     "w": 0.625,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5112,
+     "w": 0.6661,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6592,
+     "w": 0.633,
+     "h": 0.1095
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8032,
+     "w": 0.3357,
+     "h": 0.0913
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Grass is the producer. Rabbits are the",
+    "primary consumers. The rabbits wont be",
+    "hunted as much so more survive."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the rabbits are hunted less, so more of them survive.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3671,
+     "w": 0.7,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5213,
+     "w": 0.7018,
+     "h": 0.1014
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6592,
+     "w": 0.6152,
+     "h": 0.1055
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A sperm cell has 23 and a fertilised",
+    "egg has 46. This is because the sperm",
+    "joins with an egg that has 23 to make",
+    "46."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both numbers and explained what happens when the sperm joins an egg.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.3972,
+     "w": 0.6804,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5607,
+     "w": 0.6875,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0759,
+     "y": 0.715,
+     "w": 0.6902,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0652,
+     "y": 0.8505,
+     "w": 0.058,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Arteries carry blood away and veins",
+    "carry it back. Arteries are thick",
+    "because of the way the blood is in",
+    "them."
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You named the vessels that carry blood away from the heart and back to it.",
+    "what_changed": "The reason for the thick wall does not say exactly what it is about the blood.",
+    "hint": "What is the blood doing to the wall just after the heart pumps it?"
+   },
+   "crop": "ten/biology/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4065,
+     "w": 0.6759,
+     "h": 0.1285
+    },
+    {
+     "x": 0.083,
+     "y": 0.5561,
+     "w": 0.6,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6986,
+     "w": 0.658,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8645,
+     "w": 0.0946,
+     "h": 0.0935
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In the day the pondweed does",
+    "photosynthesis where it takes in",
+    "carbon dioxide to make sugar",
+    "(glucose). It also does respiration day",
+    "and night which uses oxygen. In the",
+    "dark photosynthesis stops so oxygen",
+    "is used and not put back."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that at night the oxygen is still used but is not put back.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3392,
+     "w": 0.542,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4309,
+     "w": 0.5687,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5305,
+     "w": 0.5054,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6158,
+     "w": 0.6786,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7186,
+     "w": 0.6366,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0723,
+     "y": 0.8151,
+     "w": 0.6205,
+     "h": 0.09
+    },
+    {
+     "x": 0.0714,
+     "y": 0.8987,
+     "w": 0.4509,
+     "h": 0.0916
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Respiration = mitochondria. Control =",
+    "nucleus. The muscle needs more energy",
+    "than other cells so it has more",
+    "mitochondria."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the muscle's need for energy to the number of mitochondria it has.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3848,
+     "w": 0.6143,
+     "h": 0.1015
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5476,
+     "w": 0.6134,
+     "h": 0.1099
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7061,
+     "w": 0.4929,
+     "h": 0.0803
+    },
+    {
+     "x": 0.092,
+     "y": 0.8626,
+     "w": 0.2179,
+     "h": 0.0719
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "amylase = starch",
+    "protease = protein",
+    "They need to be small so they can be",
+    "absorbed through the wall of the small",
+    "intestine."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that the molecules must be small to get through the wall of the small intestine.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3452,
+     "w": 0.2848,
+     "h": 0.0826
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4934,
+     "w": 0.3018,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6191,
+     "w": 0.6009,
+     "h": 0.0976
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7617,
+     "w": 0.6321,
+     "h": 0.0826
+    },
+    {
+     "x": 0.0768,
+     "y": 0.9006,
+     "w": 0.15,
+     "h": 0.0582
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is the grass and the",
+    "primary consumer is the rabbit. If foxes",
+    "die then less rabbits get eaten so there",
+    "are more of them."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts of the food chain and explained the effect of losing foxes step by step.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.389,
+     "w": 0.5518,
+     "h": 0.1036
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5624,
+     "w": 0.6375,
+     "h": 0.0825
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6998,
+     "w": 0.6687,
+     "h": 0.1015
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8647,
+     "w": 0.2875,
+     "h": 0.0677
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "sperm = 23",
+    "fertilised egg = 46",
+    "It only has half so that when it joins the",
+    "egg the number doesnt double."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the number does not double when the sperm joins the egg.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4229,
+     "w": 0.1777,
+     "h": 0.0981
+    },
+    {
+     "x": 0.083,
+     "y": 0.5701,
+     "w": 0.2991,
+     "h": 0.1075
+    },
+    {
+     "x": 0.092,
+     "y": 0.7173,
+     "w": 0.667,
+     "h": 0.1145
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8808,
+     "w": 0.4982,
+     "h": 0.0935
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "away = artery",
+    "back = vein",
+    "The artery wall is thick so it doesnt",
+    "burst from the high pressure."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You connected the thick wall of the artery to the high pressure inside it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c03-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.4299,
+     "w": 0.2277,
+     "h": 0.0958
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5678,
+     "w": 0.1795,
+     "h": 0.0841
+    },
+    {
+     "x": 0.0866,
+     "y": 0.7173,
+     "w": 0.5848,
+     "h": 0.1075
+    },
+    {
+     "x": 0.092,
+     "y": 0.8785,
+     "w": 0.4982,
+     "h": 0.1051
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Which process do you know about that plants can only do when there is light?"
+   },
+   "crop": "ten/biology/crops/c03-q6.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The mitochondria is where respiration",
+    "happens and the nucleus is in control.",
+    "Muscle cells use loads of energy to",
+    "contract."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both cell parts and gave a clear reason about the energy muscle cells use.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3671,
+     "w": 0.6268,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0804,
+     "y": 0.5193,
+     "w": 0.6286,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6714,
+     "w": 0.5902,
+     "h": 0.0892
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8276,
+     "w": 0.1473,
+     "h": 0.0669
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Protease breaks down proteins.",
+    "Amylase breaks down starch. This is",
+    "because large molecules cannot pass",
+    "into the blood."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that large molecules cannot pass into the blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3671,
+     "w": 0.5241,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5193,
+     "w": 0.5929,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6633,
+     "w": 0.6259,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8195,
+     "w": 0.2429,
+     "h": 0.073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is grass and the primary",
+    "consumer is the rabbit. The number",
+    "goes up because it changes things in",
+    "the food chain."
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You named the producer and the primary consumer correctly.",
+    "what_changed": "Your explanation says that things change, but it does not say exactly what changes for the rabbits.",
+    "hint": "What happens to rabbits in the field when there are foxes about?"
+   },
+   "crop": "ten/biology/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3469,
+     "w": 0.65,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0938,
+     "y": 0.501,
+     "w": 0.5964,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6531,
+     "w": 0.6125,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8195,
+     "w": 0.2464,
+     "h": 0.071
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The sperm has 23 chromosomes. The",
+    "fertilised egg has 46. If sperm had 46",
+    "then when it joined the egg the baby",
+    "would get 92 which is too many."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the reason well by showing what would go wrong with a different number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.4042,
+     "w": 0.5875,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5537,
+     "w": 0.6464,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7079,
+     "w": 0.5875,
+     "h": 0.1075
+    },
+    {
+     "x": 0.067,
+     "y": 0.8692,
+     "w": 0.542,
+     "h": 0.1098
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Can you name any of the types of tube that blood travels through?"
+   },
+   "crop": "ten/biology/crops/c04-q5.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Photosynthesis needs light. It takes in",
+    "carbon dioxide and makes glucose. At",
+    "night there is no light so",
+    "photosynthesis stops and no more",
+    "oxygen is made, but the oxygen there",
+    "still gets used up."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described photosynthesis well and explained why no more oxygen is made at night.",
+    "what_changed": "The answer moves from the light process straight to night time, and leaves out one part of the question.",
+    "hint": "Have you answered the part of the question about what goes on all the time?"
+   },
+   "crop": "ten/biology/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3408,
+     "w": 0.6571,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4646,
+     "w": 0.5955,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5675,
+     "w": 0.4232,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6833,
+     "w": 0.5205,
+     "h": 0.0723
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7846,
+     "w": 0.6357,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0768,
+     "y": 0.9116,
+     "w": 0.3125,
+     "h": 0.074
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Respiration happens in the lungs, in the",
+    "cells there. The nucleus controls the",
+    "cell. A muscle cell needs lots of energy",
+    "to contract."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly why a muscle cell needs energy.",
+    "what_changed": "The first line places respiration in an organ, but the question asks about a part inside a cell.",
+    "hint": "Which tiny parts inside a cell have you learned about, and what job does each one do?"
+   },
+   "crop": "ten/biology/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3671,
+     "w": 0.708,
+     "h": 0.1237
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5233,
+     "w": 0.6384,
+     "h": 0.1014
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6694,
+     "w": 0.6687,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8235,
+     "w": 0.2205,
+     "h": 0.0791
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase breaks down starch and",
+    "protease breaks down protein. Big",
+    "molecules are too big to get into the",
+    "blood so they are made small."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that big molecules cannot get into the blood, so they must be made small.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3712,
+     "w": 0.5679,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5172,
+     "w": 0.6259,
+     "h": 0.1237
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6694,
+     "w": 0.6705,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0714,
+     "y": 0.8154,
+     "w": 0.5196,
+     "h": 0.1136
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is grass and the primary",
+    "consumer is the rabbit. The number",
+    "goes up because it changes things in",
+    "the food chain."
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You named the producer and the primary consumer correctly.",
+    "what_changed": "Your explanation says that things change, but it does not say exactly what changes for the rabbits.",
+    "hint": "What happens to rabbits in the field when there are foxes about?"
+   },
+   "crop": "ten/biology/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3611,
+     "w": 0.7179,
+     "h": 0.144
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5233,
+     "w": 0.6241,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6734,
+     "w": 0.6589,
+     "h": 0.1258
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8174,
+     "w": 0.2589,
+     "h": 0.0852
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "23 in the sperm and 46 in the fertilised",
+    "egg. The egg gives 23 and the sperm",
+    "gives 23 so the baby gets 46",
+    "altogether."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed how the sperm and the egg together give the full number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.4145,
+     "w": 0.7009,
+     "h": 0.1301
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5687,
+     "w": 0.65,
+     "h": 0.1566
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7181,
+     "w": 0.5009,
+     "h": 0.1373
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8602,
+     "w": 0.1929,
+     "h": 0.1253
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Blood goes out in arteries and comes",
+    "back in veins. Arteries need a thick wall",
+    "to stand the high pressure of the",
+    "blood."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You connected the thick wall of arteries to the high pressure of the blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4193,
+     "w": 0.6277,
+     "h": 0.1301
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5614,
+     "w": 0.6857,
+     "h": 0.1253
+    },
+    {
+     "x": 0.075,
+     "y": 0.7253,
+     "w": 0.5696,
+     "h": 0.1205
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8554,
+     "w": 0.1018,
+     "h": 0.1036
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "The process that needs light is",
+    "photosynthesis. It takes in carbon",
+    "dioxide and makes glucose. Respiration",
+    "happens all the time and takes in",
+    "oxygen. At night there is no light so",
+    "photosynthesis stops and no new",
+    "oxygen is made, but respiration still",
+    "uses it up."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part in order and explained why the oxygen falls at night.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3267,
+     "w": 0.4759,
+     "h": 0.0817
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4114,
+     "w": 0.5268,
+     "h": 0.0709
+    },
+    {
+     "x": 0.0759,
+     "y": 0.4992,
+     "w": 0.6134,
+     "h": 0.0878
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5794,
+     "w": 0.5062,
+     "h": 0.0678
+    },
+    {
+     "x": 0.067,
+     "y": 0.6703,
+     "w": 0.5527,
+     "h": 0.074
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7473,
+     "w": 0.5384,
+     "h": 0.077
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8398,
+     "w": 0.5714,
+     "h": 0.0724
+    },
+    {
+     "x": 0.0723,
+     "y": 0.9291,
+     "w": 0.167,
+     "h": 0.0616
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Respiration happens in the",
+    "mitochondria. The nucleus controls the",
+    "cell. A muscle cell has lots of",
+    "mitochondria because it needs lots of",
+    "energy to move."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the muscle's need for energy to the number of mitochondria it has.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3396,
+     "w": 0.4893,
+     "h": 0.1032
+    },
+    {
+     "x": 0.067,
+     "y": 0.4728,
+     "w": 0.7286,
+     "h": 0.0844
+    },
+    {
+     "x": 0.0643,
+     "y": 0.606,
+     "w": 0.5536,
+     "h": 0.0957
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7486,
+     "w": 0.7009,
+     "h": 0.0957
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8856,
+     "w": 0.3,
+     "h": 0.1013
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase works on starch. Protease",
+    "works on protein. The food has to be",
+    "small enough to go through the gut wall",
+    "into the blood."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the food has to be small to reach the blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3763,
+     "w": 0.6634,
+     "h": 0.1184
+    },
+    {
+     "x": 0.092,
+     "y": 0.5349,
+     "w": 0.667,
+     "h": 0.1099
+    },
+    {
+     "x": 0.0625,
+     "y": 0.685,
+     "w": 0.7446,
+     "h": 0.1205
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8499,
+     "w": 0.2795,
+     "h": 0.0973
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Grass is the producer. Rabbits are the",
+    "primary consumers. The rabbits wont be",
+    "hunted as much so more survive."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what happens to the rabbits when there are not as many foxes to hunt them.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3827,
+     "w": 0.7259,
+     "h": 0.1163
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5307,
+     "w": 0.767,
+     "h": 0.1184
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6934,
+     "w": 0.6045,
+     "h": 0.0951
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A sperm cell has 46 and a fertilised egg",
+    "has 23. The sperm and egg join",
+    "together so the number does not",
+    "double."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained that the sperm and egg join, and that the number does not double.",
+    "what_changed": "In your first sentence, the two numbers ended up with the wrong cells.",
+    "hint": "Which of these two cells is made by two cells joining, and what does that mean for its number?"
+   },
+   "crop": "ten/biology/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3879,
+     "w": 0.7768,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5537,
+     "w": 0.5714,
+     "h": 0.1425
+    },
+    {
+     "x": 0.083,
+     "y": 0.7079,
+     "w": 0.6393,
+     "h": 0.1262
+    },
+    {
+     "x": 0.1,
+     "y": 0.8481,
+     "w": 0.1313,
+     "h": 0.1075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Arteries take blood away from the",
+    "heart and veins bring it back. Arteries",
+    "have thick walls because the blood is at",
+    "high pressure."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both vessels and gave a clear reason for the thick walls.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4019,
+     "w": 0.6536,
+     "h": 0.1355
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5537,
+     "w": 0.7027,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7033,
+     "w": 0.7196,
+     "h": 0.1005
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8528,
+     "w": 0.25,
+     "h": 0.1332
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In the day the pondweed does",
+    "photosynthesis where it takes in",
+    "carbon dioxide to make sugar (glucose).",
+    "It also does respiration day and night",
+    "which uses oxygen. In the dark",
+    "photosynthesis stops so oxygen is",
+    "used and not put back."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered both processes and explained why the oxygen falls in the dark.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3408,
+     "w": 0.5089,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4389,
+     "w": 0.5893,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0625,
+     "y": 0.5402,
+     "w": 0.6714,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0857,
+     "y": 0.619,
+     "w": 0.6714,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7203,
+     "w": 0.5179,
+     "h": 0.0772
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8103,
+     "w": 0.6188,
+     "h": 0.09
+    },
+    {
+     "x": 0.0804,
+     "y": 0.9084,
+     "w": 0.4098,
+     "h": 0.0804
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Respiration happens in the",
+    "mitochondria and the nucleus controls",
+    "the cell. A muscle cell has lots of",
+    "mitochondria."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts of the cell correctly.",
+    "what_changed": "You said what a muscle cell has, but the answer stops before explaining why.",
+    "hint": "What does a muscle cell have to do, and what does it need from respiration to do it?"
+   },
+   "crop": "ten/biology/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3805,
+     "w": 0.5241,
+     "h": 0.1163
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5476,
+     "w": 0.7063,
+     "h": 0.0867
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6956,
+     "w": 0.6116,
+     "h": 0.0973
+    },
+    {
+     "x": 0.083,
+     "y": 0.8562,
+     "w": 0.2598,
+     "h": 0.0803
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "amylase = starch",
+    "protease = protein",
+    "They need to be small so they can be",
+    "absorbed through the wall of the small",
+    "intestine."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that the molecules must be small to get through the wall of the small intestine.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3452,
+     "w": 0.3312,
+     "h": 0.0844
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4934,
+     "w": 0.3482,
+     "h": 0.0788
+    },
+    {
+     "x": 0.1009,
+     "y": 0.606,
+     "w": 0.6848,
+     "h": 0.1069
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7523,
+     "w": 0.7732,
+     "h": 0.0901
+    },
+    {
+     "x": 0.0696,
+     "y": 0.8968,
+     "w": 0.1696,
+     "h": 0.0675
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is the grass and the",
+    "primary consumer is the rabbit. If",
+    "foxes die then less rabbits get eaten",
+    "so there are more of them."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts of the food chain and explained the effect of losing foxes step by step.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3742,
+     "w": 0.6446,
+     "h": 0.1184
+    },
+    {
+     "x": 0.067,
+     "y": 0.5455,
+     "w": 0.6759,
+     "h": 0.1015
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6956,
+     "w": 0.6955,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8605,
+     "w": 0.4911,
+     "h": 0.0846
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "sperm = 23",
+    "fertilised egg = 46",
+    "It only has half so that when it joins",
+    "the egg the number doesnt double."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the number does not double when the sperm joins the egg.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4241,
+     "w": 0.2098,
+     "h": 0.106
+    },
+    {
+     "x": 0.0973,
+     "y": 0.559,
+     "w": 0.3545,
+     "h": 0.1277
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7108,
+     "w": 0.6946,
+     "h": 0.147
+    },
+    {
+     "x": 0.0741,
+     "y": 0.8723,
+     "w": 0.6134,
+     "h": 0.1084
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "away = artery",
+    "back = vein",
+    "The artery wall is thick so it doesnt",
+    "burst from the high pressure."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You connected the thick wall of the artery to the high pressure inside it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.4482,
+     "w": 0.2571,
+     "h": 0.0964
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5711,
+     "w": 0.1955,
+     "h": 0.0892
+    },
+    {
+     "x": 0.0982,
+     "y": 0.706,
+     "w": 0.6438,
+     "h": 0.1301
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8554,
+     "w": 0.5634,
+     "h": 0.1301
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "light process = photosynthesis, gas in",
+    "= carbon dioxide, food = glucose",
+    "all the time = respiration, gas in =",
+    "oxygen",
+    "The oxygen falls because at night",
+    "there is no photosynthesis to make",
+    "more while respiration carries on",
+    "using it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part and explained what happens to the oxygen at night.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3313,
+     "w": 0.6205,
+     "h": 0.074
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4129,
+     "w": 0.5634,
+     "h": 0.0693
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4992,
+     "w": 0.583,
+     "h": 0.0755
+    },
+    {
+     "x": 0.0741,
+     "y": 0.6025,
+     "w": 0.1098,
+     "h": 0.0447
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6626,
+     "w": 0.5696,
+     "h": 0.0801
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7535,
+     "w": 0.5813,
+     "h": 0.0678
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8413,
+     "w": 0.5286,
+     "h": 0.0647
+    },
+    {
+     "x": 0.0768,
+     "y": 0.9276,
+     "w": 0.1384,
+     "h": 0.0586
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The mitochondria is where respiration",
+    "happens and the nucleus is in control.",
+    "Muscle cells use loads of energy to",
+    "contract."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both cell parts and explained why muscle cells need so much energy.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.359,
+     "w": 0.6857,
+     "h": 0.1197
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5213,
+     "w": 0.6536,
+     "h": 0.0974
+    },
+    {
+     "x": 0.075,
+     "y": 0.6572,
+     "w": 0.6196,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8296,
+     "w": 0.1634,
+     "h": 0.073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase breaks down starch and protease",
+    "breaks down protein. They get broken",
+    "down so it works better in your body."
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You matched amylase and protease to the foods they break down.",
+    "what_changed": "The reason at the end is general and does not say exactly what the smaller pieces can do.",
+    "hint": "Where does food need to get to from your gut, and why would size matter for that?"
+   },
+   "crop": "ten/biology/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.3631,
+     "w": 0.7509,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5071,
+     "w": 0.6893,
+     "h": 0.1176
+    },
+    {
+     "x": 0.1,
+     "y": 0.6694,
+     "w": 0.683,
+     "h": 0.1217
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is the sun and the primary",
+    "consumer is the rabbit. Less rabbits are",
+    "eaten if foxes die so more survive."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained that fewer rabbits are eaten, so more of them survive.",
+    "what_changed": "The choice of producer does not fit what a producer is in a food chain.",
+    "hint": "Which living thing in this field makes its own food?"
+   },
+   "crop": "ten/biology/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.357,
+     "w": 0.7518,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5071,
+     "w": 0.7464,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0723,
+     "y": 0.6653,
+     "w": 0.6357,
+     "h": 0.0974
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The sperm has 23 chromosomes. The",
+    "fertilised egg has 46. If sperm had 46",
+    "then when it joined the egg the baby would",
+    "get 92 which is too many."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what would go wrong with the number if the sperm had a full set.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4019,
+     "w": 0.6179,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5561,
+     "w": 0.675,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7196,
+     "w": 0.7464,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8364,
+     "w": 0.4473,
+     "h": 0.1495
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The arteries carry blood away and the",
+    "veins carry it back to the heart. The",
+    "heart pumps into arteries with a lot of",
+    "pressure so they need to be thick."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the thick artery walls to the pressure from the heart pumping.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4042,
+     "w": 0.692,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5771,
+     "w": 0.633,
+     "h": 0.1145
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7103,
+     "w": 0.7071,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8692,
+     "w": 0.5893,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Photosynthesis needs light. It takes in",
+    "carbon dioxide and makes glucose.",
+    "Respiration is all the time and it takes in",
+    "oxygen.",
+    "At night the weed cant photosynthesise so",
+    "it doesnt give out oxygen but it still",
+    "respires and uses oxygen."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out both processes clearly and explained why oxygen is still used at night but not replaced.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3376,
+     "w": 0.6268,
+     "h": 0.0981
+    },
+    {
+     "x": 0.0652,
+     "y": 0.4389,
+     "w": 0.5902,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5305,
+     "w": 0.7009,
+     "h": 0.0772
+    },
+    {
+     "x": 0.0634,
+     "y": 0.6447,
+     "w": 0.1143,
+     "h": 0.0595
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7186,
+     "w": 0.7036,
+     "h": 0.0997
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8167,
+     "w": 0.6312,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0946,
+     "y": 0.9148,
+     "w": 0.4321,
+     "h": 0.0756
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "mitochondria",
+    "nucleus",
+    "Muscles need a lot of energy so they can",
+    "contract, and mitochondria release it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that muscles need lots of energy to contract and that mitochondria release it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3773,
+     "w": 0.2,
+     "h": 0.0649
+    },
+    {
+     "x": 0.0813,
+     "y": 0.5274,
+     "w": 0.1152,
+     "h": 0.0629
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6714,
+     "w": 0.6768,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8215,
+     "w": 0.617,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase breaks down protein and protease",
+    "breaks down starch. Big molecules are too",
+    "big to get into the blood."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly why big molecules cannot get into the blood.",
+    "what_changed": "The two enzymes got matched with the wrong foods at the start.",
+    "hint": "Which enzyme's name gives you a clue about the food it works on?"
+   },
+   "crop": "ten/biology/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3732,
+     "w": 0.6696,
+     "h": 0.0872
+    },
+    {
+     "x": 0.075,
+     "y": 0.5193,
+     "w": 0.6625,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6653,
+     "w": 0.4089,
+     "h": 0.0974
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is grass and the primary",
+    "consumer is the rabbit. If lots of foxes die",
+    "the number of rabbits goes up."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the producer and the primary consumer correctly.",
+    "what_changed": "The last sentence says what happens to the rabbits, but not why it happens.",
+    "hint": "What do foxes do to rabbits, and how would that change with fewer foxes?"
+   },
+   "crop": "ten/biology/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3712,
+     "w": 0.6205,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5091,
+     "w": 0.6946,
+     "h": 0.0811
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6694,
+     "w": 0.4973,
+     "h": 0.0852
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "23 in the sperm and 46 in the fertilised",
+    "egg. The egg gives 23 and the sperm gives",
+    "23 so the baby gets 46 altogether."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed clearly how the sperm and egg together make the full number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4182,
+     "w": 0.6232,
+     "h": 0.1075
+    },
+    {
+     "x": 0.067,
+     "y": 0.5911,
+     "w": 0.6911,
+     "h": 0.1168
+    },
+    {
+     "x": 0.067,
+     "y": 0.7593,
+     "w": 0.5723,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Arteries carry blood away and veins carry",
+    "it back. Arteries have thick walls to keep",
+    "the blood warm."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You named the vessels that carry blood away from the heart and back to it.",
+    "what_changed": "The reason for the thick wall is about warmth, which is not why the wall needs to be thick.",
+    "hint": "What is the blood like just after the heart pumps it into an artery?"
+   },
+   "crop": "ten/biology/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4229,
+     "w": 0.7125,
+     "h": 0.1098
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5911,
+     "w": 0.6839,
+     "h": 0.0935
+    },
+    {
+     "x": 0.0866,
+     "y": 0.778,
+     "w": 0.2518,
+     "h": 0.0748
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The process that needs light is",
+    "photosynthesis. It takes in carbon dioxide",
+    "and makes glucose. Respiration happens all",
+    "the time and takes in oxygen. At night",
+    "there is no light so photosynthesis stops",
+    "and no new oxygen is made, but respiration",
+    "still uses it up."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a complete account of both processes and why oxygen falls at night.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3473,
+     "w": 0.4455,
+     "h": 0.0611
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4389,
+     "w": 0.6116,
+     "h": 0.0659
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5273,
+     "w": 0.6241,
+     "h": 0.0707
+    },
+    {
+     "x": 0.1,
+     "y": 0.6334,
+     "w": 0.583,
+     "h": 0.0675
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7267,
+     "w": 0.6125,
+     "h": 0.0659
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8232,
+     "w": 0.6714,
+     "h": 0.0659
+    },
+    {
+     "x": 0.0875,
+     "y": 0.9212,
+     "w": 0.2241,
+     "h": 0.0579
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Respiration happens in the mitochondria. The",
+    "nucleus controls the cell. A muscle cell has lots",
+    "of mitochondria because it needs lots of energy",
+    "to move."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that a muscle cell needs lots of energy to move, and linked this to its mitochondria.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3529,
+     "w": 0.6205,
+     "h": 0.1176
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5091,
+     "w": 0.6687,
+     "h": 0.0892
+    },
+    {
+     "x": 0.067,
+     "y": 0.6471,
+     "w": 0.6964,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8276,
+     "w": 0.1071,
+     "h": 0.069
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase works on starch. Protease works on",
+    "protein. The food has to be small enough to go",
+    "through the gut wall into the blood."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that food must be small to pass through the gut wall into the blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3448,
+     "w": 0.6438,
+     "h": 0.1197
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5152,
+     "w": 0.6589,
+     "h": 0.1176
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6572,
+     "w": 0.4893,
+     "h": 0.1136
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Grass is the producer. Rabbits are the primary",
+    "consumers. The rabbits wont be hunted as much",
+    "so more survive."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the rabbits are hunted less, so more of them survive.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3408,
+     "w": 0.6893,
+     "h": 0.1217
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5132,
+     "w": 0.6795,
+     "h": 0.0892
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6775,
+     "w": 0.2134,
+     "h": 0.0649
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A sperm has 23 and a fertilised egg has 46.",
+    "The sperm has 23 because of how the stuff",
+    "gets shared out."
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You gave the right numbers for both the sperm cell and the fertilised egg.",
+    "what_changed": "The explanation uses a general word and does not say what happens to the number.",
+    "hint": "What happens to the sperm next, and why would that matter for how many it carries?"
+   },
+   "crop": "ten/biology/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3995,
+     "w": 0.6384,
+     "h": 0.1332
+    },
+    {
+     "x": 0.083,
+     "y": 0.5537,
+     "w": 0.6491,
+     "h": 0.1519
+    },
+    {
+     "x": 0.0759,
+     "y": 0.757,
+     "w": 0.233,
+     "h": 0.1308
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Arteries take blood away from the heart and",
+    "veins bring it back. Arteries have thick walls",
+    "because the blood is at high pressure."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the thick artery walls to the high pressure of the blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4182,
+     "w": 0.6071,
+     "h": 0.1355
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5888,
+     "w": 0.6554,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0777,
+     "y": 0.757,
+     "w": 0.525,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In the day the pondweed does photosynthesis",
+    "where it takes in carbon dioxide to make sugar",
+    "(glucose). It also does respiration day and night",
+    "which uses oxygen. In the dark photosynthesis",
+    "stops so oxygen is used and not put back."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that in the dark oxygen is used but not put back.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3505,
+     "w": 0.617,
+     "h": 0.0916
+    },
+    {
+     "x": 0.083,
+     "y": 0.4486,
+     "w": 0.6616,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5788,
+     "w": 0.7018,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7058,
+     "w": 0.6571,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8151,
+     "w": 0.5946,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "Respiration = mitochondria. Control =",
+    "nucleus. The muscle needs more energy than",
+    "other cells so it has more mitochondria."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the extra energy a muscle needs to the number of mitochondria it has.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3651,
+     "w": 0.5536,
+     "h": 0.0974
+    },
+    {
+     "x": 0.067,
+     "y": 0.4949,
+     "w": 0.7196,
+     "h": 0.0994
+    },
+    {
+     "x": 0.0929,
+     "y": 0.6673,
+     "w": 0.5938,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Amylase breaks down starch and protease",
+    "breaks down protein. They are broken down",
+    "so they weigh less and dont make you heavy."
+   ],
+   "theme": "idea",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You matched amylase and protease to the foods they break down.",
+    "what_changed": "The reason given for breaking food down is about weight, which is not what digestion is for.",
+    "hint": "Where does food need to get to from your gut, and what could stop a large piece getting there?"
+   },
+   "crop": "ten/biology/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3651,
+     "w": 0.6429,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5051,
+     "w": 0.65,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6491,
+     "w": 0.7268,
+     "h": 0.1095
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is the grass and the primary",
+    "consumer is the rabbit. If foxes die then",
+    "less rabbits get eaten so there are more of",
+    "them."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts of the food chain and explained that fewer rabbits get eaten.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3671,
+     "w": 0.6518,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5071,
+     "w": 0.6616,
+     "h": 0.0872
+    },
+    {
+     "x": 0.1,
+     "y": 0.6673,
+     "w": 0.733,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8256,
+     "w": 0.0759,
+     "h": 0.0669
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "sperm = 23",
+    "fertilised egg = 46",
+    "It only has half so that when it joins the egg",
+    "the number doesnt double."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that having half means the number does not double when the sperm joins the egg.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.4089,
+     "w": 0.167,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5584,
+     "w": 0.3027,
+     "h": 0.1075
+    },
+    {
+     "x": 0.1,
+     "y": 0.6963,
+     "w": 0.7116,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8715,
+     "w": 0.3955,
+     "h": 0.0794
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "away = artery",
+    "back = vein",
+    "The artery wall is thick so it doesnt burst",
+    "from the high pressure."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the thick wall stops the artery bursting under high pressure.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4276,
+     "w": 0.2107,
+     "h": 0.0911
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5631,
+     "w": 0.1786,
+     "h": 0.0818
+    },
+    {
+     "x": 0.0821,
+     "y": 0.7009,
+     "w": 0.692,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0804,
+     "y": 0.8715,
+     "w": 0.3527,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "light process = photosynthesis, gas in =",
+    "carbon dioxide, food = glucose",
+    "all the time = respiration, gas in = oxygen",
+    "The oxygen falls because at night there is",
+    "no photosynthesis to make more while",
+    "respiration carries on using it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each process clearly and explained why oxygen falls at night.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3473,
+     "w": 0.5857,
+     "h": 0.0756
+    },
+    {
+     "x": 0.083,
+     "y": 0.4646,
+     "w": 0.4688,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5788,
+     "w": 0.6366,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6865,
+     "w": 0.6598,
+     "h": 0.0707
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7942,
+     "w": 0.5598,
+     "h": 0.0756
+    },
+    {
+     "x": 0.0643,
+     "y": 0.9148,
+     "w": 0.4804,
+     "h": 0.0659
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The mitochondria is where respiration happens",
+    "and the nucleus is in control. Muscle cells use",
+    "loads of energy to contract."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both cell parts and gave a clear reason about the energy muscle cells use.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3489,
+     "w": 0.733,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5071,
+     "w": 0.7295,
+     "h": 0.1217
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6491,
+     "w": 0.4536,
+     "h": 0.1217
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Protease breaks down proteins. Amylase breaks",
+    "down starch. This is because large molecules",
+    "cannot pass into the blood."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that large molecules cannot pass into the blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3651,
+     "w": 0.7277,
+     "h": 0.1237
+    },
+    {
+     "x": 0.0848,
+     "y": 0.503,
+     "w": 0.708,
+     "h": 0.1501
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6673,
+     "w": 0.408,
+     "h": 0.1014
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The producer is the sun and the primary",
+    "consumer is the rabbit. Less rabbits are eaten",
+    "if foxes die so more survive."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly why more rabbits survive when foxes die.",
+    "what_changed": "The first sentence names something that is not a living thing in the food chain as the producer.",
+    "hint": "Which living thing in this field makes its own food?"
+   },
+   "crop": "ten/biology/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3611,
+     "w": 0.6018,
+     "h": 0.1197
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5172,
+     "w": 0.7268,
+     "h": 0.1136
+    },
+    {
+     "x": 0.075,
+     "y": 0.6572,
+     "w": 0.4304,
+     "h": 0.1156
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The sperm has 23 chromosomes. The fertilised",
+    "egg has 46. If sperm had 46 then when it joined",
+    "the egg the baby would get 92 which is too",
+    "many."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the reason well by showing what would go wrong with a different number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3832,
+     "w": 0.7179,
+     "h": 0.1379
+    },
+    {
+     "x": 0.1,
+     "y": 0.5537,
+     "w": 0.7509,
+     "h": 0.1776
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6939,
+     "w": 0.6821,
+     "h": 0.1449
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8925,
+     "w": 0.0821,
+     "h": 0.0888
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Can you name any of the types of tube that blood travels through?"
+   },
+   "crop": "ten/biology/crops/c12-q5.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Photosynthesis needs light. It takes in carbon",
+    "dioxide and makes glucose.",
+    "Respiration is all the time and it takes in",
+    "oxygen.",
+    "At night the weed cant photosynthesise so it",
+    "doesnt give out oxygen but it still respires and",
+    "uses oxygen."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part of the pondweed question and explained the change at night.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/biology/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.336,
+     "w": 0.6223,
+     "h": 0.0949
+    },
+    {
+     "x": 0.092,
+     "y": 0.4277,
+     "w": 0.3732,
+     "h": 0.0997
+    },
+    {
+     "x": 0.0866,
+     "y": 0.537,
+     "w": 0.5732,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0732,
+     "y": 0.6431,
+     "w": 0.1009,
+     "h": 0.0611
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7122,
+     "w": 0.6438,
+     "h": 0.0868
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8119,
+     "w": 0.6955,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0866,
+     "y": 0.918,
+     "w": 0.1705,
+     "h": 0.0659
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": null
+}

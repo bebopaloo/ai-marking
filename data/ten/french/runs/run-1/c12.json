@@ -1,0 +1,172 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "oldest = Léa (16)",
+    "youngest = the person talking (13)",
+    "Hugo is 15 so he is in the middle"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave an age for each person and placed Hugo between the other two.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous avons un prof de maths strict."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched the verb to \"nous\" and put the adjective after the noun.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je suis allé au cinéma samedi.",
+    "aller goes with être in the perfect tense."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "P1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right helping verb and explained your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "They already went to Spain and they will go to",
+    "Italy. je suis allé is past tense and je vais",
+    "aller is future."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said which verb is past and which is future, with the right country for each.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "J'aime le chocolat parce que c'est sucré. Je",
+    "n'aime pas le poisson."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "F1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built the negative correctly and used \"le\" before both foods.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Le samedi, je joue au football.",
+    "Le week-end dernier, j'ai regardé un film.",
+    "Demain, je vais visiter ma grand-mère.",
+    "It is near future because it uses avoir and a",
+    "past participle."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N1",
+    "N2"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 3
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "N2",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 4,
+   "went_well": "Your three French sentences use three tenses correctly.",
+   "what_changed": "In your explanation, the way of building one tense was given to the other tense.",
+   "hint": "Look at your third French sentence: which two verbs can you see in it, and what form is each one in?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your translations are accurate and your reading answers are clear and complete.",
+  "work_on": "Practise explaining how each tense is built, and check the explanation against your own French sentence.",
+  "pattern": null
+ }
+}

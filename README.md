@@ -116,6 +116,29 @@ uv run python -m marking.evals --key data/science/key.json --answers data/scienc
   --out-md docs/science-report.md --out-json docs/science-report.json
 ```
 
+**Ten subjects.** A new class of 12 pupils writes one homework in each of ten subjects, and eight pupils have a prescribed pattern.
+Make the answers, the keys and the pages from `data/ten/drafts/`. Then prepare the marking jobs:
+
+```sh
+uv run python -m marking.ten_subjects build
+uv run python -m marking.ten_subjects prepare --jobs <folder>
+```
+
+An agent follows `PROMPT.md` in each set folder. Then collect the marks, and prepare the search for patterns. Do the last step for run 1 and run 2:
+
+```sh
+uv run python -m marking.ten_subjects collect --jobs <folder>
+uv run python -m marking.ten_subjects results
+uv run python -m marking.habits prepare --jobs <folder> --run 1
+```
+
+An agent follows `PROMPT.md` in each set folder. Then collect the claims and score them. This writes `docs/ten-subjects-report.json` and the file for the app:
+
+```sh
+uv run python -m marking.habits collect --jobs <folder> --run 1
+uv run python -m marking.habits report
+```
+
 **Profiles.** Join both homeworks. Code picks the claims against the class, and an agent writes the words. The limit of the rule
 comes from `docs/year-group-report.json`. First make the records, then prepare the jobs:
 
@@ -334,6 +357,8 @@ The build fails until the two agree.
 | `data/` | the homework, the class, the answer key, the pages and the marking runs |
 | `skills/check-tidiness/` | the instructions for the check before the marking |
 | `data/science/` | the science homework: its questions, answers, key, pages and marking runs |
+| `data/ten/` | the ten subjects: the drafts, homeworks, answers, keys, marks and the patterns that Claude names |
+| `skills/names-any-subject/`, `skills/find-habits/` | the names of mistakes for all subjects, and the instructions to find patterns |
 | `skills/build-profile/` | the instructions for the profiles |
 | `data/profile/` | the profiles across both subjects: records, words and the separate check |
 | `data/hard/` | the hard test: its scripts, key, pages and marking runs |

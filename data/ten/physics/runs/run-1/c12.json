@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "cyclist 6 m/s",
+    "runner 5 m/s",
+    "the cyclist is faster because it is more"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You found both speeds and gave their units.",
+   "what_changed": "Your reason uses \"it is more\", which does not say what you are comparing.",
+   "hint": "What exactly is \"it\", and what is it more than?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "70 x 1.6 = 112 N",
+    "Their mass gets smaller on the moon because",
+    "there is less gravity pulling on them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You set out the weight calculation clearly and gave the unit.",
+   "what_changed": "The idea about what happens to mass, in your second line, is where it went wrong.",
+   "hint": "What is mass a measure of, and how is that different from weight?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The density is 8 grams per cubic centimetre.",
+    "The block sinks because its density is higher",
+    "than waters density."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You compared the density of the block with the density of water.",
+   "what_changed": "Your answer does not show how you got the density.",
+   "hint": "Which calculation could you write down to show where your number came from?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The GPE store empties into the kinetic store.",
+    "Not all of it gets there because the ball hits",
+    "air particles on the way and heats them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the ball hits air particles and heats them.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "circuit A = other bulb turns off",
+    "circuit B = other bulb still works",
+    "why: A is one single loop and now it is broken"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the single loop is now broken.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "distance = 2 x 170 = 340 m",
+    "speed = 340 ÷ 1.0 = 340 m/s",
+    "Sound is a longitudinal wave. The particles",
+    "vibrate parallel to the way the wave goes.",
+    "It cant go in space because there are no",
+    "particles to pass it on."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the distance there and back before working out the speed.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain energy, circuits and sound clearly, with precise detail.",
+  "work_on": "Practise the difference between mass and weight. Show your calculations and name what you are comparing.",
+  "pattern": null
+ }
+}

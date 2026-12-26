@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Léa is oldest, she is 16 years old.",
+    "The writer is youngest, they are 13 years",
+    "old."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both people and gave each of their ages.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous sommes un professeur",
+    "de maths sévère."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "N1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You wrote the maths teacher and the describing word well, with the accent.",
+   "what_changed": "The verb after 'nous' gives a different meaning from the one in the English sentence.",
+   "hint": "What does your verb mean in English, and is that what the sentence says about the teacher?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je suis allée au cinéma samedi.",
+    "aller takes être in the past not avoir"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "P1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You translated the sentence accurately and named the helping verb that aller takes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Spain already, Italy next. The first verb",
+    "suis allé is perfect tense so it happened,",
+    "vais aller is near future so it has not",
+    "yet."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both tenses and explained what each one tells us about time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which words do you already know for saying that you like or do not like something?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Le samedi, je joue au football.",
+    "Le week-end dernier, j'ai regardé un film.",
+    "Demain, je vais voir ma grand-mère.",
+    "vais + voir is the near future, you use",
+    "aller and an infinitive."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N1",
+    "N2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 3
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "N2",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used three tenses correctly and explained how the near future is built.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You use different tenses accurately and explain clearly how they show time.",
+  "work_on": "Practise telling the common 'we' verbs apart, and have a go at every question, even if you only know part of it.",
+  "pattern": null
+ }
+}

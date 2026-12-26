@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "45",
+    "2 bytes",
+    "Computers use binary because the",
+    "transistors inside can only be on or",
+    "off, so 1 is on and 0 is off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked binary to the transistors inside the computer and said what each digit stands for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints 10 and after that 4. The",
+    "range goes up to but not including 5."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both printed values in order and explained the rule that range follows.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "23 then 9. In order means everything",
+    "smaller is before the middle and bigger",
+    "is after, so you can throw away half",
+    "each time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how the order lets the search throw away half of the list.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "saved part = on a USB stick, it doesnt",
+    "need power to keep the data",
+    "new line = in RAM, RAM loses it all when",
+    "power fails"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared what happens to the saved part and to the new line when the power fails.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "LAN = one building or site",
+    "WAN = large area, across countries",
+    "Reason: so all the computers can use",
+    "the same printer."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described both sizes of area and gave a clear, practical reason for a school network.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "This is phishing. Signs are a weird",
+    "address and bad spelling. Jo should",
+    "not click the link and should tell a",
+    "teacher. The attacker wants it so they",
+    "can do stuff with it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 5,
+   "went_well": "You named the attack and gave two different signs and two sensible actions.",
+   "what_changed": "When you explained why the attacker wants the password, the wording became too general to show what would happen.",
+   "hint": "What exactly could someone do once they have Jo's password?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear, accurate explanations about binary, loops, searching, memory and networks.",
+  "work_on": "Practise using exact words when you explain why something happens, especially about what an attacker does.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "9 + 11 = −4x",
+    "20 = −4x",
+    "x = −5",
+    "7x + 9 = −26",
+    "3x − 11 = −26"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You solved the equation and gave the value of each side as a check.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "5(2x − 3) = 10x − 15",
+    "−2(x − 4) = −2x + 8",
+    "8x − 7",
+    "expression, it doesnt have = in it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded each bracket separately and gave a clear reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "because the denominator shows how",
+    "many parts you take away, so it has to",
+    "match"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You changed both fractions to the same denominator and subtracted correctly.",
+   "what_changed": "Your explanation gives the bottom number a different job from the one it has in a fraction.",
+   "hint": "In a fraction, what does the bottom number tell you about each piece?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5 + 3 = 8",
+    "72 ÷ 8 = 9",
+    "Sam = 5 × 9 = £45",
+    "Priya = 3 × 9 = £27",
+    "Priya gets 3/8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed every step, starting with the total number of parts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "−5 − 7 = −12",
+    "4 − 1 = 3",
+    "−12 ÷ 3 = −4",
+    "it goes down"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You showed both changes clearly and divided them.",
+   "what_changed": "You gave a direction but did not say why.",
+   "hint": "Which part of your working tells you which way the line goes?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "6x + 12 = 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "a triangle is half of a rectangle with",
+    "the same base and height"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "E1",
+    "E2",
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 1
+    },
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You formed and solved the equation well and explained the half clearly.",
+   "what_changed": "One part that the question asks for, about the rectangle, is not there.",
+   "hint": "Have you done everything the question asks after finding x?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your working in algebra, ratio and gradient is clear and accurate.",
+  "work_on": "Check that you have answered every part of a question, and practise explaining why in full.",
+  "pattern": null
+ }
+}

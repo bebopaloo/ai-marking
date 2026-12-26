@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Vivo en un pueblo pequeño y mi primo vive",
+    "en una ciudad grande."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a different verb ending for yourself and for your cousin.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Me levanto a las seis y mi hermana se",
+    "levanta a las ocho."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You matched each pronoun and verb ending to the right person.",
+   "what_changed": "One of the times in your sentence does not match the question.",
+   "hint": "Can you check each number word against the times in the question?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ayer jugué al tenis y mis amigos jugaron al",
+    "fútbol."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the past tense for both people, with the accent on your own verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Luis is talking about the past because",
+    "comí is the preterite."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave a precise reason by naming the tense of 'comí'.",
+   "what_changed": "Your answer stops before it covers every part of the question.",
+   "hint": "The question asks about two kinds of time, so have you said something about both speakers?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "En verano vamos a viajar a España",
+    "porque hace mucho calor."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built the near future with all its parts and gave a clear weather reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Last year: Italy, on a plane.",
+    "This year: France, on a train.",
+    "She picked the train as it costs less.",
+    "Voy a ir is the near future, it means going",
+    "to go."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each trip clearly and explained what the verb phrase does.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your verb forms are accurate across the present, past and near future, and your reading answer was clear and complete.",
+  "work_on": "Check that you have answered every part and copied each detail from the question.",
+  "pattern": null
+ }
+}

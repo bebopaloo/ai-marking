@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The cousin Léa is oldest as she is seize",
+    "which is 16. The youngest is the",
+    "speaker who is treize, 13."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both people and linked each one to the French number.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous avons une professeure",
+    "de maths stricte."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You made the describing word agree with the teacher.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Samedi, je suis allé à le cinéma.",
+    "Because aller takes être."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You chose the right helping verb and named it in your explanation.",
+   "what_changed": "The words for 'to the' before the cinema are where the French slipped.",
+   "hint": "What happens in French when the word for 'to' meets the word for 'the' before a masculine noun?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Visited: Spain",
+    "Will visit: Italy",
+    "suis allé means went (perfect) and vais",
+    "aller means going to go (near future)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out both countries clearly and named both tenses.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "J'aime le poisson parce que c'est sucré.",
+    "Je n'aime pas le chocolat."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "Both of your verb phrases, the positive one and the negative one, are correct.",
+   "what_changed": "The two foods ended up in each other's sentences.",
+   "hint": "If you read each of your sentences back into English, does it match the sentence in the question?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Le samedi je joue au foot.",
+    "Le week-end dernier j'ai regardé un",
+    "film.",
+    "Demain je vais rendre visite à ma",
+    "grand-mère.",
+    "Because it is aller plus the infinitive,",
+    "the perfect would be avoir or être with",
+    "a past participle."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N1",
+    "N2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 4
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "N2",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You translated all three sentences and compared the two tenses clearly.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You use different tenses accurately and explain how they are built.",
+  "work_on": "Practise joining 'to' and 'the' in French, and check each translation against the English before you move on.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "At Stamford Bridge it was Harald Hardrada and",
+    "at Hastings it was William of Normandy. Harold's",
+    "army was weaker the second time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named the leader of the enemy army for both battles.",
+   "what_changed": "You said the army was weaker the second time, but not why.",
+   "hint": "What had Harold's men been doing just before they reached Hastings?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "They believed it was a punishment from God.",
+    "Scientists know now that rat fleas carried it. In",
+    "towns the houses were squashed together and",
+    "filthy."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You clearly separated what people believed then from what we know now.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Henry wanted to divorce Catherine and marry",
+    "Anne Boleyn because he was in love with Anne",
+    "and hoped she would give him a son."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two good reasons why Henry wanted to marry Anne.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "This is the Dissolution of the Monasteries. It",
+    "started in 1536. Henry did it because he wanted",
+    "their money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the event, the year and a reason clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Push was not enough farm work. Pull was work in",
+    "the mills. Disease spread as people drank dirty",
+    "water."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear push, pull and cause of disease.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Two long term causes were imperialism and",
+    "militarism. Then the Archduke Franz Ferdinand",
+    "was killed in Sarajevo which was the trigger.",
+    "Austria-Hungary blamed Serbia and went to war",
+    "with them. Because of the alliances, when one",
+    "country was attacked its allies had to back it",
+    "up, so lots of countries joined."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "D1",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "F1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how allies backing each other drew many countries into the war.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know key names and dates, and your long answer about 1914 is complete and clear.",
+  "work_on": "When a question asks you to explain why, add the cause after you say what happened.",
+  "pattern": null
+ }
+}

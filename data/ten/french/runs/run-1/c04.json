@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Hugo is the oldest and the writer is",
+    "the youngest because Léa is 16 and",
+    "the writer is 13."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You used correct ages from the French to support your answer.",
+   "what_changed": "One name in your first statement does not match the ages you give in your reason.",
+   "hint": "If you compare your reason with your first statement, do they talk about the same people?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous avons un prof de",
+    "maths strict."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched the verb to \"nous\" and put the adjective in the right place.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je suis allé au cinéma samedi.",
+    "aller goes with être in the perfect",
+    "tense."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "P1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right helping verb and explained your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "They already went to Spain. je suis",
+    "allé is past tense and je vais aller is",
+    "future."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained which verb is past and which is future.",
+   "what_changed": "One part of the question about the countries was left out.",
+   "hint": "How many countries does the question ask you to name?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "J'aime le chocolat parce que c'est",
+    "sucré. Je n'aime pas le poisson."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "F1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built the negative correctly and used \"le\" before both foods.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Je joue au football le samedi.",
+    "J'ai regardé un film le week-end",
+    "dernier.",
+    "Je vais visiter ma grand-mère demain.",
+    "The last one uses je vais and the",
+    "infinitive visiter so it is going to",
+    "happen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N1",
+    "N2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 4
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "N2",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the near future by pointing to both parts of your own verb.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your French translations are accurate and you understand how the tenses work.",
+  "work_on": "Before you finish, check that each part of the question is answered and that the names match your reasons.",
+  "pattern": null
+ }
+}

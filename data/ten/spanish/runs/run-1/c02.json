@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Vivo en un pueblo pequeño.",
+    "Mi primo vive en una ciudad grande."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right verb form for each person and described both places well.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Me levanto a las siete."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You wrote 'I get up' correctly.",
+   "what_changed": "Your answer stops after your own time, so the part about your sister is not there.",
+   "hint": "Who else gets up in the English sentence?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ayer jugué al tenis."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You wrote 'I played' with its accent.",
+   "what_changed": "Your sentence stops before the part about your friends.",
+   "hint": "Which other people played something yesterday in the English sentence?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Ana is talking about the past and Luis",
+    "about what usually happens. Comí is",
+    "the preterite."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You knew that comí is the preterite.",
+   "what_changed": "The two speakers changed places when you matched them to the times.",
+   "hint": "Whose sentence contains the word you named as the preterite?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "En verano vamos a viajar a España."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You built the near future correctly.",
+   "what_changed": "Your sentence stops before the reason that the question asks for.",
+   "hint": "Have you included every part of the question, including why you are going?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Last year Sofia went to Italy by plane.",
+    "This year she is going to France by",
+    "train because it is cheaper. You know",
+    "it is the future because voy a ir means",
+    "I am going to go."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part, including how the verb shows the future.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You write accurate Spanish verbs and understand a longer Spanish text well.",
+  "work_on": "Check that you have translated every part of each sentence. Read each name carefully when you match people to times.",
+  "pattern": {
+   "text": "Part of the sentence to be translated is left out.",
+   "question_ids": [
+    "q2",
+    "q3",
+    "q5"
+   ]
+  }
+ }
+}

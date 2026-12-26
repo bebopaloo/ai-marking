@@ -1,0 +1,188 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "On the window it is condensation. This",
+    "is because the water vapour cools on",
+    "the cold glass and turns into liquid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained that the water vapour cools on the glass and turns into liquid.",
+   "what_changed": "Your answer covers the window, but one other part of the question is not there.",
+   "hint": "How many changes of state does the question ask you to name, and where does each one happen?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "First she filters it to get the sand.",
+    "Then she evaporates the water to get",
+    "salt crystals. Filtering works because",
+    "sand is insoluble so it stays in the",
+    "filter paper."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that sand is insoluble, so it stays in the filter paper.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Red means X is a strong acid and",
+    "purple means Y is a strong alkali. The",
+    "pH rises because Y is neutralising X."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the colours to identify each liquid and explained the change in pH.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Equation: hydrochloric acid +",
+    "magnesium = hydrogen + magnesium",
+    "chloride",
+    "You use a lit splint and you hear a",
+    "squeaky pop."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You put the reactants and products on the correct sides and gave the test with its result.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "It is quicker with powder.",
+    "This is because of the larger surface",
+    "area. There are more frequent",
+    "collisions between acid particles and",
+    "marble."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used surface area and frequent collisions to explain the change in rate.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Magnesium fizzes a lot, zinc fizzes",
+    "slowly and copper does nothing.",
+    "Order: magnesium, zinc, copper.",
+    "The faster a metal makes bubbles the",
+    "more reactive it is.",
+    "Keep the volume of acid and the size",
+    "of the metal the same."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part, including a clear link between bubbling speed and reactivity.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear reasons and use words such as insoluble, neutralising and frequent collisions.",
+  "work_on": "When a question asks for two things, check that you have answered both.",
+  "pattern": null
+ }
+}

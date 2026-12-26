@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The first one is called abrasion and the",
+    "second is attrition. The rocks break up so",
+    "they are smaller and more round."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both processes and described what happens to the rocks.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Granite makes the headland and clay",
+    "makes the bay. This is because clay gets",
+    "eroded faster than granite."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched each rock to its feature and compared how fast they wear away.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10 mm. It is climate because it is over a",
+    "bit of time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You found the mean correctly and made the right choice between weather and climate.",
+   "what_changed": "Your reason mentions time, but it does not say clearly enough how much time matters here.",
+   "hint": "How does the length of time used for climate compare with the length used for weather?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Natural increase is 23. There is more",
+    "food so people do not starve to death."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a change and explained clearly how it saves lives.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Country Y because its GNI per person is",
+    "38000 which is way more than 1200.",
+    "Literacy rate is the percent of people who",
+    "can read and write."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used both figures to support your choice of country.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The oceanic plate sinks because it is",
+    "denser and it melts into magma which rises",
+    "and erupts. People live there because the",
+    "soil is fertile and because volcanoes only",
+    "ever erupt once."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 4,
+   "went_well": "You explained clearly how the sinking plate leads to an eruption.",
+   "what_changed": "Your second reason for living there rests on an idea about how volcanoes behave that is not right.",
+   "hint": "What do you know about whether a volcano can stay active after it has erupted?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know your key terms and you explained river, coast and volcano processes clearly.",
+  "work_on": "Use exact words when you give a reason, and check that each fact you use is true.",
+  "pattern": null
+ }
+}

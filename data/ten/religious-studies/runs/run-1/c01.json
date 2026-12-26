@@ -1,0 +1,170 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "christmas is the birth of jesus",
+    "easter is the resurrection of jesus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the event for each festival precisely.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Sawm is when you fast from dawn to",
+    "sunset. Zakah is when you give money",
+    "to needy people. Ramadan is when the",
+    "Quran was first revealed so they fast",
+    "then."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both pillars and gave a thoughtful reason for fasting in Ramadan.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It begins on Thursday at sunset and",
+    "ends on Saturday at nightfall. God",
+    "rested on the seventh day."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave the end of Shabbat and a good reason for keeping it.",
+   "what_changed": "The day you gave for the start of Shabbat is not right.",
+   "hint": "If Shabbat lasts about one day and you know when it ends, when must it begin?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Guru Granth Sahib. Anyone can come",
+    "whatever their religion, and everyone",
+    "sits on the floor together."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two clearly different ways the langar shows equality.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Karma is your actions. Hindus try to",
+    "do good so that they are reborn into a",
+    "better life."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why belief in karma encourages Hindus to do good.",
+   "what_changed": "The first part of the question has not been answered.",
+   "hint": "What word do Hindus use for the soul that lives on from one life to the next?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Many Buddhists dont eat meat. The",
+    "First Precept is not to kill or harm",
+    "living things. Eating meat means",
+    "animals are killed.",
+    "Many Christians think it is fine to eat",
+    "meat."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You linked the First Precept to eating meat very clearly.",
+   "what_changed": "You gave the Christian view but did not say why they hold it.",
+   "hint": "What in the Bible or Christian belief might make someone think this is acceptable?"
+  }
+ ],
+ "summary": {
+  "did_well": "You give precise facts about many beliefs and explain the Buddhist view very clearly.",
+  "work_on": "Check that you have answered every part of a question, including the reasons.",
+  "pattern": null
+ }
+}

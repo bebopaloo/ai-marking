@@ -1,0 +1,188 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The water in the dish evaporates. On",
+    "the window it condenses, because the",
+    "glass is cold so the water vapour",
+    "cools and changes into liquid water."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the water vapour cools on the cold glass and changes state.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "First filter it to get the sand. Then",
+    "evaporate the water to get sand",
+    "crystals. Sand is insoluble so it stays",
+    "in the filter paper."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You used the word insoluble to explain why filtering works.",
+   "what_changed": "Check the name of the substance you say the second method gives you.",
+   "hint": "After the filtering, which substance is still in the water?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "X is the strong acid and Y is the",
+    "strong alkali. The pH of X goes up",
+    "towards 7 because the alkali",
+    "neutralises the acid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said which way the pH moves and explained it with neutralisation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "magnesium + hydrochloric acid =",
+    "magnesium chloride + hydrogen",
+    "Hold a lit splint in the gas and it",
+    "makes a squeaky pop."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the full word equation and described the test with its result.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Rate goes up. In powder more of the",
+    "marble is touching the acid (larger",
+    "surface area) so there are more",
+    "collisions every second."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the larger surface area to more collisions every second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "mg: bubbles very fast",
+    "zinc: bubbles slowly",
+    "copper: no reaction",
+    "So magnesium, zinc, copper. The",
+    "quicker the fizzing the more reactive",
+    "the metal is.",
+    "Fair test: same mass of metal, same",
+    "amount of acid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out what you see for each metal clearly and linked fizzing speed to reactivity.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your reasons well and use scientific words such as insoluble, neutralises and surface area.",
+  "work_on": "Read your answer back and check that each substance name is the one you mean.",
+  "pattern": null
+ }
+}
