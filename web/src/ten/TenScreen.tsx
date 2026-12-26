@@ -1,4 +1,4 @@
-import { hrefIn, TEN, tenLabel, useRoute, type TenHomework, type TenSubject } from '../shared/route';
+import { hrefIn, TEN, tenLabel, tenParts, useRoute, type TenHomework, type TenSubject } from '../shared/route';
 import type { TenAnswer, TenClaim, TenData, TenPupil } from '../shared/types';
 import { useData } from '../shared/useData';
 import { count, Heading, useShowCurrent } from '../teacher/common';
@@ -40,6 +40,8 @@ export function Overview({ data }: { data: TenData }) {
             <tr key={c.label}><th scope="row">{c.label}</th><td>{c.found} of {c.planned}</td><td>{c.others_with_claim} of {c.others}</td><td>{c.right} of {c.answers}</td><td>{c.flagged}</td><td>{c.missed}</td></tr>
           ))}</tbody>
         </table></div>
+        <p>The AI misread the handwriting in all {all.missed} answers that have a wrong mark and did not go to the teacher. In three of them it read the word that it expected, and did not see the pupil's slip.</p>
+        <p>The rule for a claim did not change after homework 1. One pupil with no planned pattern gets a claim, because chance gave that pupil nine mistakes of one kind in homework 2.</p>
       </section>
       <div className="columns">
         <section className="card ten-half" aria-labelledby="ten-planned">
@@ -88,16 +90,31 @@ function Patterns({ data, asked }: { data: TenData; asked?: string }) {
           {pupil.claims.length === 0 && <p className="card">There is no claim about this pupil. The mistakes are of many kinds, and no kind stands out from the class.</p>}
           {pupil.claims.map((c, i) => <Claim key={c.title} claim={c} pupil={pupil} mark={i + 1} />)}
           <Grid pupil={pupil} data={data} />
-          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.` : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
+          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.` : pupil.claims.length ? 'No pattern. The code gives ordinary mistakes by chance, and this pupil got one kind many times. So the claim fits the answers, but we count it as a false claim.' : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
         </section>
       </div>
     </div>
   );
 }
 
+/** The first examples to show: different homeworks and different subjects, where the claim has them. */
+export function spread(evidence: TenClaim['evidence'], size: number): TenClaim['evidence'] {
+  const picked: TenClaim['evidence'] = [], left = [...evidence];
+  const used = (e: TenClaim['evidence'][number]) => {
+    const { subject, homework } = tenParts(e.subject)!, parts = picked.map((p) => tenParts(p.subject)!);
+    return 10 * parts.filter((p) => p.homework === homework).length + parts.filter((p) => p.subject === subject).length;
+  };
+  while (left.length && picked.length < size) {
+    const next = left.reduce((best, e) => (used(e) < used(best) ? e : best));
+    picked.push(next);
+    left.splice(left.indexOf(next), 1);
+  }
+  return picked;
+}
+
 function Claim({ claim, pupil, mark }: { claim: TenClaim; pupil: TenPupil; mark: number }) {
   const crops = new Map(pupil.answers.map((a) => [place(a), a]));
-  const [first, rest] = [claim.evidence.slice(0, 4), claim.evidence.slice(4)];
+  const first = spread(claim.evidence, 4), rest = claim.evidence.filter((e) => !first.includes(e));
   const shown = (list: TenClaim['evidence']) => (
     <div className="ten-evidence">
       {list.map((e) => {

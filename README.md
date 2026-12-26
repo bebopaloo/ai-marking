@@ -9,8 +9,9 @@ The app is static: it shows saved marks from real Claude runs.
 The aim is to illustrate a possible solution and a route to build it. It does not prove that the approach works.
 
 - The class, the pupils and their work are invented. Code draws the handwriting.
-- The ten subjects have 12 pupils and one homework each. The larger class of 30 has two homeworks: maths and science.
-- We corrected the rule for patterns after we saw the first result. New homework must test it.
+- The ten subjects have 12 pupils and three homeworks each. The larger class of 30 has two homeworks: maths and science.
+- We corrected the rule for patterns after homework 1. It held on homework 2 and 3, but only for the same class and the same patterns.
+- The marker misreads some handwriting. In homework 2 and 3, 10 of 1,440 marks are wrong and no flag shows it.
 - A claim in the profile of the larger class can be chance. In the class, 3 of 28 pupils get one, and 1.4 do after a shuffle. The rule also misses many habits.
 - One separate test uses real explanations from a public data set. That data is not in this repository.
 - No teacher or pupil has used it.
@@ -118,26 +119,26 @@ uv run python -m marking.evals --key data/science/key.json --answers data/scienc
   --out-md docs/science-report.md --out-json docs/science-report.json
 ```
 
-**Ten subjects.** A new class of 12 pupils writes one homework in each of ten subjects, and eight pupils have a prescribed pattern.
+**Ten subjects.** A new class of 12 pupils writes three homeworks in each of ten subjects, and eight pupils have a prescribed pattern.
 Make the answers, the keys and the pages from `data/ten/drafts/`. Then prepare the marking jobs:
 
 ```sh
-uv run python -m marking.ten_subjects build
-uv run python -m marking.ten_subjects prepare --jobs <folder>
+uv run python -m marking.ten_subjects build --homework 1 2 3
+uv run python -m marking.ten_subjects prepare --jobs <folder> --homework 2 3
 ```
 
-An agent follows `PROMPT.md` in each set folder. Then collect the marks, and prepare the search for patterns. Do the last step for run 1 and run 2:
+An agent follows `PROMPT.md` in each set folder. Then collect the marks, and prepare the search for patterns. The searches are `run-1` and `run-2` (homework 1), `homework-2`, `homework-3` and `all`. Do the last step for each search:
 
 ```sh
 uv run python -m marking.ten_subjects collect --jobs <folder>
 uv run python -m marking.ten_subjects results
-uv run python -m marking.habits prepare --jobs <folder> --run 1
+uv run python -m marking.habits prepare --jobs <folder> --search homework-2
 ```
 
 An agent follows `PROMPT.md` in each set folder. Then collect the claims and score them. This writes `docs/ten-subjects-report.json` and the file for the app:
 
 ```sh
-uv run python -m marking.habits collect --jobs <folder> --run 1
+uv run python -m marking.habits collect --jobs <folder> --search homework-2
 uv run python -m marking.habits report
 ```
 
