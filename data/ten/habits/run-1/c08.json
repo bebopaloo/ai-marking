@@ -1,0 +1,18 @@
+{
+ "record": "r166",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Signs change or get lost in maths",
+   "text": "In maths, a minus sign is lost, or a number keeps the wrong sign when moved across an equation. The other steps in these answers mostly follow correctly.",
+   "mistakes": ["sign"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q1", "note": "Moving 9 across gives 20 instead of −20."},
+    {"subject": "maths", "question_id": "q3", "note": "10/15 − 12/15 written as positive 2/15."},
+    {"subject": "maths", "question_id": "q5", "note": "−5 − 7 written as 12."},
+    {"subject": "maths", "question_id": "q6", "note": "Moving 12 across gives 28 + 12."}
+   ],
+   "try_next": "Ask for the sign of each subtraction or moved term to be said aloud and checked before the next line."
+  }
+ ]
+}

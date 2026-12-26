@@ -13,6 +13,7 @@ test('the results say what we planned and what the AI found', async ({ page }) =
   await open(page, 'teacher');
   await page.getByRole('link', { name: 'Ten subjects', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Ten subjects, one view of each pupil');
+  await expect(page.getByText(/^Marks come from 1 saved run of/)).toBeVisible();
   for (const p of data.pupils) {
     const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: p.name }) });
     await expect(row).toContainText(p.planned ?? 'No pattern');
@@ -29,6 +30,7 @@ test('a pattern shows its evidence, and each answer opens in its own subject', a
   await expect(page.locator('.ten-grid td')).toHaveCount(60);
   await card.getByRole('link', { name: new RegExp(`^${TEN[e.subject]} Q${e.question_id.slice(1)},`) }).first().click();
   await expect(page).toHaveURL(new RegExp(`ten/${e.subject}/teacher/answer/${p.id}/${e.question_id}`));
+  await expect(page.getByText(/^AI mark: \d$/)).toBeVisible();
   await page.getByRole('link', { name: 'Back to the patterns' }).click();
   await expect(page.getByRole('heading', { level: 2, name: p.name })).toBeVisible();
 });

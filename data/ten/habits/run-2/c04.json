@@ -1,0 +1,26 @@
+{
+  "record": "r144",
+  "model": "Claude Sonnet 5.6",
+  "habits": [
+    {
+      "title": "Leaves out one part of multi-part questions",
+      "text": "In many subjects, the answers miss out one item that the question asks for. The parts that are there are usually correct.",
+      "mistakes": ["half_answer"],
+      "evidence": [
+        {"subject": "maths", "question_id": "q2", "note": "Simplifies, but does not say expression or equation."},
+        {"subject": "maths", "question_id": "q6", "note": "Finds x, but gives no rectangle area."},
+        {"subject": "physics", "question_id": "q6", "note": "The distance and speed calculation is missing."},
+        {"subject": "chemistry", "question_id": "q1", "note": "Names the window change, not the change in the dish."},
+        {"subject": "biology", "question_id": "q6", "note": "Does not name respiration or the gas it takes in."},
+        {"subject": "history", "question_id": "q4", "note": "Gives no year for the Dissolution."},
+        {"subject": "geography", "question_id": "q2", "note": "Says which rock forms the bay, not the headland."},
+        {"subject": "religious-studies", "question_id": "q4", "note": "The Sikh holy book is not named."},
+        {"subject": "french", "question_id": "q4", "note": "Gives the visited country, not the one to visit."},
+        {"subject": "spanish", "question_id": "q1", "note": "The sentence about the cousin is missing."},
+        {"subject": "spanish", "question_id": "q5", "note": "The reason for travelling is not translated."},
+        {"subject": "computer-science", "question_id": "q3", "note": "Gives the first number checked, not the second."}
+      ],
+      "try_next": "Ask the pupil to underline each thing to do in a question, then tick each one off."
+    }
+  ]
+}

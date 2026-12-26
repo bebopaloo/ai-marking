@@ -76,7 +76,7 @@ function PointList({ answer }: { answer: ResultAnswer }) {
         const said = runs.map((r) => r.includes(s.code));
         const line = answer.evidence?.find((e) => e.code === s.code)?.line;
         const same = said.every((x) => x === said[0]);
-        const words = same ? `${said[0] ? 'Both AI runs give it' : 'No AI run gives it'}` : said.map((x, i) => `Run ${i + 1}: ${x ? 'yes' : 'no'}`).join('. ');
+        const words = same ? `${said[0] ? (said.length === 1 ? 'The AI gives it' : 'Both AI runs give it') : said.length === 1 ? 'The AI does not give it' : 'No AI run gives it'}` : said.map((x, i) => `Run ${i + 1}: ${x ? 'yes' : 'no'}`).join('. ');
         return (
           <li key={s.code} className={said[0] ? 'got' : undefined}>
             <b>{s.code}</b>
@@ -126,7 +126,7 @@ function Panel({ answer, inReview }: { answer: ResultAnswer; inReview?: boolean 
       <div>
         <div className="row between">
           <h2>Mark</h2>
-          <span className="muted">{agree ? `Both AI runs: ${first}` : answer.run_marks.map((m, i) => `Run ${i + 1}: ${m}.`).join(' ')}</span>
+          <span className="muted">{agree ? `${answer.run_marks.length === 1 ? 'AI mark' : 'Both AI runs'}: ${first}` : answer.run_marks.map((m, i) => `Run ${i + 1}: ${m}.`).join(' ')}</span>
         </div>
         <div role="group" aria-label="Choose the mark" className="row t-marks">
           {Array.from({ length: q.marks + 1 }, (_, n) => (

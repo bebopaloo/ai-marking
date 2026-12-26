@@ -1,0 +1,30 @@
+{
+ "record": "r369",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Leaves out one part the question asks for",
+   "text": "In maths, physics, biology, geography and Spanish, some answers do one part well but omit a requested check, calculation, reason or second statement.",
+   "mistakes": ["half_answer", "no_reason"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q1", "note": "Solves for x but gives no check in both sides."},
+    {"subject": "physics", "question_id": "q1", "note": "Says who is faster but gives no reason."},
+    {"subject": "biology", "question_id": "q3", "note": "Says rabbit numbers go up but not why."},
+    {"subject": "geography", "question_id": "q4", "note": "Explains better hospitals but omits the natural increase calculation."},
+    {"subject": "spanish", "question_id": "q4", "note": "Covers Luis and the past, but says nothing about Ana."}
+   ],
+   "try_next": "Ask for each part of a question to be numbered before answering, then ticked off at the end."
+  },
+  {
+   "title": "Puts paired terms or sides the wrong way round",
+   "text": "In maths, chemistry and biology, the answers reverse two linked things: two definitions, the sides of a word equation, and two enzymes' foods.",
+   "mistakes": ["swap"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q2", "note": "Exchanges the meanings of expression and equation."},
+    {"subject": "chemistry", "question_id": "q4", "note": "Writes the products on the left and the reactants on the right."},
+    {"subject": "biology", "question_id": "q2", "note": "Gives amylase protein and protease starch."}
+   ],
+   "try_next": "Give two linked pairs to match, and ask for a spoken check of which goes with which."
+  }
+ ]
+}

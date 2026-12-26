@@ -32,6 +32,10 @@ export function Overview({ data }: { data: TenData }) {
         <p className="card"><strong className="display">{others.filter((p) => p.claims.length).length} of {others.length}</strong> other pupils with a claim</p>
         <p className="card"><strong className="display">{data.subjects.reduce((n, s) => n + s.right, 0)} of {data.subjects.reduce((n, s) => n + s.answers, 0)}</strong> marks agree with the key</p>
       </div>
+      <p className="card">
+        <strong>One caution.</strong> After the first result we corrected the comparison with the class. Before that, 3 of the 4 other pupils also had a claim.
+        New homework must show that the corrected rule works.
+      </p>
       <div className="columns">
         <section className="card ten-half" aria-labelledby="ten-planned">
           <h2 id="ten-planned">Planned and found</h2>

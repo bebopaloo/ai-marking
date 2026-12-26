@@ -227,8 +227,15 @@ def faults_of(habit: Habit, answers: dict[Place, ResultAnswer]) -> list[str]:
     return faults
 
 
-def check(habit: Habit, homeworks: Homeworks, counts: Counts, pupil: str) -> Checked:
-    """The joined way: code compares the claim of Claude with the class."""
+def check(
+    habit: Habit, homeworks: Homeworks, counts: Counts, pupil: str, everywhere: bool = False
+) -> Checked:
+    """The joined way: code compares the claim of Claude with the class.
+
+    The first rule compares only the subjects of the cited answers. Claude chose them because the mistake
+    is there, so the pupil looks more unusual than they are. `everywhere` compares all the subjects. We added
+    it after the first result.
+    """
     answers = answers_of(homeworks, pupil)
     faults, kinds = faults_of(habit, answers), set(habit.mistakes)
     named = [
@@ -238,7 +245,8 @@ def check(habit: Habit, homeworks: Homeworks, counts: Counts, pupil: str) -> Che
     subjects = scope_of(named)
     if len(named) < MIN_EVIDENCE and not faults:
         faults.append("fewer than three cited answers have one of these mistakes")
-    seen, expected = against_class(counts, pupil, kinds, subjects) if subjects else (0, 0.0)
+    compared = list(homeworks) if everywhere else subjects
+    seen, expected = against_class(counts, pupil, kinds, compared) if subjects else (0, 0.0)
     score = surprise(seen, max(expected, 0.05)) if seen > expected else 0.0
     if score <= LIMIT and not faults:
         faults.append("does not stand out from the class")
@@ -355,9 +363,11 @@ def load_records(run: int) -> dict[str, HabitRecord]:
     return {p.id: HabitRecord.model_validate_json((folder / f"{p.id}.json").read_bytes()) for p in pupils()}
 
 
-def check_all(records: dict[str, HabitRecord], homeworks: Homeworks) -> dict[str, list[Checked]]:
+def check_all(
+    records: dict[str, HabitRecord], homeworks: Homeworks, everywhere: bool = False
+) -> dict[str, list[Checked]]:
     counts = counts_of(homeworks)
-    return {p: [check(h, homeworks, counts, p) for h in r.habits] for p, r in records.items()}
+    return {p: [check(h, homeworks, counts, p, everywhere) for h in r.habits] for p, r in records.items()}
 
 
 def single_homework(homeworks: Homeworks, keys: dict[str, dict[Place, KeyEntry]]) -> list[str]:
@@ -442,16 +452,17 @@ def write_results() -> dict:
     homeworks, keys = load_homeworks(), keys_by_pupil()
     marks = mark_rows(homeworks)
     ways = {"app": score_way(app_rule(homeworks), keys).model_dump()}
-    claims = {}
+    claims: dict[str, dict] = {}
     for run in (1, 2):
         records = load_records(run)
-        checked = check_all(records, homeworks)
         ways[f"first-{run}"] = score_way(first_version(records, homeworks), keys).model_dump()
-        score = score_way(joined(checked), keys)
-        ways[f"joined-{run}"] = score.model_dump()
-        if run == 1:
-            dump(APP / "patterns.json", app_data(homeworks, checked, score, records["c01"].model))
-        claims[run] = {p: [c.model_dump(mode="json") for c in cs] for p, cs in checked.items()}
+        for way, everywhere in (("joined", False), ("everywhere", True)):
+            checked = check_all(records, homeworks, everywhere)
+            score = score_way(joined(checked), keys)
+            ways[f"{way}-{run}"] = score.model_dump()
+            claims[f"{way}-{run}"] = {p: [c.model_dump(mode="json") for c in cs] for p, cs in checked.items()}
+            if run == 1 and everywhere:
+                dump(APP / "patterns.json", app_data(homeworks, checked, score, records["c01"].model))
     out = {
         "marks": marks,
         "single_homework": single_homework(homeworks, keys),

@@ -1,0 +1,24 @@
+{
+ "record": "r171",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Leaves whole questions blank, mostly long last ones",
+   "text": "Ten answers are blank, across all the subjects. Eight are the long last question of a homework, and the other two are question 5.",
+   "mistakes": ["blank"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q6", "note": "Last, 6-mark question is blank."},
+    {"subject": "physics", "question_id": "q6", "note": "Last, 6-mark question is blank."},
+    {"subject": "chemistry", "question_id": "q5", "note": "Question 5 is blank."},
+    {"subject": "biology", "question_id": "q6", "note": "Last, 6-mark question is blank."},
+    {"subject": "history", "question_id": "q6", "note": "Last, 6-mark question is blank."},
+    {"subject": "geography", "question_id": "q6", "note": "Last, 6-mark question is blank."},
+    {"subject": "religious-studies", "question_id": "q6", "note": "Last, 5-mark question is blank."},
+    {"subject": "french", "question_id": "q5", "note": "Translation in question 5 is blank."},
+    {"subject": "spanish", "question_id": "q6", "note": "Last, 6-mark question is blank."},
+    {"subject": "computer-science", "question_id": "q6", "note": "Last, 6-mark question is blank."}
+   ],
+   "try_next": "Ask for the last question to be started first, with one line for its first part."
+  }
+ ]
+}

@@ -63,7 +63,7 @@ export function App({ homeworks }: { homeworks: TwoHomeworks }) {
         )}
         {overview ? <TenScreen /> : profile ? <ProfileScreen homeworks={homeworks} /> : exercise ? <CatchScreen questions={model.questions} /> : test ? <HardScreen questions={model.questions} /> : pupil ? <PupilApp /> : <TeacherApp />}
         <footer className="row between muted" style={{ borderTop: '1px solid var(--line)', paddingTop: 14, fontSize: 14 }}>
-          <span className="credit">{model.results.meta.source === 'claude' ? `Marks come from ${model.results.meta.runs} saved run${model.results.meta.runs === 1 ? '' : 's'} of ${model.results.meta.model}.` : 'Sample marks for development.'} Your changes stay in this browser tab. {linked(overview ? 'The questions are our own.' : profile ? model.results.assignment.credit.replace('maths units', 'maths and science units') : model.results.assignment.credit)}</span>
+          <span className="credit">{model.results.meta.source === 'claude' ? `Marks come from ${overview ? 1 : model.results.meta.runs} saved run${overview || model.results.meta.runs === 1 ? '' : 's'} of ${model.results.meta.model}.` : 'Sample marks for development.'} Your changes stay in this browser tab. {linked(overview ? 'The questions are our own.' : profile ? model.results.assignment.credit.replace('maths units', 'maths and science units') : model.results.assignment.credit)}</span>
           <button className="btn" onClick={() => { reset(); window.location.hash = href('teacher'); }}>Start the demo again</button>
         </footer>
       </main>
