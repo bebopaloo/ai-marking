@@ -5,7 +5,8 @@ answers of each kind. The agent does not know the pupils or the patterns. Code t
 pupils, so that each pattern has the planned number of examples, and it writes the answer key.
 
 Homework 2 and 3 are harder: less clear answers and messier writing. A homework has a name such as `french`
-(homework 1), `french-2` or `french-3`.
+(homework 1), `french-2` or `french-3`. Homework 4 belongs to a second class, with 12 other pupils
+and other patterns. Some of these patterns have no name in the marker's list.
 
 Run: uv run python -m marking.ten_subjects check|build|prepare|collect|results ...
 """
@@ -49,7 +50,9 @@ APP = ROOT / "web" / "public" / "data" / "ten"
 NAMES = ROOT / "skills" / "names-any-subject" / "NAMES.md"
 SEED = 2044
 LINE = 25.5  # The width of a line of writing in digit heights, as in the science homework.
-ROUNDS = (1, 2, 3)
+ROUNDS = (1, 2, 3)  # The homeworks of the first class.
+NEW = 4  # The homework of the second class.
+EVERY = (*ROUNDS, NEW)
 SECONDS = 12  # Wrong answers with two kinds of mistake that each harder homework needs.
 
 SUBJECTS = {
@@ -90,6 +93,11 @@ BLANKS = ("q5", "q6")
 PUPILS = [
     "Aisha Bello", "Callum Reid", "Daisy Fenn", "Ethan Obi", "Freya Lang", "Gabriel Costa",
     "Holly Marsh", "Isaac Green", "Jaya Patel", "Kieran Walsh", "Lola Nowak", "Marcus Hill",
+]  # fmt: skip
+
+NEW_PUPILS = [
+    "Nadia Karim", "Owen Price", "Priya Shah", "Quinn Daly", "Ruby Stone", "Samir Haddad",
+    "Tessa Moore", "Umar Khan", "Violet Chan", "Will Baxter", "Yara Aziz", "Zach Turner",
 ]  # fmt: skip
 
 TEACHERS = {
@@ -134,6 +142,11 @@ class Prescribed(Model):
     text: str
     subjects: list[str]
     examples: int
+    habit: str | None = Field(None, description="Our own name, for a pattern that the list does not name")
+
+    @property
+    def what(self) -> str:
+        return self.habit or self.kind.value
 
 
 PRESCRIBED = [
@@ -153,16 +166,57 @@ PRESCRIBED = [
     )
 ]
 
+NUMBERS = ["maths", "physics", "chemistry", "biology", "geography"]
+# The kinds of mistake that the list does not name, and the subjects where they are possible.
+HABITS = {
+    "example": list(SUBJECTS),
+    "echo": list(SUBJECTS),
+    "always": list(SUBJECTS),
+    "everyday": [s for s in SUBJECTS if s not in LANGUAGES],
+    "power_of_ten": [*NUMBERS, "computer-science"],
+}
+WORKING = ["maths", "physics", "chemistry", "computer-science"]
+NEW_PRESCRIBED = [
+    Prescribed(pupil_id=f"c{n}", kind=kind, habit=habit, text=text, subjects=subjects, examples=examples)
+    for n, (kind, habit, text, subjects, examples) in enumerate(
+        [
+            (Theme.UNIT, None, "Leaves out the unit, or gives a wrong one", NUMBERS, 8),
+            (Theme.NO_WORKING, None, "Gives the answer with no working", WORKING, 8),
+            (Theme.LANGUAGE, None, "Wrong gender, agreement or spelling in French and Spanish", LANGUAGES, 6),
+            *(
+                (Theme.OTHER, habit, text, HABITS[habit], examples)
+                for habit, text, examples in [
+                    ("example", "Gives an example in place of the meaning or the rule", 10),
+                    ("echo", "Says the question again in place of an answer", 10),
+                    ("always", "Says 'all', 'always' or 'never' where there is a limit", 10),
+                    ("everyday", "Uses the everyday meaning of a subject word", 8),
+                    ("power_of_ten", "Is wrong by a power of ten", 8),
+                ]
+            ),
+        ],
+        13,
+    )
+]
+
+
+def prescribed_in(homework: int = 1) -> list[Prescribed]:
+    return NEW_PRESCRIBED if homework == NEW else PRESCRIBED
+
 
 # Drafts
 
 
 class Wrong(Model):
     kind: Theme
+    habit: str | None = Field(None, description="Our own name, if the list does not name this mistake")
     text: str
     awarded: list[str]
     second: Theme | None = Field(None, description="Another kind of mistake in the same answer")
     also: list[int] = Field(default_factory=list, description="Other marks that a fair marker could give")
+
+    @property
+    def what(self) -> str:
+        return self.habit or self.kind.value
 
 
 class Texts(Model):
@@ -177,14 +231,21 @@ class Draft(Model):
     answers: dict[str, Texts]
 
 
-def kinds_needed(subject: str) -> dict[Theme, int]:
+def kinds_needed(subject: str, homework: int = 1) -> dict[str, int]:
     """In how many of the six questions each kind of mistake must be possible."""
+    if homework == NEW:
+        listed = [k.value for k in WRITTEN] + [
+            p.what for p in NEW_PRESCRIBED if not p.habit and subject in p.subjects
+        ]
+        return dict.fromkeys([*listed, *(h for h, where in HABITS.items() if subject in where)], 2) | {
+            "idea": 5
+        }
     need = dict.fromkeys(WRITTEN, 3) | {Theme.IDEA: 6}
     if subject == "maths":
         need[Theme.SIGN] = 4
     if subject in LANGUAGES:
         need |= {Theme.VERB_FORM: 4, Theme.LANGUAGE: 3}
-    return need
+    return {k.value: n for k, n in need.items()}
 
 
 def draft_faults(draft: Draft, name: str) -> list[str]:
@@ -223,7 +284,9 @@ def draft_faults(draft: Draft, name: str) -> list[str]:
         if any("¦" in t for t in texts.correct):
             faults.append(f"{q.id}: a correct answer has the sign ¦")
         for w in texts.wrong:
-            name = f"{q.id} {w.kind.value}"
+            name = f"{q.id} {w.what}"
+            if w.habit and (homework != NEW or subject not in HABITS.get(w.habit, [])):
+                faults.append(f"{name}: this subject has no such habit")
             if not set(w.awarded) < codes or len(set(w.awarded)) != len(w.awarded):
                 faults.append(
                     f"{name}: awarded must hold codes of the scheme, and at least one must be missing"
@@ -234,12 +297,12 @@ def draft_faults(draft: Draft, name: str) -> list[str]:
                 faults.append(f"{name}: second must be another kind, and not blank")
             if w.kind == Theme.BLANK or not w.text.strip():
                 faults.append(f"{name}: do not write blank answers")
-        possible.update({w.kind for w in texts.wrong})
-    for kind, least in kinds_needed(subject).items():
+        possible.update({w.what for w in texts.wrong})
+    for kind, least in kinds_needed(subject, homework).items():
         if possible[kind] < least:
-            faults.append(f"{kind.value}: possible in {possible[kind]} questions, but it needs {least}")
+            faults.append(f"{kind}: possible in {possible[kind]} questions, but it needs {least}")
     both = sum(w.second is not None for texts in draft.answers.values() for w in texts.wrong)
-    if homework > 1 and both < SECONDS:
+    if homework in (2, 3) and both < SECONDS:
         faults.append(f"{both} wrong answers have a second kind of mistake, but the homework needs {SECONDS}")
     return faults
 
@@ -251,63 +314,67 @@ def load_draft(name: str) -> Draft:
 # The class
 
 
-def pupils() -> list[Pupil]:
-    return [Pupil(id=f"c{n:02}", name=name) for n, name in enumerate(PUPILS, 1)]
+def pupils(homework: int = 1) -> list[Pupil]:
+    names, first = (NEW_PUPILS, len(PUPILS) + 1) if homework == NEW else (PUPILS, 1)
+    return [Pupil(id=f"c{n:02}", name=name) for n, name in enumerate(names, first)]
 
 
-LEVELS = {1: (1, 2), 2: (3, 3), 3: (3, 4)}  # How messy the writing is, for the odd and the even pupils.
+# How messy the writing is, for the odd and the even pupils.
+LEVELS = {1: (1, 2), 2: (3, 3), 3: (3, 4), NEW: (3, 3)}
 
 
 def writers(homework: int = 1) -> list[Writer]:
     """Homework 1 is neat. Homework 2 is untidy, and homework 3 is untidy or messy."""
     levels = LEVELS[homework]
     return [
-        Writer(pupil_id=p.id, hand=f"ten-{p.id}", legibility=levels[n % 2]) for n, p in enumerate(pupils())
+        Writer(pupil_id=p.id, hand=f"ten-{p.id}", legibility=levels[n % 2])
+        for n, p in enumerate(pupils(homework))
     ]
 
 
 Slot = tuple[str, str]  # A subject and a question.
 
 
-def plan_kinds(drafts: dict[str, Draft], homework: int = 1) -> dict[str, dict[Slot, Theme]]:
+def plan_kinds(drafts: dict[str, Draft], homework: int = 1) -> dict[str, dict[Slot, str]]:
     """Which mistake each pupil makes, and where. Prescribed examples first, then ordinary mistakes."""
-    can: dict[Slot, set[Theme]] = {
-        (s, q): {w.kind for w in texts.wrong} | ({Theme.BLANK} if q in BLANKS else set())
+    can: dict[Slot, set[str]] = {
+        (s, q): {w.what for w in texts.wrong} | ({"blank"} if q in BLANKS else set())
         for s, d in drafts.items()
         for q, texts in d.answers.items()
     }
-    prescribed = {p.pupil_id: p for p in PRESCRIBED}
-    planned: dict[str, dict[Slot, Theme]] = {}
-    for pupil in pupils():
+    prescribed = {p.pupil_id: p for p in prescribed_in(homework)}
+    planned: dict[str, dict[Slot, str]] = {}
+    for pupil in pupils(homework):
         rng = random.Random(f"{SEED}-{homework}-{pupil.id}")
-        mine: dict[Slot, Theme] = {}
+        mine: dict[Slot, str] = {}
         pattern = prescribed.get(pupil.id)
         if pattern:
             by_subject = {
                 s: rng.sample(slots, len(slots))
                 for s in pattern.subjects
-                if (slots := sorted(k for k, kinds in can.items() if k[0] == s and pattern.kind in kinds))
+                if (slots := sorted(k for k, kinds in can.items() if k[0] == s and pattern.what in kinds))
             }
             # Deal the examples to the subjects in turn, so that no homework holds the whole pattern.
             order = rng.sample(sorted(by_subject), len(by_subject))
             while len(mine) < pattern.examples:
                 left = [s for s in order if by_subject[s]]
                 if not left:
-                    raise ValueError(f"{pupil.id}: too few questions allow {pattern.kind.value}")
+                    raise ValueError(f"{pupil.id}: too few questions allow {pattern.what}")
                 for s in left[: pattern.examples - len(mine)]:
-                    mine[s, by_subject[s].pop()[1]] = pattern.kind
+                    mine[s, by_subject[s].pop()[1]] = pattern.what
         rate = 0.2 if pattern else 0.3
         for slot, kinds in sorted(can.items()):
             if slot in mine or rng.random() >= rate:
                 continue
-            weights = {k: {Theme.IDEA: 2.0, Theme.BLANK: 0.5}.get(k, 1.0) for k in sorted(kinds)}
+            usual = {"idea": 2.0, "blank": 0.5} | dict.fromkeys(HABITS, 0.5)
+            weights = {k: usual.get(k, 1.0) for k in sorted(kinds)}
             mine[slot] = rng.choices(list(weights), list(weights.values()))[0]
         planned[pupil.id] = mine
     return planned
 
 
-def is_example(pattern: Prescribed, slot: Slot, kind: Theme | None) -> bool:
-    return kind == pattern.kind and slot[0] in pattern.subjects
+def is_example(pattern: Prescribed, slot: Slot, what: str | None) -> bool:
+    return what == pattern.what and slot[0] in pattern.subjects
 
 
 def wrap(text: str, hand: Hand) -> tuple[list[str], int | None]:
@@ -330,7 +397,7 @@ def wrap(text: str, hand: Hand) -> tuple[list[str], int | None]:
 
 
 def build_subject(
-    subject: str, draft: Draft, planned: dict[str, dict[Slot, Theme]], homework: int = 1
+    subject: str, draft: Draft, planned: dict[str, dict[Slot, str]], homework: int = 1
 ) -> tuple[list[PupilAnswer], AnswerKey]:
     hands = {w.pupil_id: make_hand(w.hand, w.legibility) for w in writers(homework)}
     answers, entries = [], []
@@ -338,15 +405,17 @@ def build_subject(
         texts = draft.answers[q.id]
         order = random.Random(f"{SEED}-{name_of(subject, homework)}-{q.id}")
         right = order.sample(texts.correct, len(texts.correct))
-        for n, pupil in enumerate(pupils()):
-            kind = planned[pupil.id].get((subject, q.id))
+        for n, pupil in enumerate(pupils(homework)):
+            what = planned[pupil.id].get((subject, q.id))
+            kind, habit = Theme.BLANK if what == "blank" else None, None
             lines: list[str] = []
             error, awarded, also, second = None, [], [], None
-            if kind is None:
+            if what is None:
                 lines, _ = wrap(right[n % len(right)], hands[pupil.id])
                 awarded = [p.code for p in q.scheme]
-            elif kind != Theme.BLANK:
-                wrong = order.choice([w for w in texts.wrong if w.kind == kind])
+            elif what != "blank":
+                wrong = order.choice([w for w in texts.wrong if w.what == what])
+                kind, habit = wrong.kind, wrong.habit
                 lines, error = wrap(wrong.text, hands[pupil.id])
                 awarded, also, second = wrong.awarded, wrong.also, wrong.second
             answers.append(PupilAnswer(pupil_id=pupil.id, question_id=q.id, lines=lines))
@@ -357,6 +426,7 @@ def build_subject(
                     expected_marks=len(awarded),
                     theme=kind,
                     second=second,
+                    habit=habit,
                     error_line=error,
                     accepted_marks=also,
                     expected_points=awarded if q.marks >= LONG_MARKS else None,
@@ -367,11 +437,11 @@ def build_subject(
             pupil_id=p.pupil_id,
             text=p.text,
             question_ids=[
-                q for (s, q), kind in sorted(planned[p.pupil_id].items())
-                if s == subject and is_example(p, (s, q), kind)
+                q for (s, q), what in sorted(planned[p.pupil_id].items())
+                if s == subject and is_example(p, (s, q), what)
             ],
         )
-        for p in PRESCRIBED
+        for p in prescribed_in(homework)
         if subject in p.subjects
     ]  # fmt: skip
     return answers, AnswerKey(entries=entries, patterns=patterns)
@@ -387,10 +457,11 @@ def folder(name: str) -> Path:
 
 
 def assignment_of(subject: str, draft: Draft, homework: int = 1) -> Assignment:
+    group = "9S" if homework == NEW else "9T"
     return draft.assignment.model_copy(
         update={
             "id": f"ten-{subject}-{homework}",
-            "class_name": f"9T {SUBJECTS[subject]}" if len(SUBJECTS[subject]) < 10 else "9T",
+            "class_name": f"{group} {SUBJECTS[subject]}" if len(SUBJECTS[subject]) < 10 else group,
             "teacher": TEACHERS[subject],
             "credit": CREDIT,
         }
@@ -403,7 +474,10 @@ def build(homework: int = 1) -> None:
     if faults := [f"{s}: {f}" for s, d in drafts.items() for f in draft_faults(d, name_of(s, homework))]:
         raise ValueError("\n".join(faults))
     planned = plan_kinds(drafts, homework)
-    dump(DATA / "pupils.json", [p.model_dump(mode="json") for p in pupils()])
+    dump(
+        DATA / ("pupils-4.json" if homework == NEW else "pupils.json"),
+        [p.model_dump(mode="json") for p in pupils(homework)],
+    )
     dump(
         DATA / f"{name_of('writers', homework)}.json", [w.model_dump(mode="json") for w in writers(homework)]
     )
@@ -421,7 +495,7 @@ def build(homework: int = 1) -> None:
 
 def draw(job: tuple[str, Assignment, list[PupilAnswer], list[Writer]]) -> None:
     name, assignment, answers, hands = job
-    pages.render_pages(assignment, pupils(), answers, hands, folder(name) / "pages")
+    pages.render_pages(assignment, pupils(split_name(name)[1]), answers, hands, folder(name) / "pages")
     pages.crop_answers(folder(name) / "pages", APP / name, width=720, quality=70)
 
 
@@ -455,9 +529,9 @@ def prepare(jobs: Path, rounds: Iterable[int] = (1,), run: int = 1, size: int = 
     if jobs.exists() and any(jobs.iterdir()):
         raise ValueError(f"{jobs} is not empty")
     rng, out = random.Random(f"{SEED}-jobs-{run}"), []
-    ids = [p.id for p in pupils()]
     groups = []
     for name in names_in(rounds):
+        ids = [p.id for p in pupils(split_name(name)[1])]
         order = rng.sample(ids, len(ids))
         groups += [(name, order[i : i + size]) for i in range(0, len(order), size)]
     for number, (name, group) in enumerate(groups, 1):
@@ -599,7 +673,7 @@ def results_of(name: str) -> Results:
     boxes = TypeAdapter(list[AnswerBox]).validate_json((folder(name) / "pages" / "boxes.json").read_bytes())
     built = results.build_results(
         Assignment.model_validate_json((folder(name) / "assignment.json").read_bytes()),
-        pupils(),
+        pupils(split_name(name)[1]),
         results.load_runs(folder(name) / "runs"),
         boxes,
         APP / name / "crops",
@@ -618,15 +692,15 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
     check = commands.add_parser("check", help="check one draft")
-    check.add_argument("name", choices=names_in(ROUNDS))
+    check.add_argument("name", choices=names_in(EVERY))
     check.add_argument("file", type=Path)
     build_parser = commands.add_parser("build", help="make the answers, keys and pages from the drafts")
-    build_parser.add_argument("--homework", type=int, nargs="+", choices=ROUNDS, default=ROUNDS)
+    build_parser.add_argument("--homework", type=int, nargs="+", choices=EVERY, default=EVERY)
     for name in ("prepare", "collect", "prepare-key-check", "compare-key"):
         sub = commands.add_parser(name)
         sub.add_argument("--jobs", type=Path, required=True)
         if name != "collect":
-            sub.add_argument("--homework", type=int, nargs="+", choices=ROUNDS, required=True)
+            sub.add_argument("--homework", type=int, nargs="+", choices=EVERY, required=True)
     commands.add_parser("results", help="write the files for the app")
     args = parser.parse_args(argv)
     if args.command == "check":
@@ -654,7 +728,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Saved {len(report) - bad} of {len(report)} papers")
         return 1 if bad else 0
     else:
-        for name in names_in(ROUNDS):
+        for name in names_in(EVERY):
             if not (folder(name) / "runs").exists():
                 continue
             (APP / f"{name}.json").write_text(results_of(name).model_dump_json(indent=1) + "\n")

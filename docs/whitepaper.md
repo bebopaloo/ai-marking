@@ -104,6 +104,7 @@ The subjects are maths, physics, chemistry, biology, history, geography, religio
 | Planned name for the mistake | 204 of 215 | 196 of 212 | 209 of 223 | 609 of 650 (94%) |
 | Prescribed patterns found | 8 of 8 | 8 of 8 | 8 of 8 | 8 of 8 |
 | Other pupils with a claim | 0 of 4 | 1 of 4 | 0 of 4 | 1 of 4 |
+| Claims that the pupil's work supports | 8 of 8 | 9 of 9 | 8 of 8 | 9 of 9 |
 
 The rule for a claim did not change after homework 1. We fixed three pass rules before homework 2 and 3. At least 90% of the marks agree, and at most 2% are wrong with no flag. At least seven of the eight patterns appear. At most one of the four other pupils gets a claim. All three rules pass, for each homework and for all three together.
 
@@ -124,7 +125,7 @@ The rule for a claim did not change after homework 1. We fixed three pass rules 
 
 **Every wrong mark is a reading error.** In all 18 cases the marker misread the handwriting, and then applied the scheme correctly. Eight of the 18 went to the teacher, because the marker said that it could not read the page. The other ten did not. In three of these ten, the marker read the word that it expected: the pupil wrote "good shops", and the marker read "good schools". So it hid the pupil's slip. In the other seven, it misread one small sign or letter, such as an accent, and took a mark away. Six of these seven are in French and Spanish.
 
-**One claim is false.** One pupil with no pattern gets the claim "Puts paired things the wrong way round". Code gave the ordinary mistakes to the pupils by chance, and this pupil got nine of that kind in homework 2. The claim describes the answers correctly, and a teacher would see the same. But the pupil has no such habit. The claim stays when we add the other homeworks, although homework 3 alone does not show it. So a claim needs a date, and a check against later work.
+**The AI also found a pattern that we did not plan.** One of the four other pupils gets the claim "Puts paired things the wrong way round". We planned nothing for this pupil. But code gives the ordinary mistakes by chance, and this pupil got nine of that kind in homework 2. The claim is correct: 14 of the 15 answers that it cites hold the mistake. A teacher would want to know. We cannot say if a pattern like this will last. Homework 3 alone does not show it. So a claim needs a date, and a check against later work.
 
 **Claude and code do better together.** We compared three ways to decide, on the same marks. Each cell shows the patterns found, and then the other pupils with a claim.
 
@@ -133,6 +134,8 @@ The rule for a claim did not change after homework 1. We fixed three pass rules 
 | Claude picks, with three examples | 8 of 8, 3 of 4 | 8 of 8, 2 of 4 | 8 of 8, 4 of 4 | 8 of 8, 4 of 4 |
 | The rule for two subjects: code picks | 7 of 8, 1 of 4 | 7 of 8, 3 of 4 | 7 of 8, 2 of 4 | 7 of 8, 4 of 4 |
 | Claude proposes, code compares with the class | 8 of 8, 0 of 4 | 8 of 8, 1 of 4 | 8 of 8, 0 of 4 | 8 of 8, 1 of 4 |
+
+By the key, the pupil's work supports every claim of the last way. A claim has support if at least three quarters of its cited answers hold the mistake that it names. We added this measure after the result.
 
 **We corrected the rule once, after homework 1.** The first version compared a pupil with the class only in the subjects that Claude cited, where the mistake is by definition present. It gave a claim to three of the four other pupils, and so one of our first pass rules failed. The corrected rule compares all ten subjects. Homework 2 and 3 are the test of that correction on new work, and it holds.
 

@@ -1033,10 +1033,49 @@ In the fifth (`maths-3` question 6) two marks are fair, so the key accepts both.
 | Other pupils with a claim | 1 of 4 (c10) | 0 of 4 | 1 of 4 (c10) |
 
 - All 18 wrong marks are reading errors. In three of the ten with no flag, the marker read the word that it expected. Six of the other seven are in French and Spanish.
-- c10 got nine "wrong way round" mistakes by chance in homework 2. The claim fits the answers, but the pupil has no such habit.
+- c10 got nine "wrong way round" mistakes by chance in homework 2. The claim is genuine (14 of the 15 cited answers hold the mistake), but we did not plan it. Tim corrected our first text, which called it false.
 - Margins: the weakest prescribed pattern scores 5.42 (c01, homework 2). The strongest claim that the rule removed scores 4.39 (c12, all three). The limit is 4.6.
 - The claims cite 217 of 230 planned examples, and four other answers.
 - Agents: 40 markers and 14 searches, all Sonnet. No agent opened a key. About half saved cuts or text views outside their folder.
+
+### A new class with new patterns (mark-46), fixed before the first run
+
+Tim chose: "New class with other patterns, some not in our list of names. The rule stays fixed." This tests the largest gap: until now, the
+names list held every prescribed pattern.
+
+- **A second class, 9S:** 12 new pupils (c13 to c24), ten subjects, one new homework in each (`french-4` and so on). Six questions, untidy writing (level 3),
+  and less clear answers, as in homework 2.
+- **Eight new patterns.** No pattern comes from the first class. Three have a name in the list. Five have none, so the marker must use a near name, or `other`.
+
+| Pupil | Pattern | Name in the list | Where | Examples |
+|---|---|---|---|---|
+| c13 | Leaves out the unit, or gives a wrong one | `unit` | maths, physics, chemistry, biology, geography | 8 |
+| c14 | Gives the answer with no working | `no_working` | maths, physics, chemistry, computer science | 8 |
+| c15 | Wrong gender, agreement or spelling | `language` | French, Spanish | 6 |
+| c16 | Gives an example in place of the meaning or the rule | none | all ten | 10 |
+| c17 | Says the question again in place of an answer | none | all ten | 10 |
+| c18 | Says "all", "always" or "never" where there is a limit | none | all ten | 10 |
+| c19 | Uses the everyday meaning of a subject word | none | the eight that are not languages | 8 |
+| c20 | Is wrong by a power of ten | none | maths, physics, chemistry, biology, geography, computer science | 8 |
+| c21 to c24 | Nothing planned | - | - | 0 |
+
+- Everybody also makes ordinary mistakes by chance, of the old and the new kinds. So a pupil with nothing planned can get a real pattern.
+- **The key** holds the nearest name in the list and, for the five, a private name for the habit. No agent that marks or searches sees it.
+- **Writers, key check and marking** as for homework 2: Sonnet writes, Opus marks the typed answers without the key, Sonnet marks the pages in one run.
+- **The search** does not change: same instructions, same names, same rule (`everywhere`) and limit (4.6). Two runs. Run 1 counts.
+- **A pattern is found** if a claim that the rule keeps cites at least three planned examples, these are at least half of its cited answers, the subjects are right,
+  **and** the words say the planned pattern. An Opus judge decides the last part. It sees the words of each claim, with no pupil and no evidence, and a list of
+  16 patterns (these eight, and the eight of the first class). It picks one, or none.
+- **A claim is genuine** if the pupil's work supports it, planned or not. A second Opus judge reads each cited answer as the pupil wrote it, and says if it shows
+  the claim. A claim needs three such answers, and three quarters of all that it cites.
+- We also report what Claude proposes before the rule. The difference shows what the rule loses when a habit has no name.
+- **Pass rules:**
+  1. Marks: at least 90% agree with the key, and at most 2% are wrong with no flag.
+  2. Patterns with a name: 3 of 3 found.
+  3. Patterns with no name: at least 4 of 5 found.
+  4. Claims: at most one claim that the rule keeps has no support in the pupil's work.
+- **Known limits:** one homework in each subject. Claude writes the answers, and the writers know the kinds of mistake (not the pupils or the plan). The app copies Tim's last
+  message into each agent. It says that patterns can be planned or not, and it names none of the new ones.
 
 ## Later
 

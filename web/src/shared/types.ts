@@ -77,6 +77,6 @@ export interface TenCount { answers: number; right: number; flagged: number; mis
 export interface TenPupil { id: string; name: string; planned: string | null; planned_kind: Theme | null; found: boolean; claims: TenClaim[]; answers: TenAnswer[] }
 export interface TenData {
   model: string; names: Record<string, string>; pupils: TenPupil[];
-  checks: (TenCount & { label: string; found: number; planned: number; others_with_claim: number; others: number })[];
+  checks: (TenCount & { label: string; found: number; planned: number; others_with_claim: number; others: number; claims: number; supported: number })[];
   subjects: { id: TenSubject; name: string; homeworks: (TenCount & { id: TenHomework })[] }[];
 }

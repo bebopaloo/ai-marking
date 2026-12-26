@@ -16,7 +16,7 @@ test('the results say what we planned and what the AI found', async ({ page }) =
   await expect(page.getByText(/^Marks come from 1 saved run of/)).toBeVisible();
   for (const p of data.pupils) {
     const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: p.name }) });
-    await expect(row).toContainText(p.planned ?? 'No pattern');
+    await expect(row).toContainText(p.planned ?? 'Nothing');
     for (const c of p.claims) await expect(row).toContainText(c.title);
   }
   const checks = page.getByRole('region', { name: 'Three homeworks, from easy to hard' });

@@ -28,20 +28,20 @@ export function Overview({ data }: { data: TenData }) {
       <Heading sub={`${data.pupils.length} invented pupils, ten subjects and three homeworks in each subject. We gave ${all.planned} pupils a pattern. The AI did not know which.`}>Ten subjects, one view of each pupil</Heading>
       <div className="ten-facts">
         <p className="card"><strong className="display">{all.found} of {all.planned}</strong> planned patterns found</p>
-        <p className="card"><strong className="display">{all.others_with_claim} of {all.others}</strong> other pupils with a claim</p>
+        <p className="card"><strong className="display">{all.supported} of {all.claims}</strong> claims that the pupil's work supports</p>
         <p className="card"><strong className="display">{all.right.toLocaleString('en-GB')} of {all.answers.toLocaleString('en-GB')}</strong> marks agree with the key</p>
       </div>
       <section className="card" aria-labelledby="ten-checks">
         <h2 id="ten-checks">Three homeworks, from easy to hard</h2>
         <p className="muted">Homework 1 has clear answers and neat writing. Homework 2 has less clear answers and untidy writing. In homework 3, half of the pupils also have messy writing.</p>
         <div className="ten-scroll"><table>
-          <thead><tr><th scope="col">Work that the AI read</th><th scope="col">Patterns found</th><th scope="col">Other pupils with a claim</th><th scope="col">Marks that agree</th><th scope="col">Sent to the teacher</th><th scope="col">Wrong, not sent</th></tr></thead>
+          <thead><tr><th scope="col">Work that the AI read</th><th scope="col">Patterns found</th><th scope="col">Claims that the work supports</th><th scope="col">Marks that agree</th><th scope="col">Sent to the teacher</th><th scope="col">Wrong, not sent</th></tr></thead>
           <tbody>{data.checks.map((c) => (
-            <tr key={c.label}><th scope="row">{c.label}</th><td>{c.found} of {c.planned}</td><td>{c.others_with_claim} of {c.others}</td><td>{c.right} of {c.answers}</td><td>{c.flagged}</td><td>{c.missed}</td></tr>
+            <tr key={c.label}><th scope="row">{c.label}</th><td>{c.found} of {c.planned}</td><td>{c.supported} of {c.claims}</td><td>{c.right} of {c.answers}</td><td>{c.flagged}</td><td>{c.missed}</td></tr>
           ))}</tbody>
         </table></div>
         <p>The AI misread the handwriting in all {all.missed} answers that have a wrong mark and did not go to the teacher. In three of them it read the word that it expected, and did not see the pupil's slip.</p>
-        <p>The rule for a claim did not change after homework 1. One pupil with no planned pattern gets a claim, because chance gave that pupil nine mistakes of one kind in homework 2.</p>
+        <p>The rule for a claim did not change after homework 1. The AI also found one real pattern that we did not plan: by chance, one more pupil got many mistakes of one kind.</p>
       </section>
       <div className="columns">
         <section className="card ten-half" aria-labelledby="ten-planned">
@@ -51,7 +51,7 @@ export function Overview({ data }: { data: TenData }) {
             <tbody>{data.pupils.map((p) => (
               <tr key={p.id}>
                 <th scope="row"><a href={`#/ten/patterns/${p.id}`}>{p.name}</a></th>
-                <td>{p.planned ?? <span className="muted">No pattern</span>}</td>
+                <td>{p.planned ?? <span className="muted">Nothing</span>}</td>
                 <td>{p.claims.length ? p.claims.map((c) => <div key={c.title}>{c.title} <span className="muted">({where(c.subjects)})</span></div>) : <span className="muted">No claim</span>}</td>
               </tr>
             ))}</tbody>
@@ -90,7 +90,7 @@ function Patterns({ data, asked }: { data: TenData; asked?: string }) {
           {pupil.claims.length === 0 && <p className="card">There is no claim about this pupil. The mistakes are of many kinds, and no kind stands out from the class.</p>}
           {pupil.claims.map((c, i) => <Claim key={c.title} claim={c} pupil={pupil} mark={i + 1} />)}
           <Grid pupil={pupil} data={data} />
-          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.` : pupil.claims.length ? 'No pattern. The code gives ordinary mistakes by chance, and this pupil got one kind many times. So the claim fits the answers, but we count it as a false claim.' : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
+          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.` : pupil.claims.length ? 'We planned no pattern. The code gives ordinary mistakes by chance, and this pupil got one kind many times. So the AI found a real pattern that we did not plan.' : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
         </section>
       </div>
     </div>

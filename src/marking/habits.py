@@ -350,6 +350,14 @@ def matches(pattern: Prescribed, claim: Claim, key: dict[Place, KeyEntry]) -> bo
     )
 
 
+def is_supported(habit: Habit, key: dict[Place, KeyEntry]) -> bool:
+    """The pupil's work holds the habit, planned or not. By the key, three quarters of the cited answers
+    have a mistake that the claim names, and at least three do."""
+    entries = [key[c.subject, c.question_id] for c in habit.evidence]
+    good = sum(bool({e.theme, e.second} & set(habit.mistakes)) for e in entries)
+    return good >= MIN_EVIDENCE and 4 * good >= 3 * len(entries)
+
+
 class WayScore(Model):
     found: list[str] = Field(description="Pupils whose prescribed pattern the way finds")
     others_with_claim: list[str] = Field(description="Pupils with no prescribed pattern who get a claim")
@@ -434,8 +442,18 @@ def total_row(rows: Iterable[dict[str, int]]) -> dict[str, int]:
     return dict(out)
 
 
+def support(checked: dict[str, list[Checked]], keys: dict[str, dict[Place, KeyEntry]]) -> dict[str, int]:
+    """How many of the claims that code keeps have the support of the pupil's work."""
+    kept = [(p, c.habit) for p, cs in checked.items() for c in cs if not c.faults]
+    return {"claims": len(kept), "supported": sum(is_supported(h, keys[p]) for p, h in kept)}
+
+
 def app_data(
-    homeworks: Homeworks, checked: dict[str, list[Checked]], scores: dict[str, WayScore], model: str
+    homeworks: Homeworks,
+    checked: dict[str, list[Checked]],
+    scores: dict[str, WayScore],
+    supports: dict[str, dict[str, int]],
+    model: str,
 ) -> dict:
     """What the app shows. The class is invented, so the app may also say what we planned."""
     prescribed, rows = {p.pupil_id: p for p in PRESCRIBED}, mark_rows(homeworks)
@@ -451,6 +469,7 @@ def app_data(
                 "planned": len(PRESCRIBED),
                 "others_with_claim": len(score.others_with_claim),
                 "others": len(pupils()) - len(PRESCRIBED),
+                **supports[search],
                 **{k: total_row(rows[s] for s in names_in(SEARCHES[search]))[k] for k in shown},
             }
             for search, score in scores.items()
@@ -503,7 +522,7 @@ def app_data(
 
 def write_results() -> dict:
     """Scores each search. The first rule (`joined`) and the way of the first version stay for comparison."""
-    every, ways, claims, scores = load_homeworks(ROUNDS), {}, {}, {}
+    every, ways, claims, scores, supports = load_homeworks(ROUNDS), {}, {}, {}, {}
     alone = {}
     for n in ROUNDS:
         keys, homeworks = keys_by_pupil((n,)), load_homeworks((n,))
@@ -520,13 +539,15 @@ def write_results() -> dict:
             claims[f"{way}-{search}"] = {
                 p: [c.model_dump(mode="json") for c in cs] for p, cs in checked.items()
             }
+        supports[search] = support(checked, keys)
         if search != "run-2":
             scores[search] = score
-    dump(APP / "patterns.json", app_data(every, checked, scores, records["c01"].model))
+    dump(APP / "patterns.json", app_data(every, checked, scores, supports, records["c01"].model))
     out = {
         "marks": mark_rows(every),
         "single_homework": alone,
         "ways": ways,
+        "support": supports,
         "claims": claims,
     }
     dump(ROOT / "docs" / "ten-subjects-report.json", out)
@@ -552,7 +573,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if faults else 0
     else:
         out = write_results()
-        print(json.dumps({k: out[k] for k in ("marks", "single_homework", "ways")}, indent=1))
+        print(json.dumps({k: out[k] for k in ("marks", "single_homework", "ways", "support")}, indent=1))
     return 0
 
 
