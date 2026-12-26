@@ -16,6 +16,7 @@ from marking.contracts import (
     Tidiness,
 )
 from marking.results import THEMES, build_results, main
+from marking.ten_subjects import THEMES as TEN_THEMES
 from marking.tidy import EXAMPLE
 
 FIXTURES = Path(__file__).parent.parent / "fixtures"
@@ -67,7 +68,7 @@ def build(*runs, **kwargs):
 def test_theme_list_holds_the_one_in_the_fixture():
     fixture = Results.model_validate_json((FIXTURES / "results.json").read_text())
     assert THEMES[: len(fixture.themes)] == fixture.themes
-    assert {t.code for t in THEMES} == set(Theme)
+    assert {t.code for t in THEMES} | {t.code for t in TEN_THEMES} == set(Theme)
     assert THEMES[-1].code == "other"
 
 

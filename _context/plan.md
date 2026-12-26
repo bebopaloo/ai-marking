@@ -6,6 +6,8 @@ Do not add dates or time estimates.
 ## Now
 
 - Stage: the first build is complete and public. Stages 1 and 2 of the second build are complete on this computer, but not public (see "Second build").
+- Focus now: marks that follow the scheme, and prescribed patterns that the AI finds in one subject and across ten (see "Fourth build"). The statistical tests of mark-33 to mark-43 are finished.
+- Next: Tim decides on homework 2 and 3 for the ten subjects.
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -979,6 +981,22 @@ Tim chose the order: ten subjects with one homework each, then a report, then ho
 **The check of the keys (before the marking runs).** An Opus agent for each subject marked 388 typed answers and agreed with the key on 384 marks. By the
 text of the scheme, the key was wrong for two answers (maths q6, religious studies q3), and we corrected it. For two answers in physics, a second mark
 is also fair. In 378 answers the points and the name of the mistake were both the same. Most other names differ between a slip and a wrong idea. These keys stay fixed.
+
+### Ten subjects: results
+
+| Pass rule | Result | |
+|---|---|---|
+| Marks agree with the key: 95% overall, 90% in each subject | 720 of 720 | pass |
+| At least 7 of 8 patterns found (joined way) | 8 of 8 in both runs | pass |
+| At most 1 of the 4 other pupils gets a claim (joined way) | 3 of 4 in both runs | **fail** |
+
+- The marker gave the planned name for 204 of 215 mistakes. From one homework alone, it reported the patterns of c07 and c08.
+- First version (Claude picks): 8 of 8 patterns, 3 of 4 other pupils. Rule in the app before (code picks): 7 of 8, 1 of 4.
+- **Added after the result:** the joined way compared the pupil with the class only in the subjects that Claude cited. That is unfair to the pupil, because
+  Claude cites the subjects where the mistake is. With all ten subjects in the comparison, both runs find 8 of 8 and give no claim to the other 4.
+  The lowest score of a prescribed pattern is 5.7, the highest score of another pupil is 2.1, and the limit is 4.6.
+- The app uses the corrected rule and says so on the results screen. **Homework 2 and 3 must test it. Do not change the rule before that.**
+- Files: `docs/ten-subjects-report.json`, `data/ten/`, and the screens at `#/ten`.
 
 ## Later
 

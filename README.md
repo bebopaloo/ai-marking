@@ -1,6 +1,7 @@
 # AI marking with the teacher in charge
 
-A prototype. AI marks a maths homework and a science homework, the teacher decides and releases, and the pupil gets a next step.
+A prototype. AI marks homework in ten subjects, the teacher decides and releases, and the pupil gets a next step.
+It also finds patterns in the mistakes of one pupil, in one subject or across all ten.
 The app is static: it shows saved marks from real Claude runs.
 
 ## Aim and limits
@@ -8,8 +9,9 @@ The app is static: it shows saved marks from real Claude runs.
 The aim is to illustrate a possible solution and a route to build it. It does not prove that the approach works.
 
 - The class, the pupils and their work are invented. Code draws the handwriting.
-- There are two homeworks, and only one long written question.
-- A claim in a profile can be chance. In the class, 3 of 28 pupils get one, and 1.4 do after a shuffle. The rule also misses many habits.
+- The ten subjects have 12 pupils and one homework each. The larger class of 30 has two homeworks: maths and science.
+- We corrected the rule for patterns after we saw the first result. New homework must test it.
+- A claim in the profile of the larger class can be chance. In the class, 3 of 28 pupils get one, and 1.4 do after a shuffle. The rule also misses many habits.
 - One separate test uses real explanations from a public data set. That data is not in this repository.
 - No teacher or pupil has used it.
 - The app has no server. Its data file holds the correct answers and the teacher's information.

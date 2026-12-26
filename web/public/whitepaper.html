@@ -73,7 +73,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <main>
 <h1>AI marking with the teacher in charge</h1>
 <p>A short paper about a prototype. The prototype illustrates a possible solution and a route to build it. It does not prove that the approach works with real pupils.</p>
-<p>The prototype covers two Year 9 homeworks for one invented class: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it. One separate test uses explanations by real pupils from a public data set, and the paper shows only its counts.</p>
+<p>The prototype covers ten Year 9 subjects for one invented class of 12 pupils. A larger invented class of 30 has two homeworks: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it. One separate test uses explanations by real pupils from a public data set, and the paper shows only its counts.</p>
 <h2>1. The problem</h2>
 <blockquote class="draft">
 <p>DRAFT: Tim to rewrite in his own words.</p>
@@ -89,10 +89,12 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>The teacher decides.</strong> Some answers carry a flag, and the teacher chooses the mark for each one. The teacher also checks a random sample of other answers. The teacher can edit the feedback. The app does not let the class set go to pupils until these checks are complete.</p>
 <p><strong>The pupil gets a next step.</strong> For an answer that needs work, the pupil sees what went well and where the error starts. They also get a hint and a similar question. The pupil screen does not show the correct answer. When the pupil answers the similar question, fixed code checks it against a list of accepted answers. No AI marks that step.</p>
 <p><strong>The teacher sees the class.</strong> The app groups mistakes into themes, such as sign errors or blank answers. It shows which pupils share each theme. It also shows a learning pattern for a pupil where the marking found one, with the questions that support it. The pupil screens do not show this pattern.</p>
-<p><strong>The teachers see both subjects together.</strong> A profile joins a pupil's maths and science. It makes at most two claims, such as &quot;Leaves the last questions blank&quot;. Code picks a claim only if the pupil makes that mistake more often than the class in both subjects, and Claude writes the words. Each claim shows the answers behind it, as images of the pupil's page, and names the answers that speak against it. The teacher can change the words or delete the claim. If the teacher changes a mark and too little evidence is left, the app takes the claim away. Pupils do not see the profile.</p>
+<p><strong>The teachers see all ten subjects together.</strong> The app shows what repeats in one pupil's work, in one subject or in many. Claude reads all the marked work and proposes a pattern. Code keeps it only if the pupil makes that mistake much more often than the class.</p>
+<p><strong>An earlier version shows two subjects.</strong> A profile of the larger class joins a pupil's maths and science. It makes at most two claims, such as &quot;Leaves the last questions blank&quot;. Code picks a claim only if the pupil makes that mistake more often than the class in both subjects, and Claude writes the words. Each claim shows the answers behind it, as images of the pupil's page, and names the answers that speak against it. The teacher can change the words or delete the claim. If the teacher changes a mark and too little evidence is left, the app takes the claim away. Pupils do not see the profile.</p>
 <h2>3. How it works</h2>
 <p><strong>A synthetic class.</strong> The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.</p>
 <p><strong>A second subject.</strong> The same 30 pupils also have a science homework, with another teacher. It has 9 questions worth 25 marks, on key stage 3 units in biology, chemistry and physics. Eight questions are short. The last one asks for a written explanation worth 6 marks: how faster breathing and a faster heart help a runner's muscles. Its mark scheme has six points, one for each idea. The class gave 28 different answers to it, and two pupils left it blank.</p>
+<p><strong>Ten subjects.</strong> A second class has 12 invented pupils and one homework in each of ten subjects. Eight pupils have a prescribed pattern, such as &quot;says what happens, but not why&quot;. One list of names for mistakes serves all the subjects. A name says what the pupil did, not the topic, so the same habit has the same name in history and in physics.</p>
 <p><strong>Page images.</strong> Code draws each pupil's answers onto worksheet pages, one pen stroke at a time. Each pupil has their own letter shapes, slant, spacing and pen, so no two pupils write alike. A setting makes the writing neater or messier. In each homework, two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.</p>
 <p><strong>A reusable marking skill.</strong> The marking instructions live in one folder, <code>skills/mark-homework/</code>. A skill is a set of written instructions that Claude follows for a task. A new homework needs new questions and a new mark scheme. For science we also added five names for mistakes, and a short part on long written answers. For each point that it awards in a long answer, the marker must name the line that earns it.</p>
 <p><strong>Isolated marking jobs.</strong> Claude Sonnet 5.6 agents did the marking: 14 for the maths class, 14 for the hard test and 12 for science. Most marked four to six papers in one run, one paper at a time. Two marked a single paper again, after we made its handwriting messier. Their job folders held no answer key, planned mistakes or expected marks. The separation was an instruction, not a technical lock. We checked the logs of all 40 marking agents afterwards. No agent opened the key, a project file or another agent's paper. One agent listed the names of other job folders after it finished. Another saved enlarged parts of its own pages in a different folder. Other agents did the tidiness check and the test of a second AI in section 4. We checked the logs of the second test too, and no agent opened a file outside its own job.</p>
@@ -110,8 +112,129 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <figure class="diagram"><svg viewBox="0 0 360 590" role="img" aria-labelledby="flow-title flow-desc"><title id="flow-title">How a piece of homework moves through the prototype</title><desc id="flow-desc">Invented class leads to Page images. Page images leads to Tidiness check. Tidiness check leads to Ask for a tidier copy. Tidiness check leads to Marking run 1. Tidiness check leads to Marking run 2. Marking run 1 leads to Compare and flag. Marking run 2 leads to Compare and flag. Compare and flag leads to Teacher checks flags and sample. Teacher checks flags and sample leads to Release. Release leads to Pupil: hint and similar question. Answer key leads to Evaluation only (evaluation only). Compare and flag leads to Evaluation only (evaluation only).</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 Z"/></marker></defs><path class="edge" d="M125 48 V74" marker-end="url(#arrow)"/><path class="edge" d="M125 118 V144" marker-end="url(#arrow)"/><path class="edge" d="M205 167 H252" marker-end="url(#arrow)"/><path class="edge" d="M125 188 V204 H62 V218" marker-end="url(#arrow)"/><path class="edge" d="M125 188 V204 H188 V218" marker-end="url(#arrow)"/><path class="edge" d="M62 262 V280 H125 V294" marker-end="url(#arrow)"/><path class="edge" d="M188 262 V280 H125 V294" marker-end="url(#arrow)"/><path class="edge" d="M125 338 V366" marker-end="url(#arrow)"/><path class="edge" d="M125 428 V456" marker-end="url(#arrow)"/><path class="edge" d="M125 500 V526" marker-end="url(#arrow)"/><path class="edge dotted" d="M305 338 V378" marker-end="url(#arrow)"/><path class="edge dotted" d="M205 317 H232 V410 H252" marker-end="url(#arrow)"/><rect class="box" x="45" y="6" width="160" height="42" rx="8"/><text x="125" y="32">Invented class</text><rect class="box" x="45" y="76" width="160" height="42" rx="8"/><text x="125" y="102">Page images</text><rect class="box" x="45" y="146" width="160" height="42" rx="8"/><text x="125" y="172">Tidiness check</text><rect class="box" x="254" y="137" width="102" height="60" rx="8"/><text x="305" y="163">Ask for a</text><text x="305" y="181">tidier copy</text><rect class="box" x="4" y="220" width="116" height="42" rx="8"/><text x="62" y="246">Marking run 1</text><rect class="box" x="130" y="220" width="116" height="42" rx="8"/><text x="188" y="246">Marking run 2</text><rect class="box" x="45" y="296" width="160" height="42" rx="8"/><text x="125" y="322">Compare and flag</text><rect class="box" x="40" y="368" width="170" height="60" rx="8"/><text x="125" y="394">Teacher checks</text><text x="125" y="412">flags and sample</text><rect class="box" x="45" y="458" width="160" height="42" rx="8"/><text x="125" y="484">Release</text><rect class="box" x="40" y="528" width="170" height="60" rx="8"/><text x="125" y="554">Pupil: hint and</text><text x="125" y="572">similar question</text><rect class="box side" x="254" y="296" width="102" height="42" rx="8"/><text x="305" y="322">Answer key</text><rect class="box side" x="254" y="380" width="102" height="60" rx="8"/><text x="305" y="406">Evaluation</text><text x="305" y="424">only</text></svg><figcaption>Solid lines show the marking. Dotted lines show the evaluation only.</figcaption></figure>
 <p>One limit follows from the static design. The data file holds the correct answers and the teacher's information, and a determined reader could open it. That is acceptable for invented pupils. A real product must keep this data on a server and check who asks for it.</p>
 <h2>4. Results</h2>
-<p>We compare the marks from the runs with the planned answer key. The marker does not see the key. There are three sets: the maths homework of the class, a harder set that we built to make the marking fail, and the science homework of the class. The figures describe these synthetic sets and no more.</p>
+<p>We compare the marks from the runs with the planned answer key. The marker does not see the key. There are four sets: the homeworks in ten subjects, the maths homework of the larger class, a harder set that we built to make the marking fail, and the science homework of the larger class. The figures describe these synthetic sets and no more.</p>
 <p>The most important figure is the number of <strong>missed</strong> marks. A missed mark is a wrong mark that no flag brings to the teacher. A flagged mark can be wrong too, but the teacher sees it before the pupil does.</p>
+<h3>Ten subjects: the marks, and the patterns</h3>
+<p>This is the main test of the prototype. It asks two questions. Does the marking follow a mark scheme in every subject? And if a pupil has a pattern that we prescribed, does the AI find it?</p>
+<p>The subjects are maths, physics, chemistry, biology, history, geography, religious studies, French, Spanish and computer science. Each homework has six questions, and the last one needs a long answer. Twelve pupils answered all 60 questions on handwritten pages. Eight of them have a prescribed pattern, and everybody also makes ordinary mistakes. Most patterns show only about once in each homework, so no single homework can show them.</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Measure">Marks that agree with the key</td>
+<td data-label="Result">720 of 720, in one run</td>
+</tr>
+<tr>
+<td data-label="Measure">Answers with the planned name for the mistake</td>
+<td data-label="Result">204 of 215 (95%)</td>
+</tr>
+<tr>
+<td data-label="Measure">Prescribed patterns found</td>
+<td data-label="Result">8 of 8, in both runs</td>
+</tr>
+<tr>
+<td data-label="Measure">Other pupils with a claim, by the rule that we fixed first</td>
+<td data-label="Result">3 of 4</td>
+</tr>
+<tr>
+<td data-label="Measure">Other pupils with a claim, by the corrected rule</td>
+<td data-label="Result">0 of 4</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Prescribed pattern</th>
+<th>What the AI says</th>
+<th>Cited answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Prescribed pattern">Small slips in work that is right</td>
+<td data-label="What the AI says">One number or word changes in sound work</td>
+<td data-label="Cited answers">9 in 9 subjects</td>
+</tr>
+<tr>
+<td data-label="Prescribed pattern">Says what, but not why</td>
+<td data-label="What the AI says">Says what happens, but not why</td>
+<td data-label="Cited answers">10 in 9 subjects</td>
+</tr>
+<tr>
+<td data-label="Prescribed pattern">Leaves the last questions blank</td>
+<td data-label="What the AI says">Leaves whole questions blank, mostly long last ones</td>
+<td data-label="Cited answers">10 in 10 subjects</td>
+</tr>
+<tr>
+<td data-label="Prescribed pattern">Answers half of the question</td>
+<td data-label="What the AI says">Leaves out one part of multi-part questions</td>
+<td data-label="Cited answers">12 in 10 subjects</td>
+</tr>
+<tr>
+<td data-label="Prescribed pattern">Vague words in place of the exact word</td>
+<td data-label="What the AI says">Uses general words where the exact detail is needed</td>
+<td data-label="Cited answers">11 in 10 subjects</td>
+</tr>
+<tr>
+<td data-label="Prescribed pattern">Puts two things the wrong way round</td>
+<td data-label="What the AI says">Puts two paired things the wrong way round</td>
+<td data-label="Cited answers">11 in 10 subjects</td>
+</tr>
+<tr>
+<td data-label="Prescribed pattern">Wrong verb forms in French and Spanish</td>
+<td data-label="What the AI says">Verb forms go wrong in French and Spanish</td>
+<td data-label="Cited answers">6 in 2 subjects</td>
+</tr>
+<tr>
+<td data-label="Prescribed pattern">Loses a minus sign in maths</td>
+<td data-label="What the AI says">Signs change or get lost in maths</td>
+<td data-label="Cited answers">4 in maths</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The evidence is right too.</strong> The work holds 73 planned examples of these eight patterns. The claims cite 71 of them, and only two other answers.</p>
+<p><strong>One subject can be enough.</strong> The marker itself reported the lost minus signs from the maths homework alone, and the verb forms from one language homework alone. The other six patterns need several subjects.</p>
+<p><strong>Claude and code do better together.</strong> We compared three ways to decide, on the same marks.</p>
+<table>
+<thead>
+<tr>
+<th>Way</th>
+<th>Patterns found</th>
+<th>Other pupils with a claim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Way">First version: Claude picks, with three examples</td>
+<td data-label="Patterns found">8 of 8</td>
+<td data-label="Other pupils with a claim">3 of 4</td>
+</tr>
+<tr>
+<td data-label="Way">The rule for two subjects: code picks</td>
+<td data-label="Patterns found">7 of 8</td>
+<td data-label="Other pupils with a claim">1 of 4</td>
+</tr>
+<tr>
+<td data-label="Way">Joined, as we fixed it first</td>
+<td data-label="Patterns found">8 of 8</td>
+<td data-label="Other pupils with a claim">3 of 4</td>
+</tr>
+<tr>
+<td data-label="Way">Joined, with the corrected comparison</td>
+<td data-label="Patterns found">8 of 8</td>
+<td data-label="Other pupils with a claim">0 of 4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>One of our three pass rules failed.</strong> We had allowed a claim for one of the four other pupils, and three got one. These claims were not false: the pupils did make those mistakes, three to seven times. But the class makes them too.</p>
+<p><strong>The cause was a fault in our comparison.</strong> It looked only at the subjects that Claude cited, where the mistake is by definition present. So a pupil with three such mistakes looked unusual. The corrected rule compares all ten subjects. It removes all the extra claims and keeps all eight patterns, in both runs. We made this correction after we saw the result, so new homework must confirm it.</p>
+<p><strong>This is an easier test than a school.</strong> Claude wrote the homework and the wrong answers, and each wrong answer shows one clear kind of mistake. The handwriting is neat. The list of names contains every prescribed pattern, so the marker looks for them. The agents could also see a message which said that pupils can have prescribed patterns. A perfect score tells us more about these answers than about real ones.</p>
 <h3>The class: maths</h3>
 <table>
 <thead>
@@ -1209,6 +1332,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>What we take from this.</strong> Ask for evidence, and not only for a number of wrong answers. Code can check if a named idea really gives the pupil's answers. Then a doubt remains for a few pupils, and a teacher or one more question must settle it.</p>
 <p><strong>What this does not show.</strong> Claude invented the slips, and real slips can be more alike or less alike. Each model read each pupil only once. We found the reason for the last three false ideas after the main result. The app does not use the proof rule.</p>
 <h3>What we changed, and when</h3>
+<p>For the ten subjects, we fixed the design, the three ways and the pass rules before any run. A larger Claude model then marked 388 different typed answers without the key. It gave the planned mark for 384. By the text of the scheme, two of the other four were faults in the key, and we corrected them. For the last two, we accept a second mark. The key did not change after that. There was one marking run and two runs of the search for patterns, and nobody corrected an answer. We changed the comparison with the class after the result, as the first section says. The logs show that the agents opened no key.</p>
 <p>We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.</p>
 <p>For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.</p>
 <p>For the profile we also fixed the instructions, the checks and the rule for the app first. There were two runs, by eight agents, and we did not tune anything after them. One agent made an empty file outside its own folder and removed it. The logs show no other fault.</p>
@@ -1255,11 +1379,15 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <td data-label="Test or control that must follow">Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers.</td>
 </tr>
 <tr>
-<td data-label="Limit or risk">There are two homeworks, and only one long written question. Its invented answers are clearer than real ones.</td>
+<td data-label="Limit or risk">The written answers are invented, and they are clearer than real ones.</td>
 <td data-label="Test or control that must follow">Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test.</td>
 </tr>
 <tr>
-<td data-label="Limit or risk">A profile can present a match by chance as a habit of the pupil. The rule against this misses many habits.</td>
+<td data-label="Limit or risk">We corrected the rule for patterns in ten subjects after we saw the result.</td>
+<td data-label="Test or control that must follow">Fix the rule now. Then test it on new homework from the same class, and on a new class with other patterns.</td>
+</tr>
+<tr>
+<td data-label="Limit or risk">A profile can present a match by chance as a habit of the pupil. The rule for two subjects misses many habits.</td>
 <td data-label="Test or control that must follow">Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them.</td>
 </tr>
 <tr>
