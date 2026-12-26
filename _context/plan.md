@@ -978,7 +978,7 @@ Tim chose the order: ten subjects with one homework each, then a report, then ho
 
 **The check of the keys (before the marking runs).** An Opus agent for each subject marked 388 typed answers and agreed with the key on 384 marks. By the
 text of the scheme, the key was wrong for two answers (maths q6, religious studies q3), and we corrected it. For two answers in physics, a second mark
-is also fair. In 379 answers the points and the name of the mistake were both the same. Most other names differ between a slip and a wrong idea. These keys stay fixed.
+is also fair. In 378 answers the points and the name of the mistake were both the same. Most other names differ between a slip and a wrong idea. These keys stay fixed.
 
 ## Later
 
