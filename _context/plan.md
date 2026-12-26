@@ -904,6 +904,17 @@ Change after the first new run, before any score:
 Limits: one new run, so chance between runs stays in each change. The type of agent changes together with the hints, so we cannot separate the two.
 We found the reason for this test after we saw the scores of mark-39 and mark-40. The careless pupils are still easy for the rule: 49 of 51 have one wrong answer.
 
+Result of the run with a weak hint (it does not answer the four questions):
+
+- *Answers only:* 7 of 51 false ideas in words, against 1 when the readers saw the rule: +11.8 points (interval 3.9 to 21.6). In the later answers 2, against 0.
+- *Answers and working:* 9 false ideas in words, against 4: +9.8 points (interval 2.0 to 19.6).
+- *Told to see it twice:* 0, as before. *29% careless pupils:* 7, against 8. The readers of these sets did not see the rule in the first run either.
+- With the rule of two, no way gives a false idea. *Answers only* finds 53 of 63 ideas with it, and 58 without it.
+- All false ideas of *answers only* are for the 20 pupils whose slip is exactly the answer of a known idea.
+- Three of 24 readers used one shell command to open their instructions.
+- Open: the clean run, then the whitepaper and the merge.
+- Code: `src/marking/no_hints.py`. Data: `data/two-answers/no-hints.json`. Report: `docs/no-hints-report.md`.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.

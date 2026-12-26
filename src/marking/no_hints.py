@@ -276,8 +276,8 @@ def render(record: Record, repeat: Repeat) -> str:
             "",
             *answers(runs),
             "",
-            f"- *{OLD}*: the first readers saw a message that stated the rule. For the sets with 29% careless "
-            "pupils, they saw only the branch name and the last commits.",
+            f"- *{OLD}*: the first readers saw a message that stated the rule. For the sets with 29% "
+            "careless pupils, they saw only the branch name and the last commits.",
             f"- *{WEAK}*: the readers saw a message that names the test, but not the rule.",
             f"- *{CLEAN}*: the readers received only their job.",
             "",
@@ -298,7 +298,7 @@ def render(record: Record, repeat: Repeat) -> str:
             "",
             "## Slips that look like an idea",
             "",
-            "False ideas in words, for a slip that is exactly the answer of a known idea, and for the others.",
+            "False ideas in words. A slip can be exactly the answer of a known idea, or not.",
             "",
             "| The readers saw | 45% careless, like an idea | the others | 29% careless, like an idea "
             "| the others |",
