@@ -928,6 +928,54 @@ Result of the run with a weak hint (it does not answer the four questions):
   first count was 9. We read every cause that counts only in words, in all runs. Only these three changed. No older report changed, and the four answers did not change.
 - Code: `src/marking/no_hints.py`. Data: `data/two-answers/no-hints.json`. Report: `docs/no-hints-report.md`.
 
+## Fourth build: ten subjects
+
+Tim set a new focus. The prototype must show two things with confidence:
+
+1. Claude marks accurately against a mark scheme, in any subject.
+2. Claude finds the patterns that we prescribe, in one subject and across subjects.
+
+So the work on naming one wrong idea from a few answers stops here (mark-33 to mark-43). Its results stay in the whitepaper.
+Tim chose the order: ten subjects with one homework each, then a report, then homework 2 and 3.
+
+### Ten subjects, one homework each (mark-44), fixed before the first run
+
+- **Subjects:** maths, physics, chemistry, biology, history, geography, religious studies, French, Spanish and computer science.
+- **Homework:** six questions in each subject. The last one has 5 or 6 marks and needs a long answer.
+- **A new class of 12 pupils.** Eight have a prescribed pattern and four have none. Everybody also makes some ordinary mistakes of all kinds.
+
+| Pupil | Pattern | Where | Planned examples |
+|---|---|---|---|
+| c01 | Small slips in work that is right | all subjects | 10 |
+| c02 | Says what, but not why | all subjects | 10 |
+| c03 | Leaves the last questions blank | all subjects | 10 |
+| c04 | Answers half of the question | all subjects | 10 |
+| c05 | Vague words in place of the exact word | all subjects | 10 |
+| c06 | Puts two things the wrong way round | all subjects | 10 |
+| c07 | Wrong verb forms | French and Spanish | 6 |
+| c08 | Loses a minus sign | maths only | 4 |
+| c09 to c12 | None | - | 0 |
+
+- A pattern in all subjects has about one example in each homework. So one homework cannot show it, and only the ten together can.
+- **Names for mistakes:** one list for all subjects. A name says what the pupil did, not the topic. `skills/mark-homework` keeps its text, and
+  code puts the new list in it.
+- **Who writes what:** one Sonnet agent for each subject writes the homework, the scheme, right answers, and wrong answers of each kind. It does not
+  know the pupils or the patterns. Code gives the answers to the pupils. An Opus agent then marks the typed answers and does not see the key.
+  We settle each difference before the marking runs. After that, the key does not change.
+- **Marking:** Sonnet reads the handwritten pages, one run. Neat handwriting only, because the hard test covers messy writing.
+- **Finding patterns:** Sonnet gets the marked work of one pupil in all ten subjects as text, with no name. It does not get the key. Two runs; run 1 counts.
+- **Three ways to decide**, on the same marks:
+  1. *First version*: Claude picks a claim, with at least three cited answers.
+  2. *Rule in the app now*: code picks. The same name must stand out from the class in at least two subjects, each alone (limit 1.745, as now).
+  3. *Joined* (the main one): Claude picks a claim and says which names of mistakes belong to it. Code keeps it if at least three cited answers have such a
+     mistake, and if the pupil makes these mistakes more often than the other 11 pupils, in the subjects of the claim. Limit: a chance of 1 in 100.
+- **Found** means: at least three cited answers, and at least half of them, are planned examples of the pattern. The place must also be right: three or more
+  subjects for c01 to c06, only languages for c07, only maths for c08.
+- **Pass rules for the joined way:** marks agree with the key for at least 95% of all answers and 90% in each subject. At least 7 of 8 patterns found.
+  At most 1 of the 4 other pupils gets a claim.
+- **Known limits:** the names list holds every prescribed pattern, so the marker looks for them. The agents also see Tim's last messages, which say
+  that pupils can have prescribed patterns. Both can help to find patterns. The second can also make more false claims for c09 to c12.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
