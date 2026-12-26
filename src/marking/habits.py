@@ -30,7 +30,6 @@ from marking.ten_subjects import (
     ACROSS,
     APP,
     DATA,
-    LANGUAGES,
     NAMES,
     PRESCRIBED,
     SEED,
@@ -233,7 +232,7 @@ def check(habit: Habit, homeworks: Homeworks, counts: Counts, pupil: str) -> Che
     faults, kinds = faults_of(habit, answers), set(habit.mistakes)
     named = [
         p for c in habit.evidence
-        if (p := (c.subject, c.question_id)) in answers and answers[p].flag is None and answers[p].theme in kinds
+        if (a := answers.get(p := (c.subject, c.question_id))) and a.flag is None and a.theme in kinds
     ]  # fmt: skip
     subjects = scope_of(named)
     if len(named) < MIN_EVIDENCE and not faults:
