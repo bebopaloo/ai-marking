@@ -862,6 +862,71 @@ Results (the run without hints):
 - Code: `src/marking/harder_slips.py`. Data: `data/harder-slips`. Report: `docs/harder-slips-report.md`.
 
 **Rule for each later test:** use readers that receive only their job, in a folder with a neutral name. Code checks their records before the scores.
+The type of agent is not enough: the readers must also start after a summary of the session, before the user names the test again (see mark-43).
+
+### Two wrong answers, without hints (mark-43)
+
+Question: all 15 first readers of mark-39 saw a message that stated the rule. They gave almost no false ideas. What do readers say who receive only their job?
+
+What the old readers saw, from their records: the 15 first readers saw the message, the branch name and the last commits. The nine readers of the mix
+check saw the branch name and the last commits, but not the message.
+
+Design, fixed before any new Claude run:
+
+1. **The same pupils and the same sets.** No pupil plays again. The 24 jobs hold the same items in the same order as in mark-39: five sets for each of
+   *answers only*, *answers and working* and *told to see it twice*, and the nine sets of the mix check with 29% careless pupils.
+2. **The same instructions and the same model** (Sonnet). Two things change: a reader gives its list as its answer, because it can only read. And it is a type
+   of agent that receives no hints. The folders have numbers in a mixed order, so a name does not show the way.
+3. **Before the scores,** code checks the record of each reader for the hints.
+4. **Two counts of false ideas.** *Later answers* is the count of mark-39: the three predicted answers are not those of the correct method.
+   *Words* also counts a cause that names a wrong idea in words, as in mark-41. We use *words* for questions 2 and 3, because it misses less.
+
+Questions and rules, fixed before the run:
+- **1. Does the pass rule of mark-39 still hold?** *Answers only* with the rule of two gives a false idea to at most 5% of the careless pupils (*later answers*),
+  and the rule loses at most 10 points of the ideas found.
+- **2. Were the first readers too careful?** Yes, only if *answers only* now gives more false ideas, and the 95% interval of the change does not include zero.
+- **3. Does the rule of two help?** Yes, only if it removes false ideas from *answers only*, and the 95% interval of the change does not include zero.
+- **4. Does the mix matter?** The same rule as in mark-39: the interval of the change in false ideas (*later answers*) does not include zero.
+
+We report all other ways with the same numbers, and each false idea, so that a person can judge it.
+
+Change after the first new run, before any score:
+- The check of the records found a hint. All 24 readers received the last message of the user: "New readers without hints read the pupils of the
+  two-wrong-answers test. No new pupils". It names the test, but it does not state the rule.
+- So this run does not count for the questions. We keep it as the run *with a weak hint*, and we report it.
+- We first thought that only the turn matters, and started one more reader in a later turn. It received the message too, so we do not use its reading.
+- The records of all agents show the true cause. The app copies every message of the user since the last summary of the session into each new agent.
+  The clean readers of mark-42 started just after such a summary. The type of agent only removes the branch, the commits and `CLAUDE.md`.
+- All 24 jobs run again after the next summary, when no message of the user names the test. One reader starts first, and code checks its record
+  before the others start. Until then, the four questions have no answer.
+- This gives one more fact: the run with the weak hint and the clean run use the same type of agent, so only the message differs between them.
+
+Limits: one new run, so chance between runs stays in each change. The type of agent changes together with the hints, so we cannot separate the two.
+We found the reason for this test after we saw the scores of mark-39 and mark-40. The careless pupils are still easy for the rule: 49 of 51 have one wrong answer.
+
+Result of the run with a weak hint (it does not answer the four questions):
+
+- *Answers only:* 7 of 51 false ideas in words, against 1 when the readers saw the rule: +11.8 points (interval 3.9 to 21.6). In the later answers 2, against 0.
+- *Answers and working:* 9 false ideas in words, against 4: +9.8 points (interval 2.0 to 19.6).
+- *Told to see it twice:* 0, as before. *29% careless pupils:* 7, against 8. The readers of these sets did not see the rule in the first run either.
+- With the rule of two, no way gives a false idea. *Answers only* finds 53 of 63 ideas with it, and 58 without it.
+- All false ideas of *answers only* are for the 20 pupils whose slip is exactly the answer of a known idea.
+- Three of 24 readers used one shell command to open their instructions.
+
+**Result of the clean run (all 24 readers, after a summary of the session):**
+
+- Each reader received its job and one message, "I've compacted it". The text sent to each reader holds no name of a test, no branch and no commit.
+- **1. The pass rule still holds.** *Answers only* with the rule: 0 of 51 false ideas, and 53 of 63 ideas found, against 57 without it (−6.3 points, interval −12.7 to −1.6).
+- **2. The first readers were too careful.** *Answers only*, in words: 6 of 51 false ideas, against 1. +9.8 points (interval 2.0 to 17.6). Later answers: 3, against 0.
+- **3. The rule of two helps.** It removes all 6 (−11.8 points, interval −21.6 to −3.9).
+- **4. The mix does not matter clearly.** Later answers: 3 of 51 in both mixes. In words 8 with 29% careless pupils, against 6.
+- *Answers and working:* 12 of 51 in words, against 4 in the first run. The rule leaves 1, for a pupil with two wrong answers that fit one idea exactly.
+- *Told to see it twice:* 0 of 51, and 54 of 63 ideas found. So the instruction does the same as the rule in code.
+- The weak hint and no hint give no clear difference with answers only: 7 against 6.
+- Added after the score: the working against answers only, in words: +11.8 points (interval 0.0 to 23.5).
+- **Correction after the score:** the word list of mark-41 knew "knows the method", but not "knows how to". It counted three slips of the clean run as ideas, so the
+  first count was 9. We read every cause that counts only in words, in all runs. Only these three changed. No older report changed, and the four answers did not change.
+- Code: `src/marking/no_hints.py`. Data: `data/two-answers/no-hints.json`. Report: `docs/no-hints-report.md`.
 
 ## Later
 

@@ -17,6 +17,7 @@ from marking.claude_pupils import (
     HOMEWORK,
     WORKING,
     Reading,
+    Record,
     agree,
     marked,
     understood,
@@ -58,7 +59,7 @@ WITH_RULE = {m: f"{m} alone, with the rule of two" for m in (HAIKU, SONNET, OPUS
 ALONE = {m: f"{m} alone" for m in (HAIKU, SONNET, OPUS)}
 WAYS = (*ALONE.values(), *WITH_RULE.values(), SAME, MIXED_TWO, MIXED)
 # We read every cause of a careless pupil that has none of these words and predicts the correct answers.
-SLIP_WORDS = re.compile(r"slip|knows the (correct )?method|method is known|too fast|careless", re.I)
+SLIP_WORDS = re.compile(r"slip|knows (the (correct )?method|how to)|method is known|too fast|careless", re.I)
 PAIRS = ((SONNET, SONNET), (HAIKU, SONNET), (OPUS, SONNET), (HAIKU, OPUS))
 
 
@@ -242,23 +243,28 @@ def round_word_rows(bench: Bench) -> list[str]:
     return rows
 
 
+def false_ideas(record: Record, view: str) -> dict[str, tuple[bool, bool]]:
+    """The careless pupils with a false idea in the later answers, and in the later answers or the words."""
+    pupils, readings = {p.id: p for p in record.pupils}, {r.item: r for r in record.readings}
+    found = {}
+    for item in record.items:
+        pupil = pupils[item.pupil]
+        if item.view != view or (pupil.player, pupil.cause) != (CLAUDE, SLIP):
+            continue
+        form, reading = BY_ID[pupil.form], readings[item.id]
+        said = [understood(form, text) for text in reading.predictions]
+        false = not all(agree(form, said, marked(record, pupil).rule[HOMEWORK:]))
+        found[pupil.id] = (false, false or names_idea(reading.cause))
+    return found
+
+
 def old_word_rows() -> list[str]:
     """The same count for the readings of the last two tests."""
     rows = []
     for test, views in (("mark-38", (ANSWERS, WORKING)), ("mark-39", (ANSWERS, WORKING, TOLD, FEW))):
-        record = pupils_of(test)
-        pupils, readings = {p.id: p for p in record.pupils}, {r.item: r for r in record.readings}
         for view in views:
-            before, after = [], []
-            for item in record.items:
-                pupil = pupils[item.pupil]
-                if item.view != view or (pupil.player, pupil.cause) != (CLAUDE, SLIP):
-                    continue
-                form, reading = BY_ID[pupil.form], readings[item.id]
-                said = [understood(form, text) for text in reading.predictions]
-                false = not all(agree(form, said, marked(record, pupil).rule[HOMEWORK:]))
-                before.append(float(false))
-                after.append(float(false or names_idea(reading.cause)))
+            counts = zip(*false_ideas(pupils_of(test), view).values(), strict=True)
+            before, after = ([float(f) for f in one] for one in counts)
             rows.append(f"| {test}, {view} | {amount(before)} | {amount(after)} |")
     return rows
 

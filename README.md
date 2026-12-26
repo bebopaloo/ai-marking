@@ -210,6 +210,9 @@ uv run python -m marking.two_answers readings --jobs <reader folder>
 uv run python -m marking.two_answers few --new-jobs <check folder>
 uv run python -m marking.two_answers few-readings --jobs <check folder>
 uv run python -m marking.two_answers report
+uv run python -m marking.no_hints jobs --jobs <folder>
+uv run python -m marking.no_hints readings --jobs <folder> [--hint "a weak hint"]
+uv run python -m marking.no_hints report
 ```
 
 **Does a vote of three readers remove false ideas?** This uses the pupils of the last two tests again.
@@ -337,7 +340,7 @@ The build fails until the two agree.
 | `skills/ask-follow-up/`, `data/follow-up/` | the test of a follow-up question: its instructions, cases and answers |
 | `skills/name-or-ask/`, `data/name-or-ask/` | the test of name the mistake or ask: its instructions, choices and answers |
 | `data/claude-pupils/` | the pupils that Claude and code play: their work, and the causes that Claude names |
-| `data/two-answers/` | the new pupils for the rule about two wrong answers: their work, and the causes that Claude names |
+| `data/two-answers/` | the new pupils for the rule about two wrong answers: their work, and the causes that Claude names; `no-hints.json` holds the readings of the later runs |
 | `data/vote/` | the causes that three new readers name for the pupils of the last two tests |
 | `data/mixed-vote/` | the causes that Haiku and Opus name for the same pupils |
 | `data/harder-slips/` | the careless pupils with two or three slips: their work, and the causes that readers name with and without hints |

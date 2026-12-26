@@ -75,6 +75,7 @@ def test_a_false_idea_in_words_counts_even_if_the_predictions_are_correct(sonnet
     assert mv.names_idea("Thinks that a negative times a negative is negative.")
     assert not mv.names_idea("The pupil knows the method but makes a slip.")
     assert not mv.names_idea("Drops the minus sign once. The method is known.")
+    assert not mv.names_idea("Knows how to solve these equations but lost a minus sign in the last one.")
     haiku = votes_of(mv.TURNS.values(), [])
     places = [p for p in haiku.places if vote.pupil_of(p.test, p.pupil).cause == SLIP]
     first = next(p.id for p in places if p.round == mv.TURNS[mv.HAIKU])
