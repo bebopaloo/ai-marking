@@ -91,3 +91,11 @@ def test_the_true_answers_of_each_pupil_are_no_false_idea(record):
         reading.cause = "only slips" if pupil.cause == SLIP else "a cause"
     run = nh.Run(nh.again(record, repeat))
     assert not any(run.words[ANSWERS].values()) and all(r.found for r in run.ideas(ANSWERS))
+
+
+def test_the_clean_run_keeps_its_result(record):
+    repeat = nh.Repeat.model_validate_json(nh.FILE.read_bytes())
+    clean, old = nh.Run(nh.again(record, repeat.runs[nh.CLEAN])), nh.Run(record)
+    assert sum(clean.later[ANSWERS].values()) == 3 and sum(clean.words[ANSWERS].values()) == 6
+    found = nh.verdict(clean, old)
+    assert found.few and found.small and found.careful and found.helps and not found.mix

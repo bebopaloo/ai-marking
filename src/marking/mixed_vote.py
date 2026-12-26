@@ -59,7 +59,7 @@ WITH_RULE = {m: f"{m} alone, with the rule of two" for m in (HAIKU, SONNET, OPUS
 ALONE = {m: f"{m} alone" for m in (HAIKU, SONNET, OPUS)}
 WAYS = (*ALONE.values(), *WITH_RULE.values(), SAME, MIXED_TWO, MIXED)
 # We read every cause of a careless pupil that has none of these words and predicts the correct answers.
-SLIP_WORDS = re.compile(r"slip|knows the (correct )?method|method is known|too fast|careless", re.I)
+SLIP_WORDS = re.compile(r"slip|knows (the (correct )?method|how to)|method is known|too fast|careless", re.I)
 PAIRS = ((SONNET, SONNET), (HAIKU, SONNET), (OPUS, SONNET), (HAIKU, OPUS))
 
 

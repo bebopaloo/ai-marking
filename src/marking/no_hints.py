@@ -5,7 +5,7 @@ that can only read. `readings` saves what they say, and `report` compares the ru
 the instructions do not change. Code decides. No AI judges another AI.
 
 The first new readers still saw a message that names the test. This is the run with a weak hint, and it does
-not count. Only a clean run, where the readers receive only their job, answers the four questions.
+not count. Only the clean run, where no reader sees a word about the test, answers the four questions.
 """
 
 from __future__ import annotations
@@ -279,7 +279,7 @@ def render(record: Record, repeat: Repeat) -> str:
             f"- *{OLD}*: the first readers saw a message that stated the rule. For the sets with 29% "
             "careless pupils, they saw only the branch name and the last commits.",
             f"- *{WEAK}*: the readers saw a message that names the test, but not the rule.",
-            f"- *{CLEAN}*: the readers received only their job.",
+            f"- *{CLEAN}*: the readers received their job, and one message without a word about the test.",
             "",
             "Two counts of false ideas: *later* reads the predicted later answers. *Words* also counts a "
             "wrong idea that the cause names only in words.",
