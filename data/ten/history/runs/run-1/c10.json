@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "At Stamford Bridge it was Harald Hardrada and",
+    "at Hastings it was William of Normandy. Harold's",
+    "army was weaker because they were tired from",
+    "marching all the way south."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a leader for each battle and gave a clear reason about the march.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Some people blamed the planets. It was actually",
+    "spread by rat fleas. Towns were crowded so",
+    "the fleas could jump from one person to",
+    "another."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how crowding helped fleas move between people.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "He wanted to leave Catherine of Aragon and",
+    "marry Anne Boleyn. This was because he wanted",
+    "a son to take the throne."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both women and explained that Henry wanted a son to take the throne.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "This is the Dissolution of the Monasteries. It",
+    "started in 1536. The king's men took things from",
+    "the monks."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named the event and gave the year it began.",
+   "what_changed": "Your last sentence says what happened to the monks, but not why Henry did it.",
+   "hint": "What did Henry stand to gain, or whose power did he want to weaken, by doing this?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Push: new machines on farms meant less jobs.",
+    "Pull: there were jobs in factories. Disease",
+    "spread because lots of people were crammed",
+    "into small houses."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled the push and pull factors and explained why disease spread.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Archduke Franz Ferdinand was assassinated in",
+    "Sarajevo.",
+    "Cause 1: nationalism",
+    "Cause 2: an arms race",
+    "Austria-Hungary declared war on Serbia.",
+    "It got bigger because each side had friends who",
+    "had agreed to defend them, so they joined in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    },
+    {
+     "code": "F1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and explained how promises to defend each other widened the war.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know key names and dates, and your long answer about 1914 covers every part.",
+  "work_on": "When a question asks why someone did something, make sure you give their reason as well as what happened.",
+  "pattern": null
+ }
+}

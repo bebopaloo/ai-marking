@@ -1,0 +1,18 @@
+{
+ "record": "r425",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Uses general words where exact detail is needed",
+   "text": "In maths, physics, geography and religious studies, some reasons or descriptions use phrases such as 'not the same', 'it is more' or 'the thing' instead of the exact point.",
+   "mistakes": ["vague"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q3", "note": "Says 'not the same things' rather than parts of different sizes."},
+    {"subject": "physics", "question_id": "q1", "note": "'It is more' does not name speed."},
+    {"subject": "geography", "question_id": "q2", "note": "Says the rocks are 'not the same', without mentioning how they erode."},
+    {"subject": "religious-studies", "question_id": "q1", "note": "Calls the Easter event 'the thing that happened to him'."}
+   ],
+   "try_next": "When a reason says 'it', 'thing' or 'not the same', ask 'what exactly?' and have the sentence rewritten."
+  }
+ ]
+}

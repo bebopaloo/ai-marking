@@ -1,0 +1,28 @@
+{
+ "record": "r366",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Stops before the last part asked for",
+   "text": "In many subjects the first part is answered well, but the last part is missing: most often the reason or explanation, and in Spanish the second half of a sentence.",
+   "mistakes": ["no_reason", "half_answer"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q5", "note": "Says the line goes down but gives no reason."},
+    {"subject": "maths", "question_id": "q6", "note": "Solves for x but gives no area."},
+    {"subject": "physics", "question_id": "q3", "note": "Gives the density but not float or sink, or why."},
+    {"subject": "physics", "question_id": "q4", "note": "Does not say why not all the energy becomes kinetic."},
+    {"subject": "chemistry", "question_id": "q5", "note": "Says the powder is faster, with no particle explanation."},
+    {"subject": "biology", "question_id": "q1", "note": "Says muscle cells have many mitochondria but not why."},
+    {"subject": "history", "question_id": "q6", "note": "Says alliances widened the war but not how."},
+    {"subject": "geography", "question_id": "q4", "note": "Names vaccines but not how they lower deaths."},
+    {"subject": "religious-studies", "question_id": "q5", "note": "Does not explain why karma makes Hindus do good."},
+    {"subject": "french", "question_id": "q1", "note": "Names oldest and youngest without using the ages."},
+    {"subject": "spanish", "question_id": "q2", "note": "Translates the first half of the sentence only."},
+    {"subject": "spanish", "question_id": "q3", "note": "Leaves out the sentence about the friends."},
+    {"subject": "spanish", "question_id": "q5", "note": "Leaves out the reason, because it is hot."},
+    {"subject": "computer-science", "question_id": "q4", "note": "States what is kept and lost but not why."}
+   ],
+   "try_next": "Ask for each part of the question to be underlined first, then ticked once it is answered."
+  }
+ ]
+}

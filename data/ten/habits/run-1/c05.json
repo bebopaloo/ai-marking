@@ -1,0 +1,38 @@
+{
+ "record": "r373",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Uses general words where the exact detail is needed",
+   "text": "In many subjects, words such as \"things\", \"stuff\", \"that\" or \"those places\" stand where the mark needs the exact word or detail. The surrounding answer is often on the right lines.",
+   "mistakes": ["vague"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q3", "note": "\"Not the same things\" does not say that thirds and fifths differ in size."},
+    {"subject": "physics", "question_id": "q2", "note": "\"Same stuff\" stands for the same amount of matter."},
+    {"subject": "chemistry", "question_id": "q4", "note": "\"A thing\" and \"a noise\" stand for lit splint and squeaky pop."},
+    {"subject": "biology", "question_id": "q3", "note": "\"Changes things in the food chain\" does not say fewer rabbits are eaten."},
+    {"subject": "history", "question_id": "q4", "note": "\"Those places\" does not name the monasteries."},
+    {"subject": "geography", "question_id": "q4", "note": "\"Things that go wrong\" does not say how deaths are prevented."},
+    {"subject": "religious-studies", "question_id": "q1", "note": "\"The thing that happened\" does not name the resurrection."},
+    {"subject": "religious-studies", "question_id": "q6", "note": "\"To do with that\" does not link the precept to killing animals."},
+    {"subject": "french", "question_id": "q1", "note": "\"The numbers they said\" does not give the ages."},
+    {"subject": "spanish", "question_id": "q4", "note": "\"How it ends\" does not name comí or its past form."},
+    {"subject": "computer-science", "question_id": "q6", "note": "\"Do stuff with it\" does not say what the attacker would do."}
+   ],
+   "try_next": "Ask the pupil to circle words like \"thing\", \"stuff\" or \"that\" and replace each with the exact name."
+  },
+  {
+   "title": "Leaves out one part of a multi-part question",
+   "text": "In geography, religious studies and Spanish, some answers cover part of the question well and leave another requested item or detail out.",
+   "mistakes": ["half_answer"],
+   "evidence": [
+    {"subject": "geography", "question_id": "q3", "note": "Gives the mean only; weather or climate and the reason are missing."},
+    {"subject": "religious-studies", "question_id": "q3", "note": "Gives when Shabbat begins but not when it ends."},
+    {"subject": "religious-studies", "question_id": "q4", "note": "Gives one way of showing equality where two are asked."},
+    {"subject": "spanish", "question_id": "q2", "note": "Translates the first half of the sentence only."},
+    {"subject": "spanish", "question_id": "q6", "note": "Gives both countries but neither form of transport."}
+   ],
+   "try_next": "Before writing, ask the pupil to number each thing the question asks for, then tick each one off."
+  }
+ ]
+}

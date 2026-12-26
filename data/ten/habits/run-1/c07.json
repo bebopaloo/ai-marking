@@ -1,0 +1,20 @@
+{
+ "record": "r850",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Verb forms go wrong in French and Spanish",
+   "text": "In French and Spanish translations, the right verb is often chosen but has the wrong ending, helping verb or tense, or is left as an infinitive. This happens when the person or tense has to change the verb.",
+   "mistakes": ["verb_form"],
+   "evidence": [
+    {"subject": "french", "question_id": "q2", "note": "Writes \"nous avez\" for \"nous avons\"."},
+    {"subject": "french", "question_id": "q3", "note": "Writes \"j'ai allé\" although the explanation says aller takes être."},
+    {"subject": "french", "question_id": "q5", "note": "Writes \"je n'aimer pas\", leaving the infinitive."},
+    {"subject": "spanish", "question_id": "q2", "note": "Writes \"mi hermana me levanto\", keeping the \"I\" form."},
+    {"subject": "spanish", "question_id": "q3", "note": "Writes present \"juegan\" for the friends in a past sentence."},
+    {"subject": "spanish", "question_id": "q5", "note": "Writes \"vamos a viajamos\" instead of the infinitive after \"a\"."}
+   ],
+   "try_next": "Before writing a sentence, ask the pupil to mark who does each verb and when, then check each verb against both."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "45",
+    "2 bytes",
+    "because binary numbers are shorter than",
+    "normal numbers so they take less space"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You answered the conversion and the question about bytes accurately.",
+   "what_changed": "Your reason for using binary rests on how long the numbers are, which is not what makes computers use it.",
+   "hint": "What are the parts inside a computer able to do with electricity?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "First it prints 10 then it prints 4. i never",
+    "gets to 5 because range stops before the",
+    "last number."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both outputs in order and explained the rule that range follows.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It checks 23 first and then 9. It has to be",
+    "in order so it knows which half 9 is in and",
+    "can get rid of the other half."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how the order lets the search get rid of half of the list.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The new line was only in RAM which gets",
+    "wiped when the power goes off. The saved",
+    "part is on the hard drive which keeps data",
+    "with no power."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared RAM and the hard drive clearly by saying what happens without power.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A LAN is for a small area and a WAN is for",
+    "a very large area. The school can share one",
+    "internet connection with all the computers."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the two sizes of area and gave a practical reason for a school network.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "This is phishing. Signs are a weird email",
+    "address and spelling mistakes. Jo should not",
+    "click the link and should tell a teacher. The",
+    "attacker wants the password so they can log",
+    "into Jo's account."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part of the question clearly, from naming the attack to the attacker's aim.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear, complete answers about code, searching, memory, networks and online safety.",
+  "work_on": "Practise explaining why computers work in binary by thinking about the hardware inside them.",
+  "pattern": null
+ }
+}

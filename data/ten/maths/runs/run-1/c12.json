@@ -1,0 +1,144 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = −20",
+    "x = −5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You set out each step of solving on its own line.",
+   "what_changed": "Your work stops after solving, so the check the question asks for is not there.",
+   "hint": "What does the second part of the question ask you to do with your value of x?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "10x − 15 − 2x + 8",
+    "= 8x − 7",
+    "its an expression because there is no equals",
+    "sign"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded both brackets correctly and gave a clear reason for your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "because they are not the same things so it",
+    "doesnt work"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You changed both fractions to the same denominator and subtracted correctly.",
+   "what_changed": "In your explanation, the word 'things' does not say exactly what is not the same.",
+   "hint": "What does the bottom number of a fraction tell you about each piece?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "72 ÷ 8 = 9",
+    "9 x 5 = 45",
+    "9 x 3 = 27",
+    "so Sam has £45, Priya has £27",
+    "Priya has 3/8 of it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed clear steps and matched each amount to the right name.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "y goes down 12 when x goes along 3",
+    "−12 ÷ 3 = −4",
+    "so the line slopes down as the gradient is a",
+    "minus number"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found how y and x change and linked your reason to the gradient.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Can you start by writing an expression for the area of the rectangle?"
+  }
+ ],
+ "summary": {
+  "did_well": "You work carefully through algebra, fractions, ratio and gradient, and your steps are easy to follow.",
+  "work_on": "Read each question to the end so that you do every part, and use exact words when you explain. Try to make a start on longer questions.",
+  "pattern": null
+ }
+}

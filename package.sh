@@ -24,7 +24,9 @@ faults = []
 
 files = {p.relative_to(dist).as_posix(): p for p in dist.rglob("*") if not p.is_dir()}
 needed = {"index.html", "whitepaper.html", "whitepaper.pdf", "data/results.json", "data/hard-test.json",
-          "data/verify.json", "data/science.json", "data/profile.json"}
+          "data/verify.json", "data/science.json", "data/profile.json", "data/ten/patterns.json"}
+ten_subjects = sorted(p.stem for p in (root / "data" / "ten" / "drafts").glob("*.json"))
+needed |= {f"data/ten/{subject}.json" for subject in ten_subjects}
 faults += [f"missing: {name}" for name in sorted(needed - set(files))]
 if faults:
     sys.exit("\n".join(faults))
@@ -53,6 +55,14 @@ science_crops.add(f"data/{science['tidy_example']['image']}")
 faults += [f"science.json: image outside data/science/: {n}" for n in science_crops
            if not n.startswith("data/science/")]
 crops |= science_crops
+for subject in ten_subjects:
+    ten = json.loads(files[f"data/ten/{subject}.json"].read_text(encoding="utf-8"))
+    if ten["meta"]["source"] != "claude":
+        faults.append(f"ten/{subject}.json does not come from Claude runs")
+    ten_crops = {f"data/{a['crop']}" for a in ten["answers"] if a["crop"]}
+    faults += [f"ten/{subject}.json: image outside its folder: {n}" for n in ten_crops
+               if not n.startswith(f"data/ten/{subject}/crops/")]
+    crops |= ten_crops
 # A profile may hold only the claims for the app: no mixed record, and no code of a record.
 profiles = json.loads(files["data/profile.json"].read_text(encoding="utf-8"))
 if set(profiles) != {"model", "profiles", "no_profile", "limit", "test"}:

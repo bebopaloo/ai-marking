@@ -1,0 +1,25 @@
+{
+  "record": "r441",
+  "model": "Claude Sonnet 5.6",
+  "habits": [
+    {
+      "title": "Puts two things the wrong way round",
+      "text": "In all ten subjects, some answers exchange two names, numbers, meanings or parts of a division. The other details in these answers are often right.",
+      "mistakes": ["swap"],
+      "evidence": [
+        {"subject": "maths", "question_id": "q5", "note": "Divides the change in x by the change in y."},
+        {"subject": "physics", "question_id": "q3", "note": "Divides volume by mass for density."},
+        {"subject": "chemistry", "question_id": "q1", "note": "Exchanges condensation and evaporation between dish and window."},
+        {"subject": "chemistry", "question_id": "q3", "note": "Calls X the alkali and Y the acid."},
+        {"subject": "biology", "question_id": "q4", "note": "Gives 46 to the sperm and 23 to the egg."},
+        {"subject": "history", "question_id": "q3", "note": "Exchanges Anne Boleyn and Catherine of Aragon."},
+        {"subject": "geography", "question_id": "q3", "note": "Exchanges the meanings of weather and climate."},
+        {"subject": "religious-studies", "question_id": "q3", "note": "Exchanges the start and end days of Shabbat."},
+        {"subject": "french", "question_id": "q5", "note": "Exchanges the liked and disliked foods."},
+        {"subject": "spanish", "question_id": "q3", "note": "Exchanges tennis and football between the players."},
+        {"subject": "computer-science", "question_id": "q5", "note": "Exchanges the area descriptions of LAN and WAN."}
+      ],
+      "try_next": "When an answer has a pair, ask the pupil to write two labels first, then check each match."
+    }
+  ]
+}

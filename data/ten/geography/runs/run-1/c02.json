@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "abrasion scrapes the banks. attrition",
+    "is the rocks bashing together which",
+    "makes them smooth."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both processes and said what happens to the rocks.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The granite is the headland because it",
+    "is hard and erodes slowly. The clay",
+    "turns into the bay."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the headland to how slowly the hard rock erodes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The mean is 10 mm of rain. This is",
+    "climate because 30 years is a very long",
+    "time and climate is long term."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the 30 years in the question to the meaning of climate.",
+   "what_changed": null,
+   "hint": "How could you show the steps you took to find the mean?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "32 - 9 = 23",
+    "They get vaccines and the death rate",
+    "goes down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You showed your subtraction and named a suitable change.",
+   "what_changed": "You named the change and its result, but not how it brings that result about.",
+   "hint": "What does your chosen change do inside a person's body or community to keep them alive?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Country Y is more developed as the",
+    "GNI is much bigger than in X. A literacy",
+    "rate is the percentage of adults that",
+    "can read."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the GNI of the two countries and described a literacy rate as a percentage.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The oceanic plate sinks under the",
+    "continental plate because it is more",
+    "dense. As it goes down it melts and",
+    "turns into magma. The magma rises up",
+    "through cracks and erupts, making a",
+    "volcano. People live there because the",
+    "soil is fertile and there are tourist",
+    "jobs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 7
+    },
+    {
+     "code": "F1",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained every step from the sinking plate to the volcano and gave two different reasons for living there.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain causes clearly and in order, especially for coasts and volcanoes.",
+  "work_on": "When a question asks how something works, explain the link between the change and its result.",
+  "pattern": null
+ }
+}

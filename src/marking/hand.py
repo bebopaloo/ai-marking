@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import math
 import random
+import unicodedata
 from dataclasses import dataclass
 from functools import cache
 
@@ -137,6 +138,46 @@ SHAPES: dict[str, list[str]] = {
     "?": [".06,.8 .28,1 .48,.8 .26,.5 .26,.28 ; .26,.02 .27,.04"],
     "!": [".1,1 .1,.3 ; .1,.02 .11,.04"],
 }
+# Marks for French, Spanish and code. An accent sits over the small letter, and a dot gives way to it.
+SHAPES |= {
+    '"': [".08,1 .06,.8 ; .24,1 .22,.8"],
+    ";": [".08,.5 .1,.52 ; .12,.06 .04,-.14"],
+    "<": [".5,.76 .06,.46* .5,.16"],
+    ">": [".06,.76 .5,.46* .06,.16"],
+    "[": [".28,1.08 .08,1.08* .08,-.08* .28,-.08"],
+    "]": [".05,1.08 .25,1.08* .25,-.08* .05,-.08"],
+    "_": [".02,-.04 .5,-.04"],
+    "*": [".22,.86 .22,.5 ; .06,.77 .38,.59 ; .38,.77 .06,.59"],
+    "#": [".2,.86 .14,.14 ; .42,.86 .36,.14 ; .04,.62 .54,.62 ; .02,.38 .52,.38"],
+    "¿": [".5,-.24 .28,-.42 .08,-.2 .3,.08 .3,.3 ; .3,.52 .31,.54"],
+    "¡": [".1,-.4 .1,.3 ; .1,.52 .11,.54"],
+}
+ACCENTS = {
+    "acute": ".2,.7 .36,.92",
+    "grave": ".1,.92 .28,.7",
+    "hat": ".08,.7 .24,.88* .42,.7",
+    "two dots": ".13,.76 .14,.78 ; .36,.76 .37,.78",
+    "wave": ".06,.72 .16,.82 .3,.72 .42,.82",
+    "tail": ".25,.0 .3,-.14 .14,-.2",
+}
+ACCENTED = {
+    "acute": "éáíóú",
+    "grave": "èàù",
+    "hat": "êâîôû",
+    "two dots": "ëïü",
+    "wave": "ñ",
+    "tail": "ç",
+}
+for _accent, _letters in ACCENTED.items():
+    for _char in _letters:
+        _plain = unicodedata.normalize("NFD", _char)[0]
+        _body = ".1,.55 .1,.08 .17,0" if _plain == "i" else SHAPES[_plain][0]
+        _mark = ACCENTS[_accent]
+        if _plain == "i":  # A narrow letter needs its accent further to the left.
+            _mark = {"acute": ".08,.7 .22,.92", "hat": "-.04,.7 .1,.86* .24,.7"}.get(
+                _accent, ".02,.76 .03,.78 ; .2,.76 .21,.78"
+            )
+        SHAPES[_char] = [f"{_body} ; {_mark}"]
 RAISED = {"²": "2", "³": "3"}
 ROOF = "√"  # Its line runs over the next number, so its width is less than its ink.
 CLOSED_LOOPS = "0689aobdgpqe%°"
@@ -346,7 +387,7 @@ def _letter(char: str, hand: Hand, rng: random.Random) -> list[list[Point]]:
             path = [(x * 0.6, y * 0.6 + 0.62) for x, y in path]
         paths.append(path)
     # A rushed pen does not lift between two strokes of a letter.
-    if len(paths) > 1 and char not in "=÷:ij%?!" and rng.random() < mess.drag:
+    if len(paths) > 1 and char not in '=÷:;ij%?!"¿¡' and char.isascii() and rng.random() < mess.drag:
         paths = [[p for path in paths for p in path]]
     return paths
 

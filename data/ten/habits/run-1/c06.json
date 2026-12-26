@@ -1,0 +1,25 @@
+{
+ "record": "r441",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Puts two paired things the wrong way round",
+   "text": "In all ten subjects, some answers exchange two names, numbers, meanings or parts of a calculation. Often the related facts are otherwise present in the answer.",
+   "mistakes": ["swap"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q5", "note": "Divides change in x by change in y."},
+    {"subject": "physics", "question_id": "q3", "note": "Divides volume by mass to find density."},
+    {"subject": "chemistry", "question_id": "q1", "note": "Condensation and evaporation given to the wrong places."},
+    {"subject": "chemistry", "question_id": "q3", "note": "Acid and alkali given to the wrong liquids."},
+    {"subject": "biology", "question_id": "q4", "note": "Sperm cell and fertilised egg numbers exchanged."},
+    {"subject": "history", "question_id": "q3", "note": "Catherine of Aragon and Anne Boleyn exchanged."},
+    {"subject": "geography", "question_id": "q3", "note": "Meanings of weather and climate exchanged."},
+    {"subject": "religious-studies", "question_id": "q3", "note": "Start and end days of Shabbat exchanged."},
+    {"subject": "french", "question_id": "q5", "note": "Liked and disliked foods exchanged."},
+    {"subject": "spanish", "question_id": "q3", "note": "Tennis and football given to the wrong people."},
+    {"subject": "computer-science", "question_id": "q5", "note": "Areas for LAN and WAN exchanged."}
+   ],
+   "try_next": "For any pair, ask for a two-column table matching each item to its partner, then a check against the question."
+  }
+ ]
+}

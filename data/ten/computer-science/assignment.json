@@ -1,0 +1,266 @@
+{
+ "id": "ten-computer-science-1",
+ "title": "Homework 1: Binary, code and staying safe",
+ "class_name": "9T",
+ "teacher": "Mr Singh",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Binary and bytes",
+   "text": "Change the binary number 00101101 into denary. Say how many bytes there are in 16 bits. Explain why computers use binary.",
+   "topic": "Binary",
+   "marks": 3,
+   "answer": "45; 2 bytes; the circuits in a computer have only two states, on and off.",
+   "worked": [
+    "32 + 8 + 4 + 1 = 45.",
+    "8 bits make 1 byte, so 16 bits are 2 bytes.",
+    "Transistors are switches that are only on or off, shown by 1 and 0."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Gives 45."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Says there are 2 bytes in 16 bits."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says the computer's circuits, transistors or switches have only two states (on or off). 'Computers only understand binary' or 'it is easier' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "How many bits are there in 3 bytes?",
+    "accepted": [
+     "24",
+     "twenty four",
+     "twenty-four"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Loop and total",
+   "text": "Code: total = 0 / for i in range(1, 5): /     total = total + i / print(total) / print(i). What is printed first and what is printed second? Explain why i never reaches 5.",
+   "topic": "Python variables and loops",
+   "marks": 3,
+   "answer": "First 10, then 4. range(1, 5) stops before 5.",
+   "worked": [
+    "i takes the values 1, 2, 3 and 4.",
+    "total becomes 1 + 2 + 3 + 4 = 10.",
+    "The last value of i is 4 because range does not include the end number."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Says the first number printed is 10."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Says the second number printed is 4."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says range stops before the end number, or does not include 5. 'The loop stops at 4' with no mention of the range rule is not enough."
+    }
+   ],
+   "practice": {
+    "text": "What is the last number that range(2, 7) gives?",
+    "accepted": [
+     "6",
+     "six"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "Binary search",
+   "text": "A binary search looks for 9 in this list: 4, 9, 15, 23, 31, 38, 42. Which number does it check first, and which second? Explain why the list must be in order.",
+   "topic": "Algorithms",
+   "marks": 3,
+   "answer": "First 23, then 9. In a sorted list the search knows which half the target is in, so it can throw away the other half.",
+   "worked": [
+    "The middle item of the seven is 23.",
+    "9 is less than 23, so keep 4, 9, 15.",
+    "The middle of these is 9.",
+    "This only works if the numbers are in order."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Says 23 is checked first."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Says 9 is checked second."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says that in an ordered list you know which half the target must be in (or which half to throw away), by comparing it with the middle. 'Or it will not work' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Which search checks items one by one from the start of a list?",
+    "accepted": [
+     "linear",
+     "linear search",
+     "a linear search",
+     "serial search"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "RAM and storage",
+   "text": "Sam saves a story, types one more line, and then the power fails. Explain why the saved part is still there but the new line is lost. Name one device that could hold the saved part.",
+   "topic": "Hardware",
+   "marks": 3,
+   "answer": "The new line was only in RAM, which loses its contents without power. The saved part is in secondary storage, which keeps data without power, such as an SSD.",
+   "worked": [
+    "Unsaved work is held in RAM.",
+    "RAM is volatile, so it is wiped when the power goes.",
+    "Saving copies the work to secondary storage, which is non-volatile.",
+    "An SSD, hard drive or memory stick is such a device."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Says the new line was only in RAM, and RAM loses its data when the power goes off (is volatile). RAM must be named."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Says the saved part is in secondary storage (or storage, or a named storage device), which keeps data without power (is non-volatile). 'Because it was saved' alone is not enough."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Names a secondary storage device: hard drive, SSD, memory stick, USB drive, SD card, CD or DVD. RAM, ROM, 'the computer' or 'a device' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "What is the word for memory that loses its data when the power is off?",
+    "accepted": [
+     "volatile",
+     "volatile memory"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "LAN and WAN",
+   "text": "What size of area does a LAN cover, and what size of area does a WAN cover? Give one reason why a school connects its computers in a network.",
+   "topic": "Networks",
+   "marks": 3,
+   "answer": "A LAN covers a small area such as one building or site. A WAN covers a large area such as a country or the world. A network lets computers share files or printers.",
+   "worked": [
+    "LAN means local area network: one site.",
+    "WAN means wide area network: a large geographical area.",
+    "A school network lets people share files, printers or an internet connection."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Says a LAN covers a small area, such as one building, school or site."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Says a WAN covers a large area, such as many towns, a country or the world."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Gives a use of a network: share files, share printers or other hardware, share an internet connection, log in on any computer, or manage or back up centrally. 'So they are connected' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Which type of network is the internet, LAN or WAN?",
+    "accepted": [
+     "WAN",
+     "a WAN",
+     "wide area network"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "A fake email",
+   "text": "An email that claims to be from school asks Jo to click a link and type a password. Name this kind of attack. Give two signs that it may be fake. Give two things Jo should do. Explain why the attacker wants the password.",
+   "topic": "Staying safe online",
+   "marks": 6,
+   "answer": "Phishing. Signs: strange sender address, spelling mistakes, urgent threats, odd link. Do: not click the link, tell a teacher or IT, delete or report it. The attacker wants to get into Jo's account.",
+   "worked": [
+    "This is phishing.",
+    "Check the sender address, the spelling, the greeting and where the link goes.",
+    "Do not click or type anything; report it to a trusted adult.",
+    "With the password the attacker can log in as Jo and take information or send messages."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Names the attack as phishing. 'Hacking', 'a scam' or 'a virus' is not enough."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Gives one correct sign: odd sender address, spelling or grammar mistakes, urgent or threatening words, a strange link, no name in the greeting, or an unexpected request for a password."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Gives a second, different correct sign from the same list."
+    },
+    {
+     "code": "A4",
+     "marks": 1,
+     "text": "Gives one correct action: do not click the link, do not type the password, tell a teacher, parent or IT staff, report it, delete it, or check with the school another way. Replying to the email is not correct."
+    },
+    {
+     "code": "A5",
+     "marks": 1,
+     "text": "Gives a second, different correct action from the same list."
+    },
+    {
+     "code": "A6",
+     "marks": 1,
+     "text": "Says the attacker wants to log in to Jo's account, or to use it to take data or money, or to send messages as Jo. 'To hack Jo' or 'to steal it' alone is not enough."
+    }
+   ],
+   "practice": {
+    "text": "What is the name for a fake message that tries to trick you into giving your password?",
+    "accepted": [
+     "phishing",
+     "phishing email",
+     "a phishing email"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}

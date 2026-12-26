@@ -1,0 +1,34 @@
+{
+ "record": "r474",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "One number or word changes in sound work",
+   "text": "Across maths, sciences, history, geography, languages and computer science, the method or explanation is mostly right, but one number or word is wrong. This includes copied figures, sums, names and time words.",
+   "mistakes": ["slip"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q6", "note": "8(x + 7) ÷ 2 becomes 4x + 24."},
+    {"subject": "physics", "question_id": "q2", "note": "70 x 1.6 is given as 102."},
+    {"subject": "chemistry", "question_id": "q2", "note": "Writes sand crystals for the salt from evaporation."},
+    {"subject": "biology", "question_id": "q4", "note": "Fertilised egg given as 48, although the explanation says the number does not double."},
+    {"subject": "history", "question_id": "q2", "note": "Writes fleas on bats instead of rats."},
+    {"subject": "geography", "question_id": "q5", "note": "1200 is copied as 120000."},
+    {"subject": "french", "question_id": "q6", "note": "Writes dimanche for Saturdays."},
+    {"subject": "spanish", "question_id": "q5", "note": "Writes invierno for summer."},
+    {"subject": "computer-science", "question_id": "q1", "note": "Correct place values are added to 46, not 45."}
+   ],
+   "try_next": "After one answer, ask for each number and key word to be checked against the question, one by one."
+  },
+  {
+   "title": "Swaps the names of a matching pair",
+   "text": "In biology, geography and computer science, two terms are each given the other's meaning or example.",
+   "mistakes": ["swap"],
+   "evidence": [
+    {"subject": "biology", "question_id": "q3", "note": "Rabbit is called the producer and grass the primary consumer."},
+    {"subject": "geography", "question_id": "q1", "note": "Abrasion and attrition are given each other's descriptions."},
+    {"subject": "computer-science", "question_id": "q5", "note": "LAN and WAN are given each other's areas."}
+   ],
+   "try_next": "Before a written answer, ask for each of the paired terms to be matched to its meaning."
+  }
+ ]
+}

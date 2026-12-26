@@ -1,0 +1,188 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Hardrada at Stamford Bridge and",
+    "William at Hastings. His army was",
+    "weaker because of all the stuff that",
+    "happened before."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You matched each leader to the right battle.",
+   "what_changed": "Your reason for the weaker army uses the word 'stuff', so it does not say what happened.",
+   "hint": "What exactly had Harold's men been doing just before Hastings?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Belief: bad air",
+    "Really: fleas that lived on rats",
+    "Towns were dirty with rubbish in the",
+    "street so there were loads of rats."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each part clearly and linked rubbish in the streets to the rats.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "He wanted to leave Mary Queen of",
+    "Scots and marry Anne Boleyn, because",
+    "he wanted a son to take the throne."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named who Henry wanted to marry and gave a clear reason why.",
+   "what_changed": "The person you say Henry wanted to leave was not his wife.",
+   "hint": "Who was Henry's first wife, and which country did her family come from?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Event: Henry closing the monasteries",
+    "Year: 1536",
+    "Reason: the monks were loyal to the",
+    "Pope and not to him."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the event, the year and a reason about loyalty to the Pope.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "They were pushed out because of",
+    "enclosure and pulled to towns by",
+    "better pay. There were no proper",
+    "sewers so the water got dirty and",
+    "made people ill."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the chain from no proper sewers to people becoming ill.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "In 1914 Franz Ferdinand got shot in",
+    "the city of Sarajevo. Before that",
+    "there was already an arms race and",
+    "countries fighting over empires.",
+    "Austria-Hungary said Serbia was to",
+    "blame and declared war. Russia",
+    "backed Serbia and Germany backed",
+    "Austria because they had promised",
+    "support, so it spread."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    },
+    {
+     "code": "F1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used Russia and Germany as examples to show how the war spread.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain causes well, especially about disease in towns and the start of the war.",
+  "work_on": "Use exact details instead of general words, and check the names of the people you write about.",
+  "pattern": null
+ }
+}

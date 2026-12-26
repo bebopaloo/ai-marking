@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "10x + 9 = −11",
+    "10x = −20",
+    "x = −2",
+    "left: 7 × −2 + 9 = −5",
+    "right: 3 × −2 − 11 = −17"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You put your value into both sides and worked out each side correctly.",
+   "what_changed": "The change happened when you brought the x terms together on one side.",
+   "hint": "What must you do to both sides to remove the x term on the right?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "10x − 3 − 2x + 4",
+    "= 8x + 1",
+    "expression because there is no equals",
+    "sign"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave a clear reason why your answer is an expression.",
+   "what_changed": "When you expanded, the number outside each bracket did not reach every term inside.",
+   "hint": "Which terms inside each bracket does the number outside need to multiply?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10/15 − 12/15 = −2/15",
+    "because thirds and fifths are",
+    "different sizes so you have to make",
+    "them the same size first"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You subtracted correctly and explained that the pieces are different sizes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "72 ÷ 8 = 9",
+    "Sam = £45",
+    "Priya = £27",
+    "Priya gets 3/5 of the money"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 4,
+   "went_well": "You found the value of one part and shared the money correctly.",
+   "what_changed": "The change happened when you chose the bottom number of Priya's fraction.",
+   "hint": "How many parts is the whole amount of money split into?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "gradient = change in y / change in x",
+    "= −12/3 = −4",
+    "goes down, y gets smaller from 7 to",
+    "−5 as x gets bigger"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the rule for gradient and explained how y changes as x gets bigger.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "6x + 12 = 4(x + 7)",
+    "6x + 12 = 4x + 28",
+    "2x + 12 = 28",
+    "2x = 16, x = 8",
+    "length is 10 so area = 60 cm²",
+    "two of the same triangle fit together",
+    "to make a parallelogram with that",
+    "base and height so one is half"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "E1",
+    "E2",
+    "M1",
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 1
+    },
+    {
+     "code": "M1",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "A2",
+     "line": 5
+    },
+    {
+     "code": "R1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You formed and solved the equation well and explained the half using two triangles.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your reasons clearly, and your work on fractions, gradient and area is strong.",
+  "work_on": "Take care when you move terms across an equals sign and when you multiply out brackets.",
+  "pattern": null
+ }
+}

@@ -4,18 +4,27 @@ import '@fontsource/atkinson-hyperlegible/700.css';
 import '@fontsource/caveat/500.css';
 import './shared/theme.css';
 import { createRoot } from 'react-dom/client';
-import { App } from './App';
+import { App, type TwoHomeworks } from './App';
 import { useSubject, type Subject } from './shared/route';
 import { StoreProvider } from './shared/store';
 import type { Results } from './shared/types';
+import { useData } from './shared/useData';
 
 const root = createRoot(document.getElementById('root')!);
 const load = (file: string) =>
   fetch(`./data/${file}`).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<Results>; });
 
-function Homeworks({ homeworks }: { homeworks: Record<Subject, Results> }) {
+function Homeworks({ homeworks }: { homeworks: TwoHomeworks }) {
   const subject = useSubject();
-  return <StoreProvider key={subject} subject={subject} results={homeworks[subject]}><App homeworks={homeworks} /></StoreProvider>;
+  if (subject.startsWith('ten/')) return <TenHomework key={subject} subject={subject} homeworks={homeworks} />;
+  return <StoreProvider key={subject} subject={subject} results={homeworks[subject === 'science' ? 'science' : 'maths']}><App homeworks={homeworks} /></StoreProvider>;
+}
+
+/** One of the ten subjects. Its marks load when it opens. */
+function TenHomework({ subject, homeworks }: { subject: Subject; homeworks: TwoHomeworks }) {
+  const { data, error } = useData<Results>(`${subject}.json`);
+  if (error) return <main className="wrap"><h1>The marks did not load</h1><p>Reload the page. ({error})</p></main>;
+  return data && <StoreProvider subject={subject} results={data}><App homeworks={homeworks} /></StoreProvider>;
 }
 
 Promise.all([load('results.json'), load('science.json')])

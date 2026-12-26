@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Dish: evaporating",
+    "Window: condensing",
+    "The water gas in the air touches the cold",
+    "glass so it loses energy and becomes a",
+    "liquid again."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the water gas loses energy at the cold glass and changes state.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "1. filtering",
+    "2. evaporation",
+    "The sand does not dissolve in water so it",
+    "cant get through the filter paper, but the",
+    "salt water can."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what gets through the filter paper and what does not.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "X is the strong acid and Y is the strong",
+    "alkali. The pH goes up because Y waters",
+    "down the acid like water does."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You identified both liquids and said which way the pH moves.",
+   "what_changed": "The explanation treats the alkali as if it only thins the acid.",
+   "hint": "What kind of reaction happens when an acid and an alkali meet?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "magnesium + hydrochloric acid = magnesium",
+    "chloride + hydrogen",
+    "You test it with a thing and it makes a",
+    "noise."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You wrote the word equation with both reactants and both products.",
+   "what_changed": "The description of the gas test does not yet name what you use or what you hear.",
+   "hint": "What exact object do you hold near the gas, and how would you describe the sound?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The reaction speeds up. Powder has lots",
+    "more surface area so particles can hit it",
+    "more often."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the bigger surface area to particles hitting the marble more often.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The magnesium fizzes quickly, the zinc only",
+    "fizzes gently and the copper doesnt react.",
+    "This shows magnesium is most reactive, then",
+    "zinc, then copper, as a reactive metal gives",
+    "off gas faster. Keep the type of acid and",
+    "the temperature the same."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described all three metals and used how fast gas is given off to explain your order.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You describe what happens clearly and explain separating and rates of reaction well.",
+  "work_on": "Use exact scientific names for equipment and results, and check your explanation of what happens between acids and alkalis.",
+  "pattern": null
+ }
+}

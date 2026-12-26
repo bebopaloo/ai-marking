@@ -66,6 +66,11 @@ class Theme(StrEnum):
     MISSING_IDEA = "missing_idea"
     FORMULA = "formula"
     UNIT = "unit"
+    HALF_ANSWER = "half_answer"  # This one and the next four are for the ten subjects.
+    VAGUE = "vague"
+    SWAP = "swap"
+    VERB_FORM = "verb_form"
+    LANGUAGE = "language"
     OTHER = "other"
 
 

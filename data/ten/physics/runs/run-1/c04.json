@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Speed = distance ÷ time",
+    "Cyclist = 6 m/s",
+    "Runner = 5 m/s",
+    "Cyclist wins because 6 is greater than",
+    "5."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the rule for speed and compared the two speeds to explain your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "70 x 1.6 = 112 N",
+    "The mass stays 70 kg because they",
+    "still have the same amount of matter."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your multiplication and gave a clear reason about the astronaut's mass.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The density is 8 grams per cubic",
+    "centimetre. The block sinks because its",
+    "density is higher than waters density."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the sinking by comparing the block's density with the density of water.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The GPE store empties into the kinetic",
+    "store. Not all of it gets there because",
+    "the ball hits air particles on the way",
+    "and heats them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the missing energy to the ball hitting air particles.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "circuit A = other bulb turns off",
+    "circuit B = other bulb still works",
+    "why: A is one single loop and now it is",
+    "broken"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained circuit A by saying its single loop is now broken.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Sound is a longitudinal wave. The",
+    "particles vibrate parallel to the way",
+    "the wave goes.",
+    "It cant go in space because there are",
+    "no particles to pass it on."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F3",
+     "line": 1
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 2
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You described clearly how the particles vibrate compared with the way the wave goes.",
+   "what_changed": "Your answer covers the wave and space, but it leaves out the calculation part of the question.",
+   "hint": "Which part at the start of the question asks you to work something out with numbers?"
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear reasons and use science words such as matter, density and longitudinal.",
+  "work_on": "Check that you have answered every part of a long question, including any calculation.",
+  "pattern": null
+ }
+}

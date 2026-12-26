@@ -1,0 +1,17 @@
+{
+ "record": "r369",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Swaps the two items in a matching pair",
+   "text": "In maths, chemistry and biology, the answers have the right two items but attach them the wrong way round. This is one of several kinds of mistake in the work.",
+   "mistakes": ["swap"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q2", "note": "Meanings of 'expression' and 'equation' are exchanged."},
+    {"subject": "chemistry", "question_id": "q4", "note": "Products and reactants are on the wrong sides of the equation."},
+    {"subject": "biology", "question_id": "q2", "note": "Amylase and protease are matched to each other's food."}
+   ],
+   "try_next": "Give two or three quick matching pairs and ask the pupil to say how they checked which goes with which."
+  }
+ ]
+}

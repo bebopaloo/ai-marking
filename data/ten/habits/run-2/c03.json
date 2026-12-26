@@ -1,0 +1,24 @@
+{
+ "record": "r171",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Leaves a late, often longest, question blank",
+   "text": "All ten subjects have one question with no answer, usually the long last one (eight subjects) and otherwise question 5. Most other answers gain full marks.",
+   "mistakes": ["blank"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q6", "note": "Six-mark area question has no answer."},
+    {"subject": "physics", "question_id": "q6", "note": "Six-mark echo and sound question has no answer."},
+    {"subject": "chemistry", "question_id": "q5", "note": "Rates question is blank, although question 6 after it is fully answered."},
+    {"subject": "biology", "question_id": "q6", "note": "Six-mark pondweed question has no answer."},
+    {"subject": "history", "question_id": "q6", "note": "Six-mark causes of war question has no answer."},
+    {"subject": "geography", "question_id": "q6", "note": "Six-mark volcano question has no answer."},
+    {"subject": "religious-studies", "question_id": "q6", "note": "Five-mark question on eating meat has no answer."},
+    {"subject": "french", "question_id": "q5", "note": "Food translation is blank, although question 6 after it is fully answered."},
+    {"subject": "spanish", "question_id": "q6", "note": "Six-mark holidays question has no answer."},
+    {"subject": "computer-science", "question_id": "q6", "note": "Six-mark fake email question has no answer."}
+   ],
+   "try_next": "Ask for the last question to be started first in the next task, and see whether it gets answered."
+  }
+ ]
+}

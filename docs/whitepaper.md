@@ -2,7 +2,7 @@
 
 A short paper about a prototype. The prototype illustrates a possible solution and a route to build it. It does not prove that the approach works with real pupils.
 
-The prototype covers two Year 9 homeworks for one invented class: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it. One separate test uses explanations by real pupils from a public data set, and the paper shows only its counts.
+The prototype covers ten Year 9 subjects for one invented class of 12 pupils. A larger invented class of 30 has two homeworks: maths, and science with a long written answer. Another, harder set of answers tests where the marking breaks. No real pupil's work appears in it. One separate test uses explanations by real pupils from a public data set, and the paper shows only its counts.
 
 ## 1. The problem
 
@@ -30,13 +30,17 @@ The idea is simple. AI does the first mark. The teacher decides and releases. Th
 
 **The teacher sees the class.** The app groups mistakes into themes, such as sign errors or blank answers. It shows which pupils share each theme. It also shows a learning pattern for a pupil where the marking found one, with the questions that support it. The pupil screens do not show this pattern.
 
-**The teachers see both subjects together.** A profile joins a pupil's maths and science. It makes at most two claims, such as "Leaves the last questions blank". Code picks a claim only if the pupil makes that mistake more often than the class in both subjects, and Claude writes the words. Each claim shows the answers behind it, as images of the pupil's page, and names the answers that speak against it. The teacher can change the words or delete the claim. If the teacher changes a mark and too little evidence is left, the app takes the claim away. Pupils do not see the profile.
+**The teachers see all ten subjects together.** The app shows what repeats in one pupil's work, in one subject or in many. Claude reads all the marked work and proposes a pattern. Code keeps it only if the pupil makes that mistake much more often than the class.
+
+**An earlier version shows two subjects.** A profile of the larger class joins a pupil's maths and science. It makes at most two claims, such as "Leaves the last questions blank". Code picks a claim only if the pupil makes that mistake more often than the class in both subjects, and Claude writes the words. Each claim shows the answers behind it, as images of the pupil's page, and names the answers that speak against it. The teacher can change the words or delete the claim. If the teacher changes a mark and too little evidence is left, the app takes the claim away. Pupils do not see the profile.
 
 ## 3. How it works
 
 **A synthetic class.** The class has 30 invented pupils. The homework has 10 questions worth 24 marks. Its topics follow key stage 3 maths units from Oak National Academy, and the questions are our own. Six pupils have a designed learning pattern. For example, one makes sign errors, and one gives correct answers with no working. Another starts well and leaves the longer questions blank. Code creates the other 24 pupils. A separate answer key records the planned mistakes and the expected marks.
 
 **A second subject.** The same 30 pupils also have a science homework, with another teacher. It has 9 questions worth 25 marks, on key stage 3 units in biology, chemistry and physics. Eight questions are short. The last one asks for a written explanation worth 6 marks: how faster breathing and a faster heart help a runner's muscles. Its mark scheme has six points, one for each idea. The class gave 28 different answers to it, and two pupils left it blank.
+
+**Ten subjects.** A second class has 12 invented pupils and one homework in each of ten subjects. Eight pupils have a prescribed pattern, such as "says what happens, but not why". One list of names for mistakes serves all the subjects. A name says what the pupil did, not the topic, so the same habit has the same name in history and in physics.
 
 **Page images.** Code draws each pupil's answers onto worksheet pages, one pen stroke at a time. Each pupil has their own letter shapes, slant, spacing and pen, so no two pupils write alike. A setting makes the writing neater or messier. In each homework, two answers have a smudge over an important digit. These images are the marker's only view of the pupil's work.
 
@@ -80,9 +84,53 @@ One limit follows from the static design. The data file holds the correct answer
 
 ## 4. Results
 
-We compare the marks from the runs with the planned answer key. The marker does not see the key. There are three sets: the maths homework of the class, a harder set that we built to make the marking fail, and the science homework of the class. The figures describe these synthetic sets and no more.
+We compare the marks from the runs with the planned answer key. The marker does not see the key. There are four sets: the homeworks in ten subjects, the maths homework of the larger class, a harder set that we built to make the marking fail, and the science homework of the larger class. The figures describe these synthetic sets and no more.
 
 The most important figure is the number of **missed** marks. A missed mark is a wrong mark that no flag brings to the teacher. A flagged mark can be wrong too, but the teacher sees it before the pupil does.
+
+### Ten subjects: the marks, and the patterns
+
+This is the main test of the prototype. It asks two questions. Does the marking follow a mark scheme in every subject? And if a pupil has a pattern that we prescribed, does the AI find it?
+
+The subjects are maths, physics, chemistry, biology, history, geography, religious studies, French, Spanish and computer science. Each homework has six questions, and the last one needs a long answer. Twelve pupils answered all 60 questions on handwritten pages. Eight of them have a prescribed pattern, and everybody also makes ordinary mistakes. Most patterns show only about once in each homework, so no single homework can show them.
+
+| Measure | Result |
+|---|---|
+| Marks that agree with the key | 720 of 720, in one run |
+| Answers with the planned name for the mistake | 204 of 215 (95%) |
+| Prescribed patterns found | 8 of 8, in both runs |
+| Other pupils with a claim, by the rule that we fixed first | 3 of 4 |
+| Other pupils with a claim, by the corrected rule | 0 of 4 |
+
+| Prescribed pattern | What the AI says | Cited answers |
+|---|---|---|
+| Small slips in work that is right | One number or word changes in sound work | 9 in 9 subjects |
+| Says what, but not why | Says what happens, but not why | 10 in 9 subjects |
+| Leaves the last questions blank | Leaves whole questions blank, mostly long last ones | 10 in 10 subjects |
+| Answers half of the question | Leaves out one part of multi-part questions | 12 in 10 subjects |
+| Vague words in place of the exact word | Uses general words where the exact detail is needed | 11 in 10 subjects |
+| Puts two things the wrong way round | Puts two paired things the wrong way round | 11 in 10 subjects |
+| Wrong verb forms in French and Spanish | Verb forms go wrong in French and Spanish | 6 in 2 subjects |
+| Loses a minus sign in maths | Signs change or get lost in maths | 4 in maths |
+
+**The evidence is right too.** The work holds 73 planned examples of these eight patterns. The claims cite 71 of them, and only two other answers.
+
+**One subject can be enough.** The marker itself reported the lost minus signs from the maths homework alone, and the verb forms from one language homework alone. The other six patterns need several subjects.
+
+**Claude and code do better together.** We compared three ways to decide, on the same marks.
+
+| Way | Patterns found | Other pupils with a claim |
+|---|---|---|
+| First version: Claude picks, with three examples | 8 of 8 | 3 of 4 |
+| The rule for two subjects: code picks | 7 of 8 | 1 of 4 |
+| Joined, as we fixed it first | 8 of 8 | 3 of 4 |
+| Joined, with the corrected comparison | 8 of 8 | 0 of 4 |
+
+**One of our three pass rules failed.** We had allowed a claim for one of the four other pupils, and three got one. These claims were not false: the pupils did make those mistakes, three to seven times. But the class makes them too.
+
+**The cause was a fault in our comparison.** It looked only at the subjects that Claude cited, where the mistake is by definition present. So a pupil with three such mistakes looked unusual. The corrected rule compares all ten subjects. It removes all the extra claims and keeps all eight patterns, in both runs. We made this correction after we saw the result, so new homework must confirm it.
+
+**This is an easier test than a school.** Claude wrote the homework and the wrong answers, and each wrong answer shows one clear kind of mistake. The handwriting is neat. The list of names contains every prescribed pattern, so the marker looks for them. The agents could also see a message which said that pupils can have prescribed patterns. A perfect score tells us more about these answers than about real ones.
 
 ### The class: maths
 
@@ -626,6 +674,8 @@ The rule about two wrong answers looked safe. But 74 of our 76 careless pupils h
 
 ### What we changed, and when
 
+For the ten subjects, we fixed the design, the three ways and the pass rules before any run. A larger Claude model then marked 388 different typed answers without the key. It gave the planned mark for 384. By the text of the scheme, two of the other four were faults in the key, and we corrected them. For the last two, we accept a second mark. The key did not change after that. There was one marking run and two runs of the search for patterns, and nobody corrected an answer. We changed the comparison with the class after the result, as the first section says. The logs show that the agents opened no key.
+
 We fixed the hard test's pages and key before the marking began. Before that point, Claude reviewed all 140 different answers in the key, and replaced two whose fair mark a teacher could dispute. A small pilot on five class papers, in other handwriting, showed that the messy levels were too easy. So we made them messier. We did not change the key, the pages or the marking instructions after we saw the marks.
 
 For science we fixed the questions, the pages, the key, the instructions and the rule for the app before the marking. First, a Claude agent with a larger model marked the 98 different typed answers without the key. It agreed on 97. The other was a planned unusual method, and we then accepted both marks for it. We accepted a second mark for one other borderline answer too. There was one round of marking, and we did not tune the instructions for it.
@@ -674,8 +724,9 @@ The results above cannot show that this is safe or useful in a school. Each gap 
 | The tidiness check could be unfair to pupils who find handwriting hard. | Compare its decisions with several teachers. Count who gets papers back. Agree other ways to hand in work, such as typing, before any pupil needs them. Let the teacher ask for a clearer photo first. |
 | Code draws the handwriting, the pencil and the phone photo. Real pages are messy in ways that we did not plan. | Mark real scans with consent, from phones and school scanners. Include arrows, diagrams and work in the margin. |
 | Claude planned the mistakes, wrote the key and did the marking. The key may share the marker's blind spots. | Teachers who did not build the system mark the same scripts blind. Compare teacher with teacher, then AI with teachers. |
-| There are two homeworks, and only one long written question. Its invented answers are clearer than real ones. | Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test. |
-| A profile can present a match by chance as a habit of the pupil. The rule against this misses many habits. | Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
+| The written answers are invented, and they are clearer than real ones. | Collect real written answers that several teachers have marked, with consent. Include answers that are half right. Compare the AI with the range of the teachers' marks. Set a pass level for each subject before the test. |
+| We corrected the rule for patterns in ten subjects after we saw the result. | Fix the rule now. Then test it on new homework from the same class, and on a new class with other patterns. |
+| A profile can present a match by chance as a habit of the pupil. The rule for two subjects misses many habits. | Use more homeworks for each pupil. Test the rule on real pupils' work. Show that real pupils match more often than shuffled ones, and that the mistake comes back in later homework. Remove claims after a fixed time. Limit who sees them, and let the pupil and the family question them. |
 | The pupils in the test of the follow-up question are code, and each one follows one rule. | Ask real pupils the follow-up question. Then ask them to explain their method, and compare it with the cause that Claude named. |
 | Claude chooses well when it sees only an answer, but it asks too much when it sees the working. | Repeat it with real pupils. Tell Claude what a question costs, and measure if it then asks less. Let teachers say which questions were worth the time. |
 | Claude's list of wrong rules can miss the rule of a pupil. Then code names a wrong one, or nothing. | Collect the wrong answers that no rule fits, and let Claude and a teacher add rules. Count how often each rule comes back in a later answer of the same real pupil. |

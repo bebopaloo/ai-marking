@@ -1,0 +1,3905 @@
+{
+ "marks": {
+  "maths": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 31,
+   "named": 30
+  },
+  "physics": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 19,
+   "named": 19
+  },
+  "chemistry": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 15,
+   "named": 15
+  },
+  "biology": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 22,
+   "named": 22
+  },
+  "history": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 18,
+   "named": 17
+  },
+  "geography": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 24,
+   "named": 24
+  },
+  "religious-studies": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 23,
+   "named": 21
+  },
+  "french": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 20,
+   "named": 16
+  },
+  "spanish": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 28,
+   "named": 25
+  },
+  "computer-science": {
+   "answers": 72,
+   "right": 72,
+   "flagged": 0,
+   "missed": 0,
+   "mistakes": 15,
+   "named": 15
+  }
+ },
+ "single_homework": [
+  "c07",
+  "c08"
+ ],
+ "ways": {
+  "app": {
+   "found": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07"
+   ],
+   "others_with_claim": [
+    "c10"
+   ],
+   "extra": 5
+  },
+  "first-1": {
+   "found": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "others_with_claim": [
+    "c09",
+    "c10",
+    "c12"
+   ],
+   "extra": 3
+  },
+  "joined-1": {
+   "found": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "others_with_claim": [
+    "c09",
+    "c10",
+    "c12"
+   ],
+   "extra": 1
+  },
+  "everywhere-1": {
+   "found": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "others_with_claim": [],
+   "extra": 0
+  },
+  "first-2": {
+   "found": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "others_with_claim": [
+    "c09",
+    "c10",
+    "c12"
+   ],
+   "extra": 2
+  },
+  "joined-2": {
+   "found": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "others_with_claim": [
+    "c09",
+    "c10",
+    "c12"
+   ],
+   "extra": 0
+  },
+  "everywhere-2": {
+   "found": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "others_with_claim": [],
+   "extra": 0
+  }
+ },
+ "claims": {
+  "joined-1": {
+   "c01": [
+    {
+     "habit": {
+      "title": "One number or word changes in sound work",
+      "text": "Across maths, sciences, history, geography, languages and computer science, the method or explanation is mostly right, but one number or word is wrong. This includes copied figures, sums, names and time words.",
+      "mistakes": [
+       "slip"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "8(x + 7) ÷ 2 becomes 4x + 24."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "70 x 1.6 is given as 102."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q2",
+        "note": "Writes sand crystals for the salt from evaporation."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Fertilised egg given as 48, although the explanation says the number does not double."
+       },
+       {
+        "subject": "history",
+        "question_id": "q2",
+        "note": "Writes fleas on bats instead of rats."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "1200 is copied as 120000."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "Writes dimanche for Saturdays."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Writes invierno for summer."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "Correct place values are added to 46, not 45."
+       }
+      ],
+      "try_next": "After one answer, ask for each number and key word to be checked against the question, one by one."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 0.59,
+     "score": 18.06,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Swaps the names of a matching pair",
+      "text": "In biology, geography and computer science, two terms are each given the other's meaning or example.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "Rabbit is called the producer and grass the primary consumer."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q1",
+        "note": "Abrasion and attrition are given each other's descriptions."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "LAN and WAN are given each other's areas."
+       }
+      ],
+      "try_next": "Before a written answer, ask for each of the paired terms to be matched to its meaning."
+     },
+     "subjects": [
+      "biology",
+      "geography",
+      "computer-science"
+     ],
+     "seen": 3,
+     "expected": 0.91,
+     "score": 2.74,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c02": [
+    {
+     "habit": {
+      "title": "Says what happens, but not why",
+      "text": "In many subjects, the answers give a fact or result but leave out, or do not pin down, the reason the question asks for. Several other answers do give clear reasons.",
+      "mistakes": [
+       "no_reason",
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Says the line goes down, with no mention of the negative gradient."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q4",
+        "note": "Says not all energy reaches the kinetic store, but not why."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder reacts faster, with no reason about particles."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q1",
+        "note": "Says muscle cells have many mitochondria, but not why they need them."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q5",
+        "note": "Gives 'the way the blood is' as the reason, without naming pressure."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Says there were alliances and the war grew, but not how."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Says vaccines lower the death rate, but not how."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q5",
+        "note": "Says Hindus try to do good, but not why karma leads to this."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "Names oldest and youngest, but gives no ages to show how."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q4",
+        "note": "Restates what is kept and lost, with no explanation."
+       }
+      ],
+      "try_next": "After an answer, ask for one more sentence that starts 'This happens because…' and check that it names the cause."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 2.7,
+     "score": 7.6,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Leaves out the last part of a question",
+      "text": "In some questions with several parts, mostly in Spanish and also in physics and maths, the answer stops before a later part is done.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Writes own getting-up time only; the sister's part is missing."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Translates the tennis part only; the friends' football is missing."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Translates the travel plan, but not the reason about the heat."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Stops after density; does not say float or sink, or why."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Solves for x and explains the half, but gives no rectangle area."
+       }
+      ],
+      "try_next": "Before writing, ask for each part of the question to be numbered, then ticked off when answered."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 1.13,
+     "score": 5.1,
+     "faults": []
+    }
+   ],
+   "c03": [
+    {
+     "habit": {
+      "title": "Leaves whole questions blank, mostly long last ones",
+      "text": "Ten answers are blank, across all the subjects. Eight are the long last question of a homework, and the other two are question 5.",
+      "mistakes": [
+       "blank"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Question 5 is blank."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "Last, 5-mark question is blank."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Translation in question 5 is blank."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       }
+      ],
+      "try_next": "Ask for the last question to be started first, with one line for its first part."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 0.35,
+     "score": 25.81,
+     "faults": []
+    }
+   ],
+   "c04": [
+    {
+     "habit": {
+      "title": "Leaves out one part of multi-part questions",
+      "text": "Across all ten subjects, answers often do some parts well and then leave out another requested part altogether. The parts that are written are mostly correct.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Simplifies, but does not say expression or equation, or why."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Solves for x and explains the half, but gives no area."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "No distance or speed calculation."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Does not name the change of state in the dish."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Skips the process that goes on all the time and its gas."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Names the event and reason, but gives no year."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Gives the bay, but not which rock forms the headland."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "Does not name the holy book."
+       },
+       {
+        "subject": "french",
+        "question_id": "q4",
+        "note": "Names Spain, but not the country still to be visited."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q1",
+        "note": "Leaves out the clause about the cousin."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Leaves out the reason, 'because it is hot'."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives the first number checked, but not the second."
+       }
+      ],
+      "try_next": "Ask the pupil to number each thing the question asks for and tick them off before moving on."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 12,
+     "expected": 0.99,
+     "score": 21.07,
+     "faults": []
+    }
+   ],
+   "c05": [
+    {
+     "habit": {
+      "title": "Uses general words where the exact detail is needed",
+      "text": "In many subjects, words such as \"things\", \"stuff\", \"that\" or \"those places\" stand where the mark needs the exact word or detail. The surrounding answer is often on the right lines.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "\"Not the same things\" does not say that thirds and fifths differ in size."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "\"Same stuff\" stands for the same amount of matter."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "\"A thing\" and \"a noise\" stand for lit splint and squeaky pop."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "\"Changes things in the food chain\" does not say fewer rabbits are eaten."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "\"Those places\" does not name the monasteries."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "\"Things that go wrong\" does not say how deaths are prevented."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "\"The thing that happened\" does not name the resurrection."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "\"To do with that\" does not link the precept to killing animals."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "\"The numbers they said\" does not give the ages."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "\"How it ends\" does not name comí or its past form."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "\"Do stuff with it\" does not say what the attacker would do."
+       }
+      ],
+      "try_next": "Ask the pupil to circle words like \"thing\", \"stuff\" or \"that\" and replace each with the exact name."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 1.18,
+     "score": 16.78,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Leaves out one part of a multi-part question",
+      "text": "In geography, religious studies and Spanish, some answers cover part of the question well and leave another requested item or detail out.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Gives the mean only; weather or climate and the reason are missing."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Gives when Shabbat begins but not when it ends."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "Gives one way of showing equality where two are asked."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Translates the first half of the sentence only."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Gives both countries but neither form of transport."
+       }
+      ],
+      "try_next": "Before writing, ask the pupil to number each thing the question asks for, then tick each one off."
+     },
+     "subjects": [
+      "geography",
+      "religious-studies",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 1.42,
+     "score": 4.2,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c06": [
+    {
+     "habit": {
+      "title": "Puts two paired things the wrong way round",
+      "text": "In all ten subjects, some answers exchange two names, numbers, meanings or parts of a calculation. Often the related facts are otherwise present in the answer.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Divides change in x by change in y."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Divides volume by mass to find density."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Condensation and evaporation given to the wrong places."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q3",
+        "note": "Acid and alkali given to the wrong liquids."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Sperm cell and fertilised egg numbers exchanged."
+       },
+       {
+        "subject": "history",
+        "question_id": "q3",
+        "note": "Catherine of Aragon and Anne Boleyn exchanged."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Meanings of weather and climate exchanged."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Start and end days of Shabbat exchanged."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Liked and disliked foods exchanged."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Tennis and football given to the wrong people."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "Areas for LAN and WAN exchanged."
+       }
+      ],
+      "try_next": "For any pair, ask for a two-column table matching each item to its partner, then a check against the question."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 0.88,
+     "score": 19.7,
+     "faults": []
+    }
+   ],
+   "c07": [
+    {
+     "habit": {
+      "title": "Verb forms go wrong in French and Spanish",
+      "text": "In French and Spanish translations, the right verb is often chosen but has the wrong ending, helping verb or tense, or is left as an infinitive. This happens when the person or tense has to change the verb.",
+      "mistakes": [
+       "verb_form"
+      ],
+      "evidence": [
+       {
+        "subject": "french",
+        "question_id": "q2",
+        "note": "Writes \"nous avez\" for \"nous avons\"."
+       },
+       {
+        "subject": "french",
+        "question_id": "q3",
+        "note": "Writes \"j'ai allé\" although the explanation says aller takes être."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Writes \"je n'aimer pas\", leaving the infinitive."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Writes \"mi hermana me levanto\", keeping the \"I\" form."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Writes present \"juegan\" for the friends in a past sentence."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Writes \"vamos a viajamos\" instead of the infinitive after \"a\"."
+       }
+      ],
+      "try_next": "Before writing a sentence, ask the pupil to mark who does each verb and when, then check each verb against both."
+     },
+     "subjects": [
+      "french",
+      "spanish"
+     ],
+     "seen": 6,
+     "expected": 0.23,
+     "score": 15.63,
+     "faults": []
+    }
+   ],
+   "c08": [
+    {
+     "habit": {
+      "title": "Signs change or get lost in maths",
+      "text": "In maths, a minus sign is lost, or a number keeps the wrong sign when moved across an equation. The other steps in these answers mostly follow correctly.",
+      "mistakes": [
+       "sign"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q1",
+        "note": "Moving 9 across gives 20 instead of −20."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "10/15 − 12/15 written as positive 2/15."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "−5 − 7 written as 12."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Moving 12 across gives 28 + 12."
+       }
+      ],
+      "try_next": "Ask for the sign of each subtraction or moved term to be said aloud and checked before the next line."
+     },
+     "subjects": [
+      "maths"
+     ],
+     "seen": 4,
+     "expected": 0.16,
+     "score": 10.69,
+     "faults": []
+    }
+   ],
+   "c09": [
+    {
+     "habit": {
+      "title": "Swaps the two items in a matching pair",
+      "text": "In maths, chemistry and biology, the answers have the right two items but attach them the wrong way round. This is one of several kinds of mistake in the work.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Meanings of 'expression' and 'equation' are exchanged."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "Products and reactants are on the wrong sides of the equation."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q2",
+        "note": "Amylase and protease are matched to each other's food."
+       }
+      ],
+      "try_next": "Give two or three quick matching pairs and ask the pupil to say how they checked which goes with which."
+     },
+     "subjects": [
+      "maths",
+      "chemistry",
+      "biology"
+     ],
+     "seen": 3,
+     "expected": 0.39,
+     "score": 4.88,
+     "faults": []
+    }
+   ],
+   "c10": [
+    {
+     "habit": {
+      "title": "Leaves one part of the question unanswered",
+      "text": "In chemistry, history, geography, religious studies and computer science, some answers give one part and leave out another. The missing part is often the reason.",
+      "mistakes": [
+       "no_reason",
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder reacts faster, with no explanation."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Says what the king's men did, but not why Henry did it."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Names headland and bay rocks, with no reason."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Calculates the mean; no answer on weather or climate."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Says the oceanic plate sinks, but not why."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Covers Christmas only; Easter is missing."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "No answer for the number of bytes in 16 bits."
+       }
+      ],
+      "try_next": "Before writing, ask for each part of the question to be numbered, then ticked off when answered."
+     },
+     "subjects": [
+      "chemistry",
+      "history",
+      "geography",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 1.86,
+     "score": 5.78,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Puts two things the wrong way round",
+      "text": "In geography, Spanish, computer science and French, answers exchange two names, two countries, two steps or two tenses. Other lines in the same answers often show the right knowledge.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "Gives Country X the figure that belongs to Country Y."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "Ana and Luis are matched to the wrong times."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives 9 as the first check and 23 as the second."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "Describes the near future with the perfect tense pattern."
+       }
+      ],
+      "try_next": "Ask for a quick two-column match of each name to its fact before the sentence is written."
+     },
+     "subjects": [
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 4,
+     "expected": 0.75,
+     "score": 4.93,
+     "faults": []
+    }
+   ],
+   "c11": [],
+   "c12": [
+    {
+     "habit": {
+      "title": "Uses general words where the detail is needed",
+      "text": "In maths, physics, geography and religious studies, the answers use phrases such as \"not the same\", \"it is more\" or \"the thing that happened\". The exact difference, quantity or event that earns the mark is not named.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "Says the fractions \"are not the same things\", not that the parts differ in size."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q1",
+        "note": "Says the cyclist is faster \"because it is more\", without saying speed."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Says the rocks \"are not the same\", with nothing about how fast they erode."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Describes Easter as \"the thing that happened to him at the end\"."
+       }
+      ],
+      "try_next": "When an answer says \"it\", \"thing\" or \"not the same\", ask: \"What exactly, and in what way?\""
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "geography",
+      "religious-studies"
+     ],
+     "seen": 4,
+     "expected": 0.78,
+     "score": 4.81,
+     "faults": []
+    }
+   ]
+  },
+  "everywhere-1": {
+   "c01": [
+    {
+     "habit": {
+      "title": "One number or word changes in sound work",
+      "text": "Across maths, sciences, history, geography, languages and computer science, the method or explanation is mostly right, but one number or word is wrong. This includes copied figures, sums, names and time words.",
+      "mistakes": [
+       "slip"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "8(x + 7) ÷ 2 becomes 4x + 24."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "70 x 1.6 is given as 102."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q2",
+        "note": "Writes sand crystals for the salt from evaporation."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Fertilised egg given as 48, although the explanation says the number does not double."
+       },
+       {
+        "subject": "history",
+        "question_id": "q2",
+        "note": "Writes fleas on bats instead of rats."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "1200 is copied as 120000."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "Writes dimanche for Saturdays."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Writes invierno for summer."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "Correct place values are added to 46, not 45."
+       }
+      ],
+      "try_next": "After one answer, ask for each number and key word to be checked against the question, one by one."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 0.7,
+     "score": 16.65,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Swaps the names of a matching pair",
+      "text": "In biology, geography and computer science, two terms are each given the other's meaning or example.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "Rabbit is called the producer and grass the primary consumer."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q1",
+        "note": "Abrasion and attrition are given each other's descriptions."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "LAN and WAN are given each other's areas."
+       }
+      ],
+      "try_next": "Before a written answer, ask for each of the paired terms to be matched to its meaning."
+     },
+     "subjects": [
+      "biology",
+      "geography",
+      "computer-science"
+     ],
+     "seen": 3,
+     "expected": 2.16,
+     "score": 1.0,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c02": [
+    {
+     "habit": {
+      "title": "Says what happens, but not why",
+      "text": "In many subjects, the answers give a fact or result but leave out, or do not pin down, the reason the question asks for. Several other answers do give clear reasons.",
+      "mistakes": [
+       "no_reason",
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Says the line goes down, with no mention of the negative gradient."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q4",
+        "note": "Says not all energy reaches the kinetic store, but not why."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder reacts faster, with no reason about particles."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q1",
+        "note": "Says muscle cells have many mitochondria, but not why they need them."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q5",
+        "note": "Gives 'the way the blood is' as the reason, without naming pressure."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Says there were alliances and the war grew, but not how."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Says vaccines lower the death rate, but not how."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q5",
+        "note": "Says Hindus try to do good, but not why karma leads to this."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "Names oldest and youngest, but gives no ages to show how."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q4",
+        "note": "Restates what is kept and lost, with no explanation."
+       }
+      ],
+      "try_next": "After an answer, ask for one more sentence that starts 'This happens because…' and check that it names the cause."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 3.51,
+     "score": 5.69,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Leaves out the last part of a question",
+      "text": "In some questions with several parts, mostly in Spanish and also in physics and maths, the answer stops before a later part is done.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Writes own getting-up time only; the sister's part is missing."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Translates the tennis part only; the friends' football is missing."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Translates the travel plan, but not the reason about the heat."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Stops after density; does not say float or sink, or why."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Solves for x and explains the half, but gives no rectangle area."
+       }
+      ],
+      "try_next": "Before writing, ask for each part of the question to be numbered, then ticked off when answered."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 3.32,
+     "score": 1.43,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c03": [
+    {
+     "habit": {
+      "title": "Leaves whole questions blank, mostly long last ones",
+      "text": "Ten answers are blank, across all the subjects. Eight are the long last question of a homework, and the other two are question 5.",
+      "mistakes": [
+       "blank"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Question 5 is blank."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "Last, 5-mark question is blank."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Translation in question 5 is blank."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "Last, 6-mark question is blank."
+       }
+      ],
+      "try_next": "Ask for the last question to be started first, with one line for its first part."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 0.35,
+     "score": 25.81,
+     "faults": []
+    }
+   ],
+   "c04": [
+    {
+     "habit": {
+      "title": "Leaves out one part of multi-part questions",
+      "text": "Across all ten subjects, answers often do some parts well and then leave out another requested part altogether. The parts that are written are mostly correct.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Simplifies, but does not say expression or equation, or why."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Solves for x and explains the half, but gives no area."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "No distance or speed calculation."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Does not name the change of state in the dish."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Skips the process that goes on all the time and its gas."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Names the event and reason, but gives no year."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Gives the bay, but not which rock forms the headland."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "Does not name the holy book."
+       },
+       {
+        "subject": "french",
+        "question_id": "q4",
+        "note": "Names Spain, but not the country still to be visited."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q1",
+        "note": "Leaves out the clause about the cousin."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Leaves out the reason, 'because it is hot'."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives the first number checked, but not the second."
+       }
+      ],
+      "try_next": "Ask the pupil to number each thing the question asks for and tick them off before moving on."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 12,
+     "expected": 0.99,
+     "score": 21.07,
+     "faults": []
+    }
+   ],
+   "c05": [
+    {
+     "habit": {
+      "title": "Uses general words where the exact detail is needed",
+      "text": "In many subjects, words such as \"things\", \"stuff\", \"that\" or \"those places\" stand where the mark needs the exact word or detail. The surrounding answer is often on the right lines.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "\"Not the same things\" does not say that thirds and fifths differ in size."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "\"Same stuff\" stands for the same amount of matter."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "\"A thing\" and \"a noise\" stand for lit splint and squeaky pop."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "\"Changes things in the food chain\" does not say fewer rabbits are eaten."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "\"Those places\" does not name the monasteries."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "\"Things that go wrong\" does not say how deaths are prevented."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "\"The thing that happened\" does not name the resurrection."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "\"To do with that\" does not link the precept to killing animals."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "\"The numbers they said\" does not give the ages."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "\"How it ends\" does not name comí or its past form."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "\"Do stuff with it\" does not say what the attacker would do."
+       }
+      ],
+      "try_next": "Ask the pupil to circle words like \"thing\", \"stuff\" or \"that\" and replace each with the exact name."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 1.18,
+     "score": 16.78,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Leaves out one part of a multi-part question",
+      "text": "In geography, religious studies and Spanish, some answers cover part of the question well and leave another requested item or detail out.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Gives the mean only; weather or climate and the reason are missing."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Gives when Shabbat begins but not when it ends."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "Gives one way of showing equality where two are asked."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Translates the first half of the sentence only."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Gives both countries but neither form of transport."
+       }
+      ],
+      "try_next": "Before writing, ask the pupil to number each thing the question asks for, then tick each one off."
+     },
+     "subjects": [
+      "geography",
+      "religious-studies",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 3.32,
+     "score": 1.43,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c06": [
+    {
+     "habit": {
+      "title": "Puts two paired things the wrong way round",
+      "text": "In all ten subjects, some answers exchange two names, numbers, meanings or parts of a calculation. Often the related facts are otherwise present in the answer.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Divides change in x by change in y."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Divides volume by mass to find density."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Condensation and evaporation given to the wrong places."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q3",
+        "note": "Acid and alkali given to the wrong liquids."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Sperm cell and fertilised egg numbers exchanged."
+       },
+       {
+        "subject": "history",
+        "question_id": "q3",
+        "note": "Catherine of Aragon and Anne Boleyn exchanged."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Meanings of weather and climate exchanged."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Start and end days of Shabbat exchanged."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Liked and disliked foods exchanged."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Tennis and football given to the wrong people."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "Areas for LAN and WAN exchanged."
+       }
+      ],
+      "try_next": "For any pair, ask for a two-column table matching each item to its partner, then a check against the question."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 0.88,
+     "score": 19.7,
+     "faults": []
+    }
+   ],
+   "c07": [
+    {
+     "habit": {
+      "title": "Verb forms go wrong in French and Spanish",
+      "text": "In French and Spanish translations, the right verb is often chosen but has the wrong ending, helping verb or tense, or is left as an infinitive. This happens when the person or tense has to change the verb.",
+      "mistakes": [
+       "verb_form"
+      ],
+      "evidence": [
+       {
+        "subject": "french",
+        "question_id": "q2",
+        "note": "Writes \"nous avez\" for \"nous avons\"."
+       },
+       {
+        "subject": "french",
+        "question_id": "q3",
+        "note": "Writes \"j'ai allé\" although the explanation says aller takes être."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Writes \"je n'aimer pas\", leaving the infinitive."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Writes \"mi hermana me levanto\", keeping the \"I\" form."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Writes present \"juegan\" for the friends in a past sentence."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Writes \"vamos a viajamos\" instead of the infinitive after \"a\"."
+       }
+      ],
+      "try_next": "Before writing a sentence, ask the pupil to mark who does each verb and when, then check each verb against both."
+     },
+     "subjects": [
+      "french",
+      "spanish"
+     ],
+     "seen": 6,
+     "expected": 0.26,
+     "score": 14.91,
+     "faults": []
+    }
+   ],
+   "c08": [
+    {
+     "habit": {
+      "title": "Signs change or get lost in maths",
+      "text": "In maths, a minus sign is lost, or a number keeps the wrong sign when moved across an equation. The other steps in these answers mostly follow correctly.",
+      "mistakes": [
+       "sign"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q1",
+        "note": "Moving 9 across gives 20 instead of −20."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "10/15 − 12/15 written as positive 2/15."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "−5 − 7 written as 12."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Moving 12 across gives 28 + 12."
+       }
+      ],
+      "try_next": "Ask for the sign of each subtraction or moved term to be said aloud and checked before the next line."
+     },
+     "subjects": [
+      "maths"
+     ],
+     "seen": 4,
+     "expected": 0.14,
+     "score": 11.21,
+     "faults": []
+    }
+   ],
+   "c09": [
+    {
+     "habit": {
+      "title": "Swaps the two items in a matching pair",
+      "text": "In maths, chemistry and biology, the answers have the right two items but attach them the wrong way round. This is one of several kinds of mistake in the work.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Meanings of 'expression' and 'equation' are exchanged."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "Products and reactants are on the wrong sides of the equation."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q2",
+        "note": "Amylase and protease are matched to each other's food."
+       }
+      ],
+      "try_next": "Give two or three quick matching pairs and ask the pupil to say how they checked which goes with which."
+     },
+     "subjects": [
+      "maths",
+      "chemistry",
+      "biology"
+     ],
+     "seen": 3,
+     "expected": 1.67,
+     "score": 1.44,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c10": [
+    {
+     "habit": {
+      "title": "Leaves one part of the question unanswered",
+      "text": "In chemistry, history, geography, religious studies and computer science, some answers give one part and leave out another. The missing part is often the reason.",
+      "mistakes": [
+       "no_reason",
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder reacts faster, with no explanation."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Says what the king's men did, but not why Henry did it."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Names headland and bay rocks, with no reason."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Calculates the mean; no answer on weather or climate."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Says the oceanic plate sinks, but not why."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Covers Christmas only; Easter is missing."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "No answer for the number of bytes in 16 bits."
+       }
+      ],
+      "try_next": "Before writing, ask for each part of the question to be numbered, then ticked off when answered."
+     },
+     "subjects": [
+      "chemistry",
+      "history",
+      "geography",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 5.03,
+     "score": 1.42,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    },
+    {
+     "habit": {
+      "title": "Puts two things the wrong way round",
+      "text": "In geography, Spanish, computer science and French, answers exchange two names, two countries, two steps or two tenses. Other lines in the same answers often show the right knowledge.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "Gives Country X the figure that belongs to Country Y."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "Ana and Luis are matched to the wrong times."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives 9 as the first check and 23 as the second."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "Describes the near future with the perfect tense pattern."
+       }
+      ],
+      "try_next": "Ask for a quick two-column match of each name to its fact before the sentence is written."
+     },
+     "subjects": [
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 4,
+     "expected": 2.07,
+     "score": 1.86,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c11": [],
+   "c12": [
+    {
+     "habit": {
+      "title": "Uses general words where the detail is needed",
+      "text": "In maths, physics, geography and religious studies, the answers use phrases such as \"not the same\", \"it is more\" or \"the thing that happened\". The exact difference, quantity or event that earns the mark is not named.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "Says the fractions \"are not the same things\", not that the parts differ in size."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q1",
+        "note": "Says the cyclist is faster \"because it is more\", without saying speed."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Says the rocks \"are not the same\", with nothing about how fast they erode."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Describes Easter as \"the thing that happened to him at the end\"."
+       }
+      ],
+      "try_next": "When an answer says \"it\", \"thing\" or \"not the same\", ask: \"What exactly, and in what way?\""
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "geography",
+      "religious-studies"
+     ],
+     "seen": 4,
+     "expected": 1.89,
+     "score": 2.1,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ]
+  },
+  "joined-2": {
+   "c01": [
+    {
+     "habit": {
+      "title": "One number or word goes wrong in passing",
+      "text": "Across many subjects the method or idea is right, but one calculation, number or word comes out wrong, such as \"bats\" for rats or \"winter\" for summer.",
+      "mistakes": [
+       "slip"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Half of 8(x + 7) written as 4x + 24."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "70 × 1.6 given as 102, not 112."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q2",
+        "note": "Writes \"sand crystals\" where salt crystals are meant."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Fertilised egg given 48 chromosomes, not 46."
+       },
+       {
+        "subject": "history",
+        "question_id": "q2",
+        "note": "Fleas on \"bats\" instead of rats."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "1200 dollars copied as 120000."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "\"Le dimanche\" for on Saturdays."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "\"Invierno\" (winter) for summer."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "32 + 8 + 4 + 1 added to 46, not 45."
+       }
+      ],
+      "try_next": "Before handing in, ask for each number and key word to be checked against the question."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 0.59,
+     "score": 18.06,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Swaps the two terms in a pair",
+      "text": "In biology, geography and computer science, two paired terms are each attached to the other's meaning.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "Producer and primary consumer are the wrong way round."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q1",
+        "note": "Abrasion and attrition are the wrong way round."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "LAN and WAN areas are the wrong way round."
+       }
+      ],
+      "try_next": "Ask for each pair of terms to be matched to an example of each, with one clue to tell them apart."
+     },
+     "subjects": [
+      "biology",
+      "geography",
+      "computer-science"
+     ],
+     "seen": 3,
+     "expected": 0.91,
+     "score": 2.74,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c02": [
+    {
+     "habit": {
+      "title": "Stops before the last part asked for",
+      "text": "In many subjects the first part is answered well, but the last part is missing: most often the reason or explanation, and in Spanish the second half of a sentence.",
+      "mistakes": [
+       "no_reason",
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Says the line goes down but gives no reason."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Solves for x but gives no area."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Gives the density but not float or sink, or why."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q4",
+        "note": "Does not say why not all the energy becomes kinetic."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder is faster, with no particle explanation."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q1",
+        "note": "Says muscle cells have many mitochondria but not why."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Says alliances widened the war but not how."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Names vaccines but not how they lower deaths."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q5",
+        "note": "Does not explain why karma makes Hindus do good."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "Names oldest and youngest without using the ages."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Translates the first half of the sentence only."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Leaves out the sentence about the friends."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Leaves out the reason, because it is hot."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q4",
+        "note": "States what is kept and lost but not why."
+       }
+      ],
+      "try_next": "Ask for each part of the question to be underlined first, then ticked once it is answered."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 14,
+     "expected": 2.95,
+     "score": 12.8,
+     "faults": []
+    }
+   ],
+   "c03": [
+    {
+     "habit": {
+      "title": "Leaves a late, often longest, question blank",
+      "text": "All ten subjects have one question with no answer, usually the long last one (eight subjects) and otherwise question 5. Most other answers gain full marks.",
+      "mistakes": [
+       "blank"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Six-mark area question has no answer."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "Six-mark echo and sound question has no answer."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Rates question is blank, although question 6 after it is fully answered."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Six-mark pondweed question has no answer."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Six-mark causes of war question has no answer."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Six-mark volcano question has no answer."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "Five-mark question on eating meat has no answer."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Food translation is blank, although question 6 after it is fully answered."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Six-mark holidays question has no answer."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "Six-mark fake email question has no answer."
+       }
+      ],
+      "try_next": "Ask for the last question to be started first in the next task, and see whether it gets answered."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 0.35,
+     "score": 25.81,
+     "faults": []
+    }
+   ],
+   "c04": [
+    {
+     "habit": {
+      "title": "Leaves out one part of multi-part questions",
+      "text": "In many subjects, the answers miss out one item that the question asks for. The parts that are there are usually correct.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Simplifies, but does not say expression or equation."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Finds x, but gives no rectangle area."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "The distance and speed calculation is missing."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Names the window change, not the change in the dish."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Does not name respiration or the gas it takes in."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Gives no year for the Dissolution."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Says which rock forms the bay, not the headland."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "The Sikh holy book is not named."
+       },
+       {
+        "subject": "french",
+        "question_id": "q4",
+        "note": "Gives the visited country, not the one to visit."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q1",
+        "note": "The sentence about the cousin is missing."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "The reason for travelling is not translated."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives the first number checked, not the second."
+       }
+      ],
+      "try_next": "Ask the pupil to underline each thing to do in a question, then tick each one off."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 12,
+     "expected": 0.99,
+     "score": 21.07,
+     "faults": []
+    }
+   ],
+   "c05": [
+    {
+     "habit": {
+      "title": "Uses general words where the exact detail belongs",
+      "text": "In many subjects the answers use words such as \"thing\", \"stuff\" or \"that\", or point loosely, where the mark needs the exact word or detail. The idea behind the answer often looks close.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "\"Not the same things\" instead of saying the parts are different sizes."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "\"Same stuff\" instead of the amount of matter."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "Gas test is \"a thing\" that makes \"a noise\"."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "\"Changes things in the food chain\" gives no reason why rabbits increase."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "\"Shut all those places down\" does not name the monasteries."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Healthcare helps with \"things that go wrong\"."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Easter is \"the thing that happened to him at the end\"."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "The precept \"is to do with that\", with no link to killing animals."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "\"The numbers they said\" instead of the two ages."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "\"Because of how it ends\" does not name the ending or tense."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "Attacker wants to \"do stuff with it\"."
+       }
+      ],
+      "try_next": "Ask for one answer to be reread, each \"thing\", \"stuff\" or \"that\" circled, and the exact word written."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 1.18,
+     "score": 16.78,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Leaves out one of the parts asked for",
+      "text": "In geography, religious studies and Spanish, some answers do one part well and leave out another part or item that the question lists.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Gives the mean but not weather or climate, or a reason."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Gives the start of Shabbat but not the end."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "Gives one way the meal shows equality; two are asked for."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Translates the first half of the sentence only."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Gives the countries but not the plane or the train."
+       }
+      ],
+      "try_next": "Before writing, ask for each part of the question to be numbered, then ticked off when answered."
+     },
+     "subjects": [
+      "geography",
+      "religious-studies",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 1.42,
+     "score": 4.2,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c06": [
+    {
+     "habit": {
+      "title": "Puts two things the wrong way round",
+      "text": "In all ten subjects, some answers exchange two names, numbers, meanings or parts of a division. The other details in these answers are often right.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Divides the change in x by the change in y."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Divides volume by mass for density."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Exchanges condensation and evaporation between dish and window."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q3",
+        "note": "Calls X the alkali and Y the acid."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Gives 46 to the sperm and 23 to the egg."
+       },
+       {
+        "subject": "history",
+        "question_id": "q3",
+        "note": "Exchanges Anne Boleyn and Catherine of Aragon."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Exchanges the meanings of weather and climate."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Exchanges the start and end days of Shabbat."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Exchanges the liked and disliked foods."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Exchanges tennis and football between the players."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "Exchanges the area descriptions of LAN and WAN."
+       }
+      ],
+      "try_next": "When an answer has a pair, ask the pupil to write two labels first, then check each match."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 0.88,
+     "score": 19.7,
+     "faults": []
+    }
+   ],
+   "c07": [
+    {
+     "habit": {
+      "title": "Verb forms slip in French and Spanish sentences",
+      "text": "In French and Spanish translations, the answers often use a verb or helping verb that does not fit the person or tense. This happens even where nearby verbs in the same work are correct.",
+      "mistakes": [
+       "verb_form"
+      ],
+      "evidence": [
+       {
+        "subject": "french",
+        "question_id": "q2",
+        "note": "Writes 'nous avez' for 'nous avons'."
+       },
+       {
+        "subject": "french",
+        "question_id": "q3",
+        "note": "Writes 'j'ai allé', although the explanation says aller takes être."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Writes 'Je n'aimer pas', leaving the verb unchanged."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Uses 'me levanto' for the sister instead of 'se levanta'."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Writes present 'juegan' for friends playing yesterday."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Writes 'vamos a viajamos' instead of the infinitive 'viajar'."
+       }
+      ],
+      "try_next": "Before writing a translation, ask for each verb's person and tense, then check each verb against them."
+     },
+     "subjects": [
+      "french",
+      "spanish"
+     ],
+     "seen": 6,
+     "expected": 0.23,
+     "score": 15.63,
+     "faults": []
+    }
+   ],
+   "c08": [
+    {
+     "habit": {
+      "title": "Loses minus signs in maths",
+      "text": "In four maths answers a sign changes or gets lost, when terms move across an equation or when subtracting. The method is otherwise mostly in place.",
+      "mistakes": [
+       "sign"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q1",
+        "note": "4x = −20 becomes 4x = 20 when 9 moves across."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "10/15 − 12/15 is given as 2/15, not −2/15."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "The change in y, −5 − 7, is written as 12."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "28 keeps its plus sign when 12 moves across: 2x = 28 + 12."
+       }
+      ],
+      "try_next": "Ask for the sign of each term to be said aloud before and after it moves or is subtracted."
+     },
+     "subjects": [
+      "maths"
+     ],
+     "seen": 4,
+     "expected": 0.16,
+     "score": 10.69,
+     "faults": []
+    }
+   ],
+   "c09": [
+    {
+     "habit": {
+      "title": "Leaves out one part the question asks for",
+      "text": "In maths, physics, biology, geography and Spanish, some answers do one part well but omit a requested check, calculation, reason or second statement.",
+      "mistakes": [
+       "half_answer",
+       "no_reason"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q1",
+        "note": "Solves for x but gives no check in both sides."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q1",
+        "note": "Says who is faster but gives no reason."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "Says rabbit numbers go up but not why."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Explains better hospitals but omits the natural increase calculation."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "Covers Luis and the past, but says nothing about Ana."
+       }
+      ],
+      "try_next": "Ask for each part of a question to be numbered before answering, then ticked off at the end."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "biology",
+      "geography",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 2.5,
+     "score": 2.22,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    },
+    {
+     "habit": {
+      "title": "Puts paired terms or sides the wrong way round",
+      "text": "In maths, chemistry and biology, the answers reverse two linked things: two definitions, the sides of a word equation, and two enzymes' foods.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Exchanges the meanings of expression and equation."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "Writes the products on the left and the reactants on the right."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q2",
+        "note": "Gives amylase protein and protease starch."
+       }
+      ],
+      "try_next": "Give two linked pairs to match, and ask for a spoken check of which goes with which."
+     },
+     "subjects": [
+      "maths",
+      "chemistry",
+      "biology"
+     ],
+     "seen": 3,
+     "expected": 0.39,
+     "score": 4.88,
+     "faults": []
+    }
+   ],
+   "c10": [
+    {
+     "habit": {
+      "title": "Leaves out one part of the question",
+      "text": "In chemistry, history, geography, religious studies and computer science, the answers often do one part and leave another out. The missing part is often the reason.",
+      "mistakes": [
+       "no_reason",
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder reacts faster, with no particle explanation."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Says what happened to the monks, not why Henry did it."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Names both landforms but gives no explanation."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Calculates the mean; nothing on weather or climate."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Says which plate sinks, not why."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Answers Christmas; Easter is missing."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "The number of bytes in 16 bits is missing."
+       }
+      ],
+      "try_next": "Before writing, ask the pupil to number each thing the question asks for, then tick each one."
+     },
+     "subjects": [
+      "chemistry",
+      "history",
+      "geography",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 1.86,
+     "score": 5.78,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Puts two things the wrong way round",
+      "text": "In geography, Spanish, computer science and French, the answers exchange two names, two steps or two tenses. The other details in these answers are often right.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "Gives Country X the figure that belongs to Country Y."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "Matches Ana to the past and Luis to the usual."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives the first and second checks in reverse order."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "Explains the near future with the perfect tense pattern."
+       }
+      ],
+      "try_next": "For a question with two items, ask the pupil to draw two labelled columns and check each match."
+     },
+     "subjects": [
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 4,
+     "expected": 0.75,
+     "score": 4.93,
+     "faults": []
+    }
+   ],
+   "c11": [],
+   "c12": [
+    {
+     "habit": {
+      "title": "Uses general words where exact detail is needed",
+      "text": "In maths, physics, geography and religious studies, some reasons or descriptions use phrases such as 'not the same', 'it is more' or 'the thing' instead of the exact point.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "Says 'not the same things' rather than parts of different sizes."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q1",
+        "note": "'It is more' does not name speed."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Says the rocks are 'not the same', without mentioning how they erode."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Calls the Easter event 'the thing that happened to him'."
+       }
+      ],
+      "try_next": "When a reason says 'it', 'thing' or 'not the same', ask 'what exactly?' and have the sentence rewritten."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "geography",
+      "religious-studies"
+     ],
+     "seen": 4,
+     "expected": 0.78,
+     "score": 4.81,
+     "faults": []
+    }
+   ]
+  },
+  "everywhere-2": {
+   "c01": [
+    {
+     "habit": {
+      "title": "One number or word goes wrong in passing",
+      "text": "Across many subjects the method or idea is right, but one calculation, number or word comes out wrong, such as \"bats\" for rats or \"winter\" for summer.",
+      "mistakes": [
+       "slip"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Half of 8(x + 7) written as 4x + 24."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "70 × 1.6 given as 102, not 112."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q2",
+        "note": "Writes \"sand crystals\" where salt crystals are meant."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Fertilised egg given 48 chromosomes, not 46."
+       },
+       {
+        "subject": "history",
+        "question_id": "q2",
+        "note": "Fleas on \"bats\" instead of rats."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "1200 dollars copied as 120000."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "\"Le dimanche\" for on Saturdays."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "\"Invierno\" (winter) for summer."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "32 + 8 + 4 + 1 added to 46, not 45."
+       }
+      ],
+      "try_next": "Before handing in, ask for each number and key word to be checked against the question."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 0.7,
+     "score": 16.65,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Swaps the two terms in a pair",
+      "text": "In biology, geography and computer science, two paired terms are each attached to the other's meaning.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "Producer and primary consumer are the wrong way round."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q1",
+        "note": "Abrasion and attrition are the wrong way round."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "LAN and WAN areas are the wrong way round."
+       }
+      ],
+      "try_next": "Ask for each pair of terms to be matched to an example of each, with one clue to tell them apart."
+     },
+     "subjects": [
+      "biology",
+      "geography",
+      "computer-science"
+     ],
+     "seen": 3,
+     "expected": 2.16,
+     "score": 1.0,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c02": [
+    {
+     "habit": {
+      "title": "Stops before the last part asked for",
+      "text": "In many subjects the first part is answered well, but the last part is missing: most often the reason or explanation, and in Spanish the second half of a sentence.",
+      "mistakes": [
+       "no_reason",
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Says the line goes down but gives no reason."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Solves for x but gives no area."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Gives the density but not float or sink, or why."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q4",
+        "note": "Does not say why not all the energy becomes kinetic."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder is faster, with no particle explanation."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q1",
+        "note": "Says muscle cells have many mitochondria but not why."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Says alliances widened the war but not how."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Names vaccines but not how they lower deaths."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q5",
+        "note": "Does not explain why karma makes Hindus do good."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "Names oldest and youngest without using the ages."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Translates the first half of the sentence only."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Leaves out the sentence about the friends."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Leaves out the reason, because it is hot."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q4",
+        "note": "States what is kept and lost but not why."
+       }
+      ],
+      "try_next": "Ask for each part of the question to be underlined first, then ticked once it is answered."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 14,
+     "expected": 2.95,
+     "score": 12.8,
+     "faults": []
+    }
+   ],
+   "c03": [
+    {
+     "habit": {
+      "title": "Leaves a late, often longest, question blank",
+      "text": "All ten subjects have one question with no answer, usually the long last one (eight subjects) and otherwise question 5. Most other answers gain full marks.",
+      "mistakes": [
+       "blank"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Six-mark area question has no answer."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "Six-mark echo and sound question has no answer."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Rates question is blank, although question 6 after it is fully answered."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Six-mark pondweed question has no answer."
+       },
+       {
+        "subject": "history",
+        "question_id": "q6",
+        "note": "Six-mark causes of war question has no answer."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Six-mark volcano question has no answer."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "Five-mark question on eating meat has no answer."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Food translation is blank, although question 6 after it is fully answered."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Six-mark holidays question has no answer."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "Six-mark fake email question has no answer."
+       }
+      ],
+      "try_next": "Ask for the last question to be started first in the next task, and see whether it gets answered."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 0.35,
+     "score": 25.81,
+     "faults": []
+    }
+   ],
+   "c04": [
+    {
+     "habit": {
+      "title": "Leaves out one part of multi-part questions",
+      "text": "In many subjects, the answers miss out one item that the question asks for. The parts that are there are usually correct.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Simplifies, but does not say expression or equation."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "Finds x, but gives no rectangle area."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q6",
+        "note": "The distance and speed calculation is missing."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Names the window change, not the change in the dish."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q6",
+        "note": "Does not name respiration or the gas it takes in."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Gives no year for the Dissolution."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Says which rock forms the bay, not the headland."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "The Sikh holy book is not named."
+       },
+       {
+        "subject": "french",
+        "question_id": "q4",
+        "note": "Gives the visited country, not the one to visit."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q1",
+        "note": "The sentence about the cousin is missing."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "The reason for travelling is not translated."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives the first number checked, not the second."
+       }
+      ],
+      "try_next": "Ask the pupil to underline each thing to do in a question, then tick each one off."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 12,
+     "expected": 0.99,
+     "score": 21.07,
+     "faults": []
+    }
+   ],
+   "c05": [
+    {
+     "habit": {
+      "title": "Uses general words where the exact detail belongs",
+      "text": "In many subjects the answers use words such as \"thing\", \"stuff\" or \"that\", or point loosely, where the mark needs the exact word or detail. The idea behind the answer often looks close.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "\"Not the same things\" instead of saying the parts are different sizes."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q2",
+        "note": "\"Same stuff\" instead of the amount of matter."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "Gas test is \"a thing\" that makes \"a noise\"."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "\"Changes things in the food chain\" gives no reason why rabbits increase."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "\"Shut all those places down\" does not name the monasteries."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Healthcare helps with \"things that go wrong\"."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Easter is \"the thing that happened to him at the end\"."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q6",
+        "note": "The precept \"is to do with that\", with no link to killing animals."
+       },
+       {
+        "subject": "french",
+        "question_id": "q1",
+        "note": "\"The numbers they said\" instead of the two ages."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "\"Because of how it ends\" does not name the ending or tense."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q6",
+        "note": "Attacker wants to \"do stuff with it\"."
+       }
+      ],
+      "try_next": "Ask for one answer to be reread, each \"thing\", \"stuff\" or \"that\" circled, and the exact word written."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 1.18,
+     "score": 16.78,
+     "faults": []
+    },
+    {
+     "habit": {
+      "title": "Leaves out one of the parts asked for",
+      "text": "In geography, religious studies and Spanish, some answers do one part well and leave out another part or item that the question lists.",
+      "mistakes": [
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Gives the mean but not weather or climate, or a reason."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Gives the start of Shabbat but not the end."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q4",
+        "note": "Gives one way the meal shows equality; two are asked for."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Translates the first half of the sentence only."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q6",
+        "note": "Gives the countries but not the plane or the train."
+       }
+      ],
+      "try_next": "Before writing, ask for each part of the question to be numbered, then ticked off when answered."
+     },
+     "subjects": [
+      "geography",
+      "religious-studies",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 3.32,
+     "score": 1.43,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c06": [
+    {
+     "habit": {
+      "title": "Puts two things the wrong way round",
+      "text": "In all ten subjects, some answers exchange two names, numbers, meanings or parts of a division. The other details in these answers are often right.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "Divides the change in x by the change in y."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q3",
+        "note": "Divides volume by mass for density."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q1",
+        "note": "Exchanges condensation and evaporation between dish and window."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q3",
+        "note": "Calls X the alkali and Y the acid."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q4",
+        "note": "Gives 46 to the sperm and 23 to the egg."
+       },
+       {
+        "subject": "history",
+        "question_id": "q3",
+        "note": "Exchanges Anne Boleyn and Catherine of Aragon."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Exchanges the meanings of weather and climate."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q3",
+        "note": "Exchanges the start and end days of Shabbat."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Exchanges the liked and disliked foods."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Exchanges tennis and football between the players."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q5",
+        "note": "Exchanges the area descriptions of LAN and WAN."
+       }
+      ],
+      "try_next": "When an answer has a pair, ask the pupil to write two labels first, then check each match."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 0.88,
+     "score": 19.7,
+     "faults": []
+    }
+   ],
+   "c07": [
+    {
+     "habit": {
+      "title": "Verb forms slip in French and Spanish sentences",
+      "text": "In French and Spanish translations, the answers often use a verb or helping verb that does not fit the person or tense. This happens even where nearby verbs in the same work are correct.",
+      "mistakes": [
+       "verb_form"
+      ],
+      "evidence": [
+       {
+        "subject": "french",
+        "question_id": "q2",
+        "note": "Writes 'nous avez' for 'nous avons'."
+       },
+       {
+        "subject": "french",
+        "question_id": "q3",
+        "note": "Writes 'j'ai allé', although the explanation says aller takes être."
+       },
+       {
+        "subject": "french",
+        "question_id": "q5",
+        "note": "Writes 'Je n'aimer pas', leaving the verb unchanged."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q2",
+        "note": "Uses 'me levanto' for the sister instead of 'se levanta'."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q3",
+        "note": "Writes present 'juegan' for friends playing yesterday."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q5",
+        "note": "Writes 'vamos a viajamos' instead of the infinitive 'viajar'."
+       }
+      ],
+      "try_next": "Before writing a translation, ask for each verb's person and tense, then check each verb against them."
+     },
+     "subjects": [
+      "french",
+      "spanish"
+     ],
+     "seen": 6,
+     "expected": 0.26,
+     "score": 14.91,
+     "faults": []
+    }
+   ],
+   "c08": [
+    {
+     "habit": {
+      "title": "Loses minus signs in maths",
+      "text": "In four maths answers a sign changes or gets lost, when terms move across an equation or when subtracting. The method is otherwise mostly in place.",
+      "mistakes": [
+       "sign"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q1",
+        "note": "4x = −20 becomes 4x = 20 when 9 moves across."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "10/15 − 12/15 is given as 2/15, not −2/15."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q5",
+        "note": "The change in y, −5 − 7, is written as 12."
+       },
+       {
+        "subject": "maths",
+        "question_id": "q6",
+        "note": "28 keeps its plus sign when 12 moves across: 2x = 28 + 12."
+       }
+      ],
+      "try_next": "Ask for the sign of each term to be said aloud before and after it moves or is subtracted."
+     },
+     "subjects": [
+      "maths"
+     ],
+     "seen": 4,
+     "expected": 0.14,
+     "score": 11.21,
+     "faults": []
+    }
+   ],
+   "c09": [
+    {
+     "habit": {
+      "title": "Leaves out one part the question asks for",
+      "text": "In maths, physics, biology, geography and Spanish, some answers do one part well but omit a requested check, calculation, reason or second statement.",
+      "mistakes": [
+       "half_answer",
+       "no_reason"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q1",
+        "note": "Solves for x but gives no check in both sides."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q1",
+        "note": "Says who is faster but gives no reason."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q3",
+        "note": "Says rabbit numbers go up but not why."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q4",
+        "note": "Explains better hospitals but omits the natural increase calculation."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "Covers Luis and the past, but says nothing about Ana."
+       }
+      ],
+      "try_next": "Ask for each part of a question to be numbered before answering, then ticked off at the end."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "biology",
+      "geography",
+      "spanish"
+     ],
+     "seen": 5,
+     "expected": 4.17,
+     "score": 0.91,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    },
+    {
+     "habit": {
+      "title": "Puts paired terms or sides the wrong way round",
+      "text": "In maths, chemistry and biology, the answers reverse two linked things: two definitions, the sides of a word equation, and two enzymes' foods.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q2",
+        "note": "Exchanges the meanings of expression and equation."
+       },
+       {
+        "subject": "chemistry",
+        "question_id": "q4",
+        "note": "Writes the products on the left and the reactants on the right."
+       },
+       {
+        "subject": "biology",
+        "question_id": "q2",
+        "note": "Gives amylase protein and protease starch."
+       }
+      ],
+      "try_next": "Give two linked pairs to match, and ask for a spoken check of which goes with which."
+     },
+     "subjects": [
+      "maths",
+      "chemistry",
+      "biology"
+     ],
+     "seen": 3,
+     "expected": 1.67,
+     "score": 1.44,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c10": [
+    {
+     "habit": {
+      "title": "Leaves out one part of the question",
+      "text": "In chemistry, history, geography, religious studies and computer science, the answers often do one part and leave another out. The missing part is often the reason.",
+      "mistakes": [
+       "no_reason",
+       "half_answer"
+      ],
+      "evidence": [
+       {
+        "subject": "chemistry",
+        "question_id": "q5",
+        "note": "Says the powder reacts faster, with no particle explanation."
+       },
+       {
+        "subject": "history",
+        "question_id": "q4",
+        "note": "Says what happened to the monks, not why Henry did it."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Names both landforms but gives no explanation."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q3",
+        "note": "Calculates the mean; nothing on weather or climate."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q6",
+        "note": "Says which plate sinks, not why."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Answers Christmas; Easter is missing."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q1",
+        "note": "The number of bytes in 16 bits is missing."
+       }
+      ],
+      "try_next": "Before writing, ask the pupil to number each thing the question asks for, then tick each one."
+     },
+     "subjects": [
+      "chemistry",
+      "history",
+      "geography",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 5.03,
+     "score": 1.42,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    },
+    {
+     "habit": {
+      "title": "Puts two things the wrong way round",
+      "text": "In geography, Spanish, computer science and French, the answers exchange two names, two steps or two tenses. The other details in these answers are often right.",
+      "mistakes": [
+       "swap"
+      ],
+      "evidence": [
+       {
+        "subject": "geography",
+        "question_id": "q5",
+        "note": "Gives Country X the figure that belongs to Country Y."
+       },
+       {
+        "subject": "spanish",
+        "question_id": "q4",
+        "note": "Matches Ana to the past and Luis to the usual."
+       },
+       {
+        "subject": "computer-science",
+        "question_id": "q3",
+        "note": "Gives the first and second checks in reverse order."
+       },
+       {
+        "subject": "french",
+        "question_id": "q6",
+        "note": "Explains the near future with the perfect tense pattern."
+       }
+      ],
+      "try_next": "For a question with two items, ask the pupil to draw two labelled columns and check each match."
+     },
+     "subjects": [
+      "geography",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 4,
+     "expected": 2.07,
+     "score": 1.86,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ],
+   "c11": [],
+   "c12": [
+    {
+     "habit": {
+      "title": "Uses general words where exact detail is needed",
+      "text": "In maths, physics, geography and religious studies, some reasons or descriptions use phrases such as 'not the same', 'it is more' or 'the thing' instead of the exact point.",
+      "mistakes": [
+       "vague"
+      ],
+      "evidence": [
+       {
+        "subject": "maths",
+        "question_id": "q3",
+        "note": "Says 'not the same things' rather than parts of different sizes."
+       },
+       {
+        "subject": "physics",
+        "question_id": "q1",
+        "note": "'It is more' does not name speed."
+       },
+       {
+        "subject": "geography",
+        "question_id": "q2",
+        "note": "Says the rocks are 'not the same', without mentioning how they erode."
+       },
+       {
+        "subject": "religious-studies",
+        "question_id": "q1",
+        "note": "Calls the Easter event 'the thing that happened to him'."
+       }
+      ],
+      "try_next": "When a reason says 'it', 'thing' or 'not the same', ask 'what exactly?' and have the sentence rewritten."
+     },
+     "subjects": [
+      "maths",
+      "physics",
+      "geography",
+      "religious-studies"
+     ],
+     "seen": 4,
+     "expected": 1.89,
+     "score": 2.1,
+     "faults": [
+      "does not stand out from the class"
+     ]
+    }
+   ]
+  }
+ }
+}
