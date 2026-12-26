@@ -998,6 +998,26 @@ is also fair. In 378 answers the points and the name of the mistake were both th
 - The app uses the corrected rule and says so on the results screen. **Homework 2 and 3 must test it. Do not change the rule before that.**
 - Files: `docs/ten-subjects-report.json`, `data/ten/`, and the screens at `#/ten`.
 
+### Homework 2 and 3 for the ten subjects (mark-45), fixed before the first run
+
+Tim chose: "Same class, harder. Two more homeworks, less clear answers, messier writing. The rule stays fixed."
+
+- **The same 12 pupils, patterns and subjects.** Each pattern gets the same number of planned examples in each homework (10, 6 or 4). New topics.
+- **Less clear answers.** The brief for the writers changes. Right answers can be clumsy, badly spelled, in an odd order, or only just enough. Wrong answers hide the
+  mistake between right sentences, and some come close to the mark. In each homework at least 12 wrong answers hold a **second** kind of mistake.
+- **Messier writing.** Levels as in the hard test. Homework 2: "untidy" (level 3) for all. Homework 3: level 3 for six pupils and "messy" (level 4) for six
+  (c02, c04, c06, c08, c10, c12). No tidiness check here, because the hard test showed that it accepts these levels.
+- **Keys:** an Opus agent marks each different typed answer without the key. We settle each difference by the text of the scheme. Where two marks are fair,
+  the key accepts both. After that, the key does not change. An answer with two kinds of mistake counts as an example of both.
+- **Marking:** Sonnet, one run, same instructions as homework 1. The flag "unreadable" sends an answer to the teacher. It does not count for a pattern.
+- **Patterns:** the instructions, the rule (`everywhere`) and its limit (4.6) do not change. Three searches, one run each: homework 2 alone, homework 3 alone, and all
+  three together (180 answers for each pupil).
+- **Pass rules:**
+  1. Marks: in each homework, at least 90% agree with the key, and at most 2% are wrong with no flag.
+  2. Patterns: at least 7 of 8 found in each of the three searches.
+  3. Other pupils: at most 1 of the 4 gets a claim, in each of the three searches.
+- **Known limits:** the names list still holds every prescribed pattern. The class and its patterns are the same as in homework 1, so this does not test new patterns.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
