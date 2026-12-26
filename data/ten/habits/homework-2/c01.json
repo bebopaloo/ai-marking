@@ -1,0 +1,23 @@
+{
+ "record": "r474",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "A small number, word or name goes wrong",
+   "text": "In several subjects the method or the main point is there, but one detail is wrong: a calculation, a date word, a king's number or a look-alike name. It shows in maths, physics, chemistry, biology, history, religious studies, French, Spanish and computer science.",
+   "mistakes": ["slip", "swap", "idea"],
+   "evidence": [
+    {"subject": "maths-2", "question_id": "q1", "note": "-3x = 15 is followed by x = -4."},
+    {"subject": "physics-2", "question_id": "q3", "note": "5 x 1.6 is given as 7."},
+    {"subject": "chemistry-2", "question_id": "q6", "note": "The main gas is written as nitrogen oxide, not nitrogen."},
+    {"subject": "biology-2", "question_id": "q3", "note": "Writes 'fertiliser' for fertilisation."},
+    {"subject": "history-2", "question_id": "q2", "note": "Richard III is written for Richard II."},
+    {"subject": "religious-studies-2", "question_id": "q5", "note": "Brahma and Brahman take each other's places."},
+    {"subject": "french-2", "question_id": "q2", "note": "'Town' is translated as village."},
+    {"subject": "spanish-2", "question_id": "q5", "note": "Saturday is written as domingo, which is Sunday."},
+    {"subject": "computer-science-2", "question_id": "q6", "note": "Computer Misuse Act is written as Computer Mouse Act."}
+   ],
+   "try_next": "Before handing in, ask for each number, name and key word to be checked against the question."
+  }
+ ]
+}

@@ -1,0 +1,781 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 3: Particles, reactions and rocks",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Perfume in class",
+    "text": "Sam sprays perfume at the front of a classroom. Later, Mia smells it at the back. Name the process and describe how the perfume particles get to Mia. Explain why this takes longer in a cold room.",
+    "topic": "diffusion",
+    "marks": 3,
+    "answer": "Diffusion. The particles move randomly and spread from high to low concentration. In the cold they have less energy, so they move more slowly.",
+    "worked": [
+     "The process is diffusion.",
+     "Perfume particles move randomly and spread from where there are many to where there are few.",
+     "In a cold room the particles have less energy, so they move more slowly."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names diffusion. Spelling does not matter if the word is clearly diffusion. 'Diffraction', 'dilution' or 'evaporation' alone is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Particles move randomly (or in all directions, bumping into air particles), OR spread from high concentration to low concentration (from where there are many to where there are few). 'They travel to the back' or 'they spread' alone is not enough. From low to high concentration does not earn it."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "In the cold the particles have less (kinetic) energy, OR move more slowly. 'Because it is cold' or 'it takes longer' alone is not enough. 'They have less of it' is not enough: energy or speed must be clear. Particles that shrink, freeze or get heavier do not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the name for the spreading of particles from high to low concentration?",
+     "accepted": [
+      "diffusion"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Which is pure",
+    "text": "Priya heats two white solids. Solid X melts at exactly 80 °C. Solid Y melts slowly between 72 °C and 77 °C. Which solid is pure? Give a reason. What does an impurity do to the melting point of a substance?",
+    "topic": "pure substances and melting points",
+    "marks": 3,
+    "answer": "X is pure because it melts at one sharp temperature. An impurity lowers the melting point.",
+    "worked": [
+     "A pure substance melts at one fixed temperature.",
+     "X melts at exactly 80 °C, so X is pure.",
+     "An impurity lowers the melting point."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says that solid X is the pure one."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Reason: X melts at one exact (sharp, fixed, single) temperature, OR Y melts over a range so Y is not pure. 'It melts at 80 °C', 'it melts faster' or 'it melts higher' alone is not enough. Saying that X melts over a range does not earn it. A reason given to show that Y is pure, or that X is impure, does not earn it."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "An impurity lowers the melting point (makes it melt at a lower temperature). 'It changes it' or 'it makes a range' alone is not enough. A statement about the boiling point does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "Does a pure substance melt at one temperature or over a range?",
+     "accepted": [
+      "one temperature",
+      "one",
+      "at one temperature"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Black ink spots",
+    "text": "Chromatography splits a black ink into blue, red and yellow spots. The blue spot travels furthest. What does this show about the black ink? Explain why the start line is drawn in pencil. Give a reason why blue travels furthest.",
+    "topic": "chromatography",
+    "marks": 3,
+    "answer": "The ink is a mixture of three dyes. Pencil does not dissolve in the solvent. The blue dye is the most soluble.",
+    "worked": [
+     "Three spots show that the ink is a mixture of three dyes.",
+     "Pencil does not dissolve, so it does not run up the paper. Pen ink would.",
+     "The blue dye is the most soluble in the solvent, so it is carried furthest."
+    ],
+    "scheme": [
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "The black ink is a mixture, OR is made of three (or at least three) dyes or colours, OR is not pure. Any other number of dyes (such as two or four) does not earn it, even with the word 'mixture'. 'It has colours in it' alone is not enough."
+     },
+     {
+      "code": "C2",
+      "marks": 1,
+      "text": "Pencil does not dissolve (in the water or solvent), OR pen ink would dissolve, run or separate and spoil the results. 'Pencil is better', 'it can be rubbed out' or 'it would mess it up' alone is not enough."
+     },
+     {
+      "code": "C3",
+      "marks": 1,
+      "text": "The blue dye is more (most) soluble, OR dissolves best in the solvent, OR is less strongly attracted to the paper. 'It is lighter', 'it is faster' or 'it is better' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the name for the liquid that moves up the paper in chromatography?",
+     "accepted": [
+      "solvent",
+      "the solvent"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Nails in solution",
+    "text": "Joe puts iron nails into blue copper sulfate solution. A displacement reaction takes place. Name the two products of the reaction. Explain why the reaction happens.",
+    "topic": "displacement reactions",
+    "marks": 3,
+    "answer": "Copper and iron sulfate. Iron is more reactive than copper.",
+    "worked": [
+     "Iron takes the place of copper in the compound.",
+     "The products are copper and iron sulfate.",
+     "This happens because iron is more reactive than copper."
+    ],
+    "scheme": [
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "Names copper as a product. 'Copper sulfate' does not earn it."
+     },
+     {
+      "code": "D2",
+      "marks": 1,
+      "text": "Names iron sulfate as a product (spelling 'sulphate' is fine). 'Iron sulfide', 'iron sulfite' or 'iron oxide' does not earn it."
+     },
+     {
+      "code": "D3",
+      "marks": 1,
+      "text": "Iron is more reactive than copper (or copper is less reactive than iron; or iron is higher in the reactivity series). 'Iron is stronger' or 'it is more reactive' with no clear metal is not enough. 'Iron displaces copper' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which metal is more reactive, iron or copper?",
+     "accepted": [
+      "iron"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Lost mass",
+    "text": "Aisha heats 10.0 g of calcium carbonate in an open tube. It breaks down into calcium oxide and carbon dioxide. 5.6 g of solid is left. Work out the mass of carbon dioxide made. Explain why the mass in the tube goes down.",
+    "topic": "conservation of mass",
+    "marks": 3,
+    "answer": "4.4 g. Carbon dioxide is a gas and it escapes from the tube.",
+    "worked": [
+     "Mass of carbon dioxide = 10.0 g − 5.6 g = 4.4 g.",
+     "Carbon dioxide is a gas.",
+     "The gas leaves the open tube, so the mass in the tube falls."
+    ],
+    "scheme": [
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "4.4 g. The number 4.4 with no unit earns it. A wrong unit (such as kg) does not."
+     },
+     {
+      "code": "E2",
+      "marks": 1,
+      "text": "Says that the carbon dioxide (or the thing made and lost) is a gas."
+     },
+     {
+      "code": "E3",
+      "marks": 1,
+      "text": "The carbon dioxide leaves (escapes from) the tube, or goes into the air. 'It is lost', 'it disappears' or 'it is used up' alone is not enough. 'Something leaves' with no mention of carbon dioxide or a gas is not enough."
+     }
+    ],
+    "practice": {
+     "text": "12 g of a solid gives off gas and 9 g of solid is left. What mass of gas, in grams, was made?",
+     "accepted": [
+      "3",
+      "3 g",
+      "3g"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "A mountain's journey",
+    "text": "Explain how rock in an igneous mountain can end up as sedimentary rock, and later as metamorphic rock. Describe each step in order and say what causes each change.",
+    "topic": "the rock cycle",
+    "marks": 6,
+    "answer": "Weathering breaks the rock up. Rivers carry the pieces away. They are deposited in layers. The weight above compacts them. Minerals cement them. Heat and pressure then make metamorphic rock.",
+    "worked": [
+     "Weathering by rain, frost or temperature changes breaks the rock into pieces.",
+     "Rivers, wind or ice carry the pieces away (erosion and transport).",
+     "The pieces are deposited and build up in layers.",
+     "The weight of the layers above squashes the lower layers (compaction).",
+     "Dissolved minerals crystallise and stick the pieces together (cementation).",
+     "Heat and pressure change the sedimentary rock into metamorphic rock without melting it."
+    ],
+    "scheme": [
+     {
+      "code": "F1",
+      "marks": 1,
+      "text": "Weathering (or rain, frost or temperature changes) breaks the rock into smaller pieces. 'The rock is weathered' is enough. 'Erosion breaks the rock' does not earn it. 'The rock breaks' with no cause and no word 'weathering' is not enough."
+     },
+     {
+      "code": "F2",
+      "marks": 1,
+      "text": "The pieces are moved away: erosion or transport, or carried by a river, water, wind or ice. 'Weathering carries them away' does not earn it, even with rivers."
+     },
+     {
+      "code": "F3",
+      "marks": 1,
+      "text": "The pieces settle, are dropped or are deposited (for example in layers on a sea bed). The word 'layers' in a later step alone, with no settling or building up, is not enough."
+     },
+     {
+      "code": "F4",
+      "marks": 1,
+      "text": "The weight or pressure of the layers above squashes the lower pieces. 'Compaction' alone, with no cause, is not enough. 'Heat squashes them' does not earn it."
+     },
+     {
+      "code": "F5",
+      "marks": 1,
+      "text": "Minerals or salts (from the water) stick or glue the pieces together. 'Cementation' alone, or 'they stick together' with no minerals or salts, is not enough."
+     },
+     {
+      "code": "F6",
+      "marks": 1,
+      "text": "Heat and/or pressure change the sedimentary rock into metamorphic rock. It is not enough to say 'it becomes metamorphic' with no heat or pressure. An answer that says the rock melts, or that names a different final rock, does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the name for rock formed by heat and pressure without melting?",
+     "accepted": [
+      "metamorphic",
+      "metamorphic rock"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "diffusion. particles move randomly. cold = less energy",
+    "Its called difusion. The perfum particals go from were there is lots to were there is not many. In a cold room they move slowley.",
+    "In a cold room the particles move slower so it takes ages. The process is diffusion, they bump into air particles and go off in all directions. Perfume is also a mixture.",
+    "This is diffusion\nthe bits of perfume zoom about any way they like until some end up by Mia\nwhen its chilly they dont have as much energy to zoom"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "It is ¦diffraction. The particles move randomly in all directions and in a cold room they have less energy so go slower.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Diffusion. The particles go from a ¦low concentration at the back to a high concentration at the front where she sprayed it. When its cold they have less energy.",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "This is diffusion. The perfume particles move randomly and bump into air particles until they get to Mia. It takes longer when the room is cold because of the temperature.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The particles move randomly and spread from high concentration to low concentration. In the cold they have less energy so they move slower.",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Diffusion. The particles spread from lots to not many. In a cold room they have ¦less of it so its harder for them.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Diffusion. The perfume particles move randomly. In a cold room the particles ¦shrink and get heavy so they cant get to the back as quick.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The process is ¦evaporation. The smell gets blown to the back by the air in one direction towards Mia. In the cold the particles move more slowly.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Diffusion, the particles move from ¦low to high concentration. Its slower in the cold because its cold.",
+     "awarded": [
+      "A1"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "vague",
+     "text": "the ¦stuff goes across the room to Mia and in the cold it has less energy",
+     "awarded": [
+      "A3"
+     ],
+     "second": "half_answer"
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "X. it melts at one temp. impurity makes it lower",
+    "Solid X is pur because it melts at one exact temperture. A impurity makes the melting point go lowwer.",
+    "Impurities bring the melting point down. Y melts over a range so it has something else in it, which means X is the pure one. Both are white.",
+    "X is the pure one cos Y takes from 72 to 77 to go so its got other bits in. Extra bits make stuff melt when its less hot than normal."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Solid X is pure as it melts at one sharp temperature. An impurity will lower the ¦boiling point of the substance.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Solid X is pure because ¦X melts over a range of temperatures and Y melts at one exact one. Impurities lower the melting point.",
+     "awarded": [
+      "B1",
+      "B3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Solid X is the pure one. An impurity makes the melting point of a substance lower than it should be.",
+     "awarded": [
+      "B1",
+      "B3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "X is pure because it melts at exactly one temperature but Y melts slowly over a range from 72 to 77.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "X is pure, it has a sharp melting point. An impurity ¦changes the melting point to something different.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "X is pure because it melts at one fixed temperature. An impurity makes the melting point ¦higher because there is more stuff to melt.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦Y is pure because it melts slowly and carefully over more degrees. Impurities make the melting point lower.",
+     "awarded": [
+      "B3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "X because its ¦better at melting. Impurities make the melting point go up.",
+     "awarded": [
+      "B1"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "swap",
+     "text": "¦Y is pure and X is the impure one, as X melts at one temperature. An impurity changes it.",
+     "awarded": [],
+     "second": "vague"
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "its a mixture. pencil wont dissolve. blue is most soluble",
+    "The black ink is a mixtur of 3 dies. Pencil dosnt disolve in the water. Blue is the most soluable.",
+    "Blue goes furthest as it dissolves the best. If you used pen the line would run up the paper too and confuse it, so pencil. So black isnt really one colour, its made of three.",
+    "Black ink is not pure. A pen line would get soaked up and split into colours as well. The blue one doesnt cling to the paper as much as the others."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "The black ink is a mixture of ¦two dyes. The pencil line does not dissolve. Blue is the most soluble so it goes furthest.",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "The ink is a mixture. You use pencil because ¦pencil dissolves in water and pen doesnt, so the line stays. Blue is more soluble.",
+     "awarded": [
+      "C1",
+      "C3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "It shows black ink is a mixture of three colours. You must always draw the line in pencil and never pen. Blue travels furthest because it is the most soluble.",
+     "awarded": [
+      "C1",
+      "C3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Pencil is used because it does not dissolve in the solvent. Blue travels furthest because it is the most soluble one.",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "The ink is a mixture of dyes. Pencil doesnt dissolve. Blue goes furthest because it is ¦better than the other ones at moving.",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "It shows the ink is a mixture. Pencil does not dissolve in water. Blue goes furthest because it is the ¦lightest colour so it weighs less.",
+     "awarded": [
+      "C1",
+      "C2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The black ink has ¦reacted with the water to make three new colours. Pencil wont dissolve and blue is very soluble.",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "its a mixture. pencil because pen would ¦mess it up. blue is the lightest",
+     "awarded": [
+      "C1"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "slip",
+     "text": "Black is made from ¦4 dyes. Pencil is used so you can rub it out after. Blue dissolves best.",
+     "awarded": [
+      "C3"
+     ],
+     "second": "idea"
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "copper + iron sulfate, iron more reactive",
+    "You get coper and iron sulphate. This is becuase iron is more reactiv then copper.",
+    "Iron is higher up the reactivity series than copper so it pushes it out. The products are iron sulphate and copper. The blue colour fades too.",
+    "the iron kicks the copper out and takes its place, so you end up with iron sulfate and bits of copper. copper is the less reactive one so it cant hang on"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "The products are copper and iron ¦sulfide. It happens because iron is more reactive than copper.",
+     "awarded": [
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "You make copper and iron sulfate. The reaction happens because ¦copper is more reactive than iron so it gets pushed out.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "The two products are iron sulfate and copper. The iron displaces the copper from the solution.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Iron is more reactive than copper so it takes its place and copper gets made on the nail.",
+     "awarded": [
+      "D1",
+      "D3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Copper and iron sulfate are made. This is because ¦it is more reactive than the other one.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The products are copper and iron sulfate. It happens because iron is ¦magnetic so it pulls the sulfate off the copper.",
+     "awarded": [
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "It makes ¦copper sulfate and iron. Iron is more reactive than copper so there is a displacement.",
+     "awarded": [
+      "D3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "you get ¦iron and copper sulfate because copper is more reactive than iron",
+     "awarded": [],
+     "second": "idea"
+    },
+    {
+     "kind": "vague",
+     "text": "copper is made and also ¦a new solution. iron is stronger than copper",
+     "awarded": [
+      "D1"
+     ],
+     "second": "idea"
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "4.4g, the gas escapes",
+    "10 - 5.6 = 4.4 grams. The carbon dyoxide is a gass so it floted out of the tube.",
+    "It goes down because carbon dioxide is a gas and goes into the air. Mass is never destroyed. The answer to the sum is 4.4 g.",
+    "CO2 weighs 4.4\nthe tube has no lid so the gas just drifts off into the room and isnt on the scales any more"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "10.0 - 5.6 = ¦4.6 g of carbon dioxide. The mass goes down because carbon dioxide is a gas and it escapes out of the open tube.",
+     "awarded": [
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Carbon dioxide = ¦5.6 g and the calcium oxide left is 4.4 g. The carbon dioxide is a gas so it leaves the tube.",
+     "awarded": [
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "The mass of carbon dioxide made is 4.4 g. The mass in the tube goes down because the calcium carbonate has broken down.",
+     "awarded": [
+      "E1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The mass goes down as carbon dioxide is a gas, so it escapes from the open tube into the air around.",
+     "awarded": [
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Carbon dioxide is a gas. The mass in the tube goes down because this gas disappears into nothing as soon as it is made.",
+     "awarded": [
+      "E2"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "vague",
+     "text": "4.4 g. The mass goes down because ¦some of the stuff has gone out of the tube.",
+     "awarded": [
+      "E1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "4.4 g. Carbon dioxide is a gas. The mass goes down because the gas is ¦burnt up by the heat and stops existing.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "10 - 5.6 = 4.4g. The mass goes down because ¦gases dont weigh anything, so when the carbon dioxide gas forms it has no mass even inside the tube.",
+     "awarded": [
+      "E1",
+      "E2"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "mass = ¦4.6g. it goes down because the carbon dioxide gets used up",
+     "awarded": [],
+     "second": "idea"
+    },
+    {
+     "kind": "swap",
+     "text": "The ¦calcium oxide is a gas which escapes and the carbon dioxide stays. CO2 is 4.4 kg",
+     "awarded": [],
+     "second": "slip"
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "weathering breaks it. river carries bits. they settle. weight on top squashes them. minerals glue them. heat and pressure make it metamorphic",
+    "Frist wethering brakes the rock up. Then rivers transprot the peices to the sea were they are deposted. The layers on top squash the ones at the botom. Salts stick them togther. Then heat and presure turn it metamorfic.",
+    "Metamorphic rock is made at the end by lots of heat and pressure with no melting. Before that: frost cracks bits off the mountain, erosion moves them, they sink in a lake and pile up, the weight squashes them and minerals cement them. Granite is igneous.",
+    "Rain and ice smash little bits off the mountain. A stream washes them away and drops them at the bottom of the sea. More and more lands on top and presses the old bits tight. Stuff called minerals acts like glue. Deep down it gets cooked and squeezed into metamorphic rock."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Weathering breaks the rock into bits. Rivers carry them to the sea where they are deposited in layers. The weight of the layers squashes them and minerals cement them together. Then heat and pressure turn it into ¦igneous rock.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "First ¦erosion breaks the rock into pieces and then weathering carries them away in rivers. They are deposited in layers, squashed by the weight above and glued by minerals. Heat and pressure make metamorphic rock.",
+     "awarded": [
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "The rock is weathered, then eroded and transported, then deposited. Next there is compaction and then cementation so it is sedimentary. After that it becomes metamorphic rock.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Frost weathering breaks the rock, rivers carry the pieces and drop them in layers, the weight above squashes them and salts stick them together to make sedimentary rock.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Rain breaks the rock up. A river takes the bits and drops them in the sea. They get squashed by the layers above and ¦something sticks them. Then stuff happens to it underground and it is metamorphic.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Weathering breaks up the rock, rivers move it and it is deposited. The layers above squash it and minerals glue it. Then heat ¦melts the rock and when it cools it is metamorphic.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Weathering breaks the rock and wind blows the bits away and they settle. Then the ¦heat of the sun bakes them hard into sedimentary rock. Later heat and pressure underground change it into metamorphic.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3",
+      "F6"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "The mountain is worn down by weathering and the bits go down a river and settle. ¦Minerals squash them and the weight of the layers glues them. Then it melts and goes metamorphic.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "vague",
+     "text": "the rock ¦gets broken and goes to the sea in a river and settles. then compaction and cementation. then it melts into metamorphic",
+     "awarded": [
+      "F2",
+      "F3"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "half_answer",
+     "text": "Sedimentary: rain weathers the rock, bits are carried off by rivers and pile up on the sea bed. Then compaction and cementation happen.",
+     "awarded": [
+      "F1",
+      "F2",
+      "F3"
+     ],
+     "second": "no_reason"
+    }
+   ]
+  }
+ }
+}

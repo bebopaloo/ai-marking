@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "600 divided by 2 = 300 Pa. If you turn it",
+    "on the small face the pressure increases",
+    "because the face is smaller."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You showed your division, gave a unit and said how the pressure changes.",
+   "what_changed": "Your reason repeats what the question already tells you and does not yet explain why that matters.",
+   "hint": "What is happening to the crate's weight on the floor when it stands on this face?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Sam goes closer in. This is because Sam",
+    "pushes down harder so needs less distance",
+    "for the turning effects to be equal. Priyas",
+    "moment is 600 Nm btw and the pivot is in",
+    "the middle."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how force and distance work together to make the turning effects equal.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The weight changes as the Moons gravity is",
+    "smaller, its 8 N up there (on Earth it would",
+    "be about 50 N). The mass doesnt change,",
+    "still 5 kg."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both values with units and compared the weight with its value on Earth.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "conduction, convection, less dense"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the correct science words for all the parts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The parallel one is brighter because each",
+    "lamp gets more electricity. In series the",
+    "other one goes out."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "E1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You chose the circuit with the brighter lamps and said what happens in series when a lamp breaks.",
+   "what_changed": "Your reason uses a general word where an exact circuit quantity is needed. The question also asks about both circuits when a lamp breaks.",
+   "hint": "Which exact quantity, measured with a meter, is different for each lamp in the two circuits?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "When it comes out it bends away from the",
+    "normal and ends up at 40 degrees. Going in",
+    "it bends towards the normal because it",
+    "slows down. The reflected ray is at 40",
+    "degrees too since incidence = reflection.",
+    "Some light might also reflect inside the",
+    "block."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 4
+    },
+    {
+     "code": "F2",
+     "line": 5
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered reflection and both bends, and gave the law and a reason.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key science words and explain moments, weight and light clearly.",
+  "work_on": "Make your reasons say exactly why something happens, using precise words. Check that you answer every part of a question.",
+  "pattern": null
+ }
+}

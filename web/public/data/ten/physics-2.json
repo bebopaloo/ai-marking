@@ -1,0 +1,4870 @@
+{
+ "assignment": {
+  "id": "ten-physics-2",
+  "title": "Homework 2: Pressure, moments, circuits and light",
+  "class_name": "9T Physics",
+  "teacher": "Mr Cole",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Crate on floor",
+    "text": "A crate weighs 600 N. It stands on a face with an area of 2 square metres. Calculate the pressure on the floor and give its unit. The crate is then turned onto a face with a smaller area. Say what happens to the pressure, and why.",
+    "topic": "pressure",
+    "marks": 3,
+    "answer": "300 Pa. The pressure increases because the same weight acts on a smaller area.",
+    "worked": [
+     "Pressure = force ÷ area.",
+     "600 ÷ 2 = 300.",
+     "The unit is N/m², also called the pascal (Pa).",
+     "The same force now acts on less area, so the pressure increases."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "300. The number alone earns this, whatever unit follows it."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "A correct unit: N/m², N per square metre, pascals or Pa. N alone, N/m and N m are not enough. The unit earns this even if the number is wrong."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says the pressure increases AND why: the same weight or force acts on (is spread over) less area, or is more concentrated, or the force is now divided by a smaller number. 'Because the area is smaller' alone only repeats the question and is not enough. 'It changes' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A force of 100 N acts on an area of 4 square metres. What is the pressure in pascals?",
+     "accepted": [
+      "25",
+      "25 Pa"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Seesaw moments",
+    "text": "Priya weighs 400 N and sits 1.5 m from the pivot of a seesaw. Calculate the moment Priya makes and give its unit. Sam weighs 500 N and sits on the other side. To balance, must Sam sit nearer to the pivot than Priya, or further away? Explain your answer.",
+    "topic": "moments",
+    "marks": 3,
+    "answer": "600 N m. Sam must sit nearer, because a bigger force needs a smaller distance to make the same moment.",
+    "worked": [
+     "Moment = force × distance from the pivot.",
+     "400 × 1.5 = 600 N m.",
+     "Sam must also make 600 N m.",
+     "600 ÷ 500 = 1.2 m, so Sam sits nearer."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "600. The number alone earns this."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "The unit N m, Nm or newton metres. N/m, N and J are not enough. The unit earns this even if the number is wrong."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "Says nearer AND why: Sam's bigger force needs a smaller distance to make the same (equal) moment, or works out 1.2 m (600 ÷ 500, or from their own moment: follow-through is allowed). 'Because Sam is heavier' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A force of 20 N acts 3 m from a pivot. What is the moment in newton metres?",
+     "accepted": [
+      "60",
+      "60 Nm",
+      "60 N m"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Rock on Moon",
+    "text": "A rock has a mass of 5 kg on Earth. It is taken to the Moon, where the gravitational field strength is 1.6 N/kg. Give the mass of the rock on the Moon and its weight on the Moon, each with a unit. One of these is different from its value on Earth. Explain why.",
+    "topic": "gravity, mass and weight",
+    "marks": 3,
+    "answer": "Mass 5 kg, weight 8 N. Weight is different because the Moon's gravity is weaker.",
+    "worked": [
+     "Mass is the amount of matter, so it stays 5 kg.",
+     "Weight = mass × gravitational field strength.",
+     "5 × 1.6 = 8 N.",
+     "The Moon's field strength is smaller than Earth's, so the weight is smaller."
+    ],
+    "scheme": [
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Mass on the Moon is 5 kg. Number and unit are both needed."
+     },
+     {
+      "code": "C2",
+      "marks": 1,
+      "text": "Weight on the Moon is 8 N. Number and unit (N or newtons) are both needed."
+     },
+     {
+      "code": "C3",
+      "marks": 1,
+      "text": "Says the weight is different because gravity (the gravitational field strength, or the pull on each kilogram) is weaker or smaller on the Moon. 'Gravity is different' without saying weaker or smaller, or 'because it is on the Moon', is not enough. Saying there is no gravity does not earn this."
+     }
+    ],
+    "practice": {
+     "text": "What is the weight in newtons of a 3 kg bag where the field strength is 10 N/kg?",
+     "accepted": [
+      "30",
+      "30 N"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Heating a pan",
+    "text": "A metal pan of water is heated from below. Name the main way that energy passes through the metal base, and the main way that it spreads through the water. Explain why the warm water at the bottom rises.",
+    "topic": "conduction and convection",
+    "marks": 3,
+    "answer": "Conduction through the base, convection in the water. The warm water expands, becomes less dense and rises.",
+    "worked": [
+     "Energy passes through solid metal by conduction.",
+     "It spreads through the water by convection.",
+     "Warm water expands, so it is less dense than the cooler water and rises."
+    ],
+    "scheme": [
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "Conduction for the metal base."
+     },
+     {
+      "code": "D2",
+      "marks": 1,
+      "text": "Convection for the water."
+     },
+     {
+      "code": "D3",
+      "marks": 1,
+      "text": "The warm water is less dense than the cooler water (or it expands / its particles spread further apart, so the same volume is lighter). 'Heat rises', 'it gets lighter' alone, and 'the particles get bigger or expand' are not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which way of transferring energy needs no particles at all?",
+     "accepted": [
+      "radiation",
+      "infrared",
+      "infrared radiation"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Two lamps",
+    "text": "Two identical lamps are joined to a battery, first in series and then in parallel. In which circuit is each lamp brighter? Give a reason. Then say what happens to the other lamp in each circuit if one lamp breaks.",
+    "topic": "series and parallel circuits",
+    "marks": 3,
+    "answer": "Parallel, as each lamp gets the full battery voltage. In series the other lamp goes out; in parallel it stays on.",
+    "worked": [
+     "In parallel each lamp is across the battery, so gets its full voltage.",
+     "In series the two lamps share the voltage.",
+     "A break in series stops the current everywhere.",
+     "In parallel the other branch is still complete."
+    ],
+    "scheme": [
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "Each lamp is brighter in the parallel circuit."
+     },
+     {
+      "code": "E2",
+      "marks": 1,
+      "text": "Reason: in parallel each lamp gets the full battery voltage (potential difference), or in series the voltage is shared; or more current flows through each lamp in parallel. 'More electricity', 'more power' or 'more energy' alone is not enough. 'It has its own branch' alone is not enough."
+     },
+     {
+      "code": "E3",
+      "marks": 1,
+      "text": "Both effects: in series the other lamp goes out AND in parallel it stays on."
+     }
+    ],
+    "practice": {
+     "text": "In a series circuit, is the current the same everywhere or different?",
+     "accepted": [
+      "same",
+      "the same"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Ray through glass",
+    "text": "A ray hits a glass block at 40 degrees to the normal. Give the angle of reflection and the law you used. Some light enters the glass: say which way it bends, and why. It leaves through the opposite side, which is parallel to the first: say which way it bends there, and its angle to the normal outside.",
+    "topic": "reflection and refraction",
+    "marks": 6,
+    "answer": "40 degrees: angle of incidence equals angle of reflection. Entering, it bends towards the normal as it slows down. Leaving, it bends away from the normal, at 40 degrees.",
+    "worked": [
+     "The angle of reflection is 40 degrees.",
+     "The law: the angle of incidence equals the angle of reflection.",
+     "In glass the ray bends towards the normal.",
+     "It does this because light slows down in glass.",
+     "On leaving it bends away from the normal.",
+     "The sides are parallel, so it leaves at 40 degrees to the normal."
+    ],
+    "scheme": [
+     {
+      "code": "F1",
+      "marks": 1,
+      "text": "The angle of reflection is 40 degrees. '40' is enough."
+     },
+     {
+      "code": "F2",
+      "marks": 1,
+      "text": "States the law: angle of incidence = angle of reflection (accept 'angle in equals angle out'). 'It reflects the same way' or 'the law of reflection' by name alone is not enough."
+     },
+     {
+      "code": "F3",
+      "marks": 1,
+      "text": "On entering, it bends towards the normal."
+     },
+     {
+      "code": "F4",
+      "marks": 1,
+      "text": "Because light slows down (travels slower) in glass. 'Glass is denser' alone or 'the speed changes' is not enough."
+     },
+     {
+      "code": "F5",
+      "marks": 1,
+      "text": "On leaving, it bends away from the normal. No follow-through: 'towards' never earns this, even after a wrong answer for entering."
+     },
+     {
+      "code": "F6",
+      "marks": 1,
+      "text": "Outside, it is at 40 degrees to the normal. '40' for this angle is needed; 'parallel to the ray that went in' is also accepted. This earns the mark even after earlier mistakes. 'The same' with no angle or ray named is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Light goes from air into water. Does it speed up or slow down?",
+     "accepted": [
+      "slow down",
+      "slows down",
+      "slows",
+      "slower"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "You explained moments, pressure and the path of light well, and gave units with your answers.",
+    "work_on": "Check your multiplications, and make sure a reason says how it causes the effect.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "You gave units with your calculations, and your explanations of convection and the path of light were clear and complete.",
+    "work_on": "When a question asks why, carry your reason on until it shows how one thing causes the other.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "Your answers on pressure, weight and the path of light were clear and complete.",
+    "work_on": "Practise how energy travels through solids and liquids, and try every question, even with a short first idea.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You explain your reasons well, especially for the seesaw, the pan of water and the bending of light.",
+    "work_on": "Check that you have answered every part of a question. Practise comparing lamps in series and parallel circuits.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You know the key science words and explain moments, weight and light clearly.",
+    "work_on": "Make your reasons say exactly why something happens, using precise words. Check that you answer every part of a question.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You gave units with your calculations, and your explanations of convection, circuits and the path of light were clear and complete.",
+    "work_on": "Practise how distance from a pivot affects balance, and say exactly how two things differ when you compare them.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You answer every part of each question and give clear reasons, especially about heating water and circuits.",
+    "work_on": "Practise the spellings of key science words.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "You give full, clear reasons in your own words, especially about moments, gravity and circuits.",
+    "work_on": "Check each number against the question and the rule you are using.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You explain your thinking well, especially for pressure, moments and light.",
+    "work_on": "Check that each calculated value is complete, and give a reason whenever a question asks for one.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You gave units with your calculations, and your explanations of moments, convection and circuits were clear and complete.",
+    "work_on": "When you explain why light bends, say what happens to the light and not only what the material is like.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You give strong explanations for pressure, gravity and heating water, often using your own examples.",
+    "work_on": "Give the reason or rule each time a question asks for one. Revise how light travels in glass.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "Your explanations were full and clear, especially for moments, weight, circuits and the path of light.",
+    "work_on": "Practise setting up a calculation: check which quantity is being shared out over which before you divide.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you do 600 shared by 2 which is 300",
+    "newtons per square metre. after you flip",
+    "it its more pressure since your dividing the",
+    "600 by a littler number"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your sharing step and explained the change by looking at the number you divide by.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.4526,
+     "w": 0.5759,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5747,
+     "w": 0.6545,
+     "h": 0.1347
+    },
+    {
+     "x": 0.075,
+     "y": 0.7158,
+     "w": 0.6634,
+     "h": 0.1221
+    },
+    {
+     "x": 0.0759,
+     "y": 0.8632,
+     "w": 0.3723,
+     "h": 0.12
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sam goes closer in. This is because Sam",
+    "pushes down harder so needs less distance",
+    "for the turning effects to be equal.",
+    "Priyas moment is 600 N m btw and the",
+    "pivot is in the middle."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the balance using equal turning effects.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3826,
+     "w": 0.6545,
+     "h": 0.125
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5246,
+     "w": 0.7089,
+     "h": 0.1023
+    },
+    {
+     "x": 0.1,
+     "y": 0.6212,
+     "w": 0.6071,
+     "h": 0.1155
+    },
+    {
+     "x": 0.0866,
+     "y": 0.75,
+     "w": 0.6375,
+     "h": 0.1174
+    },
+    {
+     "x": 0.0786,
+     "y": 0.8693,
+     "w": 0.3482,
+     "h": 0.1061
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "C1",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mass 5 kg",
+    "weight = 5 x 1.6 = 7 N",
+    "weight is less because gravity is weaker",
+    "on the moon"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the right calculation for weight and explained clearly why it changes.",
+    "what_changed": "The multiplication on your weight line went wrong.",
+    "hint": "Can you check your multiplication by splitting 1.6 into a whole part and a decimal part?"
+   },
+   "crop": "ten/physics-2/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.4358,
+     "w": 0.1652,
+     "h": 0.1158
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5853,
+     "w": 0.3866,
+     "h": 0.1074
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7137,
+     "w": 0.6661,
+     "h": 0.1389
+    },
+    {
+     "x": 0.0938,
+     "y": 0.8632,
+     "w": 0.1911,
+     "h": 0.0947
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "conduction convection, less dense"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You picked out the key words for both ways the energy travels and for why the water rises.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4966,
+     "w": 0.5152,
+     "h": 0.108
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "E1",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "They are brighter in parallel because each",
+    "lamp has its own branch Series: the other",
+    "goes off. Parallel: it stays on."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You said what happens to the other lamp in both circuits.",
+    "what_changed": "Your reason describes how the circuit is laid out but does not yet explain the brightness.",
+    "hint": "What does each lamp get from the battery in each circuit, and how would that change its brightness?"
+   },
+   "crop": "ten/physics-2/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4805,
+     "w": 0.6696,
+     "h": 0.1517
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6713,
+     "w": 0.6473,
+     "h": 0.1264
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8253,
+     "w": 0.5009,
+     "h": 0.1379
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 4
+    },
+    {
+     "code": "F2",
+     "line": 5
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "When it comes out it bends away from the",
+    "normal and ends up at 40 degrees. Going",
+    "in it bends towards the normal because it",
+    "slows down. The reflected ray is at 40",
+    "degrees too since incidence = reflection.",
+    "Some light might also reflect inside the",
+    "block."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered reflection, entering the glass and leaving it, with angles and reasons.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.4122,
+     "w": 0.5598,
+     "h": 0.0772
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4877,
+     "w": 0.5554,
+     "h": 0.0821
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5731,
+     "w": 0.5527,
+     "h": 0.0755
+    },
+    {
+     "x": 0.0902,
+     "y": 0.665,
+     "w": 0.5286,
+     "h": 0.0805
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7406,
+     "w": 0.525,
+     "h": 0.0755
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8243,
+     "w": 0.5116,
+     "h": 0.0854
+    },
+    {
+     "x": 0.0625,
+     "y": 0.9195,
+     "w": 0.0732,
+     "h": 0.0591
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 / 2 = 300 N/m2",
+    "The presure gets biger becuase all the",
+    "wieght is pushing on a smaller aera."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your division and linked the change in pressure to the weight and the area.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.4199,
+     "w": 0.3357,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5822,
+     "w": 0.65,
+     "h": 0.1258
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7201,
+     "w": 0.6188,
+     "h": 0.1217
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "400 x 1.5 = 600 Nm",
+    "Sam has to sit nearer because Sam weighs",
+    "more than Priya."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your moment calculation and gave the unit.",
+    "what_changed": "Your explanation compares the two weights but does not yet say why that affects where Sam sits.",
+    "hint": "What has to be equal on both sides for the seesaw to balance?"
+   },
+   "crop": "ten/physics-2/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.4361,
+     "w": 0.3134,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5862,
+     "w": 0.7,
+     "h": 0.142
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7444,
+     "w": 0.2679,
+     "h": 0.0974
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5kg 8N",
+    "moon pulls less"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both values with units and a reason about the Moon's pull.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.4442,
+     "w": 0.133,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6004,
+     "w": 0.2429,
+     "h": 0.0994
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Warm water rises because its particles",
+    "move further apart so it is less dense,",
+    "and the colder water sinks to take its",
+    "place. That is convection. The metal does",
+    "conduction, metals are good at it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what happens to the particles and why the warm water moves up.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4473,
+     "w": 0.5536,
+     "h": 0.1032
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5548,
+     "w": 0.5241,
+     "h": 0.1054
+    },
+    {
+     "x": 0.0759,
+     "y": 0.671,
+     "w": 0.5232,
+     "h": 0.0989
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7785,
+     "w": 0.5946,
+     "h": 0.1032
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8946,
+     "w": 0.4509,
+     "h": 0.0925
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "E1",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "They are brighter in paralld because each",
+    "lamp has its own branch. Series: the other",
+    "goes off. Parallel: it stays on."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You said what happens to the other lamp in both circuits.",
+    "what_changed": "Your reason describes how the circuit is laid out but does not yet explain the brightness.",
+    "hint": "What does each lamp get from the battery in each circuit, and how would that change its brightness?"
+   },
+   "crop": "ten/physics-2/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.5035,
+     "w": 0.7446,
+     "h": 0.1466
+    },
+    {
+     "x": 0.083,
+     "y": 0.6714,
+     "w": 0.7125,
+     "h": 0.156
+    },
+    {
+     "x": 0.0768,
+     "y": 0.8322,
+     "w": 0.5232,
+     "h": 0.1489
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Angle of reflecshun is 40 degres because",
+    "the angle of incidance equals the angle",
+    "of reflecsion. In the glass it bends",
+    "towards the normel as light gos slower in",
+    "glass. Comming out it bends away from the",
+    "normel and is at 40 degres again."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You followed the ray all the way through and stated the law of reflection in full.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.4102,
+     "w": 0.658,
+     "h": 0.1169
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4983,
+     "w": 0.6295,
+     "h": 0.1186
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6153,
+     "w": 0.5429,
+     "h": 0.0831
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7085,
+     "w": 0.6268,
+     "h": 0.0864
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8034,
+     "w": 0.6625,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0723,
+     "y": 0.878,
+     "w": 0.5,
+     "h": 0.1119
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The pressure will increase because the same",
+    "force is squashed onto a smaller area. Also",
+    "the crate still weighs 600N Before turning it",
+    "the pressure is 300 pascals."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the pressure changes and gave a unit with your value.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.4341,
+     "w": 0.6589,
+     "h": 0.1217
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5963,
+     "w": 0.6411,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7363,
+     "w": 0.6616,
+     "h": 0.1116
+    },
+    {
+     "x": 0.092,
+     "y": 0.856,
+     "w": 0.4268,
+     "h": 0.1116
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "400 x 1.5 = 600 Nm",
+    "Sam has to sit nearer because Sam weighs",
+    "more than Priya."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your moment calculation and gave the unit.",
+    "what_changed": "Your explanation compares the two weights but does not yet say why that affects where Sam sits.",
+    "hint": "What has to be equal on both sides for the seesaw to balance?"
+   },
+   "crop": "ten/physics-2/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4381,
+     "w": 0.275,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6065,
+     "w": 0.6196,
+     "h": 0.1176
+    },
+    {
+     "x": 0.0777,
+     "y": 0.7606,
+     "w": 0.2429,
+     "h": 0.0933
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mass = 5 kg",
+    "wieght = 5 x 1.6 = 8 newtons",
+    "The wieght is diffrent becuase the moon has",
+    "weeker gravaty then earth."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your weight calculation and compared the gravity on the Moon and Earth.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.4544,
+     "w": 0.1741,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5943,
+     "w": 0.3937,
+     "h": 0.0994
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7363,
+     "w": 0.6821,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8864,
+     "w": 0.4018,
+     "h": 0.0791
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "D2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The base uses radiation and the water uses",
+    "convection. Hot water rises because it is more",
+    "dense than cold."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You named the way energy spreads through the water correctly.",
+    "what_changed": "The thinking changed at how energy gets through the solid base, and again when you compared the densities of hot and cold water.",
+    "hint": "How do the particles in a solid pass energy on to their neighbours?"
+   },
+   "crop": "ten/physics-2/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.5241,
+     "w": 0.6179,
+     "h": 0.1034
+    },
+    {
+     "x": 0.083,
+     "y": 0.6851,
+     "w": 0.6518,
+     "h": 0.0943
+    },
+    {
+     "x": 0.092,
+     "y": 0.8575,
+     "w": 0.2393,
+     "h": 0.0851
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "If you follow the path from the battery through each circuit, how many lamps does the current pass through on each loop?"
+   },
+   "crop": "ten/physics-2/crops/c03-q5.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "40, angle in = angle out",
+    "towards normal, light slows",
+    "leaves: away from normal, 40"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part about the ray briefly and accurately.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c03-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4286,
+     "w": 0.3357,
+     "h": 0.0755
+    },
+    {
+     "x": 0.1,
+     "y": 0.5583,
+     "w": 0.4,
+     "h": 0.0936
+    },
+    {
+     "x": 0.0705,
+     "y": 0.6519,
+     "w": 0.4152,
+     "h": 0.0903
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "300 Pa",
+    "goes up. same weight on less space"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a unit and linked the change in pressure to the weight and the space it acts on.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.4653,
+     "w": 0.1134,
+     "h": 0.0758
+    },
+    {
+     "x": 0.0804,
+     "y": 0.6211,
+     "w": 0.5304,
+     "h": 0.1095
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "400 times 1.5 is 600Nm. Sam has to move",
+    "in towards the middle, if Sam sat at 1.5",
+    "too that would be 750 which is too much",
+    "turning so the distance has to shrink till",
+    "both sides are the same"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You tested what would happen at the same distance and used it to explain your choice clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3996,
+     "w": 0.6339,
+     "h": 0.0833
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5341,
+     "w": 0.6357,
+     "h": 0.0739
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6364,
+     "w": 0.6357,
+     "h": 0.0814
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7708,
+     "w": 0.6482,
+     "h": 0.0852
+    },
+    {
+     "x": 0.075,
+     "y": 0.8788,
+     "w": 0.3946,
+     "h": 0.0852
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5 x 1.6 = 8 N. It weighs less than on",
+    "Earth because the Moons gravitational",
+    "field strength is smaller."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your weight calculation and explained the difference using gravitational field strength.",
+    "what_changed": "The question asks for two quantities on the Moon, and your lines give only one of them.",
+    "hint": "Which other quantity does the question ask you to state for the rock on the Moon?"
+   },
+   "crop": "ten/physics-2/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.4442,
+     "w": 0.5795,
+     "h": 0.1074
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6021,
+     "w": 0.6089,
+     "h": 0.1053
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7621,
+     "w": 0.3723,
+     "h": 0.1074
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The base is conducton and the water is",
+    "convecton. The hot water goes up",
+    "becuase it expands and gets less dence",
+    "than the cold water."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both ways of transferring energy and compared the warm water with the cold water.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.4805,
+     "w": 0.5464,
+     "h": 0.092
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6184,
+     "w": 0.4554,
+     "h": 0.0897
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7425,
+     "w": 0.5429,
+     "h": 0.0874
+    },
+    {
+     "x": 0.067,
+     "y": 0.8736,
+     "w": 0.2839,
+     "h": 0.0943
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Series is brighter because the current",
+    "does not have to split up. In series the",
+    "other lamp goes out."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You said what happens to the other lamp in the series circuit.",
+    "what_changed": "The idea about which circuit gives brighter lamps, and why, went wrong at the start. The question also asks about both circuits when a lamp breaks.",
+    "hint": "In each circuit, how much of the battery's push does one lamp get?"
+   },
+   "crop": "ten/physics-2/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.4966,
+     "w": 0.6089,
+     "h": 0.1241
+    },
+    {
+     "x": 0.0964,
+     "y": 0.692,
+     "w": 0.5821,
+     "h": 0.1149
+    },
+    {
+     "x": 0.0839,
+     "y": 0.846,
+     "w": 0.3179,
+     "h": 0.1195
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "F1",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 1
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is 40 degrees. Going in it bends",
+    "towards the normal as it travels slower,",
+    "and leaving it bends away from the normal",
+    "and comes out at 40 degrees."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described the bending both ways and used the speed of light to explain it.",
+    "what_changed": "You gave an angle for the reflection, but one other thing the question asks for about reflection is missing.",
+    "hint": "Which rule told you the size of the reflected angle?"
+   },
+   "crop": "ten/physics-2/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4187,
+     "w": 0.5393,
+     "h": 0.0887
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5534,
+     "w": 0.5964,
+     "h": 0.0805
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6519,
+     "w": 0.6902,
+     "h": 0.0887
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7947,
+     "w": 0.4518,
+     "h": 0.0624
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 divided by 2 = 300 Pa. If you turn it",
+    "on the small face the pressure increases",
+    "because the face is smaller."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your division, gave a unit and said how the pressure changes.",
+    "what_changed": "Your reason repeats what the question already tells you and does not yet explain why that matters.",
+    "hint": "What is happening to the crate's weight on the floor when it stands on this face?"
+   },
+   "crop": "ten/physics-2/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.4589,
+     "w": 0.692,
+     "h": 0.1326
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6253,
+     "w": 0.6223,
+     "h": 0.1242
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7747,
+     "w": 0.4429,
+     "h": 0.0821
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sam goes closer in. This is because Sam",
+    "pushes down harder so needs less distance",
+    "for the turning effects to be equal. Priyas",
+    "moment is 600 Nm btw and the pivot is in",
+    "the middle."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly how force and distance work together to make the turning effects equal.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.4053,
+     "w": 0.625,
+     "h": 0.0947
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5208,
+     "w": 0.7071,
+     "h": 0.1023
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6383,
+     "w": 0.7125,
+     "h": 0.1042
+    },
+    {
+     "x": 0.0714,
+     "y": 0.7708,
+     "w": 0.6723,
+     "h": 0.1136
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8864,
+     "w": 0.1759,
+     "h": 0.0852
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The weight changes as the Moons gravity is",
+    "smaller, its 8 N up there (on Earth it would",
+    "be about 50 N). The mass doesnt change,",
+    "still 5 kg."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both values with units and compared the weight with its value on Earth.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.4442,
+     "w": 0.7348,
+     "h": 0.1663
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5895,
+     "w": 0.7036,
+     "h": 0.1095
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7326,
+     "w": 0.6652,
+     "h": 0.1642
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8674,
+     "w": 0.1509,
+     "h": 0.1158
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "conduction, convection, less dense"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the correct science words for all the parts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.5149,
+     "w": 0.5536,
+     "h": 0.1172
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "E1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The parallel one is brighter because each",
+    "lamp gets more electricity. In series the",
+    "other one goes out."
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the circuit with the brighter lamps and said what happens in series when a lamp breaks.",
+    "what_changed": "Your reason uses a general word where an exact circuit quantity is needed. The question also asks about both circuits when a lamp breaks.",
+    "hint": "Which exact quantity, measured with a meter, is different for each lamp in the two circuits?"
+   },
+   "crop": "ten/physics-2/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.5149,
+     "w": 0.6268,
+     "h": 0.1356
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6828,
+     "w": 0.6438,
+     "h": 0.1218
+    },
+    {
+     "x": 0.075,
+     "y": 0.8575,
+     "w": 0.3089,
+     "h": 0.1172
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 4
+    },
+    {
+     "code": "F2",
+     "line": 5
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "When it comes out it bends away from the",
+    "normal and ends up at 40 degrees. Going in",
+    "it bends towards the normal because it",
+    "slows down. The reflected ray is at 40",
+    "degrees too since incidence = reflection.",
+    "Some light might also reflect inside the",
+    "block."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered reflection and both bends, and gave the law and a reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.4089,
+     "w": 0.5455,
+     "h": 0.0985
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4992,
+     "w": 0.5634,
+     "h": 0.0706
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5681,
+     "w": 0.5179,
+     "h": 0.1051
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6601,
+     "w": 0.5277,
+     "h": 0.0805
+    },
+    {
+     "x": 0.067,
+     "y": 0.7488,
+     "w": 0.5214,
+     "h": 0.064
+    },
+    {
+     "x": 0.0848,
+     "y": 0.821,
+     "w": 0.525,
+     "h": 0.0821
+    },
+    {
+     "x": 0.0955,
+     "y": 0.913,
+     "w": 0.0696,
+     "h": 0.0608
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 / 2 = 300 N/m2",
+    "The presure gets biger becuase all the",
+    "wieght is pushing on a smaller aera."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your division and linked the change in pressure to the weight and the area.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.4381,
+     "w": 0.3589,
+     "h": 0.1116
+    },
+    {
+     "x": 0.067,
+     "y": 0.5781,
+     "w": 0.6723,
+     "h": 0.1339
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7363,
+     "w": 0.6107,
+     "h": 0.1298
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 Nm. Sam must sit further away",
+    "because the heavier person needs the",
+    "longer distance and the lighter person the",
+    "shorter one to balance."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave Priya's moment with the correct unit.",
+    "what_changed": "The thinking changed when you linked Sam's weight to the distance Sam needs.",
+    "hint": "If two people sit the same distance from the pivot, which one has the bigger turning effect, and what could that person do to reduce it?"
+   },
+   "crop": "ten/physics-2/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.432,
+     "w": 0.6321,
+     "h": 0.1278
+    },
+    {
+     "x": 0.092,
+     "y": 0.5801,
+     "w": 0.6339,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0625,
+     "y": 0.7099,
+     "w": 0.7357,
+     "h": 0.1258
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8661,
+     "w": 0.4062,
+     "h": 0.1197
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "C1",
+     "C2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The mass stays 5 kg and the weight is 8",
+    "N. Weight is different because the gravity",
+    "on the Moon is not the same as ours."
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You gave both the mass and the weight on the Moon with their units.",
+    "what_changed": "Your explanation says there is a difference in gravity but does not say what kind of difference.",
+    "hint": "How does the pull on each kilogram on the Moon compare with the pull on Earth?"
+   },
+   "crop": "ten/physics-2/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4341,
+     "w": 0.7295,
+     "h": 0.142
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5801,
+     "w": 0.7652,
+     "h": 0.1176
+    },
+    {
+     "x": 0.0786,
+     "y": 0.7302,
+     "w": 0.65,
+     "h": 0.1176
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Warm water rises because its particles",
+    "move further apart so it is less dense, and",
+    "the colder water sinks to take its place.",
+    "That is convection. The metal does",
+    "conduction, metals are good at it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what happens to the particles and why the warm water moves up.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.4459,
+     "w": 0.5375,
+     "h": 0.0971
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5673,
+     "w": 0.5634,
+     "h": 0.1038
+    },
+    {
+     "x": 0.083,
+     "y": 0.6711,
+     "w": 0.5589,
+     "h": 0.1126
+    },
+    {
+     "x": 0.1,
+     "y": 0.7682,
+     "w": 0.4821,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8962,
+     "w": 0.4616,
+     "h": 0.0905
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "If one lamp blows in parallel the other one",
+    "carries on, in series it goes off. Parallel",
+    "ones are brighter as more current goes",
+    "through each lamp. My house lights are",
+    "parallel."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered what happens in both circuits and gave a reason about current.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4459,
+     "w": 0.5554,
+     "h": 0.1104
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5762,
+     "w": 0.5134,
+     "h": 0.0883
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6777,
+     "w": 0.5143,
+     "h": 0.0905
+    },
+    {
+     "x": 0.0866,
+     "y": 0.777,
+     "w": 0.5214,
+     "h": 0.1148
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8852,
+     "w": 0.1009,
+     "h": 0.0905
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Angle of reflecshun is 40 degres because",
+    "the angle of incidance equals the angle of",
+    "reflecsion. In the glass it bends towards",
+    "the normel as light gos slower in glass.",
+    "Comming out it bends away from the",
+    "normel and is at 40 degres again."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You followed the ray all the way through and stated the law of reflection in full.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.4363,
+     "w": 0.6018,
+     "h": 0.0995
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5323,
+     "w": 0.6446,
+     "h": 0.1117
+    },
+    {
+     "x": 0.0625,
+     "y": 0.623,
+     "w": 0.5875,
+     "h": 0.0908
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7138,
+     "w": 0.575,
+     "h": 0.0942
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8133,
+     "w": 0.5286,
+     "h": 0.082
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8935,
+     "w": 0.5045,
+     "h": 0.096
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The pressure will increase because the",
+    "same force is squashed onto a smaller",
+    "area. Also the crate still weighs 600 N.",
+    "Before turning it the pressure is 300",
+    "pascals."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the change in pressure using both the force and the area.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3939,
+     "w": 0.6714,
+     "h": 0.0985
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5057,
+     "w": 0.6554,
+     "h": 0.1061
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6364,
+     "w": 0.6768,
+     "h": 0.1098
+    },
+    {
+     "x": 0.083,
+     "y": 0.7614,
+     "w": 0.6696,
+     "h": 0.1042
+    },
+    {
+     "x": 0.0688,
+     "y": 0.9091,
+     "w": 0.142,
+     "h": 0.0625
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 Nm",
+    "nearer, 600/500 = 1.2 m"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used a calculation to support where Sam should sit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.4421,
+     "w": 0.1375,
+     "h": 0.1263
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6168,
+     "w": 0.4188,
+     "h": 0.0968
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mass = 5 kg",
+    "wieght = 5 x 1.6 = 8 newtons",
+    "The wieght is diffrent because the moon",
+    "has weeker gravaty then earth."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out mass and weight separately, with units and a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4547,
+     "w": 0.2089,
+     "h": 0.1053
+    },
+    {
+     "x": 0.067,
+     "y": 0.5979,
+     "w": 0.5304,
+     "h": 0.1053
+    },
+    {
+     "x": 0.0946,
+     "y": 0.72,
+     "w": 0.6839,
+     "h": 0.1158
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8758,
+     "w": 0.5196,
+     "h": 0.1074
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "through the pan = conduction",
+    "through the water = convection",
+    "when water warms up the bits in it spread",
+    "out so a cupful of warm water weighs",
+    "less than a cupful of cold and it floats to",
+    "the top"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your cupful comparison explains really clearly why warm water rises.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4239,
+     "w": 0.3902,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5233,
+     "w": 0.4179,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6207,
+     "w": 0.5679,
+     "h": 0.0994
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7262,
+     "w": 0.4929,
+     "h": 0.0913
+    },
+    {
+     "x": 0.083,
+     "y": 0.7972,
+     "w": 0.5714,
+     "h": 0.0832
+    },
+    {
+     "x": 0.0866,
+     "y": 0.9209,
+     "w": 0.0911,
+     "h": 0.0548
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Paralell is brighter becuase each lamp gets",
+    "all the voltige of the battery. If one",
+    "brakes in series the other goes out but in",
+    "paralell it stays on."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason using voltage and covered both circuits when a lamp breaks.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.523,
+     "w": 0.5991,
+     "h": 0.1453
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6271,
+     "w": 0.4795,
+     "h": 0.1186
+    },
+    {
+     "x": 0.0982,
+     "y": 0.753,
+     "w": 0.5795,
+     "h": 0.1356
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8668,
+     "w": 0.2768,
+     "h": 0.1186
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "40, angle in = angle out",
+    "towards normal, light slows",
+    "leaves: away from normal, 40"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part briefly and accurately.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.452,
+     "w": 0.3857,
+     "h": 0.0908
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5742,
+     "w": 0.4696,
+     "h": 0.0925
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7173,
+     "w": 0.5134,
+     "h": 0.0942
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "300 Pa",
+    "goes up, same weight on less space"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a unit and linked the change in pressure to the weight and the space it acts on.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4442,
+     "w": 0.1179,
+     "h": 0.1011
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6274,
+     "w": 0.5411,
+     "h": 0.1053
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "400 times 1.5 is 600Nm. Sam has to move in",
+    "towards the middle, if Sam sat at 1.5 too that",
+    "would be 750 which is too much turning so the",
+    "distance has to shrink till both sides are the",
+    "same"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You tested what would happen at the same distance and used it to explain your choice clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.4034,
+     "w": 0.7152,
+     "h": 0.1098
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5114,
+     "w": 0.792,
+     "h": 0.0947
+    },
+    {
+     "x": 0.1,
+     "y": 0.642,
+     "w": 0.7804,
+     "h": 0.1117
+    },
+    {
+     "x": 0.0946,
+     "y": 0.7462,
+     "w": 0.7196,
+     "h": 0.1023
+    },
+    {
+     "x": 0.0661,
+     "y": 0.9015,
+     "w": 0.0696,
+     "h": 0.0606
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the rock is still made of the same amount of",
+    "stuff so 5 kilograms. every kilo only gets",
+    "tugged with 1.6 N on the moon which is a lot",
+    "less than on earth so altogether it weighs 8N"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why one quantity stays the same and why the other is smaller on the Moon.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.4337,
+     "w": 0.7562,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5705,
+     "w": 0.7045,
+     "h": 0.1284
+    },
+    {
+     "x": 0.0723,
+     "y": 0.7242,
+     "w": 0.7295,
+     "h": 0.12
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8674,
+     "w": 0.7321,
+     "h": 0.12
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The base is conducton and the water is",
+    "convecton. The hot water goes up becuase it",
+    "expands and gets less dence than the cold",
+    "water."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both ways of transferring energy and compared the warm water with the cold water.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.5012,
+     "w": 0.5107,
+     "h": 0.0872
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6271,
+     "w": 0.5866,
+     "h": 0.1114
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7579,
+     "w": 0.5446,
+     "h": 0.1065
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8935,
+     "w": 0.0777,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "in series the two lamps have to split the",
+    "battery's push between them so they are dim,",
+    "side by side (parallel) they each get the whole",
+    "push so thats the bright one. break one: series",
+    "= both dark, parallel = the other one is still",
+    "lit"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared how the battery's push is shared and covered what happens in both circuits.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.43,
+     "w": 0.4875,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5193,
+     "w": 0.525,
+     "h": 0.1095
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6085,
+     "w": 0.5759,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7201,
+     "w": 0.5437,
+     "h": 0.0892
+    },
+    {
+     "x": 0.067,
+     "y": 0.8114,
+     "w": 0.5518,
+     "h": 0.0892
+    },
+    {
+     "x": 0.0679,
+     "y": 0.9067,
+     "w": 0.0268,
+     "h": 0.0588
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Angle of reflection = 45 degrees as angle of",
+    "incidence = angle of reflection. It bends",
+    "towards the normal because it slows down in",
+    "glass. It bends away from the normal when it",
+    "leaves and is at 40 degrees."
+   ],
+   "theme": "slip",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You stated the law of reflection and explained the bending clearly.",
+    "what_changed": "The number you wrote for the reflected angle does not agree with the law you stated.",
+    "hint": "If you compare your reflected angle with the angle in the question, does it obey your law?"
+   },
+   "crop": "ten/physics-2/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.4346,
+     "w": 0.7607,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0652,
+     "y": 0.5515,
+     "w": 0.6795,
+     "h": 0.096
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6632,
+     "w": 0.7562,
+     "h": 0.0942
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7679,
+     "w": 0.7545,
+     "h": 0.1065
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8761,
+     "w": 0.4839,
+     "h": 0.1134
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "you do 600 shared by 2 which is 300 newtons",
+    "per square metre. after you flip it its more",
+    "pressure since your dividing the 600 by a littler",
+    "number"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed how you worked it out and used your calculation to explain the change.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4361,
+     "w": 0.6464,
+     "h": 0.1095
+    },
+    {
+     "x": 0.0813,
+     "y": 0.5639,
+     "w": 0.633,
+     "h": 0.1217
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7505,
+     "w": 0.6964,
+     "h": 0.1014
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8884,
+     "w": 0.0938,
+     "h": 0.0669
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sam must sit nearer to the pivot as a bigger",
+    "force needs a smaller distance to make an",
+    "equal moment. The moment is 600."
+   ],
+   "theme": "unit",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You explained really clearly how force and distance give an equal moment.",
+    "what_changed": "The number for the moment is left on its own, without saying what it is measured in.",
+    "hint": "Which two quantities did you multiply, and what units do they have?"
+   },
+   "crop": "ten/physics-2/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.4361,
+     "w": 0.6295,
+     "h": 0.1095
+    },
+    {
+     "x": 0.075,
+     "y": 0.5963,
+     "w": 0.5955,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7262,
+     "w": 0.4929,
+     "h": 0.1176
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The weight changes as the Moons gravity is",
+    "smaller, its 8 N up there (on Earth it would be",
+    "about 50 N). The mass doesnt change, still 5 kg."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both values with units and compared the weight with its value on Earth.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.4503,
+     "w": 0.6295,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5781,
+     "w": 0.6571,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7343,
+     "w": 0.7018,
+     "h": 0.0994
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "conduction, convection, less dense"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the correct science words for all the parts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.5264,
+     "w": 0.4714,
+     "h": 0.0782
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "E1",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Parallel is brighter. In series the other lamp goes",
+    "out and in parallel it stays on."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You said clearly what happens to the other lamp in both circuits.",
+    "what_changed": "You said which circuit is brighter but did not go on to explain why.",
+    "hint": "What is different about what each lamp gets from the battery in the two circuits?"
+   },
+   "crop": "ten/physics-2/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.508,
+     "w": 0.7241,
+     "h": 0.1287
+    },
+    {
+     "x": 0.0696,
+     "y": 0.6736,
+     "w": 0.4634,
+     "h": 0.1057
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 4
+    },
+    {
+     "code": "F2",
+     "line": 4
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "When it comes out it bends away from the",
+    "normal and ends up at 40 degrees. Going in it",
+    "bends towards the normal because it slows down.",
+    "The reflected ray is at 40 degrees too since",
+    "incidence = reflection. Some light might also",
+    "reflect inside the block."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered reflection and both bends, and gave the law and a reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.4138,
+     "w": 0.5571,
+     "h": 0.064
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5107,
+     "w": 0.6223,
+     "h": 0.0722
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5944,
+     "w": 0.6446,
+     "h": 0.0755
+    },
+    {
+     "x": 0.1,
+     "y": 0.7126,
+     "w": 0.6205,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8161,
+     "w": 0.6116,
+     "h": 0.0821
+    },
+    {
+     "x": 0.0875,
+     "y": 0.908,
+     "w": 0.3321,
+     "h": 0.0706
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 / 2 = 300 N/m2",
+    "The presure gets biger becuase all the wieght is",
+    "pushing on a smaller aera"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your division and linked the change in pressure to the weight and the area.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.4422,
+     "w": 0.275,
+     "h": 0.0892
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5801,
+     "w": 0.6429,
+     "h": 0.1298
+    },
+    {
+     "x": 0.067,
+     "y": 0.7262,
+     "w": 0.3366,
+     "h": 0.1237
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "400 x 1.5 = 600 newton meters. Sam has to sit",
+    "nearer the pivit because a bigger wieght only needs",
+    "a smaller distence to make the same momment."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the balance by saying both sides need the same moment.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4219,
+     "w": 0.6554,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5822,
+     "w": 0.6438,
+     "h": 0.1298
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7262,
+     "w": 0.5902,
+     "h": 0.1095
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "5kg 8N",
+    "moon pulls less"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both values with units and a reason about the Moon's pull.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.432,
+     "w": 0.0964,
+     "h": 0.1278
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5842,
+     "w": 0.1991,
+     "h": 0.1075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Warm water rises because its particles move further",
+    "apart so it is less dense, and the colder water sinks",
+    "to take its place. That is convection. The metal does",
+    "conduction, metals are good at it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what happens to the particles and why the warm water moves up.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.4644,
+     "w": 0.6054,
+     "h": 0.1126
+    },
+    {
+     "x": 0.083,
+     "y": 0.5747,
+     "w": 0.6196,
+     "h": 0.1402
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7218,
+     "w": 0.5955,
+     "h": 0.1195
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8575,
+     "w": 0.3705,
+     "h": 0.1287
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "If one lamp blows in parallel the other one carries",
+    "on in series it goes off. Parallel ones are brighter",
+    "as more current goes through each lamp. My house",
+    "lights are parallel."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered what happens in both circuits and gave a reason about current.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4782,
+     "w": 0.5598,
+     "h": 0.1241
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6253,
+     "w": 0.6188,
+     "h": 0.1126
+    },
+    {
+     "x": 0.0777,
+     "y": 0.731,
+     "w": 0.5652,
+     "h": 0.1264
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8598,
+     "w": 0.2045,
+     "h": 0.1218
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The angle of reflection is 40 degrees, angle of",
+    "incidence = angle of reflection. It bends towards the",
+    "normal because glass is denser than air. Leaving it",
+    "bends away from the normal and is at 40 degrees"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You stated the law of reflection and described both bends of the ray.",
+    "what_changed": "Your reason for the bend on entering describes the glass but not what happens to the light.",
+    "hint": "What changes about the light itself as it moves from air into glass?"
+   },
+   "crop": "ten/physics-2/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.4122,
+     "w": 0.5973,
+     "h": 0.1051
+    },
+    {
+     "x": 0.083,
+     "y": 0.5074,
+     "w": 0.6955,
+     "h": 0.1232
+    },
+    {
+     "x": 0.0741,
+     "y": 0.6486,
+     "w": 0.6911,
+     "h": 0.1051
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7882,
+     "w": 0.6786,
+     "h": 0.1084
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "The pressure will increase because the same",
+    "force is squashed onto a smaller area. Also the",
+    "crate still weighs 600 N Before turning it the",
+    "pressure is 300 pascals."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the change in pressure using both the force and the area.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.426,
+     "w": 0.6107,
+     "h": 0.1075
+    },
+    {
+     "x": 0.067,
+     "y": 0.5416,
+     "w": 0.7054,
+     "h": 0.1318
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7181,
+     "w": 0.633,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8844,
+     "w": 0.3348,
+     "h": 0.0953
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 Nm",
+    "nearer, 600/500 = 1.2 m"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used a calculation to support where Sam should sit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.4442,
+     "w": 0.108,
+     "h": 0.0791
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5822,
+     "w": 0.3429,
+     "h": 0.0933
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mass = 5 kg",
+    "wieght = 5 x 1.6 = 8 newtons",
+    "The wieght is diffrent because the moon has",
+    "weeker gravaty then earth."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out mass and weight separately, with units and a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.4544,
+     "w": 0.1661,
+     "h": 0.073
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5842,
+     "w": 0.4223,
+     "h": 0.1034
+    },
+    {
+     "x": 0.1,
+     "y": 0.7099,
+     "w": 0.6607,
+     "h": 0.1278
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8864,
+     "w": 0.3679,
+     "h": 0.0892
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "through the pan = conduction",
+    "through the water = convection",
+    "when water warms up the bits in it spread out so",
+    "a cupful of warm water weighs less than a cupful",
+    "of cold and it floats to the top"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your cupful comparison explains really clearly why warm water rises.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.4495,
+     "w": 0.3125,
+     "h": 0.0774
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5656,
+     "w": 0.3393,
+     "h": 0.0774
+    },
+    {
+     "x": 0.1,
+     "y": 0.6495,
+     "w": 0.5455,
+     "h": 0.0925
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7849,
+     "w": 0.5509,
+     "h": 0.0817
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8903,
+     "w": 0.342,
+     "h": 0.0817
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "E1",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Parallel is brighter. In series the other lamp goes",
+    "out and in parallel it stays on."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You said clearly what happens to the other lamp in both circuits.",
+    "what_changed": "You said which circuit is brighter but did not go on to explain why.",
+    "hint": "What is different about what each lamp gets from the battery in the two circuits?"
+   },
+   "crop": "ten/physics-2/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.5059,
+     "w": 0.6786,
+     "h": 0.1418
+    },
+    {
+     "x": 0.0661,
+     "y": 0.695,
+     "w": 0.4071,
+     "h": 0.1087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "F1",
+     "F3",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "40 degrees. It bends towards the normal because",
+    "light speeds up in glass. When it leaves it bends",
+    "away from the normal and is at 40 degrees."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described correctly which way the ray bends going in and coming out.",
+    "what_changed": "One thing asked for about reflection is missing. The idea about light's speed in glass, used to explain the bending, also went wrong.",
+    "hint": "Which rule did you use for reflection, and what do you think glass does to light as it travels through?"
+   },
+   "crop": "ten/physics-2/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.4136,
+     "w": 0.6777,
+     "h": 0.1017
+    },
+    {
+     "x": 0.083,
+     "y": 0.5475,
+     "w": 0.6652,
+     "h": 0.1
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6847,
+     "w": 0.6054,
+     "h": 0.0898
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Pressure = area / force = 2 / 600 = 0.0033 Pa",
+    "Pressure goes up as the same weight is on less area."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a unit and explained the change using the same weight and the area.",
+    "what_changed": "The two quantities went into your pressure calculation in the wrong places.",
+    "hint": "What does pressure tell you about how much force there is on each square metre?"
+   },
+   "crop": "ten/physics-2/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.4097,
+     "w": 0.683,
+     "h": 0.14
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5963,
+     "w": 0.7464,
+     "h": 0.1298
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "400 times 1.5 is 600Nm. Sam has to move in towards",
+    "the middle, if Sam sat at 1.5 too that would be 750",
+    "which is too much turning so the distance has to",
+    "shrink till both sides are the same"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You tested what would happen at the same distance and used it to explain where Sam should sit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.4361,
+     "w": 0.7402,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0848,
+     "y": 0.572,
+     "w": 0.7384,
+     "h": 0.144
+    },
+    {
+     "x": 0.0938,
+     "y": 0.712,
+     "w": 0.6446,
+     "h": 0.1359
+    },
+    {
+     "x": 0.0661,
+     "y": 0.86,
+     "w": 0.4696,
+     "h": 0.1034
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the rock is still made of the same amount of stuff so",
+    "5 kilograms. every kilo only gets tugged with 1.6 N",
+    "on the moon which is a lot less than on earth so",
+    "altogether it weighs 8 N"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the mass stays the same and why the weight changes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.4118,
+     "w": 0.7125,
+     "h": 0.1339
+    },
+    {
+     "x": 0.0946,
+     "y": 0.572,
+     "w": 0.7348,
+     "h": 0.1602
+    },
+    {
+     "x": 0.075,
+     "y": 0.7262,
+     "w": 0.6661,
+     "h": 0.1501
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8357,
+     "w": 0.3187,
+     "h": 0.1521
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "D1",
+     "D2",
+     "D3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The base is conducton and the water is convecton.",
+    "The hot water goes up becuase it expands and gets",
+    "less dence than the cold water."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both ways the energy travels and compared the warm water with the cold water.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.4799,
+     "w": 0.7232,
+     "h": 0.1395
+    },
+    {
+     "x": 0.1,
+     "y": 0.6761,
+     "w": 0.7455,
+     "h": 0.2033
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8227,
+     "w": 0.4384,
+     "h": 0.1348
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "E1",
+     "E2",
+     "E3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "in series the two lamps have to split the battery's",
+    "push between them so they are dim, side by side",
+    "(parallel) they each get the whole push so thats the",
+    "bright one. break one: series = both dark, parallel =",
+    "the other one is still lit"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how the battery's push is shared and what a broken lamp does in each circuit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.4366,
+     "w": 0.5545,
+     "h": 0.129
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5527,
+     "w": 0.5214,
+     "h": 0.1161
+    },
+    {
+     "x": 0.0741,
+     "y": 0.6581,
+     "w": 0.5768,
+     "h": 0.1118
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7699,
+     "w": 0.6036,
+     "h": 0.1505
+    },
+    {
+     "x": 0.0893,
+     "y": 0.886,
+     "w": 0.2786,
+     "h": 0.0903
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "bounce angle is 40 because whatever angle it arrives",
+    "at it leaves at the same angle, measured from the",
+    "normal. glass makes light travel slower so the ray",
+    "swings closer to the normal. at the far side it gets",
+    "fast again and swings back away, so its going",
+    "parallel to how it started"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked each bend of the ray to how fast the light was travelling.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/physics-2/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.4169,
+     "w": 0.6384,
+     "h": 0.1051
+    },
+    {
+     "x": 0.092,
+     "y": 0.5153,
+     "w": 0.6259,
+     "h": 0.1136
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6051,
+     "w": 0.5964,
+     "h": 0.1356
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7136,
+     "w": 0.6241,
+     "h": 0.1119
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7915,
+     "w": 0.592,
+     "h": 0.1
+    },
+    {
+     "x": 0.1018,
+     "y": 0.878,
+     "w": 0.3402,
+     "h": 0.1119
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": null
+}

@@ -1,0 +1,166 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Mi hermana tiene alta años y es quince.",
+    "Alta ends in a because my sister is a girl."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained the ending of 'alta' by linking it to your sister being a girl.",
+   "what_changed": "Two words in your Spanish sentence are each in the other one's place.",
+   "hint": "If you turn your sentence back into English word by word, does it make sense?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "over the kitchen, small, its quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You picked out all three details from what Lucía said.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Gustan has an n because las matemáticas",
+    "counts as lots of things. Me gustan las mates",
+    "porque son útiles. History would be me gusta."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the verb ending and compared it well with another subject.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Yesterday it was a black T-shirt, not the",
+    "usual white shirt. You can tell as llevé is in",
+    "the preterite. Llevo means I wear."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found both items of clothing and named the past tense of the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Luego mi amigo Pablo comió una pizza, but",
+    "first: El sábado jugué al fútbol.",
+    "(so in order) El sábado jugué al fútbol, luego",
+    "mi amigo Pablo comió una pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used both past tense forms well and put your sentences in the right order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene voy a estudiar francés",
+    "porque quiero trabajar allí. Mi hermano va a",
+    "viajar.",
+    "va because it is in the future."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "Your three verb phrases about future plans are all correct.",
+   "what_changed": "One word stands in for a detail the English names, and your reason is about time, not about who is going.",
+   "hint": "Who is doing the action in the last sentence, compared with the first one?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understand what you read well and use past and future verb phrases accurately.",
+  "work_on": "Translate every detail exactly, and check the word order of your sentences by reading them back.",
+  "pattern": null
+ }
+}

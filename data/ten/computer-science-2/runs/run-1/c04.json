@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "binary = 1010 0010",
+    "hex = A2",
+    "programers use hex becuase it is alot",
+    "shorter so its easyer to read"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the shorter length of hex to it being easier to read.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints Fail because 50 is not greater",
+    "than 50, only equal to it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly how the two numbers compare in the condition.",
+   "what_changed": "Your answer stops after the explanation, so the last task in the question is not there.",
+   "hint": "What else does the question ask you to write after you explain why?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "first line: fish",
+    "second line: 4",
+    "cat is number zero and dog is number one,",
+    "so dog is the second thing and you would",
+    "need pets[1] for it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You numbered the items from the start of the list to show how positions work.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "binary, linear",
+    "order tells it which half to bin"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in a few words what the order lets the search do.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "calculations: ALU",
+    "controlling: control unit",
+    "its like a drum beating quicker, on each",
+    "beat it can do a step so in one second it",
+    "gets more steps done"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your drum beat comparison explains clock speed well, using time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Computer Missuse Act becuase Sam went",
+    "on the files without permision.",
+    "Copywrite law becuase Sam copyed the",
+    "game and the owner didnt say yes.",
+    "The school must keep the data safe and",
+    "must not keep it longer then they need it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a law for each act, gave a reason for each, and gave two different school rules.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear reasons, especially about searching, clock speed and the law.",
+  "work_on": "Before you finish, check that you have done every task in each question.",
+  "pattern": null
+ }
+}

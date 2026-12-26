@@ -1,0 +1,166 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "width x height = 200, times 4 = 800 bits,",
+    "divided by 8 = 100 bytes. 8 bits would make it",
+    "bigger because it is 8 bits"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You set out each step of the size calculation clearly.",
+   "what_changed": "In the explanation, your reason repeats the question and does not say what causes the change.",
+   "hint": "What happens to the amount stored for the whole picture, and why?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints 25 because 4x6 is 24 then add 1.",
+    "The arguments are 4 and 6 and the",
+    "parameters are price and number. cost is the",
+    "name of the function"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the parameters and arguments correctly and showed how you found the printed value.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "it will beep. AND means the alarm has to be",
+    "switched on, which it is. then for the other",
+    "part just one way in being open will do and",
+    "the window is. switch it off (unarmed) and it",
+    "stays quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why one way in being open is enough and what happens when it is unarmed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "16, 4 times, diamond"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the output, the number of runs and the name of the shape correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "GRJ. only 25 keys so you can just try all of",
+    "them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You encrypted the word and linked the small number of keys to trying them all.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The benefit is that it might give unfair",
+    "marks to some pupils because it copies the",
+    "old marking. The risk is that teachers save",
+    "lots of time. To reduce it teachers check a",
+    "sample so wrong marks get spotted and",
+    "fixed."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "R2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "M2",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained how the old marking could cause a problem and why a check would help.",
+   "what_changed": "Look at the idea you wrote after the word benefit and the one you wrote after the word risk.",
+   "hint": "For each of your two ideas, would the school be pleased or worried if it happened?"
+  }
+ ],
+ "summary": {
+  "did_well": "You answer calculations, code and logic questions clearly and accurately.",
+  "work_on": "In written answers, check that each idea matches its label and that each reason says what causes the result.",
+  "pattern": null
+ }
+}

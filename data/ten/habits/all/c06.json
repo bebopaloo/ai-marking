@@ -1,0 +1,46 @@
+{
+ "record": "r441",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Puts paired items the wrong way round",
+   "text": "In all the subjects, the answers often exchange two linked things, such as two names, dates, roles, directions or the parts of a division. Both items usually appear in the answer, but each sits in the other's place.",
+   "mistakes": ["swap", "idea"],
+   "evidence": [
+    {"subject": "maths", "question_id": "q5", "note": "Gradient divides the change in x and y the wrong way up."},
+    {"subject": "physics", "question_id": "q3", "note": "Density calculated as volume divided by mass."},
+    {"subject": "chemistry", "question_id": "q1", "note": "Condensation and evaporation given to the wrong places."},
+    {"subject": "chemistry", "question_id": "q3", "note": "Strong acid and strong alkali assigned to the wrong liquids."},
+    {"subject": "biology", "question_id": "q4", "note": "Chromosome numbers of sperm cell and fertilised egg exchanged."},
+    {"subject": "history", "question_id": "q3", "note": "Anne Boleyn and Catherine of Aragon in each other's places."},
+    {"subject": "geography", "question_id": "q3", "note": "Meanings of weather and climate exchanged."},
+    {"subject": "religious-studies", "question_id": "q3", "note": "Start and end days of Shabbat reversed."},
+    {"subject": "french", "question_id": "q5", "note": "The liked and disliked foods exchanged."},
+    {"subject": "spanish", "question_id": "q3", "note": "Football and tennis exchanged between the speaker and friends."},
+    {"subject": "computer-science", "question_id": "q5", "note": "LAN and WAN descriptions exchanged."},
+    {"subject": "maths-2", "question_id": "q5", "note": "Both probabilities written upside down."},
+    {"subject": "physics-2", "question_id": "q2", "note": "Says the heavier person sits further away, the reverse of the balance rule."},
+    {"subject": "chemistry-2", "question_id": "q2", "note": "Reactivity trends of group 1 and group 7 exchanged."},
+    {"subject": "biology-2", "question_id": "q6", "note": "Red and grey squirrels exchanged in the explanation."},
+    {"subject": "history-2", "question_id": "q5", "note": "What the 1807 and 1833 Acts ended is exchanged."},
+    {"subject": "geography-2", "question_id": "q4", "note": "Interception and infiltration exchanged."},
+    {"subject": "religious-studies-2", "question_id": "q6", "note": "Reason for and reason against fighting exchanged."},
+    {"subject": "french-2", "question_id": "q6", "note": "Plans of Sam and the sister exchanged."},
+    {"subject": "spanish-2", "question_id": "q2", "note": "Kitchen and bedroom positions exchanged."},
+    {"subject": "computer-science-2", "question_id": "q3", "note": "The two program outputs given in reverse order."},
+    {"subject": "maths-3", "question_id": "q4", "note": "Inequality sign faces the wrong way after dividing."},
+    {"subject": "maths-3", "question_id": "q6", "note": "Speeds matched to the wrong journeys."},
+    {"subject": "physics-3", "question_id": "q1", "note": "Behaviour of permanent magnets and electromagnets exchanged."},
+    {"subject": "physics-3", "question_id": "q2", "note": "Speed calculated as time divided by distance."},
+    {"subject": "chemistry-3", "question_id": "q5", "note": "Calcium oxide and carbon dioxide roles exchanged."},
+    {"subject": "biology-3", "question_id": "q4", "note": "Antibodies and antigens exchanged."},
+    {"subject": "history-3", "question_id": "q2", "note": "Edward's and Mary's religions exchanged."},
+    {"subject": "geography-3", "question_id": "q4", "note": "Focus and epicentre exchanged."},
+    {"subject": "religious-studies-3", "question_id": "q6", "note": "Definitions of dominion and stewardship exchanged."},
+    {"subject": "spanish-3", "question_id": "q5", "note": "Tenses of comí and como exchanged."},
+    {"subject": "computer-science-3", "question_id": "q4", "note": "Output value and number of loop runs exchanged."}
+   ],
+   "try_next": "Before marking, ask the pupil to label each of the two items, then check each pair aloud or in a two-column table."
+  }
+ ]
+}

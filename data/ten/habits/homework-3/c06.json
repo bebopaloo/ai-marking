@@ -1,0 +1,25 @@
+{
+ "record": "r441",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Puts two paired things the wrong way round",
+   "text": "In most subjects, the answers often hold the right two items but exchange them: names, roles, numbers or directions. This shows in maths, both sciences with calculations, biology, history, geography, religious studies, Spanish and computer science.",
+   "mistakes": ["swap"],
+   "evidence": [
+    {"subject": "maths-3", "question_id": "q4", "note": "Inequality for x ends up facing the wrong way."},
+    {"subject": "maths-3", "question_id": "q6", "note": "Speeds 12 and 15 km/h matched to the wrong journeys."},
+    {"subject": "physics-3", "question_id": "q1", "note": "Behaviour of permanent magnet and electromagnet exchanged."},
+    {"subject": "physics-3", "question_id": "q2", "note": "Speed calculated as time divided by distance."},
+    {"subject": "chemistry-3", "question_id": "q5", "note": "Calcium oxide called the gas; carbon dioxide said to stay."},
+    {"subject": "biology-3", "question_id": "q4", "note": "Antibodies and antigens change places."},
+    {"subject": "history-3", "question_id": "q2", "note": "Edward and Mary given each other's type of Christianity."},
+    {"subject": "geography-3", "question_id": "q4", "note": "Focus and epicentre exchanged."},
+    {"subject": "religious-studies-3", "question_id": "q6", "note": "Meanings of dominion and stewardship exchanged."},
+    {"subject": "spanish-3", "question_id": "q5", "note": "Says comí is present and como is past."},
+    {"subject": "computer-science-3", "question_id": "q4", "note": "Output and number of runs exchanged."}
+   ],
+   "try_next": "When a question has two paired items, ask for a two-column table before the answer, then check each pair aloud."
+  }
+ ]
+}

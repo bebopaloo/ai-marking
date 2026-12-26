@@ -1,0 +1,169 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "There are three atoms in it (2 hydrogen",
+    "and 1 oxygen). Water is a compound not",
+    "an element because two different elements",
+    "have bonded. Water is also a liquid at",
+    "room temp."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained your choice by saying that different elements have bonded.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Potasium is the most reactiv. In group 7",
+    "they get less reactive as you go down"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered both parts and gave a clear direction for Group 7.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "you get steam and carbon dioxide",
+    "when its starved of air a different gas",
+    "comes off called carbon monoxide, it can",
+    "kill you because it takes the place of",
+    "oxygen in your blood"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what the gas does in your blood.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "endo, gets colder. 6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the change in temperature as your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "sodium chloride. pH goes up as the alkali",
+    "neutralises the acid"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the change in pH to what the alkali does to the acid.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Plants made oxygen by photosynthesis. The",
+    "CO2 was used by the plants and some",
+    "dissolved into the sea. Now the main gas is",
+    "nitrogen oxide, 78%."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 4,
+   "went_well": "You explained where the oxygen came from and gave two ways the carbon dioxide went down.",
+   "what_changed": "The change is in the last line, where you name the main gas in the air today.",
+   "hint": "Is the main gas in the air a single element, or a compound of two elements?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear reasons and explanations, especially about bonding, the danger of the gas and neutralisation.",
+  "work_on": "Practise the names of the gases in the air, and check that each name is exactly the one you mean.",
+  "pattern": null
+ }
+}

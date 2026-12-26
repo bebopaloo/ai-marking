@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The diaphragm contracts and moves up.",
+    "This makes it bigger inside, and the",
+    "pressure in the lungs goes down so air",
+    "rushes in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You linked the change in pressure in the lungs to air coming in.",
+   "what_changed": "The direction you gave for the diaphragm is not right, and after that you wrote 'it' without saying what gets bigger.",
+   "hint": "If the space around your lungs needs to grow, which way would the muscle underneath them need to move?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A muscle cant push so you need another",
+    "one to pull the other way. The triceps is",
+    "the relaxing one and the biceps is",
+    "contracting. They are joined to bones by",
+    "tendons."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both muscles and explained clearly why a second muscle is needed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The ovule becomes a seed (and the ovary",
+    "becomes the fruit). The bee one is caled",
+    "pollination and the joining one is called",
+    "fertilisation."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both processes and said what the ovule becomes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Liver gets damaged. A depressant makes",
+    "signals in the nerves go slower so a driver",
+    "has a longer reaction time. Drinking can",
+    "also make you dizzy and it is illegal to",
+    "drive over the limit."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked slower signals in the nerves to a longer reaction time for a driver.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "When it is boiled the active site changes",
+    "shape so the starch cant fit in. It breaks",
+    "starch into maltose. It works best at body",
+    "temperature."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained well why starch no longer fits after boiling.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Space and water. The red squirrels are",
+    "bigger and get more of the acorns so the",
+    "greys go hungry and die and have less",
+    "babies, so reds fall. The hawks decrease",
+    "because they have no food."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave two good things that animals compete for and explained what happens to the hawks and why.",
+   "what_changed": "In your explanation of the falling numbers, the two kinds of squirrel changed places.",
+   "hint": "Which kind of squirrel does the question say is bigger?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key words and often explain how one thing leads to another.",
+  "work_on": "Read your answer back against the question, and check directions and which animal is which.",
+  "pattern": null
+ }
+}

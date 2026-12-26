@@ -1,0 +1,827 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 2: Atoms, Groups, Burning, Energy, Acids and Air",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Element or compound",
+    "text": "Water is made from hydrogen and oxygen. Is water an element or a compound? Give a reason. Then say how many atoms are in one molecule of water.",
+    "topic": "atoms, elements and compounds",
+    "marks": 3,
+    "answer": "Compound, because two different elements are chemically joined. A molecule has 3 atoms.",
+    "worked": [
+     "Water contains hydrogen and oxygen.",
+     "They are different elements that are chemically bonded, so water is a compound.",
+     "One molecule has two hydrogen atoms and one oxygen atom: 3 atoms."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says water is a compound."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: it has two (or more) different elements or types of atom that are chemically joined or bonded. 'Joined' or 'bonded' is needed. 'Mixed', 'made of two things' or only 'it has hydrogen and oxygen in it' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "3 atoms (three)."
+     }
+    ],
+    "practice": {
+     "text": "How many atoms are in one molecule of carbon dioxide?",
+     "accepted": [
+      "3",
+      "three"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Group 1 and 7",
+    "text": "Lithium, sodium and potassium are in Group 1. Which of these three is the most reactive? Then say what happens to reactivity as you go down Group 7.",
+    "topic": "the periodic table groups",
+    "marks": 2,
+    "answer": "Potassium. In Group 7 reactivity decreases going down.",
+    "worked": [
+     "Group 1 gets more reactive going down, so potassium is the most reactive.",
+     "Group 7 gets less reactive going down."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Potassium (K). 'The bottom one' without the name is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Reactivity in Group 7 decreases / gets less reactive going down. 'It changes' or 'it is different' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which is more reactive, fluorine or iodine?",
+     "accepted": [
+      "fluorine"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Burning methane",
+    "text": "Methane burns completely in oxygen. Name the two products. Then explain why burning methane with too little oxygen is dangerous.",
+    "topic": "combustion",
+    "marks": 3,
+    "answer": "Carbon dioxide and water. With too little oxygen, carbon monoxide forms, which is toxic.",
+    "worked": [
+     "Complete combustion of methane gives carbon dioxide and water.",
+     "With too little oxygen, incomplete combustion makes carbon monoxide.",
+     "Carbon monoxide is toxic: it stops blood carrying oxygen."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Both products: carbon dioxide and water (water vapour or steam is fine). Both are needed. 'Carbon' or 'carbon oxide' is not carbon dioxide."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Names carbon monoxide as the gas made. 'A harmful gas', 'fumes', 'carbon' or 'carbon dioxide' is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Says why that gas is dangerous: it is toxic or poisonous, or it stops blood carrying oxygen. Earned if said about carbon monoxide or about the gas made with too little oxygen, even if unnamed. 'Harmful', 'bad' or 'dangerous' alone is not enough. Not earned if said only about carbon dioxide or soot. Not earned if the pupil names carbon dioxide as the gas made with too little oxygen and calls that poisonous."
+     }
+    ],
+    "practice": {
+     "text": "Name the toxic gas made by incomplete combustion.",
+     "accepted": [
+      "carbon monoxide"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Temperature changes",
+    "text": "Ali mixes two solutions. The temperature goes from 21 °C to 15 °C. Is the reaction exothermic or endothermic? Give a reason. Then work out the temperature change.",
+    "topic": "exothermic and endothermic changes",
+    "marks": 3,
+    "answer": "Endothermic, because energy is taken in from the surroundings (the temperature falls). The change is a decrease of 6 °C.",
+    "worked": [
+     "The temperature falls.",
+     "So energy is taken in from the surroundings: endothermic.",
+     "21 - 15 = 6 °C."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Endothermic."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: the temperature went down (fell, got colder), or energy or heat is taken in from the surroundings. 'The temperature changed' is not enough. 'Heat is given out' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "6 (°C), with or without a minus sign or the word decrease. The unit is not needed. A stated wrong unit does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "A reaction goes from 18 °C to 25 °C. Is it exothermic or endothermic?",
+     "accepted": [
+      "exothermic"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Acid plus alkali",
+    "text": "Hydrochloric acid reacts with sodium hydroxide. Name the salt made. Then say what happens to the pH of the acid as the alkali is added, and explain why.",
+    "topic": "neutralisation",
+    "marks": 3,
+    "answer": "Sodium chloride. The pH goes up towards 7 because the alkali neutralises the acid (hydroxide ions react with hydrogen ions to make water).",
+    "worked": [
+     "The salt is sodium chloride.",
+     "The pH rises.",
+     "The alkali neutralises the acid: hydrogen ions and hydroxide ions make water."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Sodium chloride. 'Salt', 'sodium chlorine' or 'sodium hydrochloride' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "The pH goes up, increases or rises (towards or to 7, or beyond). 'It changes' or 'becomes neutral' with no direction is not enough, unless it says the pH goes to 7 (from acid, that is a rise)."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: the alkali neutralises (cancels out) the acid, or hydroxide ions react with hydrogen ions to make water. 'Because you add alkali' or 'they react' is not enough. 'The acid neutralises the alkali' with a falling pH does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the pH of a neutral solution?",
+     "accepted": [
+      "7",
+      "seven"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Changing atmosphere",
+    "text": "The early atmosphere was mostly carbon dioxide, with little or no oxygen. Explain how oxygen increased and give two ways carbon dioxide decreased. Then name the most common gas in the air today and give its percentage.",
+    "topic": "the Earth's atmosphere",
+    "marks": 6,
+    "answer": "Algae and plants photosynthesised, releasing oxygen. Carbon dioxide was used in photosynthesis, dissolved in the oceans, and was locked in rocks and fossil fuels. Nitrogen is the most common gas, about 78%.",
+    "worked": [
+     "Algae and later plants appeared.",
+     "They photosynthesised and released oxygen.",
+     "Photosynthesis used up carbon dioxide.",
+     "Carbon dioxide also dissolved in the oceans and became locked in sedimentary rocks and fossil fuels.",
+     "Nitrogen is now the most common gas.",
+     "It is about 78% of the air."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Names algae, plants or (cyano)bacteria as the source of the oxygen. 'Trees' is fine. 'Living things' or 'organisms' is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Says they made or released oxygen by photosynthesis. The word photosynthesis, or taking in carbon dioxide with light to give out oxygen, is needed. 'Plants breathe out oxygen' or 'respiration' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "One way carbon dioxide decreased: used in photosynthesis; dissolved in oceans; locked in sedimentary rocks, carbonates, limestone or shells; locked in fossil fuels. 'It went into the ground' or 'it left' is not enough. Saying plants took in carbon dioxide counts."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "A second, different way from the same list. Rocks, limestone and shells count as one way. Coal, oil and gas count as one way."
+     },
+     {
+      "code": "B4",
+      "marks": 1,
+      "text": "Nitrogen."
+     },
+     {
+      "code": "B5",
+      "marks": 1,
+      "text": "About 78% (accept 77 to 80, or 'about four fifths'). Earned only if given as the percentage of nitrogen, or of the gas the pupil names as most common when that gas is nitrogen. 78% given to another gas does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the percentage of oxygen in air today, to the nearest whole number?",
+     "accepted": [
+      "21",
+      "21%"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "compound, diff elements bonded together. 3",
+    "Its a compund becuase the hydrogen and oxygen atoms are chemicaly joined and they are diffrent elements.\n3 atoms",
+    "There are three atoms in it (2 hydrogen and 1 oxygen). Water is a compound not an element because two different elements have bonded. Water is also a liquid at room temp.",
+    "compound\nyou've got 2 kinds of atom stuck to each other by chemical bonds so it isnt just one element\n2 H and 1 O so thats three altogether"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "compound because hydrogen and oxygen are two different elements bonded together.\nIt has 2 hydrogen and 1 oxygen so that is ¦4 atoms",
+     "awarded": [
+      "B1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Water is an ¦element because it has two different elements bonded together. A compound is only one type of atom. 3 atoms in the molecule.",
+     "awarded": [
+      "R1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Water is definately a compound. There are 3 atoms in one molecule of it.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "It is a compound because the hydrogen and the oxygen are chemically bonded and they are different elements.",
+     "awarded": [
+      "B1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "compound becuase it has ¦two things in it that go together\n3 atoms",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Water is a compound because the hydrogen and oxygen are ¦mixed together. There is 2 hydrogen and 1 oxygen so 4 atoms.",
+     "awarded": [
+      "B1"
+     ],
+     "second": "slip"
+    },
+    {
+     "kind": "idea",
+     "text": "¦It is an element because you cant split water up into anything else, its just water.\nThere are 3 atoms",
+     "awarded": [
+      "B2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Compound.\nA molecule has 4 atoms in it.",
+     "awarded": [
+      "B1"
+     ],
+     "second": "slip"
+    },
+    {
+     "kind": "vague",
+     "text": "its a compound, as ¦they are joined up in it and water is very useful",
+     "awarded": [
+      "B1"
+     ],
+     "second": "half_answer"
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "potassium. 7 goes down",
+    "Potasium is the most reactiv. In group 7 they get less reactve as you go down.",
+    "In group 7 it is the opposite to group 1, so they get weaker at reacting lower down. Potassium is the most reactive one out of the three, it fizzes and has a lilac flame.",
+    "K\nThe halogens at the top react way more than the ones at the bottom so reactivity drops"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "¦Phosphorus is the most reactive one, it is at the bottom of the three in group 1.\nGroup 7 gets less reactive going down.",
+     "awarded": [
+      "B2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "The most reactive is ¦lithium because it is at the top and group 1 gets less reactive going down. Group 7 gets more reactive going down.",
+     "awarded": []
+    },
+    {
+     "kind": "swap",
+     "text": "Lithium, sodium, potassium: the most reactive is potassium.\nFor group 7 it goes ¦more reactive down the group, and group 1 is the one that goes less reactive.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Potassium is the most reactive because its outer electron is furthest from the nucleus so it is lost easier.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "As you go down group 7 the halogens get less reactive, so iodine is less reactive than chlorine.",
+     "awarded": [
+      "B2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "potassium\nin group 7 the reactivity ¦changes as you go down it",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "¦the bottom one is most reactive. for group 7 it goes more reactive going down as well",
+     "awarded": [],
+     "second": "idea"
+    },
+    {
+     "kind": "idea",
+     "text": "Potassium.\nReactivity in group 7 ¦increases as you go down, the same as group 1, because the atoms get bigger.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦Sodium is the most reactive as it is in the middle and is used in salt. Group 7 gets less reactive down the group.",
+     "awarded": [
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Going down group 7 the elements get darker in colour and they get more reactive, like chlorine then bromine.",
+     "awarded": [],
+     "second": "idea"
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "CO2 and water. makes carbon monoxide which is poisonous",
+    "carbon dioxide and warter\nif there isnt enuff oxygen you get carbon monoxid and thats toxic",
+    "It is dangerous because carbon monoxide gets made, it stops your red blood cells carrying oxygen and you cant even smell it. The two products of complete burning are water vapour and carbon dioxide.",
+    "you get steam and carbon dioxide\nwhen its starved of air a different gas comes off called carbon monoxide, it can kill you because it takes the place of oxygen in your blood"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Carbon dioxide and ¦hydrogen.\nToo little oxygen makes carbon monoxide which is toxic.",
+     "awarded": [
+      "B2",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "The products are carbon ¦monoxide and water. With not enough oxygen you get carbon dioxide which is poisonous to breathe.",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "carbon dioxide + water\nIf there is not enough oxygen then carbon monoxide is produced.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Carbon dioxide is made. With less oxygen carbon monoxide is made and it is poisonous so people can die.",
+     "awarded": [
+      "B2",
+      "R1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "carbon dioxide and water.\nIt is dangerous because you get ¦a gas that is poisonous and you cant see it.",
+     "awarded": [
+      "B1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Carbon dioxide and water. Too little oxygen is dangerous because the methane ¦will explode as it has nothing to burn with.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The products are ¦heat and light.\nIncomplete combustion makes carbon monoxide, a toxic gas.",
+     "awarded": [
+      "B2",
+      "R1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "carbon dioxide and water\ntoo little oxygen gives carbon monoxide which is ¦really bad for you",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "It makes water and ¦carbon. Not enough oxygen means carbon monoxide.",
+     "awarded": [
+      "B2"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "half_answer",
+     "text": "Water.\nIncomplete burning gives off stuff that is harmful to people.",
+     "awarded": [],
+     "second": "vague"
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "endo, gets colder. 6",
+    "Endothermik because the temprature went down.\n21-15 = 6 degrees",
+    "The change is -6 °C. This is an endothermic reaction as heat energy is taken in from the surroundings, like in a sports ice pack.",
+    "its endothermic\nthe reaction is sucking in heat from around it so the thermometer drops\nit dropped by six"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Endothermic because the temperature went down.\n21 - 15 = ¦7 °C",
+     "awarded": [
+      "B1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "endothermic, it takes in energy from the surroundings. The change is 6 ¦joules",
+     "awarded": [
+      "B1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "It is ¦exothermic because heat is taken in from the surroundings so it gets colder. Endothermic is when it gives heat out. The change is 6 °C.",
+     "awarded": [
+      "R1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Endothermic.\n21 take away 15 is 6 degrees C",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "It is endothermic because the temperature dropped, which means energy was taken in.",
+     "awarded": [
+      "B1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "endothermic as the temperature ¦did something different from the start\nchange = 6",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Endothermic because the reaction ¦gives out its heat so there is less left in it. 6 °C",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦Exothermic, because the temperature went down and exo means the heat has exited. 21-15=6",
+     "awarded": [
+      "R1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Endothermic\nthe change is 36 because 21 add 15",
+     "awarded": [
+      "B1"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "swap",
+     "text": "¦Exothermic because the temperature went from 15 up to 21 so it got warmer.",
+     "awarded": [],
+     "second": "half_answer"
+    },
+    {
+     "kind": "vague",
+     "text": "endo because ¦something went down in the beaker.\n21 - 15 = 5",
+     "awarded": [
+      "B1"
+     ],
+     "second": "slip"
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "sodium chloride. pH goes up as the alkali neutralises the acid",
+    "Sodium cloride\nThe ph increses becuase the alkali is nutralising the acid.",
+    "The pH starts low like 1 and climbs to 7. This is because the OH ions join with the H ions and make water. The salt is sodium chloride which is table salt.",
+    "you make sodium chloride\nthe number gets bigger, the alkali cancels out the acid bit by bit so its less and less acidic"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "¦Sodium chlorine.\nThe pH goes up because the alkali neutralises the acid.",
+     "awarded": [
+      "B2",
+      "R1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Sodium chloride. The pH goes ¦down from 14 to 7 because the acid is neutralising the alkali that is added.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "salt = sodium chloride\nthe pH goes up to 7",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The pH increases towards 7 because the sodium hydroxide neutralises the hydrochloric acid.",
+     "awarded": [
+      "B2",
+      "R1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "the salt is sodium chloride and the pH ¦changes because the alkali neutralises the acid",
+     "awarded": [
+      "B1",
+      "R1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Sodium chloride. The pH goes up because of ¦what the alkali does to it.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Sodium chloride is made. The pH ¦goes down towards 0 because neutralising means taking the pH away.",
+     "awarded": [
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The salt is ¦water.\nThe pH rises since hydroxide ions react with the hydrogen ions.",
+     "awarded": [
+      "B2",
+      "R1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "pH goes up because you are putting more liquid in.",
+     "awarded": [
+      "B2"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "slip",
+     "text": "¦Sodium hydrochloride and the pH gets higher.",
+     "awarded": [
+      "B2"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "vague",
+     "text": "sodium chloride. the pH ¦goes different because you are adding water to it",
+     "awarded": [
+      "B1"
+     ],
+     "second": "idea"
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "algae did photosynthesis so made oxygen. CO2 used in photosynthesis and dissolved in sea. nitrogen 78%",
+    "Plants and algea came and they did fotosynthesis which gives out oxygen.\nThe carbon dioxide went down becuase it disolved in the oceans and also got trapped in sedimentry rocks.\nThe most comon gas is nitrogen, 78 persent.",
+    "Nitrogen is the most common now at about 80%. Oxygen is only 21%. The oxygen came from plants photosynthesising. Carbon dioxide got locked up in fossil fuels like coal, and also in limestone made from shells. Volcanoes had put it there at the start.",
+    "tiny green algae in the sea used sunlight and carbon dioxide to make food and let out oxygen\nthe CO2 dropped because of that using it up, and loads of it soaked into the oceans\nnow air is nearly four fifths nitrogen"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Algae and plants photosynthesised and gave out oxygen. Carbon dioxide dissolved in the oceans and was locked in rocks.\nThe most common gas is nitrogen at ¦87%.",
+     "awarded": [
+      "B1",
+      "R1",
+      "B2",
+      "B3",
+      "B4"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "Plants made oxygen by photosynthesis. The CO2 was used by the plants and some dissolved into the sea. Now the main gas is ¦nitrogen oxide, 78%.",
+     "awarded": [
+      "B1",
+      "R1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Plants did photosynthesis and let out oxygen. CO2 dissolved in oceans and got trapped in fossil fuels. The most common gas is ¦oxygen at 78% and nitrogen is 21%.",
+     "awarded": [
+      "B1",
+      "R1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Algae did ¦respiration which takes in carbon dioxide and gives out oxygen, and photosynthesis is what animals do. CO2 also dissolved in the sea. Nitrogen 78%.",
+     "awarded": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "The oxygen went up because of algae and plants. Carbon dioxide went down as it dissolved in the oceans and was locked into rocks. Nitrogen is most common, 78%.",
+     "awarded": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Algae photosynthesised which released oxygen into the air. This also used up carbon dioxide. Today the most common gas is nitrogen which is 78% of air.",
+     "awarded": [
+      "B1",
+      "R1",
+      "B2",
+      "B4",
+      "B5"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "plants photosynthesise and make oxygen. CO2 dissolved in the oceans and was trapped in limestone. The most common gas is nitrogen.",
+     "awarded": [
+      "B1",
+      "R1",
+      "B2",
+      "B3",
+      "B4"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "¦Living things did photosynthesis and made oxygen. The CO2 went down because it dissolved in the sea and got stored in coal. Nitrogen, 78%",
+     "awarded": [
+      "R1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Algae made oxygen by photosynthesis. Carbon dioxide was used up by them doing it and the rest ¦went into the ground and stuff.\nNitrogen is 87%",
+     "awarded": [
+      "B1",
+      "R1",
+      "B2",
+      "B4"
+     ],
+     "second": "slip"
+    },
+    {
+     "kind": "idea",
+     "text": "Volcanoes ¦erupted and gave out the oxygen. Carbon dioxide dissolved into the oceans and formed sedimentary rocks. The most common gas is nitrogen.",
+     "awarded": [
+      "B2",
+      "B3",
+      "B4"
+     ],
+     "second": "half_answer"
+    },
+    {
+     "kind": "idea",
+     "text": "Plants photosynthesised making oxygen. CO2 was used by the plants and also ¦escaped into space because it is light. Nitrogen is the most common at 78%.",
+     "awarded": [
+      "B1",
+      "R1",
+      "B2",
+      "B4",
+      "B5"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Plants ¦breathed out oxygen.\nCarbon dioxide dissolved in the sea.\nThe most common gas is nitrogen.",
+     "awarded": [
+      "B1",
+      "B2",
+      "B4"
+     ],
+     "second": "half_answer"
+    }
+   ]
+  }
+ }
+}

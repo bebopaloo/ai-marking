@@ -1,0 +1,197 @@
+{
+ "record": "r144",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Leaves out one part of multi-part questions",
+   "text": "Across the subjects, many answers deal with one part well and then give nothing for another part, item or reason that the question asks for.",
+   "mistakes": [
+    "half_answer",
+    "no_reason"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Expands and simplifies, but does not say expression or equation."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "Solves for x and explains the half; the rectangle area is missing."
+    },
+    {
+     "subject": "physics",
+     "question_id": "q6",
+     "note": "Describes the wave and space; the speed calculation is missing."
+    },
+    {
+     "subject": "chemistry",
+     "question_id": "q1",
+     "note": "Names the change on the window; the change in the dish is missing."
+    },
+    {
+     "subject": "biology",
+     "question_id": "q6",
+     "note": "Covers photosynthesis and night; the all-the-time process is left out."
+    },
+    {
+     "subject": "history",
+     "question_id": "q4",
+     "note": "Names the event and a reason; the year is missing."
+    },
+    {
+     "subject": "geography",
+     "question_id": "q2",
+     "note": "Says which rock makes the bay; the headland is missing."
+    },
+    {
+     "subject": "religious-studies",
+     "question_id": "q4",
+     "note": "Gives the ways of showing equality; the holy book is not named."
+    },
+    {
+     "subject": "french",
+     "question_id": "q4",
+     "note": "Explains the two verbs; the countries are not named."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q1",
+     "note": "Translates the first home only; the cousin part is missing."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q5",
+     "note": "Translates the travel plan; the reason is missing."
+    },
+    {
+     "subject": "computer-science",
+     "question_id": "q3",
+     "note": "Gives the first number checked; the second is missing."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q4",
+     "note": "Finds the nth term; does not answer about -50."
+    },
+    {
+     "subject": "physics-2",
+     "question_id": "q3",
+     "note": "Gives the weight on the Moon; the mass is missing."
+    },
+    {
+     "subject": "physics-2",
+     "question_id": "q6",
+     "note": "Describes the bending and angles; the reflection law is missing."
+    },
+    {
+     "subject": "chemistry-2",
+     "question_id": "q6",
+     "note": "Names the most common gas; the rest of that instruction is unanswered."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q4",
+     "note": "Explains the effect on driving; one part of the question is missing."
+    },
+    {
+     "subject": "history-2",
+     "question_id": "q1",
+     "note": "Names the king and a cause; the part about the law is missing."
+    },
+    {
+     "subject": "geography-2",
+     "question_id": "q2",
+     "note": "Explains one leaf feature; the second feature is missing."
+    },
+    {
+     "subject": "religious-studies-2",
+     "question_id": "q5",
+     "note": "Explains the one God; the name asked for is missing."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q5",
+     "note": "Translates the first sentence only; the second is missing."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q1",
+     "note": "Answers the why part; the translation is missing."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q4",
+     "note": "Gives the shirt and the past accent; one asked item is missing."
+    },
+    {
+     "subject": "computer-science-2",
+     "question_id": "q2",
+     "note": "Explains the output; the last task is missing."
+    },
+    {
+     "subject": "physics-3",
+     "question_id": "q5",
+     "note": "Gives one of the two times asked for."
+    },
+    {
+     "subject": "chemistry-3",
+     "question_id": "q4",
+     "note": "Names one of the two products."
+    },
+    {
+     "subject": "biology-3",
+     "question_id": "q4",
+     "note": "Explains protection; the first part of the question is missing."
+    },
+    {
+     "subject": "history-3",
+     "question_id": "q5",
+     "note": "Gives one of the two limits asked for."
+    },
+    {
+     "subject": "geography-3",
+     "question_id": "q4",
+     "note": "Says where damage is greatest, but not why."
+    },
+    {
+     "subject": "geography-3",
+     "question_id": "q6",
+     "note": "Leaves out one of the four advantages and disadvantages."
+    },
+    {
+     "subject": "religious-studies-3",
+     "question_id": "q4",
+     "note": "Explains two truths; the last part is unanswered."
+    },
+    {
+     "subject": "religious-studies-3",
+     "question_id": "q5",
+     "note": "Says people lit lamps, but not why."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q5",
+     "note": "Answers part (b); the French sentence for part (a) is missing."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q5",
+     "note": "The Spanish sentence stops before covering all the English."
+    },
+    {
+     "subject": "computer-science-3",
+     "question_id": "q3",
+     "note": "Answers whether the alarm sounds; the last part is missing."
+    },
+    {
+     "subject": "computer-science-3",
+     "question_id": "q5",
+     "note": "Explains the weakness; the first task is missing."
+    }
+   ],
+   "try_next": "Before writing, have the pupil number each thing the question asks, then tick each number when answered."
+  }
+ ]
+}

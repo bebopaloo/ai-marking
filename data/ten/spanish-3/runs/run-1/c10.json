@@ -1,0 +1,164 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Los sábados juego tenis con Lucía. Tocar is for",
+    "instruments."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed that you know what kind of thing the other verb is used for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "today burgos is sunny with wind and tomorrow is snow",
+    "and very cold. Its the future."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You picked out the town and several weather words from the text.",
+   "what_changed": "The weather details have been attached to the wrong days, and the last sentence does not say which words show the future.",
+   "hint": "Which Spanish word starts each sentence in the text, and which day does each one point to?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza.",
+    "Its duelen because there is two feet so its more than",
+    "one thing."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the verb changes because of how many things hurt.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Quiero comprar la camisa azul. Yes I can, veinticinco is",
+    "15 so I get 5 back."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "Your Spanish sentence has the colour in the right place.",
+   "what_changed": "The number word on the label was read as a different amount.",
+   "hint": "Can you split the number word on the label into two smaller numbers that you know?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado voy a Málaga y como pa[?]lla. You would use",
+    "comí if it was going to happen."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the letters in the middle of 'paella' are crowded and unclear, and the accent on 'sábado' is very small. Both affect D1, which is awarded on the most likely reading. Please check.",
+   "marks": 1,
+   "awarded": [
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote the place and the day in your Spanish sentence.",
+   "what_changed": "The two verbs in your sentence do not show when the trip happened, and your explanation points to the wrong time.",
+   "hint": "Has Saturday's trip already happened, and what should the verb endings show about that?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "she wants to be a nurse, she likes helping people.",
+    "Brother is 20, firefighter.",
+    "Voy a ser médico you dont need it because thats just",
+    "how that sort of word goes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "V1",
+    "D1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "V1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You read Nerea's message fully and wrote the sentence about the future job accurately.",
+   "what_changed": "Your explanation of the missing word does not say what kind of word follows.",
+   "hint": "What kind of thing is the word that comes after the verb in your Spanish sentence?"
+  }
+ ],
+ "summary": {
+  "did_well": "You can explain how a verb changes with number, and you understand Nerea's message well.",
+  "work_on": "Practise verbs for things that have already happened, check number words and time words, and leave more space between letters.",
+  "pattern": null
+ }
+}

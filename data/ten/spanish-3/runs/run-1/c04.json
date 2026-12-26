@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "los sábados con Lucía juego a tenis",
+    "you cant tocar a match, that word is what",
+    "you do to a piano. a game needs jugar"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You chose the right verb form and explained the difference using a match and a piano.",
+   "what_changed": "The words between your verb and 'tenis' do not quite match how Spanish names playing a sport.",
+   "hint": "What usually goes between jugar and the name of a sport, and have you got all of it?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Tomorrow is going to be windy but sunny too.",
+    "Mañana means tomorrow so thats the",
+    "future. Today in Burgos its snowing and",
+    "really cold, id stay in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "T1",
+    "M1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both days' weather and used 'mañana' to show it is about the future.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza Feet are plural"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish sentence is accurate and you spotted that feet are plural.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "No I cant. I am 5 euros short. Quisiera",
+    "comprar la camisa azul. I would have to",
+    "save up."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a polite phrase to ask and worked out how far short you are.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado fui a Málaga.",
+    "Its comí because the eating already",
+    "happened."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why comí fits something that has already happened.",
+   "what_changed": "Your Spanish sentence stops before it has covered everything in the English one.",
+   "hint": "Which part of the English sentence is not yet in your Spanish?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Nerea hopes to work as a nurse as she",
+    "enjoys giving people a hand. Her bro is a 20",
+    "year old who works for the fire brigade as a",
+    "fire fighter.",
+    "voy a ser médico",
+    "when you say what somebodys work is, spanish",
+    "just says the work with nothing in front"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "V1",
+     "line": 5
+    },
+    {
+     "code": "D1",
+     "line": 5
+    },
+    {
+     "code": "R1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part and explained in your own words how Spanish names a job.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You understand Spanish you read and you explain your reasons clearly in your own words.",
+  "work_on": "When you translate, check that every part of the English is there, including the small words.",
+  "pattern": null
+ }
+}

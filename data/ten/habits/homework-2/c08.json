@@ -1,0 +1,18 @@
+{
+ "record": "r166",
+ "model": "Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Loses or adds minus signs in maths",
+   "text": "In four maths answers a minus sign is lost, added or turned the wrong way, while much of the method is sound. The answers in other subjects do not show this.",
+   "mistakes": ["sign"],
+   "evidence": [
+    {"subject": "maths-2", "question_id": "q1", "note": "Writes x - 4 = -9, then x = 5 instead of -5."},
+    {"subject": "maths-2", "question_id": "q3", "note": "Writes 1 - 0.15 = -0.85, although the price used 0.85."},
+    {"subject": "maths-2", "question_id": "q4", "note": "Writes 4n + 21 for a sequence that goes down."},
+    {"subject": "maths-2", "question_id": "q6", "note": "Writes (-6)² = -36, which changes the distance."}
+   ],
+   "try_next": "Ask the pupil to circle each minus sign line by line and say why it is positive or negative."
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Alta ends in a because my sister is a girl",
+    "and Spanish words change for girls."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained the ending of 'alta' by linking it to your sister being a girl.",
+   "what_changed": "You answered the 'why' part, but the sentence to translate is not there.",
+   "hint": "What did the first part of the question ask you to write in Spanish?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "over the kitchen, small, its quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts briefly and clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Gustan has an n because las matemáticas",
+    "counts as lots of things. Me gustan las",
+    "mates porque son útiles. History would be",
+    "me gusta"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You translated the sentence well and explained why the verb takes a plural ending.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The writer usually wears a white shirt.",
+    "llevé has an accent on the e so its in the",
+    "past."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You spotted the accent on 'llevé' and said that it shows the past.",
+   "what_changed": "One of the things the question asks about is missing from your answer.",
+   "hint": "Have you answered about both days in the passage?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Luego mi amigo Pablo comió una pizza, but",
+    "first: el sábado jugué al fútbol.",
+    "(so in order) El sábado jugué al fútbol,",
+    "luego mi amigo Pablo comió uno pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 4,
+   "went_well": "Both past tense verbs, 'jugué' and 'comió', are right, and you put the events in order.",
+   "what_changed": "In your final version, the word for 'a' before 'pizza' changed from your first try.",
+   "hint": "Is 'pizza' masculine or feminine, and does your final line match that?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene va a estudiar francés",
+    "porque quiero trabajar en Francia. Mi",
+    "hermano voy a viajar.",
+    "voy is for him and va is for me."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F2",
+    "F4",
+    "F5"
+   ],
+   "evidence": [
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You wrote the part about wanting to work in France accurately.",
+   "what_changed": "The forms of 'to go' for you and for your brother have changed places.",
+   "hint": "Which person does each form of 'ir' belong to?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understand the Spanish you read and explain endings in your own words.",
+  "work_on": "Practise matching each form of 'ir' to its person, and check that you have answered every part of a question.",
+  "pattern": null
+ }
+}

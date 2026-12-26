@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "10100010",
+    "A2",
+    "shorter to write"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a short, clear reason about writing in hexadecimal.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "new line is if score > 49:",
+    "it printed Fail before as 50 > 50 is False (they",
+    "are equal). else is what runs when its False"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why the condition is False and when the else part runs.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "4 is what len gives and fish is what pets[2] gives.",
+    "the index goes 0,1,2,3 so number 2 is third. rat",
+    "gets put on the end"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked each output to the code that gives it, and showed how the index counts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "binery search and liner search",
+    "it looks in the midle and becuase its in order it",
+    "knows if the thing is in the top half or bottom half"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how the order tells the search where to look after the middle.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "clock speed is how many cycles happen in a second",
+    "so a higher one gets through more instructions in",
+    "the same time.",
+    "control unit = signals",
+    "ALU = maths (it does logic too)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what clock speed measures before saying why a higher one helps.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "A school has to only collect what it needs and let",
+    "you see what it has on you.",
+    "The game one is the Copyright, Designs and Patents",
+    "Act as Sam has no right from the company to make",
+    "copies.",
+    "The password one is Computer Misuse Act 1990. it",
+    "is unauthorised access even if nothing gets",
+    "changed."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 7
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both laws in full, gave a reason for each act, and gave two different school rules.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give full, exact explanations, especially about code, searching and the law.",
+  "work_on": "Keep practising exact technical spellings, such as the names of the searches.",
+  "pattern": null
+ }
+}

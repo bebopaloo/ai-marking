@@ -1,0 +1,37 @@
+{
+ "record": "r441",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Puts paired things the wrong way round",
+   "text": "In many subjects, the answers have the right items but exchange them: fraction parts, years, names, roles, trends or order. This comes back far more often than other mistakes.",
+   "mistakes": ["swap", "idea"],
+   "evidence": [
+    {"subject": "maths-2", "question_id": "q5", "note": "Writes 10/3 and 10/5: each fraction is upside down."},
+    {"subject": "physics-2", "question_id": "q2", "note": "Gives the heavier person the longer distance to balance."},
+    {"subject": "chemistry-2", "question_id": "q2", "note": "The Group 1 and Group 7 reactivity trends are exchanged."},
+    {"subject": "biology-2", "question_id": "q6", "note": "Says reds are bigger and greys go hungry."},
+    {"subject": "history-2", "question_id": "q5", "note": "Matches 1807 to slavery and 1833 to the slave trade."},
+    {"subject": "geography-2", "question_id": "q4", "note": "Infiltration and interception are exchanged."},
+    {"subject": "religious-studies-2", "question_id": "q6", "note": "The argument for and the argument against are exchanged."},
+    {"subject": "french-2", "question_id": "q6", "note": "Gives Sam the sister's plan and the sister Sam's plan."},
+    {"subject": "spanish-2", "question_id": "q2", "note": "Puts the kitchen above the bedroom, not the reverse."},
+    {"subject": "computer-science-2", "question_id": "q3", "note": "Writes the two printed outputs in reverse order."}
+   ],
+   "try_next": "Before writing, ask the pupil to label both items in a two-column table, then check each pair."
+  },
+  {
+   "title": "Uses general words for the key detail",
+   "text": "Several answers in physics, history, geography and French use words such as \"stuff\", \"things\" or \"not the same\" where the mark needs the exact detail.",
+   "mistakes": ["vague"],
+   "evidence": [
+    {"subject": "physics-2", "question_id": "q3", "note": "Says Moon gravity is \"not the same\", not weaker."},
+    {"subject": "history-2", "question_id": "q1", "note": "Barons disliked \"the stuff he was doing\"."},
+    {"subject": "history-2", "question_id": "q2", "note": "Explains the poll tax with \"money and things\"."},
+    {"subject": "geography-2", "question_id": "q3", "note": "Pull factor is \"all the stuff they have in cities\"."},
+    {"subject": "french-2", "question_id": "q2", "note": "Writes \"chose pour nager\" instead of naming a swimming pool."}
+   ],
+   "try_next": "When an answer says \"stuff\" or \"things\", ask the pupil to name one exact example."
+  }
+ ]
+}

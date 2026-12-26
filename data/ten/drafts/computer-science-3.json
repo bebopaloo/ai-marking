@@ -1,0 +1,712 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 3: Data, functions, logic, security and AI",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Image file size",
+    "text": "An image is 20 pixels wide and 10 pixels high. It uses 4 bits for each pixel. Calculate the size of the image data in bytes. Then explain why using 8 bits for each pixel would make the file bigger.",
+    "topic": "images and sound as data",
+    "marks": 3,
+    "answer": "800 bits, which is 100 bytes. With 8 bits, each pixel stores more bits, so there are more bits in total.",
+    "worked": [
+     "20 x 10 = 200 pixels.",
+     "200 x 4 = 800 bits.",
+     "800 / 8 = 100 bytes.",
+     "8 bits for each pixel doubles the number of bits stored."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "800 bits in total. A final answer of 100 bytes implies this mark. Working such as 20 x 10 x 4 with a wrong or missing total is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "100 bytes, or the pupil's own wrong total of bits divided correctly by 8 and given in bytes. 100 with the unit bits is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Each pixel stores more bits (or twice as many), so there are more bits or more data in total. 'More colours' or 'better quality' alone is not enough. 'Each pixel has more of them' or 'more stuff' is not enough. More pixels is wrong."
+     }
+    ],
+    "practice": {
+     "text": "An image has 80 bits of data. How many bytes is this?",
+     "accepted": [
+      "10",
+      "10 bytes",
+      "ten"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Function call",
+    "text": "A program has this function: def cost(price, number): return price * number   It then runs: total = cost(4, 6) + 1 and then print(total). Name the two parameters and the two arguments. Say what the program prints.",
+    "topic": "Python functions",
+    "marks": 3,
+    "answer": "Parameters: price and number. Arguments: 4 and 6. It prints 25.",
+    "worked": [
+     "price and number are in the def line, so they are the parameters.",
+     "4 and 6 are passed in the call, so they are the arguments.",
+     "4 * 6 = 24, and 24 + 1 = 25."
+    ],
+    "scheme": [
+     {
+      "code": "P1",
+      "marks": 1,
+      "text": "Both parameters, price and number, named as parameters. One of them alone, or 'the words in the brackets', is not enough."
+     },
+     {
+      "code": "P2",
+      "marks": 1,
+      "text": "Both arguments, 4 and 6, named as arguments. One of them alone, or 'the numbers', is not enough."
+     },
+     {
+      "code": "P3",
+      "marks": 1,
+      "text": "Prints 25. 24, 'total' or '24 + 1' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "def add(a, b): return a + b. What does add(2, 5) give back?",
+     "accepted": [
+      "7",
+      "seven"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Alarm logic",
+    "text": "An alarm sounds when the system is armed AND (the door is open OR the window is open). The system is armed, the door is closed and the window is open. Does the alarm sound? Explain why. Then say what happens if the system is not armed.",
+    "topic": "Boolean logic",
+    "marks": 3,
+    "answer": "Yes. It is armed, and OR only needs one of the door or window to be open. If it is not armed, the alarm does not sound.",
+    "worked": [
+     "The window is open, so (door OR window) is true.",
+     "The system is armed, so true AND true is true.",
+     "If armed is false, the AND gives false."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Yes, the alarm sounds."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Reason with both parts: the system is armed, AND the open window is enough for the OR (only one of door or window is needed). Naming the door as the open one is wrong. Only 'because the window is open', or only 'because it is armed', is not enough. 'Both parts are true' without saying which parts is not enough."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "If it is not armed, the alarm does not sound (whatever the door and window do). 'It changes' or 'it is different' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the result of True AND False?",
+     "accepted": [
+      "False",
+      "false"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Trace the flowchart",
+    "text": "A flowchart has these steps. 1: Set total to 0 and n to 1. 2: Add n to total. 3: Add 2 to n. 4: If n is less than 8, go back to step 2. 5: Output total. State the output and how many times step 2 runs. Name the flowchart shape used for step 4.",
+    "topic": "flowcharts and tracing",
+    "marks": 3,
+    "answer": "Output 16. Step 2 runs 4 times. Step 4 is a diamond (decision).",
+    "worked": [
+     "total goes 1, 4, 9, 16.",
+     "n goes 3, 5, 7, 9.",
+     "9 is not less than 8, so the loop stops after 4 runs.",
+     "A question uses a diamond."
+    ],
+    "scheme": [
+     {
+      "code": "F1",
+      "marks": 1,
+      "text": "Output is 16."
+     },
+     {
+      "code": "F2",
+      "marks": 1,
+      "text": "Step 2 runs 4 times (4 in total, not 4 more after the first)."
+     },
+     {
+      "code": "F3",
+      "marks": 1,
+      "text": "Diamond, or decision box/symbol. 'Rhombus' is accepted. 'Question box', 'the pointy one' or 'square' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which flowchart shape shows a decision?",
+     "accepted": [
+      "diamond",
+      "a diamond",
+      "rhombus"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Caesar cipher",
+    "text": "A Caesar cipher shifts each letter 3 places forward in the alphabet. Encrypt the word DOG. Then explain why a Caesar cipher is easy to break.",
+    "topic": "encryption and passwords",
+    "marks": 3,
+    "answer": "GRJ. There are only 25 possible shifts, so an attacker can try them all.",
+    "worked": [
+     "D becomes G, O becomes R, G becomes J.",
+     "There are only 25 useful shifts.",
+     "Trying each one takes very little time."
+    ],
+    "scheme": [
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "GRJ, all three letters correct."
+     },
+     {
+      "code": "C2",
+      "marks": 1,
+      "text": "Names a weakness: there are only 25 (accept 26) possible shifts or keys, OR every letter moves by the same amount, so letter patterns stay. 'It is simple', 'it is old' or 'there are not many' without saying of what is not enough. 'The shift is always 3' or 'everyone knows the shift' is not accepted, because the shift can be changed. A short word is not the weakness."
+     },
+     {
+      "code": "C3",
+      "marks": 1,
+      "text": "Says how an attacker uses a weakness: tries every shift (brute force), or counts the most common letters, or finds the shift from one letter and uses it on all. 'People can work it out', 'guess it' or 'everyone knows the shift' is not enough. This mark can be earned without C2 if the method is clear."
+     }
+    ],
+    "practice": {
+     "text": "Using a shift of 1, what does CAT become?",
+     "accepted": [
+      "DBU"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "AI marking homework",
+    "text": "A school wants an AI system to mark homework. It learns from homework that teachers marked before. Give one benefit and say who it helps. Give one risk and explain how the training data could cause it. Give one way to reduce the risk and explain why it works.",
+    "topic": "artificial intelligence and society",
+    "marks": 6,
+    "answer": "Faster marking helps teachers save time. It could mark unfairly because it copies bias in the old marks. A teacher checks a sample, so unfair marks are found and fixed.",
+    "worked": [
+     "Benefit: marks come back quickly, which saves teachers time.",
+     "Risk: unfair or wrong marks.",
+     "Cause: the AI copies the patterns in the old marking, including mistakes.",
+     "Reduce it: teachers check some marks.",
+     "Why: a person can spot and correct unfair marks."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "A sensible benefit: faster marking or feedback, less work, or the same standard for everyone. 'It is good' or 'it is better' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Says who gains from that benefit and it fits: teachers (less marking, more time) or pupils (quicker or fairer feedback). A group that cannot gain in the way described is not enough. 'People' or 'them' is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "A real risk: marks that are wrong or unfair (bias), including to some groups of pupils or unusual answers. 'It could go wrong' or 'problems' is not enough. A hacker changing marks counts here (but not for R2, M1 or M2). The unfair marks must be given as the risk, not as the benefit."
+     },
+     {
+      "code": "R2",
+      "marks": 1,
+      "text": "Links the risk to the training data: the AI copies mistakes or bias in the old marks, or the old work does not include some kinds of pupil or answer. 'Because of the data' alone is not enough. A cause that is not the training data (hacking, power cut) is not enough. This mark is earned if the answer explains how the training data causes unfair marks, even under the wrong heading."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "A way to reduce that risk: teachers check a sample or appeals, train on more varied and checked work, remove clues such as names or handwriting, or test for unfairness. 'Be careful' or 'fix it' is not enough. The risk must come from the training data, so a password against hackers is not enough. A method said with 'not' or 'never' is wrong."
+     },
+     {
+      "code": "M2",
+      "marks": 1,
+      "text": "Says why the way works: a person can spot and correct unfair marks, or varied data lets the AI learn more kinds of answer. Repeating the method is not enough. M2 needs a method that earns M1."
+     }
+    ],
+    "practice": {
+     "text": "What word means unfair results that favour one group?",
+     "accepted": [
+      "bias",
+      "Bias"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "100 bytes. 8 bits means more bits for every pixel so more data",
+    "20x10=200 pixles\n200x4=800 bits\n800 divded by 8 = 100 bytes\nit gets biger becuase every pixle has to save 8 bits not 4 so theres more bits alltogether",
+    "it would be bigger as each pixel needs twice the bits so twice the data. you also get more colours. the size now is 800 bits = 100 bytes",
+    "each dot takes half a byte and there are 200 dots so thats 100 bytes. if each dot took a whole byte youd be saving double the 0s and 1s for the picture"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "20 x 10 = 200\n200 x 4 = ¦600 bits\n600 / 8 = 75 bytes\nwith 8 bits each pixel stores more bits so the total is more",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "20x10x4 = 800 ¦bytes and then divide by 8 is 100 bits. It gets bigger with 8 bits because 8 is a bigger number than 4",
+     "awarded": [],
+     "second": "no_reason"
+    },
+    {
+     "kind": "no_reason",
+     "text": "width x height = 200, times 4 = 800 bits, divide by 8 = 100 bytes. 8 bits would make it bigger because it is 8 bits",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "It gets bigger because each pixel is saved with 8 bits instead of 4, so there is double the data to store in the file.",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "20 x 10 x 4 = 800 bits = 100 bytes\nit would be bigger as each one has ¦more of them in it",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "800 bits which is 100 bytes. Using 8 bits makes it bigger because it ¦adds more pixels to the picture so there is more to save",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "20 x 10 = 200 pixels, 200 x 4 = 800 bits. To get bytes you ¦times by 8 so 6400 bytes. 8 bits gives more colours so its better quality",
+     "awarded": [
+      "A1"
+     ],
+     "second": "no_reason"
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "para: price, number\narg: 4, 6\n25",
+    "the paramaters are price and numbr and the arguements are 4 and 6. it prints out 25",
+    "It prints 25 because 4x6 is 24 then add 1. The arguments are 4 and 6 and the parameters are price and number. cost is the name of the function",
+    "price and number are the parameters (the empty boxes in the def line). 4 and 6 are the arguments that get put in them. on the screen you see twenty five"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "parameters are price and number\narguments are the numbers\n4 x 6 = 24, 24 + 1 = ¦26 so it prints 26",
+     "awarded": [
+      "P1"
+     ],
+     "second": "vague"
+    },
+    {
+     "kind": "swap",
+     "text": "The parameters are ¦4 and 6 and the arguments are price and number. The function times them to get 24 then adds 1 so it prints 25",
+     "awarded": [
+      "P3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "The parameters are price and number. The program works out 4 times 6 plus 1 and prints 25.",
+     "awarded": [
+      "P1",
+      "P3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "the parameters are ¦the words in the brackets and the arguments are 4 and 6. it prints 25",
+     "awarded": [
+      "P2",
+      "P3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "arguments = 4 and 6\nparameters = price and number\nthe function gives back price times number",
+     "awarded": [
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "parameters price and number, arguments 4 and 6. It prints ¦total because thats whats inside the print brackets",
+     "awarded": [
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "The parameters are ¦cost and total. The function gives back 24 and then the 1 is added on so it prints 25",
+     "awarded": [
+      "P3"
+     ],
+     "second": "half_answer"
+    },
+    {
+     "kind": "vague",
+     "text": "the parameters are price and number. the arguments are ¦the numbers. it prints 24",
+     "awarded": [
+      "P1"
+     ],
+     "second": "slip"
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "yes, its armed and one of them (window) is open which is enough for OR. not armed = no alarm",
+    "Yes the alarm gose off. it is armd and the windo is open, you only need the door or the window not both. if its not armed it wont go of",
+    "If it isnt armed nothing happens, no noise even with everything open. But here it is armed, and the window being open makes the OR bit true even though the door is shut, so yes it rings",
+    "it will beep. AND means the alarm has to be switched on, which it is. then for the other part just one way in being open will do and the window is. switch it off (unarmed) and it stays quiet"
+   ],
+   "wrong": [
+    {
+     "kind": "no_reason",
+     "text": "Yes the alarm sounds because that is what the rule says should happen. If it is not armed then it does not sound.",
+     "awarded": [
+      "B1",
+      "B3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "yes it sounds. The system is armed and the window is open, and OR means you only need one of the door or window.",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Yes because it is armed and the window is open so only one is needed. If it is not armed then ¦it will be different",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Yes. It needs the system armed ¦OR the door AND window, and it is armed so that is enough. If it is not armed it can still go off",
+     "awarded": [
+      "B1"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "slip",
+     "text": "yes it sounds as the system is armed and the ¦door is open, you only need one of door or window. not armed means no alarm",
+     "awarded": [
+      "B1",
+      "B3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦No it doesnt sound because the door and the window both have to be open and the door is closed. If its not armed it also doesnt sound",
+     "awarded": [
+      "B3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Yes because it is armed and the window is open and OR needs just one. If it is not armed it will ¦still sound because the window is open and OR only needs one thing",
+     "awarded": [
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "yes it rings because ¦both bits of it are true and thats what AND needs",
+     "awarded": [
+      "B1"
+     ],
+     "second": "half_answer"
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "16, 4 times, diamond",
+    "output = 16\nstep 2 runs foar times\nthe shape is a dimond",
+    "step 4 is a decision box. n goes 1 3 5 7 and then 9 which stops it. step 2 happens 4 times and the total at the end is 16. the start and end are ovals",
+    "you add 1+3+5+7 so it spits out 16. thats four goes at step 2. step 4 uses a rhombus because its asking yes or no"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "total = 1, 4, 9, ¦15\nso output is 15. step 2 runs 4 times. step 4 is a diamond",
+     "awarded": [
+      "F2",
+      "F3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "The output is ¦4 and step 2 runs 16 times. Step 4 is a choice so it is a square shape",
+     "awarded": [],
+     "second": "idea"
+    },
+    {
+     "kind": "half_answer",
+     "text": "n is 1, 3, 5, 7 so total is 16 and step 2 is done 4 times before n gets to 9",
+     "awarded": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "output 16, step 2 runs 4 times, step 4 is the ¦pointy shape one",
+     "awarded": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "output is 16 and it runs 4 times. step 4 is a ¦rectangle because it is an instruction telling you to go back",
+     "awarded": [
+      "F1",
+      "F2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "It keeps going while n is less than 8 and ¦also does one more when n is 9, so total is 25 and step 2 runs 5 times. Diamond.",
+     "awarded": [
+      "F3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "the answer is 16 and the shape for step 4 is a square",
+     "awarded": [
+      "F1"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "vague",
+     "text": "it outputs 16. step 2 runs ¦a few times until n is too big. the shape is a square",
+     "awarded": [
+      "F1"
+     ],
+     "second": "idea"
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "GRJ. only 25 keys so you can just try all of them",
+    "DOG = GRJ\nits easy to brake becuase evry letter moves the same ammount so if you work out one letter you no the shift for all of them",
+    "A hacker can count which letter comes up most and guess its E, since all letters shift the same so the patterns stay. Encrypted word is GRJ. Julius Caesar used it",
+    "G R J. there arent many ways it could be done, just 25 different moves along the alphabet, so someone could go through each one till a real word pops out"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "D>G, O>R, G>¦I so GRI\nthere are only 25 shifts so a computer can try every one really fast",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "¦ALD. It is easy to break because it is not a very safe way of hiding a message",
+     "awarded": [],
+     "second": "no_reason"
+    },
+    {
+     "kind": "no_reason",
+     "text": "The word is GRJ. A Caesar cipher is very easy to break because it is not a secure type of encryption at all.",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "There are only 25 possible keys, so an attacker can use brute force and test each one until the message makes sense.",
+     "awarded": [
+      "C2",
+      "C3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "GRJ\nits easy because there ¦arent that many so someone could work it out",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "GRJ. It is easy to break because the ¦password is too short, DOG is only 3 letters. Longer words cant be broken",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "GRJ. it is easy to break as ¦everyone knows the shift is always 3 in every caesar cipher so there is no key at all",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "encrypted it is ¦GRK. its weak because it is the same every time so people can guess it",
+     "awarded": [],
+     "second": "vague"
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "Marks come back faster so pupils get feedback sooner. Risk: unfair marks as it copies any bias teachers had in the old marking. Teachers check some marks because a person can spot unfair ones and change them.",
+    "benifit - saves techers time so they can plan lessons\nrisk - it could mark some pupils unfarely becuase if the old marking was unfair the AI lerns to do the same\nreduce - train it on loads of diffrent work from all sorts of pupils so it lerns more kinds of answer and doesnt just know one style",
+    "To stop problems a teacher should look over a sample of what it marks, then mistakes get noticed and put right before pupils see them. The problem would be wrong marks for unusual answers because the old homework might not have had any like that. The good thing is teachers get their evenings back. Also AI uses lots of electricity.",
+    "good: everyone gets judged the same way even late on friday when a teacher is tired, thats better for pupils.\nbad: say the teachers used to give neat writers more marks, the computer picks up that habit and messy people lose out.\nfix: hide the handwriting and type everything before it learns, then it cant tell who was neat so it cant reward it"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "A benefit is quicker marking which helps ¦parents because they have less marking to do. A risk is unfair marks because it copies bias in the old marks. Teachers should check a sample so they can find unfair marks and fix them.",
+     "awarded": [
+      "B1",
+      "R1",
+      "R2",
+      "M1",
+      "M2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "The benefit is that ¦it might give unfair marks to some pupils because it copies the old marking. The risk is that teachers save lots of time. To reduce it teachers check a sample so wrong marks get spotted and fixed.",
+     "awarded": [
+      "R2",
+      "M1",
+      "M2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "It saves teachers time on marking. A risk is it gives unfair marks as it copies bias in the old marked work. To reduce this, teachers should check some of the marks.",
+     "awarded": [
+      "B1",
+      "B2",
+      "R1",
+      "R2",
+      "M1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Pupils get their marks back really quickly which helps them. The risk is that it could mark unfairly because if teachers were biased before then the AI learns the bias from that data.",
+     "awarded": [
+      "B1",
+      "B2",
+      "R1",
+      "R2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "it saves teachers time. the risk is that ¦stuff could go wrong because of the data. to reduce it a teacher checks some of the marks so they can spot wrong ones and correct them",
+     "awarded": [
+      "B1",
+      "B2",
+      "M1",
+      "M2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "AI marking is fast. It could be unfair ¦if a hacker gets in and changes the grades. The school should use a strong password because then hackers find it much harder to get in.",
+     "awarded": [
+      "B1",
+      "R1"
+     ],
+     "second": "half_answer"
+    },
+    {
+     "kind": "idea",
+     "text": "A benefit is that the AI ¦is never wrong so pupils always get the right mark. A risk is wrong marks because it copies mistakes teachers made. A teacher should check some of them.",
+     "awarded": [
+      "R1",
+      "R2",
+      "M1"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "vague",
+     "text": "Its ¦better for people. A risk is bias because it copies how teachers marked before, even the unfair bits. You should unplug it at night so it cant pick up bad habits",
+     "awarded": [
+      "R1",
+      "R2"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "slip",
+     "text": "Teachers save time. The risk is unfair marks as the AI copies unfairness in the old marking. A teacher should ¦never check a sample of marks, then they can see unfair ones and put them right",
+     "awarded": [
+      "B1",
+      "B2",
+      "R1",
+      "R2"
+     ]
+    }
+   ]
+  }
+ }
+}

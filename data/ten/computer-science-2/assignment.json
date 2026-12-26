@@ -1,0 +1,264 @@
+{
+ "id": "ten-computer-science-2",
+ "title": "Homework 2: Binary, Python, the CPU and the law",
+ "class_name": "9T",
+ "teacher": "Mr Singh",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Adding in binary",
+   "text": "Add the binary numbers 01101101 and 00110101. Write the answer in binary and then in hexadecimal. Explain why programmers often write binary numbers in hexadecimal.",
+   "topic": "hexadecimal and binary addition",
+   "marks": 3,
+   "answer": "10100010, which is A2. Hexadecimal is shorter, so people can read it more easily.",
+   "worked": [
+    "Add from the right and carry 1 when a column makes 2 or 3.",
+    "01101101 + 00110101 = 10100010.",
+    "Split into 1010 and 0010, which are A and 2.",
+    "Hexadecimal uses fewer digits, so it is easier for people to read."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "The binary sum is 10100010. Spaces between the bits do not matter. Any wrong bit loses this mark."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "The hexadecimal is A2. Also earned if the pupil's own wrong binary sum is converted correctly to hexadecimal. 2A or 162 does not earn it."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says that hexadecimal is shorter or uses fewer digits or characters than binary (so is easier for people to read, or gives fewer copying mistakes). 'Easier to read' also earns it if hexadecimal or 'it' is clearly what is easier for people. 'It is better', 'it is simpler for the computer' or 'it saves memory' does not earn it."
+    }
+   ],
+   "practice": {
+    "text": "What is the binary number 1111 in hexadecimal?",
+    "accepted": [
+     "F",
+     "f"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Pass or fail",
+   "text": "A program sets score = 50. The line if score > 50: then prints \"Pass\", and the else part prints \"Fail\". What does the program print? Explain why. Then write a new if line so that a score of 50 prints Pass.",
+   "topic": "Python if and else",
+   "marks": 3,
+   "answer": "Fail, because 50 is not greater than 50. New line: if score >= 50:",
+   "worked": [
+    "The condition asks if 50 is greater than 50.",
+    "It is equal, not greater, so the condition is False.",
+    "The else part runs and prints Fail.",
+    "Use if score >= 50:"
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Says that the program prints Fail."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Says that 50 is not greater than 50 (it is equal to 50, not more than 50), so the condition is False. '50 is not enough', 'the score is too low' or 'it goes to else' alone does not earn it. A wrong number (such as 60 for 50) loses this mark."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "A new condition that is true for 50 and above: score >= 50 or score > 49. The word if and the colon are not needed. =>, = or == 50 does not earn it. The sign may be said in words only if it says 'greater than or equal to 50'."
+    }
+   ],
+   "practice": {
+    "text": "What symbol does Python use to test if two values are equal?",
+    "accepted": [
+     "=="
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "A list of pets",
+   "text": "A program makes pets = [\"cat\", \"dog\", \"fish\"], then runs pets.append(\"rat\"), then print(pets[2]), then print(len(pets)). Write the two things that it prints, in order. Explain why pets[2] is not the second item.",
+   "topic": "Python lists",
+   "marks": 3,
+   "answer": "fish then 4. The index starts at 0, so pets[2] is the third item.",
+   "worked": [
+    "append adds rat to the end of the list.",
+    "pets[2] is fish.",
+    "len(pets) is 4.",
+    "Python counts positions from 0."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "The first output is fish (given first, or clearly linked to pets[2]). If the two outputs are in the wrong order with no link to their lines, this is not earned."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "The second output is 4 (given second, or clearly linked to len). If the two outputs are in the wrong order with no link to their lines, this is not earned."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says that list positions (indexes) start at 0, or that cat is item 0, so 2 is the third item. 'Python counts differently' or 'because 2 is the third one' with no mention of 0 does not earn it."
+    }
+   ],
+   "practice": {
+    "text": "In the list [7, 8, 9], what is the index of the number 7?",
+    "accepted": [
+     "0",
+     "zero"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "Two searches",
+   "text": "Name the search that only works on a sorted list. Name the search that checks each item one at a time from the start. Explain why the first search needs the list to be sorted.",
+   "topic": "searching and sorting",
+   "marks": 3,
+   "answer": "Binary search; linear search. Binary search uses the order to know which half the item is in.",
+   "worked": [
+    "Binary search looks at the middle item.",
+    "Because the list is in order, it knows which half can hold the target.",
+    "It throws away the other half.",
+    "Linear search checks items one by one."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Names binary search for the sorted list."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Names linear (or serial or sequential) search for one item at a time."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says that the order lets the search know which half (or side) the item must be in, or which half it can throw away, after checking the middle. 'It splits the list in half' alone, 'it is faster' or 'it would not work' does not earn it."
+    }
+   ],
+   "practice": {
+    "text": "Which sort swaps neighbouring items that are in the wrong order?",
+    "accepted": [
+     "bubble sort",
+     "bubble",
+     "a bubble sort"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "Inside the CPU",
+   "text": "Name the part of the CPU that does calculations. Name the part that sends signals to control the other parts. Explain why a CPU with a higher clock speed can run a program faster.",
+   "topic": "the CPU",
+   "marks": 3,
+   "answer": "The ALU; the control unit. A higher clock speed means more instructions each second.",
+   "worked": [
+    "The arithmetic logic unit does calculations.",
+    "The control unit sends control signals.",
+    "Clock speed is the number of cycles each second.",
+    "More cycles each second means more instructions run each second."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Names the ALU (arithmetic logic unit) as the part that does calculations."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Names the control unit (CU) as the part that sends control signals."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says that more instructions or fetch-execute cycles happen each second (or in the same time). 'It is faster', 'it has more GHz', 'it does more instructions' with no idea of time, or 'it has more cores' does not earn it."
+    }
+   ],
+   "practice": {
+    "text": "What unit is used for clock speed: hertz or bytes?",
+    "accepted": [
+     "hertz",
+     "Hz"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "Breaking the law",
+   "text": "Sam guesses a teacher's password and reads their files. Sam also copies a paid game for friends. For each act, name the law that Sam breaks and explain why the act breaks it. Then give two rules that data protection law puts on a school that holds pupil data.",
+   "topic": "computers and the law",
+   "marks": 6,
+   "answer": "Computer Misuse Act: access without permission. Copyright law: copying without the owner's permission. The school must keep data secure and accurate.",
+   "worked": [
+    "Reading the files is access without permission, so it breaks the Computer Misuse Act.",
+    "Copying the game without the owner's permission breaks the Copyright, Designs and Patents Act.",
+    "A school must keep pupil data secure.",
+    "A school must keep pupil data accurate and up to date."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Names the Computer Misuse Act for the password act. The year is not needed. 'The hacking law' or 'Data Protection Act' does not earn it."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Says that Sam got into the account or files without permission (not allowed, unauthorised). Earned even if the law is named wrongly. 'It is hacking', 'the files are private' or 'it is wrong' alone does not earn it."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Names copyright law (the Copyright, Designs and Patents Act) for the game. 'Copyright' is enough. 'The piracy law' or 'the copying law' does not earn it."
+    },
+    {
+     "code": "A4",
+     "marks": 1,
+     "text": "Says that the game is copied or shared without the permission (or licence) of the owner or maker. Earned even if the law is named wrongly. 'It is piracy', 'it is stealing' or 'the game costs money' alone does not earn it."
+    },
+    {
+     "code": "A5",
+     "marks": 1,
+     "text": "One correct rule: use data fairly and lawfully; use it only for the stated reason; collect only what is needed; keep it accurate and up to date; do not keep it longer than needed; keep it secure; let people see the data held about them. 'Look after it' or 'be careful with it' does not earn it."
+    },
+    {
+     "code": "A6",
+     "marks": 1,
+     "text": "A second, different correct rule from the same list. 'Keep it safe', 'keep it private' and 'do not let other people see it' are all the one rule about security and count once."
+    }
+   ],
+   "practice": {
+    "text": "Which Act makes hacking a crime: the Computer ... Act?",
+    "accepted": [
+     "Misuse",
+     "misuse"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}

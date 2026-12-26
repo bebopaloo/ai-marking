@@ -1,7 +1,7 @@
 import { CatchScreen } from './catch/CatchScreen';
 import { HardScreen } from './hard/HardScreen';
 import { ProfileScreen } from './profile/ProfileScreen';
-import { href, hrefIn, isTen, TEN, useRoute, useSubject } from './shared/route';
+import { href, hrefIn, TEN, TEN_SUBJECTS, tenName, tenParts, useRoute, useSubject } from './shared/route';
 import { useStore } from './shared/store';
 import type { Results } from './shared/types';
 import { PupilApp } from './pupil/PupilApp';
@@ -26,6 +26,7 @@ export function App({ homeworks }: { homeworks: TwoHomeworks }) {
   const overview = role === 'ten';
   const inTen = subject.startsWith('ten/');
   const ten = overview || inTen;
+  const open = tenParts(subject.slice(4));
   const tenPupil = pupil ? rest[0] : rest[0] === 'pupils' || rest[0] === 'answer' || rest[0] === 'patterns' ? rest[1] : undefined;
   const tenRest = pupil && tenPupil ? ['pupil', tenPupil, 'homework'] : tenPupil ? ['teacher', 'pupils', tenPupil] : ['teacher'];
   const first = (model.markedPupils[0] ?? model.pupils[0])?.id ?? '';
@@ -58,7 +59,12 @@ export function App({ homeworks }: { homeworks: TwoHomeworks }) {
           <nav className="tabs" aria-label="Ten subjects">
             <a href="#/ten" aria-current={overview && rest[0] !== 'patterns' ? 'page' : undefined}>Results</a>
             <a href={`#/ten/patterns${tenPupil ? `/${tenPupil}` : ''}`} aria-current={rest[0] === 'patterns' && overview ? 'page' : undefined}>Patterns</a>
-            {Object.keys(TEN).filter(isTen).map((s) => <a key={s} href={hrefIn(`ten/${s}`, ...tenRest)} aria-current={subject === `ten/${s}` ? 'page' : undefined}>{TEN[s]}</a>)}
+            {TEN_SUBJECTS.map((s) => <a key={s} href={hrefIn(`ten/${tenName(s, open?.homework ?? 1)}`, ...tenRest)} aria-current={inTen && open?.subject === s ? 'page' : undefined}>{TEN[s]}</a>)}
+          </nav>
+        )}
+        {inTen && open && (
+          <nav className="tabs" aria-label="Homework">
+            {([1, 2, 3] as const).map((n) => <a key={n} href={hrefIn(`ten/${tenName(open.subject, n)}`, ...tenRest)} aria-current={open.homework === n ? 'page' : undefined}>Homework {n}</a>)}
           </nav>
         )}
         {overview ? <TenScreen /> : profile ? <ProfileScreen homeworks={homeworks} /> : exercise ? <CatchScreen questions={model.questions} /> : test ? <HardScreen questions={model.questions} /> : pupil ? <PupilApp /> : <TeacherApp />}

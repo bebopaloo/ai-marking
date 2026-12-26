@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "King John. The barons were fed up",
+    "because he lost wars in France and then",
+    "asked them for more money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You named the king and gave a clear reason why the barons were fed up.",
+   "what_changed": "The last part of the question, about the king and the law, is not answered.",
+   "hint": "What did the question ask you to say about Magna Carta itself?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The king was Richard II who was only 14.",
+    "Wat Tyler was in charge of the rebels.",
+    "People were angry as it was the third poll",
+    "tax in about four years and they kept",
+    "having to find more money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both people and explained why the tax caused so much anger.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "1588. they cut their anchors and split up",
+    "so the english could attack"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked what the Spanish ships did to what the English could then do.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "One reason was that Charles marched in",
+    "to arrest five MPs. The Roundheads were",
+    "for Parliament and the Cavaliers were for",
+    "the king. Parliament won in the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise event as your reason and matched both names to their sides.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "after 1807 you couldnt ship people",
+    "across to sell them. after 1833 you werent",
+    "allowed to own a person in most of the",
+    "empire. when enslaved people kept rising",
+    "up like in Jamaica it cost loads of money",
+    "and soldiers to stop them so keeping",
+    "slavery wasnt worth it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why the uprisings made slavery hard to keep going.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Suffragists used petitions and meetings.",
+    "Suffragettes used violence like arson.",
+    "The 1918 Act let women over 30 vote and",
+    "women got the same vote as men in 1928.",
+    "One reason for the 1918 change was",
+    "womens work in the First World War."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You compared the two groups with good examples and gave accurate details about the vote.",
+   "what_changed": "You named a reason for the 1918 change but did not explain how it led to the change.",
+   "hint": "How might that reason have changed what people in charge thought about women voting?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use accurate names, dates and examples, and you explain causes well.",
+  "work_on": "Check every part of the question before you finish, and explain how a reason led to a change.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "id": "ten-maths-2",
+ "title": "Homework 2: Negatives, Percentages and Pythagoras",
+ "class_name": "9T Maths",
+ "teacher": "Ms Hart",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Solve and check",
+   "text": "Solve −3(x − 4) = 27. Show your working. Then check your value of x in the left side of the equation, and explain why your check shows if it is correct.",
+   "topic": "equations",
+   "marks": 3,
+   "answer": "x = −5. Check: −3 × (−5 − 4) = −3 × −9 = 27, which equals the right side.",
+   "worked": [
+    "−3x + 12 = 27",
+    "−3x = 15",
+    "x = −5",
+    "Check: −3 × (−9) = 27, the same as the right side, so x = −5 is correct."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "A correct first step: −3x + 12 = 27, or x − 4 = −9. −3x − 12 = 27, or x − 4 = 30 or 24, is not enough."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "x = −5. x = 5 is not enough."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Puts their value of x into the left side, works it out correctly, and compares the result with 27 (for example '= 27 so it is right', or 'not 27 so it is wrong'). A wrong value of x can earn this mark if the check of it is correct and the pupil says that it does not give 27. 'I put it back in and it works', with no numbers, is not enough. A check with wrong arithmetic is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Solve −2(x − 3) = 16. What is x?",
+    "accepted": [
+     "-5",
+     "−5",
+     "x = -5",
+     "x = −5"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Square and cube roots",
+   "text": "Work out the square root of 64 and the cube root of −64. Explain why the cube root of −64 is a negative number.",
+   "topic": "indices and roots",
+   "marks": 3,
+   "answer": "Square root of 64 = 8. Cube root of −64 = −4, because −4 × −4 × −4 = −64.",
+   "worked": [
+    "8 × 8 = 64, so the square root of 64 is 8.",
+    "(−4) × (−4) × (−4) = −64, so the cube root is −4.",
+    "Two negatives make a positive, and the third negative makes the product negative."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "The square root of 64 is 8 (±8 is accepted)."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "The cube root of −64 is −4. 4 is not enough."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "A reason that shows three negative factors: −4 × −4 × −4 = −64 (or the same with their negative number), or 'a negative times itself three times (an odd number of times) is negative'. A working with a wrong sign in it does not earn this mark. 'Because −64 is negative', 'negative times negative is negative' or 'it stays negative' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "What is the cube root of −125?",
+    "accepted": [
+     "-5",
+     "−5"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "Sale price",
+   "text": "A coat costs £60. In a sale the price goes down by 15%. Give the decimal multiplier for this decrease and the sale price. Explain why the multiplier is not 0.15.",
+   "topic": "percentages",
+   "marks": 3,
+   "answer": "Multiplier 0.85, sale price £51. 0.15 gives only the £9 taken off; you still pay 85%.",
+   "worked": [
+    "100% − 15% = 85%, so the multiplier is 0.85.",
+    "60 × 0.85 = 51, so the sale price is £51.",
+    "0.15 × 60 = 9 is only the amount taken off, not the price you pay."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "The multiplier is 0.85. '85%' or '85' alone is not enough."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "The sale price is £51. Any other price is not enough, even if it follows from a wrong multiplier."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "A reason: 0.15 (15%) is only the part taken off (it gives £9, the discount), or the price left is 100% − 15% = 85%. 'Because it is a decrease' or 'because 0.15 is too small' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A £40 bag goes down by 10%. What is the new price in pounds?",
+    "accepted": [
+     "36",
+     "£36",
+     "36.00",
+     "£36.00"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "Falling sequence",
+   "text": "A sequence starts 17, 13, 9, 5, ... Write an expression for the nth term. Is −50 a term of this sequence? Give a reason for your answer.",
+   "topic": "sequences",
+   "marks": 3,
+   "answer": "21 − 4n. No: 21 − 4n = −50 gives n = 17.75, which is not a whole number.",
+   "worked": [
+    "The terms go down by 4, so the expression has −4n.",
+    "17 + 4 = 21, so the nth term is 21 − 4n.",
+    "21 − 4n = −50 gives n = 17.75. This is not a whole number, so −50 is not a term."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "−4n in the nth term. 4n, n − 4 or '−4' with no n is not enough."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "The constant +21 in an nth term with n (21 − 4n, or 4n + 21)."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "The correct decision with a reason: No, with n = 17.75 (not a whole number), or with −47 and −51 as the terms on each side of −50. After a wrong nth term, this mark is earned if the pupil solves or tests their own expression correctly and gives the decision that follows. 'No, it goes past it' or 'it is not in the pattern' with no numbers is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A sequence is 10, 7, 4, 1, ... What is the 8th term?",
+    "accepted": [
+     "-11",
+     "−11"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "Counters in bag",
+   "text": "A bag has 5 red, 3 blue and 2 green counters. One is taken at random. Work out P(blue) and P(not red). Explain why P(blue) and P(not blue) must add up to 1.",
+   "topic": "probability",
+   "marks": 3,
+   "answer": "P(blue) = 3/10, P(not red) = 1/2. The counter is either blue or not blue, so one of the two is certain to happen.",
+   "worked": [
+    "There are 10 counters. 3 are blue, so P(blue) = 3/10.",
+    "3 blue + 2 green = 5 are not red, so P(not red) = 5/10.",
+    "Every counter is either blue or not blue, never both, so together the two events are certain."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "P(blue) = 3/10 (0.3, 30%). '3 out of 10' is accepted. 3:7 or 3/7 is not enough."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "P(not red) = 5/10 (1/2, 0.5, 50%). 5:5 is not enough."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "A reason: the counter must be either blue or not blue (one of them has to happen), or the two together cover every counter. '3/10 + 7/10 = 10/10' or 'probabilities always add to 1' alone is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A bag has 4 red and 6 blue counters. What is P(not blue) as a decimal?",
+    "accepted": [
+     "0.4",
+     ".4"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "Boat trip",
+   "text": "On a grid, 1 unit is 1 km. A boat sails straight from A (−3, 2) to B (5, −4). Work out how far it is from A to B. The boat has fuel for 22 km. Can it sail to B and back to A? Show your working and give a reason.",
+   "topic": "Pythagoras",
+   "marks": 6,
+   "answer": "10 km. Yes: there and back is 20 km, which is less than 22 km.",
+   "worked": [
+    "Across: 5 − (−3) = 8.",
+    "Down: 2 − (−4) = 6.",
+    "8² + 6² = 64 + 36 = 100.",
+    "√100 = 10 km.",
+    "There and back: 2 × 10 = 20 km.",
+    "Yes, because 20 km is less than 22 km."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "The distance across is 8 (the x direction). 2 is not enough. 8 given as the distance up or down is not enough."
+    },
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "The distance up or down is 6. 2 is not enough. 6 given as the distance across is not enough. If the lengths have no labels, 8 and 6 earn A1 and B1."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Squares their two lengths and adds the squares. Follows from wrong lengths. Subtracting the squares, writing a square as a negative number so that it is taken away, or doubling in place of squaring, is not enough."
+    },
+    {
+     "code": "D1",
+     "marks": 1,
+     "text": "Takes the square root of their result from the two squares (10 km). Follows from a wrong total. A correct 10 km earns this mark even if the squares are not written out."
+    },
+    {
+     "code": "E1",
+     "marks": 1,
+     "text": "Doubles their distance for there and back (20 km), or halves 22 km to compare one way (11 km). Follows from a wrong distance."
+    },
+    {
+     "code": "F1",
+     "marks": 1,
+     "text": "The decision that follows from their numbers, with a comparison that gives both amounts (20 is less than 22; 10 is less than 11) or the amount spare (2 km). Follows from a wrong total. 'Yes, it is enough' or 'it is less' with only one amount is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A right-angled triangle has short sides 9 cm and 12 cm. How long is the longest side in cm?",
+    "accepted": [
+     "15",
+     "15 cm",
+     "15cm"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}

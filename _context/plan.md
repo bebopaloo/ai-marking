@@ -7,7 +7,7 @@ Do not add dates or time estimates.
 
 - Stage: the first build is complete and public. Stages 1 and 2 of the second build are complete on this computer, but not public (see "Second build").
 - Focus now: marks that follow the scheme, and prescribed patterns that the AI finds in one subject and across ten (see "Fourth build"). The statistical tests of mark-33 to mark-43 are finished.
-- Next: Tim decides on homework 2 and 3 for the ten subjects.
+- Done (mark-45): homework 2 and 3 for the ten subjects. All three pass rules pass (see "Homework 2 and 3: results").
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -997,6 +997,46 @@ is also fair. In 378 answers the points and the name of the mistake were both th
   The lowest score of a prescribed pattern is 5.7, the highest score of another pupil is 2.1, and the limit is 4.6.
 - The app uses the corrected rule and says so on the results screen. **Homework 2 and 3 must test it. Do not change the rule before that.**
 - Files: `docs/ten-subjects-report.json`, `data/ten/`, and the screens at `#/ten`.
+
+### Homework 2 and 3 for the ten subjects (mark-45), fixed before the first run
+
+Tim chose: "Same class, harder. Two more homeworks, less clear answers, messier writing. The rule stays fixed."
+
+- **The same 12 pupils, patterns and subjects.** Each pattern gets the same number of planned examples in each homework (10, 6 or 4). New topics.
+- **Less clear answers.** The brief for the writers changes. Right answers can be clumsy, badly spelled, in an odd order, or only just enough. Wrong answers hide the
+  mistake between right sentences, and some come close to the mark. In each homework at least 12 wrong answers hold a **second** kind of mistake.
+- **Messier writing.** Levels as in the hard test. Homework 2: "untidy" (level 3) for all. Homework 3: level 3 for six pupils and "messy" (level 4) for six
+  (c02, c04, c06, c08, c10, c12). No tidiness check here, because the hard test showed that it accepts these levels.
+- **Keys:** an Opus agent marks each different typed answer without the key. We settle each difference by the text of the scheme. Where two marks are fair,
+  the key accepts both. After that, the key does not change. An answer with two kinds of mistake counts as an example of both.
+- **Marking:** Sonnet, one run, same instructions as homework 1. The flag "unreadable" sends an answer to the teacher. It does not count for a pattern.
+- **Patterns:** the instructions, the rule (`everywhere`) and its limit (4.6) do not change. Three searches, one run each: homework 2 alone, homework 3 alone, and all
+  three together (180 answers for each pupil).
+- **Pass rules:**
+  1. Marks: in each homework, at least 90% agree with the key, and at most 2% are wrong with no flag.
+  2. Patterns: at least 7 of 8 found in each of the three searches.
+  3. Other pupils: at most 1 of the 4 gets a claim, in each of the three searches.
+- **Known limits:** the names list still holds every prescribed pattern. The class and its patterns are the same as in homework 1, so this does not test new patterns.
+
+**Check of the key, before the marking.** Opus marked 831 different typed answers without the key. 826 marks agree with the key, and 5 differ.
+We settled the 5 by the text of the scheme. The key was wrong in 4 of them (`spanish-2` two, `spanish-3` one, `religious-studies-3` one), and we corrected it.
+In the fifth (`maths-3` question 6) two marks are fair, so the key accepts both. The key also accepts 0 marks for the answer in `religious-studies-3`. The files are in `data/ten/key-check-2-3/`.
+
+**Homework 2 and 3: results.** Every pass rule passes, with the rule and its limit unchanged.
+
+| Measure | Homework 2 | Homework 3 | All three |
+|---|---|---|---|
+| Marks that agree with the key | 714 of 720 (99.2%) | 708 of 720 (98.3%) | 2,142 of 2,160 |
+| Wrong with no flag | 4 (0.6%) | 6 (0.8%) | 10 |
+| Sent to the teacher | 8 | 17 | 25 |
+| Patterns found | 8 of 8 | 8 of 8 | 8 of 8 |
+| Other pupils with a claim | 1 of 4 (c10) | 0 of 4 | 1 of 4 (c10) |
+
+- All 18 wrong marks are reading errors. In three of the ten with no flag, the marker read the word that it expected. Six of the other seven are in French and Spanish.
+- c10 got nine "wrong way round" mistakes by chance in homework 2. The claim fits the answers, but the pupil has no such habit.
+- Margins: the weakest prescribed pattern scores 5.42 (c01, homework 2). The strongest claim that the rule removed scores 4.39 (c12, all three). The limit is 4.6.
+- The claims cite 217 of 230 planned examples, and four other answers.
+- Agents: 40 markers and 14 searches, all Sonnet. No agent opened a key. About half saved cuts or text views outside their folder.
 
 ## Later
 

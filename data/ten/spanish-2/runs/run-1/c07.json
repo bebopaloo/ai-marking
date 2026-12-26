@@ -1,0 +1,170 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Mi hermana tienes quince años y es alta.",
+    "alta because hermana is feminine"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You explained the ending of 'alta' by saying that 'hermana' is feminine.",
+   "what_changed": "The verb for your sister's age is in the form for a different person.",
+   "hint": "Who is the verb about when you talk about your sister's age?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Above the kitchen. It is quiet and she likes",
+    "it because it is small."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave the position of the bedroom clearly.",
+   "what_changed": "Two details changed places between the description and the reason.",
+   "hint": "Which word comes straight after 'porque' in what Lucía says?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me gustan las matemáticas porque es",
+    "útiles.",
+    "gustan because matemáticas is plural"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You explained that the verb for 'like' depends on a plural subject.",
+   "what_changed": "The verb after 'porque' does not match the number of things you are describing.",
+   "hint": "How many does the verb after 'porque' need to talk about?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "white shirt",
+    "black t shirt",
+    "llevé ends in e"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both items with their colours and pointed to the ending of the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El domingo jugué al fútbol y luego mi",
+    "amigo Pablo comió una pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "Both past tense verbs, 'jugué' and 'comió', have the right person and accent.",
+   "what_changed": "The day at the start of your sentence is not the one in the question.",
+   "hint": "Which day does the English sentence name?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene voy a estudiar francés",
+    "porque quiero trabajo en Francia. Mi",
+    "hermano va a viajar.",
+    "Voy changes to va."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 2,
+   "went_well": "You used 'voy a estudiar' and 'va a viajar' correctly.",
+   "what_changed": "The verb after 'quiero' changed its ending. Your explanation says that the word changes, but not why.",
+   "hint": "What form does a second verb take after 'quiero', and who is each 'going' verb about?"
+  }
+ ],
+ "summary": {
+  "did_well": "You built the future sentences well and explained feminine and plural endings clearly.",
+  "work_on": "Check which form each verb needs: think about who or what it is about, and what comes before it.",
+  "pattern": {
+   "text": "Verb forms are wrong in several translations (wrong person, number or an unchanged infinitive).",
+   "question_ids": [
+    "q1",
+    "q3",
+    "q6"
+   ]
+  }
+ }
+}

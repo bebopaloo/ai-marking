@@ -1,0 +1,875 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 2: Binary, Python, the CPU and the law",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Adding in binary",
+    "text": "Add the binary numbers 01101101 and 00110101. Write the answer in binary and then in hexadecimal. Explain why programmers often write binary numbers in hexadecimal.",
+    "topic": "hexadecimal and binary addition",
+    "marks": 3,
+    "answer": "10100010, which is A2. Hexadecimal is shorter, so people can read it more easily.",
+    "worked": [
+     "Add from the right and carry 1 when a column makes 2 or 3.",
+     "01101101 + 00110101 = 10100010.",
+     "Split into 1010 and 0010, which are A and 2.",
+     "Hexadecimal uses fewer digits, so it is easier for people to read."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The binary sum is 10100010. Spaces between the bits do not matter. Any wrong bit loses this mark."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "The hexadecimal is A2. Also earned if the pupil's own wrong binary sum is converted correctly to hexadecimal. 2A or 162 does not earn it."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that hexadecimal is shorter or uses fewer digits or characters than binary (so is easier for people to read, or gives fewer copying mistakes). 'Easier to read' also earns it if hexadecimal or 'it' is clearly what is easier for people. 'It is better', 'it is simpler for the computer' or 'it saves memory' does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the binary number 1111 in hexadecimal?",
+     "accepted": [
+      "F",
+      "f"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Pass or fail",
+    "text": "A program sets score = 50. The line if score > 50: then prints \"Pass\", and the else part prints \"Fail\". What does the program print? Explain why. Then write a new if line so that a score of 50 prints Pass.",
+    "topic": "Python if and else",
+    "marks": 3,
+    "answer": "Fail, because 50 is not greater than 50. New line: if score >= 50:",
+    "worked": [
+     "The condition asks if 50 is greater than 50.",
+     "It is equal, not greater, so the condition is False.",
+     "The else part runs and prints Fail.",
+     "Use if score >= 50:"
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that the program prints Fail."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says that 50 is not greater than 50 (it is equal to 50, not more than 50), so the condition is False. '50 is not enough', 'the score is too low' or 'it goes to else' alone does not earn it. A wrong number (such as 60 for 50) loses this mark."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "A new condition that is true for 50 and above: score >= 50 or score > 49. The word if and the colon are not needed. =>, = or == 50 does not earn it. The sign may be said in words only if it says 'greater than or equal to 50'."
+     }
+    ],
+    "practice": {
+     "text": "What symbol does Python use to test if two values are equal?",
+     "accepted": [
+      "=="
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "A list of pets",
+    "text": "A program makes pets = [\"cat\", \"dog\", \"fish\"], then runs pets.append(\"rat\"), then print(pets[2]), then print(len(pets)). Write the two things that it prints, in order. Explain why pets[2] is not the second item.",
+    "topic": "Python lists",
+    "marks": 3,
+    "answer": "fish then 4. The index starts at 0, so pets[2] is the third item.",
+    "worked": [
+     "append adds rat to the end of the list.",
+     "pets[2] is fish.",
+     "len(pets) is 4.",
+     "Python counts positions from 0."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The first output is fish (given first, or clearly linked to pets[2]). If the two outputs are in the wrong order with no link to their lines, this is not earned."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "The second output is 4 (given second, or clearly linked to len). If the two outputs are in the wrong order with no link to their lines, this is not earned."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that list positions (indexes) start at 0, or that cat is item 0, so 2 is the third item. 'Python counts differently' or 'because 2 is the third one' with no mention of 0 does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "In the list [7, 8, 9], what is the index of the number 7?",
+     "accepted": [
+      "0",
+      "zero"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Two searches",
+    "text": "Name the search that only works on a sorted list. Name the search that checks each item one at a time from the start. Explain why the first search needs the list to be sorted.",
+    "topic": "searching and sorting",
+    "marks": 3,
+    "answer": "Binary search; linear search. Binary search uses the order to know which half the item is in.",
+    "worked": [
+     "Binary search looks at the middle item.",
+     "Because the list is in order, it knows which half can hold the target.",
+     "It throws away the other half.",
+     "Linear search checks items one by one."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names binary search for the sorted list."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Names linear (or serial or sequential) search for one item at a time."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that the order lets the search know which half (or side) the item must be in, or which half it can throw away, after checking the middle. 'It splits the list in half' alone, 'it is faster' or 'it would not work' does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "Which sort swaps neighbouring items that are in the wrong order?",
+     "accepted": [
+      "bubble sort",
+      "bubble",
+      "a bubble sort"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Inside the CPU",
+    "text": "Name the part of the CPU that does calculations. Name the part that sends signals to control the other parts. Explain why a CPU with a higher clock speed can run a program faster.",
+    "topic": "the CPU",
+    "marks": 3,
+    "answer": "The ALU; the control unit. A higher clock speed means more instructions each second.",
+    "worked": [
+     "The arithmetic logic unit does calculations.",
+     "The control unit sends control signals.",
+     "Clock speed is the number of cycles each second.",
+     "More cycles each second means more instructions run each second."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the ALU (arithmetic logic unit) as the part that does calculations."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Names the control unit (CU) as the part that sends control signals."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that more instructions or fetch-execute cycles happen each second (or in the same time). 'It is faster', 'it has more GHz', 'it does more instructions' with no idea of time, or 'it has more cores' does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What unit is used for clock speed: hertz or bytes?",
+     "accepted": [
+      "hertz",
+      "Hz"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Breaking the law",
+    "text": "Sam guesses a teacher's password and reads their files. Sam also copies a paid game for friends. For each act, name the law that Sam breaks and explain why the act breaks it. Then give two rules that data protection law puts on a school that holds pupil data.",
+    "topic": "computers and the law",
+    "marks": 6,
+    "answer": "Computer Misuse Act: access without permission. Copyright law: copying without the owner's permission. The school must keep data secure and accurate.",
+    "worked": [
+     "Reading the files is access without permission, so it breaks the Computer Misuse Act.",
+     "Copying the game without the owner's permission breaks the Copyright, Designs and Patents Act.",
+     "A school must keep pupil data secure.",
+     "A school must keep pupil data accurate and up to date."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the Computer Misuse Act for the password act. The year is not needed. 'The hacking law' or 'Data Protection Act' does not earn it."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says that Sam got into the account or files without permission (not allowed, unauthorised). Earned even if the law is named wrongly. 'It is hacking', 'the files are private' or 'it is wrong' alone does not earn it."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Names copyright law (the Copyright, Designs and Patents Act) for the game. 'Copyright' is enough. 'The piracy law' or 'the copying law' does not earn it."
+     },
+     {
+      "code": "A4",
+      "marks": 1,
+      "text": "Says that the game is copied or shared without the permission (or licence) of the owner or maker. Earned even if the law is named wrongly. 'It is piracy', 'it is stealing' or 'the game costs money' alone does not earn it."
+     },
+     {
+      "code": "A5",
+      "marks": 1,
+      "text": "One correct rule: use data fairly and lawfully; use it only for the stated reason; collect only what is needed; keep it accurate and up to date; do not keep it longer than needed; keep it secure; let people see the data held about them. 'Look after it' or 'be careful with it' does not earn it."
+     },
+     {
+      "code": "A6",
+      "marks": 1,
+      "text": "A second, different correct rule from the same list. 'Keep it safe', 'keep it private' and 'do not let other people see it' are all the one rule about security and count once."
+     }
+    ],
+    "practice": {
+     "text": "Which Act makes hacking a crime: the Computer ... Act?",
+     "accepted": [
+      "Misuse",
+      "misuse"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "10100010\nA2\nshorter to write",
+    "binary = 1010 0010\nhex = A2\nprogramers use hex becuase it is alot shorter so its easyer to read",
+    "Hex is used because there are less digits so you dont make as many mistakes copying it.\nThe answer is A2, in binary 10100010. (in normal numbers thats 162)",
+    "109 + 53 = 162\n162 in binary is 10100010\n10 lots of 16 and 2 left so A2\none hex letter does the job of 4 bits so humans have way less to type"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "01101101 + 00110101 = ¦10100000\nin hex thats A0\nwe use hex because its shorter than binary",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "slip",
+     "second": "idea",
+     "text": "¦10110010\nB2\nits better for the computer",
+     "awarded": [
+      "A2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "10100010\nhex is ¦2A (the 0010 is 2 and the 1010 is A)\nhex has less digits so is quicker to read",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "second": "idea",
+     "text": "binary: 10100010\nhexadecimal: ¦2A\nbecause it saves memory in the computer",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "10100010 and in hex that is A2. Programmers use hexadecimal a lot for things like colour codes.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "10100010\nprogrammers use hex because it is much shorter and easier for people to read",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "second": "no_reason",
+     "text": "the answer in binary is 10100010. I carried the ones all the way along",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "10100010\nA2\nbecause ¦it makes the stuff nicer to do",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "second": "half_answer",
+     "text": "= ¦the same sort of number with a 1 at the front\nand the hex one has a letter in it i think\nhex is shorter",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "10100010 = A2\nProgrammers use it because ¦the computer can only run hexadecimal, it is faster for the processor than binary.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "01101101 + 00110101 = ¦01111101 because 1 add 1 is just 1\nhex = 7D\nhex is shorter so its easier",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "Fail\n50 isnt more than 50\nif score >= 50:",
+    "it prints Fail becuase 50 is not bigger then 50 its the same\nif score >= 50:",
+    "new line is if score > 49:\nit printed Fail before as 50 > 50 is False (they are equal). else is what runs when its False",
+    "you get Fail. the sign means strictly over fifty and fifty is only level with it so the test comes out False.\nchange it to greater than or equal to 50"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Fail because 50 is not greater than 50.\nif score >= ¦51:",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "slip",
+     "second": "idea",
+     "text": "it prints Fail as ¦60 is not more than 60, they are the same\nif score == 50:",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "it prints Fail because 50 is equal not bigger so the if is False\nif score ¦=> 50:",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "swap",
+     "second": "idea",
+     "text": "It prints ¦Pass because when the condition is False it does the top part and when its True it does the else.\nif score == 50:",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "Fail\nnew line: if score >= 50:",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "second": "idea",
+     "text": "it will print Fail because it goes to the else bit.\nif score == 50:",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "It prints Fail because 50 is not greater than 50, only equal to it.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Fail, because ¦the number isnt good enough for it\nif score >= 50:",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "Fail as 50 is not over 50\nchange the line so it has ¦the other sign thing in it",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "It prints ¦Pass because the score is 50 and the line says 50 so it matches.\nif score >= 50:",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Fail. 50 is not more than 50 so it is False.\nif score ¦= 50:",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "fish\n4\nstarts at 0",
+    "fish then 4\nbecuase pyhton starts counting at 0 so pets[2] is the thrid one",
+    "4 is what len gives and fish is what pets[2] gives.\nthe index goes 0,1,2,3 so number 2 is third. rat gets put on the end",
+    "first line: fish\nsecond line: 4\ncat is number zero and dog is number one, so dog is the second thing and you would need pets[1] for it"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "fish\n¦3\nbecause the first item is at position 0",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "¦dog\n4\ncat is 0 so 2 is the third one along",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "¦4\nfish\nindex starts at 0 so 2 means the third one",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "second": "no_reason",
+     "text": "it prints ¦4 and then fish\nbecause python counts in its own way",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "fish and then 4. pets[2] is the third item not the second.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "it prints fish. this is because the list starts at 0 so 0 is cat 1 is dog 2 is fish",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "second": "no_reason",
+     "text": "fish\nrat is added to the end of the list",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "fish\n¦all of them counted up\nthe list starts from 0",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "fish\n4\nbecause of ¦where python starts it from",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "fish\n4\nbecause ¦pets[2] means skip 2 letters and lists start at 1",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦dog\n3\nappend doesnt change the length, and lists start at 1 so 2 is the second one",
+     "awarded": []
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "binary, linear\norder tells it which half to bin",
+    "binery search and liner search\nit looks in the midle and becuase its in order it knows if the thing is in the top half or bottom half",
+    "The one by one one is linear search. The sorted one is binary search, because after checking the middle it can ignore the half that is too big or too small. Linear is slow on long lists.",
+    "1. binary\n2. sequential\nsay you want 70 and the middle is 40, everything before 40 is smaller so you know 70 has to be after it. if it was jumbled you couldnt tell"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "¦bubble search\nlinear search\nyou look in the middle and the order says which half it is in",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "slip",
+     "second": "no_reason",
+     "text": "binary search\n¦linked search\nit needs order because it is faster that way",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "¦linear search needs a sorted list and binary search goes one at a time.\nit has to be sorted so it knows which half to throw away",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "second": "no_reason",
+     "text": "sorted = ¦linear\none at a time = binary\nbecause it splits it in half",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "Binary search needs a sorted list and linear search checks one at a time. Binary search is a lot faster.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "binary search\nlinear search\nit needs to be sorted because it splits the list in half",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "binary search, because when it looks at the middle the order tells it which half the number is in",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "¦the half one\nlinear search\nbecause the order shows which side the item is on so the other side can go",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "binary search and linear search\nif its not sorted ¦it gets all muddled and stuff",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "binary search\nlinear search\n¦binary search sorts the list as it goes so if its already sorted it doesnt crash",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦merge search\nlinear search\nbecause it joins sorted bits back together",
+     "awarded": [
+      "A2"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "ALU\nCU\nmore instructions per second",
+    "the arithmatic logic unit does the sums and the controll unit sends signals. higher clock speed means more fetch exicute cycles every second",
+    "clock speed is how many cycles happen in a second so a higher one gets through more instructions in the same time.\ncontrol unit = signals\nALU = maths (it does logic too)",
+    "calculations: ALU\ncontrolling: control unit\nits like a drum beating quicker, on each beat it can do a step so in one second it gets more steps done"
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "¦APU for the arithmetic and logic\ncontrol unit\nit can do more instructions every second",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "ALU\n¦central unit\na higher clock speed does more cycles per second",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "¦the control unit does the calculations and the ALU sends the signals.\nhigher clock speed = more instructions each second",
+     "awarded": [
+      "A3"
+     ]
+    },
+    {
+     "kind": "swap",
+     "second": "no_reason",
+     "text": "calculations = ¦CU\nsignals = ALU\nbecause it has more GHz",
+     "awarded": []
+    },
+    {
+     "kind": "no_reason",
+     "text": "ALU does calculations and the control unit sends signals. A higher clock speed makes the computer run faster.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "ALU\na faster clock speed means it can do more fetch execute cycles each second",
+     "awarded": [
+      "A1",
+      "A3"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "second": "no_reason",
+     "text": "the control unit sends the signals round. more clock speed means it does more instructions",
+     "awarded": [
+      "A2"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "¦the maths bit\ncontrol unit\nmore instructions get done each second",
+     "awarded": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "ALU\ncontrol unit\nbecause ¦it can do the things quicker and stuff",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "ALU and control unit. It is faster because a higher clock speed means ¦the CPU has more cores so it can share out the program.",
+     "awarded": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "¦RAM does the calculations\ncontrol unit\nclock speed tells the time so the computer knows when to finish",
+     "awarded": [
+      "A2"
+     ]
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "password: computer misuse act, not allowed in there\ngame: copyright, no permission from the maker\nschool: keep data secure, keep it accurate",
+    "Computer Missuse Act becuase Sam went on the files without permision.\nCopywrite law becuase Sam copyed the game and the owner didnt say yes.\nThe school must keep the data safe and must not keep it longer then they need it.",
+    "A school has to only collect what it needs and let you see what it has on you.\nThe game one is the Copyright, Designs and Patents Act as Sam has no right from the company to make copies.\nThe password one is Computer Misuse Act 1990, it is unauthorised access even if nothing gets changed.",
+    "1) Computer Misuse Act. Sam went into a teachers stuff when nobody had said Sam could.\n2) Copyright. The people who made the game never agreed to Sam handing out copies of it.\nSchool rules: details have to be correct and up to date, and only used for the reason they were collected for."
+   ],
+   "wrong": [
+    {
+     "kind": "slip",
+     "text": "Sam breaks the ¦Computer Mouse Act because they got in without permission. Copying the game breaks copyright law because the owner did not allow it. The school must keep data secure and keep it up to date.",
+     "awarded": [
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "slip",
+     "second": "vague",
+     "text": "The password one is the Computer Misuse Act as Sam had no permission.\nThe game is ¦copyleft law because the maker didnt say Sam could copy it.\nSchool: data must be accurate. Also look after it.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "Guessing the password breaks ¦copyright law because Sam was not allowed to look at the files. Copying the game breaks the Computer Misuse Act because the owner gave no permission.\nThe school must keep data safe and only keep it as long as needed.",
+     "awarded": [
+      "A2",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "swap",
+     "second": "no_reason",
+     "text": "password = ¦copyright act, its hacking\ngame = computer misuse act, its piracy\nschool has to keep it secure and keep it correct",
+     "awarded": [
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Computer Misuse Act for the password because it is hacking. Copyright law for the game, the maker never gave permission to copy it. The school has to keep data accurate and secure.",
+     "awarded": [
+      "A1",
+      "A3",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "Sam breaks the computer misuse act by going on the files without being allowed. Copying the game breaks copyright because it is a paid game.\nThe school must keep data secure and only use it for the reason they said.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "Guessing the password is against the Computer Misuse Act as Sam had no permission to get in. Copying the game is against copyright law as the owner has not allowed it.\nThe school must keep the data secure.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "computer misuse act because Sam was not allowed to read the files\nthe school has to keep pupil data accurate and not keep it for longer than they need",
+     "awarded": [
+      "A1",
+      "A2",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "The password breaks ¦the hacking one because Sam got in with no permission. The game breaks copyright because no permission was given to copy it. The school should keep data safe and look after it properly.",
+     "awarded": [
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "kind": "vague",
+     "second": "half_answer",
+     "text": "Computer misuse act, Sam isnt allowed in the files.\nCopyright, ¦Sam shouldnt be doing that with it.\nschool must keep the data safe and private and not let others see it",
+     "awarded": [
+      "A1",
+      "A2",
+      "A3",
+      "A5"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Both of the things Sam did break ¦the Data Protection Act because the files and the game are both data and Sam had no permission to open the files or to copy the game from its owner. A school must keep data secure and must keep it accurate.",
+     "awarded": [
+      "A2",
+      "A4",
+      "A5",
+      "A6"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "Computer Misuse Act as Sam got in without permission.\nCopying games is ¦fine if you paid for it and only give it to friends so no law.\nThe school must keep data for ever so it is not lost and keep it secure.",
+     "awarded": [
+      "A1",
+      "A2",
+      "A5"
+     ]
+    }
+   ]
+  }
+ }
+}

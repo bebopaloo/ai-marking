@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "King John. The barons were fed up",
+    "because he lost wars in France and then",
+    "asked them for more money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You named the king and gave a clear reason why the barons were fed up.",
+   "what_changed": "The last part of the question, about the king and the law, is not answered.",
+   "hint": "What did the question ask you to say about Magna Carta itself?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "rich and poor paid the same. Wat Tyler.",
+    "Richard II"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a sharp reason for the anger and named both people.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "1588. The Spanish cut their anchors and",
+    "spread out. This mattered because they",
+    "all crashed into the French beaches that",
+    "night and sank before any fighting."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You gave the year and described clearly what the Spanish ships did.",
+   "what_changed": "Your account of what happened to the ships after they spread out does not match the events.",
+   "hint": "Once the ships were no longer together, what chance did that give the English?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "people on the kings side were cavaliers",
+    "and the other lot were parliamentarians.",
+    "charles just ran the country on his own",
+    "for 11 years without letting parliament",
+    "meet and they hated that"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both sides and explained a clear cause of the quarrel.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "in 1807 they stoped the buying and selling",
+    "of slaves and in 1833 slavry its self was",
+    "banned in the empire. the revolts showed",
+    "peple that slaves realy wanted to be",
+    "free"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You made the difference between the two Acts very clear and explained what the revolts showed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "In 1928 women finally got equal voting.",
+    "Before that in 1918 it was only women",
+    "over 30 (with property). The",
+    "suffragettes, led by Pankhurst, chained",
+    "themselves to railings and went on hunger",
+    "strike, while Fawcetts suffragists wrote",
+    "to MPs. The war was a big reason because",
+    "women worked in factories making shells so",
+    "people could see they deserved a say."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 6
+    },
+    {
+     "code": "F2",
+     "line": 4
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 7
+    },
+    {
+     "code": "F6",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave detailed examples for both groups and explained how war work changed views.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You use precise details, such as names and examples, and you explain causes well.",
+  "work_on": "Check that you have answered every part of a question. Practise what happened to the Armada after the fire ships.",
+  "pattern": null
+ }
+}

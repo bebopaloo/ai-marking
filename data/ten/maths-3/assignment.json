@@ -1,0 +1,263 @@
+{
+ "id": "ten-maths-3",
+ "title": "Homework 3: Numbers, inequalities, averages and speed",
+ "class_name": "9T Maths",
+ "teacher": "Ms Hart",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Negative substitution",
+   "text": "p = −3 and q = −5. Work out the value of 2p² − 4q and show your working. Then explain why p² is positive although p is negative.",
+   "topic": "substitution with negative numbers",
+   "marks": 3,
+   "answer": "38. p² is −3 × −3, and a negative times a negative is positive.",
+   "worked": [
+    "p² = −3 × −3 = 9",
+    "2p² = 18",
+    "4q = 4 × −5 = −20",
+    "18 − (−20) = 38"
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "2p² = 18, seen or clearly used (for example 18 + 20). 9 alone is not enough. 36 or −18 does not earn it."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Final value 38. No follow-through: any other final value does not earn it."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Says that squaring multiplies −3 by itself AND that a negative times a negative is positive (−3 × −3 = 9, or 'minus times minus is plus'). Not enough: 'square numbers are always positive', 'two negatives make a positive' with no mention of multiplying or squaring, or 'the minus goes'."
+    }
+   ],
+   "practice": {
+    "text": "Work out 3a² when a = −2.",
+    "accepted": [
+     "12"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Factorise fully",
+   "text": "Factorise fully 6x² − 15x. Then explain how you can check that your answer is correct.",
+   "topic": "factorising",
+   "marks": 3,
+   "answer": "3x(2x − 5). Expand the brackets and see that you get 6x² − 15x.",
+   "worked": [
+    "3 and x are in both terms.",
+    "6x² ÷ 3x = 2x",
+    "−15x ÷ 3x = −5",
+    "3x(2x − 5)",
+    "Check: expand to get 6x² − 15x."
+   ],
+   "scheme": [
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "3x written as the factor outside a bracket. 3(...) or x(...) does not earn it."
+    },
+    {
+     "code": "B2",
+     "marks": 1,
+     "text": "The bracket is exactly (2x − 5), or (2x + −5), with 3x outside. No mark for a bracket with any other factor outside."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Says to expand or multiply out the brackets (or to multiply 3x by each term inside) to get back the first expression; or to put the same number, not 0, into both and compare. Not enough: 'do it backwards', 'check it', 'times it' or 'work it out again' without saying that the brackets are multiplied out."
+    }
+   ],
+   "practice": {
+    "text": "Factorise 4y + 10. What number goes outside the bracket?",
+    "accepted": [
+     "2"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "Juniors in a club",
+   "text": "A club has 84 members. 3/7 of the members are juniors. 1/4 of the juniors are girls and the rest are boys. How many junior girls and how many junior boys are there?",
+   "topic": "fractions of amounts",
+   "marks": 3,
+   "answer": "9 junior girls and 27 junior boys.",
+   "worked": [
+    "84 ÷ 7 = 12",
+    "12 × 3 = 36 juniors",
+    "36 ÷ 4 = 9 girls",
+    "36 − 9 = 27 boys"
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Finds the number of juniors: 36, or shows 84 ÷ 7 × 3 (even if the arithmetic then goes wrong)."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "9, clearly given as the number of girls. A number with no label of girls or boys does not earn it. No follow-through."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "27, clearly given as the number of boys. A number with no label of girls or boys does not earn it. No follow-through."
+    }
+   ],
+   "practice": {
+    "text": "What is 2/5 of 30?",
+    "accepted": [
+     "12"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "Solving an inequality",
+   "text": "Solve the inequality 5 − 2x > 11. Then explain why x = −3 is not one of the solutions.",
+   "topic": "inequalities",
+   "marks": 3,
+   "answer": "x < −3. When x = −3, 5 − 2x is 11, which is not greater than 11.",
+   "worked": [
+    "5 − 2x > 11",
+    "−2x > 6",
+    "Divide by −2 and turn the sign: x < −3",
+    "5 − 2 × −3 = 11, and 11 is not greater than 11."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "A correct first step: −2x > 11 − 5, −2x > 6, 5 − 11 > 2x, −6 > 2x or 2x < −6 (even if later arithmetic goes wrong); or finds the boundary −3 from 5 − 2x = 11."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "x < −3 (or −3 > x). x > −3, −3 < x, x = −3 or −3 alone do not earn it."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Says that x = −3 makes 5 − 2x equal to 11, which is not greater than 11; or that −3 is not less than −3 because < does not include the number itself. Not enough: 'it does not work', 'it is on the edge', 'it is the same as it' with no mention of 11 or of equal to −3 / less than."
+    }
+   ],
+   "practice": {
+    "text": "Solve x + 4 < 1. x is less than which number?",
+    "accepted": [
+     "-3",
+     "−3",
+     "minus 3",
+     "negative 3"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "Noon temperatures",
+   "text": "Noon temperatures in °C on seven days: 3, −4, 5, −1, −4, 8, 0. Work out the median and the range. The mode is −4. Explain why the mode does not show a typical temperature here.",
+   "topic": "averages from a list",
+   "marks": 3,
+   "answer": "Median 0, range 12. −4 is the lowest temperature, so most days were warmer.",
+   "worked": [
+    "In order: −4, −4, −1, 0, 3, 5, 8",
+    "Median = 0",
+    "Range = 8 − (−4) = 12",
+    "−4 is the lowest value, so it is not typical."
+   ],
+   "scheme": [
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "Median = 0, labelled as the median or given first in the order of the question."
+    },
+    {
+     "code": "B2",
+     "marks": 1,
+     "text": "Range = 12, as one number. '−4 to 8' is not enough."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Says that −4 is the lowest (coldest) temperature, or that most days were warmer than −4. Not enough: 'it only comes up twice', 'it is not the middle', 'it is negative', 'it is not a good average' or words about where 'it' is with no mention of lowest, coldest or warmer."
+    }
+   ],
+   "practice": {
+    "text": "Find the median of −2, 6 and 1.",
+    "accepted": [
+     "1"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "Cycling to the lake",
+   "text": "Sam leaves at 09:15 and cycles 18 km to a lake in 1 hour 30 minutes. Sam rests for 20 minutes, then cycles home the same way at 15 km/h. Work out Sam's speed going there and the time Sam gets home. Was Sam faster going or coming home? Explain.",
+   "topic": "speed, distance and time",
+   "marks": 6,
+   "answer": "12 km/h going; home at 12:17; faster coming home, because 15 km/h is more than 12 km/h.",
+   "worked": [
+    "1 hour 30 minutes = 1.5 hours",
+    "18 ÷ 1.5 = 12 km/h",
+    "18 ÷ 15 = 1.2 hours = 1 hour 12 minutes",
+    "09:15 + 1 h 30 + 20 min + 1 h 12 = 12:17",
+    "15 km/h is more than 12 km/h, so faster coming home."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Uses 1.5 hours or 90 minutes correctly to find the speed going: 18 ÷ 1.5, or 18 ÷ 90 × 60. 18 ÷ 1.3 does not earn it."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Speed going = 12 km/h (12 with no unit is accepted; a wrong unit is not). It must be given as the speed going."
+    },
+    {
+     "code": "M2",
+     "marks": 1,
+     "text": "18 ÷ 15 for the time home, or 1.2 hours."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Time home = 72 minutes or 1 hour 12 minutes (seen, or shown by arrival 12:17). 1.2 hours left unchanged or changed wrongly does not earn it."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Arrives 12:17. Follow-through: also earned for a correct total of 09:15 + 90 min + 20 min + their time home, if their time home came from 18 ÷ 15."
+    },
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Says which journey was faster AND compares both: 15 km/h with the speed going, or 72 minutes with 90 minutes for the same distance. Follow-through from their speed or time. Not enough: 'because 15 is faster' or 'the number is bigger' with no second value."
+    }
+   ],
+   "practice": {
+    "text": "A car travels 100 km in 2 hours. What is its speed in km/h?",
+    "accepted": [
+     "50"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}

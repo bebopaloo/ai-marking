@@ -1,0 +1,189 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Hex is used because there are less digits",
+    "so you dont make as many mistakes copying",
+    "it.",
+    "The answer is A2, in binary 10100010. (in",
+    "normal numbers thats 162)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked having fewer digits to making fewer copying mistakes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "it prints Fail becuase 50 is not bigger then",
+    "50 its the same",
+    "if score >= 50:"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how the two numbers compare in the condition.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "fish then 4",
+    "becuase pyhton starts counting at 0 so",
+    "pets[2] is the thrid one"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used where Python starts counting to explain the position.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "1. binary",
+    "2. sequential",
+    "say you want 70 and the middle is 40,",
+    "everything before 40 is smaller so you know",
+    "70 has to be after it. if it was jumbled",
+    "you couldnt tell"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your example with 70 and 40 shows clearly why the order matters.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "the maths bit",
+    "control unit",
+    "more instructions get done each second"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained clock speed in terms of what happens each second.",
+   "what_changed": "In your first line you described the job of the part but did not give its proper name.",
+   "hint": "What is the technical name of the part of the CPU that you called the maths bit?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1) Computer Misuse Act. Sam went into a",
+    "teachers stuff when nobody had said Sam",
+    "could.",
+    "2) Copyright. The people who made the game",
+    "never agreed to Sam handing out copies of",
+    "it.",
+    "School rules: details have to be correct and",
+    "up to date, and only used for the reason",
+    "they were collected for."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 7
+    },
+    {
+     "code": "A6",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named a law for each act, said why each act breaks it, and gave two different school rules.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your reasons clearly, especially about searching, list positions and the two laws.",
+  "work_on": "Practise using the exact technical names for the parts of the CPU.",
+  "pattern": null
+ }
+}

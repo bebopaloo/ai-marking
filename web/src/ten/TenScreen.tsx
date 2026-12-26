@@ -1,4 +1,4 @@
-import { hrefIn, TEN, useRoute, type TenSubject } from '../shared/route';
+import { hrefIn, TEN, tenLabel, tenParts, useRoute, type TenHomework, type TenSubject } from '../shared/route';
 import type { TenAnswer, TenClaim, TenData, TenPupil } from '../shared/types';
 import { useData } from '../shared/useData';
 import { count, Heading, useShowCurrent } from '../teacher/common';
@@ -7,7 +7,7 @@ import './ten.css';
 
 const number = (id: string) => id.slice(1);
 const place = (a: { subject: string; question_id: string }) => `${a.subject}/${a.question_id}`;
-const answerHref = (pupilId: string, a: { subject: TenSubject; question_id: string }) => hrefIn(`ten/${a.subject}`, 'teacher', 'answer', pupilId, a.question_id, 'ten');
+const answerHref = (pupilId: string, a: { subject: TenHomework; question_id: string }) => hrefIn(`ten/${a.subject}`, 'teacher', 'answer', pupilId, a.question_id, 'ten');
 /** "all ten subjects", or the names when there are only a few. */
 export const where = (subjects: TenSubject[]) =>
   subjects.length === Object.keys(TEN).length ? 'all ten subjects' : subjects.length > 3 ? `${subjects.length} subjects` : subjects.map((s) => TEN[s]).join(' and ');
@@ -20,22 +20,29 @@ export function TenScreen() {
   return section === 'patterns' ? <Patterns data={data} asked={asked} /> : <Overview data={data} />;
 }
 
-/** What we planned against what the AI found, then the marks in each subject. */
+/** What we planned against what the AI found, then the marks in each homework. */
 export function Overview({ data }: { data: TenData }) {
-  const planned = data.pupils.filter((p) => p.planned);
-  const others = data.pupils.filter((p) => !p.planned);
+  const all = data.checks.at(-1)!;
   return (
     <div className="t-root">
-      <Heading sub={`${data.pupils.length} invented pupils, and one homework in each subject. We gave ${planned.length} pupils a pattern. The AI did not know which.`}>Ten subjects, one view of each pupil</Heading>
+      <Heading sub={`${data.pupils.length} invented pupils, ten subjects and three homeworks in each subject. We gave ${all.planned} pupils a pattern. The AI did not know which.`}>Ten subjects, one view of each pupil</Heading>
       <div className="ten-facts">
-        <p className="card"><strong className="display">{planned.filter((p) => p.found).length} of {planned.length}</strong> planned patterns found</p>
-        <p className="card"><strong className="display">{others.filter((p) => p.claims.length).length} of {others.length}</strong> other pupils with a claim</p>
-        <p className="card"><strong className="display">{data.subjects.reduce((n, s) => n + s.right, 0)} of {data.subjects.reduce((n, s) => n + s.answers, 0)}</strong> marks agree with the key</p>
+        <p className="card"><strong className="display">{all.found} of {all.planned}</strong> planned patterns found</p>
+        <p className="card"><strong className="display">{all.others_with_claim} of {all.others}</strong> other pupils with a claim</p>
+        <p className="card"><strong className="display">{all.right.toLocaleString('en-GB')} of {all.answers.toLocaleString('en-GB')}</strong> marks agree with the key</p>
       </div>
-      <p className="card">
-        <strong>One caution.</strong> After the first result we corrected the comparison with the class. Before that, 3 of the 4 other pupils also had a claim.
-        New homework must show that the corrected rule works.
-      </p>
+      <section className="card" aria-labelledby="ten-checks">
+        <h2 id="ten-checks">Three homeworks, from easy to hard</h2>
+        <p className="muted">Homework 1 has clear answers and neat writing. Homework 2 has less clear answers and untidy writing. In homework 3, half of the pupils also have messy writing.</p>
+        <div className="ten-scroll"><table>
+          <thead><tr><th scope="col">Work that the AI read</th><th scope="col">Patterns found</th><th scope="col">Other pupils with a claim</th><th scope="col">Marks that agree</th><th scope="col">Sent to the teacher</th><th scope="col">Wrong, not sent</th></tr></thead>
+          <tbody>{data.checks.map((c) => (
+            <tr key={c.label}><th scope="row">{c.label}</th><td>{c.found} of {c.planned}</td><td>{c.others_with_claim} of {c.others}</td><td>{c.right} of {c.answers}</td><td>{c.flagged}</td><td>{c.missed}</td></tr>
+          ))}</tbody>
+        </table></div>
+        <p>The AI misread the handwriting in all {all.missed} answers that have a wrong mark and did not go to the teacher. In three of them it read the word that it expected, and did not see the pupil's slip.</p>
+        <p>The rule for a claim did not change after homework 1. One pupil with no planned pattern gets a claim, because chance gave that pupil nine mistakes of one kind in homework 2.</p>
+      </section>
       <div className="columns">
         <section className="card ten-half" aria-labelledby="ten-planned">
           <h2 id="ten-planned">Planned and found</h2>
@@ -51,11 +58,11 @@ export function Overview({ data }: { data: TenData }) {
           </table></div>
         </section>
         <section className="card ten-half" aria-labelledby="ten-marks">
-          <h2 id="ten-marks">Marks in each subject</h2>
+          <h2 id="ten-marks">Marks that agree with the key</h2>
           <div className="ten-scroll"><table>
-            <thead><tr><th scope="col">Subject</th><th scope="col">Agree with the key</th><th scope="col">Sent to the teacher</th><th scope="col">Wrong, not sent</th></tr></thead>
+            <thead><tr><th scope="col">Subject</th>{[1, 2, 3].map((n) => <th key={n} scope="col">Homework {n}</th>)}</tr></thead>
             <tbody>{data.subjects.map((s) => (
-              <tr key={s.id}><th scope="row"><a href={hrefIn(`ten/${s.id}`, 'teacher')}>{s.name}</a></th><td>{s.right} of {s.answers}</td><td>{s.flagged}</td><td>{s.missed}</td></tr>
+              <tr key={s.id}><th scope="row">{s.name}</th>{s.homeworks.map((h) => <td key={h.id}><a href={hrefIn(`ten/${h.id}`, 'teacher')} aria-label={`${tenLabel(h.id)}: ${h.right} of ${h.answers}`}>{h.right} of {h.answers}</a></td>)}</tr>
             ))}</tbody>
           </table></div>
         </section>
@@ -83,24 +90,39 @@ function Patterns({ data, asked }: { data: TenData; asked?: string }) {
           {pupil.claims.length === 0 && <p className="card">There is no claim about this pupil. The mistakes are of many kinds, and no kind stands out from the class.</p>}
           {pupil.claims.map((c, i) => <Claim key={c.title} claim={c} pupil={pupil} mark={i + 1} />)}
           <Grid pupil={pupil} data={data} />
-          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.` : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
+          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.` : pupil.claims.length ? 'No pattern. The code gives ordinary mistakes by chance, and this pupil got one kind many times. So the claim fits the answers, but we count it as a false claim.' : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
         </section>
       </div>
     </div>
   );
 }
 
+/** The first examples to show: different homeworks and different subjects, where the claim has them. */
+export function spread(evidence: TenClaim['evidence'], size: number): TenClaim['evidence'] {
+  const picked: TenClaim['evidence'] = [], left = [...evidence];
+  const used = (e: TenClaim['evidence'][number]) => {
+    const { subject, homework } = tenParts(e.subject)!, parts = picked.map((p) => tenParts(p.subject)!);
+    return 10 * parts.filter((p) => p.homework === homework).length + parts.filter((p) => p.subject === subject).length;
+  };
+  while (left.length && picked.length < size) {
+    const next = left.reduce((best, e) => (used(e) < used(best) ? e : best));
+    picked.push(next);
+    left.splice(left.indexOf(next), 1);
+  }
+  return picked;
+}
+
 function Claim({ claim, pupil, mark }: { claim: TenClaim; pupil: TenPupil; mark: number }) {
   const crops = new Map(pupil.answers.map((a) => [place(a), a]));
-  const [first, rest] = [claim.evidence.slice(0, 4), claim.evidence.slice(4)];
+  const first = spread(claim.evidence, 4), rest = claim.evidence.filter((e) => !first.includes(e));
   const shown = (list: TenClaim['evidence']) => (
     <div className="ten-evidence">
       {list.map((e) => {
         const a = crops.get(place(e))!;
         return (
           <figure key={place(e)}>
-            <figcaption><a href={answerHref(pupil.id, e)}>{TEN[e.subject]} Q{number(e.question_id)}, {a.marks} of {a.of}</a> {e.note}</figcaption>
-            {a.crop && <img src={`./data/${a.crop}`} loading="lazy" alt={`${pupil.name}'s answer to ${TEN[e.subject]} question ${number(e.question_id)}`} />}
+            <figcaption><a href={answerHref(pupil.id, e)}>{tenLabel(e.subject)}, Q{number(e.question_id)}: {a.marks} of {a.of}</a> {e.note}</figcaption>
+            {a.crop && <img src={`./data/${a.crop}`} loading="lazy" alt={`${pupil.name}'s answer to ${tenLabel(e.subject)}, question ${number(e.question_id)}`} />}
           </figure>
         );
       })}
@@ -126,21 +148,24 @@ function Grid({ pupil, data }: { pupil: TenPupil; data: TenData }) {
       <h3 id="ten-all">All the answers</h3>
       <p className="muted">Each cell shows the marks. A coloured cell shows the pattern with that number.</p>
       <div className="ten-scroll"><table className="ten-grid">
-        <thead><tr><th scope="col">Subject</th>{[1, 2, 3, 4, 5, 6].map((n) => <th key={n} scope="col">Q{n}</th>)}</tr></thead>
+        <thead>
+          <tr><th scope="col" rowSpan={2}>Subject</th>{[1, 2, 3].map((n) => <th key={n} scope="colgroup" colSpan={6} className="ten-first">Homework {n}</th>)}</tr>
+          <tr>{[1, 2, 3].map((h) => [1, 2, 3, 4, 5, 6].map((n) => <th key={`${h}-${n}`} scope="col" className={n === 1 ? 'ten-first' : undefined}>Q{n}</th>))}</tr>
+        </thead>
         <tbody>{data.subjects.map((s) => (
           <tr key={s.id}>
             <th scope="row">{s.name}</th>
-            {pupil.answers.filter((a) => a.subject === s.id).map((a) => {
+            {s.homeworks.map((h) => pupil.answers.filter((a) => a.subject === h.id).map((a, i) => {
               const claim = claimOf(a), name = a.theme ? data.names[a.theme] : null;
               return (
-                <td key={a.question_id}>
+                <td key={place(a)} className={i === 0 ? 'ten-first' : undefined}>
                   <a href={answerHref(pupil.id, a)} title={name ?? undefined} className={claim ? `ten-mark-${claim}` : a.marks === a.of ? 'ten-full' : 'ten-lost'}
-                    aria-label={`${s.name} question ${number(a.question_id)}: ${a.marks} of ${a.of}${name ? `, ${name}` : ''}${claim ? `, evidence for pattern ${claim}` : ''}`}>
+                    aria-label={`${tenLabel(h.id)}, question ${number(a.question_id)}: ${a.marks} of ${a.of}${name ? `, ${name}` : ''}${claim ? `, evidence for pattern ${claim}` : ''}`}>
                     {a.marks}/{a.of}{claim > 0 && <sup>{claim}</sup>}
                   </a>
                 </td>
               );
-            })}
+            }))}
           </tr>
         ))}</tbody>
       </table></div>
