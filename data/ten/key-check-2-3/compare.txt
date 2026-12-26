@@ -1,0 +1,81 @@
+MARKS
+spanish-2 t08 q1: key ['A1', 'A3'] swap, checker ['A3'] swap. 'alta' and 'quince' are in each other's places, so 'es quince' loses A1 and 'quince años' is not there for A2.
+    Mi hermana tiene alta años y es quince. / Alta ends in a because my sister is a girl.
+spanish-2 t38 q2: key ['B1'] swap, checker ['B1', 'B2'] swap. It gives small as the reason and quiet as a plain detail, which is the wrong way round.
+    Above the kitchen. It is quiet and she likes / it because it is small.
+maths-3 t43 q6: key ['M1', 'M2', 'A2', 'A3'] swap, checker ['M1', 'M2', 'A2', 'A3', 'C1'] swap. Gives the two speeds to the wrong journeys; the comparison follows through from those speeds.
+    18 ÷ 1.5 = 12 and the other speed is 15 / so going there was 15 km/h and coming home / was 12 km/h, Sam was faster going because / 15 > 12 / 18 ÷ 15 = 1.2 = 1 hr 12 / home at 12:17
+religious-studies-3 t02 q6: key [] swap and vague, checker ['D1'] swap. The two meanings are the wrong way round; protecting wildlife still fits true dominion, and no reason is named.
+    Dominion is being a caretaker of the world / for God, so you protect wildlife. Stewardship / is being the ruler of nature, so you can chop / trees down for wood. It matters because of / stuff that could happen.
+spanish-3 t43 q5: key ['D1', 'R1'] half_answer, checker ['R1'] half_answer. The translation leaves out 'and I ate paella'.
+    El sábado fui a Málaga. / Its comí because the eating already / happened.
+NAMES
+maths-2 t04 q4: key ['A1'] slip and no_reason, checker ['A1'] idea. Uses the first term 17 as the constant, and gives no reason for the decision.
+    nth term = -4n + 17 / no its not in it
+maths-2 t18 q4: key ['C1'] vague, checker ['C1'] idea. Gives the term-to-term rule instead of an nth term, but -47 and -51 support the decision.
+    nth term is take 4 off each time / no, -47 then -51
+physics-2 t18 q2: key ['B1', 'B3'] half_answer, checker ['B1', 'B3'] unit. The moment of 600 has no unit.
+    Sam must sit nearer to the pivot as a bigger / force needs a smaller distance to make an / equal moment. The moment is 600.
+chemistry-2 t09 q3: key ['B2', 'R1'] slip, checker ['B2', 'R1'] idea. Names hydrogen instead of water as a product.
+    Carbon dioxide and hydrogen. / Too little oxygen makes carbon monoxide which is / toxic.
+chemistry-2 t16 q6: key ['B1', 'R1', 'B2', 'B3'] slip, checker ['B1', 'R1', 'B2', 'B3'] idea. Names nitrogen oxide, not nitrogen, so the 78% does not count either.
+    Plants made oxygen by photosynthesis. The / CO2 was used by the plants and some / dissolved into the sea. Now the main gas is / nitrogen oxide, 78%.
+biology-2 t33 q1: key ['A3'] slip and vague, checker ['A3'] idea. The answer says that the diaphragm moves up, and 'makes it bigger' does not say what gets bigger.
+    The diaphragm contracts and moves up. / This makes it bigger inside, and the / pressure in the lungs goes down so air / rushes in.
+geography-2 t29 q3: key ['C2'] slip and no_reason, checker ['C2'] idea. Lots of jobs in the countryside is not a reason to leave, and births are not mentioned.
+    Push: there are lots of jobs in the / countryside so they have to leave. Pull: / more jobs in the city. They are young so / the city gets bigger.
+religious-studies-2 t34 q4: key ['A1', 'A2'] slip, checker ['A1', 'A2'] idea. Both names are right, but the circle shows that God has no beginning or end.
+    Kara is the bracelet, kirpan is the sword. / The circle shows that God has a beginning / and an end that goes round.
+french-2 t24 q3: key ['A1'] idea and verb_form, checker ['A1'] language. 'Sept temps' is the wrong word for the time, and 'douche' has no 'se'.
+    Je me lève à sept temps et puis mon frère / douche
+spanish-2 t06 q5: key ['E1', 'E2'] idea, checker ['E1', 'E2'] language. 'entre' means 'between' and does not say 'and then'.
+    El sábado jugué al fútbol entre mi amigo / Pablo comió una pizza.
+spanish-2 t43 q3: key ['C2'] idea, checker ['C2'] verb_form. 'me gusto' uses the 'I' form, and the reason explains that wrong form.
+    Me gusto las matemáticas porque son útiles. / It ends in o because it is me who does the liking.
+maths-3 t04 q4: key ['M1'] swap and no_reason, checker ['M1'] idea. Does not turn the inequality when dividing by -2, and 'just doesnt work' is not a reason.
+    -2x > 6 / -3 < x / -3 is not included because it just doesnt / work
+maths-3 t17 q3: key [] idea, checker [] swap. Divides by 3 and multiplies by 7, so the parts of the fraction are the wrong way round.
+    juniors = 84 ÷ 3 x 7 = 196 / girls = 196 ÷ 4 = 49 / boys = 147
+maths-3 t39 q4: key ['M1', 'A1'] no_reason, checker ['M1', 'A1'] vague. 'It doesnt work' does not mention 11 or equal to -3.
+    5 - 2x > 11 / -2x > 6 / x < -3 / -3 isnt a solution because when you try it, it / doesnt work
+physics-3 t05 q3: key ['M1'] vague and half_answer, checker ['M1'] unit. 600 is right, but 'energy things' is not a unit, and the power is missing.
+    work is 200 x 3 which is 600 energy things.
+physics-3 t23 q3: key ['M1', 'A1', 'A2'] None, checker ['M1', 'A1', 'A2'] no_working. Both answers and units are right and earn full marks, but no working is shown.
+    600 J / 120 W
+physics-3 t38 q1: key ['A1', 'A2'] slip, checker ['A1', 'A2'] swap. Both ways are right, but the answer says that switching off picks up the scrap, which is the wrong way round.
+    Turn up the current and add more turns to / the coil. It is used because you can switch / it off and then it picks up the scrap.
+chemistry-3 t22 q5: key [] swap and slip, checker [] unit. Gives kg for the mass, and also swaps which product is the gas that escapes.
+    The calcium oxide is a gas which escapes and / the carbon dioxide stays. CO2 is 4.4 kg
+biology-3 t24 q6: key ['A1', 'B1', 'C1'] vague and no_reason, checker ['A1', 'B1', 'C1'] idea. Gives breathing instead of respiration, and 'decompose it and it goes back' earns neither decomposer point.
+    Photosynthesis takes carbon dioxide into plants / which make glucose. The rabbit eats the plant. It / gets rid of the carbon by breathing. Decomposers / decompose it and it goes back.
+history-3 t12 q3: key ['A1', 'B1'] slip, checker ['A1', 'B1'] idea. Two correct reasons, but says the new streets were narrower to stop fire.
+    The houses were wooden and very close / together. When they rebuilt, they made the / streets narrower so that fire could not / jump across the gap.
+geography-3 t10 q2: key ['A1', 'B1'] slip, checker ['A1', 'B1'] idea. The reason is wrong, because it says tractors might tip over on flat ground.
+    Arable is growing crops and pastoral is / keeping animals. Crops are on flat fields / because tractors might tip over on flat / ground.
+french-3 t17 q2: key ['B1'] idea and vague, checker ['B1'] swap. The answer gives Saturday's rain to Sunday, and 'summer is warm' does not say too hot.
+    On Sunday it was raining in Lyon. Paul / prefers spring because summer is warm.
+spanish-3 t20 q3: key ['V1', 'R1'] idea, checker ['V1', 'R1'] slip. It names the throat (garganta) in place of the head.
+    Me duele la garganta. Feet are plural so it / has to be duelen.
+computer-science-3 t31 q6: key ['B1', 'R1', 'R2', 'M1', 'M2'] slip, checker ['B1', 'R1', 'R2', 'M1', 'M2'] idea. Quicker marking is a benefit, but parents do not do the marking, so the group does not fit.
+    A benefit is quicker marking which helps / parents because they have less marking to / do. A risk is unfair marks because it / copies bias in the old marks. Teachers / should check a sample so they can find / unfair marks and fix them.
+COUNTS
+maths-2: 40 answers, 40 fair marks, 38 with the name too
+physics-2: 40 answers, 40 fair marks, 39 with the name too
+chemistry-2: 40 answers, 40 fair marks, 38 with the name too
+biology-2: 39 answers, 39 fair marks, 38 with the name too
+history-2: 41 answers, 41 fair marks, 41 with the name too
+geography-2: 43 answers, 43 fair marks, 42 with the name too
+religious-studies-2: 42 answers, 42 fair marks, 41 with the name too
+french-2: 42 answers, 42 fair marks, 41 with the name too
+spanish-2: 45 answers, 43 fair marks, 41 with the name too
+computer-science-2: 38 answers, 38 fair marks, 38 with the name too
+maths-3: 46 answers, 45 fair marks, 42 with the name too
+physics-3: 45 answers, 45 fair marks, 42 with the name too
+chemistry-3: 40 answers, 40 fair marks, 39 with the name too
+biology-3: 39 answers, 39 fair marks, 38 with the name too
+history-3: 40 answers, 40 fair marks, 39 with the name too
+geography-3: 41 answers, 41 fair marks, 40 with the name too
+religious-studies-3: 44 answers, 43 fair marks, 43 with the name too
+french-3: 41 answers, 41 fair marks, 40 with the name too
+spanish-3: 47 answers, 46 fair marks, 45 with the name too
+computer-science-3: 38 answers, 38 fair marks, 37 with the name too

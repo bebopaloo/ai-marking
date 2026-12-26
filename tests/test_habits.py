@@ -70,7 +70,7 @@ def test_the_instructions_have_a_place_for_the_names():
 
 
 def test_the_class_comparison_must_use_every_subject():
-    homeworks, records = habits.load_homeworks(), habits.load_records(1)
+    homeworks, records = habits.load_homeworks(), habits.load_records("run-1")
     chosen, everywhere = (habits.check_all(records, homeworks, e) for e in (False, True))
     kept = {p: [c for c in cs if not c.faults] for p, cs in everywhere.items()}
     assert [p for p, cs in chosen.items() if p > "c08" and any(not c.faults for c in cs)] == [

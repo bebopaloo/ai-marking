@@ -1,5 +1,5 @@
 // Mirrors src/marking/contracts.py. Change both files together.
-import type { TenSubject } from './route';
+import type { TenHomework, TenSubject } from './route';
 
 export type Theme = 'sign' | 'slip' | 'ratio_parts' | 'additive' | 'stopped_early' | 'angle_fact' | 'blank' | 'order' | 'unlike_terms' | 'no_working' | 'idea' | 'no_reason' | 'missing_idea' | 'formula' | 'unit' | 'other'
   | 'half_answer' | 'vague' | 'swap' | 'verb_form' | 'language';
@@ -68,13 +68,15 @@ export interface Profiles {
 }
 
 // Ten subjects, and the habits that repeat across them.
-export interface TenAnswer { subject: TenSubject; question_id: string; marks: number; of: number; theme: Theme | null; flagged: boolean; crop: string | null }
+export interface TenAnswer { subject: TenHomework; question_id: string; marks: number; of: number; theme: Theme | null; flagged: boolean; crop: string | null }
 export interface TenClaim {
-  title: string; text: string; mistakes: Theme[]; evidence: { subject: TenSubject; question_id: string; note: string }[]; try_next: string;
+  title: string; text: string; mistakes: Theme[]; evidence: { subject: TenHomework; question_id: string; note: string }[]; try_next: string;
   subjects: TenSubject[]; seen: number; expected: number;
 }
+export interface TenCount { answers: number; right: number; flagged: number; missed: number }
 export interface TenPupil { id: string; name: string; planned: string | null; planned_kind: Theme | null; found: boolean; claims: TenClaim[]; answers: TenAnswer[] }
 export interface TenData {
   model: string; names: Record<string, string>; pupils: TenPupil[];
-  subjects: { id: TenSubject; name: string; answers: number; right: number; flagged: number; missed: number }[];
+  checks: (TenCount & { label: string; found: number; planned: number; others_with_claim: number; others: number })[];
+  subjects: { id: TenSubject; name: string; homeworks: (TenCount & { id: TenHomework })[] }[];
 }

@@ -1,0 +1,886 @@
+{
+ "assignment": {
+  "id": "draft",
+  "title": "Homework 2: Negatives, Percentages and Pythagoras",
+  "class_name": "9T",
+  "teacher": "T",
+  "credit": "C",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Solve and check",
+    "text": "Solve −3(x − 4) = 27. Show your working. Then check your value of x in the left side of the equation, and explain why your check shows if it is correct.",
+    "topic": "equations",
+    "marks": 3,
+    "answer": "x = −5. Check: −3 × (−5 − 4) = −3 × −9 = 27, which equals the right side.",
+    "worked": [
+     "−3x + 12 = 27",
+     "−3x = 15",
+     "x = −5",
+     "Check: −3 × (−9) = 27, the same as the right side, so x = −5 is correct."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "A correct first step: −3x + 12 = 27, or x − 4 = −9. −3x − 12 = 27, or x − 4 = 30 or 24, is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "x = −5. x = 5 is not enough."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Puts their value of x into the left side, works it out correctly, and compares the result with 27 (for example '= 27 so it is right', or 'not 27 so it is wrong'). A wrong value of x can earn this mark if the check of it is correct and the pupil says that it does not give 27. 'I put it back in and it works', with no numbers, is not enough. A check with wrong arithmetic is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Solve −2(x − 3) = 16. What is x?",
+     "accepted": [
+      "-5",
+      "−5",
+      "x = -5",
+      "x = −5"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Square and cube roots",
+    "text": "Work out the square root of 64 and the cube root of −64. Explain why the cube root of −64 is a negative number.",
+    "topic": "indices and roots",
+    "marks": 3,
+    "answer": "Square root of 64 = 8. Cube root of −64 = −4, because −4 × −4 × −4 = −64.",
+    "worked": [
+     "8 × 8 = 64, so the square root of 64 is 8.",
+     "(−4) × (−4) × (−4) = −64, so the cube root is −4.",
+     "Two negatives make a positive, and the third negative makes the product negative."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The square root of 64 is 8 (±8 is accepted)."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "The cube root of −64 is −4. 4 is not enough."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "A reason that shows three negative factors: −4 × −4 × −4 = −64 (or the same with their negative number), or 'a negative times itself three times (an odd number of times) is negative'. A working with a wrong sign in it does not earn this mark. 'Because −64 is negative', 'negative times negative is negative' or 'it stays negative' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the cube root of −125?",
+     "accepted": [
+      "-5",
+      "−5"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Sale price",
+    "text": "A coat costs £60. In a sale the price goes down by 15%. Give the decimal multiplier for this decrease and the sale price. Explain why the multiplier is not 0.15.",
+    "topic": "percentages",
+    "marks": 3,
+    "answer": "Multiplier 0.85, sale price £51. 0.15 gives only the £9 taken off; you still pay 85%.",
+    "worked": [
+     "100% − 15% = 85%, so the multiplier is 0.85.",
+     "60 × 0.85 = 51, so the sale price is £51.",
+     "0.15 × 60 = 9 is only the amount taken off, not the price you pay."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The multiplier is 0.85. '85%' or '85' alone is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "The sale price is £51. Any other price is not enough, even if it follows from a wrong multiplier."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "A reason: 0.15 (15%) is only the part taken off (it gives £9, the discount), or the price left is 100% − 15% = 85%. 'Because it is a decrease' or 'because 0.15 is too small' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A £40 bag goes down by 10%. What is the new price in pounds?",
+     "accepted": [
+      "36",
+      "£36",
+      "36.00",
+      "£36.00"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Falling sequence",
+    "text": "A sequence starts 17, 13, 9, 5, ... Write an expression for the nth term. Is −50 a term of this sequence? Give a reason for your answer.",
+    "topic": "sequences",
+    "marks": 3,
+    "answer": "21 − 4n. No: 21 − 4n = −50 gives n = 17.75, which is not a whole number.",
+    "worked": [
+     "The terms go down by 4, so the expression has −4n.",
+     "17 + 4 = 21, so the nth term is 21 − 4n.",
+     "21 − 4n = −50 gives n = 17.75. This is not a whole number, so −50 is not a term."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "−4n in the nth term. 4n, n − 4 or '−4' with no n is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "The constant +21 in an nth term with n (21 − 4n, or 4n + 21)."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "The correct decision with a reason: No, with n = 17.75 (not a whole number), or with −47 and −51 as the terms on each side of −50. After a wrong nth term, this mark is earned if the pupil solves or tests their own expression correctly and gives the decision that follows. 'No, it goes past it' or 'it is not in the pattern' with no numbers is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A sequence is 10, 7, 4, 1, ... What is the 8th term?",
+     "accepted": [
+      "-11",
+      "−11"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Counters in bag",
+    "text": "A bag has 5 red, 3 blue and 2 green counters. One is taken at random. Work out P(blue) and P(not red). Explain why P(blue) and P(not blue) must add up to 1.",
+    "topic": "probability",
+    "marks": 3,
+    "answer": "P(blue) = 3/10, P(not red) = 1/2. The counter is either blue or not blue, so one of the two is certain to happen.",
+    "worked": [
+     "There are 10 counters. 3 are blue, so P(blue) = 3/10.",
+     "3 blue + 2 green = 5 are not red, so P(not red) = 5/10.",
+     "Every counter is either blue or not blue, never both, so together the two events are certain."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "P(blue) = 3/10 (0.3, 30%). '3 out of 10' is accepted. 3:7 or 3/7 is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "P(not red) = 5/10 (1/2, 0.5, 50%). 5:5 is not enough."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "A reason: the counter must be either blue or not blue (one of them has to happen), or the two together cover every counter. '3/10 + 7/10 = 10/10' or 'probabilities always add to 1' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A bag has 4 red and 6 blue counters. What is P(not blue) as a decimal?",
+     "accepted": [
+      "0.4",
+      ".4"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Boat trip",
+    "text": "On a grid, 1 unit is 1 km. A boat sails straight from A (−3, 2) to B (5, −4). Work out how far it is from A to B. The boat has fuel for 22 km. Can it sail to B and back to A? Show your working and give a reason.",
+    "topic": "Pythagoras",
+    "marks": 6,
+    "answer": "10 km. Yes: there and back is 20 km, which is less than 22 km.",
+    "worked": [
+     "Across: 5 − (−3) = 8.",
+     "Down: 2 − (−4) = 6.",
+     "8² + 6² = 64 + 36 = 100.",
+     "√100 = 10 km.",
+     "There and back: 2 × 10 = 20 km.",
+     "Yes, because 20 km is less than 22 km."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The distance across is 8 (the x direction). 2 is not enough. 8 given as the distance up or down is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "The distance up or down is 6. 2 is not enough. 6 given as the distance across is not enough. If the lengths have no labels, 8 and 6 earn A1 and B1."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Squares their two lengths and adds the squares. Follows from wrong lengths. Subtracting the squares, writing a square as a negative number so that it is taken away, or doubling in place of squaring, is not enough."
+     },
+     {
+      "code": "D1",
+      "marks": 1,
+      "text": "Takes the square root of their result from the two squares (10 km). Follows from a wrong total. A correct 10 km earns this mark even if the squares are not written out."
+     },
+     {
+      "code": "E1",
+      "marks": 1,
+      "text": "Doubles their distance for there and back (20 km), or halves 22 km to compare one way (11 km). Follows from a wrong distance."
+     },
+     {
+      "code": "F1",
+      "marks": 1,
+      "text": "The decision that follows from their numbers, with a comparison that gives both amounts (20 is less than 22; 10 is less than 11) or the amount spare (2 km). Follows from a wrong total. 'Yes, it is enough' or 'it is less' with only one amount is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A right-angled triangle has short sides 9 cm and 12 cm. How long is the longest side in cm?",
+     "accepted": [
+      "15",
+      "15 cm",
+      "15cm"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "answers": {
+  "q1": {
+   "correct": [
+    "x - 4 = -9\nx = -5\n-3 x -9 = 27 which is 27",
+    "-3x + 12 = 27\n-3x = 15\nx = -5\nchek: -5 - 4 = -9 and -3 times -9 is 27 so its write becuse both sids are the same",
+    "check first: -3(-5 - 4) = -3 x -9 = 27 = right side\ni got x = -5 from -3x = 27 - 12 = 15\n-3x + 12 = 27 (two negatives made +12)",
+    "i shared 27 by -3, so the bracket has to be -9. 4 more than -9 is -5, so x is -5. if i take 4 off -5 and times by -3 i land on 27 again, thats the number we wanted so it fits"
+   ],
+   "wrong": [
+    {
+     "kind": "sign",
+     "text": "-3x ¦- 12 = 27\n-3x = 39\nx = -13\ncheck -3(-13 - 4) = -3 x -17 = 51, not 27 so somethings wrong",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "x - 4 = -9\nx = ¦5\ncheck: -3(5 - 4) = -3 x 1 = -3\nthats not 27",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "-3x + 12 = 27\n-3x = 15\nx = ¦-4\ncheck -3(-4 - 4) = -3 x -8 = 24 which isnt 27",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "x - 4 = -9\nx = -5\ncheck: -3(¦27 - 4) = -3 x 23 = -69 and that should come to -5",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "-3x + 12 = 27\n-3x = 15\nx = -5",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "-3x + 12 = 27\n-3x = 15\nx = -5\ni checked by putting ¦it back in the thing and it came out right so it is correct",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "x - 4 = -9 so x = ¦something negative, about -5 ish\ni put it in and it works",
+     "awarded": [
+      "A1"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "idea",
+     "text": "-3x - 4 = 27¦\n-3x = 31\nx = -31/3\nthis is definitely right because you always times the first thing in the bracket",
+     "awarded": [],
+     "second": "half_answer"
+    },
+    {
+     "kind": "idea",
+     "text": "-3x + 12 = 27\n-3x = 15\nx = ¦15 + 3 = 18\ncheck: -3(18 - 4) = -3 x 14 = -44, not 27",
+     "awarded": [
+      "A1"
+     ],
+     "second": "slip"
+    },
+    {
+     "kind": "slip",
+     "text": "-3x + 12 = 27\n-3x = ¦14\nx = -14/3\nchek -3(-14/3 - 4) = 14 + 12 = 26 so it is basicly 27",
+     "awarded": [
+      "A1"
+     ],
+     "second": "idea"
+    }
+   ]
+  },
+  "q2": {
+   "correct": [
+    "8\n-4\n-4 x -4 x -4 = -64",
+    "squar root of 64 = 8\ncube root = -4\nbecuse you times a negitive 3 times and thats an odd number so it stays negitive",
+    "-4 is the cube root because -4 x -4 = 16 then 16 x -4 = -64.\nsquare root of 64 is 8 (or -8 as well)",
+    "root of 64 is 8 as 8 8s are 64. other one is minus 4. the first two minus fours cancel to plus 16 but theres still one minus four left over to flip it back to minus"
+   ],
+   "wrong": [
+    {
+     "kind": "sign",
+     "text": "square root of 64 = 8\ncube root of -64 = ¦4\nbecause 4 x 4 x 4 = 64 and you put it back",
+     "awarded": [
+      "A1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "sqrt 64 = 8\ncube root = -4\n-4 x -4 = ¦-16, -16 x -4 = -64",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "square root of 64 = ¦4\ncube root of -64 = -8\nit is negative because you times three negatives together which is odd",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "8 x 8 = 64 so square root is ¦6\ncube root is -4\n-4 x -4 x -4 = -64",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "square root of 64 is 8\ncube root of -64 is -4",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "cube root of -64 is -4 because -4 x -4 x -4 = -64, three minus signs makes a minus",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "8 and -4\nits negative because of ¦the way the signs work with it when you do it",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "sqrt = 8\ncube root = ¦minus something\nbecause the number you start with is minus",
+     "awarded": [
+      "A1"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "idea",
+     "text": "square root of 64 is ¦32 because you half it\ncube root of -64 is -4 since -4 x -4 x -4 = -64",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "sqrt 64 = 8\ncube root = -4\nit is negative because ¦a negative number always gives a negative answer whatever you do to it",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "square root of 64 = 8\ncube root of -64 = ¦-21.3 because cube means 3 so divide by 3. its negative because -64 is",
+     "awarded": [
+      "A1"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "swap",
+     "text": "cube root of -64 = -8 and square root = ¦4. its minus because two minuses make a minus",
+     "awarded": [],
+     "second": "idea"
+    }
+   ]
+  },
+  "q3": {
+   "correct": [
+    "0.85\n£51\n0.15 is just the bit taken off",
+    "multiplyer is 0.85\n60 x 0.85 = 51 pounds\nbecuse you still hav 85% of the price left to pay after the 15 is gone",
+    "sale price £51 (you save £9 which is quite good)\nmultiplier = 0.85\nif you did x 0.15 you would only get the £9 not what you pay",
+    "10% is 6 and 5% is 3 so 9 off, 60 - 9 = 51\nmultiplier 0.85\nbecause 100 take away 15 is 85, that is the share you keep"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "multiplier = ¦0.15 and you take off 0.85\nprice = 60 x 0.15 = £9\nso the coat is £9 and you save £51",
+     "awarded": [],
+     "second": "no_reason"
+    },
+    {
+     "kind": "swap",
+     "text": "multiplier 0.85\n60 x 0.85 = 51\nso you pay ¦£9 and £51 comes off. not 0.15 because that is only the part taken off",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "multiplier is 0.85\n60 x 0.85 = ¦£52\n0.15 would only give the money taken off",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "100 - 15 = 85 so multiplier = ¦0.75\n60 x 0.75 = £45\nnot 0.15 because thats just the discount bit",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "multiplier 0.85\n60 x 0.85 = £51\nso not 0.15",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "0.85 and £51. it cant be 0.15 because it is a decrease",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "10% = £6, 5% = £3\n60 - 9 = £51\n0.15 is only the bit you take off",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "0.85\n£51\nbecause 0.15 is ¦the other bit of it not the one you want",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "multiplier is ¦1.15 because percent multipliers have a 1 in front\n60 x 1.15 = £69\nnot 0.15 as it needs the 1",
+     "awarded": [],
+     "second": "no_reason"
+    },
+    {
+     "kind": "idea",
+     "text": "the sale price is 60 - 15 = ¦£45\nmultiplier 0.85\n0.15 is just the part that comes off",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "multiplier = 1 - 0.15 = ¦-0.85\n60 x 0.85 = £51\n0.15 is only the discount",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "correct": [
+    "21 - 4n\nno, n = 17.75",
+    "nth term = -4n + 21\nno becuse it gos -43, -47, -51 so it jumps strait past -50",
+    "no its not.\n-50 = 21 - 4n\n4n = 71\nn = 17.75 which isnt a whole number\nnth term is 21 - 4n (the difference is -4)",
+    "take 4 lots of n away from 21.\nfor -50 you need to go down 71 from 21, and 71 doesnt split into 4s, theres 3 left over, so no"
+   ],
+   "wrong": [
+    {
+     "kind": "sign",
+     "text": "nth term = ¦4n + 21\n-50 = 4n + 21\n4n = -71\nn = -17.75\nno because n has to be a positive whole number",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "21 - 4n\n21 - 4n = -50\n4n = ¦-71\nn = -17.75 so yes if you go backwards",
+     "awarded": [
+      "A1",
+      "B1"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "swap",
+     "text": "nth term is ¦17n - 4\n17n - 4 = -50\nn = -46/17\nnot a whole number so no",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "it goes down 4 each time so nth term = ¦21n - 4\n21n - 4 = -50 so n = -46/21, no",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "nth term = ¦20 - 4n\n20 - 4n = -50\nn = 17.5\nnot whole so no",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "21 - 4n\nno -50 is not a term",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "difference is -4, zero term is 21\nnth term = 21 - 4n",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "21 - 4n\nno because it goes down in a way that ¦misses it, the numbers dont land there",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "nth term is ¦take 4 off each time\nno, -47 then -51",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "nth term = ¦n - 4 because you take 4 from the one before\n-50 is a term because it is even and you keep going down forever",
+     "awarded": []
+    },
+    {
+     "kind": "idea",
+     "text": "21 - 4n\n-50 is ¦yes a term because the sequence is going down so it will hit every negative number",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "nth term = -4n + ¦17\nno its not in it",
+     "awarded": [
+      "A1"
+     ],
+     "second": "no_reason"
+    }
+   ]
+  },
+  "q5": {
+   "correct": [
+    "3/10\n5/10\nit has to be blue or not blue",
+    "P(blue) = 0.3\nP(not red) = 0.5\nbecuse evry countr is eether blue or it isnt so togethr thats all of them",
+    "not red is blue + green = 5 out of 10\nblue is 3 out of 10 (green is 2/10)\nthe 3 blue and the 7 others make up the whole bag, no counter is missed or counted twice",
+    "blue 30%, not red 50%\nyou cant pick one that is neither, something from those two is certain to happen and certain is 1"
+   ],
+   "wrong": [
+    {
+     "kind": "swap",
+     "text": "P(blue) = ¦5/10\nP(not red) = 3/10\nadd to 1 because a counter is either blue or not blue",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "P(blue) = ¦10/3 and P(not red) = 10/5\nthey add to 1 as it is blue or not blue, nothing else",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "P(blue) = 3/10\nP(not red) = 3 + 2 = ¦4 so 4/10\nevery counter is blue or not blue so one must happen",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "no_reason",
+     "text": "3/10 and 5/10\nbecause 3/10 + 7/10 = 10/10 = 1",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "blue = ¦3/7\nnot red = 5/10\nthey add to 1 because probabilities always do",
+     "awarded": [
+      "B1"
+     ],
+     "second": "no_reason"
+    },
+    {
+     "kind": "half_answer",
+     "text": "P(blue) = 3/10\nit must be blue or not blue so its certain",
+     "awarded": [
+      "A1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "3/10, 1/2\nbecause ¦they are opposites of each other and that makes the whole thing",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "blue is ¦quite unlikely, not red is 5/10\nit is either blue or not blue",
+     "awarded": [
+      "B1",
+      "C1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "P(blue) = ¦1/3 because there are 3 colours\nP(not red) = 2/3\nblue or not blue is everything so they make 1",
+     "awarded": [
+      "C1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "P(blue) = 3/10\nP(not red) = 5/10\nthey add to 1 because ¦blue and not blue have a 50 50 chance each",
+     "awarded": [
+      "A1",
+      "B1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "there are ¦11 counters so blue = 3/11 and not red = 5/11\nthey add up to 1 because 3 + 7 = 10",
+     "awarded": [],
+     "second": "no_reason"
+    }
+   ]
+  },
+  "q6": {
+   "correct": [
+    "8 and 6\n64 + 36 = 100\nroot = 10\n20 < 22 yes",
+    "acros = 8\ndown = 6\n8 squared + 6 squared = 100\nsquar root is 10km\nthere and bak is 20km\nyes becuse 20 is less then 22 so it has enuff",
+    "yes it can and it has 2 km of fuel spare.\nit goes 10 there and 10 back = 20.\n10 is from 6² + 8² = 100 then root it.\n6 is how far down (2 to -4) and 8 is across (-3 to 5). its a right angle triangle",
+    "half the fuel is 11 km for each way.\nfrom -3 to 5 is 8 steps, from 2 to -4 is 6 steps. its the 3 4 5 triangle times 2, but check: 8x8 + 6x6 = 100, so the slanty line is 10. 10 is under 11 so it gets there and home"
+   ],
+   "wrong": [
+    {
+     "kind": "sign",
+     "text": "across 5 - 3 = ¦2\ndown 6\n2² + 6² = 40\n√40 = 6.3 km\nthere and back 12.6 km\nyes as 12.6 is less than 22",
+     "awarded": [
+      "B1",
+      "C1",
+      "D1",
+      "E1",
+      "F1"
+     ]
+    },
+    {
+     "kind": "sign",
+     "text": "8 across, 6 down\n8² = 64, (-6)² = ¦-36\n64 + -36 = 28\n√28 = 5.3\nx 2 = 10.6 km, less than 22 so yes",
+     "awarded": [
+      "A1",
+      "B1",
+      "D1",
+      "E1",
+      "F1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "across = ¦6 and down = 8\n6² + 8² = 100\n√100 = 10 km\nthere and back = 20 km\nyes 20 is under 22",
+     "awarded": [
+      "C1",
+      "D1",
+      "E1",
+      "F1"
+     ]
+    },
+    {
+     "kind": "swap",
+     "text": "across 8 down 6\n64 + 36 = 100, √100 = 10\nthere and back 20 km\n¦22 is less than 20 so no it cant",
+     "awarded": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "across 8, down 6\n8² + 6² = 64 + ¦38 = 102\n√102 = 10.1 km\n2 x 10.1 = 20.2 km\n20.2 is more than 22 so no",
+     "awarded": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1"
+     ],
+     "second": "idea"
+    },
+    {
+     "kind": "no_reason",
+     "text": "8² + 6² = 100\n√100 = 10 km\nyes it can go there and back",
+     "awarded": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+     ]
+    },
+    {
+     "kind": "half_answer",
+     "text": "going across is 8 and going down is 6\n64 + 36 = 100\nsquare root of 100 = 10\nso A to B is 10 km",
+     "awarded": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "across 8 down 6\n64 + 36 = 100 root is 10\n10 + 10 = 20\nyes because thats ¦less than what it has got",
+     "awarded": [
+      "A1",
+      "B1",
+      "C1",
+      "D1",
+      "E1"
+     ]
+    },
+    {
+     "kind": "vague",
+     "text": "across 8 down 6\ni did the ¦thing with the squares on them and got 10\nthere and back 20 and 20 < 22 so yes",
+     "awarded": [
+      "A1",
+      "B1",
+      "D1",
+      "E1",
+      "F1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "across 8 down 6\n8² - 6² = ¦28\n√28 = 5.3 km\ndouble it = 10.6 km\n10.6 is less than 22 so definitely yes",
+     "awarded": [
+      "A1",
+      "B1",
+      "D1",
+      "E1",
+      "F1"
+     ]
+    },
+    {
+     "kind": "idea",
+     "text": "the distance is just across plus down, 8 + 6 = ¦14 km\nthere and back is 28 km\n28 is more than 22 so no it will run out",
+     "awarded": [
+      "A1",
+      "B1",
+      "E1",
+      "F1"
+     ]
+    },
+    {
+     "kind": "slip",
+     "text": "across is 8 and down is 6\n64 + 36 = 100\n√100 = 10 km\nthere and back = ¦30 km\nso no it cant",
+     "awarded": [
+      "A1",
+      "B1",
+      "C1",
+      "D1"
+     ],
+     "second": "no_reason"
+    }
+   ]
+  }
+ }
+}

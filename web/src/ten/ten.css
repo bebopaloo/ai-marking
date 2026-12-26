@@ -19,9 +19,10 @@
 .ten-claim details .ten-evidence { margin-top: 12px; }
 .ten-try { background: var(--tint); border-radius: 8px; padding: 12px 14px; }
 .ten-try h4 { margin: 0; }
-.ten-scroll .ten-grid td { padding: 3px 4px 3px 0; border: 0; }
+.ten-scroll .ten-grid td { padding: 2px 2px 2px 0; border: 0; }
+.ten-scroll .ten-grid .ten-first { padding-left: 10px; }
 .ten-scroll .ten-grid th { border: 0; padding: 6px 10px 6px 0; vertical-align: middle; }
-.ten-grid td a { display: flex; align-items: center; justify-content: center; min-width: 52px; min-height: 40px; border-radius: 6px; text-decoration: none; border: 1px solid var(--line-strong); }
+.ten-grid td a { display: flex; align-items: center; justify-content: center; min-width: 34px; min-height: 40px; font-size: 13px; border-radius: 6px; text-decoration: none; border: 1px solid var(--line-strong); }
 .ten-scroll .ten-grid a { color: var(--ink); }
 .ten-scroll .ten-grid a[class^='ten-mark'] { color: var(--white); border-color: transparent; font-weight: 700; }
 .ten-grid .ten-full { background: var(--white); }

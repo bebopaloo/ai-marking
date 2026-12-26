@@ -1,0 +1,991 @@
+{
+  "assignment": {
+    "id": "draft",
+    "title": "Homework 3: Free time, weather, health, shopping, trips and jobs",
+    "class_name": "9T",
+    "teacher": "T",
+    "credit": "C",
+    "questions": [
+      {
+        "id": "q1",
+        "number": 1,
+        "title": "Saturday tennis",
+        "text": "Translate into Spanish: 'On Saturdays I play tennis with Lucía.' Then explain why you use the verb jugar here and not the verb tocar.",
+        "topic": "free time",
+        "marks": 3,
+        "answer": "Los sábados juego al tenis con Lucía. Jugar is for sports and games; tocar is for musical instruments.",
+        "worked": [
+          "'On Saturdays' is 'los sábados'.",
+          "'I play' from jugar is 'juego'.",
+          "Tennis is a sport, so the verb is jugar. Tocar is for instruments."
+        ],
+        "scheme": [
+          {
+            "code": "V1",
+            "marks": 1,
+            "text": "'juego' (I play). 'juega', 'juegas', 'jugar', 'jugo' or a form of tocar does not earn it. This mark is for the verb only."
+          },
+          {
+            "code": "T1",
+            "marks": 1,
+            "text": "The rest of the sentence: 'los sábados' (accent needed), 'tenis' or 'al tenis', and 'con Lucía' or 'con mi amiga Lucía'. All must be right. 'el sábado', 'en sábados', 'sabados' or another day or name does not earn it. The accent on Lucía does not matter. It can be earned when the verb is wrong."
+          },
+          {
+            "code": "R1",
+            "marks": 1,
+            "text": "Jugar is for sports or games, OR tocar is for musical instruments. One of the two is enough. 'Jugar means to play' or 'it is for that kind of thing' is not enough. An answer that gives the two verbs the wrong uses does not earn it."
+          }
+        ],
+        "practice": {
+          "text": "Which Spanish verb means to play an instrument?",
+          "accepted": [
+            "tocar"
+          ]
+        },
+        "oak": null
+      },
+      {
+        "id": "q2",
+        "number": 2,
+        "title": "Weather in Burgos",
+        "text": "Read: «Hoy hace mucho frío en Burgos y está nevando. Mañana va a hacer sol, pero también viento.» In English, name the town and give two things about its weather today. Then say what tomorrow will be like, and explain how you know that this is about the future.",
+        "topic": "weather",
+        "marks": 3,
+        "answer": "Today in Burgos it is very cold and snowing. Tomorrow will be sunny and windy. 'Mañana' means tomorrow and 'va a' means going to.",
+        "worked": [
+          "Hoy is today: very cold and snowing in Burgos.",
+          "Mañana is tomorrow: sun and wind.",
+          "'Va a hacer' means 'it is going to be'."
+        ],
+        "scheme": [
+          {
+            "code": "T1",
+            "marks": 1,
+            "text": "Today: Burgos, very cold AND snowing. All three are needed. 'Cold' without 'very' (or 'really', 'freezing') does not earn it. Another town does not earn it. 'Proper cold' counts as 'very cold'. 'White stuff' or 'that weather' for snow is not enough."
+          },
+          {
+            "code": "M1",
+            "marks": 1,
+            "text": "Tomorrow: sunny AND windy. Both are needed."
+          },
+          {
+            "code": "R1",
+            "marks": 1,
+            "text": "'Mañana' means tomorrow, OR 'va a (hacer)' means going to. One is enough. 'It says so', 'because of the words' or 'the second sentence is later' is not enough. 'The words at the start' is not enough."
+          }
+        ],
+        "practice": {
+          "text": "What is the English for 'está lloviendo'? Give one word.",
+          "accepted": [
+            "raining",
+            "rainy"
+          ]
+        },
+        "oak": null
+      },
+      {
+        "id": "q3",
+        "number": 3,
+        "title": "Aches and pains",
+        "text": "Write in Spanish: 'My head hurts.' Then explain why Spanish says «me duele la cabeza» but «me duelen los pies».",
+        "topic": "health",
+        "marks": 3,
+        "answer": "Me duele la cabeza. Duelen is used because los pies is plural: more than one thing hurts.",
+        "worked": [
+          "'Hurts' with one thing is 'me duele'.",
+          "The head is 'la cabeza'.",
+          "Feet are plural, so the verb is 'duelen'."
+        ],
+        "scheme": [
+          {
+            "code": "V1",
+            "marks": 1,
+            "text": "'me duele'. 'me duelen', 'me duelo', 'me dolor' or 'duele' without 'me' does not earn it."
+          },
+          {
+            "code": "N1",
+            "marks": 1,
+            "text": "'la cabeza'. 'el cabeza', 'mi cabeza', 'la cabaza' or another part of the body does not earn it. It can be earned when the verb is wrong."
+          },
+          {
+            "code": "R1",
+            "marks": 1,
+            "text": "Duelen is used because the feet are plural (more than one thing hurts); duele is for one thing. 'Because of the feet' or 'because of what comes after' is not enough. The two uses the wrong way round do not earn it."
+          }
+        ],
+        "practice": {
+          "text": "Complete with one word: 'Me ___ las piernas.' (my legs hurt)",
+          "accepted": [
+            "duelen"
+          ]
+        },
+        "oak": null
+      },
+      {
+        "id": "q4",
+        "number": 4,
+        "title": "The blue shirt",
+        "text": "Write in Spanish: 'I would like to buy the blue shirt.' The label says «veinticinco euros» and you have twenty euros. Can you buy the shirt? Answer in English and give a reason that uses the price.",
+        "topic": "shopping",
+        "marks": 3,
+        "answer": "Quisiera comprar la camisa azul. No: it costs 25 euros and I only have 20.",
+        "worked": [
+          "'I would like to buy' is 'quisiera comprar' or 'me gustaría comprar'.",
+          "'The blue shirt' is 'la camisa azul'.",
+          "Veinticinco is 25, which is more than 20."
+        ],
+        "scheme": [
+          {
+            "code": "V1",
+            "marks": 1,
+            "text": "'Quisiera comprar', 'Me gustaría comprar' or 'Quiero comprar'. The accent on gustaría does not matter. 'Quiere', 'quieres', 'quiero compro' or 'me gusta comprar' does not earn it."
+          },
+          {
+            "code": "A1",
+            "marks": 1,
+            "text": "'la camisa azul', with this word order. 'camiseta', 'el camisa', 'azula' or 'la azul camisa' does not earn it. It can be earned when the verb is wrong."
+          },
+          {
+            "code": "R1",
+            "marks": 1,
+            "text": "No, with the price: it costs 25 euros (more than 20), OR you are 5 euros short. 'No, it is too expensive' or 'I do not have enough' without 25 or 5 is not enough. A wrong price does not earn it. 'No, it is 25' is enough."
+          }
+        ],
+        "practice": {
+          "text": "Write the number 'quince' in figures.",
+          "accepted": [
+            "15"
+          ]
+        },
+        "oak": null
+      },
+      {
+        "id": "q5",
+        "number": 5,
+        "title": "A day in Málaga",
+        "text": "Translate into Spanish: 'On Saturday I went to Málaga and I ate paella.' Then explain why you use comí here and not como.",
+        "topic": "a trip in the past",
+        "marks": 3,
+        "answer": "El sábado fui a Málaga y comí paella. The eating is in the past; como is the present (I eat).",
+        "worked": [
+          "'On Saturday' is 'el sábado'.",
+          "'I went' is 'fui' and 'I ate' is 'comí'.",
+          "It already happened, so the verb is in the past."
+        ],
+        "scheme": [
+          {
+            "code": "V1",
+            "marks": 1,
+            "text": "Both verbs: 'fui' AND 'comí'. The accent on comí matters. 'fue', 'comió', 'voy', 'como' or 'comer' does not earn it."
+          },
+          {
+            "code": "D1",
+            "marks": 1,
+            "text": "The rest: 'el sábado' (accent needed), 'a Málaga' and 'paella'. All must be right. Another day does not earn it. The accent on Málaga does not matter. It can be earned when a verb is wrong."
+          },
+          {
+            "code": "R1",
+            "marks": 1,
+            "text": "It is in the past or already happened, OR como is the present (I eat). 'It is a different tense' or 'because of when it was' is not enough. The two tenses the wrong way round do not earn it."
+          }
+        ],
+        "practice": {
+          "text": "What is the Spanish for 'I went'? One word.",
+          "accepted": [
+            "fui"
+          ]
+        },
+        "oak": null
+      },
+      {
+        "id": "q6",
+        "number": 6,
+        "title": "Nerea's plans",
+        "text": "Nerea writes: «Quiero ser enfermera porque me gusta ayudar a la gente. Mi hermano tiene veinte años y es bombero.» In English, say what job she wants and why, and her brother's age and job. Then write in Spanish 'I am going to be a doctor' and explain why Spanish has no word for 'a' here.",
+        "topic": "jobs and the future",
+        "marks": 6,
+        "answer": "She wants to be a nurse because she likes helping people. Her brother is 20 and a firefighter. Voy a ser médico. Spanish leaves out un/una before a job after ser.",
+        "worked": [
+          "Enfermera is a nurse; she likes helping people.",
+          "Veinte is 20; bombero is a firefighter.",
+          "'I am going to be' is 'voy a ser'.",
+          "A doctor is 'médico' or 'médica'.",
+          "After ser, a job has no un or una."
+        ],
+        "scheme": [
+          {
+            "code": "J1",
+            "marks": 1,
+            "text": "Nerea wants to be a nurse."
+          },
+          {
+            "code": "W1",
+            "marks": 1,
+            "text": "Because she likes helping people. 'She likes helping' or 'she likes people' or 'helping with things' is not enough."
+          },
+          {
+            "code": "B1",
+            "marks": 1,
+            "text": "Her brother is 20 AND is a firefighter (fireman). Both are needed."
+          },
+          {
+            "code": "V1",
+            "marks": 1,
+            "text": "'Voy a ser' (or 'Yo voy a ser'). 'va a ser', 'voy ser', 'voy a soy' or 'voy a estar' does not earn it. This mark is for the verb only."
+          },
+          {
+            "code": "D1",
+            "marks": 1,
+            "text": "'médico', 'médica', 'doctor' or 'doctora' with no 'un' or 'una'. The accent on médico/médica matters. It can be earned when the verb before it is wrong."
+          },
+          {
+            "code": "R1",
+            "marks": 1,
+            "text": "Spanish does not use un/una before a job (after ser). 'It is a rule', 'Spanish is different' or 'you do not need it' is not enough: the answer must say that it is because it is a job."
+          }
+        ],
+        "practice": {
+          "text": "What is the English for 'bombero'?",
+          "accepted": [
+            "firefighter",
+            "fireman"
+          ]
+        },
+        "oak": null
+      }
+    ]
+  },
+  "answers": {
+    "q1": {
+      "correct": [
+        "Los sábados juego tenis con Lucía. Tocar is for instruments.",
+        "Los sábados juego al tenis con Lucía.\nYou use jugar becuase tennis is a sport, its not an insturment.",
+        "Jugar is the one for sports and games (tocar would be like for a guitar).\nLos sábados juego al tenis con mi amiga Lucía. I actually like tennis.",
+        "los sábados con Lucía juego al tenis\nyou cant tocar a match, that word is what you do to a piano. a game needs jugar"
+      ],
+      "wrong": [
+        {
+          "kind": "slip",
+          "text": "Los ¦domingos juego al tenis con Lucía.\nJugar is used for sports.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "slip",
+          "text": "Los sábados juego al tenis con ¦Luisa. because tocar is for insterments",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "swap",
+          "text": "Los sábados juego al tenis con Lucía.\nThis is because ¦tocar is for sports and jugar is for instruments.",
+          "awarded": [
+            "V1",
+            "T1"
+          ]
+        },
+        {
+          "kind": "no_reason",
+          "text": "Los sábados juego al tenis con Lucía. You have to use jugar here, tocar would be wrong.",
+          "awarded": [
+            "V1",
+            "T1"
+          ]
+        },
+        {
+          "kind": "half_answer",
+          "text": "Because tennis is a sport and jugar is the verb for sports. Tocar is only if its an instrument like drums.",
+          "awarded": [
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "Los sábados juego al tenis con Lucía.\nJugar is for ¦that sort of thing and tocar is for the other stuff.",
+          "awarded": [
+            "V1",
+            "T1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "Los sábados ¦juega al tenis con Lucía. Jugar is for sports, tocar is for instruments.",
+          "awarded": [
+            "T1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "Los sábados ¦jugar al tenis con Lucía.\nbecause its that kind of word",
+          "awarded": [
+            "T1"
+          ],
+          "second": "vague"
+        },
+        {
+          "kind": "language",
+          "text": "Los ¦sabados juego al tenis con Lucía. Jugar is for games and sports, not tocar.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "¦En sábados juego al tenis con Lucía.\nJugar is what you use and tocar isnt.",
+          "awarded": [
+            "V1"
+          ],
+          "second": "no_reason"
+        },
+        {
+          "kind": "idea",
+          "text": "Los sábados juego al tenis con Lucía.\nIts jugar because ¦tocar is only for things you do on your own.",
+          "awarded": [
+            "V1",
+            "T1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "¦El sábado juego al tenis con Lucía. Jugar is the verb for doing anything with a friend.",
+          "awarded": [
+            "V1"
+          ],
+          "second": "idea"
+        },
+        {
+          "kind": "idea",
+          "text": "Los sábados juego al tenis con Lucía.\nYou need juego as ¦tocar is only used in the past.",
+          "awarded": [
+            "V1",
+            "T1"
+          ]
+        }
+      ]
+    },
+    "q2": {
+      "correct": [
+        "Burgos. very cold, snowing. tomorrow sun and wind. mañana = tomorrow",
+        "In Burgos today its freezing and snowwing. Tommorow it will be suny and windy. I know because va a means going to.",
+        "Tomorrow is going to be windy but sunny too. Mañana means tomorrow so thats the future. Today in Burgos its snowing and really cold, I'd stay in.",
+        "the town is Burgos where it is snowing and proper cold right now. the next day you get sunshine and a breeze thats windy. the bit 'va a hacer' is like saying its gonna be, so it hasnt happened yet"
+      ],
+      "wrong": [
+        {
+          "kind": "slip",
+          "text": "In ¦Bilbao it is very cold and snowing today. Tomorrow sunny and windy, because mañana means tomorrow.",
+          "awarded": [
+            "M1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "swap",
+          "text": "In Burgos today it is ¦sunny and windy. Tomorrow it will be very cold and snowing. Va a means going to.",
+          "awarded": [
+            "R1"
+          ]
+        },
+        {
+          "kind": "no_reason",
+          "text": "Burgos, its very cold and snowing. Tomorrow will be sunny and windy. It is the future.",
+          "awarded": [
+            "T1",
+            "M1"
+          ]
+        },
+        {
+          "kind": "half_answer",
+          "text": "Burgos is very cold today and it is snowing. I know the next bit is future because mañana is tomorrow.",
+          "awarded": [
+            "T1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "Today in Burgos it is very cold and ¦that white stuff is happening. Tomorrow sun and wind. mañana is tomorow.",
+          "awarded": [
+            "M1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "Burgos, very cold, snowing. Tomorrow is sunny and windy. I know its future from ¦the words it uses at the start.",
+          "awarded": [
+            "T1",
+            "M1"
+          ]
+        },
+        {
+          "kind": "idea",
+          "text": "In Burgos today it is very cold and ¦raining. Tomorrow will be sunny and windy because it says va a, going to.",
+          "awarded": [
+            "M1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "idea",
+          "text": "Burgos is very cold and snowing. Tomorow sunny and windy. You can tell its future because ¦hoy means soon.",
+          "awarded": [
+            "T1",
+            "M1"
+          ]
+        },
+        {
+          "kind": "slip",
+          "text": "In ¦Barcelona it is very cold and snowy. Tomorrow will be sunny. Mañana means tomorrow.",
+          "awarded": [
+            "R1"
+          ],
+          "second": "half_answer"
+        },
+        {
+          "kind": "swap",
+          "text": "today burgos is ¦sunny with wind and tomorrow is snow and very cold. its the future.",
+          "awarded": [],
+          "second": "no_reason"
+        },
+        {
+          "kind": "half_answer",
+          "text": "Burgos, it is snowing and very cold today. Mañana means tomorrow so the second bit hasnt happened.",
+          "awarded": [
+            "T1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "idea",
+          "text": "In Burgos its ¦very hot and snowing. Tomorrow is sunny and windy. It is the future.",
+          "awarded": [
+            "M1"
+          ],
+          "second": "no_reason"
+        },
+        {
+          "kind": "vague",
+          "text": "In Burgos it is ¦that kind of weather with snow today. Tomorrow will be sunny and windy.",
+          "awarded": [
+            "M1"
+          ],
+          "second": "no_reason"
+        }
+      ]
+    },
+    "q3": {
+      "correct": [
+        "Me duele la cabeza. feet are plural",
+        "Me duele la cabeza.\nIts duelen becuase there is two feet so its more then one thing.",
+        "Pies means more than one so you need duelen, cabeza is only one so duele. Me duele la cabeza. Also pies is masculine.",
+        "me duele la cabeza\nyou only got 1 head but the feet are a pair, when lots of bits hurt the verb gets an n on the end"
+      ],
+      "wrong": [
+        {
+          "kind": "swap",
+          "text": "Me duele la cabeza.\nThis is because ¦duelen is for one thing and duele is for more than one.",
+          "awarded": [
+            "V1",
+            "N1"
+          ]
+        },
+        {
+          "kind": "no_reason",
+          "text": "Me duele la cabeza. For the feet you have to change it to duelen.",
+          "awarded": [
+            "V1",
+            "N1"
+          ]
+        },
+        {
+          "kind": "half_answer",
+          "text": "Its duelen because los pies is plural, there is more than one foot hurting. Duele is for one.",
+          "awarded": [
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "Me duele la cabeza. It changes to duelen because of ¦the thing that comes after it.",
+          "awarded": [
+            "V1",
+            "N1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "Me ¦duelen la cabeza.\nDuelen is for the feet because there are two of them.",
+          "awarded": [
+            "N1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "Me ¦duelo la cabeza. Its duelen because pies is plural.",
+          "awarded": [
+            "N1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "Me duele ¦el cabeza. Feet are plural so duelen, one head so duele.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "Me duele ¦mi cabeza. You put duelen because of the feet.",
+          "awarded": [
+            "V1"
+          ],
+          "second": "vague"
+        },
+        {
+          "kind": "idea",
+          "text": "Me duele la cabeza. You say duelen as ¦pies is a masculine word and cabeza is feminine.",
+          "awarded": [
+            "V1",
+            "N1"
+          ]
+        },
+        {
+          "kind": "idea",
+          "text": "Me duele la ¦garganta. Feet are plural so it has to be duelen.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "¦Duele la cabeza. duelen is because it is the past tense.",
+          "awarded": [
+            "N1"
+          ],
+          "second": "idea"
+        },
+        {
+          "kind": "verb_form",
+          "text": "Me ¦duelen la cabeza and the feet one should be duele, because duele is the plural one.",
+          "awarded": [
+            "N1"
+          ],
+          "second": "swap"
+        },
+        {
+          "kind": "idea",
+          "text": "¦Tengo una cabeza. Duelen is more polite than duele.",
+          "awarded": []
+        }
+      ]
+    },
+    "q4": {
+      "correct": [
+        "Quiero comprar la camisa azul. No, its 25.",
+        "Me gustaría comprar la camisa azul.\nNo becuase it is twenty five euros and I only got twenty so I havnt got enuff.",
+        "No I cant. I am 5 euros short. Quisiera comprar la camisa azul. I would have to save up.",
+        "quisiera comprar la camisa azul\nnope, the price is a fiver more than whats in my pocket"
+      ],
+      "wrong": [
+        {
+          "kind": "slip",
+          "text": "Quisiera comprar la camisa azul. No because it is ¦24 euros and I have 20.",
+          "awarded": [
+            "V1",
+            "A1"
+          ]
+        },
+        {
+          "kind": "swap",
+          "text": "Quisiera comprar la camisa azul. Yes, because ¦I have 25 euros and it only costs 20.",
+          "awarded": [
+            "V1",
+            "A1"
+          ]
+        },
+        {
+          "kind": "no_reason",
+          "text": "Me gustaría comprar la camisa azul. No I can't buy it.",
+          "awarded": [
+            "V1",
+            "A1"
+          ]
+        },
+        {
+          "kind": "half_answer",
+          "text": "No, I can't buy it because it costs 25 euros and 20 is not as much as that.",
+          "awarded": [
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "Quiero comprar la camisa azul. No, because it is ¦too much money for what I have got.",
+          "awarded": [
+            "V1",
+            "A1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "¦Quiere comprar la camisa azul. No, it costs 25 euros and I have 20.",
+          "awarded": [
+            "A1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "Me ¦gusta comprar la camisa azul. No, its twenty five euros.",
+          "awarded": [
+            "A1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "Quisiera comprar la camisa ¦azula. No because it costs 25 and I only have 20.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "Quisiera comprar la ¦azul camisa. No, it is to expensive for me.",
+          "awarded": [
+            "V1"
+          ],
+          "second": "vague"
+        },
+        {
+          "kind": "idea",
+          "text": "Quisiera comprar la ¦camiseta azul. No, the price is 25 euros and I have 20.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "idea",
+          "text": "Quiero comprar la camisa azul. Yes I can, ¦veinticinco is 15 so I get 5 back.",
+          "awarded": [
+            "V1",
+            "A1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "Quiero ¦compro la camisa azul. No it is 35 euros and I have 20.",
+          "awarded": [
+            "A1"
+          ],
+          "second": "slip"
+        },
+        {
+          "kind": "language",
+          "text": "Quisiera comprar ¦el camisa azul. Yes because the shirt is 20 and I have 25.",
+          "awarded": [
+            "V1"
+          ],
+          "second": "swap"
+        }
+      ]
+    },
+    "q5": {
+      "correct": [
+        "El sábado fui a Málaga y comí paella. its past",
+        "El sábado fui a Málaga y comí paella.\nYou use comí becuase it allready happend, como would be now.",
+        "como means I eat so thats no good here. El sábado fui a Málaga y comí paella. como can also mean like.",
+        "el sábado fui a Málaga y comí paella\nthe dinner is over and done with, comí is for stuff youve finished doing"
+      ],
+      "wrong": [
+        {
+          "kind": "slip",
+          "text": "El ¦domingo fui a Málaga y comí paella. Comí is the past tense.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "swap",
+          "text": "El sábado fui a Málaga y comí paella.\nBecause ¦comí is the present and como is the past.",
+          "awarded": [
+            "V1",
+            "D1"
+          ]
+        },
+        {
+          "kind": "no_reason",
+          "text": "El sábado fui a Málaga y comí paella. Como would be wrong so I put comí.",
+          "awarded": [
+            "V1",
+            "D1"
+          ]
+        },
+        {
+          "kind": "half_answer",
+          "text": "El sábado fui a Málaga.\nIts comí because the eating already happened.",
+          "awarded": [
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "El sábado fui a Málaga y comí paella. You use comí because of ¦when the thing was.",
+          "awarded": [
+            "V1",
+            "D1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "El sábado ¦fue a Málaga y comió paella. It is in the past so not como.",
+          "awarded": [
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "El sábado fui a Málaga y ¦comer paella. comí is for the past.",
+          "awarded": [
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "El ¦sabado fui a Málaga y comí paella. Como means I eat, which is now.",
+          "awarded": [
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "El sábado fui a Málaga y ¦comi paella. Its a diffrent tense.",
+          "awarded": [
+            "D1"
+          ],
+          "second": "vague"
+        },
+        {
+          "kind": "idea",
+          "text": "El sábado fui a Málaga y comí paella. Comí is used ¦when you really liked the food.",
+          "awarded": [
+            "V1",
+            "D1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "El sábado ¦voy a Málaga y como paella. You would use comí if it was going to happen.",
+          "awarded": [
+            "D1"
+          ],
+          "second": "idea"
+        },
+        {
+          "kind": "slip",
+          "text": "El ¦viernes fui a Málaga y comí paella. como is past and comí is now.",
+          "awarded": [
+            "V1"
+          ],
+          "second": "swap"
+        },
+        {
+          "kind": "verb_form",
+          "text": "El sábado fui a Málaga y ¦como paella, because como is for the past and comí is for today.",
+          "awarded": [
+            "D1"
+          ],
+          "second": "swap"
+        },
+        {
+          "kind": "idea",
+          "text": "El sábado fui a Málaga y comí paella. You use comí because ¦paella is a feminine word.",
+          "awarded": [
+            "V1",
+            "D1"
+          ]
+        }
+      ]
+    },
+    "q6": {
+      "correct": [
+        "Nurse, she likes helping people. He is 20, firefighter. Voy a ser médico. No 'a' because its a job.",
+        "She wants to be a nurs becuase she likes to help poeple. Her brothor is twenty and he is a fireman.\nVoy a ser médica.\nIn spanish you dont put un or una infront of jobs.",
+        "Voy a ser doctor. There is no un because it is a job after ser.\nHer brother puts out fires as his job (firefighter) and he is 20. She wants to be a nurse, she enjoys helping people. Bombero sounds funny.",
+        "Nerea hopes to work as a nurse as she enjoys giving people a hand. Her bro is a 20 year old who works for the fire brigade as a fire fighter.\nvoy a ser médico\nwhen you say what somebodys work is, spanish just says the work with nothing in front"
+      ],
+      "wrong": [
+        {
+          "kind": "slip",
+          "text": "She wants to be a nurse because she likes helping people. Her brother is ¦12 and a firefighter.\nVoy a ser médico. Jobs don't have un or una in front.",
+          "awarded": [
+            "J1",
+            "W1",
+            "V1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "swap",
+          "text": "Nerea wants to be a ¦firefighter because she likes helping people. Her brother is 20 and a nurse.\nVoy a ser médico. You leave out un before a job.",
+          "awarded": [
+            "W1",
+            "V1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "no_reason",
+          "text": "She wants to be a nurse. Her brother is 20 and is a firefighter.\nVoy a ser médica. In Spanish you don't put una before a job.",
+          "awarded": [
+            "J1",
+            "B1",
+            "V1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "no_reason",
+          "text": "She wants to be a nurse because she likes helping people, and her brother is a firefighter aged 20.\nVoy a ser médico. There is no word for a in it.",
+          "awarded": [
+            "J1",
+            "W1",
+            "B1",
+            "V1",
+            "D1"
+          ]
+        },
+        {
+          "kind": "half_answer",
+          "text": "Nurse, because she likes helping people.\nVoy a ser médico. Spanish doesnt use un with jobs.",
+          "awarded": [
+            "J1",
+            "W1",
+            "V1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "She wants to be a nurse as she likes helping ¦with things. Her brother is 20 and a firefighter.\nVoy a ser doctora. No una because it is a job.",
+          "awarded": [
+            "J1",
+            "B1",
+            "V1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "vague",
+          "text": "She wants to be a nurse, she likes helping people. Brother is 20, firefighter.\nVoy a ser médico. You dont need it because ¦thats just how that sort of word goes.",
+          "awarded": [
+            "J1",
+            "W1",
+            "B1",
+            "V1",
+            "D1"
+          ]
+        },
+        {
+          "kind": "verb_form",
+          "text": "She wants to be a nurse because she likes helping people. Her brother is 20 and fights fires, he's a fireman.\n¦Va a ser médico. Jobs have no un in Spanish.",
+          "awarded": [
+            "J1",
+            "W1",
+            "B1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "Nurse because she likes to help people. Her brother is 20 and a firefighter.\nVoy a ser ¦medico. No un because its a job.",
+          "awarded": [
+            "J1",
+            "W1",
+            "B1",
+            "V1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "language",
+          "text": "She would like to be a nurse, she likes helping people. Her brother is 20, a firefighter.\nVoy a ser ¦un médico. Spanish is just diffrent.",
+          "awarded": [
+            "J1",
+            "W1",
+            "B1",
+            "V1"
+          ],
+          "second": "no_reason"
+        },
+        {
+          "kind": "idea",
+          "text": "She wants to be a nurse because she likes helping people. Her brother is 20 and he ¦works with bombs.\nVoy a ser médico. You miss out un for jobs.",
+          "awarded": [
+            "J1",
+            "W1",
+            "V1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "kind": "idea",
+          "text": "She wants to be a nurse to help people because she likes it. Her brother is 20, a firefighter.\nVoy a ser médico. There is no 'a' because ¦médico already has the a inside the word.",
+          "awarded": [
+            "J1",
+            "W1",
+            "B1",
+            "V1",
+            "D1"
+          ]
+        },
+        {
+          "kind": "slip",
+          "text": "She wants to be a nurse because she likes helping people. Her brother is ¦30 and a firefighter.\nVoy a soy médico. Jobs dont take un.",
+          "awarded": [
+            "J1",
+            "W1",
+            "D1",
+            "R1"
+          ],
+          "second": "verb_form"
+        },
+        {
+          "kind": "verb_form",
+          "text": "She wants to be a nurse as she likes helping people. Her brother is 20 and a firefighter.\nVoy ¦estar un médico. You dont put a because its a job.",
+          "awarded": [
+            "J1",
+            "W1",
+            "B1",
+            "R1"
+          ],
+          "second": "language"
+        }
+      ]
+    }
+  }
+}

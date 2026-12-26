@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, expect, it } from 'vitest';
-import { go, href, hrefIn, isTen } from './route';
+import { go, href, hrefIn, isTen, tenLabel, tenName, tenParts } from './route';
 
 afterEach(() => { window.location.hash = ''; });
 
@@ -19,5 +19,9 @@ it('keeps links inside one of the ten subjects', () => {
   expect(href('teacher', 'questions')).toBe('#/ten/religious-studies/teacher/questions');
   expect(hrefIn('ten/french', 'pupil', 'c02', 'homework')).toBe('#/ten/french/pupil/c02/homework');
   expect(isTen('patterns')).toBe(false);
+  expect(tenParts('religious-studies-3')).toEqual({ subject: 'religious-studies', homework: 3 });
+  expect(tenParts('french-4')).toBeNull();
+  expect(tenLabel('french')).toBe('French, homework 1');
+  expect(tenName('spanish', 2)).toBe('spanish-2');
   expect(isTen('toString')).toBe(false);
 });

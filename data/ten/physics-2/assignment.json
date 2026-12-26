@@ -1,0 +1,269 @@
+{
+ "id": "ten-physics-2",
+ "title": "Homework 2: Pressure, moments, circuits and light",
+ "class_name": "9T Physics",
+ "teacher": "Mr Cole",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Crate on floor",
+   "text": "A crate weighs 600 N. It stands on a face with an area of 2 square metres. Calculate the pressure on the floor and give its unit. The crate is then turned onto a face with a smaller area. Say what happens to the pressure, and why.",
+   "topic": "pressure",
+   "marks": 3,
+   "answer": "300 Pa. The pressure increases because the same weight acts on a smaller area.",
+   "worked": [
+    "Pressure = force ÷ area.",
+    "600 ÷ 2 = 300.",
+    "The unit is N/m², also called the pascal (Pa).",
+    "The same force now acts on less area, so the pressure increases."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "300. The number alone earns this, whatever unit follows it."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "A correct unit: N/m², N per square metre, pascals or Pa. N alone, N/m and N m are not enough. The unit earns this even if the number is wrong."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "Says the pressure increases AND why: the same weight or force acts on (is spread over) less area, or is more concentrated, or the force is now divided by a smaller number. 'Because the area is smaller' alone only repeats the question and is not enough. 'It changes' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A force of 100 N acts on an area of 4 square metres. What is the pressure in pascals?",
+    "accepted": [
+     "25",
+     "25 Pa"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Seesaw moments",
+   "text": "Priya weighs 400 N and sits 1.5 m from the pivot of a seesaw. Calculate the moment Priya makes and give its unit. Sam weighs 500 N and sits on the other side. To balance, must Sam sit nearer to the pivot than Priya, or further away? Explain your answer.",
+   "topic": "moments",
+   "marks": 3,
+   "answer": "600 N m. Sam must sit nearer, because a bigger force needs a smaller distance to make the same moment.",
+   "worked": [
+    "Moment = force × distance from the pivot.",
+    "400 × 1.5 = 600 N m.",
+    "Sam must also make 600 N m.",
+    "600 ÷ 500 = 1.2 m, so Sam sits nearer."
+   ],
+   "scheme": [
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "600. The number alone earns this."
+    },
+    {
+     "code": "B2",
+     "marks": 1,
+     "text": "The unit N m, Nm or newton metres. N/m, N and J are not enough. The unit earns this even if the number is wrong."
+    },
+    {
+     "code": "B3",
+     "marks": 1,
+     "text": "Says nearer AND why: Sam's bigger force needs a smaller distance to make the same (equal) moment, or works out 1.2 m (600 ÷ 500, or from their own moment: follow-through is allowed). 'Because Sam is heavier' alone is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A force of 20 N acts 3 m from a pivot. What is the moment in newton metres?",
+    "accepted": [
+     "60",
+     "60 Nm",
+     "60 N m"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "Rock on Moon",
+   "text": "A rock has a mass of 5 kg on Earth. It is taken to the Moon, where the gravitational field strength is 1.6 N/kg. Give the mass of the rock on the Moon and its weight on the Moon, each with a unit. One of these is different from its value on Earth. Explain why.",
+   "topic": "gravity, mass and weight",
+   "marks": 3,
+   "answer": "Mass 5 kg, weight 8 N. Weight is different because the Moon's gravity is weaker.",
+   "worked": [
+    "Mass is the amount of matter, so it stays 5 kg.",
+    "Weight = mass × gravitational field strength.",
+    "5 × 1.6 = 8 N.",
+    "The Moon's field strength is smaller than Earth's, so the weight is smaller."
+   ],
+   "scheme": [
+    {
+     "code": "C1",
+     "marks": 1,
+     "text": "Mass on the Moon is 5 kg. Number and unit are both needed."
+    },
+    {
+     "code": "C2",
+     "marks": 1,
+     "text": "Weight on the Moon is 8 N. Number and unit (N or newtons) are both needed."
+    },
+    {
+     "code": "C3",
+     "marks": 1,
+     "text": "Says the weight is different because gravity (the gravitational field strength, or the pull on each kilogram) is weaker or smaller on the Moon. 'Gravity is different' without saying weaker or smaller, or 'because it is on the Moon', is not enough. Saying there is no gravity does not earn this."
+    }
+   ],
+   "practice": {
+    "text": "What is the weight in newtons of a 3 kg bag where the field strength is 10 N/kg?",
+    "accepted": [
+     "30",
+     "30 N"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "Heating a pan",
+   "text": "A metal pan of water is heated from below. Name the main way that energy passes through the metal base, and the main way that it spreads through the water. Explain why the warm water at the bottom rises.",
+   "topic": "conduction and convection",
+   "marks": 3,
+   "answer": "Conduction through the base, convection in the water. The warm water expands, becomes less dense and rises.",
+   "worked": [
+    "Energy passes through solid metal by conduction.",
+    "It spreads through the water by convection.",
+    "Warm water expands, so it is less dense than the cooler water and rises."
+   ],
+   "scheme": [
+    {
+     "code": "D1",
+     "marks": 1,
+     "text": "Conduction for the metal base."
+    },
+    {
+     "code": "D2",
+     "marks": 1,
+     "text": "Convection for the water."
+    },
+    {
+     "code": "D3",
+     "marks": 1,
+     "text": "The warm water is less dense than the cooler water (or it expands / its particles spread further apart, so the same volume is lighter). 'Heat rises', 'it gets lighter' alone, and 'the particles get bigger or expand' are not enough."
+    }
+   ],
+   "practice": {
+    "text": "Which way of transferring energy needs no particles at all?",
+    "accepted": [
+     "radiation",
+     "infrared",
+     "infrared radiation"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "Two lamps",
+   "text": "Two identical lamps are joined to a battery, first in series and then in parallel. In which circuit is each lamp brighter? Give a reason. Then say what happens to the other lamp in each circuit if one lamp breaks.",
+   "topic": "series and parallel circuits",
+   "marks": 3,
+   "answer": "Parallel, as each lamp gets the full battery voltage. In series the other lamp goes out; in parallel it stays on.",
+   "worked": [
+    "In parallel each lamp is across the battery, so gets its full voltage.",
+    "In series the two lamps share the voltage.",
+    "A break in series stops the current everywhere.",
+    "In parallel the other branch is still complete."
+   ],
+   "scheme": [
+    {
+     "code": "E1",
+     "marks": 1,
+     "text": "Each lamp is brighter in the parallel circuit."
+    },
+    {
+     "code": "E2",
+     "marks": 1,
+     "text": "Reason: in parallel each lamp gets the full battery voltage (potential difference), or in series the voltage is shared; or more current flows through each lamp in parallel. 'More electricity', 'more power' or 'more energy' alone is not enough. 'It has its own branch' alone is not enough."
+    },
+    {
+     "code": "E3",
+     "marks": 1,
+     "text": "Both effects: in series the other lamp goes out AND in parallel it stays on."
+    }
+   ],
+   "practice": {
+    "text": "In a series circuit, is the current the same everywhere or different?",
+    "accepted": [
+     "same",
+     "the same"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "Ray through glass",
+   "text": "A ray hits a glass block at 40 degrees to the normal. Give the angle of reflection and the law you used. Some light enters the glass: say which way it bends, and why. It leaves through the opposite side, which is parallel to the first: say which way it bends there, and its angle to the normal outside.",
+   "topic": "reflection and refraction",
+   "marks": 6,
+   "answer": "40 degrees: angle of incidence equals angle of reflection. Entering, it bends towards the normal as it slows down. Leaving, it bends away from the normal, at 40 degrees.",
+   "worked": [
+    "The angle of reflection is 40 degrees.",
+    "The law: the angle of incidence equals the angle of reflection.",
+    "In glass the ray bends towards the normal.",
+    "It does this because light slows down in glass.",
+    "On leaving it bends away from the normal.",
+    "The sides are parallel, so it leaves at 40 degrees to the normal."
+   ],
+   "scheme": [
+    {
+     "code": "F1",
+     "marks": 1,
+     "text": "The angle of reflection is 40 degrees. '40' is enough."
+    },
+    {
+     "code": "F2",
+     "marks": 1,
+     "text": "States the law: angle of incidence = angle of reflection (accept 'angle in equals angle out'). 'It reflects the same way' or 'the law of reflection' by name alone is not enough."
+    },
+    {
+     "code": "F3",
+     "marks": 1,
+     "text": "On entering, it bends towards the normal."
+    },
+    {
+     "code": "F4",
+     "marks": 1,
+     "text": "Because light slows down (travels slower) in glass. 'Glass is denser' alone or 'the speed changes' is not enough."
+    },
+    {
+     "code": "F5",
+     "marks": 1,
+     "text": "On leaving, it bends away from the normal. No follow-through: 'towards' never earns this, even after a wrong answer for entering."
+    },
+    {
+     "code": "F6",
+     "marks": 1,
+     "text": "Outside, it is at 40 degrees to the normal. '40' for this angle is needed; 'parallel to the ray that went in' is also accepted. This earns the mark even after earlier mistakes. 'The same' with no angle or ray named is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Light goes from air into water. Does it speed up or slow down?",
+    "accepted": [
+     "slow down",
+     "slows down",
+     "slows",
+     "slower"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}

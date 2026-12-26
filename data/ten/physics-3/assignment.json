@@ -1,0 +1,265 @@
+{
+ "id": "ten-physics-3",
+ "title": "Homework 3: Physics round-up",
+ "class_name": "9T Physics",
+ "teacher": "Mr Cole",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Scrapyard electromagnet",
+   "text": "A scrapyard crane has an electromagnet with an iron core. Give two ways to make this electromagnet stronger. Then explain why the crane uses an electromagnet and not a permanent magnet.",
+   "topic": "magnets and electromagnets",
+   "marks": 3,
+   "answer": "Increase the current; add more turns to the coil. An electromagnet can be switched off, so it can drop the scrap.",
+   "worked": [
+    "A bigger current gives a stronger magnetic field.",
+    "More turns on the coil also give a stronger field.",
+    "Switching off the current removes the magnetism, so the scrap falls. A permanent magnet cannot be switched off."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Increase the current, or use a higher voltage (potential difference). 'More electricity', 'more power' or 'a bigger battery' is not enough."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "More turns (loops) on the coil, or wind the wire round the core more times. 'A bigger coil', 'more wire', 'longer wire' or 'thicker wire' is not enough. A second or bigger core earns nothing."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "The electromagnet can be switched off, so that it lets go of (drops, releases) the scrap. Both ideas are needed. 'You can control it' or 'you can turn it on and off' with nothing about letting go is not enough. 'It is stronger' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "An electromagnet is switched off. Does its iron core stay a strong magnet: yes or no?",
+    "accepted": [
+     "no"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Echo from wall",
+   "text": "Priya stands 255 m from a tall wall and claps once. She hears the echo 1.5 s later. Calculate the speed of sound, with its unit. Explain why the distance in your calculation is not 255 m.",
+   "topic": "sound and echoes",
+   "marks": 3,
+   "answer": "Distance = 2 x 255 = 510 m, because the sound goes to the wall and back. Speed = 510 / 1.5 = 340 m/s.",
+   "worked": [
+    "The sound travels to the wall and then back to Priya.",
+    "Distance = 2 x 255 = 510 m.",
+    "Speed = distance / time = 510 / 1.5 = 340 m/s."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Doubles the distance (2 x 255 or 510), or halves the time (0.75 s). This can be seen anywhere in the working."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "340 m/s (metres per second). The number and the unit are both needed. No follow through: 170 m/s does not earn it."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "The sound travels to the wall AND back (there and back, both ways, twice the distance to the wall). 'Because it is an echo', 'the sound bounces' or 'it hits the wall' with no journey back is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A sound goes to a cliff 100 m away and back. How many metres does it travel in total?",
+    "accepted": [
+     "200",
+     "200 m",
+     "two hundred"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "Lifting motor",
+   "text": "A motor lifts a box that weighs 200 N straight up through 3 m. This takes 5 s. Calculate the work done on the box, and then the power of the motor. Give the unit of each answer.",
+   "topic": "work and power",
+   "marks": 3,
+   "answer": "Work = 200 x 3 = 600 J. Power = 600 / 5 = 120 W.",
+   "worked": [
+    "Work done = force x distance = 200 x 3 = 600 J.",
+    "Power = work done / time = 600 / 5 = 120 W."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Work done = force x distance, shown as 200 x 3 (a copied or arithmetic error later does not lose this). A correct work answer of 600 also earns it."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Work done = 600 J (joules or Nm). The number and the unit are both needed."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Power = 120 W (watts or J/s), number and unit. Follow through: the pupil's own wrong work value divided by 5, correct and with W or J/s, also earns this mark."
+    }
+   ],
+   "practice": {
+    "text": "A force of 10 N moves a box 4 m. How many joules of work are done?",
+    "accepted": [
+     "40",
+     "40 J",
+     "forty"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "Density and particles",
+   "text": "A piece of metal has a mass of 54 g and a volume of 20 cm³. Calculate its density, with the unit. Then use particles to explain why a gas can be squashed but a solid cannot.",
+   "topic": "states of matter and density",
+   "marks": 3,
+   "answer": "Density = 54 / 20 = 2.7 g/cm³. Gas particles are far apart so can be pushed closer; solid particles are already touching.",
+   "worked": [
+    "Density = mass / volume = 54 / 20 = 2.7 g/cm³.",
+    "In a gas the particles are far apart, so there is space to push them closer.",
+    "In a solid the particles already touch, so they cannot move closer."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "2.7 g/cm³ (grams per cubic centimetre). The number and the unit are both needed. g/cm, g/cm² or no unit is not enough."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Gas: the particles are far apart (spread out, big gaps between them), so they can be pushed closer. The answer must be about particles (molecules, atoms). 'A gas has more space' or 'gas particles move around' is not enough."
+    },
+    {
+     "code": "R2",
+     "marks": 1,
+     "text": "Solid: the particles are already touching or packed closely together, so they cannot be pushed closer. 'A solid is hard', 'dense', 'strong' or 'the particles cannot move' or 'have strong bonds' alone is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A block has a mass of 30 g and a volume of 10 cm³. What is its density in g/cm³?",
+    "accepted": [
+     "3",
+     "3 g/cm³",
+     "3 g/cm3",
+     "three"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "Summer in England",
+   "text": "Explain why England is warmer in June than in December. Then say how long the Earth takes to orbit the Sun once, and how long it takes to spin once on its axis.",
+   "topic": "the Solar System and seasons",
+   "marks": 3,
+   "answer": "In June England is tilted towards the Sun, so sunlight is more direct and days are longer. Orbit: 1 year. Spin: 1 day.",
+   "worked": [
+    "The Earth's axis is tilted.",
+    "In June the northern hemisphere leans towards the Sun.",
+    "Sunlight hits England more directly and the days are longer, so it gets warmer.",
+    "One orbit takes 1 year (365 days). One spin takes 1 day (24 hours)."
+   ],
+   "scheme": [
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "In June England (the northern hemisphere, our half) is tilted towards the Sun. 'The Earth is tilted' with no direction is not enough. Not given if the answer says that being nearer to the Sun makes June warmer."
+    },
+    {
+     "code": "R2",
+     "marks": 1,
+     "text": "So the sunlight is more direct (hits at a steeper angle, is spread over a smaller area), or the days are longer / there are more hours of sunlight. 'More sun', 'more heat' or 'stronger sun' alone is not enough."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "BOTH times correct: orbit 1 year (365 or 365.25 days, 12 months) and spin 1 day (24 hours)."
+    }
+   ],
+   "practice": {
+    "text": "About how many hours does the Earth take to spin once on its axis?",
+    "accepted": [
+     "24",
+     "24 hours",
+     "twenty four",
+     "twenty-four"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "Wind or gas",
+   "text": "A village must choose wind turbines or a gas power station. Say which uses a renewable resource, and what renewable means. Give one way that wind is better than gas for the climate, and explain why this matters. Give one disadvantage of wind, and explain what it means for the village.",
+   "topic": "energy resources",
+   "marks": 6,
+   "answer": "Wind is renewable: it will not run out. It gives out no carbon dioxide, which causes global warming. The wind does not always blow, so the village may have no electricity then.",
+   "worked": [
+    "Wind is the renewable resource.",
+    "Renewable means it will not run out, because it is replaced as fast as it is used.",
+    "Wind turbines release no carbon dioxide when they generate electricity.",
+    "Carbon dioxide is a greenhouse gas that causes global warming.",
+    "The wind does not always blow.",
+    "So at calm times the village may not have enough electricity."
+   ],
+   "scheme": [
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Wind is the renewable one."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Renewable means it will not run out, or it is replaced as fast as it is used. 'Can be used again', 'reusable', 'recyclable', 'natural' or 'clean' is not enough."
+    },
+    {
+     "code": "A2",
+     "marks": 1,
+     "text": "Wind gives out no (or much less) carbon dioxide or greenhouse gas when making electricity. 'No pollution', 'no fumes', 'eco friendly' or 'better for the environment' is not enough. Carbon monoxide is wrong."
+    },
+    {
+     "code": "R2",
+     "marks": 1,
+     "text": "Carbon dioxide or greenhouse gases cause global warming / climate change (or trap heat in the atmosphere). The answer must name the gas or greenhouse gases and link to this. 'Pollution causes global warming' or harm to the ozone layer is not enough."
+    },
+    {
+     "code": "A3",
+     "marks": 1,
+     "text": "A real disadvantage of wind: the wind does not always blow (unreliable, depends on the weather), or noise, spoils the view, harms birds, needs a lot of land, costs a lot to build. 'It is not as good' is not enough."
+    },
+    {
+     "code": "R3",
+     "marks": 1,
+     "text": "A matching effect on the village: e.g. no (or not enough) electricity on calm days; noise disturbs people who live there; the view is spoilt for people or visitors; the village has to pay more. Restating the disadvantage with no effect is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Is natural gas a renewable resource: yes or no?",
+    "accepted": [
+     "no"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}
