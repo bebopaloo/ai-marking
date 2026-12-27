@@ -96,3 +96,7 @@ Two sources appear only in the earlier versions:
 
 - The topics of the first two homeworks follow units by [Oak National Academy](https://www.thenational.academy/), under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - One test used [MAP – Charting Student Math Misunderstandings](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings) (Kaggle, 2025), with data from Eedi, under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This repository holds none of its texts.
+
+## Copyright
+
+Copyright © 2026 Tim Closs. This repository has no licence yet, so please ask before you use the work. The fonts keep their own licence.
