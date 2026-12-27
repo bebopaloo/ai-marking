@@ -10,7 +10,7 @@ from marking.contracts import (
     PupilAnswer,
     Tidiness,
 )
-from marking.results import build_results
+from marking.results import build_results, load_runs
 from marking.tidy import EXAMPLE
 
 ASSIGNMENT = Assignment.model_validate_json((folder("maths") / "assignment.json").read_bytes())
@@ -139,6 +139,20 @@ def test_a_missing_paper_is_an_error():
     del run["c02"]
     with pytest.raises(ValueError, match="c02"):
         build(run)
+
+
+def test_runs_that_the_app_cannot_use_are_an_error(tmp_path):
+    with pytest.raises(ValueError, match="no marking runs"):
+        build()
+    with pytest.raises(ValueError, match="No run folders"):
+        load_runs(tmp_path)
+    short, high = make_run(), make_run()
+    short["c01"].answers.pop()
+    with pytest.raises(ValueError, match="Run 1 has no answer for c01 q6"):
+        build(short)
+    change(high, "c01", "q1", marks=9)
+    with pytest.raises(ValueError, match="Run 1 gives 9 marks to c01 q1"):
+        build(high)
 
 
 def test_a_messy_paper_is_suggested_for_a_rewrite_and_gives_no_sample():

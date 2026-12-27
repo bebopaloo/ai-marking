@@ -11,7 +11,7 @@ export function HandBackScreen({ paper, place }: { paper: HandBack & { pupil: Pu
   const { pupil, reason } = paper;
   const choice = model.choice(pupil.id);
   const { group, subject } = parts(model.name);
-  const pages = model.questions.map((q) => ({ q, answer: model.answer(pupil.id, q.id) })).filter(({ answer }) => answer.crop && answer.transcription.length > 0);
+  const pages = model.questions.map((q) => ({ q, answer: model.answer(pupil.id, q.id) })).filter(({ answer }) => answer.transcription.length > 0);
   const choose = (next: 'rewrite' | 'mark') => {
     handBack(pupil.id, next);
     if (!model.session.released) window.location.hash = nextHref(model.with({ handBacks: { ...model.session.handBacks, [pupil.id]: next } }));

@@ -126,6 +126,11 @@ export class ClassView {
   classTotal(homeworks: ClassHomework[]): Total {
     return this.pupils.map((p) => this.total(p.id, homeworks)).reduce((n, t) => ({ marks: n.marks + t.marks, of: n.of + t.of }), { marks: 0, of: 0 });
   }
+  /** The pupils, lowest share of the marks first. */
+  lowestFirst(homeworks: ClassHomework[]) {
+    const share = (id: string) => percent(this.total(id, homeworks)) ?? 0;
+    return [...this.pupils].sort((a, b) => share(a.id) - share(b.id));
+  }
   /** The kinds of mistake in these homeworks, most common first, with the pupils who make each one. */
   mistakes(homeworks: ClassHomework[]) {
     const found = new Map<string, Map<string, Cell[]>>();

@@ -29,7 +29,7 @@ cd web && pnpm install
 pnpm dev
 ```
 
-`./check.sh` runs every check. `./package.sh` runs the checks, builds the paper and the app, and checks the folder `dist/` for things that must not be public.
+`./check.sh` runs every check. It fails if the tests run less than 90% of a file, counted in lines and branches. The Python numbers go to `coverage/report.txt`. The report for the app is `web/coverage/report/index.html`, and only the browser tests count there. `./package.sh` runs the checks, builds the paper and the app, and checks the folder `dist/` for things that must not be public.
 
 ## What is where
 

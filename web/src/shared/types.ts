@@ -17,13 +17,13 @@ export interface Box { x: number; y: number; w: number; h: number }
 export interface ResultAnswer {
   pupil_id: string; question_id: string; run_marks: number[]; suggested_marks: number;
   flag: { reason: FlagReason; detail: string } | null; sample: boolean; extra_sample: boolean;
-  transcription: string[]; theme: Theme | null; error_line: number | null; feedback: Feedback; crop: string | null; line_boxes: Box[];
+  transcription: string[]; theme: Theme | null; error_line: number | null; feedback: Feedback; crop: string; line_boxes: Box[];
   run_awarded?: string[][]; evidence?: { code: string; line: number }[];
 }
 export interface Summary { did_well: string; work_on: string; pattern: { text: string; question_ids: string[] } | null }
 export interface HandBack { reason: string }
 export interface PupilResult { pupil: Pupil; summary: Summary; hand_back?: HandBack | null }
-export interface TidyExample { question: string; lines: string[]; tips: string[]; image: string | null }
+export interface TidyExample { question: string; lines: string[]; tips: string[]; image: string }
 export interface Results {
   assignment: Assignment; themes: { code: Theme; name: string; plan: string }[]; pupils: PupilResult[]; answers: ResultAnswer[];
   meta: { model: string; runs: number; source: string };

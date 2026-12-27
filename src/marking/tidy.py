@@ -33,7 +33,7 @@ EXAMPLE = TidyExample(
     question="A box has a mass of 6 kg. Gravity is 10 N/kg. Find its weight.",
     lines=["weight = mass × gravity", "= 6 × 10", "= 60 N"],
     tips=TIPS,
-    image="tidy-EXAMPLE.webp",
+    image="tidy-example.webp",
 )
 
 
@@ -69,7 +69,7 @@ def draw(out: Path) -> None:
 
 def main() -> None:
     draw(APP)
-    dump(DATA / "tidy-EXAMPLE.json", EXAMPLE.model_dump(mode="json"))
+    dump(DATA / "tidy-example.json", EXAMPLE.model_dump(mode="json"))
 
 
 if __name__ == "__main__":

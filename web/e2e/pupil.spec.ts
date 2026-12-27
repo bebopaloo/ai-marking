@@ -1,5 +1,5 @@
 import { expect } from '@playwright/test';
-import { homework, open, test } from './app';
+import { classes, homework, open, test, title } from './app';
 
 const NAME = 'french-2', results = homework(NAME);
 const { questions } = results.assignment;
@@ -27,4 +27,20 @@ test('the pupil screens never show a correct answer, a mark scheme or a note for
       for (const secret of [q.answer, ...q.scheme.map((s) => s.text), results.pupils.find((p) => p.pupil.id === pupil.id)!.pattern]) if (secret) expect(text).not.toContain(secret);
     }
   }
+});
+
+test('a pupil with no marks yet reads that the teacher still checks the work', async ({ page }) => {
+  const pupil = classes['9S'].pupils[0]!, { teacher } = homework('french-4').assignment;
+  await open(page, `pupil/${pupil.id}`);
+  await page.getByRole('link', { name: 'French' }).first().click();
+  await expect(title(page)).toContainText('French feedback');
+  await expect(page.getByText(`${teacher} is still checking this homework.`)).toBeVisible();
+  await expect(page.getByText('You will see your marks and feedback here when your teacher releases them.')).toBeVisible();
+  await expect(page.getByRole('region', { name: 'My answers' })).toHaveCount(0);
+});
+
+test('an empty practice answer gets a request to type first', async ({ page }) => {
+  await open(page, 'pupil/c01/french');
+  await page.getByRole('button', { name: 'Check' }).click();
+  await expect(page.getByText('Type your answer first.')).toBeVisible();
 });

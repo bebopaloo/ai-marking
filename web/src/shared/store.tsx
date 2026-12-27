@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type Context, type ReactNode } from 'react';
 import { checkPractice, ClassModel, ClassView, keyOf, sessionOf, type Saved, type Session } from './model';
 import { groupOf } from './route';
 import type { ClassData, Feedback, Group, PupilText, ResultAnswer, Results } from './types';
@@ -18,6 +18,11 @@ interface AppStore {
   reset: () => void;
 }
 const AppCtx = createContext<AppStore | null>(null);
+function useStore<T>(context: Context<T | null>): T {
+  const store = useContext(context);
+  if (!store) throw new Error('This part of the app needs its provider');
+  return store;
+}
 
 export function AppProvider({ classes, initial, children }: { classes: Record<Group, ClassData>; initial?: Saved; children: ReactNode }) {
   const [saved, setSaved] = useState<Saved>(() => initial ?? load());
@@ -35,7 +40,7 @@ export function AppProvider({ classes, initial, children }: { classes: Record<Gr
   }, [classes, saved, update]);
   return <AppCtx value={store}>{children}</AppCtx>;
 }
-export const useApp = () => { const s = useContext(AppCtx); if (!s) throw new Error('useApp needs an AppProvider'); return s; };
+export const useApp = () => useStore(AppCtx);
 
 // Each homework file loads once, when a screen needs it.
 const files = new Map<string, Promise<Results>>();
@@ -103,4 +108,4 @@ export function HomeworkProvider({ model, children }: { model: ClassModel; child
   }, [model, change]);
   return <HomeworkCtx value={store}>{children}</HomeworkCtx>;
 }
-export const useHomework = () => { const s = useContext(HomeworkCtx); if (!s) throw new Error('useHomework needs a HomeworkProvider'); return s; };
+export const useHomework = () => useStore(HomeworkCtx);

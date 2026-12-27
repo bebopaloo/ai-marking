@@ -7,7 +7,7 @@ import { Mistakes } from './Mistakes';
 /** One class in all the subjects. */
 export function ClassScreen({ view }: { view: ClassView }) {
   const all = view.homeworks(), waiting = all.filter((h) => !view.released(h.id));
-  const pupils = [...view.pupils].sort((a, b) => (percent(view.total(a.id, all)) ?? 0) - (percent(view.total(b.id, all)) ?? 0));
+  const pupils = view.lowestFirst(all);
   const patterns = view.pupils.flatMap((p) => p.claims.map((claim) => ({ pupil: p, claim })));
   return (
     <>

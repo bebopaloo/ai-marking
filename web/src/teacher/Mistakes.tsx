@@ -7,7 +7,7 @@ import { count } from './common';
 /** The kinds of mistake in these homeworks. Each one opens a list of pupils. */
 export function Mistakes({ view, homeworks, subject }: { view: ClassView; homeworks: ClassHomework[]; subject?: string }) {
   const [open, setOpen] = useState<string | null>(null);
-  const all = view.mistakes(homeworks), most = all[0]?.answers ?? 1;
+  const all = view.mistakes(homeworks), most = Math.max(...all.map((m) => m.answers));
   return (
     <section aria-labelledby="mistakes">
       <h2 id="mistakes">Kinds of mistake in the class</h2>
