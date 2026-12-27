@@ -216,7 +216,7 @@ def write_answer(
     """Write the pupil's lines between top and bottom. Return the pixel bounds of each line."""
     if not answer.lines:
         return []
-    hand = make_hand(writer.hand, writer.legibility)
+    hand = make_hand(writer.hand, writer.legibility, writer.day)
     line_height = min(MAX_LINE_HEIGHT, (bottom - top) / len(answer.lines))
     height = min(MAX_DIGIT_HEIGHT, line_height * 0.5) * random.Random(writer.hand).uniform(0.9, 1.05)
     ink = pencil_ink(writer.hand) if writer.pencil else hand.ink
@@ -224,6 +224,8 @@ def write_answer(
     for i, text in enumerate(answer.lines):
         # The seed leaves out the legibility, so that a messy page is the same page, written worse.
         seed = f"{writer.hand}:{answer.question_id}:{i}"
+        if writer.day:
+            seed += f":{writer.day}"
         rng = random.Random(seed)
         size = height * rng.uniform(0.96, 1.04)
         indent = rng.uniform(0, 45)

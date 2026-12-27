@@ -140,7 +140,8 @@ class Writer(Model):
 
     pupil_id: str
     hand: str = Field(description="The same text always gives the same handwriting")
-    legibility: int = Field(2, ge=1, le=5, description="1 is very neat and 5 is very messy")
+    legibility: float = Field(2, ge=1, le=5, description="1 is very neat and 5 is very messy")
+    day: str | None = Field(None, description="Another day changes the same handwriting a little")
     pencil: bool = Field(False, description="Faint pencil in place of ink")
     photo: bool = Field(False, description="A crooked phone photo in place of a flat scan")
 
