@@ -135,11 +135,19 @@ uv run python -m marking.ten_subjects results
 uv run python -m marking.habits prepare --jobs <folder> --search homework-2
 ```
 
-An agent follows `PROMPT.md` in each set folder. Then collect the claims and score them. This writes `docs/ten-subjects-report.json` and the file for the app:
+An agent follows `PROMPT.md` in each set folder. Then collect the claims and score them. This writes `docs/ten-subjects-report.json`:
 
 ```sh
 uv run python -m marking.habits collect --jobs <folder> --search homework-2
 uv run python -m marking.habits report
+```
+
+Then an agent counts each proposed habit in the work of the whole class, and code compares the pupil with the others. Do the first two steps for each search. The last step writes `docs/count-habits-report.json` and the two files for the app:
+
+```sh
+uv run python -m marking.count_habits prepare --jobs <folder> --search homework-2
+uv run python -m marking.count_habits collect --jobs <folder> --search homework-2
+uv run python -m marking.count_report
 ```
 
 The second class, 9S, has homework 4 and the searches `new-1` and `new-2`. Some of its patterns have no name in the list, so two judges read the claims. An agent follows `PROMPT.md` in each job folder between the first two steps:

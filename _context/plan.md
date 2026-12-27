@@ -9,6 +9,7 @@ Do not add dates or time estimates.
 - Focus now: marks that follow the scheme, and prescribed patterns that the AI finds in one subject and across ten (see "Fourth build"). The statistical tests of mark-33 to mark-43 are finished.
 - Done (mark-45): homework 2 and 3 for the ten subjects. All three pass rules pass (see "Homework 2 and 3: results").
 - Done (mark-46): a new class with eight new patterns, five with no name in the list. All four pass rules pass (see "A new class with new patterns: results").
+- Done (mark-47): the rule for a claim counts the habit itself, and not the names. All pass rules pass (see "Count the habit itself: results").
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -1105,6 +1106,56 @@ All four pass rules pass.
 - All 11 wrong marks are reading errors. Four went to the teacher. In two of the other seven, the marker read the right answer in place of the pupil's wrong one.
 - A correction of older text: the app and the paper showed the count of names as "cited answers". Both now say what the number is.
 - Data: `docs/new-class-report.json`, `data/ten/habits/judges/`.
+
+### Count the habit itself (mark-47), fixed before the first run
+
+Tim chose: "Fix the rule. Claude counts the habit itself across the class. I test it on both classes' saved marks."
+
+**Why.** The rule compares the pupil with the class by the names in the list. A habit with no name has only a near name, and that name also holds other mistakes.
+So the rule removed a correct claim about c19, and it kept one about c24 for a partly wrong reason.
+
+**The new step.** Claude proposes the habits as before (saved searches, no new run). Then a second Claude job, the counter, reads each answer of the class that has
+a mistake, and says which of the proposed habits it shows. Code then compares the pupil with the class by these counts.
+
+- **What the counter sees:** the question, the mark scheme, the lines as the marker read them, the marks, and the title and text of each proposed habit. Answers and
+  habits have codes that say nothing, in a mixed order. It does not see the pupil, the names of mistakes, who a habit is about, the key or the plan.
+- **What it reads:** every answer with a mistake that no flag sent to the teacher, as in the present rule. Sonnet, one run.
+- **The rule in code:** the same formula, the same limit (4.6) and the same three examples. Only the count changes: answers that show the habit, not names. A claim
+  also needs three cited answers that the counter confirms. The names no longer matter for the rule.
+- **Searches:** `all` and `new-1` count. `run-1`, `homework-2`, `homework-3` and `new-2` show if the result holds with less work or other words.
+- **A second version (`leave-one`)** leaves out the one other pupil who shows the habit most, before it calculates the usual number. Reason: two pupils with the same
+  habit can hide each other. We decide now: the plain version is the new rule. The second one replaces it only if it also passes every pass rule and keeps more
+  claims that the work supports.
+
+**Pass rules:**
+
+1. Class 9S (`new-1`): 8 of 8 planned patterns, also the everyday meaning.
+2. Class 9T: 8 of 8 from all three homeworks (`all`), and at least 7 of 8 from each homework alone.
+3. In `all` and `new-1` together, at most one claim that the rule keeps has no support in the work (by the key for 9T, by the saved evidence judge for 9S).
+4. The counter is right: for the claims about planned patterns, it marks at least 80% of the class's answers that hold that mistake by the key. We also report how many
+   of the answers that it marks hold it by the key. Some kinds overlap, such as `echo` and `no_reason`, so this second number has no limit.
+
+**This is not a fair test of the new rule.** We made the rule because of these results, and we know the key of both classes. It shows if the correction works and if it
+breaks something. Only new work can show more.
+
+### Count the habit itself: results (mark-47)
+
+31 Sonnet counters, one count for each of six searches. All pass rules pass, for both versions. By the choice that we fixed, the app uses `leave-one`.
+
+| | names (old) | plain | `leave-one` (app) |
+|---|---|---|---|
+| 9T, `all`: patterns found | 8 of 8 | 8 of 8 | 8 of 8 |
+| 9T, each homework alone | 8, 8, 8 | 8, 8, 8 | 8, 8, 8 |
+| 9S, `new-1` and `new-2` | 7, 7 | 8, 8 | 8, 8 |
+| Claims with support, `all` and `new-1` | 17 of 17 | 17 of 17 | 20 of 20 |
+| Other pupils with a claim, `all` and `new-1` | 1, 1 | 1, 0 | 2, 2 |
+
+- **c19** (everyday meaning): the old score is 1.8, with 9 names against a usual 6.1. The new score is 16.9, with 7 answers against a usual 0.3.
+- **c24** (the same habit, not planned): plain removes the claim (4.46, and the limit is 4.6), because c19 hides it. `leave-one` keeps it (7.2).
+- **New claims that we did not plan:** c11 loses signs in maths (4 answers), and c21 repeats the point in place of a reason (4 answers). The work supports both.
+- **Counter against the key:** 638 of 683 answers (93%) in `all` and `new-1`. It also marks 135 others.
+- **Margin:** the lowest score of a planned pattern is 7.6 (5.4 before). The highest score of a removed claim is 3.7.
+- **Limit:** we knew both classes before we changed the rule. A fair test needs new patterns in new work.
 
 ## Later
 
