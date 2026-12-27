@@ -5,6 +5,7 @@ Claude also finds patterns in the mistakes of one pupil, in one subject or acros
 
 The app is static: it shows saved marks from real Claude runs.
 
+- The app online: <https://ai-marking.netlify.app>. It can be a little older than this repository.
 - The whitepaper: [docs/whitepaper.pdf](docs/whitepaper.pdf), made from [docs/whitepaper.md](docs/whitepaper.md)
 - The numbers behind it: [docs/report.json](docs/report.json)
 - The plan and the decisions: [_context/plan.md](_context/plan.md)
@@ -20,14 +21,26 @@ The aim is to illustrate a possible solution and a route to build it. It does no
 
 ## Run the app
 
-You need [uv](https://docs.astral.sh/uv/), Node and pnpm.
-The browser tests and the PDF use a Chromium browser that Playwright has already installed.
+You need [Node](https://nodejs.org/) and [pnpm](https://pnpm.io/). The app holds its saved data, so it needs no Python and no API key.
+
+```sh
+git clone https://github.com/bebopaloo/ai-marking.git
+cd ai-marking/web
+pnpm install
+pnpm dev
+```
+
+## Run the checks
+
+You also need [uv](https://docs.astral.sh/uv/) and a Chromium browser from Playwright, for the browser tests and the PDF. Run this once, from the root of the repository:
 
 ```sh
 uv sync
-cd web && pnpm install
-pnpm dev
+uv run python -m marking.classes build
+(cd web && pnpm exec playwright install chromium)
 ```
+
+The second command draws the handwritten pages. They are not in the repository, because code makes them again.
 
 `./check.sh` runs every check. It fails if the tests run less than 90% of a file, counted in lines and branches. The Python numbers go to `coverage/report.txt`. The report for the app is `web/coverage/report/index.html`, and only the browser tests count there. `./package.sh` runs the checks, builds the paper and the app, and checks the folder `dist/` for things that must not be public.
 
@@ -46,7 +59,7 @@ Class 9T has the homeworks 1 to 3: `maths`, `maths-2` and `maths-3`, and the sam
 
 ## Rebuild each step
 
-The saved files are in the repository, so run only the steps that you change. Run them from the root of the repository, in this order.
+The saved files are in the repository, except the page images. So run only the steps that you change. Run them from the root of the repository, in this order.
 For `<folder>`, use a new folder outside the repository, so that no agent is near the answer key.
 
 | Step | Command |
@@ -70,3 +83,16 @@ Code checks the shape of each file that an agent writes, and `collect` stops if 
 1. Write a draft in `data/drafts/`, with the questions, the mark scheme and the answers. Use a present draft as the example.
 2. Check it with `uv run python -m marking.classes check <homework> <file>`.
 3. Run the steps above. The marking instructions do not change.
+
+## The history
+
+The tag `before-cleanup` holds the earlier versions: the first classes, the tests of other approaches and their reports. The final solution does not use them.
+
+## Credits
+
+The questions, the pupils and the handwriting are our own. The fonts Atkinson Hyperlegible and Lexend are used under the [SIL Open Font Licence](https://openfontlicense.org/).
+
+Two sources appear only in the earlier versions:
+
+- The topics of the first two homeworks follow units by [Oak National Academy](https://www.thenational.academy/), under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+- One test used [MAP – Charting Student Math Misunderstandings](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings) (Kaggle, 2025), with data from Eedi, under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This repository holds none of its texts.

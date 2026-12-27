@@ -37,7 +37,7 @@ It illustrates a possible solution and a route to build it. It does not try to p
 9. **Structure:** Python makes the pages, prepares the jobs and compares the marks with the key. A static React app shows the results. No server, no uploads, no live runs.
 10. **Isolation:** no job folder holds the answer key or the planned answers.
 11. **Claude runs:** agents in a Claude Code session. No API key and no API cost. Sonnet marks and finds patterns. Opus checks the keys. No model that costs more than Opus.
-12. **Code:** private and local. No GitHub and no CI. One branch for each task, merged into local `main`.
+12. **Code:** public at https://github.com/bebopaloo/ai-marking. No CI. One branch for each task, merged into local `main`. Ask Tim before each push.
 13. **Whitepaper:** Claude drafts it. Tim rewrites the problem and the route to a product. It describes only the way to the final solution.
 14. **Runs:** fix the design and the pass rules here, and commit them, before a run. Report the result, good or bad.
 

@@ -1,17 +1,45 @@
-.DS_Store
+# Python
 .venv/
-node_modules/
-.worktrees/
-dist/
-coverage/
 __pycache__/
+*.py[cod]
+*.egg-info/
 .pytest_cache/
 .ruff_cache/
+.coverage*
+
+# Web
+node_modules/
 *.tsbuildinfo
 web/test-results/
 web/playwright-report/
-.idea/
+.pnpm-store/
+
+# Built files and reports
+dist/
+coverage/
+*.log
+
+# Secrets and settings of one computer
 .env*
+!.env.example
+*.pem
+*.key
+.netlify/
+.claude/settings.local.json
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Git worktrees
+.worktrees/
 
 # Code makes these pages again: uv run python -m marking.classes build
 data/*/pages/*.png
+
+# Data from Kaggle. Its rules do not let us share it.
+train.csv
+test.csv
