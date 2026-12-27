@@ -1,7 +1,7 @@
-"""Turns docs/whitepaper.md into a web page and a PDF for the app.
+"""Turns docs/whitepaper.md into a web page and a PDF for the app. A copy of the PDF goes beside the Markdown.
 
-The page is one file: the styles, the fonts and the diagram are inside it. A Chromium browser that
-Playwright already installed prints the PDF, so the build downloads nothing.
+The styles, the fonts and the diagram are inside the page. The screenshots are files beside it, in images/.
+A Chromium browser that Playwright already installed prints the PDF, so the build downloads nothing.
 
 Run: uv run python -m marking.paper
 """
@@ -12,6 +12,7 @@ import argparse
 import base64
 import html
 import re
+import shutil
 import subprocess
 from dataclasses import dataclass
 from pathlib import Path
@@ -27,6 +28,8 @@ BROWSERS = Path.home() / "Library" / "Caches" / "ms-playwright"
 
 MERMAID = re.compile(r"^```mermaid\n(.*?)^```\n", re.M | re.S)
 NODE = r"([A-Z])(?:\[([^\]]+)\])?"
+# An image, and the paragraph in italics below it, become a figure with a caption.
+FIGURE = re.compile(r'<p>(<img src="[^"]+" alt="[^"]*" />)</p>\n<p><em>(.*?)</em></p>')
 EDGE = re.compile(rf"^{NODE}\s*(-->|-\.->)\s*{NODE}$")
 
 
@@ -150,6 +153,8 @@ def body(markdown: str) -> str:
     drawing = diagram(blocks[0])
     page = MarkdownIt("commonmark").enable("table").render(MERMAID.sub("DIAGRAM-HERE\n", markdown))
     page = page.replace("<p>DIAGRAM-HERE</p>", drawing)
+    page = FIGURE.sub(r'<figure class="shot">\1<figcaption>\2</figcaption></figure>', page)
+    page = page.replace("<h2>Appendix", '<h2 class="appendix">Appendix')
     page = re.sub(r"<blockquote>\n(?=<p>DRAFT:)", '<blockquote class="draft">\n', page)
 
     def label_cells(table: re.Match[str]) -> str:
@@ -214,6 +219,9 @@ th { background: var(--tint); color: var(--cover-dark); }
 .diagram .edge { fill: none; stroke: var(--cover-dark); stroke-width: 1.5; }
 .diagram .dotted { stroke-dasharray: 3 3; }
 .diagram .head { fill: var(--cover-dark); }
+.shot { margin: 0 0 32px; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.shot figcaption { text-align: left; }
 figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 8px; }
 @media screen and (max-width: 600px) {
   body { font-size: 16px; }
@@ -236,7 +244,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
   p, li { orphans: 3; widows: 3; }
   table { font-size: 9.5pt; }
   th, td { padding: 4px 7px; }
-  table, tr, .diagram, blockquote { break-inside: avoid; }
+  table, tr, figure, blockquote { break-inside: avoid; }
+  .appendix { break-before: page; border-top: 0; margin-top: 0; padding-top: 0; }
+  .shot { margin-bottom: 7mm; }
+  figcaption { font-size: 9pt; line-height: 1.35; }
   p:has(+ table) { break-after: avoid; }
   blockquote { break-after: avoid; }
   .diagram { max-width: 330px; margin: 12px auto; }
@@ -315,12 +326,24 @@ def steady(pdf: bytes) -> bytes:
     return re.sub(rb"node\d{8}", lambda match: names[match[0]], pdf)
 
 
+def copy_images(text: str, folder: Path, out: Path) -> None:
+    """Put the images that the page shows beside it, and no others."""
+    shutil.rmtree(out / "images", ignore_errors=True)
+    for name in re.findall(r'<img src="([^"]+)"', text):
+        if not re.fullmatch(r"images/[\w-]+\.png", name) or not (folder / name).is_file():
+            raise PaperError(f"cannot find this image: {name}")
+        (out / "images").mkdir(exist_ok=True)
+        shutil.copyfile(folder / name, out / name)
+
+
 def build(source: Path = SOURCE, out: Path = OUT) -> None:
     text = page(source.read_text(encoding="utf-8"), font_faces())
     out.mkdir(parents=True, exist_ok=True)
+    copy_images(text, source.parent, out)
     web_page, pdf = out / "whitepaper.html", out / "whitepaper.pdf"
     web_page.write_text(text, encoding="utf-8")
     print_pdf(web_page.resolve(), pdf.resolve())
+    shutil.copyfile(pdf, source.with_suffix(".pdf"))
     print(f"Wrote {web_page.name} and {pdf.name}")
 
 

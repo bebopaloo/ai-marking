@@ -6,7 +6,7 @@ Do not add dates or time estimates.
 ## Now
 
 - The final solution for ten subjects is complete and public (mark-48 and mark-49).
-- Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). It shows the version of mark-49, with the two DRAFT lines in the whitepaper. Local `main` also has the favicon (mark-52) and the new whitepaper (mark-53 to mark-56), which wait for the next upload. The other changes (mark-51) do not change what a visitor sees.
+- Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). It shows the version of mark-49, with the two DRAFT lines in the whitepaper. Local `main` also has the favicon (mark-52) and the new whitepaper (mark-53 to mark-57), which wait for the next upload. The other changes (mark-51) do not change what a visitor sees.
 - **Ask Tim before each upload to Netlify.** To update it, drop `dist/` on the project overview page, and stay on that page until Netlify shows "Published".
   Tim does this step: the folder is 66 MB, and the browser tool of Claude sends at most 10 MB. The `netlify` command can also do it after `netlify login`.
 - The tests run 99% of the Python code, and 98% of the lines and 96% of the branches of the app (mark-51). `check.sh` fails if one file is below 90%.

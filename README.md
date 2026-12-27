@@ -5,7 +5,7 @@ Claude also finds patterns in the mistakes of one pupil, in one subject or acros
 
 The app is static: it shows saved marks from real Claude runs.
 
-- The whitepaper: [docs/whitepaper.md](docs/whitepaper.md)
+- The whitepaper: [docs/whitepaper.pdf](docs/whitepaper.pdf), made from [docs/whitepaper.md](docs/whitepaper.md)
 - The numbers behind it: [docs/report.json](docs/report.json)
 - The plan and the decisions: [_context/plan.md](_context/plan.md)
 
@@ -59,6 +59,7 @@ For `<folder>`, use a new folder outside the repository, so that no agent is nea
 | Count the habits in the class | `uv run python -m marking.count_habits prepare --jobs <folder> --class 9T`, then `collect` |
 | Write the words for the pupils | `uv run python -m marking.pupil_words prepare --jobs <folder>`, then `collect` |
 | Compare with the key, and write the class files | `uv run python -m marking.report` |
+| Take the screenshots for the whitepaper, with the built app on port 4173 | `cd web && node screenshots.mjs` |
 | Build the whitepaper | `uv run python -m marking.paper` |
 
 Between `prepare` and `collect`, a Claude agent works in each job folder. Give it one instruction: read `PROMPT.md` and do what it says.

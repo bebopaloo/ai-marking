@@ -39,6 +39,9 @@ th { background: var(--tint); color: var(--cover-dark); }
 .diagram .edge { fill: none; stroke: var(--cover-dark); stroke-width: 1.5; }
 .diagram .dotted { stroke-dasharray: 3 3; }
 .diagram .head { fill: var(--cover-dark); }
+.shot { margin: 0 0 32px; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.shot figcaption { text-align: left; }
 figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 8px; }
 @media screen and (max-width: 600px) {
   body { font-size: 16px; }
@@ -61,7 +64,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
   p, li { orphans: 3; widows: 3; }
   table { font-size: 9.5pt; }
   th, td { padding: 4px 7px; }
-  table, tr, .diagram, blockquote { break-inside: avoid; }
+  table, tr, figure, blockquote { break-inside: avoid; }
+  .appendix { break-before: page; border-top: 0; margin-top: 0; padding-top: 0; }
+  .shot { margin-bottom: 7mm; }
+  figcaption { font-size: 9pt; line-height: 1.35; }
   p:has(+ table) { break-after: avoid; }
   blockquote { break-after: avoid; }
   .diagram { max-width: 330px; margin: 12px auto; }
@@ -180,7 +186,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <tbody>
 <tr>
 <td data-label="Part">Pipeline</td>
-<td data-label="Tests">212</td>
+<td data-label="Tests">214</td>
 <td data-label="Lines and branches that the tests run">99% (lines and branches together)</td>
 <td data-label="Lowest file">98%</td>
 </tr>
@@ -540,6 +546,18 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>Integration with school systems.</strong> SSO, integration with existing class details and other tracking systems. Any requirement for duplicate data entry will negatively impact teacher adoption.</p>
 <h2>Credits</h2>
 <p>The questions are our own. The handwriting is our own code. The fonts are used under the <a href="https://openfontlicense.org/">SIL Open Font Licence</a>.</p>
+<h2 class="appendix">Appendix: the app in pictures</h2>
+<p>These pictures show the most important screens, first for the teacher and then for the pupil. The app says &quot;homework&quot; where this paper says &quot;assessment&quot;. All the pupils are invented.</p>
+<figure class="shot"><img src="images/01-teacher-class.png" alt="The first screen for a teacher: class 9T in all subjects" /><figcaption><strong>The class in all subjects.</strong> This is the first screen for a teacher. Two assessments wait for a check: one has two flagged answers, and one has an untidy paper. The pupils see nothing from these assessments until the teacher releases them.</figcaption></figure>
+<figure class="shot"><img src="images/02-teacher-class-marks.png" alt="A table of the marks of 12 pupils in ten subjects" /><figcaption><strong>Marks for each pupil and subject.</strong> Each number is a percentage of the marks, and a darker cell is a higher one. The teacher can open any pupil, subject or cell. The small arrow shows that one paper was too untidy to mark, so it is not in the percentage.</figcaption></figure>
+<figure class="shot"><img src="images/03-teacher-class-patterns.png" alt="A list of ten pupils, each with one pattern" /><figcaption><strong>Patterns in the class.</strong> Each row gives one pupil, the habit that the AI found, and the number of answers that show it. It also says if the teacher has shared the pattern with the pupil. Below the list are the most common kinds of mistake in the class.</figcaption></figure>
+<figure class="shot"><img src="images/04-teacher-one-subject.png" alt="A table of every French answer in class 9T, for three assessments" /><figcaption><strong>One subject, with three assessments side by side.</strong> Each cell is one answer in French, with its marks. The orange cells and the blank ones show where the pupils lost marks. The bottom row shows which questions the class found difficult.</figcaption></figure>
+<figure class="shot"><img src="images/05-teacher-check-an-answer.png" alt="A flagged maths answer, with the reason for the flag, the marks and the mark scheme" /><figcaption><strong>The teacher checks a flagged answer.</strong> The AI could not tell if a mark on the page is a dot or a minus sign, so it says this and asks the teacher. The teacher sees the pupil's own writing beside the mark scheme, and chooses the mark. The list on the left holds the flagged answers and the random sample.</figcaption></figure>
+<figure class="shot"><img src="images/06-teacher-untidy-paper.png" alt="A very untidy geography paper, with two choices for the teacher" /><figcaption><strong>An untidy paper.</strong> The AI explains why it cannot mark this page fairly. The teacher asks for a tidier copy, or marks the page as it is. The teacher also sees the exact words that the pupil will read.</figcaption></figure>
+<figure class="shot"><img src="images/07-teacher-pattern.png" alt="A pattern in the work of Callum Reid, with three answers as evidence" /><figcaption><strong>A pattern across subjects.</strong> Callum often says what happens, but not why. The AI found this in 32 answers in all ten subjects, and a usual pupil in the class has about three. The evidence is the pupil's own work, here from maths, physics and chemistry.</figcaption></figure>
+<figure class="shot"><img src="images/08-teacher-share-a-pattern.png" alt="A form where the teacher edits the words before Isaac Green sees them" /><figcaption><strong>The teacher shares a pattern.</strong> Isaac loses minus signs, but only in maths. The AI proposes words for the pupil, and the teacher can edit them first. Isaac sees nothing about this pattern until the teacher shares it.</figcaption></figure>
+<figure class="shot"><img src="images/09-pupil-all-subjects.png" alt="The pupil page of Callum Reid, with one shared pattern and the subjects" /><figcaption><strong>The pupil's page for all subjects.</strong> Callum sees the same pattern in simpler words, with one thing to try next. The marks and the feedback for each subject follow below.</figcaption></figure>
+<figure class="shot"><img src="images/10-pupil-feedback.png" alt="A geography answer with a ring around the first mistake, feedback and a practice question" /><figcaption><strong>The pupil's feedback on one answer.</strong> A ring shows where the first mistake starts. The pupil reads what went well, what could be better and a hint, but not the correct answer. Then the pupil tries a similar question, and the app checks it.</figcaption></figure>
 </main>
 </body>
 </html>

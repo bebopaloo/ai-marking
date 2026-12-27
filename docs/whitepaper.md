@@ -126,7 +126,7 @@ The app allows the visitor to take certain actions, but these data updates are h
 
 | Part | Tests | Lines and branches that the tests run | Lowest file |
 |---|---|---|---|
-| Pipeline | 212 | 99% (lines and branches together) | 98% |
+| Pipeline | 214 | 99% (lines and branches together) | 98% |
 | App | 34 in a real browser, and 13 unit tests | 98% of lines, 96% of branches | 93% of lines, 90% of branches |
 
 The app figures count the browser tests only. These tests use the built app as a teacher and as a pupil would, and check the layout at three screen widths. Coverage shows that the tests run the code, not that they would notice a fault. So we also put ten deliberate faults into copies of the code, and the tests found all ten.
@@ -261,3 +261,47 @@ The approach shows promise but needs real-world evidence - we propose the follow
 ## Credits
 
 The questions are our own. The handwriting is our own code. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
+
+## Appendix: the app in pictures
+
+These pictures show the most important screens, first for the teacher and then for the pupil. The app says "homework" where this paper says "assessment". All the pupils are invented.
+
+![The first screen for a teacher: class 9T in all subjects](images/01-teacher-class.png)
+
+***The class in all subjects.** This is the first screen for a teacher. Two assessments wait for a check: one has two flagged answers, and one has an untidy paper. The pupils see nothing from these assessments until the teacher releases them.*
+
+![A table of the marks of 12 pupils in ten subjects](images/02-teacher-class-marks.png)
+
+***Marks for each pupil and subject.** Each number is a percentage of the marks, and a darker cell is a higher one. The teacher can open any pupil, subject or cell. The small arrow shows that one paper was too untidy to mark, so it is not in the percentage.*
+
+![A list of ten pupils, each with one pattern](images/03-teacher-class-patterns.png)
+
+***Patterns in the class.** Each row gives one pupil, the habit that the AI found, and the number of answers that show it. It also says if the teacher has shared the pattern with the pupil. Below the list are the most common kinds of mistake in the class.*
+
+![A table of every French answer in class 9T, for three assessments](images/04-teacher-one-subject.png)
+
+***One subject, with three assessments side by side.** Each cell is one answer in French, with its marks. The orange cells and the blank ones show where the pupils lost marks. The bottom row shows which questions the class found difficult.*
+
+![A flagged maths answer, with the reason for the flag, the marks and the mark scheme](images/05-teacher-check-an-answer.png)
+
+***The teacher checks a flagged answer.** The AI could not tell if a mark on the page is a dot or a minus sign, so it says this and asks the teacher. The teacher sees the pupil's own writing beside the mark scheme, and chooses the mark. The list on the left holds the flagged answers and the random sample.*
+
+![A very untidy geography paper, with two choices for the teacher](images/06-teacher-untidy-paper.png)
+
+***An untidy paper.** The AI explains why it cannot mark this page fairly. The teacher asks for a tidier copy, or marks the page as it is. The teacher also sees the exact words that the pupil will read.*
+
+![A pattern in the work of Callum Reid, with three answers as evidence](images/07-teacher-pattern.png)
+
+***A pattern across subjects.** Callum often says what happens, but not why. The AI found this in 32 answers in all ten subjects, and a usual pupil in the class has about three. The evidence is the pupil's own work, here from maths, physics and chemistry.*
+
+![A form where the teacher edits the words before Isaac Green sees them](images/08-teacher-share-a-pattern.png)
+
+***The teacher shares a pattern.** Isaac loses minus signs, but only in maths. The AI proposes words for the pupil, and the teacher can edit them first. Isaac sees nothing about this pattern until the teacher shares it.*
+
+![The pupil page of Callum Reid, with one shared pattern and the subjects](images/09-pupil-all-subjects.png)
+
+***The pupil's page for all subjects.** Callum sees the same pattern in simpler words, with one thing to try next. The marks and the feedback for each subject follow below.*
+
+![A geography answer with a ring around the first mistake, feedback and a practice question](images/10-pupil-feedback.png)
+
+***The pupil's feedback on one answer.** A ring shows where the first mistake starts. The pupil reads what went well, what could be better and a hint, but not the correct answer. Then the pupil tries a similar question, and the app checks it.*
