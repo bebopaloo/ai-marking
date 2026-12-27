@@ -1,8 +1,8 @@
 """Counts a proposed habit itself across the class, in place of the names of mistakes.
 
-Claude proposes habits from the work of one pupil (`habits.py`). Here a second job, the counter, reads each answer
-of the class that has a mistake, and says which of the proposed habits it shows. It does not see the pupil,
-the names of mistakes, or who a habit is about. Code then compares the pupil with the class by these counts.
+Claude proposes habits from the work of one pupil (`habits.py`). Here a second job, the counter, reads
+each answer of the class that has a mistake, and says which of the proposed habits it shows. It does not see
+the pupil, the names of mistakes, or who a habit is about. Code then compares the pupil with the class.
 
 Run: uv run python -m marking.count_habits prepare|collect|report ...
 """
@@ -44,8 +44,8 @@ You check marked homework answers against a list of habits.
 
 1. This folder is your job folder. Read only files in it. Do not list or read any other folder. Write no file
    outside it.
-2. Read `habits.json` and `answers.json`. Each habit has a `title` and a `text`. The answers are in groups, one
-   group for each question, with the question and its mark scheme. The answers are from many pupils.
+2. Read `habits.json` and `answers.json`. Each habit has a `title` and a `text`. The answers are in groups,
+   one group for each question, with the question and its mark scheme. The answers are from many pupils.
 3. For each answer, decide which of the habits it shows. A habit shows if a teacher who reads this answer sees
    that same thing happen in it. Look at what the pupil wrote, and at why it lost marks.
    - Another pupil's work gave the `text` of a habit. So the text can name subjects, homeworks or words from

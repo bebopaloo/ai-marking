@@ -21,10 +21,8 @@ def test_the_count_ignores_the_names_of_mistakes():
     shown = {a for a in mistakes if a[2] == "p0" and int(a[1][1:]) < 6}
     seen, expected = count.against_class(shown, mistakes, "p0")
     assert (seen, expected) == (6, 0)
-    assert count.against_class(shown, mistakes, "p1") == (
-        0,
-        pytest.approx(6 / 5 * 13 / (46 / 5 + 3) if 0 else 1.2 * 13 / 11.8),
-    )
+    # The others show it 6 times in 5 pupils. p1 has 10 other mistakes, and the others have 8.8.
+    assert count.against_class(shown, mistakes, "p1") == (0, pytest.approx(6 / 5 * (10 + 3) / (8.8 + 3)))
 
 
 def test_a_second_pupil_with_the_habit_does_not_hide_the_first():
