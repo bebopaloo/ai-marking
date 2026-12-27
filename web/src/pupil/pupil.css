@@ -12,9 +12,6 @@
 .pupil-strip a:focus-visible { outline: 3px solid var(--pen); }
 
 .pupil-page { flex: 3 1 300px; }
-.pupil-page .paper:not(.paper-image) { min-height: 300px; }
-.pupil-page .line { padding-inline: 12px; }
-.pupil-page .note { display: inline-block; margin-left: 8px; vertical-align: middle; }
 .pupil-feedback { flex: 2 1 300px; font-size: 18px; overflow-wrap: anywhere; }
 .pupil-feedback h2 { font-size: 18px; }
 .pupil-try { align-items: flex-end; }

@@ -62,7 +62,6 @@
 .t-queue a { min-height: 48px; padding: 6px 12px; display: flex; flex-direction: column; justify-content: center; border: 1px solid var(--line); border-radius: 8px; background: var(--white); color: var(--ink); font-size: 15px; line-height: 1.3; text-decoration: none; }
 .t-queue a[aria-current], .t-list a[aria-current] { background: var(--tint); border-color: var(--cover); }
 .t-page { flex: 3 1 400px; }
-.t-page .paper:not(.paper-image) { min-height: 420px; }
 .t-panel { flex: 2 1 340px; display: flex; flex-direction: column; gap: 18px; }
 .t-panel h2 { font-size: 19px; }
 .t-panel h3 { font-size: 16px; }
@@ -97,7 +96,7 @@
 .t-group { display: flex; flex-wrap: wrap; gap: 18px; }
 .t-example { flex: 1 1 240px; }
 /* A page image needs more width than text to stay readable, and a limit so that it does not grow too tall. */
-.t-example:has(.paper-image) { flex-basis: 420px; max-width: 560px; }
+.t-example:has(.paper) { flex-basis: 420px; max-width: 560px; }
 .t-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px; }
 .t-answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 8px; margin-top: 8px; }
 .t-answers a { min-height: 56px; padding: 8px 12px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; text-decoration: none; }

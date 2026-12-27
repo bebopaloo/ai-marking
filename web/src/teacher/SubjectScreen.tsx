@@ -9,7 +9,7 @@ import { Mistakes } from './Mistakes';
 /** One class in one subject, with all its homeworks side by side. */
 export function SubjectScreen({ view, subject }: { view: ClassView; subject: ClassSubject }) {
   const { homeworks } = subject;
-  const rows = [...view.pupils].sort((a, b) => (percent(view.total(a.id, homeworks)) ?? 0) - (percent(view.total(b.id, homeworks)) ?? 0));
+  const rows = view.lowestFirst(homeworks);
   const cells = rows.flatMap((p) => view.cells(p.id, homeworks));
   const share = (homework: string, questionId: string) => {
     const got = cells.filter((c) => c.homework === homework && c.questionId === questionId && !c.sentBack);

@@ -38,7 +38,7 @@ export function QuestionScreen({ questionId, place, back }: { questionId?: strin
             const change = model.feedback(example).what_changed;
             return (
               <div key={g.code} className="card t-group">
-                <div className="t-example"><AnswerPage question={question} pupil={g.pupils[0]!} answer={example} small /></div>
+                <div className="t-example"><AnswerPage question={question} pupil={g.pupils[0]!} answer={example} /></div>
                 <div className="t-example">
                   <h3>{g.name}: {count(g.pupils.length, 'pupil')}</h3>
                   <p>{g.code === 'blank' ? 'These pupils did not start the question.' : g.code === 'no_working' ? 'The page shows an answer only.' : change && `The pupil reads: ${change}`}</p>

@@ -28,8 +28,19 @@ select = ["E", "F", "I", "UP", "B"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
+[tool.coverage.run]
+branch = true
+source = ["marking"]
+parallel = true
+concurrency = ["multiprocessing"]  # Other processes draw and crop the pages.
+data_file = "coverage/python"
+
+[tool.coverage.report]
+exclude_also = ["if __name__ == .__main__.:"]
+
 [dependency-groups]
 dev = [
+    "coverage>=7.18.0",
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]

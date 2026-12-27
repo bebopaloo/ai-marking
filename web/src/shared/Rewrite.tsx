@@ -6,7 +6,7 @@ export function Rewrite({ model, pupil }: { model: ClassModel; pupil: Pupil }) {
   const { teacher } = model.results.assignment;
   const example = model.results.tidy_example;
   // The pupil's own page, at a place that the AI could not read.
-  const own = model.questions.map((q) => model.answer(pupil.id, q.id)).filter((a) => a.crop && a.transcription.length > 1);
+  const own = model.questions.map((q) => model.answer(pupil.id, q.id)).filter((a) => a.transcription.length > 1);
   const page = own.find((a) => a.flag?.reason === 'unreadable') ?? own[0];
   return (
     <div className="rewrite stack">
@@ -22,9 +22,7 @@ export function Rewrite({ model, pupil }: { model: ClassModel; pupil: Pupil }) {
         {example && (
           <figure>
             <figcaption>A tidy answer to a different question</figcaption>
-            {example.image
-              ? <div className="rewrite-shot"><img src={`./data/${example.image}`} alt={`A tidy answer. The question: ${example.question} The answer, one step on each line: ${example.lines.join('; ')}.`} /></div>
-              : <div className="rewrite-shot hand">{example.lines.map((line) => <div key={line}>{line}</div>)}</div>}
+            <div className="rewrite-shot"><img src={`./data/${example.image}`} alt={`A tidy answer. The question: ${example.question} The answer, one step on each line: ${example.lines.join('; ')}.`} /></div>
           </figure>
         )}
       </div>

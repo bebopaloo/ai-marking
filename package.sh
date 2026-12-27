@@ -35,6 +35,8 @@ for name in homeworks:
     results = json.loads(files[f"data/{name}.json"].read_text(encoding="utf-8"))
     if results["meta"]["source"] != "claude":
         faults.append(f"{name}.json does not come from Claude runs")
+    faults += [f"{name}.json: no image for {a['pupil_id']} {a['question_id']}" for a in results["answers"]
+               if not a["crop"]]
     mine = {f"data/{a['crop']}" for a in results["answers"] if a["crop"]}
     faults += [f"{name}.json: image outside its folder: {n}" for n in mine
                if not n.startswith(f"data/{name}/crops/")]

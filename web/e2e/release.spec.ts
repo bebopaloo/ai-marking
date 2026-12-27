@@ -1,5 +1,5 @@
 import { expect } from '@playwright/test';
-import { decide, geography, homework, messy, NAME, open, queue, test, title } from './app';
+import { decide, geography, homework, messy, NAME, open, queue, reload, test, title } from './app';
 
 test('the teacher sends an untidy paper back, checks the sample and releases, and only then the pupil sees it', async ({ page }) => {
   await open(page, `pupil/${messy.id}/geography`);
@@ -23,7 +23,7 @@ test('the teacher sends an untidy paper back, checks the sample and releases, an
   await open(page, 'pupil/c01/geography');
   await expect(page.getByRole('navigation', { name: 'Homework 3' })).toBeVisible();
 
-  await page.reload();
+  await reload(page);
   await expect(page.getByRole('navigation', { name: 'Homework 3' })).toBeVisible();
   await page.getByRole('button', { name: 'Start the demo again' }).click();
   await open(page, 'pupil/c01/geography');
