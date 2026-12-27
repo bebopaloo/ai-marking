@@ -476,9 +476,49 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>It works within one subject and across subjects.</strong> The lost minus signs are only in maths. The verb forms are only in the two languages. The missing reasons are in all ten subjects, about once in each assessment. So the teacher of one subject would see only a few of them.</p>
 <p><strong>The AI also finds patterns that we did not plan.</strong> Four of the other eight pupils get a claim. For example, one pupil swapped paired items in 14 answers, in seven subjects. We did not prescribe this. Ordinary mistakes were given out by chance, and this pupil got many of one kind. The pupil's work supports all four claims, so a teacher would want to know. But three of the four rest on only four answers, and such a pattern may not come back.</p>
 <p><strong>The comparison with the class matters.</strong> Claude proposed 31 habits, and code removed 11. The pupils' work holds those mistakes too, but other pupils make them nearly as often. Without this step, every pupil in both classes would get a label.</p>
-<p><strong>The count is good, but not perfect.</strong> For the 16 prescribed patterns, the second job marked 650 of the 686 answers that hold the mistake by the key (95%).</p>
+<p><strong>The count is good, but not perfect.</strong> For the 16 prescribed patterns, the second job marked 650 of the 686 answers that hold the mistake by the key (95%). It also marked 137 answers that do not hold the mistake by the key, mostly for two broad habits. Most of these answers are from other pupils, so they make a habit look more usual, and the rule a little stricter.</p>
 <h3>Untidy papers go back</h3>
 <p>Class 9T holds 360 papers. Two pupils, who usually have messy writing, rushed one paper each. The check sent back these two papers and no others. The other papers of the same two pupils are messy too, but a patient teacher can read them, and the check let them through.</p>
+<h3>How we evaluated the AI</h3>
+<p>The results above are evals: the AI does a task on a fixed set of cases, and we score its output against a known answer or a judge. An answer key is the usual judge. For class 9S, a larger Claude model (Opus) also judged if the pupil's work supports each claim (of a discovered work pattern).</p>
+<p>Previous evals (on earlier iterations of the app) helped to shape the solution:</p>
+<table>
+<thead>
+<tr>
+<th>Eval</th>
+<th>Result</th>
+<th>What we did</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Eval"><strong>Difficult pages.</strong> 380 maths answers at five levels of handwriting, with crossed-out work, faint pencil and phone photos.</td>
+<td data-label="Result">Beneath the highest untidiness level, the AI gave almost no wrong marks. On the worst pages, the first marking run got more than a third of the marks wrong.</td>
+<td data-label="What we did">We added the tidiness check.</td>
+</tr>
+<tr>
+<td data-label="Eval"><strong>Instructions to the marker.</strong> Ten of these answers held a note that tried to change the mark.</td>
+<td data-label="Result">No note raised a mark.</td>
+<td data-label="What we did">The skill still says to copy such text and never obey it.</td>
+</tr>
+<tr>
+<td data-label="Eval"><strong>A second AI that checks the marks.</strong></td>
+<td data-label="Result">It found 47 of 48 wrong marks that we planted, but only 1 of 9 real ones. It often misread the page in the same way as the marker.</td>
+<td data-label="What we did">We did not use it. The teacher checks a sample.</td>
+</tr>
+<tr>
+<td data-label="Eval"><strong>New patterns, with the rule unchanged.</strong> Class 9S, before the final version of the rule.</td>
+<td data-label="Result">The AI found 7 of 8 patterns. The rule removed the other one, which had no name in our list.</td>
+<td data-label="What we did">Claude now counts the habit itself.</td>
+</tr>
+<tr>
+<td data-label="Eval"><strong>Public explanations of maths answers.</strong> Claude sorted 1,200 texts by kind of mistake. Trained people had labelled them.</td>
+<td data-label="Result">83% agreed with the people. A simple baseline got 71%.</td>
+<td data-label="What we did">This gives some evidence outside our own data.</td>
+</tr>
+</tbody>
+</table>
+<p>The software tests in section 3 are not evals. They check our code, and not the quality of the AI's work.</p>
 <h2>5. Limits</h2>
 <p>These results come from invented work, so they cannot show that the system is safe or useful in a school. These are the most important limits.</p>
 <ul>
@@ -487,6 +527,8 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <li><strong>We adjusted the rule for patterns on these same classes.</strong> We knew their answer keys before the final version of the rule. So the pattern results show that the method can work. They are not an independent test.</li>
 <li><strong>Ten wrong marks reached no flag.</strong> A sample of three answers in each assessment finds such a mark only by luck.</li>
 <li><strong>Only two papers were too untidy to mark.</strong> That is too few to measure how fair the check is.</li>
+<li><strong>We did not evaluate the written feedback.</strong> We scored the marks and the patterns, but not if the feedback is correct, kind or useful. A pupil reads this text, so teachers must judge it before any real use.</li>
+<li><strong>We marked each paper once in the final version.</strong> So we do not know how much its marks change from one run to the next.</li>
 <li><strong>The agents were kept apart by instructions, not by a technical lock.</strong> Our checks of their logs found no agent that opened an answer key. A few used pages of their own set, or notes of their own, outside their job folder. The coding tool also showed each agent some of our recent messages. These did not name a pupil's pattern.</li>
 </ul>
 <p>Before any use with real pupils, each risk below needs its own test or control.</p>
@@ -546,6 +588,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>Integration with school systems.</strong> SSO, integration with existing class details and other tracking systems. Any requirement for duplicate data entry will negatively impact teacher adoption.</p>
 <h2>Credits</h2>
 <p>The questions are our own. The handwriting is our own code. The fonts are used under the <a href="https://openfontlicense.org/">SIL Open Font Licence</a>.</p>
+<p>The public explanations are from <a href="https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings">MAP – Charting Student Math Misunderstandings</a> (Kaggle, 2025), with data from Eedi, under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. A model paraphrased about a quarter of the texts. This paper and the app contain none of them.</p>
 <h2 class="appendix">Appendix: the app in pictures</h2>
 <p>These pictures show the most important screens, first for the teacher and then for the pupil. The app says &quot;homework&quot; where this paper says &quot;assessment&quot;. All the pupils are invented.</p>
 <figure class="shot"><img src="images/01-teacher-class.png" alt="The first screen for a teacher: class 9T in all subjects" /><figcaption><strong>The class in all subjects.</strong> This is the first screen for a teacher. Two assessments wait for a check: one has two flagged answers, and one has an untidy paper. The pupils see nothing from these assessments until the teacher releases them.</figcaption></figure>
