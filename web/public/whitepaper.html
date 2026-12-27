@@ -154,13 +154,45 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>Claude and code do different jobs here.</strong> Claude can describe a habit in its own words, also when our list has no name for it. That is hard for code. But Claude sees one pupil at a time, and cannot tell what is usual for the class. Counting and comparing is simple for code, and it gives the same answer each time.</p>
 <p><strong>The pupil gets different words.</strong> One more Claude job writes each pattern again for the pupil, in the words of a kind teacher. The pupil reads it only if the teacher shares it.</p>
 <h3>The app</h3>
-<p>We deliberately avoid the complexity of production app architecture, favouring a static app that works with our canned synthetic data set. So there is no database, no server, and no live connection to the Anthropic API.</p>
+<p><em>This part is technical. Other readers can go straight to section 4.</em></p>
+<p>We deliberately avoid the complexity of a production app architecture, favouring a static app that works with our canned synthetic data set and can be hosted free of charge (on Netlify). So there is no database, no server, and no live connection to the Anthropic API.</p>
 <p>For the LLM pre-processing of the synthetic data, Python prepares each job and passes these to a Claude Code session. This uses an existing Claude (Pro) subscription, so there is no extra API cost.</p>
 <p>The app allows the visitor to take certain actions, but these data updates are held only in the visitor's browser tab:</p>
 <ul>
 <li>three assessments wait for a check, so that a visitor can do the teacher's part</li>
 <li>the patterns in one subject wait for the visitor</li>
 </ul>
+<p><strong>Very brief architecture overview</strong></p>
+<ul>
+<li><strong>The pipeline (Python)</strong> draws the pages, prepares the jobs for Claude, applies the rule for patterns and compares the marks with the answer key. Pydantic models define the shape of each file. If a file from Claude does not have the correct shape, the pipeline stops.</li>
+<li><strong>The app (React and TypeScript, built with Vite)</strong> reads the finished JSON files and page images. Any static web host can serve it.</li>
+</ul>
+<p><strong>Automated tests cover almost all of the code.</strong> One script runs every check, and it fails if the tests run less than 90% of any single file.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Tests</th>
+<th>Lines and branches that the tests run</th>
+<th>Lowest file</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Part">Pipeline</td>
+<td data-label="Tests">212</td>
+<td data-label="Lines and branches that the tests run">99% (lines and branches together)</td>
+<td data-label="Lowest file">98%</td>
+</tr>
+<tr>
+<td data-label="Part">App</td>
+<td data-label="Tests">34 in a real browser, and 13 unit tests</td>
+<td data-label="Lines and branches that the tests run">98% of lines, 96% of branches</td>
+<td data-label="Lowest file">93% of lines, 90% of branches</td>
+</tr>
+</tbody>
+</table>
+<p>The app figures count the browser tests only. These tests use the built app as a teacher and as a pupil would, and check the layout at three screen widths. Coverage shows that the tests run the code, not that they would notice a fault. So we also put ten deliberate faults into copies of the code, and the tests found all ten.</p>
 <h2>4. Results</h2>
 <p>We fixed four pass rules for class 9T before its final run.</p>
 <table>
