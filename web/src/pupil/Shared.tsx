@@ -1,4 +1,4 @@
-import { Evidence } from '../shared/Evidence';
+import { Evidence, where } from '../shared/Evidence';
 import type { ClassView } from '../shared/model';
 import { parts, pupilHref } from '../shared/route';
 import type { ClassData } from '../shared/types';
@@ -17,6 +17,7 @@ export function SharedPatterns({ view, pupil, subject }: { view: ClassView; pupi
       {claims.map(({ claim, words, evidence }) => (
         <article key={claim.id} className="card stack" aria-label={claim.title}>
           <h3>{claim.title}</h3>
+          {!subject && <p><strong>Seen in {where(view, view.subjects.map((s) => s.id).filter((id) => evidence.some((e) => parts(e.subject).subject === id)))}.</strong></p>}
           <p>{words.text}</p>
           <Evidence view={view} pupil={pupil} evidence={evidence} hrefOf={(e) => pupilHref(pupil.id, parts(e.subject).subject, e.subject, e.question_id)} first={subject ? 2 : 3} />
           <div className="try-next"><h4>Try this next</h4><p>{words.try_next}</p></div>

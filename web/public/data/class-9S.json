@@ -189,6 +189,49 @@
    ]
   },
   {
+   "id": "computer-science",
+   "name": "Computer science",
+   "teacher": "Mr Singh",
+   "homeworks": [
+    {
+     "id": "computer-science-4",
+     "title": "Homework: Algorithms, data and the web",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Meaning of algorithm"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Variables and values"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Photos on a card"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Bugs and errors"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Compressing files"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Loading a web page"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "history",
    "name": "History",
    "teacher": "Mr Doran",
@@ -398,49 +441,6 @@
        "id": "q6",
        "marks": 6,
        "title": "Message about town"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "computer-science",
-   "name": "Computer science",
-   "teacher": "Mr Singh",
-   "homeworks": [
-    {
-     "id": "computer-science-4",
-     "title": "Homework: Algorithms, data and the web",
-     "questions": [
-      {
-       "id": "q1",
-       "marks": 3,
-       "title": "Meaning of algorithm"
-      },
-      {
-       "id": "q2",
-       "marks": 3,
-       "title": "Variables and values"
-      },
-      {
-       "id": "q3",
-       "marks": 3,
-       "title": "Photos on a card"
-      },
-      {
-       "id": "q4",
-       "marks": 3,
-       "title": "Bugs and errors"
-      },
-      {
-       "id": "q5",
-       "marks": 3,
-       "title": "Compressing files"
-      },
-      {
-       "id": "q6",
-       "marks": 6,
-       "title": "Loading a web page"
       }
      ]
     }
@@ -1856,12 +1856,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 10,
      "expected": 0.4,
@@ -2323,12 +2323,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 9,
      "expected": 0.5,
@@ -2790,12 +2790,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 10,
      "expected": 0.3,
@@ -3242,10 +3242,10 @@
       "maths",
       "physics",
       "biology",
+      "computer-science",
       "history",
       "geography",
-      "religious-studies",
-      "computer-science"
+      "religious-studies"
      ],
      "seen": 7,
      "expected": 0.3,
@@ -3692,8 +3692,8 @@
       "physics",
       "chemistry",
       "biology",
-      "geography",
-      "computer-science"
+      "computer-science",
+      "geography"
      ],
      "seen": 7,
      "expected": 0.2,
@@ -5329,8 +5329,8 @@
      "try_next": "Give a word such as 'energy' or 'culture' and ask for both its everyday meaning and its subject meaning.",
      "subjects": [
       "biology",
-      "religious-studies",
-      "computer-science"
+      "computer-science",
+      "religious-studies"
      ],
      "seen": 4,
      "expected": 0.4,

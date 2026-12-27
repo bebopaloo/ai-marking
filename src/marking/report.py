@@ -176,6 +176,11 @@ def score(group: str) -> dict:
 # The app
 
 
+# The order in the app puts the sciences together. SUBJECTS keeps its order: the saved jobs depend on it.
+IN_APP = ["maths", "physics", "chemistry", "biology", "computer-science", "history", "geography"]
+IN_APP += [s for s in SUBJECTS if s not in IN_APP]
+
+
 def app_data(group: str, homeworks: Homeworks, checked: dict[str, list[Checked]]) -> dict:
     """What the app needs about the class in all the subjects. It holds no plan and no key."""
     words = pupil_words.load()
@@ -183,7 +188,11 @@ def app_data(group: str, homeworks: Homeworks, checked: dict[str, list[Checked]]
 
     def claim(pupil: str, n: int, c: Checked) -> dict:
         for_pupil = words[group, pupil, n].model_dump(include={"text", "try_next"})
-        found = {"subjects": c.subjects, "seen": c.seen, "expected": round(c.expected, 1)}
+        found = {
+            "subjects": sorted(c.subjects, key=IN_APP.index),
+            "seen": c.seen,
+            "expected": round(c.expected, 1),
+        }
         return {"id": f"{pupil}-{n}", **c.habit.model_dump(mode="json"), **found, "for_pupil": for_pupil}
 
     def paper(r: Results, pupil: str) -> dict:
@@ -220,7 +229,7 @@ def app_data(group: str, homeworks: Homeworks, checked: dict[str, list[Checked]]
                     if subject_of(h) == s
                 ],
             }
-            for s, name in SUBJECTS.items()
+            for s, name in ((s, SUBJECTS[s]) for s in IN_APP)
         ],
         "pupils": [
             {

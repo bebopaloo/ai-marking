@@ -29,6 +29,7 @@ It illustrates a possible solution and a route to build it. It does not try to p
 5. **Untidy papers:** the teacher asks for a tidier copy, or marks the page as it is. The pupil gets the request with a tidy example of a different question.
 6. **Patterns:** Claude proposes, Claude counts in the class, and code decides. A claim is genuine if the pupil's work supports it, planned or not.
 7. **Who sees a pattern:** the teacher. The pupil sees it only after the teacher shares it, in words that the teacher can change.
+   The demo starts with each pattern that crosses subjects as shared. A pattern in one subject waits for the visitor.
 8. **The app:** a Teacher view and a Pupil view, each for all subjects and for one subject. The app does not say what we planned.
 9. **Structure:** Python makes the pages, prepares the jobs and compares the marks with the key. A static React app shows the results. No server, no uploads, no live runs.
 10. **Isolation:** no job folder holds the answer key or the planned answers.
