@@ -1,0 +1,21 @@
+{
+ "record": "r261",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Powers of ten go wrong in calculations",
+   "text": "In maths, physics, chemistry, biology, geography and computer science, answers come out with the wrong power of ten. This happens when changing units, multiplying, dividing or writing standard form, often after a correct method.",
+   "mistakes": ["slip"],
+   "evidence": [
+    {"subject": "maths-4", "question_id": "q4", "note": "Writes 0.00047 as 4.7 x 10 to the -6, not -4."},
+    {"subject": "physics-4", "question_id": "q3", "note": "Changes 2500 W into 0.25 kW, not 2.5 kW."},
+    {"subject": "physics-4", "question_id": "q6", "note": "Works out 20 x 0.7 as 140, not 14."},
+    {"subject": "chemistry-4", "question_id": "q2", "note": "Works out 0.024 x 1000 as 240, not 24."},
+    {"subject": "biology-4", "question_id": "q1", "note": "Changes 24 mm into 2400 micrometres, not 24 000."},
+    {"subject": "geography-4", "question_id": "q4", "note": "Works out 4 500 000 ÷ 90 000 as 500, not 50."},
+    {"subject": "computer-science-4", "question_id": "q5", "note": "Works out 600 ÷ 1000 as 6, not 0.6."}
+   ],
+   "try_next": "Before each calculation, ask for a rough estimate of the size of the answer, then compare the two."
+  }
+ ]
+}

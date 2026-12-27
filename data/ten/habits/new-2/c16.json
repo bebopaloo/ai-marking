@@ -1,0 +1,24 @@
+{
+ "record": "r228",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Gives examples where a meaning is asked",
+   "text": "When a question asks what a word means, the answers often give examples or a comparison instead of a general meaning. This shows across maths, the sciences, history, geography, religious studies, languages and computer science.",
+   "mistakes": ["half_answer", "vague"],
+   "evidence": [
+    {"subject": "maths-4", "question_id": "q2", "note": "Shows two similar rectangles but does not say what similar means."},
+    {"subject": "physics-4", "question_id": "q1", "note": "Work done is described as pushing a box or lifting a bag."},
+    {"subject": "chemistry-4", "question_id": "q3", "note": "Alloy is 'something like bronze or steel'."},
+    {"subject": "biology-4", "question_id": "q2", "note": "Drug is explained by listing caffeine, nicotine and paracetamol."},
+    {"subject": "history-4", "question_id": "q2", "note": "Tithe is one example of a sack of wheat."},
+    {"subject": "geography-4", "question_id": "q3", "note": "Weather and climate are given as rain on Tuesday and a hot Sahara."},
+    {"subject": "religious-studies-4", "question_id": "q1", "note": "Parable is explained only through the Good Samaritan."},
+    {"subject": "french-4", "question_id": "q2", "note": "False friend is given as example words, with no meaning."},
+    {"subject": "spanish-4", "question_id": "q2", "note": "Cognate and false friend are shown only by example words."},
+    {"subject": "computer-science-4", "question_id": "q4", "note": "Bug is described as forgetting a bracket or misspelling print."}
+   ],
+   "try_next": "Ask for the meaning of a new word in one sentence that does not use 'like' or an example, then ask for an example."
+  }
+ ]
+}

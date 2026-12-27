@@ -1,0 +1,24 @@
+{
+ "record": "r160",
+ "model": "Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Stretches a point to all, every, always, never",
+   "text": "In many subjects, the answers turn something that is true only sometimes, or for some cases, into a rule with no exceptions. The marks are lost on that absolute claim.",
+   "mistakes": ["idea"],
+   "evidence": [
+    {"subject": "maths-4", "question_id": "q5", "note": "Says all primes are odd."},
+    {"subject": "physics-4", "question_id": "q2", "note": "Says all waves need particles."},
+    {"subject": "chemistry-4", "question_id": "q1", "note": "Says a catalyst speeds up every single reaction."},
+    {"subject": "biology-4", "question_id": "q4", "note": "Says all fast rabbits live and all slow ones are eaten."},
+    {"subject": "history-4", "question_id": "q4", "note": "Says all children had to stop working after the 1833 Act."},
+    {"subject": "geography-4", "question_id": "q5", "note": "Says every tourism job is only in summer and tourists never come otherwise."},
+    {"subject": "religious-studies-4", "question_id": "q5", "note": "Says lesser jihad is always war against anyone not Muslim."},
+    {"subject": "french-4", "question_id": "q4", "note": "Says after ne pas the words always turn into de."},
+    {"subject": "spanish-4", "question_id": "q5", "note": "Reads 'normally not in bed' as never."},
+    {"subject": "computer-science-4", "question_id": "q4", "note": "Says a bug always makes the whole program crash."}
+   ],
+   "try_next": "When an answer says all, always or never, ask for one case where it is not true."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "record": "r228",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Gives examples in place of a meaning",
+   "text": "Across maths, the sciences, history, geography, religious studies, languages and computer science, the answers to 'what is' or 'what does it mean' give an example. They do not give the general meaning.",
+   "mistakes": [
+    "vague",
+    "half_answer"
+   ],
+   "evidence": [
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "note": "Shows two similar rectangles but does not say what 'similar' means."
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "note": "Work done is pushing a box or lifting a bag."
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "note": "An alloy is 'something like bronze or steel'."
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "note": "A drug is 'like caffeine, nicotine or paracetamol'."
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "note": "A tithe is one case: a farmer's sack of wheat."
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "note": "Weather and climate are given as rain on Tuesday and a hot Sahara."
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "note": "A parable is 'like the Good Samaritan', with no general meaning."
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "note": "A false friend is shown only by the examples 'sensible' and 'journ\u00e9e'."
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "note": "Cognate and false friend are given only as example words."
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "note": "A bug is forgetting a bracket or misspelling print."
+    }
+   ],
+   "try_next": "Ask for one sentence that starts 'A ... is ...' with no example, and then add the example."
+  }
+ ]
+}

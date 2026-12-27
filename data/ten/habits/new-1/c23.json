@@ -1,0 +1,36 @@
+{
+ "record": "r322",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "General words where the exact detail is needed",
+   "text": "In religious studies, Spanish and computer science, part of an answer stays general, such as 'stuff', 'a few' or 'something is off'. The exact detail that the mark needs is not there.",
+   "mistakes": [
+    "vague"
+   ],
+   "evidence": [
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "note": "Lesser jihad is only 'doing stuff for Islam'."
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "note": "The second use of estar is only 'that sort of stuff'."
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "note": "A byte has 'only a few bits', with no number."
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "note": "A syntax error is 'when something is off'."
+    }
+   ],
+   "try_next": "Ask the pupil to circle words like 'stuff' or 'something' in one answer and replace each with the exact detail."
+  }
+ ]
+}

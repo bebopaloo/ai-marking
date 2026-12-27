@@ -1,0 +1,34 @@
+{
+ "record": "r804",
+ "model": "Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Gives results with wrong or missing units",
+   "text": "In maths, physics, chemistry, biology and geography, the calculations often reach the right number, but the unit is missing, incomplete or wrong.",
+   "mistakes": ["unit"],
+   "evidence": [
+    {"subject": "maths-4", "question_id": "q3", "note": "Ends with 25000 and no cm²."},
+    {"subject": "maths-4", "question_id": "q6", "note": "Ends at 300 litres when a mass in kg is asked."},
+    {"subject": "physics-4", "question_id": "q1", "note": "Gives work done as 100 N."},
+    {"subject": "physics-4", "question_id": "q3", "note": "Writes £225 for a cost of 225 pence."},
+    {"subject": "chemistry-4", "question_id": "q2", "note": "Gives a concentration as 24g."},
+    {"subject": "biology-4", "question_id": "q6", "note": "Gives the energy as 900 with no kJ."},
+    {"subject": "geography-4", "question_id": "q4", "note": "Gives population density as 50 km2."},
+    {"subject": "geography-4", "question_id": "q6", "note": "Gives discharge in m/s."}
+   ],
+   "try_next": "Before each calculation, ask what is being measured and which unit the result needs."
+  },
+  {
+   "title": "Leaves out one part of multi-part questions",
+   "text": "In physics, history, French and Spanish, some answers deal with part of the question and give nothing for another part, such as a meaning, a reason or an explanation.",
+   "mistakes": ["half_answer", "no_reason"],
+   "evidence": [
+    {"subject": "physics-4", "question_id": "q4", "note": "Does the calculation but gives no meaning of acceleration."},
+    {"subject": "history-4", "question_id": "q6", "note": "Says the Wall fell in 1989 but not why."},
+    {"subject": "french-4", "question_id": "q2", "note": "Gives both meanings but nothing about librairie."},
+    {"subject": "spanish-4", "question_id": "q3", "note": "Translates but gives no explanation of the ending."}
+   ],
+   "try_next": "Ask for each part of a question to be numbered, then ticked off before moving on."
+  }
+ ]
+}

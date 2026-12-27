@@ -1,0 +1,29 @@
+{
+  "record": "r511",
+  "model": "Claude Sonnet 5.6",
+  "habits": [
+    {
+      "title": "Word endings and articles do not match nouns",
+      "text": "In French and Spanish, the answers lose marks where an article, adjective or plural ending does not match its noun. One answer states the French agreement rule correctly and then writes \"un voiture verte\".",
+      "mistakes": ["language"],
+      "evidence": [
+        {"subject": "french-4", "question_id": "q1", "note": "\"un voiture verte\", after saying that voiture is feminine."},
+        {"subject": "french-4", "question_id": "q3", "note": "\"un kilo de pomme\" has no plural ending."},
+        {"subject": "spanish-4", "question_id": "q3", "note": "\"La cocina es pequeño\": masculine ending with a feminine noun."},
+        {"subject": "spanish-4", "question_id": "q6", "note": "\"mi ciudad ... es tranquilo\": masculine ending with a feminine noun."}
+      ],
+      "try_next": "Ask the pupil to underline each noun, mark its gender and number, then check the words that go with it."
+    },
+    {
+      "title": "Writes \"stuff\" or \"thing\" for the key point",
+      "text": "In biology, history and religious studies, the answers use general words where the mark needs the exact effect, event or aim.",
+      "mistakes": ["vague"],
+      "evidence": [
+        {"subject": "biology-4", "question_id": "q2", "note": "A drug \"does stuff to you\"."},
+        {"subject": "history-4", "question_id": "q6", "note": "For 1989: \"things changed\" and \"people did stuff\"."},
+        {"subject": "religious-studies-4", "question_id": "q4", "note": "Buddhists meditate \"to get the thing Buddhists want\"."}
+      ],
+      "try_next": "Ask the pupil to replace each \"stuff\" or \"thing\" in one of these answers with the exact word."
+    }
+  ]
+}

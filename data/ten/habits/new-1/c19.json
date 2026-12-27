@@ -1,0 +1,52 @@
+{
+ "record": "r565",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Uses the everyday meaning of subject words",
+   "text": "In maths, science, history, geography, religious studies and computer science, the answers read a subject word in its everyday sense. Examples are 'vacuum', 'depression', 'climate' and 'miracle'.",
+   "mistakes": [
+    "idea",
+    "vague"
+   ],
+   "evidence": [
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "note": "'Standard form' is read as the normal way of writing."
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "note": "A vacuum is described as a thing that sucks, like a hoover."
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "note": "Energy from the snack is read as feeling lively and excited."
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "note": "Economic depression is read as people feeling very sad."
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "note": "Climate is the mood or feeling of a place."
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "note": "A miracle is a brilliant surprise, such as a late win."
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "note": "A bit is 'just a small piece', so no number of bits is given."
+    }
+   ],
+   "try_next": "Ask for two meanings of one word, such as 'depression': the everyday one and the subject one."
+  }
+ ]
+}

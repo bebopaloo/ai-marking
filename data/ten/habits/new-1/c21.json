@@ -1,0 +1,30 @@
+{
+ "record": "r644",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Writes a different word or number than meant",
+   "text": "In biology, history and geography, one name, word or number comes out wrong or reversed, although the rest of the answer points to the right one.",
+   "mistakes": ["slip", "swap"],
+   "evidence": [
+    {"subject": "biology-4", "question_id": "q4", "note": "Writes 'faster foxes' get away and breed, where rabbits are meant."},
+    {"subject": "history-4", "question_id": "q4", "note": "Says owners could pay children more than adults, the reverse of cheaper."},
+    {"subject": "history-4", "question_id": "q5", "note": "Writes 'employed' although Hitler then promised these Germans jobs."},
+    {"subject": "geography-4", "question_id": "q1", "note": "Multiplies 12 by 25 000, but the map length is 14 cm."}
+   ],
+   "try_next": "Ask for a last check: compare each name and number with the question, then read the sentence aloud."
+  },
+  {
+   "title": "Reasons restate the point without explaining why",
+   "text": "In physics, history, French and Spanish, some explanations repeat the statement or point loosely at it. The deciding detail that says why is missing.",
+   "mistakes": ["no_reason", "vague"],
+   "evidence": [
+    {"subject": "physics-4", "question_id": "q2", "note": "The bell is not heard because its sound cannot be heard there."},
+    {"subject": "history-4", "question_id": "q1", "note": "The diary is useful because it is a useful source."},
+    {"subject": "french-4", "question_id": "q1", "note": "States agreement, then 'so it is' verte, without saying voiture is feminine."},
+    {"subject": "spanish-4", "question_id": "q3", "note": "The ending 'has to go with the thing', with no noun, gender or number."}
+   ],
+   "try_next": "After an explanation, ask 'What is it about this one that makes it happen?' and ban repeating the question."
+  }
+ ]
+}
