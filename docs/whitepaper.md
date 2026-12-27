@@ -107,13 +107,29 @@ One assessment shows a mistake. Many assessments can show a habit. But everybody
 
 ### The app 
 
-We deliberately avoid the complexity of production app architecture, favouring a static app that works with our canned synthetic data set. So there is no database, no server, and no live connection to the Anthropic API.
+*This part is technical. Other readers can go straight to section 4.*
+
+We deliberately avoid the complexity of a production app architecture, favouring a static app that works with our canned synthetic data set and can be hosted free of charge (on Netlify). So there is no database, no server, and no live connection to the Anthropic API.
 
 For the LLM pre-processing of the synthetic data, Python prepares each job and passes these to a Claude Code session. This uses an existing Claude (Pro) subscription, so there is no extra API cost.
 
 The app allows the visitor to take certain actions, but these data updates are held only in the visitor's browser tab:
 - three assessments wait for a check, so that a visitor can do the teacher's part
 - the patterns in one subject wait for the visitor
+
+**Very brief architecture overview**
+
+- **The pipeline (Python)** draws the pages, prepares the jobs for Claude, applies the rule for patterns and compares the marks with the answer key. Pydantic models define the shape of each file. If a file from Claude does not have the correct shape, the pipeline stops.
+- **The app (React and TypeScript, built with Vite)** reads the finished JSON files and page images. Any static web host can serve it.
+
+**Automated tests cover almost all of the code.** One script runs every check, and it fails if the tests run less than 90% of any single file.
+
+| Part | Tests | Lines and branches that the tests run | Lowest file |
+|---|---|---|---|
+| Pipeline | 212 | 99% (lines and branches together) | 98% |
+| App | 34 in a real browser, and 13 unit tests | 98% of lines, 96% of branches | 93% of lines, 90% of branches |
+
+The app figures count the browser tests only. These tests use the built app as a teacher and as a pupil would, and check the layout at three screen widths. Coverage shows that the tests run the code, not that they would notice a fault. So we also put ten deliberate faults into copies of the code, and the tests found all ten.
 
 ## 4. Results
 
