@@ -72,7 +72,6 @@ test('the second class has its own results, pupils and homework', async ({ page 
     const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: p.name }) });
     await expect(row).toContainText(p.planned ?? 'Nothing');
     for (const c of p.claims) await expect(row).toContainText(c.title);
-    if (p.cut) await expect(row).toContainText(`Claude proposed “${p.cut}”`);
   }
   const unnamed = second.pupils.filter((x) => x.listed === false);
   await expect(page.getByText('(no name in the list)')).toHaveCount(unnamed.length);

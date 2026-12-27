@@ -552,8 +552,10 @@ def app_data(
 
 
 def write_results() -> dict:
-    """Scores each search. The first rule (`joined`) and the way of the first version stay for comparison."""
-    every, ways, claims, scores, supports = load_homeworks(ROUNDS), {}, {}, {}, {}
+    """Scores each search with the rules that count names. `count_report` has the rule of the app.
+
+    The first rule (`joined`) and the way of the first version stay for comparison."""
+    every, ways, claims, supports = load_homeworks(ROUNDS), {}, {}, {}
     alone = {}
     for n in ROUNDS:
         keys, homeworks = keys_by_pupil((n,)), load_homeworks((n,))
@@ -573,9 +575,6 @@ def write_results() -> dict:
                 p: [c.model_dump(mode="json") for c in cs] for p, cs in checked.items()
             }
         supports[search] = support(checked, keys)
-        if search != "run-2":
-            scores[search] = score
-    dump(APP / "patterns.json", app_data(every, checked, scores, supports, records["c01"].model))
     out = {
         "marks": mark_rows(every),
         "single_homework": alone,

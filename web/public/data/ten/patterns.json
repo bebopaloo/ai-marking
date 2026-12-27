@@ -7,8 +7,8 @@
    "planned": 8,
    "others_with_claim": 0,
    "others": 4,
-   "claims": 8,
-   "supported": 8,
+   "claims": 9,
+   "supported": 9,
    "answers": 720,
    "right": 720,
    "flagged": 0,
@@ -20,8 +20,8 @@
    "planned": 8,
    "others_with_claim": 1,
    "others": 4,
-   "claims": 9,
-   "supported": 9,
+   "claims": 11,
+   "supported": 11,
    "answers": 720,
    "right": 714,
    "flagged": 8,
@@ -44,10 +44,10 @@
    "label": "All three together",
    "found": 8,
    "planned": 8,
-   "others_with_claim": 1,
+   "others_with_claim": 2,
    "others": 4,
-   "claims": 9,
-   "supported": 9,
+   "claims": 10,
+   "supported": 10,
    "answers": 2160,
    "right": 2142,
    "flagged": 25,
@@ -507,8 +507,8 @@
       "spanish",
       "computer-science"
      ],
-     "seen": 40,
-     "expected": 12.16
+     "seen": 28,
+     "expected": 4.43
     }
    ],
    "answers": [
@@ -2329,8 +2329,8 @@
       "spanish",
       "computer-science"
      ],
-     "seen": 40,
-     "expected": 11.06
+     "seen": 34,
+     "expected": 3.11
     }
    ],
    "answers": [
@@ -4135,7 +4135,7 @@
       "computer-science"
      ],
      "seen": 30,
-     "expected": 0.57
+     "expected": 0.45
     }
    ],
    "answers": [
@@ -5970,8 +5970,8 @@
       "spanish",
       "computer-science"
      ],
-     "seen": 36,
-     "expected": 7.1
+     "seen": 38,
+     "expected": 4.65
     }
    ],
    "answers": [
@@ -7791,8 +7791,8 @@
       "spanish",
       "computer-science"
      ],
-     "seen": 40,
-     "expected": 6.55
+     "seen": 31,
+     "expected": 3.88
     }
    ],
    "answers": [
@@ -9607,8 +9607,8 @@
       "spanish",
       "computer-science"
      ],
-     "seen": 41,
-     "expected": 8.73
+     "seen": 31,
+     "expected": 2.95
     }
    ],
    "answers": [
@@ -11345,8 +11345,8 @@
       "french",
       "spanish"
      ],
-     "seen": 29,
-     "expected": 7.41
+     "seen": 18,
+     "expected": 0.57
     }
    ],
    "answers": [
@@ -13052,7 +13052,7 @@
       "maths"
      ],
      "seen": 12,
-     "expected": 0.31
+     "expected": 0.17
     }
    ],
    "answers": [
@@ -16408,8 +16408,8 @@
       "spanish",
       "computer-science"
      ],
-     "seen": 15,
-     "expected": 5.06
+     "seen": 14,
+     "expected": 3.66
     }
    ],
    "answers": [
@@ -18041,7 +18041,43 @@
    "planned": null,
    "planned_kind": null,
    "found": false,
-   "claims": [],
+   "claims": [
+    {
+     "title": "Signs change or get lost in maths working",
+     "text": "In all three maths homeworks, a plus or minus sign goes wrong while moving, multiplying or combining negative numbers. The answer or decision then changes.",
+     "mistakes": [
+      "sign"
+     ],
+     "evidence": [
+      {
+       "subject": "maths",
+       "question_id": "q1",
+       "note": "The sign is lost when moving a number across the equation."
+      },
+      {
+       "subject": "maths-2",
+       "question_id": "q2",
+       "note": "−4 × −4 is written as −16."
+      },
+      {
+       "subject": "maths-2",
+       "question_id": "q4",
+       "note": "A sign changes while rearranging, which changes the decision."
+      },
+      {
+       "subject": "maths-3",
+       "question_id": "q1",
+       "note": "Subtracting −20 is carried out as adding −20."
+      }
+     ],
+     "try_next": "Ask the pupil to circle each sign and say it aloud before the next line of working.",
+     "subjects": [
+      "maths"
+     ],
+     "seen": 4,
+     "expected": 0.35
+    }
+   ],
    "answers": [
     {
      "subject": "maths",

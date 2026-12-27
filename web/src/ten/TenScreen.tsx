@@ -42,7 +42,7 @@ export function Overview({ data }: { data: TenData }) {
           ))}</tbody>
         </table></div>
         <p>The AI misread the handwriting in all {all.missed} answers that have a wrong mark and did not go to the teacher. In three of them it read the word that it expected, and did not see the pupil's slip.</p>
-        <p>The rule for a claim did not change after homework 1. The AI also found one real pattern that we did not plan: by chance, one more pupil got many mistakes of one kind.</p>
+        <p>We changed the rule for a claim after these results, so that it counts the habit itself. The old rule also found all the planned patterns here. {all.others_with_claim > 0 && `The AI also made ${count(all.others_with_claim, 'claim')} that we did not plan. The mistakes are there: by chance, ${all.others_with_claim === 1 ? 'one more pupil' : `${all.others_with_claim} more pupils`} got several of one kind.`}</p>
       </section>
       <div className="columns">
         <Planned data={data} />
@@ -71,7 +71,7 @@ function Planned({ data }: { data: TenData }) {
           <tr key={p.id}>
             <th scope="row"><a href={`#/ten/patterns/${p.id}`}>{p.name}</a></th>
             <td>{p.planned ?? <span className="muted">Nothing</span>}{p.listed === false && <span className="muted"> (no name in the list)</span>}</td>
-            <td>{p.claims.length ? p.claims.map((c) => <div key={c.title}>{c.title} <span className="muted">({where(c.subjects)})</span></div>) : <span className="muted">{p.cut ? `No claim. Claude proposed “${p.cut}”, and the rule removed it.` : 'No claim'}</span>}</td>
+            <td>{p.claims.length ? p.claims.map((c) => <div key={c.title}>{c.title} <span className="muted">({where(c.subjects)})</span></div>) : <span className="muted">No claim</span>}</td>
           </tr>
         ))}</tbody>
       </table></div>
@@ -82,7 +82,7 @@ function Planned({ data }: { data: TenData }) {
 /** The second class. Some of its patterns have no name in the list that the AI uses for mistakes. */
 function NewClass({ data }: { data: TenData }) {
   const all = data.checks[0]!;
-  const unnamed = data.pupils.filter((p) => p.listed === false), cut = data.pupils.filter((p) => p.cut).length;
+  const unnamed = data.pupils.filter((p) => p.listed === false);
   return (
     <div className="t-root">
       <Heading sub={`${data.pupils.length} other pupils, and one new homework in each of the ten subjects. We gave ${all.planned} pupils a new pattern. The AI did not know which.`}>New patterns, in a new class</Heading>
@@ -94,7 +94,7 @@ function NewClass({ data }: { data: TenData }) {
       <section className="card ten-new" aria-labelledby="ten-new">
         <h2 id="ten-new">Can the AI find a pattern that has no name?</h2>
         <p>The AI has a list of names for mistakes. {unnamed.length} of the {all.planned} new patterns are not in that list. The AI found {unnamed.filter((p) => p.found).length} of these {unnamed.length}, and described each one in its own words.</p>
-        {cut > 0 && <p>Claude also proposed the other {cut === 1 ? 'one' : cut}, and the evidence was right. But our rule counts names. The nearest names are common in this class, so the rule removed a correct claim.</p>}
+        <p>Our first rule counted names, and it removed one of these correct claims. So we changed the rule after this result. Now Claude looks for the habit itself in the work of the whole class, and code compares each pupil with the others.</p>
         {all.others_with_claim > 0 && <p>The AI found {all.others_with_claim === 1 ? 'one real pattern' : `${all.others_with_claim} real patterns`} that we did not plan.</p>}
         <p>The AI misread the handwriting in all {all.missed} answers that have a wrong mark and did not go to the teacher.</p>
       </section>
@@ -133,7 +133,7 @@ function Patterns({ data, asked }: { data: TenData; asked?: string }) {
           {pupil.claims.length === 0 && <p className="card">There is no claim about this pupil. No kind of mistake stands out from the class.</p>}
           {pupil.claims.map((c, i) => <Claim key={c.title} claim={c} pupil={pupil} mark={i + 1} />)}
           <Grid pupil={pupil} data={data} />
-          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.${pupil.cut ? ` Claude proposed “${pupil.cut}”, but the rule removed it.` : ''}` : pupil.claims.length ? 'We planned no pattern. The code gives ordinary mistakes by chance, and this pupil got the same kind in several answers. So the AI found a real pattern that we did not plan.' : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
+          <details className="card"><summary>What we planned for this invented pupil</summary><p>{pupil.planned ? `${pupil.planned}.` : pupil.claims.length ? 'We planned no pattern. The code gives ordinary mistakes by chance, and this pupil got the same kind in several answers. So the AI found a real pattern that we did not plan.' : 'No pattern. The pupil makes ordinary mistakes of many kinds.'}</p></details>
         </section>
       </div>
     </div>
@@ -175,7 +175,7 @@ function Claim({ claim, pupil, mark }: { claim: TenClaim; pupil: TenPupil; mark:
     <article className="card ten-claim" aria-label={claim.title}>
       <div className="row"><span className={`ten-mark ten-mark-${mark}`} aria-hidden="true">{mark}</span><h3 className="ten-title">{claim.title}</h3></div>
       <p>{claim.text}</p>
-      <p><strong>{count(claim.evidence.length, 'answer')} in {where(claim.subjects)}.</strong> <span className="muted">The AI gave the nearest name to {count(claim.seen, 'mistake')} of this pupil. Usual in this class: about {claim.expected.toFixed(1)}.</span></p>
+      <p><strong>{count(claim.evidence.length, 'answer')} in {where(claim.subjects)}.</strong> <span className="muted">The AI then looked for this habit in all the work of the class. It counted {count(claim.seen, 'answer')} of this pupil. Usual in this class: about {claim.expected.toFixed(1)}.</span></p>
       {shown(first)}
       {rest.length > 0 && <details><summary>Show {count(rest.length, 'more answer')}</summary>{shown(rest)}</details>}
       <div className="ten-try"><h4>Try next</h4><p>{claim.try_next}</p></div>

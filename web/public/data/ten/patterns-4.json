@@ -3,12 +3,12 @@
  "checks": [
   {
    "label": "Class 9S",
-   "found": 7,
+   "found": 8,
    "planned": 8,
-   "others_with_claim": 1,
+   "others_with_claim": 2,
    "others": 4,
-   "claims": 8,
-   "supported": 8,
+   "claims": 10,
+   "supported": 10,
    "answers": 720,
    "right": 709,
    "flagged": 5,
@@ -227,7 +227,7 @@
       "geography"
      ],
      "seen": 8,
-     "expected": 0.16
+     "expected": 0.11
     }
    ],
    "answers": [
@@ -772,8 +772,7 @@
      "crop": "ten/computer-science-4/crops/c13-q6.webp"
     }
    ],
-   "listed": true,
-   "cut": null
+   "listed": true
   },
   {
    "id": "c14",
@@ -844,7 +843,7 @@
       "computer-science"
      ],
      "seen": 9,
-     "expected": 0.7
+     "expected": 0.59
     }
    ],
    "answers": [
@@ -1389,8 +1388,7 @@
      "crop": "ten/computer-science-4/crops/c14-q6.webp"
     }
    ],
-   "listed": true,
-   "cut": null
+   "listed": true
   },
   {
    "id": "c15",
@@ -1432,8 +1430,8 @@
       "french",
       "spanish"
      ],
-     "seen": 6,
-     "expected": 0.15
+     "seen": 4,
+     "expected": 0.0
     }
    ],
    "answers": [
@@ -1978,8 +1976,7 @@
      "crop": "ten/computer-science-4/crops/c15-q6.webp"
     }
    ],
-   "listed": true,
-   "cut": null
+   "listed": true
   },
   {
    "id": "c16",
@@ -2060,8 +2057,8 @@
       "spanish",
       "computer-science"
      ],
-     "seen": 11,
-     "expected": 2.49
+     "seen": 10,
+     "expected": 0.39
     }
    ],
    "answers": [
@@ -2606,8 +2603,7 @@
      "crop": "ten/computer-science-4/crops/c16-q6.webp"
     }
    ],
-   "listed": false,
-   "cut": null
+   "listed": false
   },
   {
    "id": "c17",
@@ -2676,6 +2672,7 @@
      ],
      "try_next": "Ask the pupil to finish \"because...\" without reusing any key word from the question.",
      "subjects": [
+      "maths",
       "physics",
       "chemistry",
       "biology",
@@ -2687,7 +2684,7 @@
       "computer-science"
      ],
      "seen": 9,
-     "expected": 1.15
+     "expected": 0.48
     }
    ],
    "answers": [
@@ -3232,8 +3229,7 @@
      "crop": "ten/computer-science-4/crops/c17-q6.webp"
     }
    ],
-   "listed": false,
-   "cut": null
+   "listed": false
   },
   {
    "id": "c18",
@@ -3314,7 +3310,7 @@
       "computer-science"
      ],
      "seen": 10,
-     "expected": 2.48
+     "expected": 0.31
     }
    ],
    "answers": [
@@ -3859,16 +3855,73 @@
      "crop": "ten/computer-science-4/crops/c18-q6.webp"
     }
    ],
-   "listed": false,
-   "cut": null
+   "listed": false
   },
   {
    "id": "c19",
    "name": "Tessa Moore",
    "planned": "Uses the everyday meaning of a subject word",
    "planned_kind": "everyday",
-   "found": false,
-   "claims": [],
+   "found": true,
+   "claims": [
+    {
+     "title": "Uses the everyday meaning of subject words",
+     "text": "In maths, science, history, geography, religious studies and computer science, the answers read a subject word in its everyday sense. Examples are 'vacuum', 'depression', 'climate' and 'miracle'.",
+     "mistakes": [
+      "idea",
+      "vague"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q4",
+       "note": "'Standard form' is read as the normal way of writing."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q2",
+       "note": "A vacuum is described as a thing that sucks, like a hoover."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q6",
+       "note": "Energy from the snack is read as feeling lively and excited."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q5",
+       "note": "Economic depression is read as people feeling very sad."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q3",
+       "note": "Climate is the mood or feeling of a place."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q2",
+       "note": "A miracle is a brilliant surprise, such as a late win."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q3",
+       "note": "A bit is 'just a small piece', so no number of bits is given."
+      }
+     ],
+     "try_next": "Ask for two meanings of one word, such as 'depression': the everyday one and the subject one.",
+     "subjects": [
+      "maths",
+      "physics",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 0.32
+    }
+   ],
    "answers": [
     {
      "subject": "maths-4",
@@ -4411,8 +4464,7 @@
      "crop": "ten/computer-science-4/crops/c19-q6.webp"
     }
    ],
-   "listed": false,
-   "cut": "Uses the everyday meaning of subject words"
+   "listed": false
   },
   {
    "id": "c20",
@@ -4474,7 +4526,7 @@
       "computer-science"
      ],
      "seen": 7,
-     "expected": 0.46
+     "expected": 0.19
     }
    ],
    "answers": [
@@ -5019,8 +5071,7 @@
      "crop": "ten/computer-science-4/crops/c20-q6.webp"
     }
    ],
-   "listed": false,
-   "cut": null
+   "listed": false
   },
   {
    "id": "c21",
@@ -5028,7 +5079,47 @@
    "planned": null,
    "planned_kind": null,
    "found": false,
-   "claims": [],
+   "claims": [
+    {
+     "title": "Reasons restate the point without explaining why",
+     "text": "In physics, history, French and Spanish, some explanations repeat the statement or point loosely at it. The deciding detail that says why is missing.",
+     "mistakes": [
+      "no_reason",
+      "vague"
+     ],
+     "evidence": [
+      {
+       "subject": "physics-4",
+       "question_id": "q2",
+       "note": "The bell is not heard because its sound cannot be heard there."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q1",
+       "note": "The diary is useful because it is a useful source."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q1",
+       "note": "States agreement, then 'so it is' verte, without saying voiture is feminine."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q3",
+       "note": "The ending 'has to go with the thing', with no noun, gender or number."
+      }
+     ],
+     "try_next": "After an explanation, ask 'What is it about this one that makes it happen?' and ban repeating the question.",
+     "subjects": [
+      "physics",
+      "history",
+      "french",
+      "spanish"
+     ],
+     "seen": 4,
+     "expected": 0.4
+    }
+   ],
    "answers": [
     {
      "subject": "maths-4",
@@ -5571,8 +5662,7 @@
      "crop": "ten/computer-science-4/crops/c21-q6.webp"
     }
    ],
-   "listed": null,
-   "cut": null
+   "listed": null
   },
   {
    "id": "c22",
@@ -6123,8 +6213,7 @@
      "crop": "ten/computer-science-4/crops/c22-q6.webp"
     }
    ],
-   "listed": null,
-   "cut": null
+   "listed": null
   },
   {
    "id": "c23",
@@ -6675,8 +6764,7 @@
      "crop": "ten/computer-science-4/crops/c23-q6.webp"
     }
    ],
-   "listed": null,
-   "cut": null
+   "listed": null
   },
   {
    "id": "c24",
@@ -6720,8 +6808,8 @@
       "religious-studies",
       "computer-science"
      ],
-     "seen": 12,
-     "expected": 4.21
+     "seen": 4,
+     "expected": 0.39
     }
    ],
    "answers": [
@@ -7266,8 +7354,7 @@
      "crop": "ten/computer-science-4/crops/c24-q6.webp"
     }
    ],
-   "listed": null,
-   "cut": null
+   "listed": null
   }
  ]
 }

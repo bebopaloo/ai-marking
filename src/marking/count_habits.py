@@ -4,7 +4,7 @@ Claude proposes habits from the work of one pupil (`habits.py`). Here a second j
 each answer of the class that has a mistake, and says which of the proposed habits it shows. It does not see
 the pupil, the names of mistakes, or who a habit is about. Code then compares the pupil with the class.
 
-Run: uv run python -m marking.count_habits prepare|collect|report ...
+Run: uv run python -m marking.count_habits prepare|collect ...   (then marking.count_report)
 """
 
 from __future__ import annotations
@@ -18,17 +18,13 @@ from pathlib import Path
 
 from pydantic import Field, TypeAdapter, ValidationError
 
-from marking import habits, new_class
+from marking import habits
 from marking.class_rule import MIN_EVIDENCE, surprise
 from marking.contracts import Model
-from marking.habits import Checked, Homeworks, Place
-from marking.mock_class import ROOT
-from marking.ten_subjects import DATA, SEED, Prescribed, dump, prescribed_in, split_name
+from marking.habits import Checked, Homeworks
+from marking.ten_subjects import DATA, SEED, dump
 
 OUT = DATA / "habits" / "counts"
-REPORT = ROOT / "docs" / "count-habits-report.json"
-COUNTED = ("all", "new-1")  # The two searches that the pass rules use for claims.
-VERSIONS = ("plain", "leave-one")
 
 Answer = tuple[str, str, str]  # The homework, the question and the pupil.
 Proposal = tuple[str, int]  # The pupil, and the place of the habit in the record.
@@ -168,7 +164,8 @@ def against_class(
 ) -> tuple[int, float]:
     """How often the pupil shows the habit, and how often the others do, for as many other mistakes.
 
-    The formula is the one in `habits.against_class`. Only the count is different.
+    The formula is the one in `habits.against_class`. Only the count is different. `leave_one` leaves out
+    the one other pupil who shows the habit most: two pupils with the same habit can hide each other.
     """
     everybody = {p for _, _, p in mistakes} | {pupil}
     wanted = Counter(p for _, _, p in shown)
@@ -196,7 +193,7 @@ def check(
         faults.append("does not stand out from the class")
     return Checked(
         habit=habit,
-        subjects=habits.scope_of(agreed),
+        subjects=habits.scope_of([(c.subject, c.question_id) for c in habit.evidence]),
         seen=seen,
         expected=round(expected, 2),
         score=round(score, 2),
@@ -204,103 +201,12 @@ def check(
     )
 
 
-def check_all(search: str, homeworks: Homeworks, leave_one: bool = False) -> dict[str, list[Checked]]:
+def check_all(search: str, homeworks: Homeworks, leave_one: bool = True) -> dict[str, list[Checked]]:
     shown = load_shown(search)
     return {
         p: [check(h, homeworks, shown[p, n], p, leave_one) for n, h in enumerate(r.habits)]
         for p, r in habits.load_records(search).items()
     }
-
-
-Keys = dict[str, dict[Place, habits.KeyEntry]]
-
-
-def count_quality(shown: set[Answer], mistakes: list[Answer], plan: Prescribed, keys: Keys) -> dict[str, int]:
-    """The count of a planned pattern against the key, in the whole class."""
-
-    def holds(a: Answer) -> bool:
-        entry = keys[a[2]][a[0], a[1]]
-        return plan.what in (entry.habit or entry.theme, entry.second)
-
-    true = {a for a in mistakes if holds(a)}
-    return {"in_key": len(true), "marked_of_these": len(true & shown), "marked": len(shown)}
-
-
-def judged(search: str) -> tuple[dict[Proposal, str | None], dict[Proposal, bool]]:
-    """For the second class: the pattern that the words say, and if the evidence supports the claim."""
-    codes, texts = new_class.coded(new_class.proposed()), new_class.pattern_codes()
-    picks = {p.claim: p.pattern for p in TypeAdapter(list[new_class.Pick]).validate_json(
-        (new_class.OUT / "words.json").read_bytes())}  # fmt: skip
-    checks = {c.claim: c.answers for c in TypeAdapter(list[new_class.ClaimCheck]).validate_json(
-        (new_class.OUT / "evidence.json").read_bytes())}  # fmt: skip
-    words, genuine = {}, {}
-    for code, (where, pupil, n) in codes.items():
-        if where == search:
-            good = sum(a.shows for a in checks[code])
-            words[pupil, n] = texts[picks[code]] if picks[code] else None
-            genuine[pupil, n] = good >= MIN_EVIDENCE and 4 * good >= 3 * len(checks[code])
-    return words, genuine
-
-
-def score(search: str) -> dict:
-    rounds = habits.SEARCHES[search]
-    homeworks, keys, records = (
-        habits.load_homeworks(rounds),
-        habits.keys_by_pupil(rounds),
-        habits.load_records(search),
-    )
-    new = search in habits.NEW_SEARCHES
-    plans = {p.pupil_id: p for p in prescribed_in(split_name(next(iter(homeworks)))[1])}
-    words, genuine = judged(search) if new else ({}, {})
-    shown, mistakes = load_shown(search), read(homeworks)
-
-    def planned(pupil: str, n: int, habit: habits.Habit) -> bool:
-        claim = (habit.title, [(e.subject, e.question_id) for e in habit.evidence])
-        fits = pupil in plans and habits.matches(plans[pupil], claim, keys[pupil])
-        return fits and (not new or words[pupil, n] == plans[pupil].text)
-
-    out: dict = {}
-    versions = {
-        "names": habits.check_all(records, homeworks, everywhere=True),
-        **{v: check_all(search, homeworks, v == "leave-one") for v in VERSIONS},
-    }
-    for version, checked in versions.items():
-        rows = [
-            {
-                "pupil": p,
-                "title": c.habit.title,
-                "kept": not c.faults,
-                "planned": planned(p, n, c.habit),
-                "supported": genuine[p, n] if new else habits.is_supported(c.habit, keys[p]),
-                "seen": c.seen,
-                "expected": c.expected,
-                "score": c.score,
-                "faults": c.faults,
-            }
-            for p, cs in checked.items()
-            for n, c in enumerate(cs)
-        ]
-        kept = [r for r in rows if r["kept"]]
-        out[version] = {
-            "found": sorted({r["pupil"] for r in kept if r["planned"]}),
-            "claims": len(kept),
-            "supported": sum(r["supported"] for r in kept),
-            "others_with_claim": sorted({r["pupil"] for r in kept} - set(plans)),
-            "rows": rows,
-        }
-    out["quality"] = {
-        p: count_quality(shown[p, n], mistakes, plans[p], keys)
-        for p, r in records.items()
-        for n, h in enumerate(r.habits)
-        if planned(p, n, h)
-    }
-    return out
-
-
-def report() -> dict:
-    out = {s: score(s) for s in habits.SEARCHES if (OUT / f"{s}.json").exists()}
-    dump(REPORT, out)
-    return out
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -310,22 +216,13 @@ def main(argv: list[str] | None = None) -> int:
         sub = commands.add_parser(name)
         sub.add_argument("--jobs", type=Path, required=True)
         sub.add_argument("--search", choices=habits.SEARCHES, required=True)
-    commands.add_parser("report")
     args = parser.parse_args(argv)
     if args.command == "prepare":
         print(f"{prepare(args.jobs, args.search)} job folders")
-    elif args.command == "collect":
+    else:
         faults = collect(args.jobs, args.search)
         print("\n".join(faults) or "Saved the counts")
         return 1 if faults else 0
-    else:
-        for search, s in report().items():
-            total = Counter()
-            for q in s["quality"].values():
-                total.update(q)
-            print(search, json.dumps(dict(total)))
-            for version in ("names", *VERSIONS):
-                print("  ", version, json.dumps({k: v for k, v in s[version].items() if k != "rows"}))
     return 0
 
 

@@ -20,7 +20,7 @@ from pydantic import Field, TypeAdapter, ValidationError
 from marking import habits
 from marking.contracts import Assignment, Model, PupilAnswer
 from marking.mock_class import ROOT
-from marking.ten_subjects import APP, DATA, NEW, NEW_PRESCRIBED, PRESCRIBED, SEED, dump, folder, names_in
+from marking.ten_subjects import DATA, NEW, NEW_PRESCRIBED, PRESCRIBED, SEED, dump, folder, names_in
 
 OUT = DATA / "habits" / "judges"
 REPORT = ROOT / "docs" / "new-class-report.json"
@@ -213,21 +213,6 @@ def report() -> dict:
             "genuine": sum(r["genuine"] for r in kept),
             "rows": rows,
         }
-        if search == habits.NEW_SEARCHES[0]:
-            score = habits.WayScore(
-                found=out[search]["found_patterns"],
-                others_with_claim=sorted({r["pupil"] for r in kept} - set(plans)),
-                extra=sum(not r["planned"] for r in kept if r["pupil"] in plans),
-            )
-            support = {search: {"claims": len(kept), "supported": out[search]["genuine"]}}
-            model = next(iter(records.values())).model
-            data = habits.app_data(homeworks, checked, {search: score}, support, model)
-            for p in data["pupils"]:
-                plan = plans.get(p["id"])
-                p["listed"] = plan.habit is None if plan else None
-                cut = [r["title"] for r in rows if r["pupil"] == p["id"] and r["planned"] and not r["kept"]]
-                p["cut"] = cut[0] if cut else None
-            dump(APP / "patterns-4.json", data)
     dump(REPORT, out)
     return out
 

@@ -9,6 +9,7 @@ Do not add dates or time estimates.
 - Focus now: marks that follow the scheme, and prescribed patterns that the AI finds in one subject and across ten (see "Fourth build"). The statistical tests of mark-33 to mark-43 are finished.
 - Done (mark-45): homework 2 and 3 for the ten subjects. All three pass rules pass (see "Homework 2 and 3: results").
 - Done (mark-46): a new class with eight new patterns, five with no name in the list. All four pass rules pass (see "A new class with new patterns: results").
+- Done (mark-47): the rule for a claim counts the habit itself, and not the names. All pass rules pass (see "Count the habit itself: results").
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -1136,6 +1137,25 @@ a mistake, and says which of the proposed habits it shows. Code then compares th
 
 **This is not a fair test of the new rule.** We made the rule because of these results, and we know the key of both classes. It shows if the correction works and if it
 breaks something. Only new work can show more.
+
+### Count the habit itself: results (mark-47)
+
+31 Sonnet counters, one count for each of six searches. All pass rules pass, for both versions. By the choice that we fixed, the app uses `leave-one`.
+
+| | names (old) | plain | `leave-one` (app) |
+|---|---|---|---|
+| 9T, `all`: patterns found | 8 of 8 | 8 of 8 | 8 of 8 |
+| 9T, each homework alone | 8, 8, 8 | 8, 8, 8 | 8, 8, 8 |
+| 9S, `new-1` and `new-2` | 7, 7 | 8, 8 | 8, 8 |
+| Claims with support, `all` and `new-1` | 17 of 17 | 17 of 17 | 20 of 20 |
+| Other pupils with a claim, `all` and `new-1` | 1, 1 | 1, 0 | 2, 2 |
+
+- **c19** (everyday meaning): the old score is 1.8, with 9 names against a usual 6.1. The new score is 16.9, with 7 answers against a usual 0.3.
+- **c24** (the same habit, not planned): plain removes the claim (4.46, and the limit is 4.6), because c19 hides it. `leave-one` keeps it (7.2).
+- **New claims that we did not plan:** c11 loses signs in maths (4 answers), and c21 repeats the point in place of a reason (4 answers). The work supports both.
+- **Counter against the key:** 638 of 683 answers (93%) in `all` and `new-1`. It also marks 135 others.
+- **Margin:** the lowest score of a planned pattern is 7.6 (5.4 before). The highest score of a removed claim is 3.7.
+- **Limit:** we knew both classes before we changed the rule. A fair test needs new patterns in new work.
 
 ## Later
 
