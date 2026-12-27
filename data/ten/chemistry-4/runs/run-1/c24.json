@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c24",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "A catalyst makes a reaction faster. It lasts",
+    "because the reactants are not used up and the",
+    "catalyst gets used up very slowly. One catalyst",
+    "only works for some reactions"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You said what a catalyst does to a reaction and which reactions one catalyst works for.",
+   "what_changed": "The mistake starts where you explain why the same lump lasts for months.",
+   "hint": "What do you think the lump of catalyst is like at the end of a reaction compared with the start?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "250 cm3 = 0.25 dm3",
+    "6 x 0.25 = 1.5 g/dm3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You changed the volume into dm3 correctly and gave a unit.",
+   "what_changed": "The method changed direction when you chose how to combine the mass and the volume.",
+   "hint": "What does the word 'per' in the unit tell you to do with the two quantities?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The atoms in an alloy are different sizes which",
+    "distorts the layers so they cannot slide over",
+    "each other easily"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly how the different sizes of atoms affect the layers.",
+   "what_changed": "You explained why it is harder, but one part of the question is not answered.",
+   "hint": "Have you answered the first question, about what an alloy actually is?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Mostly true, but some new biodegradable bags",
+    "do rot. The reason is decomposers cannot digest",
+    "normal plastic. A polymer is a chain of many",
+    "monomers. Some plastic ends up in the sea too."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the limit by saying it is mostly true and gave a clear reason about decomposers.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "copper sulfate, so all acid is used up. filter"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts clearly and briefly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "48 / 120 = 0.4 cm3/s",
+    "particles move faster, hit more often and more",
+    "hits have enough energy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your working with a unit and explained the particle ideas step by step.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained particle ideas, polymers and making a salt clearly.",
+  "work_on": "Check that you have answered every part of a question, and practise what concentration means before calculating it.",
+  "pattern": null
+ }
+}

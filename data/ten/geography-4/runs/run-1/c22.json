@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c22",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "1cm on the map is 25000cm in real life which is",
+    "250m which is a quarter of a km.",
+    "14 quarters = 3 and a half km"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each conversion from the map to real life very clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "An earthquake with nobody near cant harm anyone or",
+    "anything so no threat. A natural hazard means a",
+    "process of nature which is a risk to people or",
+    "buildings. Volcanos are one too."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear meaning and linked it to why an empty place matters.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Weather is whats happening in the sky right now or this",
+    "week. Climate is what a place is normally like, going by",
+    "records from decades. A freezing week is a blip, the",
+    "decades of records are what would have to drop."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed well why a short cold spell is different from a long record.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "90 000 goes into 4 500 000 fifty times so 50/km²",
+    "is the number of people. If you spread everyone out",
+    "evenly thats what each square would get, but really",
+    "they bunch up in some places."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained really well that people are not spread out evenly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Good - jobs. Bad - traffic. Jobs are seasonal."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave one clear effect of each kind and used a precise word about the jobs.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "discharge = 40 x 2 = 80 m/s",
+    "clay ground doesnt let water in so it flows over the",
+    "top to the river.",
+    "Lots of rain in a short time gets to the river all at",
+    "once.",
+    "Embankments make the sides taller so more water stays",
+    "in the river."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 6
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 1,
+   "went_well": "You explained clearly how clay ground and lots of rain can each add water to the river quickly.",
+   "what_changed": "The unit written after your discharge is not the one for this kind of measurement.",
+   "hint": "What do you get when you multiply an area by a speed, and how would its unit look?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your ideas clearly and link causes to their effects.",
+  "work_on": "Check that the unit on a calculation matches what you have worked out.",
+  "pattern": null
+ }
+}

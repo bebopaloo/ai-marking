@@ -1,0 +1,176 @@
+{
+ "pupil_id": "c21",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Energy transferred by a force. 100 J"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You linked work done to energy and gave a unit with your result.",
+   "what_changed": null,
+   "hint": "How could you show someone the steps you took to get your number?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A vacuum has no particles in it. You cant hear the",
+    "bell because its sound is not able to be heard in",
+    "there. Light can travel through a vacuum."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave a clear meaning and explained what light can do.",
+   "what_changed": "For the sound, you said that it is not heard but did not say why.",
+   "hint": "What does sound need to get from the bell to your ear?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "cost = £2.25",
+    "I got it from 2.5 kW times 3 hours = 7.5 kWh and",
+    "then times £0.30. So its quite expensive to leave on."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each step of your calculation and used the correct units for power and energy.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "15 - 3 = 12",
+    "12 / 4 = 3 m/s²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "Your working is clear, step by step, and you gave a unit.",
+   "what_changed": "One part of the question is not answered yet.",
+   "hint": "Have you answered the first question asked, before the calculation?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A wind farm only works when there is wind, and on",
+    "still days there is none. Biofuel doesnt depend on the",
+    "weather. Renewable = it will not run out. Wind",
+    "turbines are very tall."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts and explained what happens on still days.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "thinking distanse = 20 x 0.7 = 14m",
+    "stopping distance = 14 + 38 = 52 metres",
+    "The ice makes the braking distanse longer because",
+    "there is less friction between the tyres and road."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled each step of your calculation and explained the effect of ice using friction.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are well set out with units, and your stopping distance answer is very clear.",
+  "work_on": "Check that you answer every part of a question, and say why as well as what.",
+  "pattern": null
+ }
+}

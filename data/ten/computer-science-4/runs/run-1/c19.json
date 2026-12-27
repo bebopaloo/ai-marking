@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c19",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "An algorithm is a set of instructions that you",
+    "follow to complete a task. The order of the",
+    "steps is really important and they have to be",
+    "in the right order."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You explained clearly what an algorithm is and what it is used for.",
+   "what_changed": "For the second part, you said that order is important but did not yet say why.",
+   "hint": "What might happen to the task if two of the steps swapped places?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The value is 15 and the variable is called",
+    "score. A variable is a labelled place that",
+    "keeps a value, and the value is able to",
+    "change. Python makes it when you first use =."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise meaning of a variable and included both the name and the value.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "A byte has only a few bits in it, because a bit",
+    "just means a small piece.",
+    "2000 / 4 = 500 photos"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You showed your division and found the number of photos correctly.",
+   "what_changed": "In the first part, the question asked how many, and your words do not give an exact amount.",
+   "hint": "Can you remember the exact count of bits that make up one byte?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Logic errors are sneaky, the code is correct",
+    "Python so it runs and the computer has no idea",
+    "what you meant. Syntax errors break the",
+    "grammar rules so Python stops. A bug is any",
+    "problem that makes a program not do what it",
+    "should. The first one was a moth!"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why a logic error still runs while a syntax error makes Python stop.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6 MB to start with cos 6000 / 1000. a tenth of",
+    "that is 0.6 MB",
+    "if you chop out parts of a program to make it",
+    "small you never get them back and the",
+    "instructions have holes in so it probably wont",
+    "do its job"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps of the size change and explained well why losing parts of a program matters.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Browser sends a request to the server. Server",
+    "sends it back in packets, they can go different",
+    "ways, then your computer puts them in order.",
+    "3x8=24, 24/12=2 s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described each stage of the page's journey in order and showed your working for the time.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained variables, types of error, compression and the journey of a web page clearly, and you showed your working.",
+  "work_on": "Practise giving the reason when a question asks why, and giving exact amounts instead of general words.",
+  "pattern": null
+ }
+}

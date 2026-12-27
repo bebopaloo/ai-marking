@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c18",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "60 micrometres"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You gave your answer in the unit the question asked for.",
+   "what_changed": null,
+   "hint": "What steps could you write down so that someone else can follow how you got there?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A chemical that changes how your body",
+    "works. Some drugs don't treat any illness."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your definition is precise, and you gave a clear reason why not every drug is a medicine.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Antibiotics wont work on a cold as it is a",
+    "virus, and they only attack bacteria.",
+    "About the pupil: some bacteria do make",
+    "you ill but others are good, like the ones in",
+    "your gut. Also washing hands helps stop",
+    "colds."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both parts well and gave an example of helpful bacteria.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "An adaptation is a feature that helps an",
+    "animal survive.",
+    "All the fast rabbits live and all the slow",
+    "ones get eaten. The fast ones pass their",
+    "genes to their young."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "N2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You defined adaptation and explained that the fast rabbits pass their genes to their young.",
+   "what_changed": "The part about the chase treats the result as certain for every rabbit of each kind.",
+   "hint": "Could a fast rabbit ever be caught, or a slow one get away, and how could you word your sentence to allow for that?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Diffusion is like when you spray deodorant",
+    "and can smell it across the room.",
+    "Oxygen goes into the blood and carbon",
+    "dioxide goes into the alveoli."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a direction for both oxygen and carbon dioxide.",
+   "what_changed": "For the meaning of diffusion you described an example, but did not say what the particles are doing.",
+   "hint": "In your deodorant example, where are there many particles, where are there few, and what happens to them?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "900 kJ and 15 minutes",
+    "The muscles are respiring more, so the",
+    "heart beats faster to get more stuff to",
+    "them and take the bad stuff away."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "C2",
+     "line": 1
+    },
+    {
+     "code": "E1",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You linked more respiration in the muscles to the heart beating faster.",
+   "what_changed": "After the point about respiration, general words take the place of the names of what the blood carries.",
+   "hint": "Which substances do your muscles need for respiration, and which waste do they make?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know your definitions of drugs and adaptation, and you explain how antibiotics work clearly.",
+  "work_on": "Name the exact substances and processes in your explanations, and show your steps in calculations.",
+  "pattern": null
+ }
+}

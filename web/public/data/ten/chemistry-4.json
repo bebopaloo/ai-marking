@@ -1,0 +1,4641 @@
+{
+ "assignment": {
+  "id": "ten-chemistry-4",
+  "title": "Homework: Reactions and materials",
+  "class_name": "9S Chemistry",
+  "teacher": "Dr Amin",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "What catalysts do",
+    "text": "What does the word catalyst mean in chemistry? A factory uses the same lump of catalyst for months: explain why it lasts. Then say which reactions one catalyst can speed up.",
+    "topic": "What a catalyst is",
+    "marks": 3,
+    "answer": "A catalyst speeds up a reaction and is not used up. One catalyst works only for certain reactions.",
+    "worked": [
+     "A catalyst makes a reaction faster.",
+     "It is not used up, so the same lump can work again and again.",
+     "Each catalyst speeds up only some reactions."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that a catalyst speeds up a reaction (makes it faster or increases its rate). 'Helps', 'starts', 'changes' or 'causes' a reaction is not enough. An example of a catalyst alone is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says that the catalyst is not used up (or is chemically unchanged at the end). 'It lasts', 'it can be used again' or 'it does not run out' only repeats the question and is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that one catalyst speeds up only some (certain, particular) reactions, that different reactions need different catalysts, or that it cannot speed up all of them. 'All', 'any' or 'every reaction' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is a catalyst used up in the reaction that it speeds up? Answer yes or no.",
+     "accepted": [
+      "no",
+      "No"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Salt solution strength",
+    "text": "A pupil dissolves 6 g of salt in water to make 250 cm3 of solution. Calculate the concentration of the solution in grams per cubic decimetre. Show your working.",
+    "topic": "Concentration of a solution",
+    "marks": 3,
+    "answer": "24 g/dm3",
+    "worked": [
+     "1 dm3 = 1000 cm3, so 250 cm3 = 0.25 dm3.",
+     "Concentration = mass divided by volume = 6 divided by 0.25.",
+     "Concentration = 24 g/dm3."
+    ],
+    "scheme": [
+     {
+      "code": "W1",
+      "marks": 1,
+      "text": "Shows mass divided by volume with a change of volume unit: 6 ÷ 0.25, 6 × 4 (with 1000 ÷ 250 = 4), or 6 ÷ 250 × 1000. W1 is still earned if the conversion or the arithmetic has a slip, when this method is shown. The conversion alone, a multiplication of mass by volume, or volume divided by mass is not enough. A result with no working is not enough."
+     },
+     {
+      "code": "N1",
+      "marks": 1,
+      "text": "Gives the number 24. A different number earns nothing, even if it follows correctly from an earlier slip."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "Writes the unit g/dm3 (g per dm3, grams per cubic decimetre) with the final value, even if the number is wrong. 'g', 'g/cm3', 'dm3' or no unit is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A solution has 10 g of salt in 0.5 dm3. What is its concentration in g/dm3? Give the number.",
+     "accepted": [
+      "20"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Why alloys are hard",
+    "text": "What is an alloy? Explain why an alloy is usually harder than the pure metal that it is made from.",
+    "topic": "What an alloy is and why it is hard",
+    "marks": 3,
+    "answer": "A mixture of a metal with other elements. Different sized atoms distort the layers, so the layers cannot slide easily.",
+    "worked": [
+     "An alloy is a mixture of a metal with one or more other elements.",
+     "The other atoms are a different size, so they distort the layers.",
+     "The layers cannot slide over each other easily."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that an alloy is a mixture of a metal with at least one other element (or a mixture of metals). 'A compound', 'metals chemically joined' or 'a strong metal' is not enough. An example such as steel or brass alone is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says that the atoms are different sizes, or that the added atoms distort or break up the regular layers. 'It has different atoms' with no mention of size or layers is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Says that the layers (or atoms) cannot slide over each other easily. 'It is stronger', 'it is harder to bend' or 'the atoms are tighter' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is an alloy a mixture or a compound?",
+     "accepted": [
+      "mixture",
+      "a mixture"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Polymers and landfill",
+    "text": "What is a polymer? Then think about plastic waste buried in landfill. How far is it true that plastics do not rot away there? Give a reason.",
+    "topic": "Polymers and plastics waste",
+    "marks": 3,
+    "answer": "A long molecule made of many small molecules joined. Most plastics do not rot, though some do, because microbes cannot break them down.",
+    "worked": [
+     "A polymer is a very long molecule made from many small molecules (monomers) joined together.",
+     "Most plastics do not rot, but some special biodegradable plastics do.",
+     "Microbes cannot break down the molecules of most plastics."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that a polymer is a long (large) molecule made of many small molecules or monomers joined together. 'A plastic' or an example such as poly(ethene) alone is not enough. 'Lots of molecules' with no idea of joining is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Gives the limit: MOST (or normal, or ordinary) plastics do not rot, or take hundreds of years, OR some biodegradable plastics do rot. 'Plastics do not rot', 'it is true', 'never' or 'no plastic rots' with no limit is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Gives the reason: microbes (bacteria, fungi, decomposers) cannot break the plastic down, or can do so only very slowly. 'Because it is plastic', 'because it is not biodegradable' or 'because it does not rot' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the name of the small molecules that join to make a polymer?",
+     "accepted": [
+      "monomer",
+      "monomers"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Making copper sulfate",
+    "text": "A pupil makes a salt from copper oxide and sulfuric acid. What is the salt called? Explain why the pupil adds copper oxide until some is left over, and say how to remove the extra.",
+    "topic": "Making a salt from an acid and a metal oxide",
+    "marks": 3,
+    "answer": "Copper sulfate. Extra is added so that all the acid is used up. Filter it off.",
+    "worked": [
+     "The salt is copper sulfate.",
+     "Adding extra copper oxide makes sure all the acid reacts.",
+     "Filter the mixture to remove the copper oxide that is left."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the salt as copper sulfate (copper sulphate). 'Copper chloride', 'sulfuric acid', 'sodium chloride' or 'salt' is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says that this makes sure all the acid reacts (is used up or neutralised, so no acid is left). 'So the reaction works', 'to get more' or 'so there is some left over' is not enough. Saying that all the copper oxide is used up is not enough."
+     },
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "Says to filter (filtration, filter paper and funnel). The extra copper oxide stays in the paper. 'Evaporate', 'sieve', 'take it out' or a filtration that keeps the salt in the paper is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which method removes an unreacted solid from a solution?",
+     "accepted": [
+      "filtration",
+      "filtering",
+      "filter"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Marble chips rate",
+    "text": "Marble chips in hydrochloric acid give 48 cm3 of gas in 2 minutes. Calculate the mean rate of reaction in cm3 per second. Show your working. Then use ideas about particles to explain why warmer acid makes the reaction faster.",
+    "topic": "Rate of a reaction experiment",
+    "marks": 6,
+    "answer": "0.4 cm3/s. Warm particles move faster, collide more often, and more collisions have enough energy to react.",
+    "worked": [
+     "2 minutes = 120 seconds.",
+     "Rate = 48 divided by 120 = 0.4 cm3/s.",
+     "In warmer acid the particles have more energy and move faster.",
+     "They collide more often.",
+     "More of the collisions have enough energy to react."
+    ],
+    "scheme": [
+     {
+      "code": "W1",
+      "marks": 1,
+      "text": "Shows 48 divided by the time with minutes changed to seconds: 48 ÷ 120, or 48 ÷ 2 then ÷ 60. A slip in the conversion or arithmetic is allowed if this method is shown. 48 ÷ 2 alone, or a result with no working, is not enough."
+     },
+     {
+      "code": "N1",
+      "marks": 1,
+      "text": "Gives the number 0.4. A different number earns nothing, even if it follows from an earlier slip."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "Writes the unit cm3/s (cm3 per second) with the final rate, even if the number is wrong. 'cm3', 's', 'cm3 per minute' or no unit is not enough."
+     },
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says that the particles move faster or have more (kinetic) energy. 'The acid is hotter' or 'particles are more active' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Says that the particles collide more often (more frequent collisions, more collisions each second, or more collisions). 'They collide' alone is not enough."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "Says that more of the collisions have enough energy to react, or that a bigger share of collisions are successful, or that they hit with more energy so more of them react. 'More collisions' alone, or particles having more energy with no link to whether collisions react, is not enough. Saying that all or every collision causes a reaction does not earn this mark."
+     }
+    ],
+    "practice": {
+     "text": "A reaction gives 30 cm3 of gas in 60 seconds. What is the mean rate in cm3 per second? Give the number.",
+     "accepted": [
+      "0.5"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c13",
+    "name": "Nadia Karim"
+   },
+   "summary": {
+    "did_well": "Your explanations of catalysts, alloys, polymers and making a salt are clear and complete.",
+    "work_on": "Have a go at every question, and check that the unit after a calculated value fits the quantity.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c14",
+    "name": "Owen Price"
+   },
+   "summary": {
+    "did_well": "You gave clear explanations about catalysts, atom layers, salts and particles.",
+    "work_on": "Show your working in calculations, and check that you have answered every part with a correct reason.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c15",
+    "name": "Priya Shah"
+   },
+   "summary": {
+    "did_well": "You showed your working in calculations and explained most of the science clearly.",
+    "work_on": "Practise explaining, with particle ideas, what changes when a reaction mixture is heated.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c16",
+    "name": "Quinn Daly"
+   },
+   "summary": {
+    "did_well": "You showed clear calculations and strong explanations of catalysts and reaction rates.",
+    "work_on": "Practise giving exact meanings for key words such as alloy and polymer.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c17",
+    "name": "Ruby Stone"
+   },
+   "summary": {
+    "did_well": "You explain ideas well in your own words, especially alloys and particles.",
+    "work_on": "Practise giving the reason when a question asks why, and check units and separating methods.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c18",
+    "name": "Samir Haddad"
+   },
+   "summary": {
+    "did_well": "You set out your calculations clearly and explained alloys, polymers and collisions very well.",
+    "work_on": "Practise which reactions a single catalyst can work on.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c19",
+    "name": "Tessa Moore"
+   },
+   "summary": {
+    "did_well": "You showed clear working in the calculations and explained particles, plastics and making a salt very well.",
+    "work_on": "Practise explaining how the properties of a material come from the way its atoms are arranged.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c20",
+    "name": "Umar Khan"
+   },
+   "summary": {
+    "did_well": "You explained the science ideas clearly and answered each part of the written questions.",
+    "work_on": "Check your arithmetic in calculations, for example by estimating the size of the result.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c21",
+    "name": "Violet Chan"
+   },
+   "summary": {
+    "did_well": "You answered every part of each question and explained your science clearly in your own words.",
+    "work_on": "Practise using the scientific word 'particles' and checking the spelling of key words.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c22",
+    "name": "Will Baxter"
+   },
+   "summary": {
+    "did_well": "Your calculations are clearly set out, and you explained collisions and making a salt very well.",
+    "work_on": "Practise what kind of substance an alloy is, and which reactions a catalyst works on.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c23",
+    "name": "Yara Aziz"
+   },
+   "summary": {
+    "did_well": "Your calculations are clearly set out, and you explained reaction rates and making a salt well.",
+    "work_on": "When you compare two things or use two similar words, check that each description is with the right one.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c24",
+    "name": "Zach Turner"
+   },
+   "summary": {
+    "did_well": "You explained particle ideas, polymers and making a salt clearly.",
+    "work_on": "Check that you have answered every part of a question, and practise what concentration means before calculating it.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c13",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A catalist speeds up a reacshun.",
+    "It lasts becuase it dosnt get used up.",
+    "One catalyst only works for certain reactions."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts clearly, one on each line.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c13-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3518,
+     "w": 0.4946,
+     "h": 0.1186
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5,
+     "w": 0.5339,
+     "h": 0.1304
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6285,
+     "w": 0.633,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "W1",
+     "N1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "250 cm3 is 0.25 dm3",
+    "6 ÷ 0.25 = 24g"
+   ],
+   "theme": "unit",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You changed the volume unit first and showed each step clearly.",
+    "what_changed": "The unit written with your final value does not match what the question asks for.",
+    "hint": "What does a concentration tell you about the amount of solid and the volume of solution?"
+   },
+   "crop": "ten/chemistry-4/crops/c13-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3439,
+     "w": 0.2982,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0741,
+     "y": 0.496,
+     "w": 0.2464,
+     "h": 0.1126
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its when you blend a metal with something else",
+    "without them reacting. the odd sized bits mess up",
+    "the neat rows, so the rows get stuck and cant",
+    "glide"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how the odd sized bits upset the rows so they cannot glide.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c13-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.2961,
+     "w": 0.7,
+     "h": 0.1438
+    },
+    {
+     "x": 0.0982,
+     "y": 0.4485,
+     "w": 0.7518,
+     "h": 0.1459
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5966,
+     "w": 0.6884,
+     "h": 0.1159
+    },
+    {
+     "x": 0.067,
+     "y": 0.7747,
+     "w": 0.0714,
+     "h": 0.1116
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "long molecule made of lots of small ones. mostly",
+    "true. bacteria cant break it down"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a limit with the word 'mostly' and a reason about bacteria.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c13-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.4182,
+     "w": 0.6813,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0804,
+     "y": 0.5958,
+     "w": 0.4946,
+     "h": 0.1075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "You filter it to get the extra black powder out.",
+    "You add too much so no acid is left in there. The",
+    "salt is copper sulfate and it makes blue crystals."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the salt, gave the reason for adding extra and said how to remove it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c13-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.4182,
+     "w": 0.6884,
+     "h": 0.1355
+    },
+    {
+     "x": 0.075,
+     "y": 0.5631,
+     "w": 0.7214,
+     "h": 0.1869
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7664,
+     "w": 0.7188,
+     "h": 0.1659
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "What unit of time does the question ask you to use for the rate?"
+   },
+   "crop": "ten/chemistry-4/crops/c13-q6.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "makes a reaction faster. not used up. only",
+    "some reactions"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts briefly and clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c14-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.3281,
+     "w": 0.6982,
+     "h": 0.1225
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5138,
+     "w": 0.2241,
+     "h": 0.0652
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "24 g/dm3"
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Your value is correct and you gave its unit.",
+    "what_changed": null,
+    "hint": "What steps could you write down to show how you got from the mass and volume to your result?"
+   },
+   "crop": "ten/chemistry-4/crops/c14-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3498,
+     "w": 0.1437,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The atoms in an alloy are different sizes, which",
+    "distorts the layers so they cannot slide over",
+    "each other easily."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the hardness well using atom sizes and layers.",
+    "what_changed": "One part of the question, about what an alloy is, was left out.",
+    "hint": "Have you answered the first question as well as the one about hardness?"
+   },
+   "crop": "ten/chemistry-4/crops/c14-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.2983,
+     "w": 0.7312,
+     "h": 0.1266
+    },
+    {
+     "x": 0.0902,
+     "y": 0.4292,
+     "w": 0.7348,
+     "h": 0.118
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5987,
+     "w": 0.2848,
+     "h": 0.1073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A polymer is a long chain made of monomers.",
+    "Most plastics dont rot, because there is no",
+    "sunlight to melt them under the soil."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You described a polymer well and said that this is true of most plastics.",
+    "what_changed": "The reason you gave for plastics not rotting is where it went wrong.",
+    "hint": "What living things usually make dead material rot in the ground?"
+   },
+   "crop": "ten/chemistry-4/crops/c14-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3785,
+     "w": 0.6884,
+     "h": 0.1519
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5631,
+     "w": 0.6929,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0795,
+     "y": 0.715,
+     "w": 0.5857,
+     "h": 0.1659
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "coper sulphate",
+    "so that all of the acid gets used up",
+    "then you filtre it with filter paper"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the salt, explained the extra and described how to remove it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c14-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.4112,
+     "w": 0.2268,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5631,
+     "w": 0.6018,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0813,
+     "y": 0.715,
+     "w": 0.5527,
+     "h": 0.1612
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "B3",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "0.4 cm3/s",
+    "Particles move faster when warm so they",
+    "collide more often and more of the collisions",
+    "have enough energy."
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Your particle explanation is complete and in a sensible order.",
+    "what_changed": "The rate is given without the steps that show where it came from.",
+    "hint": "What did you do with the volume and the time to find the rate?"
+   },
+   "crop": "ten/chemistry-4/crops/c14-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3296,
+     "w": 0.1598,
+     "h": 0.09
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4678,
+     "w": 0.6607,
+     "h": 0.1093
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5788,
+     "w": 0.7089,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7058,
+     "w": 0.3205,
+     "h": 0.0804
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its a thing that gets the chemicals to react",
+    "quicker but it doesnt get eaten up in it. so",
+    "you still have the same lump after. and you",
+    "need a different one for different reactions"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the same lump is still there and that different reactions need different catalysts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c15-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.334,
+     "w": 0.6482,
+     "h": 0.1087
+    },
+    {
+     "x": 0.092,
+     "y": 0.4901,
+     "w": 0.6464,
+     "h": 0.1146
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6087,
+     "w": 0.6625,
+     "h": 0.1344
+    },
+    {
+     "x": 0.0643,
+     "y": 0.751,
+     "w": 0.6821,
+     "h": 0.1225
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Answer = 24 grams per dm3.",
+    "Because 1000 / 250 = 4 and 4 x 6 = 24.",
+    "It would taste salty."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your working and gave the full unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c15-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.3419,
+     "w": 0.4304,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4625,
+     "w": 0.65,
+     "h": 0.1206
+    },
+    {
+     "x": 0.1,
+     "y": 0.6423,
+     "w": 0.2902,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An aloy is a mictur of metals.",
+    "The atoms are diffrent sizes so the layers",
+    "cant slyde over eachother."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the different sizes of atoms to what happens to the layers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c15-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.309,
+     "w": 0.4589,
+     "h": 0.1009
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4356,
+     "w": 0.667,
+     "h": 0.103
+    },
+    {
+     "x": 0.0884,
+     "y": 0.588,
+     "w": 0.4018,
+     "h": 0.1416
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Its a giant chain where loads of little units",
+    "are linked. ordinary plastic stays there for",
+    "hundreds of years as nothing living can eat it,",
+    "only special ones go away"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You separated ordinary plastic from special ones and gave a reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c15-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.3995,
+     "w": 0.6518,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5327,
+     "w": 0.6295,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7103,
+     "w": 0.7268,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8551,
+     "w": 0.3625,
+     "h": 0.1308
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the salt is copper sulfate. keep tipping in the",
+    "oxide so there isnt any acid still hanging",
+    "about. then pour it through paper in a funnel",
+    "and the black bits get caught"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described clearly how the black bits get caught in the paper.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c15-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3995,
+     "w": 0.6946,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5631,
+     "w": 0.6107,
+     "h": 0.1192
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6939,
+     "w": 0.6545,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8598,
+     "w": 0.442,
+     "h": 0.1121
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "48 ÷ 120 = 0.4 cm3/s",
+    "When it is warmer the particles get bigger, so",
+    "they collide more often."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "Your rate calculation is clear and has a unit, and you wrote about how often particles collide.",
+    "what_changed": "The explanation went wrong where you described what heating does to the particles.",
+    "hint": "What do particles gain when they are heated, and what could that mean for what happens when they collide?"
+   },
+   "crop": "ten/chemistry-4/crops/c15-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3424,
+     "w": 0.3411,
+     "h": 0.0804
+    },
+    {
+     "x": 0.083,
+     "y": 0.4566,
+     "w": 0.6848,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5804,
+     "w": 0.3411,
+     "h": 0.0884
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Each one only works on particular reactions,",
+    "not any old one. It lasts for months as it is",
+    "still there unchanged at the end. It means",
+    "something that increases the rate.",
+    "Factories like them because they save",
+    "money."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered all three parts and explained clearly why the lump lasts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c16-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.2889,
+     "w": 0.7196,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0804,
+     "y": 0.412,
+     "w": 0.7,
+     "h": 0.0906
+    },
+    {
+     "x": 0.1009,
+     "y": 0.5179,
+     "w": 0.7348,
+     "h": 0.1231
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6342,
+     "w": 0.6062,
+     "h": 0.1316
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7641,
+     "w": 0.6509,
+     "h": 0.1162
+    },
+    {
+     "x": 0.0643,
+     "y": 0.9128,
+     "w": 0.1036,
+     "h": 0.0667
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "6 / 0.25 = 24 g/dm3"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your division and gave the unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c16-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3512,
+     "w": 0.3429,
+     "h": 0.1435
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An alloy is something like bronze or steel. It",
+    "is harder because the different sized",
+    "atoms stop the layers sliding"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained the hardness clearly using atom sizes and layers.",
+    "what_changed": "For what an alloy is, you gave examples but not the meaning of the word.",
+    "hint": "What do bronze and steel have in common in the way they are made up?"
+   },
+   "crop": "ten/chemistry-4/crops/c16-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3021,
+     "w": 0.7607,
+     "h": 0.1546
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4309,
+     "w": 0.6884,
+     "h": 0.1616
+    },
+    {
+     "x": 0.0723,
+     "y": 0.6511,
+     "w": 0.5054,
+     "h": 0.1499
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A polymer is a small molecule, and lots of",
+    "them join to make a long monomer. Most",
+    "plastics dont rot because microbes cant",
+    "break them down."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a clear limit about plastics and a good reason involving microbes.",
+    "what_changed": "Two key words changed places when you described what a polymer is.",
+    "hint": "What do the word beginnings 'poly' and 'mono' tell you about size or number?"
+   },
+   "crop": "ten/chemistry-4/crops/c16-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3879,
+     "w": 0.6937,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5467,
+     "w": 0.6705,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7056,
+     "w": 0.675,
+     "h": 0.1262
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8575,
+     "w": 0.3036,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "copper sulfate, so all acid is used up.",
+    "filter"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave the salt, the reason and the method in very few words.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c16-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3832,
+     "w": 0.6509,
+     "h": 0.1519
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5911,
+     "w": 0.0884,
+     "h": 0.1051
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "48 / 120 = 0.4 cm3/s",
+    "particles move faster, hit more often and",
+    "more hits have enough energy"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your rate working and gave each particle idea clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c16-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.3457,
+     "w": 0.3759,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4534,
+     "w": 0.7348,
+     "h": 0.0932
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5932,
+     "w": 0.5009,
+     "h": 0.0884
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It speeds up reactions. It lasts for",
+    "months because it is long lasting so it can",
+    "keep being used for a long time. Only",
+    "certain reactions."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what a catalyst does to a reaction and which reactions it works on.",
+    "what_changed": "The part about why it lasts says again that it lasts, without giving the reason.",
+    "hint": "What happens to the catalyst itself while the reaction is going on?"
+   },
+   "crop": "ten/chemistry-4/crops/c17-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.3498,
+     "w": 0.6071,
+     "h": 0.1067
+    },
+    {
+     "x": 0.1018,
+     "y": 0.4743,
+     "w": 0.675,
+     "h": 0.1067
+    },
+    {
+     "x": 0.0804,
+     "y": 0.6285,
+     "w": 0.6188,
+     "h": 0.1245
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7866,
+     "w": 0.2839,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a quarter of a dm3 has 6g in it so a whole",
+    "dm3 needs four lots. 6+6+6+6 = 24 grams",
+    "in every cubic decimetre"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You reasoned clearly from a quarter to a whole cubic decimetre and gave the unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c17-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3557,
+     "w": 0.7089,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4842,
+     "w": 0.6848,
+     "h": 0.1126
+    },
+    {
+     "x": 0.1027,
+     "y": 0.6561,
+     "w": 0.4,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its when you blend a metal with something",
+    "else without them reacting the odd sized",
+    "bits mess up the neat rows, so the rows",
+    "get stuck and cant glide"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained in your own words how the different sized bits stop the rows moving.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c17-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.2618,
+     "w": 0.6679,
+     "h": 0.1545
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4399,
+     "w": 0.6929,
+     "h": 0.1288
+    },
+    {
+     "x": 0.0777,
+     "y": 0.5644,
+     "w": 0.6571,
+     "h": 0.1545
+    },
+    {
+     "x": 0.075,
+     "y": 0.7725,
+     "w": 0.4089,
+     "h": 0.1266
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "long molecule made of lots of small ones.",
+    "mostly true. bacteria cant break it down"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, clear answer with a limit and a reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c17-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3925,
+     "w": 0.6295,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5491,
+     "w": 0.6545,
+     "h": 0.1565
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The salt is copper sulfate. Extra is added",
+    "so all the acid is used up. To get rid of",
+    "the extra you evaporate it off."
+   ],
+   "theme": "idea",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You named the salt and explained why extra is added.",
+    "what_changed": "The method for removing the leftover solid is where it went wrong.",
+    "hint": "The leftover powder has not dissolved, so what could stop it while the liquid passes through?"
+   },
+   "crop": "ten/chemistry-4/crops/c17-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.3902,
+     "w": 0.7036,
+     "h": 0.1519
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5584,
+     "w": 0.6643,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7266,
+     "w": 0.5179,
+     "h": 0.1425
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2x60=120, and 120 goes into 48 nought",
+    "point four times, so 0.4 dm3 every second.",
+    "heat gives the bits more energy so they",
+    "whizz round and bump into each other more",
+    "times a second and the bumps are harder",
+    "so a bigger share actually react"
+   ],
+   "theme": "unit",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You gave a full particle explanation, including what share of the bumps lead to a reaction.",
+    "what_changed": "The unit written with your rate does not match the one used in the question.",
+    "hint": "Which volume unit was the gas measured in?"
+   },
+   "crop": "ten/chemistry-4/crops/c17-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3376,
+     "w": 0.6634,
+     "h": 0.1029
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4405,
+     "w": 0.7179,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5531,
+     "w": 0.6402,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6559,
+     "w": 0.7295,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0625,
+     "y": 0.7653,
+     "w": 0.6839,
+     "h": 0.1029
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8955,
+     "w": 0.5196,
+     "h": 0.09
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A catalyst makes reactions go faster and",
+    "doesnt get used up, so it lasts for months.",
+    "It can speed up every single reaction."
+   ],
+   "theme": "idea",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You explained clearly what a catalyst does and why it lasts.",
+    "what_changed": "The last sentence, about which reactions it works on, is where the idea went wrong.",
+    "hint": "Why might a factory need to choose its catalyst carefully for the job it is doing?"
+   },
+   "crop": "ten/chemistry-4/crops/c18-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3617,
+     "w": 0.6616,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4941,
+     "w": 0.6545,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0893,
+     "y": 0.668,
+     "w": 0.5705,
+     "h": 0.1146
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "250cm3 = 0.25 dm3",
+    "6 devided by 0.25 = 24",
+    "consentration is 24 g/dm3"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You converted the volume first, showed your division and gave the unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c18-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3419,
+     "w": 0.2973,
+     "h": 0.1107
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5059,
+     "w": 0.3589,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6601,
+     "w": 0.425,
+     "h": 0.1087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Mixture of a metal and other elements.",
+    "different size atoms so layers cant slide"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You said what an alloy is and linked atom size to the layers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c18-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.2897,
+     "w": 0.6179,
+     "h": 0.1159
+    },
+    {
+     "x": 0.0705,
+     "y": 0.4549,
+     "w": 0.6384,
+     "h": 0.1395
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A polimer is a big long molicule made of",
+    "monomers joined up.",
+    "Most plastics dont rot becuase microbs",
+    "cant brake them down."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described a polymer well and gave a clear reason about microbes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c18-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3995,
+     "w": 0.6018,
+     "h": 0.1519
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5794,
+     "w": 0.3134,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7196,
+     "w": 0.6152,
+     "h": 0.1402
+    },
+    {
+     "x": 0.0696,
+     "y": 0.8692,
+     "w": 0.3688,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "coper sulphate",
+    "so that all of the acid gets used up",
+    "then you filtre it with filter paper"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts: the salt, the reason for the extra and how to remove it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c18-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.4393,
+     "w": 0.2446,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5841,
+     "w": 0.542,
+     "h": 0.1472
+    },
+    {
+     "x": 0.075,
+     "y": 0.7687,
+     "w": 0.542,
+     "h": 0.1215
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 6
+    },
+    {
+     "code": "N1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "When its warm more collisions have enough",
+    "energy to react. Also they collide more",
+    "frequently because the particles are",
+    "zooming about faster. The gas is carbon",
+    "dioxide.",
+    "Rate: 48 / 2 = 24, 24 / 60 = 0.4 cm3/s"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave all the particle ideas and showed each step of your rate calculation.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c18-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3537,
+     "w": 0.6714,
+     "h": 0.1109
+    },
+    {
+     "x": 0.0768,
+     "y": 0.4598,
+     "w": 0.5875,
+     "h": 0.0916
+    },
+    {
+     "x": 0.1,
+     "y": 0.5707,
+     "w": 0.5821,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6881,
+     "w": 0.6509,
+     "h": 0.0932
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7974,
+     "w": 0.1196,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8923,
+     "w": 0.5813,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its a thing that gets the chemicals to react",
+    "quicker but it doesnt get eaten up in it, so",
+    "you still have the same lump after. and you",
+    "need a different one for different reactions"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered all three parts of the question clearly, in your own words.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c19-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3557,
+     "w": 0.6027,
+     "h": 0.0988
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5178,
+     "w": 0.6027,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6522,
+     "w": 0.5991,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7964,
+     "w": 0.6098,
+     "h": 0.0791
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Answer = 24 grams per dm3.",
+    "Because 1000 / 250 > 4 and 4 x 6 = 24.",
+    "It would taste salty."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your working and gave the unit with your answer.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c19-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3439,
+     "w": 0.3964,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4822,
+     "w": 0.5652,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6462,
+     "w": 0.2741,
+     "h": 0.1028
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An alloy is a mix of metals. It is harder",
+    "because it is more difficult to make, you have",
+    "to melt two things and get the amounts right."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained that an alloy is a mix of metals.",
+    "what_changed": "Your reason for the hardness is about how the alloy is made, not about what is inside it.",
+    "hint": "If you could zoom in on the atoms in an alloy, what might look different from a pure metal?"
+   },
+   "crop": "ten/chemistry-4/crops/c19-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.294,
+     "w": 0.5714,
+     "h": 0.1137
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4249,
+     "w": 0.65,
+     "h": 0.1094
+    },
+    {
+     "x": 0.083,
+     "y": 0.6116,
+     "w": 0.6598,
+     "h": 0.1052
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its a giant chain where loads of little units",
+    "are linked. ordinary plastic stays there for",
+    "hundreds of years as nothing living can eat it,",
+    "only special ones go away"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You were careful to separate ordinary plastic from special kinds, and you gave a reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c19-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.4019,
+     "w": 0.6071,
+     "h": 0.1238
+    },
+    {
+     "x": 0.092,
+     "y": 0.5397,
+     "w": 0.6152,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0714,
+     "y": 0.715,
+     "w": 0.6393,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8808,
+     "w": 0.3402,
+     "h": 0.1051
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the salt is copper sulfate. Keep tipping in the",
+    "oxide so there isnt any acid still hanging",
+    "about, then pour it through paper in a funnel",
+    "and the black bits get caught"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the salt, explained why extra is added and described how to remove it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c19-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3902,
+     "w": 0.6679,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5257,
+     "w": 0.5795,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7056,
+     "w": 0.6179,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8318,
+     "w": 0.4143,
+     "h": 0.1355
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 2
+    },
+    {
+     "code": "N1",
+     "line": 2
+    },
+    {
+     "code": "U1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 mins > 120 secs",
+    "48 devided by 120 = 0.4 cm3 per second",
+    "The particals have more enery and move quicker",
+    "so they colide more offen and more of the",
+    "collisions are sucessful."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You changed the time into seconds first and linked your particle ideas in a clear chain.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c19-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3457,
+     "w": 0.2429,
+     "h": 0.0756
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4695,
+     "w": 0.5518,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5659,
+     "w": 0.6696,
+     "h": 0.0916
+    },
+    {
+     "x": 0.1009,
+     "y": 0.709,
+     "w": 0.5911,
+     "h": 0.0756
+    },
+    {
+     "x": 0.092,
+     "y": 0.8473,
+     "w": 0.3116,
+     "h": 0.0514
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Each one only works on particular reactions, not",
+    "any old one. It lasts for months as it is still",
+    "there, unchanged at the end. It means something",
+    "that increases the rate. Factories like them",
+    "because they save money."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered all the parts of the question, including which reactions a catalyst works on.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c20-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3194,
+     "w": 0.7295,
+     "h": 0.1122
+    },
+    {
+     "x": 0.1027,
+     "y": 0.4354,
+     "w": 0.7268,
+     "h": 0.116
+    },
+    {
+     "x": 0.075,
+     "y": 0.5722,
+     "w": 0.7571,
+     "h": 0.1198
+    },
+    {
+     "x": 0.0866,
+     "y": 0.7262,
+     "w": 0.6723,
+     "h": 0.0989
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8783,
+     "w": 0.3937,
+     "h": 0.0913
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "W1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6 ÷ 250 = 0.024",
+    "0.024 x 1000 = 240",
+    "240 g/dm3"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose a correct method and gave a unit with your answer.",
+    "what_changed": "The arithmetic slipped when you multiplied by 1000.",
+    "hint": "Can you check your multiplication by estimating how big the result should be?"
+   },
+   "crop": "ten/chemistry-4/crops/c20-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3512,
+     "w": 0.2714,
+     "h": 0.1135
+    },
+    {
+     "x": 0.0813,
+     "y": 0.5375,
+     "w": 0.2973,
+     "h": 0.0899
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6916,
+     "w": 0.1741,
+     "h": 0.1113
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is harder because the layers cannot move",
+    "past each other easily. That is because some",
+    "atoms are bigger and bend the rows. An alloy is",
+    "a metal mixed with another element, like steel",
+    "which is used for bridges."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the different sized atoms to the layers not moving past each other easily.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c20-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.2757,
+     "w": 0.6616,
+     "h": 0.1091
+    },
+    {
+     "x": 0.0777,
+     "y": 0.3868,
+     "w": 0.7152,
+     "h": 0.144
+    },
+    {
+     "x": 0.0661,
+     "y": 0.535,
+     "w": 0.767,
+     "h": 0.1276
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7016,
+     "w": 0.7196,
+     "h": 0.1049
+    },
+    {
+     "x": 0.0759,
+     "y": 0.858,
+     "w": 0.408,
+     "h": 0.0947
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Mostly true, but some new biodegradable bags",
+    "do rot. The reason is decomposers cannot",
+    "digest normal plastic. A polymer is a chain of",
+    "many monomers. Some plastic ends up in the sea",
+    "too."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed the limit by saying it is mostly true and gave a clear reason about decomposers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c20-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.365,
+     "w": 0.6384,
+     "h": 0.1037
+    },
+    {
+     "x": 0.0821,
+     "y": 0.46,
+     "w": 0.608,
+     "h": 0.1145
+    },
+    {
+     "x": 0.083,
+     "y": 0.5745,
+     "w": 0.6411,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7495,
+     "w": 0.6777,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0759,
+     "y": 0.8985,
+     "w": 0.0482,
+     "h": 0.067
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "copper sulfate, so all acid is used up. filter"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts clearly and briefly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c20-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.4,
+     "w": 0.6759,
+     "h": 0.1446
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "48 / 120 = 0.4 cm3/s",
+    "particles move faster, hit more often and more",
+    "hits have enough energy"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your working with a unit and explained the particle ideas step by step.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c20-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3527,
+     "w": 0.3286,
+     "h": 0.0815
+    },
+    {
+     "x": 0.0813,
+     "y": 0.4859,
+     "w": 0.7054,
+     "h": 0.0782
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6156,
+     "w": 0.3464,
+     "h": 0.0682
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "A catalist speeds up a reacshun.",
+    "It lasts becuase it dosnt get used up.",
+    "One catalyst only works for certain reactions."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts clearly, one on each line.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c21-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.336,
+     "w": 0.4348,
+     "h": 0.1107
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4941,
+     "w": 0.4634,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0661,
+     "y": 0.6324,
+     "w": 0.5848,
+     "h": 0.1186
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a quarter of a dm3 has 6g in it so a whole dm3",
+    "needs four lots, 6+6+6+6 = 24 grams in every",
+    "cubic decimetre"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You reasoned clearly from a quarter to a whole and said what your number means.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c21-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3538,
+     "w": 0.6366,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0652,
+     "y": 0.4684,
+     "w": 0.6179,
+     "h": 0.1166
+    },
+    {
+     "x": 0.092,
+     "y": 0.6561,
+     "w": 0.2027,
+     "h": 0.0711
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its when you blend a metal with something else",
+    "without them reacting. the odd sized bits mess up",
+    "the neat rows, so the rows get stuck and cant glide"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how the odd sized bits upset the rows so they cannot glide.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c21-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.2854,
+     "w": 0.6009,
+     "h": 0.1159
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4464,
+     "w": 0.6482,
+     "h": 0.133
+    },
+    {
+     "x": 0.0813,
+     "y": 0.6009,
+     "w": 0.658,
+     "h": 0.1524
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "long molecule made of lots of small ones. mostly",
+    "true. bacteria cant break it down"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a limit with the word 'mostly' and a reason about bacteria.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c21-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.4112,
+     "w": 0.6348,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5724,
+     "w": 0.4348,
+     "h": 0.1121
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "You filter it to get the extra black powder out. You",
+    "add too much so no acid is left in there. The salt is",
+    "copper sulfate and it makes blue crystals."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the salt, gave the reason for adding extra and said how to remove it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c21-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.4065,
+     "w": 0.6875,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0875,
+     "y": 0.5654,
+     "w": 0.6446,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7407,
+     "w": 0.5393,
+     "h": 0.1308
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2x60=120, and 120 goes into 48 nought point four",
+    "times, so 0.4 cm3 every second",
+    "heat gives the bits more energy so they whizz round",
+    "and bump into each other more times a second, and",
+    "the bumps are harder so a bigger share actually",
+    "react"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked energy, how often the bits bump and how many bumps lead to a reaction.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c21-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3376,
+     "w": 0.6714,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4534,
+     "w": 0.4286,
+     "h": 0.1061
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5402,
+     "w": 0.6902,
+     "h": 0.1029
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6752,
+     "w": 0.6473,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7814,
+     "w": 0.6107,
+     "h": 0.0884
+    },
+    {
+     "x": 0.083,
+     "y": 0.91,
+     "w": 0.0679,
+     "h": 0.0547
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A catalyst speeds up a reaction and is not used up.",
+    "One catalyst can speed up any reaction you put it in."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained clearly what a catalyst does and why the same one lasts.",
+    "what_changed": "The part about which reactions one catalyst works on is where the idea went wrong.",
+    "hint": "Why might a factory need to choose its catalyst carefully for the job it is doing?"
+   },
+   "crop": "ten/chemistry-4/crops/c22-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3399,
+     "w": 0.725,
+     "h": 0.1107
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4585,
+     "w": 0.7125,
+     "h": 0.1423
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "250cm3 = 0.25 dm3",
+    "6 devided by 0.25 = 24",
+    "consentration is 24 g/dm3"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You converted the volume first, showed your division and gave the unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c22-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.332,
+     "w": 0.2839,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4941,
+     "w": 0.3277,
+     "h": 0.1087
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6245,
+     "w": 0.3366,
+     "h": 0.1206
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An alloy is a compound made when two metals react.",
+    "The atoms are different sizes so the layers cant slide",
+    "over each other."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You used atom size and layers to explain why an alloy is hard.",
+    "what_changed": "The description of what an alloy is, at the start, is where it went wrong.",
+    "hint": "When two metals are melted together, do their atoms chemically bond into a new substance in fixed amounts?"
+   },
+   "crop": "ten/chemistry-4/crops/c22-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.2876,
+     "w": 0.7027,
+     "h": 0.1245
+    },
+    {
+     "x": 0.1009,
+     "y": 0.412,
+     "w": 0.7482,
+     "h": 0.1352
+    },
+    {
+     "x": 0.0813,
+     "y": 0.6202,
+     "w": 0.2223,
+     "h": 0.0815
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A polimer is a big long molicule made of monomers",
+    "joined up.",
+    "Most plastics dont rot becuase microbs cant brake",
+    "them down."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described a polymer well and gave a clear reason about microbes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c22-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3785,
+     "w": 0.6955,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5467,
+     "w": 0.1321,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6589,
+     "w": 0.6732,
+     "h": 0.1472
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8598,
+     "w": 0.1348,
+     "h": 0.1051
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "coper sulphate",
+    "so that all of the acid gets used up",
+    "then you filtre it with filter paper"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts: the salt, the reason for the extra and how to remove it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c22-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.4182,
+     "w": 0.1866,
+     "h": 0.1098
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5748,
+     "w": 0.5116,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7383,
+     "w": 0.4554,
+     "h": 0.1449
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 5
+    },
+    {
+     "code": "N1",
+     "line": 5
+    },
+    {
+     "code": "U1",
+     "line": 5
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "When its warm more collisions have enough energy to",
+    "react. Also they colide more frequently because the",
+    "particles are zooming about faster. The gas is carbon",
+    "dioxide.",
+    "Rate: 48 / 2 = 24, 24 / 60 = 0.4 cm3/s"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave all the particle ideas and showed each step of your rate calculation.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c22-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3248,
+     "w": 0.7125,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4566,
+     "w": 0.7205,
+     "h": 0.0932
+    },
+    {
+     "x": 0.0804,
+     "y": 0.5691,
+     "w": 0.7348,
+     "h": 0.1093
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6994,
+     "w": 0.0946,
+     "h": 0.0756
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8119,
+     "w": 0.567,
+     "h": 0.0868
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "its a thing that gets the chemicals to react",
+    "quicker but it doesnt get eaten up in it, so",
+    "you still have the same lump after. and you",
+    "need a different one for different reactions"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the same lump is still there and that different reactions need different catalysts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c23-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.3202,
+     "w": 0.7116,
+     "h": 0.1601
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4684,
+     "w": 0.6795,
+     "h": 0.1304
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6206,
+     "w": 0.6857,
+     "h": 0.1225
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7628,
+     "w": 0.7268,
+     "h": 0.1087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Answer = 24 grams per dm3.",
+    "Because 1000 / 250 = 4 and 4 x 6 = 24.",
+    "It would taste salty."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your working and gave the full unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c23-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.3399,
+     "w": 0.4464,
+     "h": 0.1126
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4447,
+     "w": 0.6705,
+     "h": 0.1324
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6047,
+     "w": 0.3286,
+     "h": 0.1423
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An alloy is a mixture of metals. In the alloy the",
+    "atoms are all the same size so layers slide, but",
+    "in the pure metal different sizes stop them",
+    "sliding."
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You said correctly that an alloy is a mixture of metals.",
+    "what_changed": "In the explanation, the descriptions of the two materials got mixed up.",
+    "hint": "Which of the two materials has more than one kind of atom in it?"
+   },
+   "crop": "ten/chemistry-4/crops/c23-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.2618,
+     "w": 0.7812,
+     "h": 0.1824
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4421,
+     "w": 0.7804,
+     "h": 0.1438
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5601,
+     "w": 0.6741,
+     "h": 0.1652
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7532,
+     "w": 0.117,
+     "h": 0.1266
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A polymer is a small molecule, and lots of them",
+    "join to make a long monomer. Most plastics dont",
+    "rot because microbes cant break them down."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a limit with the word 'Most' and a clear reason about microbes.",
+    "what_changed": "Two key words changed places when you described what a polymer is.",
+    "hint": "What do the word beginnings 'poly' and 'mono' tell you about size or number?"
+   },
+   "crop": "ten/chemistry-4/crops/c23-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3879,
+     "w": 0.7482,
+     "h": 0.1612
+    },
+    {
+     "x": 0.1009,
+     "y": 0.5584,
+     "w": 0.7295,
+     "h": 0.1565
+    },
+    {
+     "x": 0.0839,
+     "y": 0.743,
+     "w": 0.6964,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the salt is copper sulfate. keep tipping in the",
+    "oxide so there isnt any acid still hanging",
+    "about then pour it through paper in a funnel",
+    "and the black bits get caught"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described clearly how the black bits get caught in the paper.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c23-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3785,
+     "w": 0.7509,
+     "h": 0.1589
+    },
+    {
+     "x": 0.067,
+     "y": 0.4883,
+     "w": 0.6741,
+     "h": 0.1612
+    },
+    {
+     "x": 0.083,
+     "y": 0.6495,
+     "w": 0.7054,
+     "h": 0.1752
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8131,
+     "w": 0.4893,
+     "h": 0.1379
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 2
+    },
+    {
+     "code": "N1",
+     "line": 2
+    },
+    {
+     "code": "U1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 mins = 120 secs",
+    "48 devided by 120 = 0.4 cm3 per second",
+    "The particals have more enery and move quiker",
+    "so they colide more offen and more of the",
+    "colisions are sucessful."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You changed the time into seconds first and gave a full chain of particle ideas.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c23-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3296,
+     "w": 0.2768,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4518,
+     "w": 0.65,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5514,
+     "w": 0.7375,
+     "h": 0.1174
+    },
+    {
+     "x": 0.0696,
+     "y": 0.6608,
+     "w": 0.6777,
+     "h": 0.1254
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8103,
+     "w": 0.3589,
+     "h": 0.0836
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A catalyst makes a reaction faster. It lasts",
+    "because the reactants are not used up and the",
+    "catalyst gets used up very slowly. One catalyst",
+    "only works for some reactions"
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You said what a catalyst does to a reaction and which reactions one catalyst works for.",
+    "what_changed": "The mistake starts where you explain why the same lump lasts for months.",
+    "hint": "What do you think the lump of catalyst is like at the end of a reaction compared with the start?"
+   },
+   "crop": "ten/chemistry-4/crops/c24-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.334,
+     "w": 0.6438,
+     "h": 0.1146
+    },
+    {
+     "x": 0.083,
+     "y": 0.4901,
+     "w": 0.6786,
+     "h": 0.1245
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6403,
+     "w": 0.6482,
+     "h": 0.1126
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7787,
+     "w": 0.4161,
+     "h": 0.1206
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "250 cm3 = 0.25 dm3",
+    "6 x 0.25 = 1.5 g/dm3"
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You changed the volume into dm3 correctly and gave a unit.",
+    "what_changed": "The method changed direction when you chose how to combine the mass and the volume.",
+    "hint": "What does the word 'per' in the unit tell you to do with the two quantities?"
+   },
+   "crop": "ten/chemistry-4/crops/c24-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3478,
+     "w": 0.2839,
+     "h": 0.087
+    },
+    {
+     "x": 0.0652,
+     "y": 0.4921,
+     "w": 0.2946,
+     "h": 0.1067
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The atoms in an alloy are different sizes which",
+    "distorts the layers so they cannot slide over",
+    "each other easily"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly how the different sizes of atoms affect the layers.",
+    "what_changed": "You explained why it is harder, but one part of the question is not answered.",
+    "hint": "Have you answered the first question, about what an alloy actually is?"
+   },
+   "crop": "ten/chemistry-4/crops/c24-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.294,
+     "w": 0.6589,
+     "h": 0.118
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4485,
+     "w": 0.6062,
+     "h": 0.1266
+    },
+    {
+     "x": 0.0732,
+     "y": 0.6009,
+     "w": 0.2375,
+     "h": 0.118
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Mostly true, but some new biodegradable bags",
+    "do rot. The reason is decomposers cannot digest",
+    "normal plastic. A polymer is a chain of many",
+    "monomers. Some plastic ends up in the sea too."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed the limit by saying it is mostly true and gave a clear reason about decomposers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c24-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3925,
+     "w": 0.65,
+     "h": 0.1402
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5421,
+     "w": 0.7063,
+     "h": 0.1402
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6963,
+     "w": 0.6205,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8435,
+     "w": 0.6616,
+     "h": 0.1425
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "copper sulfate, so all acid is used up. filter"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts clearly and briefly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c24-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.4065,
+     "w": 0.6232,
+     "h": 0.1472
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "W1",
+     "N1",
+     "U1",
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "48 / 120 = 0.4 cm3/s",
+    "particles move faster, hit more often and more",
+    "hits have enough energy"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your working with a unit and explained the particle ideas step by step.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/chemistry-4/crops/c24-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3408,
+     "w": 0.317,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0786,
+     "y": 0.4502,
+     "w": 0.6571,
+     "h": 0.0997
+    },
+    {
+     "x": 0.0991,
+     "y": 0.582,
+     "w": 0.3268,
+     "h": 0.0884
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": null
+}

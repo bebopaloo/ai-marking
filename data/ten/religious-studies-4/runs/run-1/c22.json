@@ -1,0 +1,165 @@
+{
+ "pupil_id": "c22",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "A parable is a story that really happened to Jesus,",
+    "written down so we know the history of his life. He",
+    "told it so it was easy to remember."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You knew that a parable is a story and gave a clear reason for telling it.",
+   "what_changed": "Your meaning treats a parable as a record of events in the life of Jesus, which is not what a parable is for.",
+   "hint": "When Jesus told a story such as the Lost Sheep, what did he want listeners to take from it?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Something that breaks the laws of nature, done by",
+    "God. An atheist says it was the medicine."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise meaning of a miracle and a clear example of how an atheist might explain the recovery.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The Ganges. They bathe to wash away sins, and",
+    "because the Buddha was born in the river there."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named the river and explained why Hindus bathe in it.",
+   "what_changed": "Your second reason brings in the Buddha, and it is not a correct reason for this Hindu pilgrimage.",
+   "hint": "What else do Hindus believe about this city and river, for example at the end of life?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "It is focussing your mind, often on your breething, so",
+    "you get a calm and clear mind. The speach one is no",
+    "leing."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what meditation is, why it is practised and what the speech precept asks.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Jihad means struggle. Greater jihad is struggling inside",
+    "to be a good Muslim and lesser jihad is doing stuff",
+    "for Islam."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You gave the meaning of the word and explained greater jihad as a struggle inside a person.",
+   "what_changed": "When you moved on to lesser jihad, your words became general and did not say what happens or when fighting can be part of it.",
+   "hint": "What exactly might a Muslim be doing in lesser jihad, and under what conditions could it involve fighting?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Some support it for justice and to deter others.",
+    "Some are against because of the thing about life and",
+    "also other stuff. The Bible says eye for an eye. Not",
+    "all christians agree."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F2",
+    "T1",
+    "L1"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "T1",
+     "line": 3
+    },
+    {
+     "code": "L1",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You gave two clear reasons for support, quoted a teaching and said that Christians do not all agree.",
+   "what_changed": "On the side against, your words became general, so the reasons cannot be seen.",
+   "hint": "What exactly is it about life, and what other concern, that leads some believers to oppose it?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know many key facts, and your answers on miracles and meditation were clear and complete.",
+  "work_on": "Practise naming the exact idea instead of general words, and check what a key religious term means before you explain it.",
+  "pattern": null
+ }
+}

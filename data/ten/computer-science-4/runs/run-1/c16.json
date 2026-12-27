@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c16",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Steps to solve a problem. Wrong order can",
+    "give the wrong answer."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both the meaning and the reason in very few words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A named store for a value that can change.",
+    "score, 15"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your meaning of a variable is short, exact and complete.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You answered both parts of the question correctly.",
+   "what_changed": null,
+   "hint": "The question says to show your working, so which steps did you do to get your number of photos?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A bug is like when you forget a bracket or",
+    "spell print wrong. A syntax error breaks",
+    "Python's rules so it cant run. A logic error",
+    "is still allowed code so it runs and Python",
+    "doesnt know your plan."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained clearly why a logic error still runs.",
+   "what_changed": "For the meaning of a bug, you gave examples but did not say what a bug is in general.",
+   "hint": "What do your examples of bugs do to the way a program works?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6000 devided by 10 is 600 KB and then",
+    "devide by 1000 = 0.6 MB.",
+    "Lossy compresion gets rid of some of the",
+    "data permanantly and a program needs all",
+    "its code or it mite not run."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step of the calculation and linked the lost data to the program not running.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "12 megabits is 12 / 8 = 1.5 MB every",
+    "second, so 3 / 1.5 = 2 seconds.",
+    "The packets get put back in order by the",
+    "computer at the end. Before that the",
+    "server splits the page into packets, which",
+    "may not all use the same path. It does this",
+    "after your browser sends a request.",
+    "HTTPS keeps it secret."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 7
+    },
+    {
+     "code": "A2",
+     "line": 5
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You included every stage of the journey and showed a neat calculation for the time.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You write short, exact answers, and your explanations of compression and web pages are clear.",
+  "work_on": "Show your working when a question asks for it, and say what a word means before giving examples.",
+  "pattern": null
+ }
+}

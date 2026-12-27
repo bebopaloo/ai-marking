@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c15",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "mean = 8",
+    "range = 4",
+    "Sam is more consistent"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You found both the mean and the range and labelled each one clearly.",
+   "what_changed": "You named a person, but did not say why you chose them.",
+   "hint": "Which of your numbers helps you to compare how spread out the two sets of scores are?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "No. Because 1x2 and 1x7 rectangles are",
+    "different ratios even though they both have 4",
+    "right angles.",
+    "similar means same angles and the sides are in",
+    "the same ratio"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "S1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used two rectangles with sizes to support your answer, and explained what similar means.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "a metre squared is 100 by 100 wich is 10000",
+    "10000 + 10000 + 5000 = 25000",
+    "so its 25000 squer cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed clearly how many square centimetres make one square metre, and gave a unit with your answer.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "a number from 1 up to 10 times a power of 10",
+    "4.7 x 10 to the -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described both parts of standard form and then used them.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A prime number is a number with exactly two",
+    "factors, 1 and itself."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave a precise meaning of a prime number, including the word 'exactly'.",
+   "what_changed": "Your answer stops after the meaning, so the rest of the question is not answered yet.",
+   "hint": "If you list the first few prime numbers, what do you notice about whether they are odd or even?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "full tank = 200 x 50 x 40 = 400000 cm³ =",
+    "400 litres",
+    "three quarters of 400 = 300",
+    "so the water weighs 300 kg",
+    "I changed 2m to 200cm because you cant",
+    "multiply metres by centimetres and get a",
+    "sensible answer. A full one would be really",
+    "heavy to lift"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "U1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "U1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each step in order and explained why the units had to match.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You use clear meanings and examples, and your calculations with units are well set out.",
+  "work_on": "Check that you have answered every part of a question, including any reason it asks for.",
+  "pattern": null
+ }
+}

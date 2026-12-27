@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c13",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "mean 8 range 4",
+    "Sam, smaller range"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found both values for Sam and used the range to support your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "one is an enlargement of the other",
+    "no, a square and a long thin rectangle arent"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "S1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used an exact maths word for similar shapes and gave a clear example with two shapes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "100 x 100 = 10000",
+    "2.5 x 10000 = 25000"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 2,
+   "went_well": "You worked out how to change the area and showed each step of your calculation.",
+   "what_changed": "Your last line gives a number but does not say what it measures.",
+   "hint": "What does your final number count?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "you move the point till theres one digit thats not",
+    "0 in front of it, so the front bit is 1 or more but",
+    "not up to 10. then say how many tens to times by",
+    "(minus means divide)",
+    "4.7 x 10 to the -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in your own words how big the front number can be, and wrote the small number correctly in standard form.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "No they arent. 2 is the odd one out because its",
+    "even. 1 isnt prime either.",
+    "A prime has two factors exactly"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained primes using their factors and named the number that shows your point.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "2 m = 200 cm",
+    "3/4 x 40 = 30",
+    "200 x 50 x 30 = 300000 cm³",
+    "300000 / 1000 = 300 litres",
+    "all the lengths must be in the same unit to",
+    "multiply"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "M3",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 4,
+   "went_well": "Your working is in clear steps and you explained why the units must match.",
+   "what_changed": "Your last calculation stops at an amount of space filled, but the question asks about something else.",
+   "hint": "Which quantity does the question ask you to find, and what is it measured in?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear reasons and set out your calculations in neat steps.",
+  "work_on": "Check the end of each answer: make sure it has a unit and that the unit fits what the question asks for.",
+  "pattern": null
+ }
+}

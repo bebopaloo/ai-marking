@@ -1,0 +1,176 @@
+{
+ "pupil_id": "c17",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "It speeds up reactions. It lasts for",
+    "months because it is long lasting so it can",
+    "keep being used for a long time. Only",
+    "certain reactions."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You explained what a catalyst does to a reaction and which reactions it works on.",
+   "what_changed": "The part about why it lasts says again that it lasts, without giving the reason.",
+   "hint": "What happens to the catalyst itself while the reaction is going on?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "a quarter of a dm3 has 6g in it so a whole",
+    "dm3 needs four lots. 6+6+6+6 = 24 grams",
+    "in every cubic decimetre"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You reasoned clearly from a quarter to a whole cubic decimetre and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "its when you blend a metal with something",
+    "else without them reacting the odd sized",
+    "bits mess up the neat rows, so the rows",
+    "get stuck and cant glide"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in your own words how the different sized bits stop the rows moving.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "long molecule made of lots of small ones.",
+    "mostly true. bacteria cant break it down"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a short, clear answer with a limit and a reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The salt is copper sulfate. Extra is added",
+    "so all the acid is used up. To get rid of",
+    "the extra you evaporate it off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You named the salt and explained why extra is added.",
+   "what_changed": "The method for removing the leftover solid is where it went wrong.",
+   "hint": "The leftover powder has not dissolved, so what could stop it while the liquid passes through?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "2x60=120, and 120 goes into 48 nought",
+    "point four times, so 0.4 dm3 every second.",
+    "heat gives the bits more energy so they",
+    "whizz round and bump into each other more",
+    "times a second and the bumps are harder",
+    "so a bigger share actually react"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "W1",
+    "N1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 2,
+   "went_well": "You gave a full particle explanation, including what share of the bumps lead to a reaction.",
+   "what_changed": "The unit written with your rate does not match the one used in the question.",
+   "hint": "Which volume unit was the gas measured in?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas well in your own words, especially alloys and particles.",
+  "work_on": "Practise giving the reason when a question asks why, and check units and separating methods.",
+  "pattern": null
+ }
+}

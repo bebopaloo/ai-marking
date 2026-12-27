@@ -1,0 +1,163 @@
+{
+ "pupil_id": "c14",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Sam is the consistent one as 4 is less than 9",
+    "for the range. They both average the same",
+    "which is funny.",
+    "range = 4",
+    "mean = 8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the two ranges with numbers to support your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "it means all the sides are timesed by the same",
+    "scale facter",
+    "no they arnt all similer, a 2 by 3 and a 2 by",
+    "10 dont have the same ratio"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "S1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained similar shapes using scale factor and gave two rectangles with their sizes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "25000 cm²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Your answer is correct and has the right unit.",
+   "what_changed": "The question asks you to show your working, and only the result is written down.",
+   "hint": "Which steps did you take to get from square metres to your answer?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "its were you have a numbur between 1 and 10",
+    "and you times it by ten to a powr",
+    "0.00047 = 4.7 x 10 to the -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both parts of standard form and then used it on the small number.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "exactly 2 factors",
+    "no. 2 is even"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered each part briefly and used the exact word 'factors'.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "300 kg",
+    "because all the lengths have to be in the same",
+    "unit"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "U1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Your mass is correct with its unit, and you explained why the units must match.",
+   "what_changed": "The question asks you to show your working, but the steps that led to your mass are not written down.",
+   "hint": "What did you work out first, and what did you do next to reach your answer?"
+  }
+ ],
+ "summary": {
+  "did_well": "You reached correct answers and gave short, clear reasons and examples.",
+  "work_on": "When a question asks for working, write down each step that leads to your answer.",
+  "pattern": null
+ }
+}

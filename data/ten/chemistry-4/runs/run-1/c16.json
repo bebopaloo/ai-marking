@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c16",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Each one only works on particular reactions,",
+    "not any old one. It lasts for months as it is",
+    "still there unchanged at the end. It means",
+    "something that increases the rate.",
+    "Factories like them because they save",
+    "money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered all three parts and explained clearly why the lump lasts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "6 / 0.25 = 24 g/dm3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your division and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "An alloy is something like bronze or steel. It",
+    "is harder because the different sized",
+    "atoms stop the layers sliding"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained the hardness clearly using atom sizes and layers.",
+   "what_changed": "For what an alloy is, you gave examples but not the meaning of the word.",
+   "hint": "What do bronze and steel have in common in the way they are made up?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A polymer is a small molecule, and lots of",
+    "them join to make a long monomer. Most",
+    "plastics dont rot because microbes cant",
+    "break them down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a clear limit about plastics and a good reason involving microbes.",
+   "what_changed": "Two key words changed places when you described what a polymer is.",
+   "hint": "What do the word beginnings 'poly' and 'mono' tell you about size or number?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "copper sulfate, so all acid is used up.",
+    "filter"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the salt, the reason and the method in very few words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "48 / 120 = 0.4 cm3/s",
+    "particles move faster, hit more often and",
+    "more hits have enough energy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your rate working and gave each particle idea clearly.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You showed clear calculations and strong explanations of catalysts and reaction rates.",
+  "work_on": "Practise giving exact meanings for key words such as alloy and polymer.",
+  "pattern": null
+ }
+}

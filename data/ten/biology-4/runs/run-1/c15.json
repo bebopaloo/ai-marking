@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c15",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "i did 24 divded by 400 wich is 0.06 milimeters",
+    "then times 1000 = 60 micrometers"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out the division first and then changed the units, with each step written down.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A drug is something that does stuff to you.",
+    "Not all are medicines because some drugs dont",
+    "treat any illness."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a clear reason why not every drug counts as a medicine.",
+   "what_changed": "The first sentence uses general words, so it does not yet say exactly what a drug is or what it does.",
+   "hint": "Which exact scientific words could you use in place of 'something' and 'stuff'?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "not realy true becuase lots of bacterea are",
+    "harmless. colds are caused by a virus and",
+    "antibiotics only kill bacterea"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You judged how true the claim is and linked your explanation about colds to what antibiotics can act on.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The quick rabbits have a better chance of not",
+    "being eaten. So they breed more and their",
+    "young inherit being fast. This happens again",
+    "and again.",
+    "An adaptation means a characteristic that",
+    "helps something live in its environment. Foxes",
+    "are predators."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "N1",
+    "N2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked escaping the foxes to breeding and to the young inheriting speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "CO2 leaves the blood and goes into the alveoli",
+    "so you can breathe it out. O2 does the",
+    "opposite, air sac to blood.",
+    "Diffusion is molecules spreading from where",
+    "theres lots to where theres less. Alveoli have",
+    "very thin walls."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the direction for both gases and explained diffusion using the difference in amounts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1800 / 2 = 900 kj",
+    "900 / 60 = 15 mins",
+    "when you run your mussles respire more so your",
+    "hart pumps faster to get them more oxgen and",
+    "glucose and to get rid of the carbon dyoxide"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "C2",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "E2",
+     "line": 4
+    },
+    {
+     "code": "E3",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both calculations and linked respiration in the muscles to the faster heartbeat.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You show your working in calculations and give clear explanations that link cause to effect.",
+  "work_on": "Practise writing definitions with exact scientific words instead of general ones.",
+  "pattern": null
+ }
+}

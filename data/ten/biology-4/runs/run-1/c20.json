@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c20",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "24 mm = 2400 micrometres",
+    "2400 ÷ 400 = 6",
+    "answer 6 micrometres"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You divided by the magnification and gave the unit the question asked for.",
+   "what_changed": "Something went wrong when you changed millimetres into micrometres in your first line.",
+   "hint": "How many micrometres are in just one millimetre, and what does that mean for the whole image?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Not every drug is a medicine because some are",
+    "just taken for fun and dont cure or help any",
+    "illness.",
+    "A drug is a chemical which changes what your",
+    "body or brain does."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear meaning of a drug and explained why some drugs are not medicines.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Its partly true. A few kinds give you diseases",
+    "but loads of them do no harm or even help us",
+    "make yoghurt. The medicine is made to destroy",
+    "bacteria, and a cold comes from a virus which it",
+    "cant touch."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You judged how far the statement is true and backed it up with a useful example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "An adaptation is a feature that helps a living",
+    "thing survive where it lives. After many",
+    "generations there are more fast rabbits and",
+    "fewer slow ones."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave a clear meaning of adaptation.",
+   "what_changed": "For the rabbits, you said what changes over the generations but not why it happens.",
+   "hint": "What happens to a rabbit when a fox chases it, and how could that affect the next generation?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Diffusion is when molecules spread from a higher",
+    "concentration to a lower one. Oxygen moves",
+    "from the alveoli into the blood."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "W1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained diffusion clearly using the idea of concentration.",
+   "what_changed": "The question asked about two gases, and your answer follows only one of them.",
+   "hint": "Have you dealt with every gas that the question names?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The heart speeds up to shift the waste carbon",
+    "dioxide out of the muscles quicker, and to",
+    "deliver extra glucose and oxygen, because the",
+    "muscles are respiring faster. Sam also breathes",
+    "faster.",
+    "Bar = 900 kilojoules, so Sam runs for a quarter",
+    "of an hour."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "C2",
+     "line": 6
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "E2",
+     "line": 3
+    },
+    {
+     "code": "E3",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what the blood brings to the muscles and what it takes away, and why.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You wrote clear explanations about drugs, bacteria and why the heart beats faster.",
+  "work_on": "Check unit changes carefully, and make sure you answer every part, including the reason why.",
+  "pattern": null
+ }
+}

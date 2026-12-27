@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c24",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "work done is the enrgy that gets transfered",
+    "when a force moves somthing",
+    "250cm = 2.5m",
+    "40 x 2.5 = 100 joules"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the meaning in terms of energy and changed centimetres to metres before multiplying.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A vaccum has no particles in it. Sound needs",
+    "something to get along and theres nothing like",
+    "that in there. Light can travel through a",
+    "vaccum."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You said clearly what a vacuum is and what light can do.",
+   "what_changed": "When you explained the sound, you used \"something\" instead of naming what is needed.",
+   "hint": "What exactly does sound need in order to travel?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "2.5 x 3 x 30 = 225p"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your one line of working shows everything you multiplied, and you gave a unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "its how many m/s your speed goes up by in one",
+    "second. he gains 12 m/s and it takes 4 s. 12",
+    "shared by 4 is 3 m/s²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained acceleration in your own words and showed your working.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A renewable resource is one that will not run",
+    "out. Tidal does not depend on weather. A wind",
+    "farm can not give the town electricity all of the",
+    "time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave a clear meaning and a good example that does not depend on the weather.",
+   "what_changed": "In the last part, you repeated what the question says but did not explain why it happens.",
+   "hint": "What has to be happening outside for a wind turbine to turn?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Ice changes the braking distance because the",
+    "tyres cant grip the road as well. The thinking",
+    "distance stays the same. Also drivers should",
+    "slow down.",
+    "20 x 0.7 = 14",
+    "38 + 14 = 52 m"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 5
+    },
+    {
+     "code": "F2",
+     "line": 5
+    },
+    {
+     "code": "F3",
+     "line": 6
+    },
+    {
+     "code": "F4",
+     "line": 6
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps of the calculation and explained the effect of ice on the tyres.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are clear and you include units. You also explain ideas well in your own words.",
+  "work_on": "When a question asks why, check that you give the cause and name exactly what is needed.",
+  "pattern": null
+ }
+}

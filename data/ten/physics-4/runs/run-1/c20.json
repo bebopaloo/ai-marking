@@ -1,0 +1,162 @@
+{
+ "pupil_id": "c20",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "work done is the enrgy that gets transfered",
+    "when a force moves sumthing",
+    "250cm = 2.5m",
+    "40 x 2.5 = 100 joules"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear meaning and changed the distance into metres before you multiplied.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "its a completely empty space, nothing in it. the",
+    "noise has to get handed on from one particle",
+    "to the next and there arent any to do it. light",
+    "can cross by itself without any help"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how sound gets passed from one particle to the next.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "2500 W = 0.25 kW",
+    "0.25 x 3 = 0.75 kWh",
+    "0.75 x 30 = 22.5p"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You set out your working step by step and gave a money unit.",
+   "what_changed": "Something went wrong when you changed watts into kilowatts.",
+   "hint": "How many watts make one kilowatt?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "its how many m/s your speed goes up by in one",
+    "second. he gains 12 m/s and it takes 4 s. 12",
+    "shared by 4 is 3 m/s²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the meaning in your own words and showed your working.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "What do you think the word 'renew' means, and how might that apply to an energy resource?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "20 x 0.7 = 140 m",
+    "140 + 38 = 178 m",
+    "Ice makes the braking distance longer because",
+    "there is less grip for the tyres."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You used the right method and explained the effect of ice using grip.",
+   "what_changed": "The first multiplication went wrong, and this carried into your total.",
+   "hint": "If the car goes 20 metres each second, is your first result sensible for less than one second?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas clearly and you set out your calculation steps.",
+  "work_on": "Check the size of each number you calculate or convert, and have a go at every question.",
+  "pattern": null
+ }
+}

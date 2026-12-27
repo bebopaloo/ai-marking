@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c18",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "A catalyst makes reactions go faster and",
+    "doesnt get used up, so it lasts for months.",
+    "It can speed up every single reaction."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You explained clearly what a catalyst does and why it lasts.",
+   "what_changed": "The last sentence, about which reactions it works on, is where the idea went wrong.",
+   "hint": "Why might a factory need to choose its catalyst carefully for the job it is doing?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "250cm3 = 0.25 dm3",
+    "6 devided by 0.25 = 24",
+    "consentration is 24 g/dm3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You converted the volume first, showed your division and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Mixture of a metal and other elements.",
+    "different size atoms so layers cant slide"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what an alloy is and linked atom size to the layers.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A polimer is a big long molicule made of",
+    "monomers joined up.",
+    "Most plastics dont rot becuase microbs",
+    "cant brake them down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described a polymer well and gave a clear reason about microbes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "coper sulphate",
+    "so that all of the acid gets used up",
+    "then you filtre it with filter paper"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts: the salt, the reason for the extra and how to remove it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "When its warm more collisions have enough",
+    "energy to react. Also they collide more",
+    "frequently because the particles are",
+    "zooming about faster. The gas is carbon",
+    "dioxide.",
+    "Rate: 48 / 2 = 24, 24 / 60 = 0.4 cm3/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 6
+    },
+    {
+     "code": "N1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave all the particle ideas and showed each step of your rate calculation.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You set out your calculations clearly and explained alloys, polymers and collisions very well.",
+  "work_on": "Practise which reactions a single catalyst can work on.",
+  "pattern": null
+ }
+}

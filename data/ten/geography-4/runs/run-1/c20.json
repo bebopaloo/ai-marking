@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c20",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "14 x 25000 = 350000 sentimetres",
+    "thats 3500 meters so the footpath is 3.5",
+    "kilometres long"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step and changed the units in a clear order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A natural hazard is a disaster that people",
+    "cause, like pollution or a house fire, which can",
+    "hurt people.",
+    "In an empty place there is nobody to get hurt."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave a good reason about why an empty place makes a difference.",
+   "what_changed": "The thinking changed in your meaning, where you described what causes this kind of hazard.",
+   "hint": "What does the word 'natural' tell you about where the event comes from?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "One cold week is only a tiny bit of time so it",
+    "cant show a trend.",
+    "Climate = usual weather of a place worked out",
+    "over 30 years or more.",
+    "Weather = conditions over hours or days, like",
+    "wind and cloud."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You made the difference in time between weather and climate very clear.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "4 500 000 ÷ 90 000 = 500 people per square",
+    "km",
+    "Its the average, not every square has the same."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You set up the division, gave a full unit and explained that the number is an average.",
+   "what_changed": "The calculation went wrong when you worked out the result of the division.",
+   "hint": "Can you check your result by multiplying it by the area and comparing with the number of people?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A good effect is locals get jobs. A bad effect",
+    "is that things get worse for them.",
+    "The jobs are seasonal as tourists mainly come in",
+    "summer."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You gave a clear good effect and explained why the jobs change during the year.",
+   "what_changed": "Your bad effect does not yet name what actually changes for local people.",
+   "hint": "What might someone living there notice or find harder when lots of visitors arrive?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "40 x 2 = 80 m3/s",
+    "The ground: if its clay it is impermable so the",
+    "water runs of the top into the river.",
+    "The wether: if it rains for days and days the",
+    "soil gets full up and the extra all gos to the",
+    "river.",
+    "Protecton: plant trees up stream. The roots",
+    "suck up water and the leaves catch rain so it",
+    "gets to the river slower."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 7
+    },
+    {
+     "code": "F6",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part and explained clearly how planting trees slows the water.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You show clear working and explain weather, climate and flooding well.",
+  "work_on": "Practise naming exact effects, check your division results and revise what makes a hazard natural.",
+  "pattern": null
+ }
+}

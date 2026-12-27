@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c13",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The picture is 400 times bigger than the real",
+    "thing so I shrink it back. 24 split into 400 parts is",
+    "0.06 of a mm, which is 60 of the tiny micro ones",
+    "(micrometres)."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why you divide and then changed the units carefully.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its any substance you put in you that alters how",
+    "your body or mind behaves. Medicines are the",
+    "ones used to make ill people better or stop pain",
+    "but there are others, like alcohol, that arent for",
+    "that at all."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a full meaning of a drug and used a good example to show that not all are medicines.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Only some do. A cold is a virus and antibiotics",
+    "dont kill viruses."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered both parts briefly and accurately.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "adaptaion is a feture that helps an animal survive",
+    "in its habbitat. the faster rabits usualy get",
+    "away from the foxs so they have babys and give",
+    "them there genes for speed"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "N1",
+    "N2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the chain from escaping foxes to passing on genes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Particles going from high to low concentration.",
+    "Oxygen into the blood, carbon dioxide out of the",
+    "blood into the air sacs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained diffusion and gave the direction of both gases.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "50 g is half so 1800 ÷ 2 = 900",
+    "900 ÷ 60 = 15 minutes",
+    "Muscles are respiring more so the heart pumps",
+    "blood faster, taking more oxygen to them and more",
+    "carbon dioxide away."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "C1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "C2",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "E2",
+     "line": 4
+    },
+    {
+     "code": "E3",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 1,
+   "went_well": "You showed both calculations and explained clearly why the heart pumps faster.",
+   "what_changed": "The amount of energy in the bar was written as a number on its own.",
+   "hint": "What is that number measuring, and how would a reader know?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explained the science clearly and showed your thinking in the calculations.",
+  "work_on": "Check that every quantity you work out says what it is measured in.",
+  "pattern": null
+ }
+}

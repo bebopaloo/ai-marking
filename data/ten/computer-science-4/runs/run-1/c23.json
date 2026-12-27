@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c23",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "its like a plan of what to do one thing after",
+    "another so you can get a job done. if you do a",
+    "later bit first it may come out wrong because",
+    "that bit needed the one before"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly that a later part can depend on the one before it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The value is 15 and the variable is called",
+    "score. A variable is a labelled place that keeps",
+    "a value, and the value is able to change.",
+    "Python makes it when you first use =."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your meaning of a variable is clear and complete.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "A byte has only a few bits in it, because a bit",
+    "just means a small piece.",
+    "2000 / 4 = 500 photos"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "Your working for the number of photos is clear and correct.",
+   "what_changed": "For the first part, you did not give an exact number of bits.",
+   "hint": "The question asks \"how many\", so what exact number of bits have you learned for one byte?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A bug is a mistake in a program. A syntax",
+    "error is when something is off so it wont go. A",
+    "logic error follows the rules so it runs, and",
+    "Python cant know what you meant."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You explained well why Python runs code that has a logic error.",
+   "what_changed": "For the syntax error, the words \"something is off\" do not say exactly what is wrong with the code.",
+   "hint": "What does a syntax error break, so that Python cannot understand the line?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6 MB to start with cos 6000 / 1000. a tenth of",
+    "that is 0.6 MB",
+    "if you chop out parts of a program to make it",
+    "small you never get them back and the",
+    "instructions have holes in so it probably wont",
+    "do its job"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in your own words why losing parts for good stops a program working.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Browser sends a request to the server. Server",
+    "sends it back in packets, they can go different",
+    "ways, then your computer puts them in order.",
+    "3x8=24, 24/12=2 s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every stage of the journey briefly and clearly, and showed your working.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your explanations of algorithms, compression and web pages are clear, and your calculations are shown.",
+  "work_on": "Practise using exact facts and key words in place of phrases such as \"a few\" or \"something is off\".",
+  "pattern": null
+ }
+}

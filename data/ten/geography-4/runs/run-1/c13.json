@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c13",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "3.5 km"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You gave your length with a unit.",
+   "what_changed": null,
+   "hint": "How could you show someone the steps you took to get from the map to your answer?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its when the earth or the sky does something by",
+    "itself that puts lives or homes in danger. Out in",
+    "the middle of nowhere there are no lives or homes",
+    "for it to put in danger."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You clearly linked the danger to lives and homes, then used that idea in your explanation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Werther is the tempreture and rain at one time",
+    "like today. Climit is the avarage wether over",
+    "about 30 years. A cold week is just wether, you",
+    "need loads of years to see the climate change."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed clearly that weather and climate cover different lengths of time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "4500000 / 90000 = 50 km2",
+    "This is the average so some areas are busier",
+    "than others."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 1,
+   "went_well": "You showed your division and explained that the number is an average.",
+   "what_changed": "The unit after your number does not say fully what the number measures.",
+   "hint": "What is being counted, and how much land is it counted for?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "People who live there can make a living selling",
+    "stuff and guiding visitors, which is a plus. The",
+    "minus is their town gets rammed and rubbish gets",
+    "left. Visitors mostly turn up at certain times of",
+    "year, so the rest of the year there is less to do",
+    "for work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave clear effects on local people and linked work to when visitors come.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "discharge = 40 x 2 = 80 m/s",
+    "Clay ground doesnt let water in so it flows over",
+    "the top to the river.",
+    "Lots of rain in a short time gets to the river all",
+    "at once.",
+    "Embankments make the sides taller so more water",
+    "stays in the river."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 6
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 1,
+   "went_well": "You explained clearly how clay ground and lots of rain can each add water to the river quickly.",
+   "what_changed": "The unit written after your discharge is not the one for this kind of measurement.",
+   "hint": "What do you get when you multiply an area by a speed, and how would its unit look?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain causes and effects clearly, and your calculations are set out with the right numbers.",
+  "work_on": "Check the units on your calculations, and show your steps when a question asks for working.",
+  "pattern": null
+ }
+}

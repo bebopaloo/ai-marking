@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c23",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "i did 24 divided by 400 wich is 0.06 milimeters",
+    "then times 1000 = 60 micrometers"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps and named the unit at each one.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "a drug is a substanse that effects the way",
+    "your body werks. its wrong because only some",
+    "drugs are medisins that treat illnes. others",
+    "like nicotene dont"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what a drug is and gave a good example of one that is not a medicine.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "not realy true becuase lots of bacterea are",
+    "harmless. colds are cuased by a virus and",
+    "antibiotics only kill bacterea"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You judged the statement and explained clearly why antibiotics do not help with a cold.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The quick rabbits have a better chance of not",
+    "being eaten. So they breed more and their",
+    "young inherit being fast This happens again",
+    "and again.",
+    "An adaptation means a characteristic that",
+    "helps something live in its environment. Foxes",
+    "are predators."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "N1",
+    "N2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how being fast is passed on again and again.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Diffusion means calming a situation down, like",
+    "stopping an argument.",
+    "Oxygen goes from the air sacs to the blood and",
+    "carbon dioxide goes the other way."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave the correct direction for both gases.",
+   "what_changed": "The meaning you gave for diffusion is from everyday talk, not the science meaning.",
+   "hint": "What happens to the particles of a gas when lots of them start off in one place?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1800 / 2 = 900 kj",
+    "900 / 60 = 15 mins",
+    "When you run your mussles respire more so",
+    "your hart pumps faster to get them more oxgen",
+    "and glucose and to get rid of the carbon",
+    "dyoxide"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "C2",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "E2",
+     "line": 4
+    },
+    {
+     "code": "E3",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your calculations and linked the faster heartbeat to what the muscles need.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained drugs, bacteria, adaptation and the heart well, and showed your calculations.",
+  "work_on": "Learn the science meaning of key words that also have an everyday meaning.",
+  "pattern": null
+ }
+}

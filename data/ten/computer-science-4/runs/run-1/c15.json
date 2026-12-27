@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c15",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "An algorithm is the thing on TikTok and",
+    "YouTube that picks what videos you see next.",
+    "It has to do its steps in order or it could show",
+    "you the wrong stuff."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained what could go wrong if the steps were not done in order.",
+   "what_changed": "Your meaning describes one place where you meet an algorithm, not what the word means in general.",
+   "hint": "What do a recipe, a set of directions and a video picker all have in common?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A variable is like score = 10 or name = \"Sam\".",
+    "The name here is score and after the lines it",
+    "is 15."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave both the name of the variable and its value correctly.",
+   "what_changed": "For the meaning, you gave examples but did not say what a variable is or does.",
+   "hint": "In your two examples, what job is the word on the left doing for the thing on the right, and does it have to stay the same?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Both of the results you gave are correct.",
+   "what_changed": "The question asked for working, and your answer goes straight to the result.",
+   "hint": "Which calculations did you do to get from the size of the card to the number of photos?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Logic errors are sneaky, the code is correct",
+    "Python so it runs and the computer has no",
+    "idea what you meant. Syntax errors break the",
+    "grammar rules so Python stops. A bug is any",
+    "problem that makes a program not do what it",
+    "should. The first one was a moth!"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why a logic error still runs while a syntax error makes Python stop.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6 MB to start with cos 6000 / 1000. a tenth",
+    "of that is 0.6 MB",
+    "if you chop out parts of a program to make it",
+    "small you never get them back and the",
+    "instructions have holes in so it probably wont",
+    "do its job"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps of the size change and explained well why losing parts of a program matters.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Your browser sends a request to the server.",
+    "The server sends the page back in packets",
+    "which can take different routes, and they",
+    "always arrive in the right order so nothing has",
+    "to sort them.",
+    "3 x 8 = 24",
+    "24 / 12 = 2 seconds"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "A5",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 4,
+   "went_well": "You described the request and the packets clearly, and your time working is well set out.",
+   "what_changed": "The idea about how the packets arrive at your computer is where it went off track.",
+   "hint": "If packets travel by different routes, will they all take the same time to get there?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explained types of error and lossy compression clearly, and your calculations for file size and transfer time were well shown.",
+  "work_on": "Practise saying what a key word means in general, not only giving an example of it, and show your working every time it is asked for.",
+  "pattern": null
+ }
+}

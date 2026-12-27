@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c17",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "35 km"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You wrote a unit after your answer.",
+   "what_changed": "The answer appears with no steps to show how you got from the map to the real length.",
+   "hint": "What would you do first with the map length and the scale, and can you write that step down?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its when the earth or the sky does",
+    "something by itself that puts lives or",
+    "homes in danger. Out in the middle of",
+    "nowhere there are no lives or homes for it",
+    "to put in danger."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the meaning in your own words and linked it clearly to the empty place.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Weather is the conditions day to day and",
+    "climate is the average weather over many",
+    "years.",
+    "A cold week doesnt show it because just",
+    "having one week thats very cold doesnt",
+    "mean the climate is getting colder."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You explained both weather and climate, and showed how their time spans differ.",
+   "what_changed": "In the last part, your sentence says the same thing as the question without saying why.",
+   "hint": "How does the length of one week compare with the time you mentioned for climate, and why does that matter?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "4 500 000 ÷ 90 000 = 500 people per",
+    "square km",
+    "Its the average, not every square has the",
+    "same."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You set up the division, gave a full unit and explained that the number is an average.",
+   "what_changed": "The calculation went wrong when you worked out the result of the division.",
+   "hint": "Can you check your result by multiplying it by the area and comparing with the number of people?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "People who live there can make a living",
+    "selling stuff and guiding visitors, which is",
+    "a plus. The minus is their town gets",
+    "rammed and rubbish gets left. Visitors",
+    "mostly turn up at certain times of year, so",
+    "the rest of the year there is less to do",
+    "for work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave clear good and bad effects and explained why work changes during the year.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Discharge is when waste gets let out of a",
+    "pipe into the river so you cant really work",
+    "it out from these numbers.",
+    "Concrete stops rain soaking in so it runs",
+    "into the river.",
+    "Days of rain fill the soil so the extra runs",
+    "into the river.",
+    "A dam holds water back and lets it out",
+    "slowly."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 6
+    },
+    {
+     "code": "F5",
+     "line": 8
+    },
+    {
+     "code": "F6",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained clearly how the ground and the weather can send more water into the river.",
+   "what_changed": "At the start, you used a different meaning of the word discharge from the one used for rivers, so no calculation followed.",
+   "hint": "In your river lessons, what did discharge measure, and which two numbers in the question describe the river?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas clearly in your own words, especially about hazards, tourism and flooding.",
+  "work_on": "Show your working for calculations and check the results. Revise the river term discharge, and make sure that a 'why' answer gives a reason.",
+  "pattern": null
+ }
+}

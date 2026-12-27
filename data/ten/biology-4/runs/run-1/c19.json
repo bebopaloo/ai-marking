@@ -1,0 +1,172 @@
+{
+ "pupil_id": "c19",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "i did 24 divded by 400 wich is 0.06 milimeters",
+    "then times 1000 = 60 micrometers"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out the division first and then changed the units, with each step written down.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "a drug is a substanse that effects the way",
+    "your body works. its wrong because only some",
+    "drugs are medisins that treat illnes, others like",
+    "nicotene dont"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise definition and backed up your reason with a named example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "not realy true becuase lots of bacterea are",
+    "harmless. colds are cuased by a virus and",
+    "antibiotics only kill bacterea"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You judged how true the claim is and linked your explanation about colds to what antibiotics can act on.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The quick rabbits have a better chance of not",
+    "being eaten. So they breed more and their",
+    "young inherit being fast. This happens again",
+    "and again.",
+    "An adaptation means a characteristic that",
+    "helps something live in its environment. Foxes",
+    "are predators."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "N1",
+    "N2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked escaping the foxes to breeding and to the young inheriting speed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "CO2 leaves the blood and goes into the alveoli",
+    "so you can breathe it out. O2 does the",
+    "opposite, air sac to blood.",
+    "Diffusion is molecules spreading from where",
+    "theres lots to where theres less. Alveoli have",
+    "very thin walls."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the direction for both gases and explained diffusion using the difference in amounts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The bar has 900 kJ and it takes 15 minutes.",
+    "The heart beats faster because Sam is full of",
+    "energy from the snack and feels lively and",
+    "excited."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "C2",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You found both the energy in the bar, with its unit, and the running time.",
+   "what_changed": "The explanation about the heart turns to how Sam feels after the snack, not to what the body needs during running.",
+   "hint": "Which parts of Sam's body are working harder during a run, and what do they need the blood to do for them?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are accurate and your explanations of drugs, disease, natural selection and diffusion are clear.",
+  "work_on": "Practise explaining how the heart helps the muscles during exercise, step by step.",
+  "pattern": null
+ }
+}

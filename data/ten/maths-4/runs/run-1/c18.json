@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c18",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Sam is the consistent one as 4 is less than",
+    "9 for the range. They both average the",
+    "same which is funny.",
+    "range = 4",
+    "mean = 8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the two ranges to support your choice, and labelled your mean and range.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "it means all the sides are timesed by the",
+    "same scale facter",
+    "no they arnt all similer, a 2 by 3 and a 2",
+    "by 10 dont have the same ratio"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "S1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained similar using a scale factor and chose two rectangles to show your point.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "25.000 cm2",
+    "because 2.5 x 100 = 250 and then x 100",
+    "again its x100 twice as area has two",
+    "directions"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why you multiplied twice when changing an area.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "its were you have a numbur between 1 and",
+    "10 and you times it by ten to a powr",
+    "0.00047 = 4.7 x 10 to the -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described both parts of standard form and then used them.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "has exactly two factors",
+    "yes all primes are odd because even",
+    "numbers can always be halved"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You gave a precise meaning of a prime number, using the word 'exactly'.",
+   "what_changed": "The thinking changed when you decided that a number which can be halved cannot be prime.",
+   "hint": "Can you test each of the smallest even numbers by listing all of its factors?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "i did it all in metres",
+    "50cm = 0.5m and 40cm = 0.4m",
+    "water height 0.3m",
+    "2 x 0.5 x 0.3 = 0.3 m3",
+    "a metre cube holds 1000 litres so 300 litres",
+    "= 300 kg",
+    "you need every side measured the same",
+    "way, mixing m and cm makes nonsense"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "U1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You kept every length in metres, showed each step and explained why the units must match.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your reasons well and set out calculations with units clearly.",
+  "work_on": "Practise testing a statement about 'all' numbers by checking small examples, including their factors.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c19",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "its how much energy gets passed on when you",
+    "shove something along. every metre is 40 J and",
+    "there is two and a half metres so thats 100 J"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the meaning in your own words and reasoned through the calculation metre by metre.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A vacuum is a thing that sucks, like a hoover",
+    "sucks up the air and the noise. Sound needs",
+    "particles to travel. Light can go through empty",
+    "space."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You said what sound needs in order to travel, and what light can do.",
+   "what_changed": "For the meaning, you described a cleaning machine and not the physics meaning of the word.",
+   "hint": "In the jar, after the pumping has finished, what is left inside around the bell?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "each hour it uses 2.5 kWh which is 75p",
+    "75 + 75 + 75 = 225p"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the cost of one hour first and built up the total clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "accelaration is how much the velosity changes",
+    "every secund",
+    "15 - 3 = 12",
+    "12 / 4 = 3 m/s/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear meaning and showed both steps of your working.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "its a source of energy we can never use up.",
+    "the heat from rocks under the ground (that",
+    "doesnt care if its sunny or not). for the wind",
+    "one, on calm days the blades dont turn so the",
+    "town gets nothing from it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what happens to the blades and the town on calm days.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "in the 0.7 s before he hits the brake the car",
+    "still goes 20 metres every second, so 0.7 x 20",
+    "= 14 m. add the 38 m of braking and it takes",
+    "52 m to stop. on ice only the bit after the",
+    "brake is pressed gets longer, as there is",
+    "hardly any grip for the tyres."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 2
+    },
+    {
+     "code": "F2",
+     "line": 3
+    },
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what the car does before and after the brake is pressed, and showed your working.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your thinking in your own words, and your calculations are well reasoned with units.",
+  "work_on": "Practise the physics meaning of words that also have an everyday meaning.",
+  "pattern": null
+ }
+}

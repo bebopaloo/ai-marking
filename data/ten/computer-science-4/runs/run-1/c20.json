@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c20",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "An algorithm is a set of steps to solve a",
+    "problem. The order matters because if you move",
+    "them then it goes funny."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You explained clearly what an algorithm is made of and what it is for.",
+   "what_changed": "When you explained why order matters, the wording became too loose to show what actually happens.",
+   "hint": "If two steps in a recipe swapped places, what exactly might happen to the thing you were making?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A variable is a thing that has stuff in it and",
+    "the stuff can change. The name is score and",
+    "the value is 15."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You said that what is inside can change, and you gave both the name and the value correctly.",
+   "what_changed": "The start of your meaning uses general words, so it does not show exactly what a variable is.",
+   "hint": "How does a program know which variable you are talking about, and what is the variable doing with the data?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Both of the results you gave are correct.",
+   "what_changed": "The question asked for working, and your answer goes straight to the result.",
+   "hint": "Which calculations did you do to get from the size of the card to the number of photos?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A mistake in code. Syntax breaks Python's rules",
+    "so it can't run. Logic errors still obey the rules",
+    "so it runs, Python doesnt know what you wanted."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why Python can spot one kind of error but not the other.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6000 / 10 = 600 KB",
+    "600 / 1000 = 6 MB",
+    "Lossy takes data away for ever so the program",
+    "could fail to run."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You chose the right steps and explained well what lossy compression does to a program.",
+   "what_changed": "Your method was right, but the arithmetic went wrong when you divided by 1000.",
+   "hint": "If 1000 KB make 1 MB, is your number of KB more or less than one whole MB?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "12 megabits is 12 / 8 = 1.5 MB every second, so",
+    "3 / 1.5 = 2 seconds.",
+    "The packets get put back in order by the",
+    "computer at the end. Before that the server",
+    "splits the page into packets, which may not all",
+    "use the same path. It does this after your",
+    "browser sends a request. HTTPS keeps it",
+    "secret."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 5
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every stage of the journey and showed your working for the time clearly.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained types of error and how a web page travels very clearly, and your transfer time working was well set out.",
+  "work_on": "Practise using exact words when you explain meanings and reasons, and check the size of your answer after changing units.",
+  "pattern": null
+ }
+}

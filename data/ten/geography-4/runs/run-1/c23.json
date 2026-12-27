@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c23",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "14 x 25000 = 350 000",
+    "350 000 divided by 100 000 = 3.5",
+    "footpath = 3.5 m"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 3,
+   "went_well": "You showed both steps of your calculation clearly.",
+   "what_changed": "The unit changed on your last line, after your conversion.",
+   "hint": "Which unit does the question ask you to give the length in?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Natural event that could hurt people. No people",
+    "there so nobody can get hurt."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a short, clear meaning and linked it to the empty place.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Weather is what it is like over a few hours or",
+    "days. Climate is how hot a country is in summer",
+    "only.",
+    "One week is way too short to show a change."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You explained that weather is about a short time, and that one week is not long enough.",
+   "what_changed": "Your meaning of climate is about one season and one kind of measure.",
+   "hint": "How much time, and how many kinds of conditions, do you think climate takes in?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "It doesnt mean each square has 50, cities will",
+    "have thousands and mountains nearly none.",
+    "450 ÷ 9 = 50 people for every square km."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a great example of how different places can be from the average.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Lots of the jobs stop in the off season as most",
+    "visitors come in the warm months.",
+    "Bad thing is house prices go up so young",
+    "locals cant buy. Good thing is shops earn more.",
+    "Some places also get new roads."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly who is affected by higher house prices.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Discharge is 40 x 2 = 80 m3/s.",
+    "The ground: sandy soil that lets lots of water",
+    "soak in makes a flood because the water gets",
+    "to the river quicker that way.",
+    "The weather: heavy rain fills the river up",
+    "fast.",
+    "You can build a flood wall which makes the",
+    "bank higher so it holds more."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F2",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F4",
+     "line": 5
+    },
+    {
+     "code": "F5",
+     "line": 7
+    },
+    {
+     "code": "F6",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "Your discharge has its unit, and you explained well how your way of protecting the town works.",
+   "what_changed": "The part about the ground links soaking in to water reaching the river faster.",
+   "hint": "If water soaks down into soil, how fast do you think it travels compared with water on the surface?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain reasons clearly and use good examples to support your ideas.",
+  "work_on": "Check the meaning of key terms and how the ground affects where water goes. Check units on your final line.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c23",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "mean 6+9+7+10+8 is 40, shared 5 ways is 8",
+    "each",
+    "range: biggest take smallest is 4",
+    "sam. his marks are bunched closer together",
+    "than amys, hers are spread over 9"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in your own words what the mean and range show, and compared the two sets of scores.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "similar shapes have to be exactly the same size",
+    "and the same shape",
+    "no, because a 2 by 3 and a 4 by 6 are",
+    "different sizes so they arent similar"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You chose two rectangles with sizes to test your idea.",
+   "what_changed": "The thinking changed in your first line, where size became part of what 'similar' means.",
+   "hint": "When a photo is enlarged, what stays the same about its shape and what changes?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "a metre squared is 100 by 100 wich is 10000",
+    "10000 + 10000 + 5000 = 25000",
+    "so its 25000 squer cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed clearly how many square centimetres make one square metre, and gave a unit with your answer.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "a number from 1 up to 10 times a power of 10",
+    "4.7 x 10 to the -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described both parts of standard form and then used them.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "its a number you cant make into a rectangle of",
+    "dots except one long line, so only 1 x itself",
+    "not all of them two is prime and its in the 2",
+    "times table"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": false,
+   "method_note": "Defines a prime by arranging dots: the only rectangle is one line, so only 1 x itself. This matches 'only divided by 1 and itself', so B1 is given. The wording does not rule out the number 1; please check. 'In the 2 times table' is taken as 'even' for R1.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a picture of dots to explain what makes a number prime, and gave a particular number as your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "full tank = 200 x 50 x 40 = 400000 cm³ = 400",
+    "litres",
+    "three quarters of 400 = 300",
+    "so the water weighs 300 kg",
+    "I changed 2m to 200cm because you cant",
+    "multiply metres by centimetres and get a",
+    "sensible answer. A full one would be really",
+    "heavy to lift"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "U1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "U1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each step in order and explained why the units had to match.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are clearly set out, and you explain ideas in your own words.",
+  "work_on": "Practise what 'similar' means for shapes, and test it on an enlarged picture.",
+  "pattern": null
+ }
+}

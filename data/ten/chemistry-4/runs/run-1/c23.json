@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c23",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "its a thing that gets the chemicals to react",
+    "quicker but it doesnt get eaten up in it, so",
+    "you still have the same lump after. and you",
+    "need a different one for different reactions"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why the same lump is still there and that different reactions need different catalysts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Answer = 24 grams per dm3.",
+    "Because 1000 / 250 = 4 and 4 x 6 = 24.",
+    "It would taste salty."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your working and gave the full unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "An alloy is a mixture of metals. In the alloy the",
+    "atoms are all the same size so layers slide, but",
+    "in the pure metal different sizes stop them",
+    "sliding."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 2,
+   "went_well": "You said correctly that an alloy is a mixture of metals.",
+   "what_changed": "In the explanation, the descriptions of the two materials got mixed up.",
+   "hint": "Which of the two materials has more than one kind of atom in it?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A polymer is a small molecule, and lots of them",
+    "join to make a long monomer. Most plastics dont",
+    "rot because microbes cant break them down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a limit with the word 'Most' and a clear reason about microbes.",
+   "what_changed": "Two key words changed places when you described what a polymer is.",
+   "hint": "What do the word beginnings 'poly' and 'mono' tell you about size or number?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "the salt is copper sulfate. keep tipping in the",
+    "oxide so there isnt any acid still hanging",
+    "about then pour it through paper in a funnel",
+    "and the black bits get caught"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described clearly how the black bits get caught in the paper.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "2 mins = 120 secs",
+    "48 devided by 120 = 0.4 cm3 per second",
+    "The particals have more enery and move quiker",
+    "so they colide more offen and more of the",
+    "colisions are sucessful."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 2
+    },
+    {
+     "code": "N1",
+     "line": 2
+    },
+    {
+     "code": "U1",
+     "line": 2
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed the time into seconds first and gave a full chain of particle ideas.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are clearly set out, and you explained reaction rates and making a salt well.",
+  "work_on": "When you compare two things or use two similar words, check that each description is with the right one.",
+  "pattern": null
+ }
+}

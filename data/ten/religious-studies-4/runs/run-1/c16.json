@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c16",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Its like the Good Samaritan, where a man",
+    "gets robbed and a samaritan stops to help",
+    "him. It was easy to remember."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave a clear reason why this way of teaching helped people.",
+   "what_changed": "You described one example, but did not say what a parable is in general.",
+   "hint": "What do all parables have in common, whichever one you pick?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A miracle breaks the laws of nature and is",
+    "caused by God. A believer would say the",
+    "recovery was chance, but an atheist would",
+    "say God did it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You explained clearly what a miracle means in religion.",
+   "what_changed": "When you compared the two people, their views ended up with the wrong owners.",
+   "hint": "Which of these two people believes that there is a God?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ganges. To wash off bad karma and to get",
+    "moksha if they die there."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the river and gave two different religious reasons.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The talking precept is to tell the truth.",
+    "Meditation is concentrating your mind, and",
+    "they do it to get wisdom like the Buddha",
+    "did. Some sit cross legged."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts, including what meditation is and why Buddhists do it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Jihad means struggle. Greater jihad is the",
+    "inner struggle to obey God. Lesser jihad is",
+    "always fighting a war against anyone who is",
+    "not Muslim."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You explained the meaning of the word and the greater jihad well.",
+   "what_changed": "Your description of the lesser jihad does not match what Muslims teach about when fighting is allowed.",
+   "hint": "Are there any limits or rules about when a Muslim may fight?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "People in favour say a killer should get",
+    "what they gave, as in 'life for life', and",
+    "that everyone else is then safer because",
+    "that person is gone. People against say we",
+    "should show mercy like God does and give",
+    "them time to turn their life around. Within",
+    "one religion you will find both opinions."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "G1",
+    "G2",
+    "T1",
+    "L1"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 3
+    },
+    {
+     "code": "G1",
+     "line": 5
+    },
+    {
+     "code": "G2",
+     "line": 5
+    },
+    {
+     "code": "T1",
+     "line": 2
+    },
+    {
+     "code": "L1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two reasons on each side, used a teaching and showed that believers can disagree.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know key words and ideas well, and your long answer about the death penalty was balanced and complete.",
+  "work_on": "Practise giving a general meaning before an example, and check who holds which view when you compare two people.",
+  "pattern": null
+ }
+}
