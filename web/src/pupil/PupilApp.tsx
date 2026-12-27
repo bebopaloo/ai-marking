@@ -1,52 +1,29 @@
-import { Rewrite } from '../shared/Rewrite';
-import { href, useRoute } from '../shared/route';
-import { useStore } from '../shared/store';
-import { Homework } from './Homework';
-import { Plans } from './Plans';
-import { ViewAs } from './ViewAs';
+import { SubjectTabs } from '../shared/Choose';
+import { ALL, go, GROUPS, parts, pupilHref, useRoute } from '../shared/route';
+import { useApp } from '../shared/store';
+import { AllSubjects } from './AllSubjects';
+import { OneSubject } from './OneSubject';
 import './pupil.css';
 
+/** Two views: the pupil's work in all the subjects, or in one subject. */
 export function PupilApp() {
-  const [, pupilId, screenName, questionId] = useRoute();
-  const { model } = useStore();
-  // Unknown ids in the address fall back to the first pupil and the homework screen.
-  const pupil = model.pupils.find((p) => p.id === pupilId) ?? model.pupils[0]!;
-  const screen = screenName === 'plans' ? 'plans' : 'homework';
-  const homework = model.results.assignment.title.split(':')[0]!;
-  const viewAs = <ViewAs pupil={pupil} screen={screen} />;
-
-  if (!model.session.released) {
-    return (
-      <>
-        {viewAs}
-        <div className="paper pupil-waiting">
-          <div className="card stack">
-            <h1>{model.results.assignment.teacher} is still checking {homework}</h1>
-            <p>You will see your marks and feedback here when your teacher releases them.</p>
-            <a className="btn" href={model.readyToRelease ? href('teacher', 'release') : href('teacher')}>Go to the teacher view to release it</a>
-          </div>
-        </div>
-      </>
-    );
-  }
-  if (model.handBack(pupil.id)) {
-    return (
-      <>
-        {viewAs}
-        <h1>{pupil.name.split(' ')[0]}, please write {homework} again</h1>
-        <Rewrite model={model} pupil={pupil} />
-      </>
-    );
-  }
+  const [, pupilId = '', inSubject, homework = '', questionId] = useRoute();
+  const { classes, classOf } = useApp();
+  // Unknown ids in the address fall back to the first pupil and all the subjects.
+  const view = classOf(pupilId), pupil = view.pupil(pupilId) ?? view.pupils[0]!;
+  const subject = view.subject(inSubject);
+  const open = subject && view.homework(homework) && parts(homework).subject === subject.id ? homework : undefined;
   return (
     <>
-      {viewAs}
-      <nav className="tabs" aria-label="My screens">
-        <a href={href('pupil', pupil.id, 'homework')} aria-current={screen === 'homework' ? 'page' : undefined}>{homework}</a>
-        <a href={href('pupil', pupil.id, 'plans')} aria-current={screen === 'plans' ? 'page' : undefined}>My strengths and plans</a>
-      </nav>
-      {screen === 'plans' ? <Plans pupil={pupil} /> : <Homework pupil={pupil} questionId={questionId} />}
+      <div className="stack">
+        <label className="choose">View as
+          <select value={pupil.id} onChange={(e) => go(pupilHref(e.target.value, subject?.id))}>
+            {GROUPS.map((g) => <optgroup key={g} label={`Class ${g}`}>{classes[g].pupils.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}</optgroup>)}
+          </select>
+        </label>
+        <SubjectTabs view={view} subject={subject?.id ?? ALL} hrefOf={(s) => pupilHref(pupil.id, s)} />
+      </div>
+      {subject ? <OneSubject key={`${pupil.id}/${subject.id}`} view={view} pupil={pupil} subject={subject} homework={open} questionId={questionId} /> : <AllSubjects view={view} pupil={pupil} />}
     </>
   );
 }
-

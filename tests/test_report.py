@@ -79,4 +79,5 @@ def test_the_saved_run_passes_the_rules_of_the_plan(scored):
 def test_the_app_gets_no_plan(scored):
     group, _ = scored
     text = (report.APP / f"class-{group}.json").read_text().lower()
-    assert not any(word in text for word in ("planned", "supported", "expected_marks"))
+    # The names of fields: a pupil's feedback may hold the plain word "supported".
+    assert not any(f'"{name}"' in text for name in ("planned", "supported", "expected_marks"))

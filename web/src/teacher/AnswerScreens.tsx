@@ -1,11 +1,12 @@
 import { useState } from 'react';
 import { AnswerPage } from '../shared/AnswerPage';
-import { ClassModel, keyOf } from '../shared/model';
-import { href } from '../shared/route';
-import { useStore } from '../shared/store';
+import { keyOf } from '../shared/model';
+import { parts, teacherHref } from '../shared/route';
+import { useHomework } from '../shared/store';
 import type { Feedback, FlagReason, ResultAnswer } from '../shared/types';
 import { count, Heading, nextHref, sentence } from './common';
 import { Queue } from './Queue';
+import type { Back } from './TeacherApp';
 
 const WHY: Record<FlagReason, string> = {
   runs_disagree: 'The two marking runs disagree',
@@ -15,11 +16,13 @@ const WHY: Record<FlagReason, string> = {
 const FIELDS: [keyof Feedback, string][] = [['went_well', 'What went well'], ['what_changed', 'What could be better'], ['hint', 'A hint']];
 
 /** One flagged or sample answer, next to the list of things to check. */
-export function ReviewScreen({ answer }: { answer: ResultAnswer }) {
+export function ReviewScreen({ answer, place }: { answer: ResultAnswer; place: string }) {
+  const { model } = useHomework();
   const current = keyOf(answer.pupil_id, answer.question_id);
+  const { group, subject } = parts(model.name);
   return (
     <>
-      <AnswerHeading answer={answer} back={{ href: href('teacher'), label: 'Back to the class' }} />
+      <AnswerHeading answer={answer} place={place} back={{ href: teacherHref(group, subject), label: 'Back to the class' }} />
       <div className="columns">
         <Queue current={current} />
         <Page answer={answer} />
@@ -29,10 +32,10 @@ export function ReviewScreen({ answer }: { answer: ResultAnswer }) {
   );
 }
 
-export function AnswerScreen({ answer, back }: { answer: ResultAnswer; back: { href: string; label: string } }) {
+export function AnswerScreen({ answer, place, back }: { answer: ResultAnswer; place: string; back: Back }) {
   return (
     <>
-      <AnswerHeading answer={answer} back={back} showMark />
+      <AnswerHeading answer={answer} place={place} back={back} showMark />
       <div className="columns">
         <Page answer={answer} />
         <Panel key={keyOf(answer.pupil_id, answer.question_id)} answer={answer} />
@@ -41,13 +44,13 @@ export function AnswerScreen({ answer, back }: { answer: ResultAnswer; back: { h
   );
 }
 
-function AnswerHeading({ answer, back, showMark }: { answer: ResultAnswer; back: { href: string; label: string }; showMark?: boolean }) {
-  const { model } = useStore();
+function AnswerHeading({ answer, place, back, showMark }: { answer: ResultAnswer; place: string; back: Back; showMark?: boolean }) {
+  const { model } = useHomework();
   const q = model.question(answer.question_id);
   const mark = model.needsDecision(answer) ? 'needs your decision' : `${model.marks(answer)} of ${q.marks}`;
   return (
     <Heading
-      sub={`${q.topic}: ${q.title.toLowerCase().replace(':', '')}. ${showMark ? `Mark: ${mark}` : count(q.marks, 'mark')}.`}
+      sub={`${place}. ${q.title}. ${showMark ? `Mark: ${mark}` : count(q.marks, 'mark')}.`}
       aside={<a className="btn" href={back.href}>{back.label}</a>}
     >
       {model.pupil(answer.pupil_id).name}, Question {q.number}
@@ -56,7 +59,7 @@ function AnswerHeading({ answer, back, showMark }: { answer: ResultAnswer; back:
 }
 
 function Page({ answer }: { answer: ResultAnswer }) {
-  const { model } = useStore();
+  const { model } = useHomework();
   const q = model.question(answer.question_id);
   const note = answer.flag?.reason === 'unreadable' ? 'Could not read' : answer.theme === 'no_working' ? 'No working' : 'Error starts here';
   return (
@@ -68,7 +71,7 @@ function Page({ answer }: { answer: ResultAnswer }) {
 
 /** A long answer: what each marking run says about each scheme point, and where the pupil shows it. */
 function PointList({ answer }: { answer: ResultAnswer }) {
-  const { model } = useStore();
+  const { model } = useHomework();
   const runs = answer.run_awarded ?? [];
   return (
     <ul className="t-points">
@@ -89,7 +92,7 @@ function PointList({ answer }: { answer: ResultAnswer }) {
 }
 
 function Panel({ answer, inReview }: { answer: ResultAnswer; inReview?: boolean }) {
-  const { model, decide, edit } = useStore();
+  const { model, decide, edit } = useHomework();
   const q = model.question(answer.question_id);
   const [picked, setPicked] = useState<number | null>(null);
   const [editing, setEditing] = useState(false);
@@ -106,7 +109,7 @@ function Panel({ answer, inReview }: { answer: ResultAnswer; inReview?: boolean 
   const confirm = () => {
     if (pick === null) return;
     decide(answer, pick);
-    const after = new ClassModel(model.results, { ...model.session, decisions: { ...model.session.decisions, [keyOf(answer.pupil_id, answer.question_id)]: pick } });
+    const after = model.with({ decisions: { ...model.session.decisions, [keyOf(answer.pupil_id, answer.question_id)]: pick } });
     window.location.hash = nextHref(after);
   };
 

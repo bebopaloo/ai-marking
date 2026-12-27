@@ -1,10 +1,11 @@
-import { href } from '../shared/route';
-import { useStore } from '../shared/store';
+import { parts, pupilHref, teacherHref } from '../shared/route';
+import { useHomework } from '../shared/store';
 import { answerName, count, Heading, nextHref } from './common';
 
-export function ReleaseScreen() {
-  const { model, release } = useStore();
+export function ReleaseScreen({ place }: { place: string }) {
+  const { model, release } = useHomework();
   const { released } = model.session;
+  const { group, subject } = parts(model.name);
   const ready = model.readyToRelease;
   const { teacher } = model.results.assignment;
   const pupils = count(model.pupils.length, 'pupil');
@@ -15,7 +16,7 @@ export function ReleaseScreen() {
   const seen = count(model.markedPupils.length, 'pupil');
   const rewrite = again ? ` ${count(again, 'pupil')} ${released ? (again === 1 ? 'sees' : 'see') : 'will see'} a request to write the homework again.` : '';
   const facts = [
-    ...(suggested ? [['Messy papers decided', `${suggested - model.openHandBacks.length} of ${suggested}`], ['Papers to write again', String(again)]] : []),
+    ...(suggested ? [['Untidy papers decided', `${suggested - model.openHandBacks.length} of ${suggested}`], ['Papers to write again', String(again)]] : []),
     ['Flagged answers decided', `${model.doneCount(model.flagged)} of ${model.flagged.length}`],
     ['Sample answers checked', `${model.doneCount(model.sample)} of ${model.sample.length}`],
     ['AI marks changed by you', String(changes.length)],
@@ -24,9 +25,9 @@ export function ReleaseScreen() {
   ];
   return (
     <div className="t-release">
-      <Heading>{released ? 'Feedback released' : ready ? 'Ready to release' : 'Not ready to release'}</Heading>
+      <Heading sub={`${place}.`}>{released ? 'Feedback released' : ready ? 'Ready to release' : 'Not ready to release'}</Heading>
       <p role="status">
-        {released ? `${seen} can now see their marks, hints and next steps.${rewrite}` : ready ? `You checked every flagged answer and the sample. Pupils will see marks, hints and next steps. They will not see the correct answers.${rewrite}` : `Finish ${model.openHandBacks.length ? 'the messy papers, ' : ''}the flagged answers and the sample first.`}
+        {released ? `${seen} can now see their marks, hints and next steps.${rewrite}` : ready ? `You checked every flagged answer and the sample. Pupils will see marks, hints and next steps. They will not see the correct answers.${rewrite}` : `Finish ${model.openHandBacks.length ? 'the untidy papers, ' : ''}the flagged answers and the sample first.`}
       </p>
       <dl className="card t-facts">
         {facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
@@ -38,10 +39,10 @@ export function ReleaseScreen() {
         </div>
       )}
       <div className="row">
-        {released ? <a className="btn btn-primary" href={href('pupil', (model.markedPupils[0] ?? model.pupils[0])?.id ?? '', 'homework')}>See what pupils see</a>
+        {released ? <a className="btn btn-primary" href={pupilHref((model.markedPupils[0] ?? model.pupils[0]!).id, subject, model.name)}>See what pupils see</a>
           : !ready ? <a className="btn btn-primary" href={nextHref(model)}>Continue the review</a>
             : <button className="btn btn-primary" onClick={release}>Release to {pupils}</button>}
-        <a className="btn" href={href('teacher')}>Back to the class</a>
+        <a className="btn" href={teacherHref(group, subject)}>Back to the class</a>
       </div>
     </div>
   );

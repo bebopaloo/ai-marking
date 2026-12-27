@@ -33,7 +33,7 @@ button, a.button { cursor: pointer; }
 .paper figcaption { background: var(--white); border: 1px solid var(--line); padding: 12px 14px; margin-bottom: 18px; font-size: 17px; }
 .paper-image { padding: 0; background: var(--white); overflow: hidden; } .paper-image img { display: block; width: 100%; height: auto; }
 .paper-small { padding: 10px 14px; } .paper-small .hand { font-size: 23px; line-height: 38px; }
-.hand { font-family: Caveat, cursive; font-size: 30px; line-height: 48px; color: var(--hand); }
+.hand { font-family: cursive; font-size: 30px; line-height: 48px; color: var(--hand); }
 .line { display: inline-block; padding: 0 18px; border: 3px solid transparent; line-height: 1.35; } .ring-line { border-color: var(--pen); border-radius: 50% / 46%; }
 /* The ring sits just outside the writing, and never leaves the image. */
 .paper-shot { position: relative; }
@@ -49,10 +49,33 @@ button, a.button { cursor: pointer; }
 .rewrite-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; }
 .rewrite figure { margin: 0; }
 .rewrite figcaption { font-weight: 700; margin-bottom: 6px; }
-.rewrite-shot { border: 1px solid var(--line-strong); border-radius: 6px; background: var(--white); aspect-ratio: 3 / 1.3; overflow: hidden; }
-.rewrite-shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.rewrite-shot { border: 1px solid var(--line-strong); border-radius: 6px; background: var(--white); max-height: 300px; overflow: hidden; }
+.rewrite-shot img { display: block; width: 100%; height: auto; }
 .rewrite-shot.hand { padding: 10px 16px; }
 .rewrite ul { margin: 0; padding-left: 22px; }
 .card > .rewrite { font-size: 16px; }
 .point-tag { position: absolute; right: 4px; transform: translateY(-50%); background: var(--cover); color: var(--white); border-radius: 6px; padding: 1px 6px; font: 700 13px/1.4 'Atkinson Hyperlegible', Verdana, sans-serif; }
 @media (max-width: 600px) { .point-tag { font-size: 11px; padding: 0 4px; } }
+
+/* The choice of class, pupil and subject. */
+.mock { margin-left: auto; font-size: 14px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 14px; } footer span { flex: 1 1 260px; }
+.pills { display: flex; gap: 4px; }
+.pills a { min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border: 1px solid var(--cover); border-radius: 8px; color: var(--cover); background: var(--white); font-weight: 700; text-decoration: none; }
+.pills a[aria-current] { background: var(--cover); color: var(--white); }
+.choose { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.choose select { min-height: 44px; max-width: 100%; padding: 0 8px; border: 1px solid var(--cover); border-radius: 8px; background: var(--white); font: inherit; font-weight: 400; }
+.choose-row { gap: 12px 24px; }
+.subjects { border-bottom: 1px solid var(--line); }
+.subjects a { padding: 0 11px; }
+.subjects-narrow { display: none; }
+@media (max-width: 900px) { .subjects { display: none; } .subjects-narrow { display: inline-flex; } }
+
+/* The answers that show a pattern. */
+.evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 16px; }
+.evidence figure { margin: 0; display: flex; flex-direction: column; gap: 6px; max-width: 640px; }
+.evidence img { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 4px; }
+.evidence a { color: var(--cover); font-weight: 700; }
+details > summary { min-height: 32px; cursor: pointer; color: var(--cover); font-weight: 700; }
+details .evidence { margin-top: 12px; }
+.t-try, .try-next { background: var(--tint); border-radius: 8px; padding: 12px 14px; } .t-try h4, .try-next h4 { margin: 0; }
