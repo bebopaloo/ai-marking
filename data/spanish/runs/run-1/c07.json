@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Vivo en un pueblo pequeño."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You chose the right form for 'I live' and wrote the first part clearly.",
+   "what_changed": "Your answer stops before the part of the sentence about your cousin.",
+   "hint": "Which part of the English sentence have you not yet written in Spanish?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Me levanto a las siete y mi hermana me",
+    "levanto a las ocho."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote 'I get up' correctly and gave both times well.",
+   "what_changed": "When you moved on to your sister, the pronoun and verb stayed in the 'I' form.",
+   "hint": "Who is getting up in the second half, and how does that change the little word and the verb ending?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ayer jugué al tenis y mis amigos",
+    "juegan al fútbol."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 2,
+   "went_well": "You wrote 'I played' correctly, with its accent.",
+   "what_changed": "The verb for your friends moved out of the past tense.",
+   "hint": "When did your friends play, and which tense shows that?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Luis is talking about the past and Ana",
+    "about what usually happens, because",
+    "comí is the preterite."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both speakers correctly and named the tense as your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "En verano vamos a viajamos a España",
+    "porque hace calor."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "Your reason about the weather is correct, and you spelled España with its ñ.",
+   "what_changed": "In the near future, the last verb was changed to a 'we' ending.",
+   "hint": "In the near future, which form does the verb after 'a' take?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Italy by plane was last year and France",
+    "by train is this year. Why train? It is",
+    "cheaper. The future is shown by voy a",
+    "ir which is I'm going to go."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "A4",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered both journeys, the reason and the way the verb shows the future.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You understand Spanish well when you read it, and you explain it clearly in English.",
+  "work_on": "Practise choosing the verb form to fit the person, the tense and the words before it. Check that you translate every part of a sentence.",
+  "pattern": {
+   "text": "When writing in Spanish, the second or following verb often takes the wrong form.",
+   "question_ids": [
+    "q2",
+    "q3",
+    "q5"
+   ]
+  }
+ }
+}

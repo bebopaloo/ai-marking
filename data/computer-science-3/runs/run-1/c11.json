@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "width x height = 200, times 4 = 800 bits,",
+    "divide by 8 = 100 bytes. 8 bits would make it",
+    "bigger because it is 8 bits"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You set out each step of your calculation clearly, with units.",
+   "what_changed": "In the explanation, your reason repeated the question's number instead of saying what that number changes.",
+   "hint": "What happens to the amount stored for each pixel, and so for the whole picture?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "the paramaters are price and numbr and the",
+    "arguements are 4 and 6. it prints out 25"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched the parameters and the arguments to the correct names.",
+   "what_changed": null,
+   "hint": "Could you write the steps that show how you got the printed value?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Yes. It needs the system armed OR the door",
+    "AND window, and it is armed so that is enough.",
+    "If it is not armed it can still go off"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You said clearly whether the alarm sounds.",
+   "what_changed": "The logic words changed places when you described the rule.",
+   "hint": "Looking again at the rule in the question, which parts does each logic word join?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "output = 16",
+    "step 2 runs four times",
+    "the shape is a dimond"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts clearly, each on its own line.",
+   "what_changed": null,
+   "hint": "Could you show how the total and n change each time round the loop?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "DOG = GRJ",
+    "its easy to brake becuase evry letter moves",
+    "the same ammount so if you work out one",
+    "letter you no the shift for all of them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how finding one letter unlocks the rest of the message.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "To stop problems a teacher should look over a",
+    "sample of what it marks, then mistakes get",
+    "noticed and put right before pupils see them.",
+    "The problem would be wrong marks for unusual",
+    "answers because the old homework might not",
+    "have had any like that. The good thing is",
+    "teachers get their evenings back. Also AI uses",
+    "lots of electricity."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 6
+    },
+    {
+     "code": "B2",
+     "line": 7
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "R2",
+     "line": 5
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why the old homework might lead to wrong marks for some answers.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained the cipher and the AI marking question with clear links between your ideas.",
+  "work_on": "Practise reading logic rules carefully to see which parts AND and OR join. In explanations, say what changes and why.",
+  "pattern": null
+ }
+}

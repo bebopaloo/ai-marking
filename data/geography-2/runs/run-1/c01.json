@@ -1,0 +1,139 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "1. abrasion",
+    "2. plucking",
+    "it makes the surface get damaged"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You remembered the two key terms for how ice erodes rock.",
+   "what_changed": "From the first line, the two terms are in the wrong order for the question. The last line is too general about the rock surface.",
+   "hint": "Which of your two words sounds like pulling something out, and which like rubbing against something?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "the pointy end lets rain pour away so",
+    "the leaf can get more sunlight to",
+    "make its food. the roots at the",
+    "bottom act like props so the tree",
+    "doesnt fall"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both features clearly and linked the leaf tip to making food.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Push: there are lots of jobs in the",
+    "countryside so they have to leave.",
+    "Pull: more jobs in the city. They are",
+    "young so the city gets bigger."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave a clear pull factor about work in the city.",
+   "what_changed": "The push factor describes something that would not drive people away. The last part does not yet say why being young makes a difference.",
+   "hint": "What kind of problem at home might make a person feel they had to move?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "In town the tarmack is inpermeable so",
+    "the water runs strait off it. The tree",
+    "roots suck up alot of the water so",
+    "less gets to the river. Infiltraition"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained well how the town ground and the tree roots change how much water reaches the river.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "500m is half a km, half of 6 = 3",
+    "and the church square is 2467"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a neat shortcut with the scale and found the grid reference.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "What do you think is released into the air when coal, oil or gas burns?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explained rainforest features and flooding well, and you handled the map question confidently.",
+  "work_on": "Practise matching each key term to its meaning. Try to start every question, including the long ones.",
+  "pattern": null
+ }
+}

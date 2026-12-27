@@ -1,0 +1,138 @@
+{
+ "pupil_id": "c03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Jugar is the one for sports and games",
+    "(tocar would be like for a guitar).",
+    "Los sábados juego al tenis con mi amiga",
+    "Lucía. I actually like tennis."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the Spanish sentence accurately and explained clearly what jugar is used for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "the town is Burgos where it is snowing and",
+    "proper cold right now. the next day you",
+    "get sunshine and a breeze thats windy.",
+    "the bit 'va a hacer' is like saying its gonna",
+    "be, so it hasnt happened yet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "T1",
+    "M1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You picked out the exact phrase that shows the second sentence is about the future and explained it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Tengo una cabeza. Duelen is more polite",
+    "than duele."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You remembered the Spanish word for head.",
+   "what_changed": "Your sentence talks about having a head rather than it hurting, and the difference between the two verb forms is not about politeness.",
+   "hint": "How many things are hurting in each of the two Spanish examples in the question?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Quiero comprar la camisa azul. No,",
+    "because it is too much money for what I",
+    "have got."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "Your Spanish sentence has the verb and the description of the shirt in a correct order.",
+   "what_changed": "Your reason talks about the money but does not use the price from the label, which the question asks for.",
+   "hint": "Which numbers could you put into your reason to prove your decision?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado fui a Málaga y comí paella. its",
+    "past"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used both past tense verbs correctly and put the accents in.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which words in Nerea's message do you already recognise, such as a job or a number?"
+  }
+ ],
+ "summary": {
+  "did_well": "You translated sentences about tennis and your trip to Málaga accurately, and you understood the weather message well.",
+  "work_on": "Practise how to say that part of your body hurts, use exact details such as numbers in your reasons, and try every question.",
+  "pattern": null
+ }
+}

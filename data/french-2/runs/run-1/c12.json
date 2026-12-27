@@ -1,0 +1,165 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The bedroom is upstairs next to the bathroom and they",
+    "like it because it is quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You found what the bedroom is next to and explained why the writer likes it.",
+   "what_changed": "The word you used for where the bedroom is does not say exactly which floor.",
+   "hint": "What does the word before 'étage' tell you?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Dans mon ville il y a une bibliothèque, mais il n'y a pas",
+    "de parc"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You used the right phrase for 'there is' and for 'there isn't'.",
+   "what_changed": "The word for 'my' does not match its noun. The last noun also means something different from the one in the question.",
+   "hint": "Is 'ville' a masculine or a feminine noun?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je me lève à sept temps et puis mon frère douche"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You started well with the reflexive verb for getting up.",
+   "what_changed": "The word after the number does not mean 'o'clock'. The verb for your brother is also missing a small word.",
+   "hint": "Which French word do you use after a number to tell the time?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Je porte une chemise blanche.",
+    "The shirt is a 'she' word in French, so white gets the girl",
+    "ending che on the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the sentence accurately and linked the ending of the colour to the kind of noun.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "samedi, je suis allée au cinéma avec Lucie. nous avons",
+    "regardé un film!",
+    "(it was good)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right helper verb with both past tense verbs.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Sam is going to study science because they would like",
+    "to be a doctor. Sister = work in a shop",
+    "Je vais visiter l'Espagne parce que j'aime l[?] sol[?]l"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: the word for 'the' before the last noun looks like 'la' but could be 'le', and a vowel in the last noun is not clear. F1 depends on this.",
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 3,
+   "went_well": "You understood all of Sam's plans and the reason for them.",
+   "what_changed": "The last two words about the sun are not clear enough to check.",
+   "hint": "Can you write your last two words again clearly and check whether the noun is masculine or feminine?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understand the French you read well, and you handle the past tense and agreement with care.",
+  "work_on": "Practise matching small words such as 'my' and 'the' to their nouns. Form letters and accents clearly so they can be read.",
+  "pattern": null
+ }
+}

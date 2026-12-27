@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "more current, more turns. you can switch it",
+    "off to drop the scrap"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two ways to strengthen the magnet and linked switching it off to dropping the scrap.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its not 255 because the clap goes to the",
+    "wall and then returns to her. so it goes",
+    "double. Echos are just reflected sound.",
+    "speed = 340 m/s (510 m in 1.5 s)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the journey to the wall and back, and gave the speed with its unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "200 x 3 = 600 J",
+    "600 ÷ 5 = 12 W"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You found the work done and chose the right calculation for the power.",
+   "what_changed": "The result of your division in the last line does not match the numbers you divided.",
+   "hint": "How could you use multiplication to check your last line?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "2.7 g/cm3",
+    "gas particles far apart. solid ones already",
+    "touching"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared how the particles are spaced in a gas and in a solid.",
+   "what_changed": null,
+   "hint": "Can you show the calculation that led to your density?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The northern hemisphere is tilted towards",
+    "the sun in June so we get more hours of",
+    "sunlight. The Earth takes one year to go",
+    "round the Sun."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You linked the tilt towards the Sun to more hours of sunlight.",
+   "what_changed": "The question asks for two times, and your answer gives only one of them.",
+   "hint": "Which other movement of the Earth does the question ask you to time?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Bad thing first: if its a calm day the",
+    "blades dont turn so the village could have",
+    "a power cut.",
+    "The renewable one is wind because more",
+    "wind keeps coming however much we use.",
+    "Gas is a fossil fuel made over millions of",
+    "years.",
+    "Wind lets out no greenhouse gases when its",
+    "running, and those gases trap heat round",
+    "the Earth."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "R1",
+    "A2",
+    "R2",
+    "A3",
+    "R3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "A2",
+     "line": 8
+    },
+    {
+     "code": "R2",
+     "line": 9
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "R3",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and explained clearly what a calm day would mean for the village.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain causes and effects clearly, for example with echoes, particles and wind power.",
+  "work_on": "Check the result of each calculation, and check that you have answered every part of a question.",
+  "pattern": null
+ }
+}

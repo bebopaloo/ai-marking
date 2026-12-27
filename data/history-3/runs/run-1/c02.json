@@ -1,0 +1,169 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Motte = hill with tower. Bailey = fenced",
+    "yard. Domesday was for tax."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both parts of the castle briefly and clearly, and gave a reason for Domesday.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Mary wanted the Pope back in charge",
+    "because she was Roman Catholic. Edward",
+    "was on the Protestant side, and under",
+    "him a vicar was allowed to have a wife."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched each ruler to their side and gave a specific change made under Edward.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "There were lots of old houses and the",
+    "weather was bad. Then they rebuilt it",
+    "with wider streets."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a clear change to the streets when London was rebuilt.",
+   "what_changed": "The two reasons for the fire are too general to show what made it spread.",
+   "hint": "What was it about the houses, and about the weather, that helped flames move from one place to the next?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Queen Victoria was in charge afterwards,",
+    "not the company. The cartridges had to",
+    "be bitten. Pork grease was bad for",
+    "Muslims as their religion bans pig, and",
+    "beef grease was bad for Hindus because",
+    "a cow is a holy animal."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why each group of soldiers was upset and said who was in charge afterwards.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "No air force, no subs. France was scared",
+    "of being invaded again"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two exact limits and a clear reason for France's worry.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Rationing was when you could only get a",
+    "certain amount of food with your ration",
+    "book. Evacuation was when children were",
+    "sent from cities to the countryside. The",
+    "blackout was when people covered their",
+    "windows and turned off lights at night.",
+    "All of these were very important in the",
+    "war."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "C1",
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You described clearly what happened with rationing, evacuation and the blackout.",
+   "what_changed": "You said what each one was, but not why each one was needed.",
+   "hint": "For each of the three, what danger or problem was it meant to deal with?"
+  }
+ ],
+ "summary": {
+  "did_well": "You give precise facts, especially about the castle, the Tudor rulers, India and Versailles.",
+  "work_on": "When a question asks why, give a reason for each part, and use exact details rather than general words.",
+  "pattern": null
+ }
+}

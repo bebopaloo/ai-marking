@@ -1,0 +1,204 @@
+{
+ "record": "r474",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "One number, name or word comes out wrong",
+   "text": "In many subjects, the method or idea is mostly right, but one detail is wrong, such as a calculation, a copied figure, a day or a word.",
+   "mistakes": [
+    "slip",
+    "idea",
+    "language"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "The triangle expression changes to 4x + 24, and later values follow."
+    },
+    {
+     "subject": "physics",
+     "question_id": "q2",
+     "note": "70 x 1.6 is given as 102."
+    },
+    {
+     "subject": "chemistry",
+     "question_id": "q2",
+     "note": "\"Sand crystals\" is written where salt is meant."
+    },
+    {
+     "subject": "biology",
+     "question_id": "q4",
+     "note": "The fertilised egg has 48 chromosomes, against the answer's own reasoning."
+    },
+    {
+     "subject": "history",
+     "question_id": "q2",
+     "note": "\"Bats\" is written for rats."
+    },
+    {
+     "subject": "geography",
+     "question_id": "q5",
+     "note": "1200 dollars is copied as 120000."
+    },
+    {
+     "subject": "religious-studies",
+     "question_id": "q3",
+     "note": "Shabbat begins on \"Thursday\" instead of Friday."
+    },
+    {
+     "subject": "french",
+     "question_id": "q6",
+     "note": "\"Dimanche\" is written for Saturday."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q5",
+     "note": "\"Invierno\" (winter) is written for summer."
+    },
+    {
+     "subject": "computer-science",
+     "question_id": "q1",
+     "note": "32 + 8 + 4 + 1 is added as 46."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q1",
+     "note": "-3x = 15 gives x = -4."
+    },
+    {
+     "subject": "chemistry-2",
+     "question_id": "q6",
+     "note": "The main gas is called \"nitrogen oxide\"."
+    },
+    {
+     "subject": "physics-2",
+     "question_id": "q3",
+     "note": "5 x 1.6 is given as 7."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q3",
+     "note": "\"Fertiliser\" is written for fertilisation."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q5",
+     "note": "Amylase is said to make \"saliva\" instead of sugar."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q2",
+     "note": "\"Village\" is written for town."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q5",
+     "note": "\"Domingo\" is written for Saturday."
+    },
+    {
+     "subject": "computer-science-2",
+     "question_id": "q6",
+     "note": "The \"Computer Mouse Act\" is written for Computer Misuse."
+    },
+    {
+     "subject": "maths-3",
+     "question_id": "q6",
+     "note": "18 \u00f7 1.5 is given as 13."
+    },
+    {
+     "subject": "physics-3",
+     "question_id": "q4",
+     "note": "54 \u00f7 20 is given as 2.07."
+    },
+    {
+     "subject": "chemistry-3",
+     "question_id": "q4",
+     "note": "\"Iron sulfide\" is written for iron sulfate."
+    },
+    {
+     "subject": "biology-3",
+     "question_id": "q1",
+     "note": "\"Oxygen\" is written where the root hair takes in water."
+    },
+    {
+     "subject": "history-3",
+     "question_id": "q5",
+     "note": "The army limit is 10,000 instead of 100,000."
+    },
+    {
+     "subject": "geography-3",
+     "question_id": "q2",
+     "note": "Tractors \"tip over on flat ground\", where sloping ground is meant."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q4",
+     "note": "\"Deux kilos\" is written for one kilo."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q5",
+     "note": "\"Domingo\" is written for Saturday."
+    },
+    {
+     "subject": "religious-studies-3",
+     "question_id": "q3",
+     "note": "The Israelites leave \"Israel\" instead of Egypt."
+    }
+   ],
+   "try_next": "Before handing in, ask for a check of each number, day and name against the question."
+  },
+  {
+   "title": "Puts paired things the wrong way round",
+   "text": "In several subjects, the answers know both items of a pair but attach each to the other's role, name or meaning.",
+   "mistakes": [
+    "swap",
+    "idea"
+   ],
+   "evidence": [
+    {
+     "subject": "biology",
+     "question_id": "q3",
+     "note": "Producer and primary consumer are exchanged."
+    },
+    {
+     "subject": "geography",
+     "question_id": "q1",
+     "note": "Abrasion and attrition are exchanged."
+    },
+    {
+     "subject": "french",
+     "question_id": "q4",
+     "note": "The present and past labels do not fit the two verbs."
+    },
+    {
+     "subject": "computer-science",
+     "question_id": "q5",
+     "note": "The LAN and WAN sizes are exchanged."
+    },
+    {
+     "subject": "geography-2",
+     "question_id": "q1",
+     "note": "Abrasion and plucking are given in the wrong order."
+    },
+    {
+     "subject": "religious-studies-2",
+     "question_id": "q5",
+     "note": "Brahma and Brahman have each other's roles."
+    },
+    {
+     "subject": "physics-3",
+     "question_id": "q1",
+     "note": "Switching off is said to pick up the scrap."
+    },
+    {
+     "subject": "biology-3",
+     "question_id": "q5",
+     "note": "Oestrogen and testosterone are matched to the wrong organs."
+    }
+   ],
+   "try_next": "Ask for a two-column table that matches each term to its meaning before answering."
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "record": "r441",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Puts paired items the wrong way round",
+   "text": "In many subjects the answers often hold the right two items but exchange them: names, labels, numbers, roles or the parts of a calculation.",
+   "mistakes": [
+    "swap"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Gradient divides the change in x into the change in y the wrong way round."
+    },
+    {
+     "subject": "physics",
+     "question_id": "q3",
+     "note": "Density is volume divided by mass."
+    },
+    {
+     "subject": "chemistry",
+     "question_id": "q1",
+     "note": "Condensation and evaporation are given to the wrong places."
+    },
+    {
+     "subject": "chemistry",
+     "question_id": "q3",
+     "note": "Strong acid and strong alkali are given to the wrong liquids."
+    },
+    {
+     "subject": "biology",
+     "question_id": "q4",
+     "note": "46 and 23 are given to the wrong cells."
+    },
+    {
+     "subject": "history",
+     "question_id": "q3",
+     "note": "Catherine of Aragon and Anne Boleyn are exchanged."
+    },
+    {
+     "subject": "geography",
+     "question_id": "q3",
+     "note": "The meanings of weather and climate are exchanged."
+    },
+    {
+     "subject": "religious-studies",
+     "question_id": "q3",
+     "note": "The start and end days of Shabbat are exchanged."
+    },
+    {
+     "subject": "french",
+     "question_id": "q5",
+     "note": "Fish and chocolate are exchanged between the two sentences."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q3",
+     "note": "Tennis and football are given to the wrong people."
+    },
+    {
+     "subject": "computer-science",
+     "question_id": "q5",
+     "note": "The LAN and WAN descriptions are exchanged."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q5",
+     "note": "Both probability fractions are upside down."
+    },
+    {
+     "subject": "physics-2",
+     "question_id": "q2",
+     "note": "The heavier and lighter person get the wrong distances."
+    },
+    {
+     "subject": "chemistry-2",
+     "question_id": "q2",
+     "note": "The trends for Group 1 and Group 7 are exchanged."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q6",
+     "note": "Red and grey squirrel roles are exchanged."
+    },
+    {
+     "subject": "history-2",
+     "question_id": "q5",
+     "note": "What the 1807 and 1833 Acts ended is exchanged."
+    },
+    {
+     "subject": "geography-2",
+     "question_id": "q4",
+     "note": "Infiltration and interception are exchanged."
+    },
+    {
+     "subject": "religious-studies-2",
+     "question_id": "q6",
+     "note": "The arguments for and against fighting are exchanged."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q6",
+     "note": "Sam's plan and the sister's plan are exchanged."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q2",
+     "note": "The bedroom and the kitchen are exchanged."
+    },
+    {
+     "subject": "computer-science-2",
+     "question_id": "q3",
+     "note": "The two printed outputs are in the wrong order."
+    },
+    {
+     "subject": "maths-3",
+     "question_id": "q6",
+     "note": "The going and coming speeds are exchanged."
+    },
+    {
+     "subject": "physics-3",
+     "question_id": "q1",
+     "note": "Electromagnet and permanent magnet behaviour is exchanged."
+    },
+    {
+     "subject": "physics-3",
+     "question_id": "q2",
+     "note": "Speed is calculated as time divided by distance."
+    },
+    {
+     "subject": "chemistry-3",
+     "question_id": "q5",
+     "note": "Which product is the gas is exchanged."
+    },
+    {
+     "subject": "biology-3",
+     "question_id": "q4",
+     "note": "Antibodies and antigens are exchanged."
+    },
+    {
+     "subject": "history-3",
+     "question_id": "q2",
+     "note": "The faiths of Edward VI and Mary I are exchanged."
+    },
+    {
+     "subject": "geography-3",
+     "question_id": "q4",
+     "note": "Focus and epicentre are exchanged."
+    },
+    {
+     "subject": "religious-studies-3",
+     "question_id": "q6",
+     "note": "The meanings of dominion and stewardship are exchanged."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q3",
+     "note": "Cause and result are exchanged around 'because'."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q5",
+     "note": "Present and past are exchanged for comí and como."
+    },
+    {
+     "subject": "computer-science-3",
+     "question_id": "q4",
+     "note": "The output and the number of repeats are exchanged."
+    }
+   ],
+   "try_next": "For a two-part answer, ask for a two-column pairing first, then check each pair against the question."
+  }
+ ]
+}

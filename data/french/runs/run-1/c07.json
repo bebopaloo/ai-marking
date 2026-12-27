@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Léa is oldest, she is 16 years old.",
+    "The writer is youngest, they are 13",
+    "years old."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both people and used their ages to explain your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous avez un professeur de",
+    "maths sévère."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "N1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote the teacher phrase correctly and put the adjective after it with its accents.",
+   "what_changed": "The ending of your verb does not match the person you were asked to use.",
+   "hint": "Which verb ending usually goes with 'nous'?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Samedi, j'ai allé au cinéma.",
+    "Because aller is an être verb."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "P1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You got the day and place right, and your English explanation is correct.",
+   "what_changed": "The helping verb in your French sentence does not agree with your own explanation.",
+   "hint": "Look at your second line: what does it tell you to check in your first line?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Spain already, Italy next. The first verb",
+    "suis allé is perfect tense so it",
+    "happened, vais aller is near future so it",
+    "has not yet."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked each verb to its tense and said what that means for the trip.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "J'aime le chocolat parce que c'est sucré.",
+    "Je n'aimer pas le poisson."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "F1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 2,
+   "went_well": "Your first sentence is accurate, and both foods have their article.",
+   "what_changed": "In your second sentence the verb has not been changed to match 'je'.",
+   "hint": "What happens to the ending of an -er verb when 'je' is the subject?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Le samedi, je joue au football.",
+    "Le week-end dernier, j'ai regardé un film.",
+    "Demain, je vais voir ma grand-mère.",
+    "vais + voir is the near future, you use",
+    "aller and an infinitive."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N1",
+    "N2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 3
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "N2",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used all three tenses correctly and explained how the near future is built.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You understand the French you read, and you explain tenses clearly in English.",
+  "work_on": "After writing a French sentence, check that each verb matches its subject, and check which helping verb it needs.",
+  "pattern": {
+   "text": "Verbs are wrong in form: the ending or helping verb does not match the subject or the verb used.",
+   "question_ids": [
+    "q2",
+    "q3",
+    "q5"
+   ]
+  }
+ }
+}

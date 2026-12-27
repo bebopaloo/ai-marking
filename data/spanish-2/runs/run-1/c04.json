@@ -1,0 +1,161 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Alta ends in a because my sister is a girl",
+    "and Spanish words change for girls."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained why your word for 'tall' ends as it does.",
+   "what_changed": "The question has two parts, and only the explanation is here.",
+   "hint": "What does the first part of the question ask you to write in Spanish?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "over the kitchen. small. its quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You picked out all three details about the bedroom.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Gustan has an n because las matemáticas",
+    "counts as lots of things. Me gustan las",
+    "mates porque son útiles. History would be",
+    "me gusta."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your sentence is accurate and you explained why the verb for 'like' is different for maths and history.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The writer usually wears a white shirt.",
+    "llevé has an accent on the e so its in the",
+    "past."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You noticed the accent that shows the verb is in the past.",
+   "what_changed": "One of the things the question asks about is not in your answer.",
+   "hint": "Which time does the second half of the Spanish sentence talk about, and have you said what was worn then?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Luego mi amigó Pablo comió una pizza, but",
+    "first: el sábado jugué al fútbol.",
+    "(so in order) El sábado jugué al fútbol,",
+    "luego mi amigo Pablo comió una pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right past tense form for yourself and for Pablo, and put your sentence in order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene va a estudiar francés",
+    "porque quiero trabajar en Francia. Mi",
+    "hermano voy a viajar.",
+    "Voy is for him and va is for me."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F2",
+    "F4",
+    "F5"
+   ],
+   "evidence": [
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You wrote the part about wanting to work in France accurately.",
+   "what_changed": "The two forms of 'going' are attached to the wrong people, both in your Spanish and in your explanation.",
+   "hint": "Who is doing the action in each sentence, and which form of 'ir' belongs to that person?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understand the Spanish you read and you use past tense verbs accurately.",
+  "work_on": "Check that you have answered every part of a question, and practise matching the forms of 'ir' to the person.",
+  "pattern": null
+ }
+}

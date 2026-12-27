@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The first one is called abrasion and the",
+    "second is attrition. The rocks break up so",
+    "they are smaller and more round."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both processes and clearly said what happens to the rocks.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Granite makes the headland and clay makes",
+    "the bay. This is because clay gets eroded",
+    "faster than granite."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both rocks and explained the difference by comparing how fast they erode.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10 mm. It is climate because it is over a bit",
+    "of time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You found the mean and chose between weather and climate.",
+   "what_changed": "Your reason does not say clearly enough what kind of time period makes this different.",
+   "hint": "How does the length of time in the question compare with the time that weather describes?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Natural increase is 23. There is more food",
+    "so people do not starve to death."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a change and explained how it stops people dying.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Country Y because its GNI per person is",
+    "38000 which is way more than 1200.",
+    "Literacy rate is the percent of people who",
+    "can read and write."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used both figures to support your choice and explained literacy rate clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The oceanic plate sinks because it is",
+    "denser and it melts into magma which rises",
+    "and erupts. People live there because the",
+    "soil is fertile and because volcanoes only",
+    "ever erupt once."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 4,
+   "went_well": "You explained clearly how the sinking plate leads to an eruption and gave a good reason to live nearby.",
+   "what_changed": "Your second reason rests on an idea about how volcanoes behave that is not correct.",
+   "hint": "What do you know about the history of a volcano that is still active?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use key terms well and explain processes in a clear order.",
+  "work_on": "Make your reasons exact, and check that each fact you use in a reason is true.",
+  "pattern": null
+ }
+}

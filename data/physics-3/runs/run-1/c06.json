@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "more current and more coils of wire.",
+    "a permanent magnet can be switched off",
+    "to drop the scrap but an electromagnet",
+    "stays magnetic all the time"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 2,
+   "went_well": "You gave two clear ways to make the electromagnet stronger.",
+   "what_changed": "In your explanation, the behaviour of the two kinds of magnet is the wrong way round.",
+   "hint": "Which of the two magnets needs an electric current to work, and what does that let you do?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "distance is 510 because of the echo.",
+    "speed = time ÷ distance = 1.5 ÷ 510 =",
+    "0.0029 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 2,
+   "went_well": "You worked out the right distance for the sound to travel.",
+   "what_changed": "The two quantities in your speed calculation are the wrong way round. Your reason for the distance also does not describe the journey of the sound.",
+   "hint": "What does a unit like metres per second tell you to do, and where does the sound go before Priya hears it?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Work done = force x distance",
+    "200 x 3 = 600 joules"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You wrote the formula for work done, used it and gave the unit.",
+   "what_changed": "The answer stops after the first of the two things the question asks for.",
+   "hint": "How can you use the time the motor takes to find the second thing the question asks for?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "54 ÷ 20 = 2.7 grams per cubic",
+    "centimeter",
+    "in a gass the partacles have big gaps so",
+    "you can push them togethar. in a solid",
+    "they are tighly packed so there is no",
+    "room"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your density working and used particles to compare a gas with a solid.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The northern hemisphere is tilted",
+    "towards the sun in June so we get more",
+    "hours of sunlight. The Earth takes one",
+    "year to go round the Sun."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained the tilt in June clearly and linked it to more hours of sunlight.",
+   "what_changed": "One of the two times the question asks for is missing.",
+   "hint": "Have you said how long the Earth takes for each of its two movements?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Wind is the renewable one as there is an",
+    "endless supply.",
+    "Burning gas puts CO2 into the air and",
+    "turbines dont. CO2 acts like a blanket",
+    "and keeps the heat in so the climate",
+    "changes.",
+    "Turbines are big and ugly so they would",
+    "ruin the countryside view for people who",
+    "live there."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "R1",
+    "A2",
+    "R2",
+    "A3",
+    "R3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 7
+    },
+    {
+     "code": "R3",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your blanket picture explains very well how carbon dioxide affects the climate.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas well, especially particles, the tilt of the Earth and the effects of using wind or gas.",
+  "work_on": "Check that you have answered every part of a question, and check which way round things go in explanations and calculations.",
+  "pattern": null
+ }
+}

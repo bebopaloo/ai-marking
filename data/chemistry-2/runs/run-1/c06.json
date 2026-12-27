@@ -1,0 +1,170 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "compound",
+    "you've got 2 kinds of atom stuck to",
+    "each other by chemical bonds so it isnt",
+    "just one element",
+    "2 H and 1 O so thats three altogether"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the different atoms are held together by chemical bonds.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Lithium, sodium, potassium: the most",
+    "reactive is potassium.",
+    "For group 7 it goes more reactive down",
+    "the group, and group 1 is the one that",
+    "goes less reactive."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You chose the correct metal from the three in Group 1.",
+   "what_changed": "The trends for the two groups are where the thinking went wrong.",
+   "hint": "Which of your two group trends agrees with your choice of the most reactive metal?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It is dangerous because carbon monoxide",
+    "gets made, it stops your red blood cells",
+    "carrying oxygen and you cant even smell",
+    "it. The two products of complete",
+    "burning are water vapour and carbon",
+    "dioxide."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what the gas does to your red blood cells.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The change is -6 °C. This is an",
+    "endothermic reaction as heat energy is",
+    "taken in from the surroundings, like in a",
+    "sports ice pack."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear reason about heat energy and added a good everyday example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Sodium cloride",
+    "The ph increses becuase the alkali is",
+    "nutralising the acid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the change in pH to what the alkali does to the acid.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Plants breathed out oxygen.",
+    "Carbon dioxide dissolved in the sea.",
+    "The most common gas is nitrogen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B4"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B4",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named the most common gas in the air today.",
+   "what_changed": "The way you describe plants giving out oxygen is where the thinking went wrong, and some parts of the question are still missing.",
+   "hint": "What is the name of the process plants use to make food, and have you given everything the question asks for?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave detailed reasons about chemical bonds, carbon monoxide and heat being taken in.",
+  "work_on": "Practise the reactivity trends in the two groups, and check long questions so that you answer every part.",
+  "pattern": null
+ }
+}

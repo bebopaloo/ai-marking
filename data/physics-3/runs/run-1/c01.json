@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Turn up the current and add more",
+    "turns to the coil. It is used because",
+    "you can switch it off and then it picks",
+    "up the scrap."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You gave two clear ways to make the electromagnet stronger.",
+   "what_changed": "In your explanation, what happens at switch-off is the wrong way round.",
+   "hint": "What happens to the magnetism when the current stops flowing?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "510 / 1.5 = 340 m/s",
+    "there and back"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the full journey of the sound and gave the speed with its unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "600 J",
+    "120 W"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Both of your answers are right and each has its unit.",
+   "what_changed": null,
+   "hint": "Which formulas and numbers could you write down to show how you got each answer?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "54 ÷ 20 = 2.07 g/cm3",
+    "Gas particles are spread far apart",
+    "so can be pushed closer. Solid",
+    "particles are already touching."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You explained clearly how the spacing of particles differs in a gas and a solid.",
+   "what_changed": "The method for density is right, but the result of the division went wrong.",
+   "hint": "If you multiply your density by the volume, do you get back the mass in the question?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "we tilt towards the sun in june so",
+    "longer days.",
+    "orbit 1 year spin 1 day"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "R1",
+    "R2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the tilt in June to longer days and gave both times.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The wind turbins are renewable which",
+    "means it will never run out.",
+    "They dont make carben dioxide, this",
+    "matters becuase carben dioxide makes",
+    "globel warming.",
+    "A bad thing is they are noisey so",
+    "peple in the villige might not be able",
+    "to sleep."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "R1",
+    "A2",
+    "R2",
+    "A3",
+    "R3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "R3",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part and explained how noise could affect people in the village.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain reasons well, especially for particles, the seasons and the choice between wind and gas.",
+  "work_on": "Check your divisions, show your working in calculations and think carefully about what happens when a current is switched off.",
+  "pattern": null
+ }
+}

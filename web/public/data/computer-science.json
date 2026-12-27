@@ -1,0 +1,4898 @@
+{
+ "assignment": {
+  "id": "ten-computer-science-1",
+  "title": "Homework 1: Binary, code and staying safe",
+  "class_name": "9T",
+  "teacher": "Mr Singh",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Binary and bytes",
+    "text": "Change the binary number 00101101 into denary. Say how many bytes there are in 16 bits. Explain why computers use binary.",
+    "topic": "Binary",
+    "marks": 3,
+    "answer": "45; 2 bytes; the circuits in a computer have only two states, on and off.",
+    "worked": [
+     "32 + 8 + 4 + 1 = 45.",
+     "8 bits make 1 byte, so 16 bits are 2 bytes.",
+     "Transistors are switches that are only on or off, shown by 1 and 0."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Gives 45."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says there are 2 bytes in 16 bits."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says the computer's circuits, transistors or switches have only two states (on or off). 'Computers only understand binary' or 'it is easier' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "How many bits are there in 3 bytes?",
+     "accepted": [
+      "24",
+      "twenty four",
+      "twenty-four"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Loop and total",
+    "text": "Code: total = 0 / for i in range(1, 5): /     total = total + i / print(total) / print(i). What is printed first and what is printed second? Explain why i never reaches 5.",
+    "topic": "Python variables and loops",
+    "marks": 3,
+    "answer": "First 10, then 4. range(1, 5) stops before 5.",
+    "worked": [
+     "i takes the values 1, 2, 3 and 4.",
+     "total becomes 1 + 2 + 3 + 4 = 10.",
+     "The last value of i is 4 because range does not include the end number."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says the first number printed is 10."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the second number printed is 4."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says range stops before the end number, or does not include 5. 'The loop stops at 4' with no mention of the range rule is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the last number that range(2, 7) gives?",
+     "accepted": [
+      "6",
+      "six"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Binary search",
+    "text": "A binary search looks for 9 in this list: 4, 9, 15, 23, 31, 38, 42. Which number does it check first, and which second? Explain why the list must be in order.",
+    "topic": "Algorithms",
+    "marks": 3,
+    "answer": "First 23, then 9. In a sorted list the search knows which half the target is in, so it can throw away the other half.",
+    "worked": [
+     "The middle item of the seven is 23.",
+     "9 is less than 23, so keep 4, 9, 15.",
+     "The middle of these is 9.",
+     "This only works if the numbers are in order."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says 23 is checked first."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says 9 is checked second."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that in an ordered list you know which half the target must be in (or which half to throw away), by comparing it with the middle. 'Or it will not work' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which search checks items one by one from the start of a list?",
+     "accepted": [
+      "linear",
+      "linear search",
+      "a linear search",
+      "serial search"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "RAM and storage",
+    "text": "Sam saves a story, types one more line, and then the power fails. Explain why the saved part is still there but the new line is lost. Name one device that could hold the saved part.",
+    "topic": "Hardware",
+    "marks": 3,
+    "answer": "The new line was only in RAM, which loses its contents without power. The saved part is in secondary storage, which keeps data without power, such as an SSD.",
+    "worked": [
+     "Unsaved work is held in RAM.",
+     "RAM is volatile, so it is wiped when the power goes.",
+     "Saving copies the work to secondary storage, which is non-volatile.",
+     "An SSD, hard drive or memory stick is such a device."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says the new line was only in RAM, and RAM loses its data when the power goes off (is volatile). RAM must be named."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the saved part is in secondary storage (or storage, or a named storage device), which keeps data without power (is non-volatile). 'Because it was saved' alone is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Names a secondary storage device: hard drive, SSD, memory stick, USB drive, SD card, CD or DVD. RAM, ROM, 'the computer' or 'a device' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the word for memory that loses its data when the power is off?",
+     "accepted": [
+      "volatile",
+      "volatile memory"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "LAN and WAN",
+    "text": "What size of area does a LAN cover, and what size of area does a WAN cover? Give one reason why a school connects its computers in a network.",
+    "topic": "Networks",
+    "marks": 3,
+    "answer": "A LAN covers a small area such as one building or site. A WAN covers a large area such as a country or the world. A network lets computers share files or printers.",
+    "worked": [
+     "LAN means local area network: one site.",
+     "WAN means wide area network: a large geographical area.",
+     "A school network lets people share files, printers or an internet connection."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says a LAN covers a small area, such as one building, school or site."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says a WAN covers a large area, such as many towns, a country or the world."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Gives a use of a network: share files, share printers or other hardware, share an internet connection, log in on any computer, or manage or back up centrally. 'So they are connected' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which type of network is the internet, LAN or WAN?",
+     "accepted": [
+      "WAN",
+      "a WAN",
+      "wide area network"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "A fake email",
+    "text": "An email that claims to be from school asks Jo to click a link and type a password. Name this kind of attack. Give two signs that it may be fake. Give two things Jo should do. Explain why the attacker wants the password.",
+    "topic": "Staying safe online",
+    "marks": 6,
+    "answer": "Phishing. Signs: strange sender address, spelling mistakes, urgent threats, odd link. Do: not click the link, tell a teacher or IT, delete or report it. The attacker wants to get into Jo's account.",
+    "worked": [
+     "This is phishing.",
+     "Check the sender address, the spelling, the greeting and where the link goes.",
+     "Do not click or type anything; report it to a trusted adult.",
+     "With the password the attacker can log in as Jo and take information or send messages."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the attack as phishing. 'Hacking', 'a scam' or 'a virus' is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Gives one correct sign: odd sender address, spelling or grammar mistakes, urgent or threatening words, a strange link, no name in the greeting, or an unexpected request for a password."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Gives a second, different correct sign from the same list."
+     },
+     {
+      "code": "A4",
+      "marks": 1,
+      "text": "Gives one correct action: do not click the link, do not type the password, tell a teacher, parent or IT staff, report it, delete it, or check with the school another way. Replying to the email is not correct."
+     },
+     {
+      "code": "A5",
+      "marks": 1,
+      "text": "Gives a second, different correct action from the same list."
+     },
+     {
+      "code": "A6",
+      "marks": 1,
+      "text": "Says the attacker wants to log in to Jo's account, or to use it to take data or money, or to send messages as Jo. 'To hack Jo' or 'to steal it' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the name for a fake message that tries to trick you into giving your password?",
+     "accepted": [
+      "phishing",
+      "phishing email",
+      "a phishing email"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "Your explanations of ranges, searching, memory and the fake email are detailed and precise.",
+    "work_on": "Check your adding before you move on, and practise telling the two kinds of network apart.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "You explained binary, loops and searching well, and your answer about the fake email was very well organised.",
+    "work_on": "When a question asks you to explain why something happens, give the cause as well as what happens.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "Your answers about binary, loops, searching and memory are clear and well explained.",
+    "work_on": "Practise telling the two kinds of network apart, and have a go at every question, including the long one.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You gave accurate explanations about binary, ranges, memory and networks.",
+    "work_on": "Check that you answer every part of a question, and think about who is on the other end of a suspicious email.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You gave precise, well explained answers about binary, code, searching, memory and networks.",
+    "work_on": "When you explain why someone wants something, name the exact thing they would do instead of using general words.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You explained binary, binary search and staying safe online clearly and in detail.",
+    "work_on": "Trace code line by line, keeping track of each value, and check what the letters in network and hardware names stand for.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "Your explanations are clear and use exact words such as RAM, hard drive and phishing.",
+    "work_on": "Practise telling the two kinds of network apart, using what their names stand for.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "You answered every part of each question and gave clear reasons, especially about circuits, RAM and searching.",
+    "work_on": "Keep using exact technical words in your explanations, as you did with RAM.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "Your answers are clear and complete, with exact words such as transistors, RAM and phishing.",
+    "work_on": "Keep giving a reason with each fact, as you did for the saved story.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You explain ideas with accurate words, especially about ranges, memory and staying safe online.",
+    "work_on": "Check that every part of a question has an answer, and practise tracing the order in which a binary search checks numbers.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You explained code, searching, memory, networks and online safety clearly and accurately.",
+    "work_on": "Revise why computers work in binary, thinking about the hardware inside them.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You answered every part of each question and explained your reasons accurately.",
+    "work_on": "Take a little more time over your handwriting so that each letter and number is easy to read.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "32 + 8 + 4 + 1 = 46",
+    "2 bytes",
+    "because the transistors can only be on",
+    "or off"
+   ],
+   "theme": "slip",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You picked out the right place values and explained binary using transistors.",
+    "what_changed": "The slip is in the adding on your first line.",
+    "hint": "What do you get if you add your four numbers again, one step at a time?"
+   },
+   "crop": "computer-science/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.3004,
+     "w": 0.3536,
+     "h": 0.0794
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4571,
+     "w": 0.1295,
+     "h": 0.1073
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6094,
+     "w": 0.6625,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7725,
+     "w": 0.1179,
+     "h": 0.0923
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It prints 10 and after that 4. The",
+    "range goes up to but not including 5."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the end of the range very precisely.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3518,
+     "w": 0.6027,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0705,
+     "y": 0.4881,
+     "w": 0.6946,
+     "h": 0.1126
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "23 then 9. In order means everything",
+    "smaller is before the middle and",
+    "bigger is after, so you can throw",
+    "away half each time."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why order lets you throw away half of the list each time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3518,
+     "w": 0.633,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4921,
+     "w": 0.5991,
+     "h": 0.0889
+    },
+    {
+     "x": 0.0705,
+     "y": 0.6462,
+     "w": 0.5813,
+     "h": 0.1087
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7826,
+     "w": 0.367,
+     "h": 0.1107
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "saved part = on a USB stick, it doesnt",
+    "need power to keep the data",
+    "new line = in RAM, RAM loses it all",
+    "when power fails"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out the saved part and the new line side by side, with a reason for each.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3972,
+     "w": 0.6661,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5584,
+     "w": 0.4884,
+     "h": 0.1192
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7056,
+     "w": 0.6152,
+     "h": 0.1005
+    },
+    {
+     "x": 0.0786,
+     "y": 0.8575,
+     "w": 0.3,
+     "h": 0.1215
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A LAN covers a whole country or the",
+    "world and a WAN covers one building.",
+    "Schools network so they can share",
+    "printers."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a good reason for a school network: sharing printers.",
+    "what_changed": "The two kinds of network got each other's sizes, starting in your first sentence.",
+    "hint": "What does the first letter of each short name stand for, and what does that tell you about its size?"
+   },
+   "crop": "computer-science/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4019,
+     "w": 0.642,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5514,
+     "w": 0.6455,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0866,
+     "y": 0.7033,
+     "w": 0.6196,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0652,
+     "y": 0.8668,
+     "w": 0.1464,
+     "h": 0.1075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "Its a phishing email. It might be fake",
+    "if the link goes to a strange website",
+    "or the sender is not the real school",
+    "address. Jo should not type the",
+    "password in and should ask a parent.",
+    "The attacker wants it to send",
+    "messages pretending to be Jo."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave precise signs and actions, and a clear reason why the attacker wants the password.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3392,
+     "w": 0.6214,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0714,
+     "y": 0.4341,
+     "w": 0.5857,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0643,
+     "y": 0.5257,
+     "w": 0.5955,
+     "h": 0.074
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6222,
+     "w": 0.5196,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7154,
+     "w": 0.5929,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0741,
+     "y": 0.8135,
+     "w": 0.4759,
+     "h": 0.0659
+    },
+    {
+     "x": 0.0955,
+     "y": 0.9068,
+     "w": 0.4759,
+     "h": 0.0772
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "00101101 = 32+8+4+1 = 45. 16 bits is 2",
+    "bytes. The circuits only have two states,",
+    "on and off."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed which place values you added to change the binary number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.2787,
+     "w": 0.6616,
+     "h": 0.1236
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4719,
+     "w": 0.7188,
+     "h": 0.1303
+    },
+    {
+     "x": 0.083,
+     "y": 0.6337,
+     "w": 0.1902,
+     "h": 0.1011
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first = 10 (1+2+3+4), second = 4. This is",
+    "because the end number in a range is not",
+    "included."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed the adding the loop does and gave the rule for the end of a range.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3629,
+     "w": 0.7179,
+     "h": 0.1093
+    },
+    {
+     "x": 0.0804,
+     "y": 0.5113,
+     "w": 0.7143,
+     "h": 0.1072
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6722,
+     "w": 0.1536,
+     "h": 0.0907
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first 23",
+    "second 9",
+    "Because if the middle number is bigger",
+    "than what you want you know it must be",
+    "on the left, which only works if sorted"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how comparing with the middle tells you which side to search.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.323,
+     "w": 0.1321,
+     "h": 0.0803
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4617,
+     "w": 0.1509,
+     "h": 0.0803
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6004,
+     "w": 0.6616,
+     "h": 0.1259
+    },
+    {
+     "x": 0.0866,
+     "y": 0.7153,
+     "w": 0.7223,
+     "h": 0.1186
+    },
+    {
+     "x": 0.0759,
+     "y": 0.8558,
+     "w": 0.6705,
+     "h": 0.1131
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The saved part is still there and the new",
+    "line is lost. It could be on a hard drive."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named a suitable device that could hold the saved part.",
+    "what_changed": "Your first sentence says what happened to each part, but the question also asks why.",
+    "hint": "Where is a line kept while you are typing it, before you save, and what happens there when the power goes?"
+   },
+   "crop": "computer-science/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4089,
+     "w": 0.7188,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5724,
+     "w": 0.692,
+     "h": 0.1262
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A LAN covers a small area like one",
+    "school. A WAN covers a big area like the",
+    "whole world. A school has a network so",
+    "people can share files."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear example of the size for each kind of network.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.4112,
+     "w": 0.6,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5537,
+     "w": 0.7375,
+     "h": 0.1636
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7126,
+     "w": 0.6714,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8551,
+     "w": 0.4143,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Phishing",
+    "Sign 1: it says do it now or your account",
+    "will be deleted",
+    "Sign 2: it says Dear student not Jo",
+    "Do: delete it, report it to IT",
+    "Why: to get into Jo's account and take",
+    "personal information"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set your answer out with labels, so every part of the question is covered.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3392,
+     "w": 0.1393,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4293,
+     "w": 0.6402,
+     "h": 0.1109
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5273,
+     "w": 0.2313,
+     "h": 0.0707
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6254,
+     "w": 0.5437,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7154,
+     "w": 0.4384,
+     "h": 0.0868
+    },
+    {
+     "x": 0.067,
+     "y": 0.7942,
+     "w": 0.6411,
+     "h": 0.0997
+    },
+    {
+     "x": 0.0696,
+     "y": 0.9035,
+     "w": 0.333,
+     "h": 0.0804
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "denary is 45, there are 2 bytes. This is",
+    "because a computer is made of lots of",
+    "tiny switches that are either on or off."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained binary using tiny switches and their two states.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3047,
+     "w": 0.6152,
+     "h": 0.1052
+    },
+    {
+     "x": 0.0768,
+     "y": 0.47,
+     "w": 0.6107,
+     "h": 0.0966
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6352,
+     "w": 0.6304,
+     "h": 0.0858
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "First it prints 10 then it prints 4. i never",
+    "gets to 5 because range stops before the",
+    "last number."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave the rule about where range stops, not just what happened.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3636,
+     "w": 0.6598,
+     "h": 0.1067
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5099,
+     "w": 0.6652,
+     "h": 0.1146
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6621,
+     "w": 0.1902,
+     "h": 0.0613
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It checks 23 first and then 9. It has to",
+    "be in order so it knows which half 9 is in",
+    "and can get rid of the other half."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that order lets the search throw away half of the list.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3636,
+     "w": 0.6188,
+     "h": 0.087
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5158,
+     "w": 0.6277,
+     "h": 0.0791
+    },
+    {
+     "x": 0.075,
+     "y": 0.6581,
+     "w": 0.542,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The new line was only in RAM which gets",
+    "wiped when the power goes off. The saved",
+    "part is on the hard drive which keeps",
+    "data with no power."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You contrasted RAM with the hard drive very clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4182,
+     "w": 0.592,
+     "h": 0.1145
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5701,
+     "w": 0.6652,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7313,
+     "w": 0.5705,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8715,
+     "w": 0.3223,
+     "h": 0.1121
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A LAN covers a whole country or the world",
+    "and a WAN covers one building. Schools",
+    "network so they can share printers."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a good reason for a school network: sharing printers.",
+    "what_changed": "The two kinds of network got each other's sizes, starting in your first sentence.",
+    "hint": "What does the first letter of each short name stand for, and what does that tell you about its size?"
+   },
+   "crop": "computer-science/crops/c03-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.4229,
+     "w": 0.6929,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5771,
+     "w": 0.6116,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0821,
+     "y": 0.7757,
+     "w": 0.5464,
+     "h": 0.1145
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "If an email asked you to type your password, what would make you feel unsure about it?"
+   },
+   "crop": "computer-science/crops/c03-q6.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a) 45",
+    "b) 2",
+    "c) the electric circuits in it can only be in",
+    "2 states which are on and off"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained binary using the two states of the circuits.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.309,
+     "w": 0.0795,
+     "h": 0.0751
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4378,
+     "w": 0.0688,
+     "h": 0.103
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6052,
+     "w": 0.6152,
+     "h": 0.1137
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7618,
+     "w": 0.4455,
+     "h": 0.1073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "10",
+    "4",
+    "range(1, 5) does not include the 5, it only",
+    "goes 1 2 3 4."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the range rule and listed the values the loop goes through.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3656,
+     "w": 0.0268,
+     "h": 0.0652
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5138,
+     "w": 0.0143,
+     "h": 0.0573
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6383,
+     "w": 0.5946,
+     "h": 0.1067
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7866,
+     "w": 0.2071,
+     "h": 0.1047
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It checks 23 first. It has to be in order so",
+    "you know which half the number is in"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the order tells you which half the number is in.",
+    "what_changed": "The question asks for two checks, and your answer only deals with one of them.",
+    "hint": "After the first check, where would the search look next?"
+   },
+   "crop": "computer-science/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3518,
+     "w": 0.6491,
+     "h": 0.1087
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4822,
+     "w": 0.5411,
+     "h": 0.1126
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "When you save it goes to storage and that",
+    "stays even with no power. The last line was",
+    "still in the RAM and RAM forgets everything",
+    "when turned off. It could be on a memory",
+    "stick."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why storage keeps the work and RAM does not.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3629,
+     "w": 0.5848,
+     "h": 0.1102
+    },
+    {
+     "x": 0.0688,
+     "y": 0.4773,
+     "w": 0.617,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6134,
+     "w": 0.5821,
+     "h": 0.108
+    },
+    {
+     "x": 0.0813,
+     "y": 0.73,
+     "w": 0.5911,
+     "h": 0.1058
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8855,
+     "w": 0.0723,
+     "h": 0.0713
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "LAN is local so its only a small place. WAN",
+    "is wide so it goes over a whole country.",
+    "Schools use it so you can log in on any",
+    "computer and get your work."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the meaning of each name to explain its size, and gave a useful reason for a school network.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4193,
+     "w": 0.6116,
+     "h": 0.1301
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5084,
+     "w": 0.5768,
+     "h": 0.1373
+    },
+    {
+     "x": 0.0732,
+     "y": 0.694,
+     "w": 0.5687,
+     "h": 0.1349
+    },
+    {
+     "x": 0.1,
+     "y": 0.853,
+     "w": 0.4089,
+     "h": 0.1253
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "This is phishing. Signs are a weird address",
+    "and bad spelling. Jo should not click the link",
+    "and should reply to the email to ask if it is",
+    "real. The attacker wants to log into Jo's",
+    "account."
+   ],
+   "theme": "idea",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You named the attack, gave two good signs and explained what the attacker wants.",
+    "what_changed": "The second thing you suggest for Jo would put Jo in contact with whoever sent the email.",
+    "hint": "If the email is fake, who would read a message that Jo sends back to it?"
+   },
+   "crop": "computer-science/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3561,
+     "w": 0.5902,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4742,
+     "w": 0.6438,
+     "h": 0.0915
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5874,
+     "w": 0.6777,
+     "h": 0.0915
+    },
+    {
+     "x": 0.0813,
+     "y": 0.7188,
+     "w": 0.6214,
+     "h": 0.0998
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8619,
+     "w": 0.117,
+     "h": 0.0682
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "45",
+    "2 bytes",
+    "Computers use binary because the",
+    "transistors inside can only be on or",
+    "off, so 1 is on and 0 is off."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked binary to transistors being either on or off, which explains it clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.2795,
+     "w": 0.042,
+     "h": 0.0748
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4173,
+     "w": 0.1393,
+     "h": 0.1043
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5709,
+     "w": 0.6527,
+     "h": 0.1161
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7244,
+     "w": 0.6366,
+     "h": 0.1083
+    },
+    {
+     "x": 0.0652,
+     "y": 0.8602,
+     "w": 0.483,
+     "h": 0.0984
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It prints 10 and after that 4. The",
+    "range goes up to but not including 5."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both printed values in order and explained the range rule precisely.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.3794,
+     "w": 0.6205,
+     "h": 0.1072
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5443,
+     "w": 0.6571,
+     "h": 0.1216
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "23 then 9. In order means everything",
+    "smaller is before the middle and bigger",
+    "is after, so you can throw away half",
+    "each time."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how the order lets the search throw away half of the list each time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3629,
+     "w": 0.6839,
+     "h": 0.1443
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5237,
+     "w": 0.6955,
+     "h": 0.1155
+    },
+    {
+     "x": 0.0696,
+     "y": 0.6763,
+     "w": 0.6545,
+     "h": 0.1072
+    },
+    {
+     "x": 0.0652,
+     "y": 0.833,
+     "w": 0.175,
+     "h": 0.0825
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "saved part = on a USB stick, it doesnt",
+    "need power to keep the data",
+    "new line = in RAM, RAM loses it all when",
+    "power fails"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You clearly compared what happens to the saved part and to the new line when the power goes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.4182,
+     "w": 0.7188,
+     "h": 0.1168
+    },
+    {
+     "x": 0.075,
+     "y": 0.5607,
+     "w": 0.5393,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7173,
+     "w": 0.7063,
+     "h": 0.1168
+    },
+    {
+     "x": 0.067,
+     "y": 0.8598,
+     "w": 0.2009,
+     "h": 0.1215
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "LAN = one building or site",
+    "WAN = large area, across countries",
+    "Reason: so all the computers can use",
+    "the same printer."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear size for each network and a practical reason for a school to use one.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.4065,
+     "w": 0.4554,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5607,
+     "w": 0.6223,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0848,
+     "y": 0.715,
+     "w": 0.6491,
+     "h": 0.1285
+    },
+    {
+     "x": 0.083,
+     "y": 0.8575,
+     "w": 0.2929,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "This is phishing. Signs are a weird",
+    "address and bad spelling. Jo should",
+    "not click the link and should tell a",
+    "teacher. The attacker wants it so",
+    "they can do stuff with it."
+   ],
+   "theme": "vague",
+   "error_line": 5,
+   "feedback": {
+    "went_well": "You named the attack correctly and gave two good signs and two sensible actions.",
+    "what_changed": "Your last sentence uses general words, so it does not yet say what the attacker would actually do.",
+    "hint": "What could someone get to, or do, once they have Jo's password?"
+   },
+   "crop": "computer-science/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3553,
+     "w": 0.5893,
+     "h": 0.082
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4711,
+     "w": 0.6643,
+     "h": 0.0932
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5949,
+     "w": 0.6188,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0875,
+     "y": 0.709,
+     "w": 0.6116,
+     "h": 0.0675
+    },
+    {
+     "x": 0.0973,
+     "y": 0.828,
+     "w": 0.4688,
+     "h": 0.0836
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "00101101 = 32+8+4+1 = 45. 16 bits is 2",
+    "bytes. The circuits only have two",
+    "states, on and off."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed the place values you added and explained the two states of the circuits.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.2989,
+     "w": 0.7652,
+     "h": 0.1416
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4629,
+     "w": 0.6205,
+     "h": 0.1303
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6404,
+     "w": 0.3455,
+     "h": 0.1011
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "First it prints 0 because total = 0 at",
+    "the start, then 4. range stops before 5."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained the rule about where a range stops.",
+    "what_changed": "For the first output, you used the starting value of total without following what the loop does before the print.",
+    "hint": "What happens to total each time the loop runs, before anything is printed?"
+   },
+   "crop": "computer-science/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3629,
+     "w": 0.6964,
+     "h": 0.1299
+    },
+    {
+     "x": 0.0929,
+     "y": 0.501,
+     "w": 0.7446,
+     "h": 0.1196
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first 23",
+    "second 9",
+    "Because if the middle number is bigger",
+    "than what you want you know it must be",
+    "on the left, which only works if sorted."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how comparing with the middle tells you which side to search.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3321,
+     "w": 0.1429,
+     "h": 0.0693
+    },
+    {
+     "x": 0.0688,
+     "y": 0.4599,
+     "w": 0.1598,
+     "h": 0.073
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6004,
+     "w": 0.6955,
+     "h": 0.1004
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7281,
+     "w": 0.7562,
+     "h": 0.0985
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8613,
+     "w": 0.7116,
+     "h": 0.1058
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The new line was in RAM which loses data",
+    "with no power. The saved part is in",
+    "storage which keeps it. It could be on",
+    "the CPU."
+   ],
+   "theme": "idea",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You explained clearly why RAM loses the new line and storage keeps the saved part.",
+    "what_changed": "The part you named at the end has a different job from keeping files.",
+    "hint": "Which piece of hardware could you save a file on and find it there next week?"
+   },
+   "crop": "computer-science/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3972,
+     "w": 0.7125,
+     "h": 0.1051
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5514,
+     "w": 0.6152,
+     "h": 0.1238
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7033,
+     "w": 0.683,
+     "h": 0.1285
+    },
+    {
+     "x": 0.083,
+     "y": 0.8551,
+     "w": 0.158,
+     "h": 0.1098
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A LAN covers a whole country or the",
+    "world and a WAN covers one building.",
+    "Schools network so they can share",
+    "printers."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a good reason for a school to use a network: sharing printers.",
+    "what_changed": "The two network names got attached to the wrong descriptions.",
+    "hint": "What does the first letter of each name stand for?"
+   },
+   "crop": "computer-science/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.4089,
+     "w": 0.6696,
+     "h": 0.1355
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5491,
+     "w": 0.6527,
+     "h": 0.1425
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7009,
+     "w": 0.6214,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8692,
+     "w": 0.1527,
+     "h": 0.1028
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Phishing",
+    "Sign 1: it says do it now or your account",
+    "will be deleted",
+    "Sign 2: it says Dear student not Jo",
+    "Do: delete it, report it to IT",
+    "Why: to get into Jo's account and take",
+    "personal information"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out every part clearly and said exactly what the attacker would do.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3392,
+     "w": 0.133,
+     "h": 0.082
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4309,
+     "w": 0.6607,
+     "h": 0.082
+    },
+    {
+     "x": 0.1,
+     "y": 0.5177,
+     "w": 0.2411,
+     "h": 0.0756
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6222,
+     "w": 0.6018,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7154,
+     "w": 0.4866,
+     "h": 0.082
+    },
+    {
+     "x": 0.1,
+     "y": 0.8151,
+     "w": 0.6527,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0661,
+     "y": 0.9051,
+     "w": 0.3536,
+     "h": 0.082
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "denary is 45, there are 2 bytes. This is",
+    "because a computer is made of lots of",
+    "tiny switches that are either on or off."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained binary using tiny switches and their two states.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.309,
+     "w": 0.6946,
+     "h": 0.118
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4614,
+     "w": 0.7107,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0777,
+     "y": 0.633,
+     "w": 0.7304,
+     "h": 0.0966
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "First it prints 10 then it prints 4. i",
+    "never gets to 5 because range stops",
+    "before the last number."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave the rule about where range stops, not just what happened.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3458,
+     "w": 0.6527,
+     "h": 0.1265
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5059,
+     "w": 0.6875,
+     "h": 0.0988
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6502,
+     "w": 0.4366,
+     "h": 0.0791
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It checks 23 first and then 9. It has to",
+    "be in order so it knows which half 9 is in",
+    "and can get rid of the other half."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that order lets the search throw away half of the list.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3518,
+     "w": 0.7214,
+     "h": 0.085
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5119,
+     "w": 0.7446,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6522,
+     "w": 0.6152,
+     "h": 0.1028
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The new line was only in RAM which gets",
+    "wiped when the power goes off. The",
+    "saved part is on the hard drive which",
+    "keeps data with no power."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You contrasted RAM with the hard drive very clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3995,
+     "w": 0.7,
+     "h": 0.1192
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5654,
+     "w": 0.6455,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0723,
+     "y": 0.729,
+     "w": 0.6607,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8692,
+     "w": 0.4688,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A LAN covers a whole country or the",
+    "world and a WAN covers one building.",
+    "Schools network so they can share",
+    "printers."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave a good reason for a school network: sharing printers.",
+    "what_changed": "The two kinds of network got each other's sizes, starting in your first sentence.",
+    "hint": "What does the first letter of each short name stand for, and what does that tell you about its size?"
+   },
+   "crop": "computer-science/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.4019,
+     "w": 0.6893,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5491,
+     "w": 0.6768,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7103,
+     "w": 0.6045,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8762,
+     "w": 0.1491,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "This is phishing. Signs are a weird email",
+    "address and spelling mistakes. Jo should",
+    "not click the link and should tell a",
+    "teacher. The attacker wants the",
+    "password so they can log into Jo's",
+    "account."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part about the fake email in clear, full sentences.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3457,
+     "w": 0.725,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4678,
+     "w": 0.7411,
+     "h": 0.0932
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5627,
+     "w": 0.6232,
+     "h": 0.0723
+    },
+    {
+     "x": 0.1,
+     "y": 0.6785,
+     "w": 0.5911,
+     "h": 0.0756
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8023,
+     "w": 0.6348,
+     "h": 0.0772
+    },
+    {
+     "x": 0.0804,
+     "y": 0.918,
+     "w": 0.1589,
+     "h": 0.0498
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a) 45",
+    "b) 2",
+    "c) the electric circuits in it can only be in 2",
+    "states which are on and off"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked binary to the two states of the electric circuits.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.2961,
+     "w": 0.0795,
+     "h": 0.1073
+    },
+    {
+     "x": 0.0705,
+     "y": 0.4571,
+     "w": 0.0696,
+     "h": 0.0901
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6073,
+     "w": 0.7705,
+     "h": 0.1416
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7876,
+     "w": 0.4429,
+     "h": 0.0944
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10",
+    "4",
+    "range(1, 5) does not include the 5, it only",
+    "goes 1 2 3 4."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what range does with its end number and listed the values it gives.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3597,
+     "w": 0.0277,
+     "h": 0.0771
+    },
+    {
+     "x": 0.0759,
+     "y": 0.498,
+     "w": 0.0161,
+     "h": 0.0771
+    },
+    {
+     "x": 0.0929,
+     "y": 0.6304,
+     "w": 0.7241,
+     "h": 0.1324
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7866,
+     "w": 0.2268,
+     "h": 0.1126
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The first one is 23 (the middle) and the next",
+    "is 9. The list needs to be sorted so",
+    "comparing with the middle tells you which",
+    "side to look."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that comparing with the middle tells you which side to search.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3478,
+     "w": 0.7589,
+     "h": 0.1126
+    },
+    {
+     "x": 0.1,
+     "y": 0.4941,
+     "w": 0.5929,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6423,
+     "w": 0.7116,
+     "h": 0.1067
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7826,
+     "w": 0.2179,
+     "h": 0.0949
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "When you save it goes to storage and that",
+    "stays even with no power. The last line was",
+    "still in the RAM and RAM forgets everything",
+    "when turned off. It could be on a memory",
+    "stick."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared what happens to storage and to RAM when the power goes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3693,
+     "w": 0.6509,
+     "h": 0.108
+    },
+    {
+     "x": 0.1018,
+     "y": 0.4946,
+     "w": 0.6661,
+     "h": 0.1058
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6263,
+     "w": 0.6509,
+     "h": 0.1404
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7473,
+     "w": 0.65,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0795,
+     "y": 0.8769,
+     "w": 0.0786,
+     "h": 0.0821
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "LAN is local so its only a small place. WAN is",
+    "wide so it goes over a whole country. Schools",
+    "use it so you can log in on any computer and",
+    "get your work."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the words 'local' and 'wide' to explain the sizes, and gave a real use in school.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.4024,
+     "w": 0.7366,
+     "h": 0.1422
+    },
+    {
+     "x": 0.0777,
+     "y": 0.5687,
+     "w": 0.7357,
+     "h": 0.1253
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7325,
+     "w": 0.7438,
+     "h": 0.1301
+    },
+    {
+     "x": 0.0768,
+     "y": 0.8723,
+     "w": 0.2384,
+     "h": 0.1133
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "phishing. bad grammar and a strange link.",
+    "report it and dont click on it. they want to",
+    "sign in as Jo and steal Jo's data"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every part of the question in a short, clear answer.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3627,
+     "w": 0.6982,
+     "h": 0.0899
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4825,
+     "w": 0.7348,
+     "h": 0.0915
+    },
+    {
+     "x": 0.0634,
+     "y": 0.6123,
+     "w": 0.5652,
+     "h": 0.0899
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "45",
+    "2 bytes",
+    "Computers use binary because the",
+    "transistors inside can only be on or off,",
+    "so 1 is on and 0 is off."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the two digits to the two states of the transistors.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.2815,
+     "w": 0.0402,
+     "h": 0.063
+    },
+    {
+     "x": 0.0884,
+     "y": 0.4213,
+     "w": 0.1179,
+     "h": 0.0945
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5748,
+     "w": 0.5598,
+     "h": 0.0846
+    },
+    {
+     "x": 0.0777,
+     "y": 0.7224,
+     "w": 0.675,
+     "h": 0.0866
+    },
+    {
+     "x": 0.1,
+     "y": 0.8583,
+     "w": 0.3937,
+     "h": 0.0768
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It prints 10 and after that 4. The range",
+    "goes up to but not including 5."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the end of the range very precisely.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3732,
+     "w": 0.6705,
+     "h": 0.1031
+    },
+    {
+     "x": 0.1,
+     "y": 0.5299,
+     "w": 0.4991,
+     "h": 0.0928
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "23 then 9. In order means everything",
+    "smaller is before the middle and bigger is",
+    "after, so you can throw away half each",
+    "time."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why order lets you throw away half of the list each time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3691,
+     "w": 0.5991,
+     "h": 0.0907
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5299,
+     "w": 0.683,
+     "h": 0.0928
+    },
+    {
+     "x": 0.1,
+     "y": 0.6866,
+     "w": 0.6509,
+     "h": 0.0928
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8495,
+     "w": 0.0661,
+     "h": 0.0577
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "saved part = on a USB stick, it doesnt",
+    "need power to keep the data",
+    "new line = in RAM, RAM loses it all when",
+    "power fails"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out the saved part and the new line side by side, with a reason for each.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4112,
+     "w": 0.6232,
+     "h": 0.1051
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5748,
+     "w": 0.4571,
+     "h": 0.0958
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7173,
+     "w": 0.608,
+     "h": 0.0911
+    },
+    {
+     "x": 0.075,
+     "y": 0.8762,
+     "w": 0.1723,
+     "h": 0.0935
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "LAN = one building or site",
+    "WAN = large area, across countries",
+    "Reason: so all the computers can use the",
+    "same printer."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear size for each network and a real reason for a school to use one.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.4112,
+     "w": 0.4062,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5607,
+     "w": 0.5902,
+     "h": 0.1098
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7126,
+     "w": 0.6786,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8832,
+     "w": 0.2009,
+     "h": 0.0864
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Its a phishing email. It might be fake if the",
+    "link goes to a strange website or the",
+    "sender is not the real school address. Jo",
+    "should not type the password in and",
+    "should ask a parent. The attacker wants",
+    "it to send messages pretending to be Jo."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave precise signs and actions, and a clear reason why the attacker wants the password.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.3489,
+     "w": 0.6857,
+     "h": 0.074
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4646,
+     "w": 0.575,
+     "h": 0.0691
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5756,
+     "w": 0.667,
+     "h": 0.0563
+    },
+    {
+     "x": 0.067,
+     "y": 0.6897,
+     "w": 0.5741,
+     "h": 0.0675
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7926,
+     "w": 0.6848,
+     "h": 0.074
+    },
+    {
+     "x": 0.0661,
+     "y": 0.9003,
+     "w": 0.6393,
+     "h": 0.074
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "45. Computers use binary because their switches",
+    "only have two states, on and off."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained binary by saying that the switches have only two states.",
+    "what_changed": "The question asks for three things, and one of them has no answer here.",
+    "hint": "Which part of the question have you not answered yet?"
+   },
+   "crop": "computer-science/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.2961,
+     "w": 0.6482,
+     "h": 0.1288
+    },
+    {
+     "x": 0.0741,
+     "y": 0.4313,
+     "w": 0.4464,
+     "h": 0.1288
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first = 10 (1+2+3+4), second = 4. This is because",
+    "the end number in a range is not included."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed how the total builds up and gave a clear rule about the end of a range.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3538,
+     "w": 0.6687,
+     "h": 0.0889
+    },
+    {
+     "x": 0.1009,
+     "y": 0.496,
+     "w": 0.5696,
+     "h": 0.1265
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It checks 9 first and 23 second. Its sorted so you",
+    "know which half to throw away."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained well that a sorted list tells you which half to throw away.",
+    "what_changed": "The order of the two checks went wrong in your first sentence.",
+    "hint": "Where in the list does a binary search look before it knows anything about the target?"
+   },
+   "crop": "computer-science/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3281,
+     "w": 0.683,
+     "h": 0.1186
+    },
+    {
+     "x": 0.0884,
+     "y": 0.4862,
+     "w": 0.4062,
+     "h": 0.1146
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "RAM is volatile so the unsaved line is lost. Saving",
+    "puts it in secondary storage which is non-volatile.",
+    "Device: SSD"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the words volatile and non-volatile correctly to explain both parts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.4159,
+     "w": 0.6571,
+     "h": 0.1589
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5911,
+     "w": 0.6304,
+     "h": 0.1402
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7687,
+     "w": 0.1348,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A LAN covers a small area like one school. A WAN",
+    "covers a big area like the whole world. A school",
+    "has a network so people can share files."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave an example for each size of network and a good reason for a school to have one.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.4159,
+     "w": 0.6732,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5771,
+     "w": 0.6598,
+     "h": 0.1425
+    },
+    {
+     "x": 0.1027,
+     "y": 0.7593,
+     "w": 0.5188,
+     "h": 0.1449
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Phishing",
+    "Sign 1: it says do it now or your account will be",
+    "deleted",
+    "Sign 2: it says Dear student not Jo",
+    "Do: delete it, report it to IT",
+    "Why: to get into Jo's account and take personal",
+    "information"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out every part clearly and said exactly what the attacker would do.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3392,
+     "w": 0.092,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4357,
+     "w": 0.5973,
+     "h": 0.0804
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5273,
+     "w": 0.0875,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0821,
+     "y": 0.6222,
+     "w": 0.4464,
+     "h": 0.0836
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7186,
+     "w": 0.3375,
+     "h": 0.0772
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7958,
+     "w": 0.575,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0866,
+     "y": 0.9116,
+     "w": 0.133,
+     "h": 0.0611
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "45",
+    "2 bytes",
+    "because binary numbers are shorter than",
+    "normal numbers so they take less space"
+   ],
+   "theme": "idea",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You converted the binary number and worked out the number of bytes correctly.",
+    "what_changed": "The reason you give for using binary is about how long the numbers are, which is not what decides it.",
+    "hint": "What are the tiny parts inside a computer able to do with electricity?"
+   },
+   "crop": "computer-science/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.2983,
+     "w": 0.042,
+     "h": 0.0794
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4657,
+     "w": 0.108,
+     "h": 0.0966
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6309,
+     "w": 0.6143,
+     "h": 0.1009
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7833,
+     "w": 0.5813,
+     "h": 0.0901
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "First it prints 10 then it prints 4. i never gets",
+    "to 5 because range stops before the last",
+    "number."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both outputs in order and explained the range rule.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3498,
+     "w": 0.7089,
+     "h": 0.1087
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5,
+     "w": 0.6152,
+     "h": 0.0988
+    },
+    {
+     "x": 0.0625,
+     "y": 0.6561,
+     "w": 0.108,
+     "h": 0.0692
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It checks 23 first and then 9. It has to be in",
+    "order so it knows which half 9 is in and can",
+    "get rid of the other half."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how order lets the search get rid of half of the list.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3458,
+     "w": 0.6973,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4862,
+     "w": 0.6438,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6522,
+     "w": 0.3937,
+     "h": 0.0889
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The new line was only in RAM which gets wiped",
+    "when the power goes off. The saved part is on",
+    "the hard drive which keeps data with no power."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You clearly compared what RAM and the hard drive do when the power goes off.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4019,
+     "w": 0.675,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5864,
+     "w": 0.7,
+     "h": 0.1145
+    },
+    {
+     "x": 0.092,
+     "y": 0.743,
+     "w": 0.7045,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A LAN is for a small area and a WAN is for a",
+    "very large area. The school can share one",
+    "internet connection with all the computers."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared the two sizes clearly and gave a useful reason for a school network.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3832,
+     "w": 0.7223,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0625,
+     "y": 0.5981,
+     "w": 0.625,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7593,
+     "w": 0.6125,
+     "h": 0.1005
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "This is phishing. Signs are a weird email",
+    "address and spelling mistakes. Jo should not",
+    "click the link and should tell a teacher. The",
+    "attacker wants the password so they can log",
+    "into Jo's account."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part of the question clearly and in order.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3537,
+     "w": 0.6009,
+     "h": 0.0723
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4662,
+     "w": 0.6732,
+     "h": 0.0804
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5916,
+     "w": 0.6786,
+     "h": 0.0611
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7074,
+     "w": 0.6545,
+     "h": 0.074
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8296,
+     "w": 0.2554,
+     "h": 0.0643
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a) 45",
+    "b) 2",
+    "c) the electric circuits in it can only be in 2 states",
+    "which are on and off"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained binary using the two states of the circuits.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.294,
+     "w": 0.0696,
+     "h": 0.0923
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4421,
+     "w": 0.0571,
+     "h": 0.1009
+    },
+    {
+     "x": 0.092,
+     "y": 0.588,
+     "w": 0.6991,
+     "h": 0.1373
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7511,
+     "w": 0.2598,
+     "h": 0.1373
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10",
+    "4",
+    "range(1, 5) does not include the 5, it only goes 1 2 3 4."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the range rule and listed the values the loop goes through.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3458,
+     "w": 0.0196,
+     "h": 0.081
+    },
+    {
+     "x": 0.0857,
+     "y": 0.502,
+     "w": 0.0152,
+     "h": 0.0692
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6324,
+     "w": 0.7402,
+     "h": 0.1462
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The first one is 23 (the middle) and the next is 9. The",
+    "list needs to be sorted so comparing with the middle",
+    "tells you which side to look."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that comparing with the middle tells you which side to search.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3439,
+     "w": 0.6884,
+     "h": 0.1206
+    },
+    {
+     "x": 0.0705,
+     "y": 0.4802,
+     "w": 0.708,
+     "h": 0.1818
+    },
+    {
+     "x": 0.0705,
+     "y": 0.6285,
+     "w": 0.3795,
+     "h": 0.1146
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "When you save it goes to storage and that stays even",
+    "with no power. The lost line was still in the RAM and",
+    "RAM forgets everything when turned off. It could be on",
+    "a memory stick."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why storage keeps the work and RAM does not.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3902,
+     "w": 0.6866,
+     "h": 0.1542
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5234,
+     "w": 0.6813,
+     "h": 0.1542
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6542,
+     "w": 0.7661,
+     "h": 0.1846
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8458,
+     "w": 0.208,
+     "h": 0.1308
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "LAN is local so its only a small place. WAN is wide so it",
+    "goes over a whole country. Schools use it so you can",
+    "log in on any computer and get your work."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the meaning of each name to explain its size, and gave a useful reason for a school network.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3995,
+     "w": 0.75,
+     "h": 0.1565
+    },
+    {
+     "x": 0.083,
+     "y": 0.5631,
+     "w": 0.6946,
+     "h": 0.1659
+    },
+    {
+     "x": 0.0652,
+     "y": 0.757,
+     "w": 0.5679,
+     "h": 0.1495
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "A4",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "phishing. bad grammar and a strange link. report it and",
+    "dont click on it. they want to sign in as Jo and steal",
+    "Jo's data"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part of the question in a few precise words.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3328,
+     "w": 0.7241,
+     "h": 0.1093
+    },
+    {
+     "x": 0.0795,
+     "y": 0.455,
+     "w": 0.7188,
+     "h": 0.1222
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5932,
+     "w": 0.1125,
+     "h": 0.0788
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": {
+  "question": "A box has a mass of 6 kg. Gravity is 10 N/kg. Find its weight.",
+  "lines": [
+   "weight = mass × gravity",
+   "= 6 × 10",
+   "= 60 N"
+  ],
+  "tips": [
+   "Start each step on a new line.",
+   "Leave a gap between numbers, so that each digit is clear.",
+   "If you make a mistake, put one line through it and write it again."
+  ],
+  "image": "tidy-example.webp"
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "it was king john. he kept locking people",
+    "up when they hadnt had a proper trial",
+    "so the barons had enough. after this he",
+    "couldnt just do whatever he wanted,",
+    "the rules counted for him too"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear, exact reason why the barons were angry, about people being locked up.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Everyone had to pay the same however",
+    "poor they were, which is why they were",
+    "mad. Wat Tyler led them to London and",
+    "they met King Richard [?]."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 4: the Roman numeral after 'Richard' is unclear. It looks like III, but the middle stroke has an extra line through it and may be crossed out, which would leave II. Please check B3.",
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 4,
+   "went_well": "You explained clearly why the tax was so hard on poor people.",
+   "what_changed": "The number after the king's name in your last line is not clear.",
+   "hint": "How could you check which number belongs to the king of 1381, and write it so it is easy to read?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The year was 1588. When the fire ships",
+    "came the Spanish cut their anchor ropes",
+    "and sailed away in all directions."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You described exactly what the Spanish ships did when the fire ships came.",
+   "what_changed": "Your answer stops after what the ships did, and the question also asks why that mattered.",
+   "hint": "What could the English do now that the Spanish ships were no longer together?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Kings side = Royalists",
+    "Parliment side = Roundheds",
+    "they argued becuase Charles thought",
+    "God gave him the right to rule and he",
+    "didnt need to lisen to them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both sides and explained what Charles believed about his right to rule.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "In 1807 the trade in slaves was",
+    "stopped. Rebellions helped because",
+    "they showed that enslaved people",
+    "would not put up with it and wanted",
+    "freedom."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained well that rebellions showed enslaved people wanted freedom.",
+   "what_changed": "The question asks about two Acts, and your answer covers only one of them.",
+   "hint": "What did the second Act, in 1833, bring to an end?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "suffragists were peaceful,",
+    "suffragettes smashed windows. 1918",
+    "women over 30. 1928. because of",
+    "womens war work which showed they",
+    "could do mens jobs"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the two groups and explained why war work made a difference.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key names and events, and you often explain why something happened.",
+  "work_on": "Before you finish, check that you have answered every part of the question, and write numbers in names clearly.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Mi hermana es alta. Ella tiene quince años.",
+    "You change the o on the end to an a when",
+    "the person your on about is a lady or a",
+    "girl, and my sister is one."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish is accurate and you explained clearly why your word for 'tall' ends as it does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its abuv the kitchin. It is smal. She likes",
+    "it because it is quite and calm."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the place, the size and the reason she likes the room.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me gustan las matemáticas porque son",
+    "útiles.",
+    "maths is plural"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your sentence is accurate and you gave the reason for the verb ending.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Normaly a wite shirt but yesterday a blak",
+    "t-shirt. The verb has an acent on the e",
+    "insted of a o on the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both items with their colours and explained how the verb ending shows the past.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado jugué al fútbol entre mi amigo",
+    "Pablo comió una pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "Both of your past tense verbs are right, with their accents.",
+   "what_changed": "The word that joins the two events does not mean what the English sentence says.",
+   "hint": "Which Spanish words do you know for saying what happened next?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene voy a estudiar francés",
+    "porque quiero trabajar en Francia. Mi",
+    "hermano va a viajar."
+   ],
+   "readable": false,
+   "unreadable_note": "In line 2 there is a small gap inside 'porque', so it is not certain whether it is one word or two. This affects point F5. It has been read as one word.",
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "Your Spanish about your own plans and your brother's plans uses the right verb forms.",
+   "what_changed": "The question also asks you to explain a change, and there is no explanation here.",
+   "hint": "Who is each sentence about, and how does that affect the word for 'going'?"
+  }
+ ],
+ "summary": {
+  "did_well": "You write accurate verb forms in the present, past and future, and understand the Spanish you read.",
+  "work_on": "Practise words that link events in order, and check that you have answered every part of a question.",
+  "pattern": null
+ }
+}

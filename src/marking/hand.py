@@ -11,7 +11,7 @@ from __future__ import annotations
 import math
 import random
 import unicodedata
-from dataclasses import dataclass
+from dataclasses import dataclass, fields, replace
 from functools import cache
 
 from PIL import Image, ImageDraw
@@ -208,12 +208,21 @@ MESS = {
 }
 
 
+@cache
+def mess_at(level: float) -> Mess:
+    """The mess of a level. A level such as 2.4 is between two rows of the table."""
+    below = min(int(level), max(MESS) - 1)
+    share = level - below
+    low, high = MESS[below], MESS[below + 1]
+    return Mess(*(getattr(low, f.name) * (1 - share) + getattr(high, f.name) * share for f in fields(Mess)))
+
+
 @dataclass(frozen=True)
 class Hand:
     """One person's handwriting."""
 
     seed: str
-    level: int
+    level: float
     aspect: float
     slant: float
     spacing: float
@@ -233,11 +242,12 @@ class Line:
     chars: list[Box | None]  # The place of each character in the mask, or None for a space.
 
 
-def make_hand(seed: str, level: int) -> Hand:
-    if level not in LEVELS:
+def make_hand(seed: str, level: float, day: str | None = None) -> Hand:
+    """The handwriting of one person. Another day changes it a little, but the shapes of the letters stay."""
+    if not min(LEVELS) <= level <= max(LEVELS):
         raise ValueError(f"legibility must be 1 to 5, not {level}")
     rng = random.Random(f"hand:{seed}")
-    return Hand(
+    hand = Hand(
         seed=seed,
         level=level,
         aspect=rng.uniform(0.78, 1.18),
@@ -250,6 +260,19 @@ def make_hand(seed: str, level: int) -> Hand:
         climb=rng.uniform(-1.2, 1.2),
         habit=rng.uniform(0.025, 0.05),
         ink=rng.choice(INKS),
+    )
+    if day is None:
+        return hand
+    rng = random.Random(f"day:{seed}:{day}")
+    return replace(
+        hand,
+        # A rushed page (level 5) stays rushed.
+        level=level if level == max(LEVELS) else min(max(level + rng.uniform(-0.25, 0.25), 1), 4),
+        aspect=hand.aspect * rng.uniform(0.97, 1.03),
+        slant=hand.slant + rng.uniform(-0.03, 0.03),
+        pen=hand.pen * rng.uniform(0.92, 1.08),
+        climb=hand.climb + rng.uniform(-0.4, 0.4),
+        ink=rng.choice(INKS) if rng.random() < 0.25 else hand.ink,
     )
 
 
@@ -347,7 +370,7 @@ def advance(char: str, hand: Hand) -> float:
     right = 0.5 if char == ROOF else max(p[0] for stroke in strokes for p, _ in stroke)
     if char == ".":  # A rushed pen crowds the digits, but the point must stay visible.
         return right * hand.aspect + hand.spacing + 0.05
-    return right * hand.aspect + hand.spacing - MESS[hand.level].crowd
+    return right * hand.aspect + hand.spacing - mess_at(hand.level).crowd
 
 
 def line_width(text: str, hand: Hand) -> float:
@@ -357,7 +380,7 @@ def line_width(text: str, hand: Hand) -> float:
 
 def _letter(char: str, hand: Hand, rng: random.Random) -> list[list[Point]]:
     """The pen paths for one character, with its lower left corner at the origin."""
-    mess = MESS[hand.level]
+    mess = mess_at(hand.level)
     raised = char in RAISED
     char = RAISED.get(char, char)
     turn = math.radians(rng.gauss(0, mess.tilt))
@@ -401,7 +424,7 @@ def write_line(text: str, hand: Hand, height: float, rng: random.Random) -> Line
     """Write one line. `height` is the height of a digit in pixels."""
     if unknown := sorted(set(text) - set(SHAPES) - set(RAISED) - {" "}):
         raise ValueError(f"no pen strokes for {unknown[0]!r} (U+{ord(unknown[0]):04X})")
-    mess = MESS[hand.level]
+    mess = mess_at(hand.level)
     unit = height * SCALE
     pad = round(unit * 0.8)
     width = round(line_width(text, hand) * unit * 1.12 + 2 * pad + abs(hand.slant) * unit)
@@ -450,25 +473,3 @@ def write_line(text: str, hand: Hand, height: float, rng: random.Random) -> Line
         x += advance(char, hand) + rng.gauss(0, mess.wobble * 0.5)
     small = mask.resize((round(width / SCALE), round(tall / SCALE)), Image.Resampling.LANCZOS)
     return Line(small, round(baseline / SCALE), boxes)
-
-
-def strike(line: Line, hand: Hand, height: float, rng: random.Random) -> Line:
-    """Cross out a written line, with one or two rough strokes. The writing stays readable under them."""
-    inked = [b for b in line.chars if b]
-    left, right = min(b[0] for b in inked), max(b[2] for b in inked)
-    middle = line.baseline - height * 0.45
-    mask = line.mask.copy()
-    draw = ImageDraw.Draw(mask)
-    for _ in range(rng.choice([1, 1, 2])):
-        y0, y1 = (middle + rng.uniform(-0.18, 0.18) * height for _ in range(2))
-        points = []
-        for i in range(13):
-            t = i / 12
-            points.append(
-                (
-                    left - 0.2 * height + t * (right - left + 0.4 * height),
-                    y0 + (y1 - y0) * t + rng.uniform(-0.05, 0.05) * height,
-                )
-            )
-        draw.line(points, fill=255, width=max(2, round(hand.pen * height * 1.05)), joint="curve")
-    return Line(mask, line.baseline, line.chars)

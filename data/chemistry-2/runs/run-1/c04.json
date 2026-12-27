@@ -1,0 +1,168 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "compound, diff elements bonded together. 3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked your reason to the elements being bonded together.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "potassium. 7 goes down"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered both parts of the question.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "CO2 and water. makes carbon monoxide",
+    "which is poisonous"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the products and said why the gas made with too little oxygen is a danger.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "endo because something went down in the",
+    "beaker.",
+    "21 - 15 = 5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You chose the right type of reaction and showed your subtraction.",
+   "what_changed": "Your reason says \"something\" instead of naming what you measured. The result of your subtraction also needs a check.",
+   "hint": "What exactly did Ali measure in the beaker?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "you make sodium chloride",
+    "the number gets bigger, the alkali cancels",
+    "out the acid bit by bit so its less and less",
+    "acidic"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly that the alkali cancels out the acid bit by bit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "plants photosynthesise and make oxygen.",
+    "CO2 dissolved in the oceans and was",
+    "trapped in limestone. The most common gas",
+    "is nitrogen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    },
+    {
+     "code": "B4",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained where the oxygen came from and gave two different ways carbon dioxide decreased.",
+   "what_changed": "One part of the last sentence of the question is not answered.",
+   "hint": "Have you given everything the question asks for about the most common gas?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know your compounds, combustion, neutralisation and how the atmosphere changed.",
+  "work_on": "Name the exact thing you mean in a reason, check your subtractions, and check that you answered every part.",
+  "pattern": null
+ }
+}

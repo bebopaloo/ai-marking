@@ -1,0 +1,177 @@
+{
+ "record": "r366",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "States what happens but leaves out why",
+   "text": "Across many subjects, the answers often give the correct fact or choice and then stop before the reason or the link that the question asks for. Some restate the outcome instead of explaining it.",
+   "mistakes": [
+    "no_reason",
+    "vague"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "Says the line goes down but not why."
+    },
+    {
+     "subject": "physics",
+     "question_id": "q4",
+     "note": "Says not all energy reaches the kinetic store, without the cause."
+    },
+    {
+     "subject": "chemistry",
+     "question_id": "q5",
+     "note": "Says the powder is faster with no explanation."
+    },
+    {
+     "subject": "biology",
+     "question_id": "q1",
+     "note": "Says the muscle cell has many mitochondria, not why it needs them."
+    },
+    {
+     "subject": "biology",
+     "question_id": "q5",
+     "note": "Thick wall is explained only by 'the way the blood is'."
+    },
+    {
+     "subject": "history",
+     "question_id": "q6",
+     "note": "Mentions alliances but not how they widened the war."
+    },
+    {
+     "subject": "geography",
+     "question_id": "q4",
+     "note": "Says vaccines lower the death rate but not how."
+    },
+    {
+     "subject": "religious-studies",
+     "question_id": "q5",
+     "note": "Says Hindus try to do good, not why karma leads to it."
+    },
+    {
+     "subject": "french",
+     "question_id": "q1",
+     "note": "Names oldest and youngest without using the ages."
+    },
+    {
+     "subject": "computer-science",
+     "question_id": "q4",
+     "note": "Says what was kept and lost but not why."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q3",
+     "note": "Says 0.15 is not the multiplier but not why."
+    },
+    {
+     "subject": "physics-2",
+     "question_id": "q2",
+     "note": "Compares weights without linking to the turning effect."
+    },
+    {
+     "subject": "physics-2",
+     "question_id": "q5",
+     "note": "Gives separate branches without saying why that makes lamps brighter."
+    },
+    {
+     "subject": "chemistry-2",
+     "question_id": "q6",
+     "note": "Names algae and plants but not how oxygen rose."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q5",
+     "note": "Says boiled amylase fails because it was boiled."
+    },
+    {
+     "subject": "history-2",
+     "question_id": "q6",
+     "note": "Names war work without explaining how it led to the change."
+    },
+    {
+     "subject": "geography-2",
+     "question_id": "q3",
+     "note": "Restates faster population growth without explaining it."
+    },
+    {
+     "subject": "religious-studies-2",
+     "question_id": "q6",
+     "note": "Gives a view with no reason for it."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q6",
+     "note": "Says what Sam will study but not why."
+    },
+    {
+     "subject": "computer-science-2",
+     "question_id": "q4",
+     "note": "Says the search splits the list, not why order matters."
+    },
+    {
+     "subject": "maths-3",
+     "question_id": "q4",
+     "note": "Says -3 'doesnt work' without showing what happens."
+    },
+    {
+     "subject": "physics-3",
+     "question_id": "q1",
+     "note": "Calls the electromagnet better without saying what makes it better."
+    },
+    {
+     "subject": "physics-3",
+     "question_id": "q6",
+     "note": "Gives gas and noise points without their effects."
+    },
+    {
+     "subject": "chemistry-3",
+     "question_id": "q4",
+     "note": "Says iron displaces copper but not why it can."
+    },
+    {
+     "subject": "biology-3",
+     "question_id": "q3",
+     "note": "Makes both choices with no reason."
+    },
+    {
+     "subject": "history-3",
+     "question_id": "q6",
+     "note": "Describes each wartime measure but not why it was needed."
+    },
+    {
+     "subject": "geography-3",
+     "question_id": "q1",
+     "note": "Says waxy skin reduces water loss without saying how."
+    },
+    {
+     "subject": "religious-studies-3",
+     "question_id": "q3",
+     "note": "Describes matzah but not why it is eaten."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q3",
+     "note": "Says Nina cannot play but not why."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q2",
+     "note": "Says it is the future but not how that shows."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q3",
+     "note": "Says the verb changes for feet but not why."
+    },
+    {
+     "subject": "computer-science-3",
+     "question_id": "q1",
+     "note": "Repeats '8 bits' instead of saying why the file gets bigger."
+    }
+   ],
+   "try_next": "Before moving on, ask the pupil to underline the 'why' in the question and add one 'because' sentence that says something new."
+  }
+ ]
+}

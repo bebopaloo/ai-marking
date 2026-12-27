@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "binary = [?] 0010",
+    "hex = A2",
+    "programers use hex becuas it is alot",
+    "shorter so its easyer to read"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the first four bits of the binary answer are formed from crossed and slanting strokes and cannot be read with certainty. They may be 1010. A1 is not awarded until the teacher checks them.",
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your hexadecimal value is correct, and you explained clearly why programmers like using it.",
+   "what_changed": "Some of the bits in your binary answer are hard to make out, so your teacher needs to check them.",
+   "hint": "How could you write each bit so that nobody can mistake it for another?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints Fail becaluse 50 is not greater than",
+    "50, only equal to it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why the condition is not met.",
+   "what_changed": "Your answer stops after the explanation, so one part of the question has no response yet.",
+   "hint": "Have you done everything that the last sentence of the question asks for?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "first line: fish",
+    "second line: 4",
+    "cat is number zero and dog is number one.",
+    "so dog is the second thing and you would",
+    "need pets[1] for it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both outputs in order and showed how the positions are counted.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "binary, linear",
+    "order tells it which half to bin"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both searches and explained in a few words what the order tells the search.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "calculations: ALU",
+    "controlling: control unit",
+    "its like a drum beating quicker, on each",
+    "beat it can do a step so in one second it",
+    "gets more steps done"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your drum comparison shows very well why more gets done each second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Computer Misuse Act becuase Sam went on",
+    "the files without permision.",
+    "Copywrite law becuase Sam copyed the game",
+    "and the owner didnt say yes",
+    "The school must keep the data safe and",
+    "must not keep it longer then they need it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the right law for each act, explained why, and gave two different rules for the school.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your ideas clearly, especially about list positions, clock speed and the law.",
+  "work_on": "Practise writing digits and letters so they are easy to read, and check that you answer every part of a question.",
+  "pattern": null
+ }
+}

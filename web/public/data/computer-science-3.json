@@ -1,0 +1,5009 @@
+{
+ "assignment": {
+  "id": "ten-computer-science-3",
+  "title": "Homework 3: Data, functions, logic, security and AI",
+  "class_name": "9T",
+  "teacher": "Mr Singh",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Image file size",
+    "text": "An image is 20 pixels wide and 10 pixels high. It uses 4 bits for each pixel. Calculate the size of the image data in bytes. Then explain why using 8 bits for each pixel would make the file bigger.",
+    "topic": "images and sound as data",
+    "marks": 3,
+    "answer": "800 bits, which is 100 bytes. With 8 bits, each pixel stores more bits, so there are more bits in total.",
+    "worked": [
+     "20 x 10 = 200 pixels.",
+     "200 x 4 = 800 bits.",
+     "800 / 8 = 100 bytes.",
+     "8 bits for each pixel doubles the number of bits stored."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "800 bits in total. A final answer of 100 bytes implies this mark. Working such as 20 x 10 x 4 with a wrong or missing total is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "100 bytes, or the pupil's own wrong total of bits divided correctly by 8 and given in bytes. 100 with the unit bits is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Each pixel stores more bits (or twice as many), so there are more bits or more data in total. 'More colours' or 'better quality' alone is not enough. 'Each pixel has more of them' or 'more stuff' is not enough. More pixels is wrong."
+     }
+    ],
+    "practice": {
+     "text": "An image has 80 bits of data. How many bytes is this?",
+     "accepted": [
+      "10",
+      "10 bytes",
+      "ten"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Function call",
+    "text": "A program has this function: def cost(price, number): return price * number   It then runs: total = cost(4, 6) + 1 and then print(total). Name the two parameters and the two arguments. Say what the program prints.",
+    "topic": "Python functions",
+    "marks": 3,
+    "answer": "Parameters: price and number. Arguments: 4 and 6. It prints 25.",
+    "worked": [
+     "price and number are in the def line, so they are the parameters.",
+     "4 and 6 are passed in the call, so they are the arguments.",
+     "4 * 6 = 24, and 24 + 1 = 25."
+    ],
+    "scheme": [
+     {
+      "code": "P1",
+      "marks": 1,
+      "text": "Both parameters, price and number, named as parameters. One of them alone, or 'the words in the brackets', is not enough."
+     },
+     {
+      "code": "P2",
+      "marks": 1,
+      "text": "Both arguments, 4 and 6, named as arguments. One of them alone, or 'the numbers', is not enough."
+     },
+     {
+      "code": "P3",
+      "marks": 1,
+      "text": "Prints 25. 24, 'total' or '24 + 1' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "def add(a, b): return a + b. What does add(2, 5) give back?",
+     "accepted": [
+      "7",
+      "seven"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Alarm logic",
+    "text": "An alarm sounds when the system is armed AND (the door is open OR the window is open). The system is armed, the door is closed and the window is open. Does the alarm sound? Explain why. Then say what happens if the system is not armed.",
+    "topic": "Boolean logic",
+    "marks": 3,
+    "answer": "Yes. It is armed, and OR only needs one of the door or window to be open. If it is not armed, the alarm does not sound.",
+    "worked": [
+     "The window is open, so (door OR window) is true.",
+     "The system is armed, so true AND true is true.",
+     "If armed is false, the AND gives false."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Yes, the alarm sounds."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Reason with both parts: the system is armed, AND the open window is enough for the OR (only one of door or window is needed). Naming the door as the open one is wrong. Only 'because the window is open', or only 'because it is armed', is not enough. 'Both parts are true' without saying which parts is not enough."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "If it is not armed, the alarm does not sound (whatever the door and window do). 'It changes' or 'it is different' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the result of True AND False?",
+     "accepted": [
+      "False",
+      "false"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Trace the flowchart",
+    "text": "A flowchart has these steps. 1: Set total to 0 and n to 1. 2: Add n to total. 3: Add 2 to n. 4: If n is less than 8, go back to step 2. 5: Output total. State the output and how many times step 2 runs. Name the flowchart shape used for step 4.",
+    "topic": "flowcharts and tracing",
+    "marks": 3,
+    "answer": "Output 16. Step 2 runs 4 times. Step 4 is a diamond (decision).",
+    "worked": [
+     "total goes 1, 4, 9, 16.",
+     "n goes 3, 5, 7, 9.",
+     "9 is not less than 8, so the loop stops after 4 runs.",
+     "A question uses a diamond."
+    ],
+    "scheme": [
+     {
+      "code": "F1",
+      "marks": 1,
+      "text": "Output is 16."
+     },
+     {
+      "code": "F2",
+      "marks": 1,
+      "text": "Step 2 runs 4 times (4 in total, not 4 more after the first)."
+     },
+     {
+      "code": "F3",
+      "marks": 1,
+      "text": "Diamond, or decision box/symbol. 'Rhombus' is accepted. 'Question box', 'the pointy one' or 'square' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which flowchart shape shows a decision?",
+     "accepted": [
+      "diamond",
+      "a diamond",
+      "rhombus"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Caesar cipher",
+    "text": "A Caesar cipher shifts each letter 3 places forward in the alphabet. Encrypt the word DOG. Then explain why a Caesar cipher is easy to break.",
+    "topic": "encryption and passwords",
+    "marks": 3,
+    "answer": "GRJ. There are only 25 possible shifts, so an attacker can try them all.",
+    "worked": [
+     "D becomes G, O becomes R, G becomes J.",
+     "There are only 25 useful shifts.",
+     "Trying each one takes very little time."
+    ],
+    "scheme": [
+     {
+      "code": "C1",
+      "marks": 1,
+      "text": "GRJ, all three letters correct."
+     },
+     {
+      "code": "C2",
+      "marks": 1,
+      "text": "Names a weakness: there are only 25 (accept 26) possible shifts or keys, OR every letter moves by the same amount, so letter patterns stay. 'It is simple', 'it is old' or 'there are not many' without saying of what is not enough. 'The shift is always 3' or 'everyone knows the shift' is not accepted, because the shift can be changed. A short word is not the weakness."
+     },
+     {
+      "code": "C3",
+      "marks": 1,
+      "text": "Says how an attacker uses a weakness: tries every shift (brute force), or counts the most common letters, or finds the shift from one letter and uses it on all. 'People can work it out', 'guess it' or 'everyone knows the shift' is not enough. This mark can be earned without C2 if the method is clear."
+     }
+    ],
+    "practice": {
+     "text": "Using a shift of 1, what does CAT become?",
+     "accepted": [
+      "DBU"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "AI marking homework",
+    "text": "A school wants an AI system to mark homework. It learns from homework that teachers marked before. Give one benefit and say who it helps. Give one risk and explain how the training data could cause it. Give one way to reduce the risk and explain why it works.",
+    "topic": "artificial intelligence and society",
+    "marks": 6,
+    "answer": "Faster marking helps teachers save time. It could mark unfairly because it copies bias in the old marks. A teacher checks a sample, so unfair marks are found and fixed.",
+    "worked": [
+     "Benefit: marks come back quickly, which saves teachers time.",
+     "Risk: unfair or wrong marks.",
+     "Cause: the AI copies the patterns in the old marking, including mistakes.",
+     "Reduce it: teachers check some marks.",
+     "Why: a person can spot and correct unfair marks."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "A sensible benefit: faster marking or feedback, less work, or the same standard for everyone. 'It is good' or 'it is better' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Says who gains from that benefit and it fits: teachers (less marking, more time) or pupils (quicker or fairer feedback). A group that cannot gain in the way described is not enough. 'People' or 'them' is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "A real risk: marks that are wrong or unfair (bias), including to some groups of pupils or unusual answers. 'It could go wrong' or 'problems' is not enough. A hacker changing marks counts here (but not for R2, M1 or M2). The unfair marks must be given as the risk, not as the benefit."
+     },
+     {
+      "code": "R2",
+      "marks": 1,
+      "text": "Links the risk to the training data: the AI copies mistakes or bias in the old marks, or the old work does not include some kinds of pupil or answer. 'Because of the data' alone is not enough. A cause that is not the training data (hacking, power cut) is not enough. This mark is earned if the answer explains how the training data causes unfair marks, even under the wrong heading."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "A way to reduce that risk: teachers check a sample or appeals, train on more varied and checked work, remove clues such as names or handwriting, or test for unfairness. 'Be careful' or 'fix it' is not enough. The risk must come from the training data, so a password against hackers is not enough. A method said with 'not' or 'never' is wrong."
+     },
+     {
+      "code": "M2",
+      "marks": 1,
+      "text": "Says why the way works: a person can spot and correct unfair marks, or varied data lets the AI learn more kinds of answer. Repeating the method is not enough. M2 needs a method that earns M1."
+     }
+    ],
+    "practice": {
+     "text": "What word means unfair results that favour one group?",
+     "accepted": [
+      "bias",
+      "Bias"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "You gave clear reasons in your written answers, especially about the alarm logic, the cipher and the risk of AI marking.",
+    "work_on": "Practise tracing a loop one step at a time, checking the condition each time to decide what happens next. Also check that the people you name fit the benefit you describe.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "You work through calculations and logic clearly and explain how a check can help.",
+    "work_on": "Practise giving a full reason when asked why, and read long answers back to check each idea sits under the right heading.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "You explained the image size and the alarm logic clearly, and traced the flowchart to the right results.",
+    "work_on": "Practise explaining why a cipher can be broken, and make a start on every part of long questions.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You explain your reasons clearly, and you traced the flowchart carefully.",
+    "work_on": "Before you finish, check each part of the question and tick it off once you have answered it.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You give clear reasons and link causes to results, especially in the logic, cipher and AI questions.",
+    "work_on": "Practise giving exact counts and exact names when a question asks for them, for example when you trace a flowchart.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You give clear, thoughtful explanations, especially about AI marking and the alarm logic.",
+    "work_on": "Practise the names for the parts of a function, and trace a loop step by step while keeping a note of each value.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You explain your ideas clearly in your own words, especially the alarm logic, the cipher and the AI question.",
+    "work_on": "Practise the difference between parameters and arguments, and check your spelling when you read your work back.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "Your explanations are clear and complete, especially for the cipher and the AI marking question.",
+    "work_on": "In calculation questions, practise writing each step of your working as well as the result.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You explain your reasons well, especially for the cipher and the AI system.",
+    "work_on": "Practise checking calculations and using exact words and names in your answers.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You answer every part of each question and explain your reasons clearly, with good examples.",
+    "work_on": "Practise checking your spelling of technical words when you read your work back.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You explained the cipher and the AI marking question with clear links between your ideas.",
+    "work_on": "Practise reading logic rules carefully to see which parts AND and OR join. In explanations, say what changes and why.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You give short, exact answers and link your reasons well, especially in the logic, tracing and AI questions.",
+    "work_on": "Practise explaining what makes a cipher weak, and take a little more time forming your letters so they are easier to read.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it would be bigger as each pixel",
+    "needs twice the bits so twice the data.",
+    "you also get more colours. the size",
+    "now is 800 bits = 100 bytes"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what happens to the amount of data for each pixel, and you gave units with your size.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3981,
+     "w": 0.5652,
+     "h": 0.1319
+    },
+    {
+     "x": 0.067,
+     "y": 0.544,
+     "w": 0.692,
+     "h": 0.1019
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7014,
+     "w": 0.6384,
+     "h": 0.1296
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8472,
+     "w": 0.483,
+     "h": 0.1111
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "para: price, number",
+    "arg: 4, 6",
+    "25"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You sorted the parameters and the arguments into two clearly labelled lists.",
+    "what_changed": null,
+    "hint": "Could you write the steps that show how you got the printed value?"
+   },
+   "crop": "computer-science-3/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.4555,
+     "w": 0.3321,
+     "h": 0.1144
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6165,
+     "w": 0.1455,
+     "h": 0.1102
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7797,
+     "w": 0.0509,
+     "h": 0.0847
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "If it isnt armed nothing happens, no",
+    "noise even with everything open. But",
+    "here it is armed, and the window being",
+    "open makes the OR bit true even",
+    "though the door is shut, so yes it",
+    "rings"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the armed system to the OR part and explained both cases clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3628,
+     "w": 0.6312,
+     "h": 0.1042
+    },
+    {
+     "x": 0.0696,
+     "y": 0.474,
+     "w": 0.6045,
+     "h": 0.0903
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5747,
+     "w": 0.6759,
+     "h": 0.0903
+    },
+    {
+     "x": 0.0696,
+     "y": 0.6858,
+     "w": 0.5473,
+     "h": 0.0851
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7865,
+     "w": 0.5589,
+     "h": 0.092
+    },
+    {
+     "x": 0.0893,
+     "y": 0.9167,
+     "w": 0.0866,
+     "h": 0.0694
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It keeps going while n is less than 8",
+    "and also does one more when n is 9,",
+    "so total is 25 and step 2 runs 5",
+    "times. Diamond."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You named the shape for step 4 correctly.",
+    "what_changed": "The trace changed when you thought about what happens once n is no longer less than 8.",
+    "hint": "When the check in step 4 is false, which step does the flowchart go to next?"
+   },
+   "crop": "computer-science-3/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.4775,
+     "w": 0.5884,
+     "h": 0.1081
+    },
+    {
+     "x": 0.0714,
+     "y": 0.6081,
+     "w": 0.5768,
+     "h": 0.0923
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7365,
+     "w": 0.5527,
+     "h": 0.1149
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8694,
+     "w": 0.258,
+     "h": 0.0901
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "G R J. there arent many ways it could",
+    "be done, just 25 different moves",
+    "along the alphabet, so someone could",
+    "go through each one till a real word",
+    "pops out"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You encrypted the word correctly and explained how someone could work through the possible shifts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3792,
+     "w": 0.5741,
+     "h": 0.1042
+    },
+    {
+     "x": 0.0661,
+     "y": 0.4967,
+     "w": 0.5232,
+     "h": 0.1064
+    },
+    {
+     "x": 0.0821,
+     "y": 0.6297,
+     "w": 0.5768,
+     "h": 0.102
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7472,
+     "w": 0.5991,
+     "h": 0.1153
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8891,
+     "w": 0.1402,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 5
+    },
+    {
+     "code": "M2",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "A benefit is quicker marking which",
+    "helps parents because they have less",
+    "marking to do. A risk is unfair marks",
+    "because it copies bias in the old",
+    "marks. Teachers should check a sample",
+    "so they can find unfair marks and fix",
+    "them."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained how the old marks could lead to unfairness, and why your check would help.",
+    "what_changed": "The link slipped when you chose who gains from your benefit.",
+    "hint": "Whose job is it to do the marking that you say there would be less of?"
+   },
+   "crop": "computer-science-3/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3596,
+     "w": 0.5143,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4452,
+     "w": 0.558,
+     "h": 0.0873
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5394,
+     "w": 0.5687,
+     "h": 0.0805
+    },
+    {
+     "x": 0.0723,
+     "y": 0.637,
+     "w": 0.5045,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0902,
+     "y": 0.726,
+     "w": 0.575,
+     "h": 0.0788
+    },
+    {
+     "x": 0.067,
+     "y": 0.8134,
+     "w": 0.5759,
+     "h": 0.0805
+    },
+    {
+     "x": 0.0777,
+     "y": 0.9127,
+     "w": 0.0688,
+     "h": 0.0582
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "width x height = 200, times 4 = 800 bits,",
+    "divide by 8 = 100 bytes. 8 bits would",
+    "make it bigger because it is 8 bits"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your calculation is set out clearly, step by step, with the right units.",
+    "what_changed": "Your last sentence repeats the number from the question but does not say why that makes the file bigger.",
+    "hint": "What does the computer have to store for each pixel, and how does that affect the whole image?"
+   },
+   "crop": "computer-science-3/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3862,
+     "w": 0.7259,
+     "h": 0.1406
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5647,
+     "w": 0.6366,
+     "h": 0.1429
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7076,
+     "w": 0.5777,
+     "h": 0.1562
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It prints 25 because 4x6 is 24 then add",
+    "1. The arguments are 4 and 6 and the",
+    "parameters are price and number. cost is",
+    "the name of the function"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You told the parameters apart from the arguments and showed how you got the printed value.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.4324,
+     "w": 0.708,
+     "h": 0.1127
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5635,
+     "w": 0.683,
+     "h": 0.127
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7336,
+     "w": 0.7438,
+     "h": 0.1107
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8545,
+     "w": 0.4482,
+     "h": 0.1004
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it will beep. AND means the alarm has to",
+    "be switched on, which it is. then for the",
+    "other part just one way in being open will",
+    "do and the window is. switch it off",
+    "(unarmed) and it stays quiet"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained both parts of the logic in your own words and covered the unarmed case.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3831,
+     "w": 0.6875,
+     "h": 0.1031
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5138,
+     "w": 0.6937,
+     "h": 0.0958
+    },
+    {
+     "x": 0.0955,
+     "y": 0.639,
+     "w": 0.7098,
+     "h": 0.0976
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7495,
+     "w": 0.5964,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0929,
+     "y": 0.86,
+     "w": 0.5062,
+     "h": 0.1289
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "16. 4 times, diamond"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave all three things the question asked for.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.4683,
+     "w": 0.3554,
+     "h": 0.1094
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "GRJ. only 25 keys so you can just try all",
+    "of them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You encrypted the word correctly and said both what the weakness is and how someone could use it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.4173,
+     "w": 0.6911,
+     "h": 0.1439
+    },
+    {
+     "x": 0.0821,
+     "y": 0.6043,
+     "w": 0.1304,
+     "h": 0.0959
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "R2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "M2",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The benefit is that it might give unfair",
+    "marks to some pupils because it copies",
+    "the old marking. The risk is that teachers",
+    "save lots of time. To reduce it teachers",
+    "check a sample so wrong marks get",
+    "spotted and fixed."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained how copying the old marking could cause a problem, and why a check would help.",
+    "what_changed": "The ideas you wrote after the words benefit and risk do not match those words.",
+    "hint": "For each of your two ideas, would the school be pleased about it or worried by it?"
+   },
+   "crop": "computer-science-3/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3411,
+     "w": 0.6598,
+     "h": 0.106
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4487,
+     "w": 0.6884,
+     "h": 0.0944
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5646,
+     "w": 0.7357,
+     "h": 0.1026
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6606,
+     "w": 0.7223,
+     "h": 0.0894
+    },
+    {
+     "x": 0.0821,
+     "y": 0.7765,
+     "w": 0.6071,
+     "h": 0.0977
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8957,
+     "w": 0.325,
+     "h": 0.0861
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "each dot takes half a byte and there are",
+    "200 dots so thats 100 bytes. if each dot",
+    "took a whole byte youd be saving double",
+    "the 0s and 1s for the picture"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the size of one pixel in bytes in a neat way, and explained what changes with 8 bits.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3906,
+     "w": 0.6696,
+     "h": 0.1009
+    },
+    {
+     "x": 0.075,
+     "y": 0.5472,
+     "w": 0.6741,
+     "h": 0.1052
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7103,
+     "w": 0.6161,
+     "h": 0.0923
+    },
+    {
+     "x": 0.0795,
+     "y": 0.8712,
+     "w": 0.4562,
+     "h": 0.1052
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the paramaters are price and numbr and",
+    "the arguements are 4 and 6. it prints out",
+    "25"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You matched the parameters and the arguments to the correct names.",
+    "what_changed": null,
+    "hint": "Could you write the steps that show how you got the printed value?"
+   },
+   "crop": "computer-science-3/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4526,
+     "w": 0.6643,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5909,
+     "w": 0.6732,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0813,
+     "y": 0.7292,
+     "w": 0.0384,
+     "h": 0.0711
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Yes the alarm gose off. it is armd and the",
+    "windo is open, you only need the door or",
+    "the window not both. if its not armed it",
+    "wont go of"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how the OR part works and answered every part of the question.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.4427,
+     "w": 0.6589,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5909,
+     "w": 0.6527,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7431,
+     "w": 0.6134,
+     "h": 0.0731
+    },
+    {
+     "x": 0.0795,
+     "y": 0.8953,
+     "w": 0.1607,
+     "h": 0.0731
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "output = 16",
+    "step 2 runs foar times",
+    "the shape is a dimond"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts clearly, each on its own line.",
+    "what_changed": null,
+    "hint": "Could you show how the total and n change each time round the loop?"
+   },
+   "crop": "computer-science-3/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4902,
+     "w": 0.175,
+     "h": 0.0919
+    },
+    {
+     "x": 0.0625,
+     "y": 0.663,
+     "w": 0.3518,
+     "h": 0.0875
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8206,
+     "w": 0.3455,
+     "h": 0.0897
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "GRJ. It is easy to break because the",
+    "password is too short, DOG is only 3",
+    "letters. Longer words cant be broken"
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You encrypted the word correctly.",
+    "what_changed": "Your explanation looked at the length of this one word instead of at how the cipher itself works.",
+    "hint": "If you did not know how far the letters had moved, what could you try?"
+   },
+   "crop": "computer-science-3/crops/c03-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.4341,
+     "w": 0.5938,
+     "h": 0.1223
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6019,
+     "w": 0.5946,
+     "h": 0.1223
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7914,
+     "w": 0.6018,
+     "h": 0.1151
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Who spends time on marking now, and what might change for them if a computer helped?"
+   },
+   "crop": "computer-science-3/crops/c03-q6.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "100 bytes. 8 bits means more bits for every",
+    "pixel so more data"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why more bits for each pixel means more data.",
+    "what_changed": null,
+    "hint": "Could you write the steps that show how you worked out the size?"
+   },
+   "crop": "computer-science-3/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.3476,
+     "w": 0.6482,
+     "h": 0.1416
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5365,
+     "w": 0.283,
+     "h": 0.1137
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "price and number are the parameters (the",
+    "empty boxes in the def line). 4 and 6 are",
+    "the arguments that get put in them. On",
+    "the screen you see twenty five"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the difference between parameters and arguments in your own words.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4032,
+     "w": 0.6098,
+     "h": 0.1225
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5593,
+     "w": 0.6768,
+     "h": 0.1186
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7273,
+     "w": 0.608,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8636,
+     "w": 0.4634,
+     "h": 0.0968
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "yes it sounds. The system is armed and the",
+    "window is open, and OR means you only",
+    "need one of the door or window."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason that covers both the armed system and how OR works.",
+    "what_changed": "Your answer stopped before the last part of the question.",
+    "hint": "Which other situation does the final sentence of the question ask you about?"
+   },
+   "crop": "computer-science-3/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.413,
+     "w": 0.6661,
+     "h": 0.1245
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5791,
+     "w": 0.5893,
+     "h": 0.1008
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7154,
+     "w": 0.4804,
+     "h": 0.0929
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "step 4 is a decision box. n goes 1 3 5 7",
+    "and then 9 which stops it. step 2 happens",
+    "4 times and the total at the end is 16.",
+    "the start and end are ovals"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You tracked the values of n and saw exactly when the loop stops.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.4595,
+     "w": 0.5732,
+     "h": 0.1204
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6018,
+     "w": 0.5991,
+     "h": 0.1269
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7177,
+     "w": 0.5902,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8665,
+     "w": 0.4062,
+     "h": 0.0875
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "There are only 25 possible keys, so an",
+    "attacker can use brute force and test",
+    "each one until the message makes sense."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named a real weakness and explained how an attacker would use it.",
+    "what_changed": "You went straight to the explanation and left out the first task in the question.",
+    "hint": "What does the question ask you to do with the word before you explain?"
+   },
+   "crop": "computer-science-3/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.4173,
+     "w": 0.6018,
+     "h": 0.1319
+    },
+    {
+     "x": 0.0804,
+     "y": 0.5995,
+     "w": 0.6009,
+     "h": 0.1175
+    },
+    {
+     "x": 0.1,
+     "y": 0.7674,
+     "w": 0.6339,
+     "h": 0.1391
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "M2",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Marks come back faster so pupils get",
+    "feedback sooner. Risk: unfair marks as it",
+    "copies any bias teachers had in the old",
+    "marking. Teachers check some marks",
+    "because a person can spot unfair ones and",
+    "change them."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered the benefit, the risk, its cause and a way to reduce it, each with a clear link.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3444,
+     "w": 0.5464,
+     "h": 0.0861
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4586,
+     "w": 0.617,
+     "h": 0.0778
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5381,
+     "w": 0.5955,
+     "h": 0.1026
+    },
+    {
+     "x": 0.0661,
+     "y": 0.6656,
+     "w": 0.5473,
+     "h": 0.096
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7649,
+     "w": 0.6821,
+     "h": 0.101
+    },
+    {
+     "x": 0.0714,
+     "y": 0.8957,
+     "w": 0.1848,
+     "h": 0.0894
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it would be bigger as each pixel needs",
+    "twice the bits so twice the data. you",
+    "also get more colours. the size now is",
+    "800 bits = 100 bytes"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the extra bits for each pixel to more data, and gave your sizes with their units.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.4062,
+     "w": 0.6429,
+     "h": 0.1272
+    },
+    {
+     "x": 0.083,
+     "y": 0.5558,
+     "w": 0.6741,
+     "h": 0.1473
+    },
+    {
+     "x": 0.0705,
+     "y": 0.7098,
+     "w": 0.6893,
+     "h": 0.1138
+    },
+    {
+     "x": 0.092,
+     "y": 0.8661,
+     "w": 0.3482,
+     "h": 0.1161
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "para: price, number",
+    "arg: 4, 6",
+    "25"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You sorted the parameters from the arguments correctly and clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4631,
+     "w": 0.342,
+     "h": 0.0963
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6025,
+     "w": 0.1518,
+     "h": 0.1025
+    },
+    {
+     "x": 0.075,
+     "y": 0.7561,
+     "w": 0.0411,
+     "h": 0.0779
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "If it isnt armed nothing happens, no",
+    "noise even with everything open. But",
+    "here it is armed, and the window being",
+    "open makes the OR bit true even though",
+    "the door is shut, so yes it rings"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly how the OR part and the armed part work together.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3996,
+     "w": 0.6259,
+     "h": 0.1087
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5285,
+     "w": 0.6304,
+     "h": 0.1013
+    },
+    {
+     "x": 0.1,
+     "y": 0.6464,
+     "w": 0.667,
+     "h": 0.1271
+    },
+    {
+     "x": 0.0625,
+     "y": 0.7643,
+     "w": 0.7286,
+     "h": 0.1068
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8692,
+     "w": 0.5848,
+     "h": 0.1197
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "F1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "it outputs 16. step 2 runs a few times",
+    "until n is too big. the shape is a square"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Your output is correct, and you saw that the loop stops because of the value of n.",
+    "what_changed": "The question asks how many times step 2 runs, but your words do not give an exact count. Check the shape for step 4 too, as it asks a yes or no question.",
+    "hint": "If you write down n and total each time round the loop, what can you count?"
+   },
+   "crop": "computer-science-3/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.5332,
+     "w": 0.6929,
+     "h": 0.1232
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7062,
+     "w": 0.725,
+     "h": 0.1564
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "G R J. there arent many ways it could",
+    "be done, just 25 different moves along",
+    "the alphabet, so someone could go",
+    "through each one till a real word pops",
+    "out"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained both why the cipher is weak and how someone would use that weakness.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.4009,
+     "w": 0.5696,
+     "h": 0.1297
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5165,
+     "w": 0.5384,
+     "h": 0.1344
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6415,
+     "w": 0.5018,
+     "h": 0.1321
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7642,
+     "w": 0.5429,
+     "h": 0.1439
+    },
+    {
+     "x": 0.0723,
+     "y": 0.9009,
+     "w": 0.0491,
+     "h": 0.0542
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "M2",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "benifit - saves techers time so they can",
+    "plan lessons",
+    "risk - it could mark some pupils",
+    "unfarely becuase if the old marking was",
+    "unfair the AI lerns to do the same",
+    "reduce - train it on loads of diffrent",
+    "work from all sorts of pupils so it lerns",
+    "more kinds of answer and doesnt just",
+    "know one style"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the risk to the old marking and explained why your way of reducing it would help.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3275,
+     "w": 0.5402,
+     "h": 0.087
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4098,
+     "w": 0.1527,
+     "h": 0.0554
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4794,
+     "w": 0.4348,
+     "h": 0.068
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5554,
+     "w": 0.5161,
+     "h": 0.0759
+    },
+    {
+     "x": 0.092,
+     "y": 0.6313,
+     "w": 0.4375,
+     "h": 0.0554
+    },
+    {
+     "x": 0.092,
+     "y": 0.7057,
+     "w": 0.5116,
+     "h": 0.0744
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7816,
+     "w": 0.4964,
+     "h": 0.0696
+    },
+    {
+     "x": 0.0643,
+     "y": 0.856,
+     "w": 0.5018,
+     "h": 0.068
+    },
+    {
+     "x": 0.0777,
+     "y": 0.9177,
+     "w": 0.1884,
+     "h": 0.0728
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "20x10=200 pixles",
+    "200x4=800 bits",
+    "800 divded by 8 = 100 bytes",
+    "it gets biger becuase every pixle has to",
+    "save 8 bits not 4 so theres more bits",
+    "alltogether"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step of your calculation and gave a clear reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.3301,
+     "w": 0.3071,
+     "h": 0.099
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4291,
+     "w": 0.292,
+     "h": 0.0854
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5515,
+     "w": 0.4911,
+     "h": 0.1049
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6544,
+     "w": 0.642,
+     "h": 0.1029
+    },
+    {
+     "x": 0.0714,
+     "y": 0.7689,
+     "w": 0.6205,
+     "h": 0.0854
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8893,
+     "w": 0.1857,
+     "h": 0.0971
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The parameters are cost and total. The",
+    "function gives back 24 and then the 1 is",
+    "added on so it prints 25"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You showed clearly how the printed value is built up in two stages.",
+    "what_changed": "The names you chose as parameters are used elsewhere in the program, and one part of the question was left out.",
+    "hint": "Which words sit inside the brackets on the def line, and what is passed to them when the function is called?"
+   },
+   "crop": "computer-science-3/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.4683,
+     "w": 0.6982,
+     "h": 0.1116
+    },
+    {
+     "x": 0.1,
+     "y": 0.5974,
+     "w": 0.7429,
+     "h": 0.14
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7943,
+     "w": 0.4554,
+     "h": 0.1269
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it will beep. AND means the alarm has to",
+    "be switched on, which it is. then for the",
+    "other part just one way in being open will",
+    "do and the window is. switch it off",
+    "(unarmed) and it stays quiet"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained both parts of the logic in your own words and covered what happens when it is switched off.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.4091,
+     "w": 0.658,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5356,
+     "w": 0.6723,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6522,
+     "w": 0.7009,
+     "h": 0.1462
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7648,
+     "w": 0.592,
+     "h": 0.1126
+    },
+    {
+     "x": 0.0795,
+     "y": 0.8696,
+     "w": 0.4911,
+     "h": 0.1186
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The output is 4 and step 2 runs 16",
+    "times. Step 4 is a choice so it is a",
+    "square shape"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You saw that step 4 is where a choice is made.",
+    "what_changed": "Two of your results ended up in each other's places, and the shape does not match the kind of step.",
+    "hint": "Which of your numbers counts the loops, and which one is the running total?"
+   },
+   "crop": "computer-science-3/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.4896,
+     "w": 0.6634,
+     "h": 0.1409
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6836,
+     "w": 0.6054,
+     "h": 0.1178
+    },
+    {
+     "x": 0.0786,
+     "y": 0.8545,
+     "w": 0.2348,
+     "h": 0.1155
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "GRJ. Only 25 keys so you can just try all",
+    "of them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You encrypted the word and gave a short, clear reason why the cipher is weak.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4427,
+     "w": 0.775,
+     "h": 0.1832
+    },
+    {
+     "x": 0.067,
+     "y": 0.6387,
+     "w": 0.1384,
+     "h": 0.1094
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 6
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "M2",
+     "line": 8
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "good: everyone gets judged the same way",
+    "even late on friday when a teacher is",
+    "tired, thats better for pupils.",
+    "bad: say the teachers used to give neat",
+    "writers more marks, the computer picks",
+    "up that habit and messy people lose out.",
+    "fix: hide the handwriting and type",
+    "everything before it learns, then it cant",
+    "tell who was neat so it cant reward it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a vivid example of how old marking habits could be copied, and a fix that matches it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.315,
+     "w": 0.6134,
+     "h": 0.0749
+    },
+    {
+     "x": 0.0643,
+     "y": 0.3884,
+     "w": 0.5339,
+     "h": 0.0703
+    },
+    {
+     "x": 0.0688,
+     "y": 0.4664,
+     "w": 0.4143,
+     "h": 0.0719
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5413,
+     "w": 0.5571,
+     "h": 0.0657
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6116,
+     "w": 0.5723,
+     "h": 0.0719
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6942,
+     "w": 0.5786,
+     "h": 0.0657
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7691,
+     "w": 0.4732,
+     "h": 0.0749
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8517,
+     "w": 0.5768,
+     "h": 0.0612
+    },
+    {
+     "x": 0.0839,
+     "y": 0.9159,
+     "w": 0.5437,
+     "h": 0.0612
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "each dot takes half a byte and there",
+    "are 200 dots so thats 100 bytes. if",
+    "each dot took a whole byte youd be",
+    "saving double the 0s and 1s for the",
+    "picture"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used a neat shortcut by thinking about how much of a byte each dot takes, and explained why the file grows.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3539,
+     "w": 0.6795,
+     "h": 0.1074
+    },
+    {
+     "x": 0.0786,
+     "y": 0.4771,
+     "w": 0.6902,
+     "h": 0.1292
+    },
+    {
+     "x": 0.0964,
+     "y": 0.6243,
+     "w": 0.6411,
+     "h": 0.1093
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7455,
+     "w": 0.6545,
+     "h": 0.0954
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8946,
+     "w": 0.1259,
+     "h": 0.0775
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The parameters are cost and total. The",
+    "function gives back 24 and then the 1",
+    "is added on so it prints 25"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You followed the program through step by step and got the printed value right.",
+    "what_changed": "The names you gave as parameters are not the parameters of this function. The arguments are not named either.",
+    "hint": "Which names sit inside the brackets on the def line, and what is put into them when the function is called?"
+   },
+   "crop": "computer-science-3/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4406,
+     "w": 0.7286,
+     "h": 0.1148
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6107,
+     "w": 0.6884,
+     "h": 0.1066
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7664,
+     "w": 0.4902,
+     "h": 0.0984
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Yes the alarm gose off. it is armd and",
+    "the windo is open, you only need the",
+    "door or the window not both. if its not",
+    "armed it wont go of"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that only one of the door or the window is needed, as well as the system being armed.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.4426,
+     "w": 0.7339,
+     "h": 0.1025
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5881,
+     "w": 0.6411,
+     "h": 0.1311
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7336,
+     "w": 0.7205,
+     "h": 0.0881
+    },
+    {
+     "x": 0.075,
+     "y": 0.8709,
+     "w": 0.3723,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "output = 16",
+    "step 2 runs foar times",
+    "the shape is a dimond"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts clearly, one on each line.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.5194,
+     "w": 0.242,
+     "h": 0.1335
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6869,
+     "w": 0.4437,
+     "h": 0.1165
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8568,
+     "w": 0.4009,
+     "h": 0.1262
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "DOG = GRJ",
+    "its easy to brake becuase evry letter",
+    "moves the same ammount so if you",
+    "work out one letter you no the shift for",
+    "all of them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how finding one letter gives away the whole message.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.4068,
+     "w": 0.1518,
+     "h": 0.0823
+    },
+    {
+     "x": 0.0964,
+     "y": 0.54,
+     "w": 0.55,
+     "h": 0.0993
+    },
+    {
+     "x": 0.067,
+     "y": 0.6731,
+     "w": 0.4982,
+     "h": 0.1162
+    },
+    {
+     "x": 0.0884,
+     "y": 0.77,
+     "w": 0.5848,
+     "h": 0.0944
+    },
+    {
+     "x": 0.0938,
+     "y": 0.8862,
+     "w": 0.1464,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 8
+    },
+    {
+     "code": "B2",
+     "line": 8
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "R2",
+     "line": 6
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "To stop problems a teacher should look",
+    "over a sample of what it marks, then",
+    "mistakes get noticed and put right",
+    "before pupils see them. The problem",
+    "would be wrong marks for unusual",
+    "answers because the old homework",
+    "might not have had any like that. The",
+    "good thing is teachers get their",
+    "evenings back. Also AI uses lots of",
+    "electricity."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why old homework might not prepare the AI for unusual answers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.3119,
+     "w": 0.517,
+     "h": 0.0688
+    },
+    {
+     "x": 0.0884,
+     "y": 0.3945,
+     "w": 0.4652,
+     "h": 0.0489
+    },
+    {
+     "x": 0.1,
+     "y": 0.4618,
+     "w": 0.4661,
+     "h": 0.0673
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5275,
+     "w": 0.4866,
+     "h": 0.0627
+    },
+    {
+     "x": 0.092,
+     "y": 0.5994,
+     "w": 0.467,
+     "h": 0.052
+    },
+    {
+     "x": 0.075,
+     "y": 0.6697,
+     "w": 0.4357,
+     "h": 0.0535
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7324,
+     "w": 0.4616,
+     "h": 0.052
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7997,
+     "w": 0.4214,
+     "h": 0.0566
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8731,
+     "w": 0.4384,
+     "h": 0.0596
+    },
+    {
+     "x": 0.0991,
+     "y": 0.9327,
+     "w": 0.1366,
+     "h": 0.0581
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "100 bytes. 8 bits means more bits for",
+    "every pixel so more data"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why more bits for each pixel means more data.",
+    "what_changed": null,
+    "hint": "Could you write the steps that show how you worked out the size?"
+   },
+   "crop": "computer-science-3/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3841,
+     "w": 0.6518,
+     "h": 0.118
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5408,
+     "w": 0.4437,
+     "h": 0.1159
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "price and number are the parameters (the",
+    "empty boxes in the def line). 4 and 6 are",
+    "the arguments that get put in them. on the",
+    "screen you see twenty five"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the difference between parameters and arguments in your own words.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.4387,
+     "w": 0.7366,
+     "h": 0.0988
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5889,
+     "w": 0.7116,
+     "h": 0.0949
+    },
+    {
+     "x": 0.067,
+     "y": 0.7312,
+     "w": 0.7634,
+     "h": 0.1008
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8715,
+     "w": 0.4723,
+     "h": 0.1087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "yes, its armed and one of them (window) is",
+    "open which is enough for OR. not armed =",
+    "no alarm"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, complete reason and answered every part of the question.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.4466,
+     "w": 0.7598,
+     "h": 0.1107
+    },
+    {
+     "x": 0.1018,
+     "y": 0.583,
+     "w": 0.7527,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7372,
+     "w": 0.142,
+     "h": 0.0711
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "step 4 is a decision box. n goes 1 3 5 7",
+    "and then 9 which stops it. step 2 happens",
+    "4 times and the total at the end is 16. the",
+    "start and end are ovals"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You tracked the values of n and saw exactly when the loop stops.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4707,
+     "w": 0.6152,
+     "h": 0.1126
+    },
+    {
+     "x": 0.0741,
+     "y": 0.6149,
+     "w": 0.6795,
+     "h": 0.1261
+    },
+    {
+     "x": 0.0688,
+     "y": 0.741,
+     "w": 0.6804,
+     "h": 0.0878
+    },
+    {
+     "x": 0.067,
+     "y": 0.8739,
+     "w": 0.4161,
+     "h": 0.1036
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A hacker can count which letter comes up",
+    "most and guess its E, since all letters",
+    "shift the same so the patterns stay.",
+    "Encrypted word is GRJ. Julius Caesar",
+    "used it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how counting letters uses the patterns that stay in the message.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3814,
+     "w": 0.6482,
+     "h": 0.122
+    },
+    {
+     "x": 0.083,
+     "y": 0.5033,
+     "w": 0.5884,
+     "h": 0.1064
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6253,
+     "w": 0.5536,
+     "h": 0.1242
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7517,
+     "w": 0.5759,
+     "h": 0.1175
+    },
+    {
+     "x": 0.0938,
+     "y": 0.8891,
+     "w": 0.1089,
+     "h": 0.071
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "M2",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Marks come back faster so pupils get",
+    "feedback sooner. Risk: unfair marks as it",
+    "copies any bias teachers had in the old",
+    "marking. Teachers check some marks",
+    "because a person can spot unfair ones",
+    "and change them."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered the benefit, the risk, its cause and a way to reduce it, each with a clear link.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3647,
+     "w": 0.6473,
+     "h": 0.1062
+    },
+    {
+     "x": 0.092,
+     "y": 0.4743,
+     "w": 0.7009,
+     "h": 0.101
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5822,
+     "w": 0.6696,
+     "h": 0.0873
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6832,
+     "w": 0.6205,
+     "h": 0.0908
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7945,
+     "w": 0.6813,
+     "h": 0.0993
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8973,
+     "w": 0.2857,
+     "h": 0.0925
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "20 x 10 = 200",
+    "200 x 4 = 600 bits",
+    "600 / 8 = 75 bytes",
+    "with 8 bits each pixel stores more bits so",
+    "the total is more"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the right steps, changed bits into bytes correctly from your total and explained why more bits make a bigger file.",
+    "what_changed": "A calculation slip happened when you multiplied the number of pixels by the bits for each one.",
+    "hint": "Can you check your multiplication on the second line another way, such as by adding?"
+   },
+   "crop": "computer-science-3/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3479,
+     "w": 0.2411,
+     "h": 0.0755
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4791,
+     "w": 0.3179,
+     "h": 0.0775
+    },
+    {
+     "x": 0.075,
+     "y": 0.6143,
+     "w": 0.3098,
+     "h": 0.0954
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7515,
+     "w": 0.6759,
+     "h": 0.0855
+    },
+    {
+     "x": 0.083,
+     "y": 0.8946,
+     "w": 0.2562,
+     "h": 0.0636
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The parameters are cost and total. The",
+    "function gives back 24 and then the 1 is",
+    "added on so it prints 25"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You followed the program through step by step and got the printed value right.",
+    "what_changed": "The names you gave as parameters are not the parameters of this function. The arguments are not named either.",
+    "hint": "Which names sit inside the brackets on the def line, and what is put into them when the function is called?"
+   },
+   "crop": "computer-science-3/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.4488,
+     "w": 0.6643,
+     "h": 0.0963
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5943,
+     "w": 0.6821,
+     "h": 0.1045
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7541,
+     "w": 0.4179,
+     "h": 0.0963
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Yes because it is armed and the window is",
+    "open so only one is needed. If it is not",
+    "armed then it will be different"
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You gave a clear reason that uses both the armed system and the open window.",
+    "what_changed": "Your last sentence does not say exactly what the alarm does when the system is not armed.",
+    "hint": "If the system is not armed, what exactly would you hear or not hear?"
+   },
+   "crop": "computer-science-3/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4508,
+     "w": 0.7063,
+     "h": 0.0758
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6025,
+     "w": 0.6232,
+     "h": 0.0943
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7602,
+     "w": 0.5062,
+     "h": 0.0717
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "F1",
+     "F2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "output 16, step 2 runs 4 times, step 4 is",
+    "the pointy shape one"
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You got the output and the number of loops right.",
+    "what_changed": "For the shape you described how it looks instead of giving its name.",
+    "hint": "What is the proper name of the flowchart shape that asks a yes or no question?"
+   },
+   "crop": "computer-science-3/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.5058,
+     "w": 0.6589,
+     "h": 0.1109
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6928,
+     "w": 0.3259,
+     "h": 0.0947
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "G R J. there arent many ways it could be",
+    "done, just 25 different moves along the",
+    "alphabet, so someone could go through",
+    "each one till a real word pops out"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained both why the cipher is weak and how someone would use that weakness.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4351,
+     "w": 0.5964,
+     "h": 0.1043
+    },
+    {
+     "x": 0.067,
+     "y": 0.5802,
+     "w": 0.5804,
+     "h": 0.1069
+    },
+    {
+     "x": 0.075,
+     "y": 0.7354,
+     "w": 0.5482,
+     "h": 0.0941
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8728,
+     "w": 0.4902,
+     "h": 0.0865
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "M2",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "benifit - saves techers time so they can",
+    "plan lessons",
+    "risk - it could mark some pupils unfarely",
+    "becuase if the old marking was unfair the",
+    "AI lerns to do the same",
+    "reduce - train it on loads of diffrent work",
+    "from all sorts of pupils so it lerns more",
+    "kinds of answer and doesnt just know one",
+    "style"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the risk to the old marking and explained why your way of reducing it would help.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3257,
+     "w": 0.508,
+     "h": 0.0489
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4052,
+     "w": 0.1509,
+     "h": 0.0489
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4725,
+     "w": 0.533,
+     "h": 0.052
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5535,
+     "w": 0.5196,
+     "h": 0.052
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6269,
+     "w": 0.2991,
+     "h": 0.0413
+    },
+    {
+     "x": 0.0643,
+     "y": 0.708,
+     "w": 0.5312,
+     "h": 0.0398
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7798,
+     "w": 0.5027,
+     "h": 0.052
+    },
+    {
+     "x": 0.0741,
+     "y": 0.8578,
+     "w": 0.5161,
+     "h": 0.0474
+    },
+    {
+     "x": 0.1027,
+     "y": 0.9373,
+     "w": 0.0527,
+     "h": 0.0474
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "20x10=200 pixles",
+    "200x4=800 bits",
+    "800 divded by 8 = 100 bytes",
+    "it gets biger becuase every pixle has to save 8",
+    "bits not 4 so theres more bits alltogether"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step of the calculation with its unit, then linked more bits per pixel to more bits altogether.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3559,
+     "w": 0.2232,
+     "h": 0.0875
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4732,
+     "w": 0.2071,
+     "h": 0.0855
+    },
+    {
+     "x": 0.0625,
+     "y": 0.6083,
+     "w": 0.392,
+     "h": 0.1113
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7455,
+     "w": 0.6625,
+     "h": 0.1233
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8807,
+     "w": 0.5589,
+     "h": 0.1034
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It prints 25 because 4x6 is 24 then add 1. The",
+    "arguments are 4 and 6 and the parameters are",
+    "price and number. cost is the name of the function"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You clearly told the parameters apart from the arguments and showed how you got the printed value.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.4426,
+     "w": 0.658,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5738,
+     "w": 0.6375,
+     "h": 0.1332
+    },
+    {
+     "x": 0.067,
+     "y": 0.7336,
+     "w": 0.667,
+     "h": 0.1189
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it will beep. AND means the alarm has to be",
+    "switched on, which it is. then for the other part",
+    "just one way in being open will do and the window",
+    "is. switch it off (unarmed) and it stays quiet"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained both parts of the logic in your own words and covered the unarmed case.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.4262,
+     "w": 0.6259,
+     "h": 0.123
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5779,
+     "w": 0.6321,
+     "h": 0.1373
+    },
+    {
+     "x": 0.092,
+     "y": 0.7316,
+     "w": 0.6393,
+     "h": 0.1086
+    },
+    {
+     "x": 0.0911,
+     "y": 0.875,
+     "w": 0.5723,
+     "h": 0.1127
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "16, 4 times, diamond"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave all three things the question asked for, clearly and in order.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.4942,
+     "w": 0.2866,
+     "h": 0.1132
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "GRJ. Only 25 keys so you can just try all of them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You encrypted the word correctly and said both what the weakness is and how someone could use it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.4402,
+     "w": 0.7071,
+     "h": 0.1476
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "M2",
+     "line": 8
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "good: everyone gets judged the same way even late",
+    "on friday when a teacher is tired, thats better for",
+    "pupils.",
+    "bad: say the teachers used to give neat writers",
+    "more marks, the computer picks up that habit and",
+    "messy people lose out.",
+    "fix: hide the handwriting and type everything before",
+    "it learns, then it cant tell who was neat so it cant",
+    "reward it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your example about neat writers shows clearly how old marking habits could be copied, and your fix deals with exactly that.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.3211,
+     "w": 0.5188,
+     "h": 0.0719
+    },
+    {
+     "x": 0.0634,
+     "y": 0.393,
+     "w": 0.5152,
+     "h": 0.0673
+    },
+    {
+     "x": 0.0661,
+     "y": 0.474,
+     "w": 0.0607,
+     "h": 0.0627
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5505,
+     "w": 0.4786,
+     "h": 0.0657
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6269,
+     "w": 0.5375,
+     "h": 0.0719
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6988,
+     "w": 0.2357,
+     "h": 0.0612
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7661,
+     "w": 0.5437,
+     "h": 0.0673
+    },
+    {
+     "x": 0.0839,
+     "y": 0.8502,
+     "w": 0.5259,
+     "h": 0.0627
+    },
+    {
+     "x": 0.0911,
+     "y": 0.922,
+     "w": 0.0973,
+     "h": 0.0566
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "width x height = 200, times 4 = 800 bits,",
+    "divide by 8 = 100 bytes. 8 bits would make it",
+    "bigger because it is 8 bits"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step of your calculation clearly, with units.",
+    "what_changed": "In the explanation, your reason repeated the question's number instead of saying what that number changes.",
+    "hint": "What happens to the amount stored for each pixel, and so for the whole picture?"
+   },
+   "crop": "computer-science-3/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3777,
+     "w": 0.6107,
+     "h": 0.1052
+    },
+    {
+     "x": 0.0652,
+     "y": 0.5279,
+     "w": 0.6723,
+     "h": 0.1159
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7124,
+     "w": 0.3812,
+     "h": 0.0923
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the paramaters are price and numbr and the",
+    "arguements are 4 and 6. it prints out 25"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You matched the parameters and the arguments to the correct names.",
+    "what_changed": null,
+    "hint": "Could you write the steps that show how you got the printed value?"
+   },
+   "crop": "computer-science-3/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4269,
+     "w": 0.6571,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5731,
+     "w": 0.5982,
+     "h": 0.0968
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Yes. It needs the system armed OR the door",
+    "AND window, and it is armed so that is enough.",
+    "If it is not armed it can still go off"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You said clearly whether the alarm sounds.",
+    "what_changed": "The logic words changed places when you described the rule.",
+    "hint": "Looking again at the rule in the question, which parts does each logic word join?"
+   },
+   "crop": "computer-science-3/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.4209,
+     "w": 0.6732,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5692,
+     "w": 0.7027,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0821,
+     "y": 0.7233,
+     "w": 0.5598,
+     "h": 0.0968
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "output = 16",
+    "step 2 runs four times",
+    "the shape is a dimond"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered all three parts clearly, each on its own line.",
+    "what_changed": null,
+    "hint": "Could you show how the total and n change each time round the loop?"
+   },
+   "crop": "computer-science-3/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.5,
+     "w": 0.1804,
+     "h": 0.1036
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6532,
+     "w": 0.3455,
+     "h": 0.1284
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8266,
+     "w": 0.317,
+     "h": 0.1036
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "C1",
+     "C2",
+     "C3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "DOG = GRJ",
+    "its easy to brake becuase evry letter moves",
+    "the same ammount so if you work out one",
+    "letter you no the shift for all of them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how finding one letter unlocks the rest of the message.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.4134,
+     "w": 0.1455,
+     "h": 0.099
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5743,
+     "w": 0.6402,
+     "h": 0.104
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7153,
+     "w": 0.5545,
+     "h": 0.1089
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8738,
+     "w": 0.5196,
+     "h": 0.104
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 6
+    },
+    {
+     "code": "B2",
+     "line": 7
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "R2",
+     "line": 5
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "To stop problems a teacher should look over a",
+    "sample of what it marks, then mistakes get",
+    "noticed and put right before pupils see them.",
+    "The problem would be wrong marks for unusual",
+    "answers because the old homework might not",
+    "have had any like that. The good thing is",
+    "teachers get their evenings back. Also AI uses",
+    "lots of electricity."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the old homework might lead to wrong marks for some answers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3349,
+     "w": 0.5902,
+     "h": 0.0651
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4143,
+     "w": 0.5205,
+     "h": 0.0683
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5079,
+     "w": 0.5384,
+     "h": 0.0619
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5889,
+     "w": 0.583,
+     "h": 0.0651
+    },
+    {
+     "x": 0.0964,
+     "y": 0.6683,
+     "w": 0.5339,
+     "h": 0.0619
+    },
+    {
+     "x": 0.1,
+     "y": 0.7556,
+     "w": 0.4991,
+     "h": 0.0635
+    },
+    {
+     "x": 0.1009,
+     "y": 0.827,
+     "w": 0.5911,
+     "h": 0.0714
+    },
+    {
+     "x": 0.075,
+     "y": 0.9222,
+     "w": 0.2223,
+     "h": 0.0635
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "100 bytes. 8 bits means more bits for every pixel so",
+    "more data"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked more bits for every pixel to more data.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3691,
+     "w": 0.7179,
+     "h": 0.1416
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5579,
+     "w": 0.1393,
+     "h": 0.088
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "P1",
+     "P2",
+     "P3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "price and number are the parameters (the empty boxes",
+    "in the def line). 4 and 6 are the arguments that get",
+    "put in them. on the screen you see twenty five"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your picture of empty boxes that get filled shows the difference between parameters and arguments well.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.417,
+     "w": 0.7473,
+     "h": 0.1581
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5415,
+     "w": 0.717,
+     "h": 0.1383
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7055,
+     "w": 0.6366,
+     "h": 0.1482
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "yes. its armed and one of them (window) is open which",
+    "is enough for OR. not armed = no alarm"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, complete reason that uses the OR rule.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3992,
+     "w": 0.7152,
+     "h": 0.1383
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5672,
+     "w": 0.5384,
+     "h": 0.1581
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "F1",
+     "F2",
+     "F3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "step 4 is a decision box. n goes 1 3 5 7 and then 9",
+    "which stops it. step 2 happens 4 times and the total",
+    "at the end is 16. the start and end are ovals"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You tracked the values of n to show why the loop stops.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.4726,
+     "w": 0.6634,
+     "h": 0.151
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6061,
+     "w": 0.6732,
+     "h": 0.1619
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7856,
+     "w": 0.5955,
+     "h": 0.1357
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "C1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "GRJ. it is easy to break as everyone knows the shift is",
+    "always 3 in every caesar cipher so there is no key at",
+    "all"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You encrypted all three letters correctly.",
+    "what_changed": "Your reason depends on the shift being the same in all Caesar ciphers, but the shift can be changed.",
+    "hint": "If you did not know the shift, what could you do to find it?"
+   },
+   "crop": "computer-science-3/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.3885,
+     "w": 0.7366,
+     "h": 0.1871
+    },
+    {
+     "x": 0.0875,
+     "y": 0.5683,
+     "w": 0.7473,
+     "h": 0.2014
+    },
+    {
+     "x": 0.0696,
+     "y": 0.753,
+     "w": 0.0357,
+     "h": 0.1295
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1",
+     "R2",
+     "M1",
+     "M2"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 3
+    },
+    {
+     "code": "M2",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Marks come back faster so pupils get feedback",
+    "sooner. Risk: unfair marks as it copies any bias",
+    "teachers had in the old marking. Teachers check some",
+    "marks because a person can spot unfair ones and",
+    "change them."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered the benefit, the risk, its cause and the check, each with a clear link.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-3/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3626,
+     "w": 0.6304,
+     "h": 0.101
+    },
+    {
+     "x": 0.0964,
+     "y": 0.4752,
+     "w": 0.6509,
+     "h": 0.101
+    },
+    {
+     "x": 0.0795,
+     "y": 0.596,
+     "w": 0.7446,
+     "h": 0.1291
+    },
+    {
+     "x": 0.092,
+     "y": 0.7152,
+     "w": 0.6848,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8394,
+     "w": 0.1661,
+     "h": 0.0977
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": {
+  "question": "A box has a mass of 6 kg. Gravity is 10 N/kg. Find its weight.",
+  "lines": [
+   "weight = mass × gravity",
+   "= 6 × 10",
+   "= 60 N"
+  ],
+  "tips": [
+   "Start each step on a new line.",
+   "Leave a gap between numbers, so that each digit is clear.",
+   "If you make a mistake, put one line through it and write it again."
+  ],
+  "image": "tidy-example.webp"
+ }
+}

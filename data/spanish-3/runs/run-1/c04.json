@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "los sábados con Lucía juego al tenis",
+    "You cant tocar a match. that word is what",
+    "you do to a piano. a game needs jugar"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your translation is accurate and you explained the two verbs with a clear example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Tomorrow is going to be windy but sunny",
+    "too. Mañana means tomorrow so thats the",
+    "future. Today in Burgos its snowing and",
+    "really cold, I'd stay in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "T1",
+    "M1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave all the details for both days and named the word that shows the future.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza. Feet are plura"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish sentence is correct and you noticed what is different about feet.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "No I cant. I am 5 euros short. Quisiera",
+    "comprar la camisa azul. I would have to",
+    "save up."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish sentence is correct and you used the price to explain your answer.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado fui a Málaga.",
+    "Its comí because the eating already",
+    "happened."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why the verb for eating is in the past.",
+   "what_changed": "Your Spanish translation stops before the end of the English sentence.",
+   "hint": "If you read the English sentence again, is every part of it in your Spanish?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Nerea hopes to work as a nurse as she",
+    "enjoys giving people a hand. Her bro is a",
+    "20 year old who works for the fire brigade",
+    "as a fire fighter.",
+    "voy a ser médico",
+    "when you say what somebodys work is,",
+    "spanish just says the work with nothing in",
+    "front"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "V1",
+     "line": 5
+    },
+    {
+     "code": "D1",
+     "line": 5
+    },
+    {
+     "code": "R1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part in detail and explained the rule about jobs in your own words.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You understand the Spanish you read and give clear reasons for your choices.",
+  "work_on": "When you translate, check that every part of the English sentence appears in your Spanish.",
+  "pattern": null
+ }
+}

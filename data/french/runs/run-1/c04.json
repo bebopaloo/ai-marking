@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Hugo is the oldest and the writer is the",
+    "youngest because Léa is 16 and the writer",
+    "is 13."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You identified the youngest person and gave ages as evidence.",
+   "what_changed": "The name in your first statement does not fit the ages you give afterwards.",
+   "hint": "Whose age in your explanation is the biggest, and does your first line match it?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous avons un prof de maths",
+    "strict."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your verb matches 'nous' and your adjective follows the noun.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je suis allé au cinéma samedi.",
+    "aller goes with etre in the perfect tense."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "P1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right helping verb and explained your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "They already went to Spain. je suis allé is",
+    "past tense and je vais aller is future."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You linked each verb to past or future.",
+   "what_changed": "The question asks about two countries, and your answer only deals with one of them.",
+   "hint": "Which part of the question have you not yet answered?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "J'aime le chocolat parce que c'est sucré. Je",
+    "n'aime pas le poisson."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "F1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote both the liking and the disliking with a reason where it was needed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Je joue au football le samedi.",
+    "J'ai regardé un film le week-end dernier.",
+    "Je vais visiter ma grandmère demain.",
+    "The last one uses je vais and the infinitive",
+    "visiter so it is going to happen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N1",
+    "N2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 3
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "N2",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used all three tenses well and named the parts of the near future.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your French verbs are accurate across the present, perfect and near future.",
+  "work_on": "Check that you answer every part of a question and that names match your evidence. Forming letters more clearly will help too.",
+  "pattern": null
+ }
+}

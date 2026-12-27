@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "20x10=200 pixles",
+    "200x4=800 bits",
+    "800 divded by 8 = 100 bytes",
+    "it gets biger becuase every pixle has to save 8",
+    "bits not 4 so theres more bits alltogether"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each step of the calculation with its unit, then linked more bits per pixel to more bits altogether.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints 25 because 4x6 is 24 then add 1. The",
+    "arguments are 4 and 6 and the parameters are",
+    "price and number. cost is the name of the function"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You clearly told the parameters apart from the arguments and showed how you got the printed value.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "it will beep. AND means the alarm has to be",
+    "switched on, which it is. then for the other part",
+    "just one way in being open will do and the window",
+    "is. switch it off (unarmed) and it stays quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both parts of the logic in your own words and covered the unarmed case.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "16, 4 times, diamond"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave all three things the question asked for, clearly and in order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "GRJ. Only 25 keys so you can just try all of them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You encrypted the word correctly and said both what the weakness is and how someone could use it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "good: everyone gets judged the same way even late",
+    "on friday when a teacher is tired, thats better for",
+    "pupils.",
+    "bad: say the teachers used to give neat writers",
+    "more marks, the computer picks up that habit and",
+    "messy people lose out.",
+    "fix: hide the handwriting and type everything before",
+    "it learns, then it cant tell who was neat so it cant",
+    "reward it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "M2",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your example about neat writers shows clearly how old marking habits could be copied, and your fix deals with exactly that.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You answer every part of each question and explain your reasons clearly, with good examples.",
+  "work_on": "Practise checking your spelling of technical words when you read your work back.",
+  "pattern": null
+ }
+}

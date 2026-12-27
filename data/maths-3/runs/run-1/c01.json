@@ -1,0 +1,173 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "2p² means (2 x -3)² = (-6)² = 36",
+    "36 + 20 = 56",
+    "positive because minus times minus is plus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained clearly that a minus times a minus gives a plus.",
+   "what_changed": "In your first line, the 2 went inside the bracket and was squared too.",
+   "hint": "In 2p², which part does the small 2 belong to?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "3x(2x - 5)",
+    "3x because 3 and x go into both terms"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You factorised fully and said why 3x comes outside the bracket.",
+   "what_changed": "You explained your choice of factor, but the question also asks how to check the answer.",
+   "hint": "What could you do to your bracket answer to see if you get back to where you started?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "split 84 into 7 groups of 12, juniors",
+    "get 3 groups so thats 36. halve it and",
+    "halve it again for the girls = 9. boys",
+    "are three quarters so 3 x 9 = 27"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step and labelled the girls and the boys clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "first I pretend its = so 5 - 2x = 11, x",
+    "= -3. then test -4 which gives 13, thats",
+    "bigger than 11 so the answers are",
+    "everything below -3, x<-3. -3 itself",
+    "only makes exactly 11 and we need",
+    "more than 11"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You tested a value to find which side works, and explained why the edge value does not.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "-4 -4 -1 0 3 5 8",
+    "meidan = 0",
+    "range = 8 - -4 = 12",
+    "the mode is the lowist temprature so",
+    "its not typicle"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You put the numbers in order first and showed how you found the range.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "18 ÷ 1.5 = 13 km/h",
+    "18 ÷ 15 = 1.2 = 72 min",
+    "home at 12:17",
+    "faster on the way home, no reason",
+    "needed its obvious"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "M1",
+    "M2",
+    "A2",
+    "A3"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You turned the time for the journey home into minutes and found the arrival time.",
+   "what_changed": "The division in your first line went wrong, and the last part has no comparison of numbers.",
+   "hint": "Can you check your first division by multiplying back?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed clear working, and your work on fractions, inequalities and averages was strong.",
+  "work_on": "Practise what a power applies to. When a question asks you to explain, answer every part and use numbers to compare.",
+  "pattern": null
+ }
+}

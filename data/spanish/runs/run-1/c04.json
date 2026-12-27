@@ -1,0 +1,169 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Vivo en un pueblo pequeño."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You got 'I live' right and wrote the first part accurately.",
+   "what_changed": "Your answer stops before the part of the sentence about your cousin.",
+   "hint": "Which part of the English sentence have you not yet written in Spanish?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Me levanto a las siete y mi hermana me",
+    "levanto a las ocho."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote 'I get up' correctly and gave both times well.",
+   "what_changed": "When you moved on to your sister, the pronoun and verb stayed in the 'I' form.",
+   "hint": "Who is getting up in the second half, and how does that change the little word and the verb ending?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ayer jugué al tenis.",
+    "Mis amigos jugaron al fútbol."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the past tense correctly for yourself and for your friends.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Past: Luis. Usual: Ana.",
+    "Comí is the past tense of comer."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both speakers and gave a clear reason that names the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "En verano vamos a viajar a España."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You built the near future correctly, with all of its parts.",
+   "what_changed": "Your answer stops before the reason that the question asks you to give.",
+   "hint": "Have you answered the 'why' part of the question?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "She flew to Italy last year. She will go to",
+    "France on the train this year because the",
+    "train is cheaper. The verb is voy a and",
+    "then an infinitive (ir) so it is the future."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every detail and explained clearly how the future is formed.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You understand past and future forms well and explain them clearly in English.",
+  "work_on": "Check that every part of an English sentence is in your Spanish. Think about who is doing each action before you choose the verb.",
+  "pattern": null
+ }
+}

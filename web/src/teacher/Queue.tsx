@@ -1,10 +1,11 @@
 import { keyOf } from '../shared/model';
-import { useStore } from '../shared/store';
-import { answerName, count, handBackHref, reviewHref, useShowCurrent } from './common';
+import { checkHref } from '../shared/route';
+import { useHomework } from '../shared/store';
+import { answerName, count, useShowCurrent } from './common';
 
 /** Everything that the teacher checks before the release. `current` is a pupil id, or a pupil id and a question id. */
 export function Queue({ current }: { current: string }) {
-  const { model } = useStore();
+  const { model } = useHomework();
   const queue = useShowCurrent(current);
   const extra = model.sample.length - model.baseSample.length;
   const papers = model.suggestedHandBacks;
@@ -13,13 +14,13 @@ export function Queue({ current }: { current: string }) {
     <nav aria-label="Answers to check" className="t-queue" ref={queue}>
       {papers.length > 0 && (
         <div>
-          <h2 className="t-small">Too messy, {papers.length - model.openHandBacks.length} of {papers.length}</h2>
+          <h2 className="t-small">Too untidy, {papers.length - model.openHandBacks.length} of {papers.length}</h2>
           <ul>
             {papers.map(({ pupil }) => {
-              const choice = model.session.handBacks[pupil.id];
+              const choice = model.choice(pupil.id);
               return (
                 <li key={pupil.id}>
-                  <a href={handBackHref(pupil.id)} aria-current={pupil.id === current ? 'true' : undefined}>
+                  <a href={checkHref(model.name, pupil.id)} aria-current={pupil.id === current ? 'true' : undefined}>
                     {pupil.name}
                     <span className="muted">{choice === 'rewrite' ? 'Done: write it again' : choice === 'mark' ? 'Done: mark it' : 'To check'}</span>
                   </a>
@@ -37,7 +38,7 @@ export function Queue({ current }: { current: string }) {
               const k = keyOf(a.pupil_id, a.question_id);
               return (
                 <li key={k}>
-                  <a href={reviewHref(a)} aria-current={k === current ? 'true' : undefined}>
+                  <a href={checkHref(model.name, a.pupil_id, a.question_id)} aria-current={k === current ? 'true' : undefined}>
                     {answerName(model, a)}
                     <span className="muted">{model.isDecided(a) ? `Done: ${model.marks(a)} of ${model.question(a.question_id).marks}` : 'To check'}</span>
                   </a>

@@ -18,7 +18,8 @@ from pathlib import Path
 
 from markdown_it import MarkdownIt
 
-ROOT = Path(__file__).resolve().parents[2]
+from marking.contracts import ROOT
+
 SOURCE = ROOT / "docs" / "whitepaper.md"
 OUT = ROOT / "web" / "public"
 FONTS = ROOT / "web" / "node_modules" / "@fontsource"
@@ -49,35 +50,38 @@ class Node:
         return " ".join(self.lines)
 
 
-# The drawing of the diagram. It runs from top to bottom so that it stays readable on a phone.
+# The drawing of the diagram: the marking on the left, the patterns on the right. It is readable on a phone.
 NODES = {
-    "A": Node(("Invented class",), 125, 6, 160),
-    "B": Node(("Page images",), 125, 76, 160),
-    "T": Node(("Tidiness check",), 125, 146, 160),
-    "R": Node(("Ask for a", "tidier copy"), 305, 137, 102),
-    "C": Node(("Marking run 1",), 62, 220, 116),
-    "D": Node(("Marking run 2",), 188, 220, 116),
-    "E": Node(("Compare and flag",), 125, 296, 160),
-    "F": Node(("Teacher checks", "flags and sample"), 125, 368, 170),
-    "G": Node(("Release",), 125, 458, 160),
-    "H": Node(("Pupil: hint and", "similar question"), 125, 528, 170),
-    "K": Node(("Answer key",), 305, 296, 102),
-    "M": Node(("Evaluation", "only"), 305, 380, 102),
+    "A": Node(("Homework pages",), 90, 6, 150),
+    "B": Node(("Tidiness check",), 90, 78, 150),
+    "R": Node(("Ask for a", "tidier copy"), 270, 69, 150),
+    "C": Node(("Claude marks", "with the scheme"), 90, 158, 150),
+    "F": Node(("Teacher checks", "flags and sample"), 90, 254, 150),
+    "G": Node(("Release",), 90, 354, 150),
+    "H": Node(("Pupil: feedback", "and a next step"), 90, 440, 150),
+    "P": Node(("Claude proposes", "habits"), 270, 158, 150),
+    "N": Node(("Claude counts them", "in the class"), 270, 254, 150),
+    "D": Node(("Code compares", "with the class"), 270, 347, 150),
+    "S": Node(("Teacher shares", "a pattern"), 270, 440, 150),
+    "K": Node(("Answer key",), 90, 544, 150),
+    "M": Node(("Evaluation", "only"), 270, 535, 150),
 }
 # (from, to, dotted) and the line that the edge follows.
 EDGES = {
-    ("A", "B", False): "M125 48 V74",
-    ("B", "T", False): "M125 118 V144",
-    ("T", "R", False): "M205 167 H252",
-    ("T", "C", False): "M125 188 V204 H62 V218",
-    ("T", "D", False): "M125 188 V204 H188 V218",
-    ("C", "E", False): "M62 262 V280 H125 V294",
-    ("D", "E", False): "M188 262 V280 H125 V294",
-    ("E", "F", False): "M125 338 V366",
-    ("F", "G", False): "M125 428 V456",
-    ("G", "H", False): "M125 500 V526",
-    ("K", "M", True): "M305 338 V378",
-    ("E", "M", True): "M205 317 H232 V410 H252",
+    ("A", "B", False): "M90 48 V76",
+    ("B", "R", False): "M165 99 H193",
+    ("B", "C", False): "M90 120 V156",
+    ("C", "F", False): "M90 218 V252",
+    ("F", "G", False): "M90 314 V352",
+    ("G", "H", False): "M90 396 V438",
+    ("C", "P", False): "M165 188 H193",
+    ("P", "N", False): "M270 218 V252",
+    ("N", "D", False): "M270 314 V345",
+    ("D", "S", False): "M270 407 V438",
+    ("S", "H", False): "M195 470 H167",
+    ("K", "M", True): "M165 565 H193",
+    ("C", "M", True): "M15 188 H6 V608 H270 V597",
+    ("D", "M", True): "M345 377 H354 V565 H347",
 }
 
 
@@ -126,14 +130,14 @@ def diagram(source: str) -> str:
         f"{drawn[a]} leads to {drawn[b]}{' (evaluation only)' if dotted else ''}" for a, b, dotted in EDGES
     )
     return (
-        '<figure class="diagram"><svg viewBox="0 0 360 590" role="img" '
+        '<figure class="diagram"><svg viewBox="0 0 360 616" role="img" '
         'aria-labelledby="flow-title flow-desc">'
         '<title id="flow-title">How a piece of homework moves through the prototype</title>'
         f'<desc id="flow-desc">{html.escape(steps)}.</desc>'
         '<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" '
         'markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 Z"/></marker></defs>'
         f"{paths}{''.join(boxes)}</svg>"
-        "<figcaption>Solid lines show the marking. "
+        "<figcaption>Solid lines show the solution. "
         "Dotted lines show the evaluation only.</figcaption></figure>"
     )
 

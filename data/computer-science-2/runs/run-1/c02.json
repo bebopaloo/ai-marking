@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "109 + 53 = 162",
+    "162 in binary is 10100010",
+    "10 lots of 16 and 2 left so A2",
+    "one hex letter does the job of 4 bits so",
+    "humans have way less to type"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": false,
+   "method_note": "Changed both numbers to denary, added them, then changed the total to binary and to hexadecimal by counting lots of 16. The method is valid and complete.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your check through ordinary numbers works well, and you explained what one hex character stands for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Fail",
+    "50 isnt more than 50",
+    "if score >= 50:"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a short, exact reason and a new line that works.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "fish",
+    "4",
+    "starts at 0"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both outputs in order and the key fact about where counting begins.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "binary search",
+    "linear search",
+    "it needs to be sorted because it splits the",
+    "list in half"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named both searches correctly.",
+   "what_changed": "Your explanation says what the search does to the list, but not yet why the order matters for that.",
+   "hint": "After the list is split, how does the search decide what to do next?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "the arithmatic logic unit does the sums",
+    "and the control unit sends signals. higher",
+    "clock speed means more fetch exicute",
+    "cycles every second"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both parts and linked clock speed to the number of cycles each second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "password: computer misuse act, not",
+    "allowed in there",
+    "game: copyright, no permission from the",
+    "maker",
+    "school: keep data secure, keep it",
+    "accurate"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the right law for each act, gave a reason for each, and gave two different rules for the school.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You answer briefly and accurately, especially on binary, Python and the law.",
+  "work_on": "In explanations, say why something happens as well as what happens, and leave more space between letters and digits.",
+  "pattern": null
+ }
+}

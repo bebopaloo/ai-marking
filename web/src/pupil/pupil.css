@@ -1,17 +1,10 @@
-.pupil-view-as { gap: 8px; }
-.pupil-view-as select { min-height: 44px; max-width: 100%; padding: 0 8px; border: 1px solid var(--cover); border-radius: 8px; background: var(--white); }
-.pupil-view-as label { gap: 8px; }
-.pupil-waiting { padding: clamp(16px, 6vw, 72px); }
-.pupil-waiting .card { max-width: 560px; align-items: flex-start; font-size: 18px; }
-.pupil-waiting .btn { padding-block: 8px; text-align: center; }
-
 .pupil-banner { background: var(--cover); color: var(--white); border-radius: 10px; padding: 26px 28px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; font-size: 18px; }
 .pupil-total .display { display: block; font-size: 60px; line-height: 1; }
 .pupil-summary { flex: 1 1 260px; }
 .pupil-summary h1 { font-size: 28px; margin-bottom: 8px; }
 .pupil-summary p + p { margin-top: 6px; }
 
-.pupil-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(56px, 1fr)); gap: 8px; }
+.pupil-strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
 .pupil-strip a { min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid var(--line-strong); border-radius: 8px; color: var(--ink); text-decoration: none; }
 .pupil-strip a.full { background: var(--tint); }
 .pupil-strip a.lost { background: var(--pen-pale); border: 2px dashed var(--pen); }
@@ -35,6 +28,10 @@
 .pupil-half h2 { margin-bottom: 8px; }
 .pupil-item { padding: 14px 0; border-top: 1px solid var(--line-strong); }
 .pupil-item.stack { gap: 8px; }
-.pupil-item ul { margin: 0; padding: 0; list-style: none; }
+ul.pupil-item { margin: 0; padding-left: 0; list-style: none; }
 .pupil-item li a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 0; color: var(--ink); text-decoration: none; }
 .pupil-item li a strong { color: var(--cover); flex: none; text-decoration: underline; }
+.pupil-homework { margin-bottom: 6px; }
+.pupil-subjects { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 14px; }
+.pupil-subjects h3 { font-size: 19px; } .pupil-subjects a { color: var(--cover); } .pupil-subjects .stack { gap: 8px; }
+.pupil-bar { display: block; height: 10px; border-radius: 3px; background: #dbe1f0; overflow: hidden; } .pupil-bar span { display: block; height: 100%; background: var(--cover); }

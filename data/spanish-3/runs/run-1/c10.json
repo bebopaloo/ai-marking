@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Los sábados juego tenis con Lucía Tocar is for",
+    "instruments."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish sentence is accurate and your point about tocar is clear.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "today burgos is sunny with wind and tomorrow is",
+    "snow and very cold. its the future."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You found the town and recognised several of the weather words.",
+   "what_changed": "The weather details became attached to the wrong days.",
+   "hint": "Which Spanish words show where the part about today ends and the part about the next day begins?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza.",
+    "Its duelen becuase there is two feet so its more",
+    "then one thing"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly that the verb changes because there is more than one thing.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Quiero comprar la camisa azul. Yes I can, veinticinco",
+    "is 15 so I get 5 back."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "Your Spanish sentence about the blue shirt is correct.",
+   "what_changed": "The change is where you worked out what the price on the label means.",
+   "hint": "Can you break the long number word into smaller number words that you know?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado voy a Málaga y como paella. You would",
+    "use comí if it was going to happen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote the day, the place and the food correctly.",
+   "what_changed": "The verbs in your sentence are not in the time that the English sentence describes.",
+   "hint": "When do the events in the English sentence take place, and what does that do to each verb?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "She wants to be a nurse, she likes helping people.",
+    "Brother is 20, firefighter.",
+    "Voy a ser médico. You dont need it because thats",
+    "just how that sort of word goes."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "V1",
+    "D1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "V1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You understood the whole message and wrote the Spanish sentence accurately.",
+   "what_changed": "Your explanation does not say what is special about this kind of word.",
+   "hint": "What sort of thing is the word after the verb describing?"
+  }
+ ],
+ "summary": {
+  "did_well": "You can build several Spanish sentences accurately, and you understood Nerea's message well.",
+  "work_on": "Practise telling apart past, present and future, and make your explanations name the exact clue or rule.",
+  "pattern": {
+   "text": "Explanations about time or grammar do not give the correct clue or rule.",
+   "question_ids": [
+    "q2",
+    "q5",
+    "q6"
+   ]
+  }
+ }
+}

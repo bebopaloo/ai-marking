@@ -1,0 +1,5122 @@
+{
+ "assignment": {
+  "id": "ten-physics-3",
+  "title": "Homework 3: Physics round-up",
+  "class_name": "9T Physics",
+  "teacher": "Mr Cole",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Scrapyard electromagnet",
+    "text": "A scrapyard crane has an electromagnet with an iron core. Give two ways to make this electromagnet stronger. Then explain why the crane uses an electromagnet and not a permanent magnet.",
+    "topic": "magnets and electromagnets",
+    "marks": 3,
+    "answer": "Increase the current; add more turns to the coil. An electromagnet can be switched off, so it can drop the scrap.",
+    "worked": [
+     "A bigger current gives a stronger magnetic field.",
+     "More turns on the coil also give a stronger field.",
+     "Switching off the current removes the magnetism, so the scrap falls. A permanent magnet cannot be switched off."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Increase the current, or use a higher voltage (potential difference). 'More electricity', 'more power' or 'a bigger battery' is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "More turns (loops) on the coil, or wind the wire round the core more times. 'A bigger coil', 'more wire', 'longer wire' or 'thicker wire' is not enough. A second or bigger core earns nothing."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "The electromagnet can be switched off, so that it lets go of (drops, releases) the scrap. Both ideas are needed. 'You can control it' or 'you can turn it on and off' with nothing about letting go is not enough. 'It is stronger' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "An electromagnet is switched off. Does its iron core stay a strong magnet: yes or no?",
+     "accepted": [
+      "no"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Echo from wall",
+    "text": "Priya stands 255 m from a tall wall and claps once. She hears the echo 1.5 s later. Calculate the speed of sound, with its unit. Explain why the distance in your calculation is not 255 m.",
+    "topic": "sound and echoes",
+    "marks": 3,
+    "answer": "Distance = 2 x 255 = 510 m, because the sound goes to the wall and back. Speed = 510 / 1.5 = 340 m/s.",
+    "worked": [
+     "The sound travels to the wall and then back to Priya.",
+     "Distance = 2 x 255 = 510 m.",
+     "Speed = distance / time = 510 / 1.5 = 340 m/s."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Doubles the distance (2 x 255 or 510), or halves the time (0.75 s). This can be seen anywhere in the working."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "340 m/s (metres per second). The number and the unit are both needed. No follow through: 170 m/s does not earn it."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "The sound travels to the wall AND back (there and back, both ways, twice the distance to the wall). 'Because it is an echo', 'the sound bounces' or 'it hits the wall' with no journey back is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A sound goes to a cliff 100 m away and back. How many metres does it travel in total?",
+     "accepted": [
+      "200",
+      "200 m",
+      "two hundred"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Lifting motor",
+    "text": "A motor lifts a box that weighs 200 N straight up through 3 m. This takes 5 s. Calculate the work done on the box, and then the power of the motor. Give the unit of each answer.",
+    "topic": "work and power",
+    "marks": 3,
+    "answer": "Work = 200 x 3 = 600 J. Power = 600 / 5 = 120 W.",
+    "worked": [
+     "Work done = force x distance = 200 x 3 = 600 J.",
+     "Power = work done / time = 600 / 5 = 120 W."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Work done = force x distance, shown as 200 x 3 (a copied or arithmetic error later does not lose this). A correct work answer of 600 also earns it."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Work done = 600 J (joules or Nm). The number and the unit are both needed."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Power = 120 W (watts or J/s), number and unit. Follow through: the pupil's own wrong work value divided by 5, correct and with W or J/s, also earns this mark."
+     }
+    ],
+    "practice": {
+     "text": "A force of 10 N moves a box 4 m. How many joules of work are done?",
+     "accepted": [
+      "40",
+      "40 J",
+      "forty"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Density and particles",
+    "text": "A piece of metal has a mass of 54 g and a volume of 20 cm³. Calculate its density, with the unit. Then use particles to explain why a gas can be squashed but a solid cannot.",
+    "topic": "states of matter and density",
+    "marks": 3,
+    "answer": "Density = 54 / 20 = 2.7 g/cm³. Gas particles are far apart so can be pushed closer; solid particles are already touching.",
+    "worked": [
+     "Density = mass / volume = 54 / 20 = 2.7 g/cm³.",
+     "In a gas the particles are far apart, so there is space to push them closer.",
+     "In a solid the particles already touch, so they cannot move closer."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "2.7 g/cm³ (grams per cubic centimetre). The number and the unit are both needed. g/cm, g/cm² or no unit is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Gas: the particles are far apart (spread out, big gaps between them), so they can be pushed closer. The answer must be about particles (molecules, atoms). 'A gas has more space' or 'gas particles move around' is not enough."
+     },
+     {
+      "code": "R2",
+      "marks": 1,
+      "text": "Solid: the particles are already touching or packed closely together, so they cannot be pushed closer. 'A solid is hard', 'dense', 'strong' or 'the particles cannot move' or 'have strong bonds' alone is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A block has a mass of 30 g and a volume of 10 cm³. What is its density in g/cm³?",
+     "accepted": [
+      "3",
+      "3 g/cm³",
+      "3 g/cm3",
+      "three"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Summer in England",
+    "text": "Explain why England is warmer in June than in December. Then say how long the Earth takes to orbit the Sun once, and how long it takes to spin once on its axis.",
+    "topic": "the Solar System and seasons",
+    "marks": 3,
+    "answer": "In June England is tilted towards the Sun, so sunlight is more direct and days are longer. Orbit: 1 year. Spin: 1 day.",
+    "worked": [
+     "The Earth's axis is tilted.",
+     "In June the northern hemisphere leans towards the Sun.",
+     "Sunlight hits England more directly and the days are longer, so it gets warmer.",
+     "One orbit takes 1 year (365 days). One spin takes 1 day (24 hours)."
+    ],
+    "scheme": [
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "In June England (the northern hemisphere, our half) is tilted towards the Sun. 'The Earth is tilted' with no direction is not enough. Not given if the answer says that being nearer to the Sun makes June warmer."
+     },
+     {
+      "code": "R2",
+      "marks": 1,
+      "text": "So the sunlight is more direct (hits at a steeper angle, is spread over a smaller area), or the days are longer / there are more hours of sunlight. 'More sun', 'more heat' or 'stronger sun' alone is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "BOTH times correct: orbit 1 year (365 or 365.25 days, 12 months) and spin 1 day (24 hours)."
+     }
+    ],
+    "practice": {
+     "text": "About how many hours does the Earth take to spin once on its axis?",
+     "accepted": [
+      "24",
+      "24 hours",
+      "twenty four",
+      "twenty-four"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Wind or gas",
+    "text": "A village must choose wind turbines or a gas power station. Say which uses a renewable resource, and what renewable means. Give one way that wind is better than gas for the climate, and explain why this matters. Give one disadvantage of wind, and explain what it means for the village.",
+    "topic": "energy resources",
+    "marks": 6,
+    "answer": "Wind is renewable: it will not run out. It gives out no carbon dioxide, which causes global warming. The wind does not always blow, so the village may have no electricity then.",
+    "worked": [
+     "Wind is the renewable resource.",
+     "Renewable means it will not run out, because it is replaced as fast as it is used.",
+     "Wind turbines release no carbon dioxide when they generate electricity.",
+     "Carbon dioxide is a greenhouse gas that causes global warming.",
+     "The wind does not always blow.",
+     "So at calm times the village may not have enough electricity."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Wind is the renewable one."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Renewable means it will not run out, or it is replaced as fast as it is used. 'Can be used again', 'reusable', 'recyclable', 'natural' or 'clean' is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Wind gives out no (or much less) carbon dioxide or greenhouse gas when making electricity. 'No pollution', 'no fumes', 'eco friendly' or 'better for the environment' is not enough. Carbon monoxide is wrong."
+     },
+     {
+      "code": "R2",
+      "marks": 1,
+      "text": "Carbon dioxide or greenhouse gases cause global warming / climate change (or trap heat in the atmosphere). The answer must name the gas or greenhouse gases and link to this. 'Pollution causes global warming' or harm to the ozone layer is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "A real disadvantage of wind: the wind does not always blow (unreliable, depends on the weather), or noise, spoils the view, harms birds, needs a lot of land, costs a lot to build. 'It is not as good' is not enough."
+     },
+     {
+      "code": "R3",
+      "marks": 1,
+      "text": "A matching effect on the village: e.g. no (or not enough) electricity on calm days; noise disturbs people who live there; the view is spoilt for people or visitors; the village has to pay more. Restating the disadvantage with no effect is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Is natural gas a renewable resource: yes or no?",
+     "accepted": [
+      "no"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "You explain reasons well, especially for particles, the seasons and the choice between wind and gas.",
+    "work_on": "Check your divisions, show your working in calculations and think carefully about what happens when a current is switched off.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "Your calculations are clearly set out, and your explanations of echoes, particles and summer are detailed.",
+    "work_on": "When a question asks you to explain, say exactly what happens and why, rather than saying something is better or important.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "Your answers to the first five questions are clear and complete, with good explanations in your own words.",
+    "work_on": "Have a go at the longer question, taking one part of it at a time.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You explain causes and effects clearly, for example with echoes, particles and wind power.",
+    "work_on": "Check the result of each calculation, and check that you have answered every part of a question.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You explain cause and effect well, especially for electromagnets, particles and energy resources.",
+    "work_on": "Practise picturing what happens before choosing a calculation, and check that the unit matches the quantity.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You explain ideas well, especially particles, the tilt of the Earth and the effects of using wind or gas.",
+    "work_on": "Check that you have answered every part of a question, and check which way round things go in explanations and calculations.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You explain ideas clearly in your own words, especially about magnets, seasons and energy.",
+    "work_on": "Practise choosing the formula for a calculation and checking it against the unit. Also practise describing how particles are arranged in each state.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "Your explanations of echoes, seasons and wind power are clear and complete.",
+    "work_on": "Practise naming the exact thing you would change and the exact result, instead of a general phrase.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You answer every part of each question and link causes to effects clearly.",
+    "work_on": "Practise writing out the steps of your calculations so that others can follow them.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You give complete answers with clear reasons, neat calculation steps and units.",
+    "work_on": "Practise the spelling of science words such as the names of units and particles.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You reason through calculations step by step and explain causes clearly.",
+    "work_on": "Practise describing how particles are arranged, and check that you have answered every part of a question.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You explain reasons well, such as the journey of an echo, the spacing of particles and what calm weather means for a village.",
+    "work_on": "Practise naming units with their proper names, and check the science facts about carbon dioxide and how the Earth moves.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Turn up the current and add more",
+    "turns to the coil. It is used because",
+    "you can switch it off and then it picks",
+    "up the scrap."
+   ],
+   "theme": "swap",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You gave two clear ways to make the electromagnet stronger.",
+    "what_changed": "In your explanation, what happens at switch-off is the wrong way round.",
+    "hint": "What happens to the magnetism when the current stops flowing?"
+   },
+   "crop": "physics-3/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3611,
+     "w": 0.6188,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5112,
+     "w": 0.633,
+     "h": 0.0872
+    },
+    {
+     "x": 0.0714,
+     "y": 0.6592,
+     "w": 0.6652,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8073,
+     "w": 0.2321,
+     "h": 0.1116
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "510 / 1.5 = 340 m/s",
+    "there and back"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the full journey of the sound and gave the speed with its unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.3651,
+     "w": 0.3732,
+     "h": 0.0791
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5091,
+     "w": 0.2589,
+     "h": 0.0872
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 J",
+    "120 W"
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Both of your answers are right and each has its unit.",
+    "what_changed": null,
+    "hint": "Which formulas and numbers could you write down to show how you got each answer?"
+   },
+   "crop": "physics-3/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3712,
+     "w": 0.1009,
+     "h": 0.069
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5152,
+     "w": 0.1161,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "54 ÷ 20 = 2.07 g/cm3",
+    "Gas particles are spread far apart",
+    "so can be pushed closer. Solid",
+    "particles are already touching."
+   ],
+   "theme": "slip",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly how the spacing of particles differs in a gas and a solid.",
+    "what_changed": "The method for density is right, but the result of the division went wrong.",
+    "hint": "If you multiply your density by the volume, do you get back the mass in the question?"
+   },
+   "crop": "physics-3/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.4282,
+     "w": 0.3625,
+     "h": 0.1139
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5644,
+     "w": 0.583,
+     "h": 0.1213
+    },
+    {
+     "x": 0.067,
+     "y": 0.7129,
+     "w": 0.5223,
+     "h": 0.1238
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8515,
+     "w": 0.5018,
+     "h": 0.1262
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "we tilt towards the sun in june so",
+    "longer days.",
+    "orbit 1 year spin 1 day"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the tilt in June to longer days and gave both times.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.4381,
+     "w": 0.5955,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0964,
+     "y": 0.6188,
+     "w": 0.2134,
+     "h": 0.1361
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8144,
+     "w": 0.4027,
+     "h": 0.1287
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "R3",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "The wind turbins are renewable which",
+    "means it will never run out.",
+    "They dont make carben dioxide, this",
+    "matters becuase carben dioxide makes",
+    "globel warming.",
+    "A bad thing is they are noisey so",
+    "peple in the villige might not be able",
+    "to sleep."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part and explained how noise could affect people in the village.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.3627,
+     "w": 0.5312,
+     "h": 0.0582
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4448,
+     "w": 0.4161,
+     "h": 0.0537
+    },
+    {
+     "x": 0.1,
+     "y": 0.5284,
+     "w": 0.5098,
+     "h": 0.0657
+    },
+    {
+     "x": 0.1,
+     "y": 0.606,
+     "w": 0.5616,
+     "h": 0.0537
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6836,
+     "w": 0.2393,
+     "h": 0.0687
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7627,
+     "w": 0.4946,
+     "h": 0.0672
+    },
+    {
+     "x": 0.083,
+     "y": 0.8343,
+     "w": 0.5652,
+     "h": 0.0761
+    },
+    {
+     "x": 0.0982,
+     "y": 0.9239,
+     "w": 0.1286,
+     "h": 0.0627
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Increase the current. Put more turns on",
+    "the coil. The crane uses an electromagnet",
+    "and not a permanent one because it is",
+    "better for the job in a scrapyard."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clear ways to make the electromagnet stronger.",
+    "what_changed": "The last sentence says the electromagnet is better, but does not say what makes it better.",
+    "hint": "What does the crane need to do once it has moved the metal to the right place?"
+   },
+   "crop": "physics-3/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3714,
+     "w": 0.7241,
+     "h": 0.1582
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5319,
+     "w": 0.7054,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6835,
+     "w": 0.6116,
+     "h": 0.1231
+    },
+    {
+     "x": 0.0875,
+     "y": 0.811,
+     "w": 0.5777,
+     "h": 0.1758
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "half of 1.5 is 0.75 so thats how long to",
+    "get to the wall.",
+    "255 ÷ 0.75 = 340 m/s",
+    "you cant use 255 with the whole 1.5 s as",
+    "that time is for the trip there and the trip",
+    "home"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You matched the time to the one-way journey and explained why very clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3063,
+     "w": 0.6625,
+     "h": 0.1039
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4261,
+     "w": 0.2616,
+     "h": 0.0827
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5282,
+     "w": 0.3652,
+     "h": 0.0986
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6549,
+     "w": 0.7089,
+     "h": 0.0951
+    },
+    {
+     "x": 0.0866,
+     "y": 0.757,
+     "w": 0.7161,
+     "h": 0.1109
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8926,
+     "w": 0.083,
+     "h": 0.081
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "work = 200 x 3 = 600 jouls",
+    "powr = 600 / 5 = 120 wats"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out both calculations step by step and gave a unit for each.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.367,
+     "w": 0.4339,
+     "h": 0.1516
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5363,
+     "w": 0.4107,
+     "h": 0.1275
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "54 ÷ 20 = 2.7 grams per cubic centimeter",
+    "in a gass the partacles have big gaps so",
+    "you can push them together. in a solid",
+    "they are tighly packed so there is no room"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your density working and used particles to compare a gas with a solid.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4351,
+     "w": 0.6125,
+     "h": 0.1221
+    },
+    {
+     "x": 0.0964,
+     "y": 0.5827,
+     "w": 0.5848,
+     "h": 0.1298
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7048,
+     "w": 0.5563,
+     "h": 0.1298
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8499,
+     "w": 0.6223,
+     "h": 0.1349
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In summer England is on the side that is",
+    "angled at the Sun, so the rays come down",
+    "steeper and dont get spread over as much",
+    "ground.",
+    "One lap of the sun = a year, one turn = a",
+    "day."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how the angle of the rays changes how much ground they spread over.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3472,
+     "w": 0.5652,
+     "h": 0.1247
+    },
+    {
+     "x": 0.0964,
+     "y": 0.4595,
+     "w": 0.5759,
+     "h": 0.0936
+    },
+    {
+     "x": 0.075,
+     "y": 0.5551,
+     "w": 0.5813,
+     "h": 0.0977
+    },
+    {
+     "x": 0.0804,
+     "y": 0.6861,
+     "w": 0.1036,
+     "h": 0.079
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7879,
+     "w": 0.5955,
+     "h": 0.1019
+    },
+    {
+     "x": 0.1,
+     "y": 0.8898,
+     "w": 0.0598,
+     "h": 0.0894
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Wind is renewable and that means it wont",
+    "run out. It is better because it makes no",
+    "carbon dioxide and that is really",
+    "important for our planet. A disadvantage",
+    "is that they are noisy."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what renewable means and gave a real drawback of wind turbines.",
+    "what_changed": "Two points are stated without their effects: why the gas matters, and what the drawback means for the village.",
+    "hint": "What does carbon dioxide do to the Earth, and who in the village would be bothered by your drawback?"
+   },
+   "crop": "physics-3/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.4132,
+     "w": 0.6696,
+     "h": 0.0826
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5405,
+     "w": 0.6955,
+     "h": 0.0826
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6446,
+     "w": 0.5545,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7785,
+     "w": 0.7009,
+     "h": 0.1041
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8893,
+     "w": 0.3812,
+     "h": 0.0926
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "incresed the curent and put more terns",
+    "on the coil.",
+    "its an electromagnet so you can switch it",
+    "of and the scrap falls of"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clear changes and linked switching off to the scrap falling.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.3911,
+     "w": 0.6152,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5455,
+     "w": 0.1696,
+     "h": 0.074
+    },
+    {
+     "x": 0.0821,
+     "y": 0.7061,
+     "w": 0.65,
+     "h": 0.0973
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8605,
+     "w": 0.4071,
+     "h": 0.0951
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "255 x 2 = 510",
+    "510 devided by 1.5 = 340 meters per",
+    "secound",
+    "becuase the sound has to go to the wall",
+    "and come back agen"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed each step and explained the journey of the sound.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3377,
+     "w": 0.2205,
+     "h": 0.0713
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4728,
+     "w": 0.5723,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6266,
+     "w": 0.1286,
+     "h": 0.0582
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7617,
+     "w": 0.6482,
+     "h": 0.0938
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8931,
+     "w": 0.3205,
+     "h": 0.0882
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "every metre it lifts takes 200 J so 3",
+    "metres is 600 J.",
+    "in one second it does a fifth of that",
+    "which is 120 watts"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You reasoned clearly from one metre and one second, and gave both units.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3911,
+     "w": 0.5625,
+     "h": 0.093
+    },
+    {
+     "x": 0.1,
+     "y": 0.5433,
+     "w": 0.25,
+     "h": 0.0782
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7104,
+     "w": 0.6098,
+     "h": 0.0973
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8584,
+     "w": 0.292,
+     "h": 0.074
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "density = 2.7g/cm³",
+    "think of a gas as a few people in a big",
+    "hall, the molecules are a long way from",
+    "each other and can be crowded in. a solid",
+    "is like a full lift, the molecules are",
+    "touching"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your hall and lift pictures explain the spacing of molecules very well.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.3709,
+     "w": 0.2268,
+     "h": 0.0817
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4857,
+     "w": 0.4357,
+     "h": 0.0773
+    },
+    {
+     "x": 0.0643,
+     "y": 0.585,
+     "w": 0.4777,
+     "h": 0.0883
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7064,
+     "w": 0.4982,
+     "h": 0.0706
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8013,
+     "w": 0.4089,
+     "h": 0.064
+    },
+    {
+     "x": 0.0723,
+     "y": 0.9139,
+     "w": 0.1027,
+     "h": 0.0728
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "spin is 24 hours and going round the sun",
+    "is 12 months. Its warmer because our half",
+    "of the earth leans to the sun then, so we",
+    "get more hours of daylight. In December it",
+    "leans away. (We are actually nearer the",
+    "sun in January!)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the lean of our half of the Earth and linked it to hours of daylight.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c03-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3797,
+     "w": 0.4848,
+     "h": 0.0773
+    },
+    {
+     "x": 0.083,
+     "y": 0.4901,
+     "w": 0.5089,
+     "h": 0.0684
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5916,
+     "w": 0.5009,
+     "h": 0.0618
+    },
+    {
+     "x": 0.0705,
+     "y": 0.7042,
+     "w": 0.5036,
+     "h": 0.0728
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7947,
+     "w": 0.4679,
+     "h": 0.0883
+    },
+    {
+     "x": 0.075,
+     "y": 0.9073,
+     "w": 0.183,
+     "h": 0.0795
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Which of the two, wind or gas, do you think could ever be used up?"
+   },
+   "crop": "physics-3/crops/c03-q6.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "more current, more turns. you can switch it",
+    "off to drop the scrap"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two ways to strengthen the magnet and linked switching it off to dropping the scrap.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.3712,
+     "w": 0.6366,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5152,
+     "w": 0.3152,
+     "h": 0.0953
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "Its not 255 because the clap goes to the",
+    "wall and then returns to her. so it goes",
+    "double. Echos are just reflected sound.",
+    "speed = 340 m/s (510 m in 1.5 s)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the journey to the wall and back, and gave the speed with its unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3631,
+     "w": 0.625,
+     "h": 0.1156
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5172,
+     "w": 0.617,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6633,
+     "w": 0.6161,
+     "h": 0.1014
+    },
+    {
+     "x": 0.1009,
+     "y": 0.783,
+     "w": 0.4982,
+     "h": 0.1237
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "200 x 3 = 600 J",
+    "600 ÷ 5 = 12 W"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You found the work done and chose the right calculation for the power.",
+    "what_changed": "The result of your division in the last line does not match the numbers you divided.",
+    "hint": "How could you use multiplication to check your last line?"
+   },
+   "crop": "physics-3/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3509,
+     "w": 0.2545,
+     "h": 0.0953
+    },
+    {
+     "x": 0.092,
+     "y": 0.501,
+     "w": 0.2464,
+     "h": 0.0913
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2.7 g/cm3",
+    "gas particles far apart. solid ones already",
+    "touching"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared how the particles are spaced in a gas and in a solid.",
+    "what_changed": null,
+    "hint": "Can you show the calculation that led to your density?"
+   },
+   "crop": "physics-3/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.4529,
+     "w": 0.1446,
+     "h": 0.1466
+    },
+    {
+     "x": 0.0661,
+     "y": 0.6047,
+     "w": 0.6518,
+     "h": 0.1937
+    },
+    {
+     "x": 0.0768,
+     "y": 0.8586,
+     "w": 0.1161,
+     "h": 0.1021
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The northern hemisphere is tilted towards",
+    "the sun in June so we get more hours of",
+    "sunlight. The Earth takes one year to go",
+    "round the Sun."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the tilt towards the Sun to more hours of sunlight.",
+    "what_changed": "The question asks for two times, and your answer gives only one of them.",
+    "hint": "Which other movement of the Earth does the question ask you to time?"
+   },
+   "crop": "physics-3/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4241,
+     "w": 0.5268,
+     "h": 0.1309
+    },
+    {
+     "x": 0.075,
+     "y": 0.5785,
+     "w": 0.5196,
+     "h": 0.1309
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7147,
+     "w": 0.5277,
+     "h": 0.1257
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8743,
+     "w": 0.1786,
+     "h": 0.0812
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "A2",
+     "line": 8
+    },
+    {
+     "code": "R2",
+     "line": 9
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "R3",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Bad thing first: if its a calm day the",
+    "blades dont turn so the village could have",
+    "a power cut.",
+    "The renewable one is wind because more",
+    "wind keeps coming however much we use.",
+    "Gas is a fossil fuel made over millions of",
+    "years.",
+    "Wind lets out no greenhouse gases when its",
+    "running, and those gases trap heat round",
+    "the Earth."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every part and explained clearly what a calm day would mean for the village.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.3497,
+     "w": 0.4027,
+     "h": 0.0587
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4,
+     "w": 0.4813,
+     "h": 0.0587
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4881,
+     "w": 0.1411,
+     "h": 0.0392
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5399,
+     "w": 0.4223,
+     "h": 0.049
+    },
+    {
+     "x": 0.075,
+     "y": 0.614,
+     "w": 0.4375,
+     "h": 0.0406
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6727,
+     "w": 0.442,
+     "h": 0.0476
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7483,
+     "w": 0.0634,
+     "h": 0.0434
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8042,
+     "w": 0.4509,
+     "h": 0.0503
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8671,
+     "w": 0.4661,
+     "h": 0.0573
+    },
+    {
+     "x": 0.0991,
+     "y": 0.9343,
+     "w": 0.1107,
+     "h": 0.0448
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "1. push a bigger current through the",
+    "wire",
+    "2. do extra loops of wire round the",
+    "iron",
+    "when the driver cuts the power the",
+    "magnetism goes away so the car bits",
+    "come off where he wants them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clear ways and explained that losing the magnetism lets the driver release the metal.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.285,
+     "w": 0.6384,
+     "h": 0.095
+    },
+    {
+     "x": 0.0982,
+     "y": 0.4033,
+     "w": 0.067,
+     "h": 0.0517
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5,
+     "w": 0.6098,
+     "h": 0.0817
+    },
+    {
+     "x": 0.0991,
+     "y": 0.605,
+     "w": 0.0589,
+     "h": 0.0533
+    },
+    {
+     "x": 0.1027,
+     "y": 0.7,
+     "w": 0.5875,
+     "h": 0.0917
+    },
+    {
+     "x": 0.067,
+     "y": 0.8133,
+     "w": 0.6268,
+     "h": 0.08
+    },
+    {
+     "x": 0.0759,
+     "y": 0.905,
+     "w": 0.5134,
+     "h": 0.0767
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "speed = 255 ÷ 1.5 = 170 m/s. The",
+    "distance is 255 m to the wall, and the",
+    "echo is just the wall making a new",
+    "sound."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You divided a distance by a time and gave a unit for speed.",
+    "what_changed": "The change is in how you pictured the echo, which affected the distance you used.",
+    "hint": "Where does the sound that Priya hears start, and what path does it take to reach her ears?"
+   },
+   "crop": "physics-3/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.4077,
+     "w": 0.5964,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5558,
+     "w": 0.6821,
+     "h": 0.1002
+    },
+    {
+     "x": 0.0804,
+     "y": 0.713,
+     "w": 0.5929,
+     "h": 0.1367
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8793,
+     "w": 0.1152,
+     "h": 0.0797
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "work = force ÷ distance = 200 ÷ 3 =",
+    "66.7 W",
+    "power = work ÷ time = 66.7 ÷ 5 = 13.3 J"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You wrote down the rule linking power, work and time.",
+    "what_changed": "The rule for work went a different way at the start, and the units of work and power need checking.",
+    "hint": "If you push with the same force for a longer distance, should the work done get bigger or smaller?"
+   },
+   "crop": "physics-3/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.4077,
+     "w": 0.6616,
+     "h": 0.1116
+    },
+    {
+     "x": 0.1009,
+     "y": 0.5763,
+     "w": 0.1214,
+     "h": 0.0866
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7585,
+     "w": 0.6911,
+     "h": 0.1071
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "solid particles are squashed up next",
+    "to eachother already so you cant get",
+    "them closer. In a gas there is loads of",
+    "space between the particles so they can",
+    "be pushed in. density = 2.7 g/cm³ (so it",
+    "would sink in water)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly how the space between particles affects whether they can be pushed closer.",
+    "what_changed": null,
+    "hint": "Can you show the calculation that led to your density?"
+   },
+   "crop": "physics-3/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3534,
+     "w": 0.558,
+     "h": 0.1102
+    },
+    {
+     "x": 0.067,
+     "y": 0.4699,
+     "w": 0.5598,
+     "h": 0.0998
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5717,
+     "w": 0.5357,
+     "h": 0.0936
+    },
+    {
+     "x": 0.0821,
+     "y": 0.684,
+     "w": 0.5768,
+     "h": 0.0956
+    },
+    {
+     "x": 0.075,
+     "y": 0.7859,
+     "w": 0.5884,
+     "h": 0.104
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8981,
+     "w": 0.3,
+     "h": 0.079
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "our part of the world is more sunny",
+    "facing so it gets more heat. orbit 365",
+    "days, spin 42 hours"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave the time for one orbit correctly.",
+    "what_changed": "The explanation does not say exactly how the Earth is positioned or what happens to the sunlight, and one of your times needs checking.",
+    "hint": "What is different about the angle of the Earth's axis, and how does that change the sunlight we get in June?"
+   },
+   "crop": "physics-3/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.4631,
+     "w": 0.6446,
+     "h": 0.1374
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6438,
+     "w": 0.6902,
+     "h": 0.145
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8499,
+     "w": 0.342,
+     "h": 0.1196
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 3
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "R3",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The wind turbines are the renewable",
+    "choice. Wind gives off no carbon",
+    "dioxide, and carbon dioxide causes",
+    "global warming. But wind is unreliable",
+    "so on still days homes may have no",
+    "electricity."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked carbon dioxide to global warming and explained what still days could mean for homes.",
+    "what_changed": "One part of the question, about the meaning of a key word, is not answered.",
+    "hint": "Have you said what makes a resource renewable?"
+   },
+   "crop": "physics-3/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4149,
+     "w": 0.6054,
+     "h": 0.081
+    },
+    {
+     "x": 0.0732,
+     "y": 0.514,
+     "w": 0.5366,
+     "h": 0.0876
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6215,
+     "w": 0.575,
+     "h": 0.086
+    },
+    {
+     "x": 0.083,
+     "y": 0.7107,
+     "w": 0.6205,
+     "h": 0.086
+    },
+    {
+     "x": 0.0714,
+     "y": 0.8182,
+     "w": 0.5857,
+     "h": 0.0893
+    },
+    {
+     "x": 0.0991,
+     "y": 0.9091,
+     "w": 0.1768,
+     "h": 0.081
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "more current and more coils of wire.",
+    "a permanent magnet can be switched off",
+    "to drop the scrap but an electromagnet",
+    "stays magnetic all the time"
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You gave two clear ways to make the electromagnet stronger.",
+    "what_changed": "In your explanation, the behaviour of the two kinds of magnet is the wrong way round.",
+    "hint": "Which of the two magnets needs an electric current to work, and what does that let you do?"
+   },
+   "crop": "physics-3/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3611,
+     "w": 0.6732,
+     "h": 0.0994
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5213,
+     "w": 0.7696,
+     "h": 0.1176
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6613,
+     "w": 0.7473,
+     "h": 0.1237
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8114,
+     "w": 0.517,
+     "h": 0.1156
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "M1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "distance is 510 because of the echo.",
+    "speed = time ÷ distance = 1.5 ÷ 510 =",
+    "0.0029 m/s"
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You worked out the right distance for the sound to travel.",
+    "what_changed": "The two quantities in your speed calculation are the wrong way round. Your reason for the distance also does not describe the journey of the sound.",
+    "hint": "What does a unit like metres per second tell you to do, and where does the sound go before Priya hears it?"
+   },
+   "crop": "physics-3/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3489,
+     "w": 0.6714,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0741,
+     "y": 0.501,
+     "w": 0.6839,
+     "h": 0.1116
+    },
+    {
+     "x": 0.083,
+     "y": 0.6613,
+     "w": 0.2107,
+     "h": 0.0872
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Work done = force x distance",
+    "200 x 3 = 600 joules"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You wrote the formula for work done, used it and gave the unit.",
+    "what_changed": "The answer stops after the first of the two things the question asks for.",
+    "hint": "How can you use the time the motor takes to find the second thing the question asks for?"
+   },
+   "crop": "physics-3/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.357,
+     "w": 0.55,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5091,
+     "w": 0.4089,
+     "h": 0.1095
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "54 ÷ 20 = 2.7 grams per cubic",
+    "centimeter",
+    "in a gass the partacles have big gaps so",
+    "you can push them togethar. in a solid",
+    "they are tighly packed so there is no",
+    "room"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your density working and used particles to compare a gas with a solid.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3687,
+     "w": 0.4304,
+     "h": 0.0971
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4834,
+     "w": 0.1393,
+     "h": 0.0684
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5872,
+     "w": 0.5339,
+     "h": 0.0927
+    },
+    {
+     "x": 0.0714,
+     "y": 0.6909,
+     "w": 0.5161,
+     "h": 0.0861
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7969,
+     "w": 0.4982,
+     "h": 0.0971
+    },
+    {
+     "x": 0.0911,
+     "y": 0.9139,
+     "w": 0.0634,
+     "h": 0.0574
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The northern hemisphere is tilted",
+    "towards the sun in June so we get more",
+    "hours of sunlight. The Earth takes one",
+    "year to go round the Sun."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the tilt in June clearly and linked it to more hours of sunlight.",
+    "what_changed": "One of the two times the question asks for is missing.",
+    "hint": "Have you said how long the Earth takes for each of its two movements?"
+   },
+   "crop": "physics-3/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.4435,
+     "w": 0.4866,
+     "h": 0.1183
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5833,
+     "w": 0.5982,
+     "h": 0.121
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7231,
+     "w": 0.55,
+     "h": 0.1129
+    },
+    {
+     "x": 0.0839,
+     "y": 0.8817,
+     "w": 0.3688,
+     "h": 0.1022
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 7
+    },
+    {
+     "code": "R3",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Wind is the renewable one as there is an",
+    "endless supply.",
+    "Burning gas puts CO2 into the air and",
+    "turbines dont. CO2 acts like a blanket",
+    "and keeps the heat in so the climate",
+    "changes.",
+    "Turbines are big and ugly so they would",
+    "ruin the countryside view for people who",
+    "live there."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your blanket picture explains very well how carbon dioxide affects the climate.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3798,
+     "w": 0.4946,
+     "h": 0.0582
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4502,
+     "w": 0.1946,
+     "h": 0.0613
+    },
+    {
+     "x": 0.0643,
+     "y": 0.5207,
+     "w": 0.4893,
+     "h": 0.0567
+    },
+    {
+     "x": 0.0875,
+     "y": 0.5896,
+     "w": 0.5054,
+     "h": 0.0536
+    },
+    {
+     "x": 0.0625,
+     "y": 0.657,
+     "w": 0.4598,
+     "h": 0.0567
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7259,
+     "w": 0.1054,
+     "h": 0.0551
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7948,
+     "w": 0.5232,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8499,
+     "w": 0.5339,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0705,
+     "y": 0.9296,
+     "w": 0.1232,
+     "h": 0.0475
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "incresed the curent and put more terns",
+    "on the coil.",
+    "its an electromagnet so you can switch",
+    "it of and the scrap falls of"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clear ways to make the magnet stronger and linked switching it off to the scrap falling.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.1,
+     "y": 0.3753,
+     "w": 0.7232,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5314,
+     "w": 0.2107,
+     "h": 0.0771
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6673,
+     "w": 0.7527,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8195,
+     "w": 0.533,
+     "h": 0.1095
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The sound goes there and back so it is",
+    "510 m. Speed = distance x time so 510",
+    "x 1.5 = 765 m/s"
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained clearly that the sound has to make a journey there and back.",
+    "what_changed": "The working changed direction at the formula you chose for speed.",
+    "hint": "What does a unit such as metres per second tell you to do with a distance and a time?"
+   },
+   "crop": "physics-3/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.357,
+     "w": 0.7063,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0625,
+     "y": 0.5132,
+     "w": 0.7473,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6552,
+     "w": 0.3098,
+     "h": 0.0872
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The work done is 200 x 3 = 600 J.",
+    "Power is work x time so the motor has",
+    "600 x 5 = 3000 W of power."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You found the work done and gave it the right unit.",
+    "what_changed": "The change is in the rule you used to link power, work and time.",
+    "hint": "If two motors do the same work and one takes much longer, which one should have more power?"
+   },
+   "crop": "physics-3/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3651,
+     "w": 0.6339,
+     "h": 0.0933
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5193,
+     "w": 0.7295,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6552,
+     "w": 0.5518,
+     "h": 0.1278
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "density = 54/20 = 2.7 g/cm3",
+    "A solid has big gaps between its",
+    "particles so there is no squashing it,",
+    "and a gas has its particles all touching",
+    "so it squashes."
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You calculated the density and gave its unit.",
+    "what_changed": "In the particle explanation, the descriptions of the two states have changed places.",
+    "hint": "If you picture particles with space around them, what could happen when you push on them?"
+   },
+   "crop": "physics-3/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.4104,
+     "w": 0.433,
+     "h": 0.1038
+    },
+    {
+     "x": 0.1009,
+     "y": 0.5236,
+     "w": 0.4911,
+     "h": 0.1038
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6486,
+     "w": 0.5732,
+     "h": 0.1085
+    },
+    {
+     "x": 0.0714,
+     "y": 0.7712,
+     "w": 0.6071,
+     "h": 0.1179
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8892,
+     "w": 0.2366,
+     "h": 0.0943
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "spin is 24 hours and going round the",
+    "sun is 12 months. Its warmer because",
+    "our half of the earth leans to the sun",
+    "then, so we get more hours of daylight.",
+    "In December it leans away. (We are",
+    "actually nearer the sun in January!)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the lean of our half of the Earth to more hours of daylight, and gave both times.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.367,
+     "w": 0.5241,
+     "h": 0.0858
+    },
+    {
+     "x": 0.1,
+     "y": 0.47,
+     "w": 0.5661,
+     "h": 0.0708
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5837,
+     "w": 0.5295,
+     "h": 0.0751
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6931,
+     "w": 0.5732,
+     "h": 0.103
+    },
+    {
+     "x": 0.092,
+     "y": 0.7897,
+     "w": 0.5295,
+     "h": 0.088
+    },
+    {
+     "x": 0.0804,
+     "y": 0.8927,
+     "w": 0.5304,
+     "h": 0.0944
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "R3",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "wind. it wont run out.",
+    "no carbon dioxide so less global",
+    "warming.",
+    "not always windy so sometimes no",
+    "electricity"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part briefly and said what calm weather would mean for the village.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.4388,
+     "w": 0.4143,
+     "h": 0.0663
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5595,
+     "w": 0.6143,
+     "h": 0.0952
+    },
+    {
+     "x": 0.075,
+     "y": 0.6837,
+     "w": 0.1562,
+     "h": 0.0663
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7891,
+     "w": 0.6312,
+     "h": 0.0901
+    },
+    {
+     "x": 0.0866,
+     "y": 0.9014,
+     "w": 0.1723,
+     "h": 0.0816
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "More current in the wire, and a bigger",
+    "coil. You use an electromagnet because you",
+    "can control it."
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You said that more current in the wire makes the magnet stronger.",
+    "what_changed": "The second way and the reason are too general to show exactly what you mean.",
+    "hint": "What exactly would you change about the coil, and what can the crane do with the scrap because of this kind of magnet?"
+   },
+   "crop": "physics-3/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.355,
+     "w": 0.6875,
+     "h": 0.146
+    },
+    {
+     "x": 0.0804,
+     "y": 0.5172,
+     "w": 0.7795,
+     "h": 0.1481
+    },
+    {
+     "x": 0.0804,
+     "y": 0.6734,
+     "w": 0.2518,
+     "h": 0.0872
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Its not 265 because the clap goes to the",
+    "wall and then returns to her, so it goes",
+    "double. Echos are just reflected sound.",
+    "speed = 340 m/s (510 m in 1.5 s)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the journey to the wall and back, and gave the speed with its unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.357,
+     "w": 0.7455,
+     "h": 0.1521
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5071,
+     "w": 0.7045,
+     "h": 0.1258
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6613,
+     "w": 0.7179,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8195,
+     "w": 0.542,
+     "h": 0.1075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Power first needs the work. work is force",
+    "times distance so 600 Nm. Then 600 shared",
+    "over 5 seconds is 120 J/s. The box gains",
+    "gravitational energy too."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained each step in order and gave a unit with both answers.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.357,
+     "w": 0.7455,
+     "h": 0.1562
+    },
+    {
+     "x": 0.067,
+     "y": 0.5193,
+     "w": 0.7634,
+     "h": 0.0994
+    },
+    {
+     "x": 0.1,
+     "y": 0.6592,
+     "w": 0.7179,
+     "h": 0.1318
+    },
+    {
+     "x": 0.0786,
+     "y": 0.8276,
+     "w": 0.4179,
+     "h": 0.1156
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2.7 g/cm3",
+    "gas particles far apart, solid ones already",
+    "touching"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared how the particles are spaced in a gas and in a solid.",
+    "what_changed": null,
+    "hint": "Can you show the calculation that led to your density?"
+   },
+   "crop": "physics-3/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.4677,
+     "w": 0.1589,
+     "h": 0.1452
+    },
+    {
+     "x": 0.092,
+     "y": 0.6667,
+     "w": 0.7661,
+     "h": 0.1828
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8495,
+     "w": 0.1455,
+     "h": 0.1317
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "in june the northen hemisfere is tilted",
+    "twoards the sun so the sunlight hits us",
+    "more strait on.",
+    "orbit = 365 days",
+    "spin = 24 howers"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the tilt to how the sunlight reaches us, and gave both times.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.4237,
+     "w": 0.4893,
+     "h": 0.092
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5351,
+     "w": 0.5286,
+     "h": 0.1138
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6586,
+     "w": 0.1991,
+     "h": 0.0751
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7724,
+     "w": 0.2196,
+     "h": 0.109
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8862,
+     "w": 0.2134,
+     "h": 0.0847
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "A2",
+     "line": 8
+    },
+    {
+     "code": "R2",
+     "line": 9
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "R3",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Bad thing first: if its a calm day the",
+    "blades dont turn so the village could have",
+    "a power cut.",
+    "The renewable one is wind because more",
+    "wind keeps coming however much we use.",
+    "Gas is a fossil fuel made over millions of",
+    "years.",
+    "Wind lets out no greenhouse gases when its",
+    "running, and those gases trap heat round",
+    "the Earth."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every part and explained clearly what a calm day would mean for the village.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3602,
+     "w": 0.4366,
+     "h": 0.0562
+    },
+    {
+     "x": 0.0688,
+     "y": 0.4251,
+     "w": 0.5384,
+     "h": 0.0706
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4914,
+     "w": 0.1554,
+     "h": 0.049
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5504,
+     "w": 0.4884,
+     "h": 0.0591
+    },
+    {
+     "x": 0.0964,
+     "y": 0.6239,
+     "w": 0.4848,
+     "h": 0.0591
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6801,
+     "w": 0.5188,
+     "h": 0.0519
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7579,
+     "w": 0.0714,
+     "h": 0.0403
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8098,
+     "w": 0.5304,
+     "h": 0.0562
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8804,
+     "w": 0.4991,
+     "h": 0.0548
+    },
+    {
+     "x": 0.1018,
+     "y": 0.9366,
+     "w": 0.1187,
+     "h": 0.0461
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "1. push a bigger current through the wire",
+    "2. do extra loops of wire round the iron",
+    "when the driver cuts the power the",
+    "magnetism goes away so the car bits come",
+    "off where he wants them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clear ways and explained that losing the magnetism lets the driver release the metal.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.334,
+     "w": 0.6777,
+     "h": 0.0919
+    },
+    {
+     "x": 0.0786,
+     "y": 0.4747,
+     "w": 0.6304,
+     "h": 0.0882
+    },
+    {
+     "x": 0.0661,
+     "y": 0.6135,
+     "w": 0.5223,
+     "h": 0.0732
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7505,
+     "w": 0.6536,
+     "h": 0.0901
+    },
+    {
+     "x": 0.067,
+     "y": 0.8856,
+     "w": 0.3955,
+     "h": 0.0694
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "510 / 1.5 = 340 m/s",
+    "there and back"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your division, gave the unit and noted the journey there and back.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3742,
+     "w": 0.3196,
+     "h": 0.0846
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5455,
+     "w": 0.2402,
+     "h": 0.0698
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "600 J",
+    "120 W"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Both of your answers are correct and have the right units.",
+    "what_changed": null,
+    "hint": "Which calculations could you write down to show how you got each answer?"
+   },
+   "crop": "physics-3/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3784,
+     "w": 0.0946,
+     "h": 0.0803
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5349,
+     "w": 0.1009,
+     "h": 0.0803
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "solid particles are squashed up next to",
+    "eachother already so you cant get them",
+    "closer. In a gas there is loads of space",
+    "between the particles so they can be pushed",
+    "in. density = 2.7 g/cm³ (so it would sink in",
+    "water)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly how the space between particles affects whether they can be pushed closer.",
+    "what_changed": null,
+    "hint": "Can you show the calculation that led to your density?"
+   },
+   "crop": "physics-3/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3597,
+     "w": 0.5089,
+     "h": 0.0748
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4595,
+     "w": 0.5027,
+     "h": 0.0769
+    },
+    {
+     "x": 0.1,
+     "y": 0.578,
+     "w": 0.5009,
+     "h": 0.0728
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6798,
+     "w": 0.5589,
+     "h": 0.0748
+    },
+    {
+     "x": 0.092,
+     "y": 0.7734,
+     "w": 0.5393,
+     "h": 0.0936
+    },
+    {
+     "x": 0.0786,
+     "y": 0.894,
+     "w": 0.0777,
+     "h": 0.0686
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "we tilt towards the sun in june so longer",
+    "days.",
+    "orbit 1 year spin 1 day"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the tilt towards the Sun to longer days and gave both times.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4656,
+     "w": 0.6438,
+     "h": 0.1043
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6692,
+     "w": 0.0795,
+     "h": 0.0967
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8219,
+     "w": 0.3625,
+     "h": 0.1272
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "R3",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The wind turbins are renewable which means",
+    "it will never run owt.",
+    "They dont make carben dioxide, this matters",
+    "becuase carben dioxide makes globel",
+    "warming.",
+    "A bad thing is they are noisey so peple in",
+    "the villige might not be able to sleep."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every part and explained how the noise could affect people in the village.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.4066,
+     "w": 0.5429,
+     "h": 0.0562
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5074,
+     "w": 0.2536,
+     "h": 0.043
+    },
+    {
+     "x": 0.0875,
+     "y": 0.5769,
+     "w": 0.5634,
+     "h": 0.0678
+    },
+    {
+     "x": 0.075,
+     "y": 0.6645,
+     "w": 0.4464,
+     "h": 0.0545
+    },
+    {
+     "x": 0.1,
+     "y": 0.7669,
+     "w": 0.1,
+     "h": 0.0463
+    },
+    {
+     "x": 0.075,
+     "y": 0.8397,
+     "w": 0.5205,
+     "h": 0.0595
+    },
+    {
+     "x": 0.0839,
+     "y": 0.9256,
+     "w": 0.4446,
+     "h": 0.0562
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A permanent magnet would never let go but this one",
+    "lets the metal drop when you turn it off.",
+    "To make it stronger wrap the wire round more times",
+    "or use a higher voltage. Also it only picks up",
+    "magnetic metals like steel."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why being able to turn the magnet off matters for the crane.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3281,
+     "w": 0.7098,
+     "h": 0.1289
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4648,
+     "w": 0.558,
+     "h": 0.1074
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6094,
+     "w": 0.6732,
+     "h": 0.1113
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7324,
+     "w": 0.5839,
+     "h": 0.123
+    },
+    {
+     "x": 0.067,
+     "y": 0.8574,
+     "w": 0.3411,
+     "h": 0.1309
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "half of 1.5 is 0.75 so thats how long to get to the",
+    "wall.",
+    "255 ÷ 0.75 = 340 m/s",
+    "you cant use 255 with the whole 1.5 s as that time",
+    "is for the trip there and the trip home"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You matched the time to the one-way journey and explained why very clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3242,
+     "w": 0.692,
+     "h": 0.125
+    },
+    {
+     "x": 0.0714,
+     "y": 0.4785,
+     "w": 0.0509,
+     "h": 0.0801
+    },
+    {
+     "x": 0.067,
+     "y": 0.5977,
+     "w": 0.3223,
+     "h": 0.0879
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7266,
+     "w": 0.6598,
+     "h": 0.1211
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8711,
+     "w": 0.5045,
+     "h": 0.1113
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "werk = 200 x 3 = 600 jouls",
+    "powr = 600 / 5 = 120 wats"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out both calculations step by step and gave a unit for each.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.3846,
+     "w": 0.3893,
+     "h": 0.1297
+    },
+    {
+     "x": 0.083,
+     "y": 0.5516,
+     "w": 0.367,
+     "h": 0.1231
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "54 ÷ 20 = 2.7 grams per cubic centimeter",
+    "in a gass the partacles have big gaps so you can",
+    "push them together. in a solid they are tighly packed",
+    "so there is no room"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed your density working and used particles to compare a gas with a solid.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.4029,
+     "w": 0.5366,
+     "h": 0.1103
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5659,
+     "w": 0.6062,
+     "h": 0.1607
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6954,
+     "w": 0.6813,
+     "h": 0.1391
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8489,
+     "w": 0.2679,
+     "h": 0.1031
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In summer England is on the side that is angled at",
+    "the Sun, so the rays come down steeper and dont",
+    "get spread over as much ground.",
+    "One lap of the sun = a year, one turn = a day."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained how the angle of the rays changes how much ground they spread over.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.4029,
+     "w": 0.6696,
+     "h": 0.1847
+    },
+    {
+     "x": 0.0723,
+     "y": 0.518,
+     "w": 0.6205,
+     "h": 0.1535
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6835,
+     "w": 0.4098,
+     "h": 0.1439
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8465,
+     "w": 0.6089,
+     "h": 0.1391
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "R3",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Wind is the renewable one as there is an endless",
+    "supply.",
+    "Burning gas puts CO2 into the air and turbines dont.",
+    "CO2 acts like a blanket and keeps the heat in so",
+    "the climate changes.",
+    "Turbines are big and ugly so they would ruin the",
+    "countryside view for people who live there."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your blanket picture explains very well how carbon dioxide affects the climate.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3773,
+     "w": 0.5955,
+     "h": 0.073
+    },
+    {
+     "x": 0.0714,
+     "y": 0.4798,
+     "w": 0.0688,
+     "h": 0.0745
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5497,
+     "w": 0.6107,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6537,
+     "w": 0.5723,
+     "h": 0.073
+    },
+    {
+     "x": 0.0821,
+     "y": 0.7345,
+     "w": 0.2188,
+     "h": 0.0761
+    },
+    {
+     "x": 0.083,
+     "y": 0.8199,
+     "w": 0.5848,
+     "h": 0.0854
+    },
+    {
+     "x": 0.0848,
+     "y": 0.9084,
+     "w": 0.5045,
+     "h": 0.0823
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "incresed the curent and put more terns on the",
+    "coil.",
+    "its an electromagnet so you can switch it of",
+    "and the scrap falls of"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clear ways to make the magnet stronger and linked switching it off to the scrap falling.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3671,
+     "w": 0.6848,
+     "h": 0.0933
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5294,
+     "w": 0.0536,
+     "h": 0.0669
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6268,
+     "w": 0.6598,
+     "h": 0.1156
+    },
+    {
+     "x": 0.1027,
+     "y": 0.8114,
+     "w": 0.3438,
+     "h": 0.0953
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "255 x 2 = 510",
+    "510 devided by 1.5 = 340 meters per secound",
+    "becuase the sound has to go to the wall and",
+    "come back agen"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed each step and explained why the sound makes a journey there and back.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3631,
+     "w": 0.2295,
+     "h": 0.0811
+    },
+    {
+     "x": 0.0634,
+     "y": 0.499,
+     "w": 0.692,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6755,
+     "w": 0.6884,
+     "h": 0.0892
+    },
+    {
+     "x": 0.1,
+     "y": 0.8174,
+     "w": 0.2286,
+     "h": 0.0852
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "method_not_in_scheme",
+    "detail": "The method is not in the mark scheme: Reasons by unit amounts instead of quoting the formulas: the energy for each metre, scaled to 3 m, then a fifth of the total for each second. It is valid and complete."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "every metre it lifts takes 200 J so 3 metres",
+    "is 600 J.",
+    "in one second it does a fifth of that which is",
+    "120 watts"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You reasoned clearly, one metre and then one second at a time, and gave both units.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3408,
+     "w": 0.6955,
+     "h": 0.1197
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5112,
+     "w": 0.1366,
+     "h": 0.0832
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6511,
+     "w": 0.6884,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8134,
+     "w": 0.1473,
+     "h": 0.0811
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "54 ÷ 20 = 2.7 g/cm3",
+    "Gas particles are soft so they squash down",
+    "smaller. Solid particles are hard so they keep",
+    "their size."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You showed your density calculation and gave the unit.",
+    "what_changed": "The explanation turned to what each particle is like, instead of how the particles are arranged.",
+    "hint": "If the particles themselves never change size, what else could change when you squash a gas?"
+   },
+   "crop": "physics-3/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.4035,
+     "w": 0.2991,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5545,
+     "w": 0.5759,
+     "h": 0.1213
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7104,
+     "w": 0.6312,
+     "h": 0.1139
+    },
+    {
+     "x": 0.1027,
+     "y": 0.8812,
+     "w": 0.1313,
+     "h": 0.0718
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "R1",
+     "R2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "spin is 24 hours and going round the sun is 12",
+    "months. Its warmer because our half of the",
+    "earth leans to the sun then, so we get more",
+    "hours of daylight. In December it leans away.",
+    "(We are actually nearer the sun in January!)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the lean of our half of the Earth to more hours of daylight, and gave both times.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3636,
+     "w": 0.65,
+     "h": 0.1064
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4989,
+     "w": 0.5643,
+     "h": 0.0843
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6408,
+     "w": 0.5839,
+     "h": 0.0887
+    },
+    {
+     "x": 0.067,
+     "y": 0.7494,
+     "w": 0.6089,
+     "h": 0.0976
+    },
+    {
+     "x": 0.0652,
+     "y": 0.8603,
+     "w": 0.6036,
+     "h": 0.1131
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "R3",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The wind turbines are the renewable choice.",
+    "Wind gives off no carbon dioxide, and carbon",
+    "dioxide causes global warming. But wind is",
+    "unreliable so on still days homes may have no",
+    "electricity."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked carbon dioxide to global warming and explained what still days could mean for homes.",
+    "what_changed": "One part of the question, about the meaning of a key word, is not answered.",
+    "hint": "Have you said what makes a resource renewable?"
+   },
+   "crop": "physics-3/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.4071,
+     "w": 0.633,
+     "h": 0.0705
+    },
+    {
+     "x": 0.0857,
+     "y": 0.5256,
+     "w": 0.6821,
+     "h": 0.0817
+    },
+    {
+     "x": 0.0804,
+     "y": 0.6282,
+     "w": 0.6312,
+     "h": 0.0849
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7788,
+     "w": 0.6571,
+     "h": 0.0673
+    },
+    {
+     "x": 0.0884,
+     "y": 0.9006,
+     "w": 0.1571,
+     "h": 0.0657
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "More current, more turns. you can switch it off to",
+    "drop the scrap"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clear changes and linked switching off to dropping the scrap.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3712,
+     "w": 0.6741,
+     "h": 0.1339
+    },
+    {
+     "x": 0.0777,
+     "y": 0.5152,
+     "w": 0.1946,
+     "h": 0.1116
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Its not 255 because the clap goes to the wall and",
+    "then returns to her, so it goes double. Echos are just",
+    "reflected sound.",
+    "speed = 340 m/s (510 m in 1.5 s)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the journey of the clap clearly and showed the distance and time you used.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3408,
+     "w": 0.692,
+     "h": 0.146
+    },
+    {
+     "x": 0.067,
+     "y": 0.497,
+     "w": 0.7375,
+     "h": 0.1582
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6308,
+     "w": 0.2062,
+     "h": 0.1278
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8195,
+     "w": 0.4321,
+     "h": 0.1156
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "M1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Work is 200 x 3 which is 600 energy things."
+   ],
+   "theme": "unit",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You chose the right two numbers to multiply for the work done.",
+    "what_changed": "The unit of work is not named, and the answer stops before the second part of the question.",
+    "hint": "What is the proper name of the unit for energy, and what else does the question ask you to find?"
+   },
+   "crop": "physics-3/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3651,
+     "w": 0.6018,
+     "h": 0.1582
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2.7 g/cm3",
+    "gas particles far apart, solid ones already touching"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a unit with your density and compared how the particles are spaced in a gas and a solid.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "physics-3/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4388,
+     "w": 0.1357,
+     "h": 0.1031
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5779,
+     "w": 0.6839,
+     "h": 0.1511
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "R1",
+     "R2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "England is tilted towards the sun in June so the days",
+    "are longer. The orbit takes a year. It spins once",
+    "every month."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You linked the tilt towards the Sun in June to longer days.",
+    "what_changed": "The time you gave for one spin of the Earth is not right.",
+    "hint": "What do you see happen in the sky each time the Earth turns round once?"
+   },
+   "crop": "physics-3/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.4053,
+     "w": 0.7196,
+     "h": 0.2062
+    },
+    {
+     "x": 0.092,
+     "y": 0.5803,
+     "w": 0.6536,
+     "h": 0.1966
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7722,
+     "w": 0.1643,
+     "h": 0.1415
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A1",
+     "R1",
+     "A2",
+     "A3",
+     "R3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "R3",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The wind one is renewable because it cant run out. It",
+    "is good as it has no carbon dioxide which makes a hole",
+    "in the ozone layer. It is not reliable, if there is no",
+    "wind the lights go off."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained what renewable means and what a lack of wind would do to the village.",
+    "what_changed": "The effect you gave for carbon dioxide is a different environmental problem from the one it causes.",
+    "hint": "What does carbon dioxide do to the heat around the Earth?"
+   },
+   "crop": "physics-3/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.3929,
+     "w": 0.7625,
+     "h": 0.0963
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5109,
+     "w": 0.7545,
+     "h": 0.0823
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6289,
+     "w": 0.7232,
+     "h": 0.104
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7252,
+     "w": 0.2902,
+     "h": 0.1134
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": {
+  "question": "A box has a mass of 6 kg. Gravity is 10 N/kg. Find its weight.",
+  "lines": [
+   "weight = mass × gravity",
+   "= 6 × 10",
+   "= 60 N"
+  ],
+  "tips": [
+   "Start each step on a new line.",
+   "Leave a gap between numbers, so that each digit is clear.",
+   "If you make a mistake, put one line through it and write it again."
+  ],
+  "image": "tidy-example.webp"
+ }
+}

@@ -1,8 +1,0 @@
-.c-scheme { display: flex; flex-direction: column; gap: 2px; }
-.c-tick { display: inline-block; width: 1.1em; font-weight: 700; }
-.c-truth:not(:empty) { border-left: 5px solid var(--cover); padding-left: 14px; display: flex; flex-direction: column; gap: 6px; }
-.h-root h2:focus { outline: none; }
-.h-root .h-item h3 { font-size: 16px; }
-.h-root .h-item .h-lines { margin-bottom: 12px; }
-.c-table { border-collapse: collapse; width: 100%; }
-.c-table th, .c-table td { padding: 8px; border-bottom: 1px solid var(--line); text-align: left; }

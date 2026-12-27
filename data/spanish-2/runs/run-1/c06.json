@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Mi hermana es alta. Ella tiene quince",
+    "años.",
+    "You change the o on the end to an a",
+    "when the person your on about is a lady",
+    "or a girl, and my sister is one."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish is accurate and you explained clearly why your word for 'tall' ends as it does.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The kitchen is above the bedroom. It is",
+    "small and she likes it because it is",
+    "quiet."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave the size of the room and the reason she likes it correctly.",
+   "what_changed": "The two rooms changed places when you described where the bedroom is.",
+   "hint": "In the Spanish, which room is the sentence describing, and which room comes after 'de'?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me gustan matemáticas porque son",
+    "útiles. I used gustan."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "Both of your verbs are in the right form.",
+   "what_changed": "A small word is missing before the school subject. You named the verb you used but did not say why.",
+   "hint": "What does Spanish put in front of a school subject when you say you like it, and what is it about maths that decides your verb?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Normaly a wite shirt but yesterday a",
+    "blak t-shirt. The verb has an acent on",
+    "the e insted of a o on the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both items with their colours and explained how the verb ending shows the past.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado yo jugué al fútbol, y",
+    "entonces Pablo, mi amigo, comió una",
+    "pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right past tense form for yourself and for Pablo, with the accents.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene voy a estudiar francés",
+    "porque quiero trabajar en Francia. Mi",
+    "hermano va a viajar.",
+    "va is for he, voy is for I"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your future plans are accurate and you matched each form of 'going' to the right person.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You write past and future sentences accurately and match verbs to the right person.",
+  "work_on": "Practise the small words that go before nouns, and check who or what is where when you translate into English.",
+  "pattern": null
+ }
+}

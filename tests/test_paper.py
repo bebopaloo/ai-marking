@@ -17,9 +17,9 @@ def test_the_real_paper_builds_with_its_diagram_drafts_and_links():
     ("old", "new"),
     [
         ("G[Release]", "G[Release to pupils]"),
-        ("    E -.-> M\n", ""),
-        ("    E -.-> M\n", "    E --> M\n"),
-        ("    E -.-> M\n", "    E -.-> M\n    M --> Z[New step]\n"),
+        ("    D -.-> M\n", ""),
+        ("    D -.-> M\n", "    D --> M\n"),
+        ("    D -.-> M\n", "    D -.-> M\n    M --> Z[New step]\n"),
     ],
 )
 def test_a_changed_diagram_fails_the_build(old, new):

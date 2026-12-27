@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "William wanted to know who owned what",
+    "land- thats why he had the Domesday book",
+    "made in 1085. The bailey is the walled",
+    "courtyard and the motte is the mound. The",
+    "castles were wooden at first."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear reason for Domesday and described both parts of the castle.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Mary was a Catholic. Edward was Jewish. He",
+    "took the stone altars out and put in",
+    "wooden tables."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You were right about Mary and gave a very precise change to the churches.",
+   "what_changed": "The question asks for a type of Christianity, and the answer for Edward names a different religion.",
+   "hint": "Which side of the Reformation would want the changes to churches that you described?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Wooden houses, strong wind. Rebuilt in brick."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two different reasons and one change, very clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "you had to rip it with your teeth so you",
+    "would be tasting it. hindus worship cows so",
+    "having cow on your lips is really wrong and",
+    "muslims arent allowed anything from a pig.",
+    "after all the fighting parlament in london",
+    "took india over"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why biting the cartridge mattered to each group and who took over.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Germany was not allowed to have an air",
+    "force. France wanted Germany to be weak",
+    "because it was afraid of being attacked by",
+    "Britain again."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave one exact limit on Germany's forces.",
+   "what_changed": "The question asks for two limits and only one is given. The country that France feared is also not right.",
+   "hint": "What other parts of Germany's forces did the treaty cut, and who had invaded France in the war?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "For the blackout people put up black",
+    "curtains, this was so German planes couldn't",
+    "find the cities. Evacuation was because of",
+    "the bombing raids, so children went by train",
+    "to villages with labels on. Some were",
+    "homesick. Rationing limited how much food",
+    "you could buy, so everyone got a fair",
+    "share."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "B1",
+     "line": 7
+    },
+    {
+     "code": "C1",
+     "line": 4
+    },
+    {
+     "code": "D1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "F1",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered all three measures, saying what happened and why for each one.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain reasons well and add vivid detail, especially on 1857 and the home front.",
+  "work_on": "Count how many things a question asks for, and check the names of religions and countries.",
+  "pattern": null
+ }
+}

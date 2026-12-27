@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "32 + 8 + 4 + 1 = 46",
+    "2 bytes",
+    "because the transistors can only be on",
+    "or off"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You picked out the right place values and explained binary using transistors.",
+   "what_changed": "The slip is in the adding on your first line.",
+   "hint": "What do you get if you add your four numbers again, one step at a time?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints 10 and after that 4. The",
+    "range goes up to but not including 5."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the end of the range very precisely.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "23 then 9. In order means everything",
+    "smaller is before the middle and",
+    "bigger is after, so you can throw",
+    "away half each time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why order lets you throw away half of the list each time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "saved part = on a USB stick, it doesnt",
+    "need power to keep the data",
+    "new line = in RAM, RAM loses it all",
+    "when power fails"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out the saved part and the new line side by side, with a reason for each.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A LAN covers a whole country or the",
+    "world and a WAN covers one building.",
+    "Schools network so they can share",
+    "printers."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a good reason for a school network: sharing printers.",
+   "what_changed": "The two kinds of network got each other's sizes, starting in your first sentence.",
+   "hint": "What does the first letter of each short name stand for, and what does that tell you about its size?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Its a phishing email. It might be fake",
+    "if the link goes to a strange website",
+    "or the sender is not the real school",
+    "address. Jo should not type the",
+    "password in and should ask a parent.",
+    "The attacker wants it to send",
+    "messages pretending to be Jo."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave precise signs and actions, and a clear reason why the attacker wants the password.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your explanations of ranges, searching, memory and the fake email are detailed and precise.",
+  "work_on": "Check your adding before you move on, and practise telling the two kinds of network apart.",
+  "pattern": null
+ }
+}

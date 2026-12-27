@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The mitochondria is where respiration",
+    "happens and the nucleus is in control.",
+    "Muscle cells use loads of energy to",
+    "contract."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both cell parts and linked muscle cells to needing lots of energy to contract.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Amylase breaks down starch and protease",
+    "breaks down protein. They get broken down",
+    "so it works better in your body."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You correctly said what amylase and protease each break down.",
+   "what_changed": "The reason at the end does not say exactly what happens in the body or why size matters.",
+   "hint": "Where does food need to get to from your gut, and what might stop a big molecule?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The producer is the sun and the primary",
+    "consumer is the rabbit. Less rabbits are",
+    "eaten if foxes die so more survive."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named the primary consumer and explained that fewer rabbits being eaten means more survive.",
+   "what_changed": "The first part of the answer picks something that is not a living thing making its own food.",
+   "hint": "Which living thing in this field makes its own food?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The sperm has 23 chromosomes. The",
+    "fertilised egg has 46. If sperm had 46 then",
+    "when it joined the egg the baby would get",
+    "92 which is too many."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both numbers and showed clearly why the number must not double.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The arteries carry blood away and the",
+    "veins carry it back to the heart. The heart",
+    "pumps into arteries with a lot of pressure",
+    "so they need to be thick."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both vessels and used pressure to explain the thick wall.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Photosynthesis needs light. It takes in",
+    "carbon dioxide and makes glucose.",
+    "Respiration is all the time and it takes in",
+    "oxygen.",
+    "At night the weed cant photosynthesise so",
+    "it doesnt give out oxygen but it still",
+    "respires and uses oxygen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and explained clearly what happens to oxygen at night.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas fully, especially chromosome numbers, blood pressure and what happens to pondweed at night.",
+  "work_on": "Check what a producer is in a food chain, and give an exact reason when a question asks why.",
+  "pattern": null
+ }
+}

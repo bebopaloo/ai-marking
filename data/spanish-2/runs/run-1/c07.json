@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Mi hermana tienes quince años y es",
+    "alta.",
+    "alta because hermana is feminine"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You explained clearly why your word for 'tall' matches your sister.",
+   "what_changed": "The verb you used for age is not in the form that fits the person you are writing about.",
+   "hint": "Who is the sentence about, and which form of the verb goes with that person?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Above the kitchen. It is quiet and she",
+    "likes it because it is small."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave the position of the bedroom correctly.",
+   "what_changed": "Two details changed places: the description and the reason for liking the room.",
+   "hint": "Which word in the Spanish comes straight after 'porque'?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me gustan las matemáticas porque es",
+    "útiles.",
+    "gustan because matemáticas is plural"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You explained well why the verb for 'like' ends as it does.",
+   "what_changed": "The second verb does not match the thing it is describing.",
+   "hint": "How many things is the second verb talking about?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "white shirt",
+    "black tshirt",
+    "llevé ends in é"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both pieces of clothing with their colours and spotted the ending that shows the past.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El domingo jugué al fútbol y luego mi",
+    "amigo Pablo comió una pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "Both of your past tense verbs are right, with their accents.",
+   "what_changed": "The day at the start is not the day in the English sentence.",
+   "hint": "Which day does the English sentence name, and does your first line match it?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene voy a estudiar francés",
+    "porque quiero trabajo en Francia. Mi",
+    "hermano va a viajar.",
+    "Voy changes to va."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 2,
+   "went_well": "You built both 'going to' phrases correctly.",
+   "what_changed": "The word after 'quiero' is not in the right form. Your last line says that the verb changes but not why.",
+   "hint": "What kind of verb form follows 'quiero', and who is doing the going in your brother's sentence?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use past tense verbs and 'going to' phrases well, and your reasons about agreement are clear.",
+  "work_on": "Practise choosing the verb form that fits who or what the verb is about, and always say why when a question asks you to explain.",
+  "pattern": {
+   "text": "The verb form is wrong: the wrong person or number, or a verb not left in the form needed.",
+   "question_ids": [
+    "q1",
+    "q3",
+    "q6"
+   ]
+  }
+ }
+}

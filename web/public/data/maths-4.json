@@ -1,0 +1,4778 @@
+{
+ "assignment": {
+  "id": "ten-maths-4",
+  "title": "Homework: Data, shape, number and volume",
+  "class_name": "9S Maths",
+  "teacher": "Ms Hart",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Quiz scores",
+    "text": "Sam's quiz scores are 6, 9, 7, 10 and 8. Amy's quiz scores have a mean of 8 and a range of 9. Work out the mean and the range of Sam's scores. Who is more consistent? Give a reason.",
+    "topic": "the mean and the range of data",
+    "marks": 3,
+    "answer": "Mean 8, range 4. Sam is more consistent because Sam's range is smaller.",
+    "worked": [
+     "Add Sam's scores: 6 + 9 + 7 + 10 + 8 = 40.",
+     "Divide by 5: the mean is 8.",
+     "Subtract the smallest score from the largest: 10 - 6 = 4.",
+     "4 is less than 9, so Sam's scores are less spread out."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Mean of Sam's scores is 8, given as the mean. An 8 that is called the range, or a list of scores, is not enough. An 8 found as the middle value (the median method) is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Range of Sam's scores is 4, given as the range. It must be one number: '6 to 10', '6-10' or a list of scores is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Says Sam AND says that Sam's range (or spread) is smaller than Amy's. 'Sam' alone, a comparison of the means, or 'his scores are more consistent' is not enough. A wrong range for Sam that is compared correctly with 9 still earns this mark."
+     }
+    ],
+    "practice": {
+     "text": "What is the range of 3, 11, 5 and 8?",
+     "accepted": [
+      "8",
+      "eight"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Similar shapes",
+    "text": "In maths, what does it mean to say that two shapes are similar? Are all rectangles similar? Give a reason.",
+    "topic": "similar shapes and scale factors",
+    "marks": 3,
+    "answer": "One shape is an enlargement of the other. Not all rectangles are similar, because their sides can be in different ratios.",
+    "worked": [
+     "Similar shapes have equal angles and all their lengths are multiplied by the same scale factor.",
+     "No, not all rectangles are similar.",
+     "A 1 cm by 2 cm rectangle and a 1 cm by 5 cm rectangle have different ratios of sides."
+    ],
+    "scheme": [
+     {
+      "code": "S1",
+      "marks": 1,
+      "text": "Meaning: one shape is an enlargement of the other (it can be the same size), or all matching lengths are multiplied by the same scale factor, or equal angles with sides in the same ratio. 'Same shape', 'look alike', 'nearly the same', 'equal angles' alone, or only an example pair is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says no: not all rectangles are similar, or only some are (only when the sides are in the same ratio). 'All rectangles are similar' and 'no rectangles are similar' do not earn it. 'No' still earns it when the reason is wrong."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: the sides of two rectangles can be in different ratios (different scale factors for length and width), or a correct pair of rectangles that are not similar, with their sizes or a clear description such as a square and a long thin one. 'Because they are not the same' or 'they are different sizes' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "A shape is enlarged by scale factor 3. One side was 4 cm. How many cm is it now?",
+     "accepted": [
+      "12",
+      "12 cm",
+      "twelve"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Changing area units",
+    "text": "A table top has an area of 2.5 m². Change this area into cm². Show your working.",
+    "topic": "metric units of area and volume",
+    "marks": 3,
+    "answer": "25 000 cm²",
+    "worked": [
+     "1 m = 100 cm.",
+     "1 m² = 100 x 100 = 10 000 cm².",
+     "2.5 x 10 000 = 25 000 cm²."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working: shows x 10 000, or x 100 x 100, or 1 m² = 10 000 cm², or changes both sides of a rectangle of area 2.5 m² into cm and multiplies. x 100 once is not enough, and a false statement such as 1 cm² = 10 000 m² is not enough on its own (a correct x 10 000 written beside it still earns the mark). Still earned if 2.5 is copied wrongly or the final product is wrong."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The number 25 000 (any unit or none)."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "Unit of the final answer is cm² (accept cm^2, cm2, sq cm, square cm). cm, m² or no unit is not enough. Earned with a wrong number if the unit of the answer is cm²."
+     }
+    ],
+    "practice": {
+     "text": "How many mm² are in 1 cm²?",
+     "accepted": [
+      "100",
+      "one hundred"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Standard form",
+    "text": "What does it mean to write a number in standard form? Write 0.00047 in standard form.",
+    "topic": "standard form",
+    "marks": 3,
+    "answer": "A number at least 1 and less than 10, multiplied by a power of 10. 0.00047 = 4.7 x 10⁻⁴.",
+    "worked": [
+     "Standard form is a x 10ⁿ.",
+     "a is at least 1 and less than 10, and n is a whole number.",
+     "0.00047 = 4.7 x 10⁻⁴."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Meaning, first part: the first number is at least 1 and less than 10 (accept 'between 1 and 10', 'from 1 up to 10' or 'at least 1 and under 10'). 'A small number', 'a number', 'a whole number from 1 to 9' or only an example is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Meaning, second part: that number is multiplied by a power of 10 (accept '10 to the power of something', 'x 10ⁿ'). Only an example is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "4.7 x 10⁻⁴ (accept 4.7 x 10^-4, or 4.7 x 10 to the -4 or to the power of -4). 4.7 x 10-4 with no sign that -4 is a power is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Write 3000 in standard form.",
+     "accepted": [
+      "3 x 10³",
+      "3 x 10^3",
+      "3x10^3",
+      "3×10³"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Prime numbers",
+    "text": "What is a prime number? Are all prime numbers odd? Give a reason.",
+    "topic": "prime numbers and factors",
+    "marks": 3,
+    "answer": "A number with exactly two factors, 1 and itself. No: 2 is prime and even.",
+    "worked": [
+     "A prime number has exactly two factors: 1 and itself.",
+     "Not all primes are odd.",
+     "2 is a prime number and it is even."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Meaning: a number with exactly two (different) factors, or one that can only be divided by 1 and itself. 'Can be divided by 1 and itself' without 'only' is not enough, and only examples of primes are not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says no: not all prime numbers are odd (or: all except 2)."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: 2 is a prime number and it is even. '2 is even', given as the reason for 'no', is enough. 'Because some are even' without naming 2 is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the only even prime number?",
+     "accepted": [
+      "2",
+      "two"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Water tank mass",
+    "text": "A tank is a cuboid 2 m long, 50 cm wide and 40 cm high inside. Water fills three quarters of its height. 1 litre = 1000 cm³, and 1 litre of water has a mass of 1 kg. Work out the mass of the water. Show your working. Explain why you must change one of the units first.",
+    "topic": "the volume and mass of a water tank",
+    "marks": 6,
+    "answer": "300 kg. All the lengths must be in the same unit before you multiply them.",
+    "worked": [
+     "2 m = 200 cm.",
+     "Height of water = 3/4 of 40 = 30 cm.",
+     "Volume = 200 x 50 x 30 = 300 000 cm³.",
+     "300 000 / 1000 = 300 litres, so the mass is 300 kg.",
+     "The lengths must be in the same unit, or the product is not a volume in cm³."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working: changes 2 m into 200 cm, or changes 50 cm and the height into metres. Must be seen in the working; a final answer or the reason alone does not earn it."
+     },
+     {
+      "code": "M2",
+      "marks": 1,
+      "text": "Working: finds the water height 30 cm (0.3 m), or takes three quarters of the full volume. Using 40 cm with no three quarters is not enough."
+     },
+     {
+      "code": "M3",
+      "marks": 1,
+      "text": "Working: multiplies length, width and a height to get a volume. Earned with wrong values from an earlier mistake (follow through). Adding the lengths is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The number 300 for the mass in kg (also accept 0.3 tonnes). Earned for 300 even if the unit is wrong or missing. 300 000, 30 or 400 is not enough. No follow through."
+     },
+     {
+      "code": "U1",
+      "marks": 1,
+      "text": "The final answer is a mass with the unit kg (accept kilograms, or 0.3 tonnes). Litres, g, cm³ or no unit is not enough. Earned with a wrong number if it is given in kg."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: all the lengths must be in the same unit before you multiply them. 'Because the question says', 'so you get it right' or 'because you have to change it' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "What is the mass, in kg, of 25 litres of water?",
+     "accepted": [
+      "25",
+      "25 kg",
+      "twenty five"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c13",
+    "name": "Nadia Karim"
+   },
+   "summary": {
+    "did_well": "You gave clear reasons and set out your calculations in neat steps.",
+    "work_on": "Check the end of each answer: make sure it has a unit and that the unit fits what the question asks for.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c14",
+    "name": "Owen Price"
+   },
+   "summary": {
+    "did_well": "You reached correct answers and gave short, clear reasons and examples.",
+    "work_on": "When a question asks for working, write down each step that leads to your answer.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c15",
+    "name": "Priya Shah"
+   },
+   "summary": {
+    "did_well": "You use clear meanings and examples, and your calculations with units are well set out.",
+    "work_on": "Check that you have answered every part of a question, including any reason it asks for.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c16",
+    "name": "Quinn Daly"
+   },
+   "summary": {
+    "did_well": "Your working with units and volume is clear, and you support answers with examples.",
+    "work_on": "Practise giving the meaning of a maths word in a sentence, and check which meaning goes with which word.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c17",
+    "name": "Ruby Stone"
+   },
+   "summary": {
+    "did_well": "Your calculations with volume and your explanation about prime numbers are clear.",
+    "work_on": "Answer every part of a question, and explain meanings in your own exact words. Check which unit belongs to each number.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c18",
+    "name": "Samir Haddad"
+   },
+   "summary": {
+    "did_well": "You explain your reasons well and set out calculations with units clearly.",
+    "work_on": "Practise testing a statement about 'all' numbers by checking small examples, including their factors.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c19",
+    "name": "Tessa Moore"
+   },
+   "summary": {
+    "did_well": "You showed your working clearly and often explained your ideas with your own examples.",
+    "work_on": "Practise giving the exact maths meaning of a term, and check that you have answered every part of a question.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c20",
+    "name": "Umar Khan"
+   },
+   "summary": {
+    "did_well": "You showed your working clearly and explained ideas in your own words.",
+    "work_on": "Check that you have answered every part of a question, and check the power of 10 when you write small numbers in standard form.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c21",
+    "name": "Violet Chan"
+   },
+   "summary": {
+    "did_well": "You gave clear reasons and examples, and set out the water tank problem in neat steps.",
+    "work_on": "Practise changing units of area, and check the power of 10 when you write small numbers in standard form.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c22",
+    "name": "Will Baxter"
+   },
+   "summary": {
+    "did_well": "You give clear reasons and exact meanings, especially for shapes, standard form and prime numbers.",
+    "work_on": "Check your additions, and make a start on longer questions by writing down what you know.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c23",
+    "name": "Yara Aziz"
+   },
+   "summary": {
+    "did_well": "Your calculations are clearly set out, and you explain ideas in your own words.",
+    "work_on": "Practise what 'similar' means for shapes, and test it on an enlarged picture.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c24",
+    "name": "Zach Turner"
+   },
+   "summary": {
+    "did_well": "You showed your working clearly, supported your answers with examples and worked through the water tank problem step by step.",
+    "work_on": "Practise changing units of area, and use exact maths words when you explain what something means.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c13",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mean 8 range 4",
+    "Sam, smaller range"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found both values for Sam and used the range to support your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c13-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3519,
+     "w": 0.2393,
+     "h": 0.1
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4885,
+     "w": 0.2625,
+     "h": 0.1115
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "one is an enlargement of the other",
+    "no, a square and a long thin rectangle arent"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used an exact maths word for similar shapes and gave a clear example with two shapes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c13-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3021,
+     "w": 0.4911,
+     "h": 0.0958
+    },
+    {
+     "x": 0.0741,
+     "y": 0.4333,
+     "w": 0.6714,
+     "h": 0.1333
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "100 x 100 = 10000",
+    "2.5 x 10000 = 25000"
+   ],
+   "theme": "unit",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You worked out how to change the area and showed each step of your calculation.",
+    "what_changed": "Your last line gives a number but does not say what it measures.",
+    "hint": "What does your final number count?"
+   },
+   "crop": "maths-4/crops/c13-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.2771,
+     "w": 0.2714,
+     "h": 0.1
+    },
+    {
+     "x": 0.0982,
+     "y": 0.4333,
+     "w": 0.3063,
+     "h": 0.1042
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you move the point till theres one digit thats not",
+    "0 in front of it, so the front bit is 1 or more but",
+    "not up to 10. then say how many tens to times by",
+    "(minus means divide)",
+    "4.7 x 10 to the -4"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained in your own words how big the front number can be, and wrote the small number correctly in standard form.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c13-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.2982,
+     "w": 0.6875,
+     "h": 0.1284
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4541,
+     "w": 0.6911,
+     "h": 0.117
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5894,
+     "w": 0.7312,
+     "h": 0.1239
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7087,
+     "w": 0.3009,
+     "h": 0.1193
+    },
+    {
+     "x": 0.1,
+     "y": 0.8532,
+     "w": 0.2723,
+     "h": 0.1101
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "No they arent. 2 is the odd one out because its",
+    "even. 1 isnt prime either.",
+    "A prime has two factors exactly"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained primes using their factors and named the number that shows your point.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c13-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.3558,
+     "w": 0.6955,
+     "h": 0.1403
+    },
+    {
+     "x": 0.075,
+     "y": 0.561,
+     "w": 0.3688,
+     "h": 0.1481
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7429,
+     "w": 0.458,
+     "h": 0.1584
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "M3",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "2 m = 200 cm",
+    "3/4 x 40 = 30",
+    "200 x 50 x 30 = 300000 cm³",
+    "300000 / 1000 = 300 litres",
+    "all the lengths must be in the same unit to",
+    "multiply"
+   ],
+   "theme": "unit",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "Your working is in clear steps and you explained why the units must match.",
+    "what_changed": "Your last calculation stops at an amount of space filled, but the question asks about something else.",
+    "hint": "Which quantity does the question ask you to find, and what is it measured in?"
+   },
+   "crop": "maths-4/crops/c13-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.382,
+     "w": 0.208,
+     "h": 0.0731
+    },
+    {
+     "x": 0.0634,
+     "y": 0.481,
+     "w": 0.2223,
+     "h": 0.0761
+    },
+    {
+     "x": 0.0884,
+     "y": 0.586,
+     "w": 0.3937,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6865,
+     "w": 0.3848,
+     "h": 0.0883
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8052,
+     "w": 0.6411,
+     "h": 0.0989
+    },
+    {
+     "x": 0.0634,
+     "y": 0.9087,
+     "w": 0.1089,
+     "h": 0.0791
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sam is the consistent one as 4 is less than 9",
+    "for the range. They both average the same",
+    "which is funny.",
+    "range = 4",
+    "mean = 8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared the two ranges with numbers to support your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c14-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.2948,
+     "w": 0.7366,
+     "h": 0.0959
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4369,
+     "w": 0.6795,
+     "h": 0.0924
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5684,
+     "w": 0.2116,
+     "h": 0.087
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6963,
+     "w": 0.1643,
+     "h": 0.0977
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8615,
+     "w": 0.1473,
+     "h": 0.0551
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it means all the sides are timesed by the same",
+    "scale facter",
+    "no they arnt all similer, a 2 by 3 and a 2 by",
+    "10 dont have the same ratio"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained similar shapes using scale factor and gave two rectangles with their sizes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c14-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.2773,
+     "w": 0.7214,
+     "h": 0.1223
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4498,
+     "w": 0.192,
+     "h": 0.107
+    },
+    {
+     "x": 0.092,
+     "y": 0.6201,
+     "w": 0.7009,
+     "h": 0.1135
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7795,
+     "w": 0.4348,
+     "h": 0.1026
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "25000 cm²"
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Your answer is correct and has the right unit.",
+    "what_changed": "The question asks you to show your working, and only the result is written down.",
+    "hint": "Which steps did you take to get from square metres to your answer?"
+   },
+   "crop": "maths-4/crops/c14-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.2948,
+     "w": 0.1598,
+     "h": 0.0983
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its were you have a numbur between 1 and 10",
+    "and you times it by ten to a powr",
+    "0.00047 = 4.7 x 10 to the -4"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained both parts of standard form and then used it on the small number.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c14-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3058,
+     "w": 0.6893,
+     "h": 0.1679
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5263,
+     "w": 0.5429,
+     "h": 0.1253
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6792,
+     "w": 0.4813,
+     "h": 0.1404
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "exactly 2 factors",
+    "no. 2 is even"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered each part briefly and used the exact word 'factors'.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c14-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.3308,
+     "w": 0.2679,
+     "h": 0.1378
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5313,
+     "w": 0.2018,
+     "h": 0.1003
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q6",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "300 kg",
+    "because all the lengths have to be in the same",
+    "unit"
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Your mass is correct with its unit, and you explained why the units must match.",
+    "what_changed": "The question asks you to show your working, but the steps that led to your mass are not written down.",
+    "hint": "What did you work out first, and what did you do next to reach your answer?"
+   },
+   "crop": "maths-4/crops/c14-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.375,
+     "w": 0.1152,
+     "h": 0.0794
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4838,
+     "w": 0.7455,
+     "h": 0.0897
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6074,
+     "w": 0.0563,
+     "h": 0.0544
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mean = 8",
+    "range = 4",
+    "Sam is more consistent"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found both the mean and the range and labelled each one clearly.",
+    "what_changed": "You named a person, but did not say why you chose them.",
+    "hint": "Which of your numbers helps you to compare how spread out the two sets of scores are?"
+   },
+   "crop": "maths-4/crops/c15-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3574,
+     "w": 0.1402,
+     "h": 0.0783
+    },
+    {
+     "x": 0.092,
+     "y": 0.5161,
+     "w": 0.1491,
+     "h": 0.0783
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6365,
+     "w": 0.3384,
+     "h": 0.0924
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "No. Because 1x2 and 1x7 rectangles are",
+    "different ratios even though they both have 4",
+    "right angles.",
+    "similar means same angles and the sides are in",
+    "the same ratio"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used two rectangles with sizes to support your answer, and explained what similar means.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c15-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.2486,
+     "w": 0.6098,
+     "h": 0.1033
+    },
+    {
+     "x": 0.0732,
+     "y": 0.369,
+     "w": 0.6893,
+     "h": 0.1166
+    },
+    {
+     "x": 0.1,
+     "y": 0.5641,
+     "w": 0.1786,
+     "h": 0.0765
+    },
+    {
+     "x": 0.0804,
+     "y": 0.6539,
+     "w": 0.7232,
+     "h": 0.109
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8203,
+     "w": 0.217,
+     "h": 0.088
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a metre squared is 100 by 100 wich is 10000",
+    "10000 + 10000 + 5000 = 25000",
+    "so its 25000 squer cm"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed clearly how many square centimetres make one square metre, and gave a unit with your answer.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c15-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.2948,
+     "w": 0.7063,
+     "h": 0.131
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4345,
+     "w": 0.5116,
+     "h": 0.1245
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5961,
+     "w": 0.3393,
+     "h": 0.1288
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a number from 1 up to 10 times a power of 10",
+    "4.7 x 10 to the -4"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described both parts of standard form and then used them.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c15-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.3351,
+     "w": 0.6857,
+     "h": 0.1351
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5455,
+     "w": 0.2812,
+     "h": 0.1065
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A prime number is a number with exactly two",
+    "factors, 1 and itself."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a precise meaning of a prime number, including the word 'exactly'.",
+    "what_changed": "Your answer stops after the meaning, so the rest of the question is not answered yet.",
+    "hint": "If you list the first few prime numbers, what do you notice about whether they are odd or even?"
+   },
+   "crop": "maths-4/crops/c15-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3429,
+     "w": 0.6946,
+     "h": 0.1481
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5584,
+     "w": 0.3071,
+     "h": 0.1013
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "U1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "full tank = 200 x 50 x 40 = 400000 cm³ =",
+    "400 litres",
+    "three quarters of 400 = 300",
+    "so the water weighs 300 kg",
+    "I changed 2m to 200cm because you cant",
+    "multiply metres by centimetres and get a",
+    "sensible answer. A full one would be really",
+    "heavy to lift"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step in order and explained why the units had to match.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c15-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3489,
+     "w": 0.5946,
+     "h": 0.0607
+    },
+    {
+     "x": 0.083,
+     "y": 0.4308,
+     "w": 0.1277,
+     "h": 0.0537
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4944,
+     "w": 0.3929,
+     "h": 0.0791
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6003,
+     "w": 0.3732,
+     "h": 0.0621
+    },
+    {
+     "x": 0.075,
+     "y": 0.6638,
+     "w": 0.5643,
+     "h": 0.072
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7556,
+     "w": 0.5714,
+     "h": 0.072
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8432,
+     "w": 0.583,
+     "h": 0.0636
+    },
+    {
+     "x": 0.0839,
+     "y": 0.9195,
+     "w": 0.1696,
+     "h": 0.0678
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "40 divided by 5 = 8 so the mean is 8",
+    "10 - 6 = 4 so the rang is 4",
+    "sam is more consistant because his range is",
+    "smaller then amys"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed how you found the mean and the range, and compared the range with Amy's.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c16-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3327,
+     "w": 0.6071,
+     "h": 0.1058
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4712,
+     "w": 0.4402,
+     "h": 0.125
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6288,
+     "w": 0.7509,
+     "h": 0.1115
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7596,
+     "w": 0.3179,
+     "h": 0.1019
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "like a 3 by 4 rectangle and a 6 by 8 one",
+    "those are similar",
+    "no because a 3 by 4 and a 3 by 20 have",
+    "different ratios"
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You chose two rectangles with sizes to support your answer about all rectangles.",
+    "what_changed": "For the first part you gave an example, but not what the word means.",
+    "hint": "What has happened to each side of your first rectangle to make your second one?"
+   },
+   "crop": "maths-4/crops/c16-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.2646,
+     "w": 0.6643,
+     "h": 0.1208
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4333,
+     "w": 0.2848,
+     "h": 0.1125
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6,
+     "w": 0.7045,
+     "h": 0.125
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7312,
+     "w": 0.3,
+     "h": 0.1062
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "i pretended the table is 2.5m by 1m",
+    "thats 250cm by 100cm",
+    "250 x 100 = 25000 cm²"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You pictured the table as a rectangle and changed both sides before multiplying.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c16-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.2729,
+     "w": 0.6232,
+     "h": 0.1313
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4062,
+     "w": 0.408,
+     "h": 0.125
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5687,
+     "w": 0.4179,
+     "h": 0.1208
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4.7 x 10 to the -4",
+    "standard form is a x 10 to the n where a is",
+    "at least 1 but under 10. scientists use it",
+    "for really tiny or huge things"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave the limits for the first number clearly and used the form.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c16-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3108,
+     "w": 0.3045,
+     "h": 0.1328
+    },
+    {
+     "x": 0.0759,
+     "y": 0.4912,
+     "w": 0.7634,
+     "h": 0.1328
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6692,
+     "w": 0.6937,
+     "h": 0.1303
+    },
+    {
+     "x": 0.1018,
+     "y": 0.817,
+     "w": 0.4964,
+     "h": 0.1679
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a prime number has more than two factors.",
+    "its the composite ones that only have 1 and",
+    "itself",
+    "no because 2 is even"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You used a particular number as your reason in the second part.",
+    "what_changed": "In your first lines, the descriptions of two kinds of number changed places.",
+    "hint": "If you list all the factors of 7 and of 8, which of the two is prime?"
+   },
+   "crop": "maths-4/crops/c16-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3058,
+     "w": 0.7339,
+     "h": 0.1729
+    },
+    {
+     "x": 0.0741,
+     "y": 0.4912,
+     "w": 0.717,
+     "h": 0.1454
+    },
+    {
+     "x": 0.0821,
+     "y": 0.6742,
+     "w": 0.092,
+     "h": 0.0952
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8321,
+     "w": 0.3563,
+     "h": 0.1253
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 4
+    },
+    {
+     "code": "M3",
+     "line": 5
+    },
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 metres is 200 cm because all the lenghts",
+    "have to be in the same units or the timesing",
+    "is rong",
+    "40 ÷ 4 x 3 = 30cm",
+    "200x50x30 = 300 000cm3",
+    "thats 300 liters so 300 kilogrammes"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why the units must match and showed every step of your working.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c16-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.3721,
+     "w": 0.7473,
+     "h": 0.1015
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4721,
+     "w": 0.7884,
+     "h": 0.0838
+    },
+    {
+     "x": 0.0723,
+     "y": 0.6029,
+     "w": 0.1161,
+     "h": 0.0632
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6853,
+     "w": 0.3107,
+     "h": 0.0926
+    },
+    {
+     "x": 0.0705,
+     "y": 0.7971,
+     "w": 0.467,
+     "h": 0.075
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8838,
+     "w": 0.6607,
+     "h": 0.1074
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mean 8 range 4",
+    "Sam. smaller range"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You labelled the mean and the range, and gave a short reason for your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c17-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.3462,
+     "w": 0.2446,
+     "h": 0.1077
+    },
+    {
+     "x": 0.1018,
+     "y": 0.4692,
+     "w": 0.2812,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "S1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Similar shapes have the same angles and all",
+    "the sides are multiplied by the same scale",
+    "factor."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what similar means, including the angles and the scale factor.",
+    "what_changed": "Your answer stops after the meaning, so the question about rectangles is not answered yet.",
+    "hint": "If you draw a few rectangles of different shapes, does your meaning work for every pair?"
+   },
+   "crop": "maths-4/crops/c17-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.2812,
+     "w": 0.7,
+     "h": 0.1167
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4271,
+     "w": 0.6902,
+     "h": 0.1229
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5958,
+     "w": 0.1125,
+     "h": 0.0938
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "2.5 x 10000 = 25000",
+    "so 2.5 cm² = 25000 m²"
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You showed the multiplication you used to change the area.",
+    "what_changed": "In your last line, the units changed places.",
+    "hint": "Which unit did the question start with, and which unit did it ask you to change into?"
+   },
+   "crop": "maths-4/crops/c17-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.2625,
+     "w": 0.3759,
+     "h": 0.1125
+    },
+    {
+     "x": 0.0955,
+     "y": 0.425,
+     "w": 0.3768,
+     "h": 0.1021
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q4",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "unreadable",
+    "detail": "Part of the answer is unreadable: Line 3: it is not clear whether there is a minus sign joined to the 4 in the power, or only a 4. A1 is not awarded; please check the page."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "standard form is when you put the number",
+    "into the form that is standard form",
+    "4.7 x 10 to the [?]4"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You wrote your number as a multiplication with 10.",
+    "what_changed": "Your meaning repeats the words 'standard form' without saying what such a number looks like.",
+    "hint": "What must be true about each part of a number written in this form?"
+   },
+   "crop": "maths-4/crops/c17-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3058,
+     "w": 0.6777,
+     "h": 0.1554
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5038,
+     "w": 0.5848,
+     "h": 0.1328
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6692,
+     "w": 0.3152,
+     "h": 0.1404
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "No they arent, 2 is the odd one out",
+    "because its even. 1 isnt prime either.",
+    "A prime has two factors exactly"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You backed up your answer with a particular number and gave the meaning of a prime.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c17-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.3233,
+     "w": 0.6009,
+     "h": 0.1679
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4887,
+     "w": 0.6259,
+     "h": 0.1654
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6817,
+     "w": 0.5062,
+     "h": 0.1529
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "M3",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "U1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2m = 200cm",
+    "3/4 of 40 = 30",
+    "200 x 50 x 30 = 300000",
+    "300000 / 1000 = 300 kg",
+    "lengths need the same unit to times them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out every step in order and explained why the units had to match.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c17-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3838,
+     "w": 0.1946,
+     "h": 0.0647
+    },
+    {
+     "x": 0.1009,
+     "y": 0.475,
+     "w": 0.2732,
+     "h": 0.0765
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5794,
+     "w": 0.4179,
+     "h": 0.0794
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6838,
+     "w": 0.4393,
+     "h": 0.0853
+    },
+    {
+     "x": 0.0625,
+     "y": 0.7971,
+     "w": 0.6875,
+     "h": 0.0985
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sam is the consistent one as 4 is less than",
+    "9 for the range. They both average the",
+    "same which is funny.",
+    "range = 4",
+    "mean = 8"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared the two ranges to support your choice, and labelled your mean and range.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c18-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3233,
+     "w": 0.6634,
+     "h": 0.0906
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4423,
+     "w": 0.5973,
+     "h": 0.0941
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5808,
+     "w": 0.3054,
+     "h": 0.1137
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7247,
+     "w": 0.1411,
+     "h": 0.0782
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8419,
+     "w": 0.1375,
+     "h": 0.0764
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it means all the sides are timesed by the",
+    "same scale facter",
+    "no they arnt all similer, a 2 by 3 and a 2",
+    "by 10 dont have the same ratio"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained similar using a scale factor and chose two rectangles to show your point.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c18-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3144,
+     "w": 0.6062,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4716,
+     "w": 0.283,
+     "h": 0.0961
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6376,
+     "w": 0.6509,
+     "h": 0.1288
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7882,
+     "w": 0.4982,
+     "h": 0.1288
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "25.000 cm2",
+    "because 2.5 x 100 = 250 and then x 100",
+    "again its x100 twice as area has two",
+    "directions"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why you multiplied twice when changing an area.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c18-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.2838,
+     "w": 0.1786,
+     "h": 0.1201
+    },
+    {
+     "x": 0.0705,
+     "y": 0.4694,
+     "w": 0.6196,
+     "h": 0.1223
+    },
+    {
+     "x": 0.0857,
+     "y": 0.6266,
+     "w": 0.6098,
+     "h": 0.1157
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7926,
+     "w": 0.1562,
+     "h": 0.107
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its were you have a numbur between 1 and",
+    "10 and you times it by ten to a powr",
+    "0.00047 = 4.7 x 10 to the -4"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described both parts of standard form and then used them.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c18-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.374,
+     "w": 0.6554,
+     "h": 0.1481
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5688,
+     "w": 0.5795,
+     "h": 0.1506
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7403,
+     "w": 0.4116,
+     "h": 0.1455
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "has exactly two factors",
+    "yes all primes are odd because even",
+    "numbers can always be halved"
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You gave a precise meaning of a prime number, using the word 'exactly'.",
+    "what_changed": "The thinking changed when you decided that a number which can be halved cannot be prime.",
+    "hint": "Can you test each of the smallest even numbers by listing all of its factors?"
+   },
+   "crop": "maths-4/crops/c18-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3662,
+     "w": 0.3973,
+     "h": 0.1351
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5792,
+     "w": 0.5384,
+     "h": 0.1195
+    },
+    {
+     "x": 0.075,
+     "y": 0.761,
+     "w": 0.4723,
+     "h": 0.1273
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "i did it all in metres",
+    "50cm = 0.5m and 40cm = 0.4m",
+    "water height 0.3m",
+    "2 x 0.5 x 0.3 = 0.3 m3",
+    "a metre cube holds 1000 litres so 300 litres",
+    "= 300 kg",
+    "you need every side measured the same",
+    "way, mixing m and cm makes nonsense"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You kept every length in metres, showed each step and explained why the units must match.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c18-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.363,
+     "w": 0.2866,
+     "h": 0.0579
+    },
+    {
+     "x": 0.0768,
+     "y": 0.4322,
+     "w": 0.408,
+     "h": 0.065
+    },
+    {
+     "x": 0.1,
+     "y": 0.524,
+     "w": 0.258,
+     "h": 0.0621
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6003,
+     "w": 0.3125,
+     "h": 0.0593
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6751,
+     "w": 0.6232,
+     "h": 0.0932
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7669,
+     "w": 0.1143,
+     "h": 0.065
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8404,
+     "w": 0.5643,
+     "h": 0.0678
+    },
+    {
+     "x": 0.0714,
+     "y": 0.9251,
+     "w": 0.5375,
+     "h": 0.0664
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mean: 6+9+7+10+8 is 40, shared 5 ways is 8",
+    "each",
+    "range: biggest take smallest is 4",
+    "sam. his marks are bunched closer together",
+    "than amys, hers are spread over 9"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You labelled the mean and the range, and compared how spread out the two sets of scores are.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c19-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3278,
+     "w": 0.6036,
+     "h": 0.0889
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4889,
+     "w": 0.0571,
+     "h": 0.0537
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6111,
+     "w": 0.4545,
+     "h": 0.0926
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7407,
+     "w": 0.5741,
+     "h": 0.1019
+    },
+    {
+     "x": 0.0839,
+     "y": 0.8796,
+     "w": 0.4714,
+     "h": 0.1037
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "No. Because 1x2 and 1x7 rectangles are",
+    "different ratios even though they both have 4",
+    "right angles.",
+    "similar means same angles and the sides are in",
+    "the same ratio"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two rectangles to show your point and explained why equal angles are not the whole story.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c19-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.284,
+     "w": 0.5705,
+     "h": 0.09
+    },
+    {
+     "x": 0.0723,
+     "y": 0.406,
+     "w": 0.6295,
+     "h": 0.106
+    },
+    {
+     "x": 0.0688,
+     "y": 0.582,
+     "w": 0.167,
+     "h": 0.102
+    },
+    {
+     "x": 0.0661,
+     "y": 0.726,
+     "w": 0.6687,
+     "h": 0.1
+    },
+    {
+     "x": 0.0714,
+     "y": 0.874,
+     "w": 0.2009,
+     "h": 0.078
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a metre squared is 100 by 100 wich is 10000",
+    "10000 + 10000 + 5000 = 25000",
+    "so its 25000 squer cm"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You started from the size of one square metre and built up the area in clear steps.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c19-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3121,
+     "w": 0.6259,
+     "h": 0.1344
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4601,
+     "w": 0.4223,
+     "h": 0.1093
+    },
+    {
+     "x": 0.083,
+     "y": 0.656,
+     "w": 0.3232,
+     "h": 0.1048
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it means writing it the normal standard way",
+    "that everyone uses, not a weird way",
+    "4.7 x 10 to the -4"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You wrote the small number correctly in standard form.",
+    "what_changed": "Your explanation treats 'standard' as meaning usual, but in maths this form has its own rules.",
+    "hint": "Look at the number you wrote: what two parts is it made of, and what must be true about each part?"
+   },
+   "crop": "maths-4/crops/c19-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3308,
+     "w": 0.592,
+     "h": 0.1278
+    },
+    {
+     "x": 0.092,
+     "y": 0.5414,
+     "w": 0.5045,
+     "h": 0.1178
+    },
+    {
+     "x": 0.0714,
+     "y": 0.7093,
+     "w": 0.25,
+     "h": 0.1078
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its a number you cant make into a rectangle of",
+    "dots except one long line, so only 1 x itself",
+    "not all of them. two is prime and its in the 2",
+    "times table"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used a picture of dots to explain what makes a number prime, and gave an example to answer the second part.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c19-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3183,
+     "w": 0.6759,
+     "h": 0.1429
+    },
+    {
+     "x": 0.0741,
+     "y": 0.4762,
+     "w": 0.5946,
+     "h": 0.1353
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6617,
+     "w": 0.617,
+     "h": 0.1253
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8546,
+     "w": 0.15,
+     "h": 0.0952
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "M3",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "U1",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2m = 200cm",
+    "40 x 3/4 = 30cm",
+    "200 x 50 x 30 = 300000 cm³",
+    "= 300 litres",
+    "mass = 300 kg"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "Every step of your calculation is clear, from the change of unit to the mass at the end.",
+    "what_changed": "You changed a unit but did not explain why, which the question also asks for.",
+    "hint": "What would go wrong if you multiplied the lengths just as the question gives them?"
+   },
+   "crop": "maths-4/crops/c19-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3794,
+     "w": 0.1554,
+     "h": 0.0632
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4853,
+     "w": 0.2214,
+     "h": 0.0676
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5676,
+     "w": 0.4188,
+     "h": 0.0868
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7118,
+     "w": 0.1634,
+     "h": 0.0544
+    },
+    {
+     "x": 0.092,
+     "y": 0.8162,
+     "w": 0.1973,
+     "h": 0.075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "40 divided by 5 = 8 so the meen is 8",
+    "10 - 6 = 4 so the rang is 4",
+    "sam is more consistant becuase his range is",
+    "smaller then amys"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed how you found both the mean and the range, and you compared Sam's range with Amy's.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c20-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3534,
+     "w": 0.5652,
+     "h": 0.1044
+    },
+    {
+     "x": 0.1027,
+     "y": 0.49,
+     "w": 0.4357,
+     "h": 0.0944
+    },
+    {
+     "x": 0.075,
+     "y": 0.6205,
+     "w": 0.6786,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8112,
+     "w": 0.258,
+     "h": 0.0743
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its when you could zoom in or out on one and",
+    "get exactly the other one",
+    "only some rectangles do that, if you zoom a 5",
+    "by 4 one it stays fat so it never turns into a",
+    "skinny 5 by 1 one"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the idea in your own words with zooming, and gave two rectangles that show your point.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c20-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.2333,
+     "w": 0.7259,
+     "h": 0.1281
+    },
+    {
+     "x": 0.0813,
+     "y": 0.4073,
+     "w": 0.3964,
+     "h": 0.0918
+    },
+    {
+     "x": 0.0777,
+     "y": 0.5392,
+     "w": 0.7473,
+     "h": 0.1071
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6558,
+     "w": 0.7339,
+     "h": 0.1243
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8298,
+     "w": 0.2679,
+     "h": 0.0994
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "100 x 100 = 10000",
+    "2.5 x 10000 = 25000 cm²"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed both steps clearly and gave your answer with its unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c20-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.2838,
+     "w": 0.2643,
+     "h": 0.1114
+    },
+    {
+     "x": 0.0777,
+     "y": 0.3996,
+     "w": 0.4134,
+     "h": 0.1507
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a x 10 to the n where a is from 1 up to 10",
+    "4.7 x 10 to the -6"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You described both parts of standard form using letters.",
+    "what_changed": "The change is in the power of 10 that you wrote for the small number.",
+    "hint": "How can you check, place by place, that your standard form gives back the number you started with?"
+   },
+   "crop": "maths-4/crops/c20-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3358,
+     "w": 0.6652,
+     "h": 0.1404
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5188,
+     "w": 0.2938,
+     "h": 0.1103
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A prime number is a number with exactly two",
+    "factors, 1 and itself."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear and exact meaning of a prime number.",
+    "what_changed": "You answered the first question but stopped before the other part.",
+    "hint": "Have you answered every question printed above your answer space?"
+   },
+   "crop": "maths-4/crops/c20-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3333,
+     "w": 0.6786,
+     "h": 0.1353
+    },
+    {
+     "x": 0.1009,
+     "y": 0.5188,
+     "w": 0.3241,
+     "h": 0.1153
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "U1",
+     "line": 5
+    },
+    {
+     "code": "R1",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 metres is 200 cm becuse all the lenghts have",
+    "to be in the same units or the timesing is rong",
+    "40 ÷ 4 x 3 = 30cm",
+    "200x50x30 = 300 000cm3",
+    "thats 300 liters so 300 kilogrammes"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out every step and explained why the lengths need the same unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c20-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3721,
+     "w": 0.7259,
+     "h": 0.0706
+    },
+    {
+     "x": 0.0813,
+     "y": 0.4897,
+     "w": 0.7045,
+     "h": 0.0647
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5941,
+     "w": 0.2821,
+     "h": 0.0603
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7015,
+     "w": 0.3786,
+     "h": 0.075
+    },
+    {
+     "x": 0.092,
+     "y": 0.8162,
+     "w": 0.5446,
+     "h": 0.0779
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "Mean 8 range 4",
+    "Sam, smaller range"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You found both values for Sam and used the range to support your choice.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c21-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.3481,
+     "w": 0.2054,
+     "h": 0.0942
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4808,
+     "w": 0.2375,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "one is an enlargement of the other",
+    "no, a square and a long thin rectangle arent"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used an exact maths word for similar shapes and gave a clear example with two shapes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c21-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.2833,
+     "w": 0.442,
+     "h": 0.1104
+    },
+    {
+     "x": 0.0652,
+     "y": 0.4125,
+     "w": 0.567,
+     "h": 0.1396
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you always times by 100 to go from metres to",
+    "centimetres",
+    "2.5 x 100 = 250 cm²"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You showed your working and gave your answer in square units of centimetres.",
+    "what_changed": "The thinking changed when you used the rule for changing a length to change an area.",
+    "hint": "If you draw a square that is 1 m on each side, how many small 1 cm squares would fit inside it?"
+   },
+   "crop": "maths-4/crops/c21-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.2792,
+     "w": 0.6009,
+     "h": 0.125
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4396,
+     "w": 0.1437,
+     "h": 0.0917
+    },
+    {
+     "x": 0.0813,
+     "y": 0.6021,
+     "w": 0.2946,
+     "h": 0.1
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "number between 1 and 10 then x 10 to a power",
+    "0.00047 = 4.7 x 10 to the -3"
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained both parts of what standard form means.",
+    "what_changed": "The change is in the power of 10 that you wrote for the small number.",
+    "hint": "How can you check, place by place, that your standard form gives back the number you started with?"
+   },
+   "crop": "maths-4/crops/c21-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.3409,
+     "w": 0.617,
+     "h": 0.1579
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5088,
+     "w": 0.3973,
+     "h": 0.1328
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "No they arent, 2 is the odd one out because its",
+    "even. 1 isnt prime either.",
+    "A prime has two factors exactly"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained primes using their factors and named the number that shows your point.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c21-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3358,
+     "w": 0.6214,
+     "h": 0.1479
+    },
+    {
+     "x": 0.0875,
+     "y": 0.5213,
+     "w": 0.3036,
+     "h": 0.1328
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6867,
+     "w": 0.4107,
+     "h": 0.1579
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "M3",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "U1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2m = 200cm",
+    "3/4 of 40 = 30",
+    "200 x 50 x 30 = 300000",
+    "300000 / 1000 = 300 kg",
+    "lengths need the same unit to times them"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your working is in clear steps and you explained why the units must match.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c21-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3735,
+     "w": 0.1804,
+     "h": 0.0735
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4897,
+     "w": 0.2313,
+     "h": 0.0706
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5721,
+     "w": 0.3839,
+     "h": 0.0912
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6971,
+     "w": 0.3545,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8059,
+     "w": 0.5062,
+     "h": 0.0824
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6+9+7+10+8 = 42",
+    "42 / 5 = 8.4 mean",
+    "range 10 - 6 = 4",
+    "Sam because he has the smaller range"
+   ],
+   "theme": "slip",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You showed your working for the range and gave a clear reason for your choice.",
+    "what_changed": "A small addition mistake in your first line carried into the mean.",
+    "hint": "Can you add the five scores again in a different order to check your total?"
+   },
+   "crop": "maths-4/crops/c22-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3269,
+     "w": 0.2429,
+     "h": 0.0923
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4577,
+     "w": 0.2625,
+     "h": 0.1019
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6173,
+     "w": 0.2339,
+     "h": 0.1
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7615,
+     "w": 0.4991,
+     "h": 0.0923
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "S1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it means all the sides are timesed by the same scale",
+    "facter",
+    "no they arnt all similer, a 2 by 3 and a 2 by 10 dont",
+    "have the same ratio"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained similar using a scale factor and chose two rectangles to show your point.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c22-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.2542,
+     "w": 0.7098,
+     "h": 0.1521
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4354,
+     "w": 0.0857,
+     "h": 0.0958
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5417,
+     "w": 0.717,
+     "h": 0.1667
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7375,
+     "w": 0.2777,
+     "h": 0.1104
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "25,000 cm2",
+    "because 2.5 x 100 = 250 and then x 100 again. its",
+    "x100 twice as area has two directions"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained why you multiplied twice when changing an area.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c22-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.2812,
+     "w": 0.1625,
+     "h": 0.0979
+    },
+    {
+     "x": 0.1009,
+     "y": 0.3896,
+     "w": 0.7286,
+     "h": 0.1437
+    },
+    {
+     "x": 0.0813,
+     "y": 0.5708,
+     "w": 0.5188,
+     "h": 0.1146
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its were you have a numbur between 1 and 10 and you",
+    "times it by ten to a powr",
+    "0.00047 = 4.7 x 10 to the -4"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described both parts of standard form and then used them.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c22-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3058,
+     "w": 0.7196,
+     "h": 0.1629
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5288,
+     "w": 0.3536,
+     "h": 0.1203
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6892,
+     "w": 0.4205,
+     "h": 0.1454
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "exactly 2 factors",
+    "no, 2 is even"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, exact meaning and used a particular number as your reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c22-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3358,
+     "w": 0.242,
+     "h": 0.1429
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5363,
+     "w": 0.1741,
+     "h": 0.1028
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q6",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Which of the three lengths is in a different unit from the other two?"
+   },
+   "crop": "maths-4/crops/c22-q6.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "mean 6+9+7+10+8 is 40, shared 5 ways is 8",
+    "each",
+    "range: biggest take smallest is 4",
+    "sam. his marks are bunched closer together",
+    "than amys, hers are spread over 9"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained in your own words what the mean and range show, and compared the two sets of scores.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c23-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.2877,
+     "w": 0.7125,
+     "h": 0.119
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4512,
+     "w": 0.0714,
+     "h": 0.0693
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5506,
+     "w": 0.5348,
+     "h": 0.1368
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6821,
+     "w": 0.6821,
+     "h": 0.103
+    },
+    {
+     "x": 0.1,
+     "y": 0.8224,
+     "w": 0.533,
+     "h": 0.1048
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "similar shapes have to be exactly the same size",
+    "and the same shape",
+    "no, because a 2 by 3 and a 4 by 6 are",
+    "different sizes so they arent similar"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You chose two rectangles with sizes to test your idea.",
+    "what_changed": "The thinking changed in your first line, where size became part of what 'similar' means.",
+    "hint": "When a photo is enlarged, what stays the same about its shape and what changes?"
+   },
+   "crop": "maths-4/crops/c23-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.2664,
+     "w": 0.7277,
+     "h": 0.155
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4279,
+     "w": 0.3179,
+     "h": 0.1288
+    },
+    {
+     "x": 0.0652,
+     "y": 0.5983,
+     "w": 0.6232,
+     "h": 0.1354
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7576,
+     "w": 0.5982,
+     "h": 0.1245
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a metre squared is 100 by 100 wich is 10000",
+    "10000 + 10000 + 5000 = 25000",
+    "so its 25000 squer cm"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed clearly how many square centimetres make one square metre, and gave a unit with your answer.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c23-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.2664,
+     "w": 0.7232,
+     "h": 0.1943
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4541,
+     "w": 0.5143,
+     "h": 0.1157
+    },
+    {
+     "x": 0.1018,
+     "y": 0.607,
+     "w": 0.3625,
+     "h": 0.1114
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a number from 1 up to 10 times a power of 10",
+    "4.7 x 10 to the -4"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described both parts of standard form and then used them.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c23-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3377,
+     "w": 0.6991,
+     "h": 0.161
+    },
+    {
+     "x": 0.1009,
+     "y": 0.5351,
+     "w": 0.283,
+     "h": 0.1169
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "method_not_in_scheme",
+    "detail": "The method is not in the mark scheme: Defines a prime by arranging dots: the only rectangle is one line, so only 1 x itself. This matches 'only divided by 1 and itself', so B1 is given. The wording does not rule out the number 1; please check. 'In the 2 times table' is taken as 'even' for R1."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its a number you cant make into a rectangle of",
+    "dots except one long line, so only 1 x itself",
+    "not all of them two is prime and its in the 2",
+    "times table"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used a picture of dots to explain what makes a number prime, and gave a particular number as your reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c23-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3169,
+     "w": 0.7821,
+     "h": 0.187
+    },
+    {
+     "x": 0.067,
+     "y": 0.4286,
+     "w": 0.692,
+     "h": 0.2078
+    },
+    {
+     "x": 0.083,
+     "y": 0.6416,
+     "w": 0.6911,
+     "h": 0.1455
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7922,
+     "w": 0.183,
+     "h": 0.1506
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "U1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "full tank = 200 x 50 x 40 = 400000 cm³ = 400",
+    "litres",
+    "three quarters of 400 = 300",
+    "so the water weighs 300 kg",
+    "I changed 2m to 200cm because you cant",
+    "multiply metres by centimetres and get a",
+    "sensible answer. A full one would be really",
+    "heavy to lift"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each step in order and explained why the units had to match.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c23-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3418,
+     "w": 0.6705,
+     "h": 0.0833
+    },
+    {
+     "x": 0.0973,
+     "y": 0.428,
+     "w": 0.0759,
+     "h": 0.0621
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4873,
+     "w": 0.4143,
+     "h": 0.0989
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5791,
+     "w": 0.4,
+     "h": 0.0805
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6653,
+     "w": 0.5616,
+     "h": 0.0763
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7429,
+     "w": 0.5661,
+     "h": 0.0819
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8023,
+     "w": 0.6268,
+     "h": 0.0847
+    },
+    {
+     "x": 0.0857,
+     "y": 0.9025,
+     "w": 0.1812,
+     "h": 0.0847
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "40 divided by 5 = 8 so the meen is 8",
+    "10 - 6 = 4 so the rang is 4",
+    "sam is more consistant becuase his range is",
+    "smaller then amys"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed how you found both the mean and the range, and you compared Sam's range with Amy's.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c24-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.3212,
+     "w": 0.5366,
+     "h": 0.1173
+    },
+    {
+     "x": 0.083,
+     "y": 0.4904,
+     "w": 0.3875,
+     "h": 0.1
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6192,
+     "w": 0.5795,
+     "h": 0.1038
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7596,
+     "w": 0.2411,
+     "h": 0.1077
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its when one is like the other one but the stuff",
+    "has been made bigger",
+    "no because a 2 by 4 and a 2 by 9 are not in",
+    "the same ratio"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave two rectangles with their sizes and said that their ratios are not the same.",
+    "what_changed": "In your first part, the words 'like' and 'stuff' do not say exactly what changes between the two shapes, or how.",
+    "hint": "Which measurements of the shape change, and what must be true about the way each one changes?"
+   },
+   "crop": "maths-4/crops/c24-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.2792,
+     "w": 0.6366,
+     "h": 0.1104
+    },
+    {
+     "x": 0.0652,
+     "y": 0.4313,
+     "w": 0.2955,
+     "h": 0.1187
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5917,
+     "w": 0.6402,
+     "h": 0.1208
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7396,
+     "w": 0.208,
+     "h": 0.1104
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "U1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "1 m = 100 cm so 1 m² = 100 cm²",
+    "2.5 x 100 = 250 cm²"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You showed your working and gave your answer in square units of centimetres.",
+    "what_changed": "The thinking changed when you went from the link between metres and centimetres to the link between square metres and square centimetres.",
+    "hint": "If you draw a square that is 1 m on each side, how many small 1 cm squares would fit inside it?"
+   },
+   "crop": "maths-4/crops/c24-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.2875,
+     "w": 0.4429,
+     "h": 0.0958
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4333,
+     "w": 0.2786,
+     "h": 0.0958
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4.7 x 10 to the -4",
+    "standard form is a x 10 to the n where a is at",
+    "least 1 but under 10 scientists use it for really",
+    "tiny or huge things"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained both parts of standard form clearly and wrote the small number in that form.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c24-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3358,
+     "w": 0.2634,
+     "h": 0.1103
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5038,
+     "w": 0.6679,
+     "h": 0.1253
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6566,
+     "w": 0.6518,
+     "h": 0.1278
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8246,
+     "w": 0.2545,
+     "h": 0.1604
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "A1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "a number that only devides by 1 and its self",
+    "no becuase 2 is a prime numbre and its even"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what a prime number is and used a clear example to support your answer.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c24-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3358,
+     "w": 0.6071,
+     "h": 0.1454
+    },
+    {
+     "x": 0.0795,
+     "y": 0.4887,
+     "w": 0.6259,
+     "h": 0.1554
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "M1",
+     "M2",
+     "M3",
+     "A1",
+     "U1",
+     "R1"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "U1",
+     "line": 5
+    },
+    {
+     "code": "R1",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "2 metres is 200 cm because all the lenghts have",
+    "to be in the same units or the timesing is rong",
+    "40 ÷ 4 x 3 = 30cm",
+    "200x50x30= 300 000cm3",
+    "thats 300 litres so 300 kilogrammes"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out every step and explained why the lengths need the same unit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "maths-4/crops/c24-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3559,
+     "w": 0.6723,
+     "h": 0.0912
+    },
+    {
+     "x": 0.0786,
+     "y": 0.4691,
+     "w": 0.6429,
+     "h": 0.0853
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5971,
+     "w": 0.275,
+     "h": 0.0676
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7,
+     "w": 0.4027,
+     "h": 0.0721
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8,
+     "w": 0.5071,
+     "h": 0.0735
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": {
+  "question": "A box has a mass of 6 kg. Gravity is 10 N/kg. Find its weight.",
+  "lines": [
+   "weight = mass × gravity",
+   "= 6 × 10",
+   "= 60 N"
+  ],
+  "tips": [
+   "Start each step on a new line.",
+   "Leave a gap between numbers, so that each digit is clear.",
+   "If you make a mistake, put one line through it and write it again."
+  ],
+  "image": "tidy-example.webp"
+ }
+}

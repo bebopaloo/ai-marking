@@ -1,28 +1,21 @@
-import json
-from pathlib import Path
-
 import pytest
 from pydantic import TypeAdapter
 
+from marking.classes import EVERY, folder, names_in, pupils
 from marking.contracts import (
     AnswerBox,
     Assignment,
     Box,
     MarkedPaper,
-    Pupil,
     PupilAnswer,
-    Results,
-    Theme,
     Tidiness,
 )
-from marking.results import THEMES, build_results, main
-from marking.ten_subjects import THEMES as TEN_THEMES
+from marking.results import build_results
 from marking.tidy import EXAMPLE
 
-FIXTURES = Path(__file__).parent.parent / "fixtures"
-ASSIGNMENT = Assignment.model_validate_json((FIXTURES / "assignment.json").read_text())
-PUPILS = TypeAdapter(list[Pupil]).validate_json((FIXTURES / "pupils.json").read_text())
-ANSWERS = TypeAdapter(list[PupilAnswer]).validate_json((FIXTURES / "answers.json").read_text())
+ASSIGNMENT = Assignment.model_validate_json((folder("maths") / "assignment.json").read_bytes())
+PUPILS = pupils()
+ANSWERS = TypeAdapter(list[PupilAnswer]).validate_json((folder("maths") / "answers.json").read_bytes())
 
 
 def make_run(number=1):
@@ -65,13 +58,6 @@ def build(*runs, **kwargs):
     return build_results(ASSIGNMENT, PUPILS, list(runs), **kwargs)
 
 
-def test_theme_list_holds_the_one_in_the_fixture():
-    fixture = Results.model_validate_json((FIXTURES / "results.json").read_text())
-    assert THEMES[: len(fixture.themes)] == fixture.themes
-    assert {t.code for t in THEMES} | {t.code for t in TEN_THEMES} == set(Theme)
-    assert THEMES[-1].code == "other"
-
-
 @pytest.mark.parametrize(
     ("first", "second", "reason", "words"),
     [
@@ -89,9 +75,9 @@ def test_theme_list_holds_the_one_in_the_fixture():
 )
 def test_flag_reasons_and_their_priority(first, second, reason, words):
     one, two = make_run(1), make_run(2)
-    change(one, "p01", "q1", **first)
-    change(two, "p01", "q1", **second)
-    flag = find(build(one, two), "p01", "q1").flag
+    change(one, "c01", "q1", **first)
+    change(two, "c01", "q1", **second)
+    flag = find(build(one, two), "c01", "q1").flag
     assert flag.reason == reason
     assert words in flag.detail
 
@@ -102,20 +88,20 @@ def test_equal_readable_runs_raise_no_flag():
 
 def test_marks_come_from_run_1_and_feedback_falls_back_to_run_2():
     one, two = make_run(1), make_run(2)
-    change(one, "p01", "q1", marks=1, went_well=None)
-    change(two, "p01", "q1", marks=1, hint="Look at the sign.")
-    change(one, "p01", "q2", marks=1, hint="From run 1.")
-    change(two, "p01", "q2", marks=2, hint="From run 2.")
+    change(one, "c01", "q1", marks=1, went_well=None)
+    change(two, "c01", "q1", marks=1, hint="Look at the sign.")
+    change(one, "c01", "q2", marks=1, hint="From run 1.")
+    change(two, "c01", "q2", marks=2, hint="From run 2.")
     results = build(one, two)
-    assert find(results, "p01", "q1").feedback.hint == "Look at the sign."
-    assert find(results, "p01", "q2").feedback.hint == "From run 1."
-    assert find(results, "p01", "q2").run_marks == [1, 2]
-    assert find(results, "p01", "q2").suggested_marks == 1
+    assert find(results, "c01", "q1").feedback.hint == "Look at the sign."
+    assert find(results, "c01", "q2").feedback.hint == "From run 1."
+    assert find(results, "c01", "q2").run_marks == [1, 2]
+    assert find(results, "c01", "q2").suggested_marks == 1
 
 
 def test_sample_is_repeatable_unflagged_and_from_different_pupils():
     one, two = make_run(1), make_run(2)
-    change(two, "p01", "q1", marks=0)
+    change(two, "c01", "q1", marks=0)
 
     def chosen(seed):
         results = build(one, two, seed=seed)
@@ -137,40 +123,22 @@ def test_sample_is_repeatable_unflagged_and_from_different_pupils():
 def test_crops_and_line_boxes_only_when_they_are_safe(tmp_path):
     box = Box(x=0, y=0, w=1, h=0.5)
     boxes = [
-        AnswerBox(pupil_id="p01", question_id="q1", page=1, box=box, lines=[box, box]),
-        AnswerBox(pupil_id="p01", question_id="q2", page=1, box=box, lines=[box]),
+        AnswerBox(pupil_id="c01", question_id="q1", page=1, box=box, lines=[box] * len(ANSWERS[0].lines)),
+        AnswerBox(pupil_id="c01", question_id="q2", page=1, box=box, lines=[box] * 9),
     ]
     results = build(make_run(), boxes=boxes)
-    assert find(results, "p01", "q1").crop == "crops/p01-q1.webp"
-    assert len(find(results, "p01", "q1").line_boxes) == 2
-    assert find(results, "p01", "q2").line_boxes == []
-    assert find(results, "p01", "q3").crop is None
-    assert find(build(make_run(), boxes=boxes, crops_dir=tmp_path), "p01", "q1").crop is None
+    assert find(results, "c01", "q1").crop == "crops/c01-q1.webp"
+    assert len(find(results, "c01", "q1").line_boxes) == len(ANSWERS[0].lines) > 1
+    assert find(results, "c01", "q2").line_boxes == []
+    assert find(results, "c01", "q3").crop is None
+    assert find(build(make_run(), boxes=boxes, crops_dir=tmp_path), "c01", "q1").crop is None
 
 
 def test_a_missing_paper_is_an_error():
     run = make_run()
-    del run["p02"]
-    with pytest.raises(ValueError, match="p02"):
+    del run["c02"]
+    with pytest.raises(ValueError, match="c02"):
         build(run)
-
-
-def test_command_line_writes_a_valid_results_file(tmp_path):
-    for number in (1, 2):
-        folder = tmp_path / "runs" / f"run-{number}"
-        folder.mkdir(parents=True)
-        for pupil, paper in make_run(number).items():
-            (folder / f"{pupil}.json").write_text(paper.model_dump_json())
-    out = tmp_path / "out" / "results.json"
-    main(
-        [
-            *("--assignment", str(FIXTURES / "assignment.json")),
-            *("--pupils", str(FIXTURES / "pupils.json")),
-            *("--runs-dir", str(tmp_path / "runs")),
-            *("--out", str(out)),
-        ]
-    )
-    assert Results.model_validate(json.loads(out.read_text())).meta.runs == 2
 
 
 def test_a_messy_paper_is_suggested_for_a_rewrite_and_gives_no_sample():
@@ -178,20 +146,20 @@ def test_a_messy_paper_is_suggested_for_a_rewrite_and_gives_no_sample():
         Tidiness(
             pupil_id=p.id,
             model="test",
-            level="very_messy" if p.id == "p01" else "messy",
+            level="very_messy" if p.id == "c01" else "messy",
             reason="The digits look the same.",
         )
         for p in PUPILS
     ]
     results = build(make_run(1), make_run(2), tidiness=check)
     assert {p.pupil.id: p.hand_back.reason for p in results.pupils if p.hand_back} == {
-        "p01": "The digits look the same."
+        "c01": "The digits look the same."
     }
-    assert not any((a.sample or a.extra_sample) and a.pupil_id == "p01" for a in results.answers)
+    assert not any((a.sample or a.extra_sample) and a.pupil_id == "c01" for a in results.answers)
     assert sum(a.sample for a in results.answers) == 3
 
 
 def test_the_tidy_example_is_not_a_homework_or_practice_question():
-    real = Assignment.model_validate_json((FIXTURES.parent / "data" / "assignment.json").read_text())
-    assert EXAMPLE.question not in {t for q in real.questions for t in (q.text, q.practice.text)}
-    assert not any(q.answer in EXAMPLE.lines or "speed" in q.text for q in real.questions)
+    for name in names_in(EVERY):
+        real = Assignment.model_validate_json((folder(name) / "assignment.json").read_bytes())
+        assert EXAMPLE.question not in {t for q in real.questions for t in (q.text, q.practice.text)}

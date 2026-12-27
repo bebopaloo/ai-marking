@@ -1,0 +1,144 @@
+{
+ "pupil_id": "c03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "4x + 9 = -11",
+    "4x = -20",
+    "x = -5",
+    "left: 7 × -5 + 9 = -26",
+    "right: 3 × -5 - 11 = -24"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 5,
+   "went_well": "You solved the equation in clear steps and checked both sides.",
+   "what_changed": "In the check, a calculation slipped when you worked out the right side.",
+   "hint": "Can you work out the right side again, one operation at a time?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "10x - 15 - 2x + 8 = 8x - 7",
+    "the answer 8x - 7 is an expression as it is",
+    "not equal to anything"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You expanded both brackets correctly and gave a clear reason for your choice of word.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10/15 - 12/15 = -2/15",
+    "you have to make the denominators the",
+    "same or you get the wrong answer"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You changed both fractions to the same denominator and subtracted them correctly.",
+   "what_changed": "Your explanation says what you have to do, but not yet why it is needed.",
+   "hint": "What does the denominator tell you about each piece of a whole?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "8 parts altogether",
+    "each part is £9",
+    "sam gets £45 and priya gets £27",
+    "fraction for priya is 27/72"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the value of one part and gave each person the right share.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "gradient = change in y / change in x",
+    "= -12/3 = -4",
+    "goes down, y gets smaller from 7 to -5 as",
+    "x gets bigger"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the gradient method and explained the direction using how y changes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Can you write an expression for the area of each shape using the lengths given?"
+  }
+ ],
+ "summary": {
+  "did_well": "You show clear working in algebra, ratio and gradient questions.",
+  "work_on": "Practise explaining why a method works, and try to start every question, even a long one.",
+  "pattern": null
+ }
+}

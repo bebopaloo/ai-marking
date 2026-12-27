@@ -2,13 +2,11 @@
 
 from __future__ import annotations
 
-import argparse
 import random
 from pathlib import Path
 
-from pydantic import TypeAdapter
-
 from marking.contracts import (
+    LONG_MARKS,
     AnswerBox,
     Assignment,
     Feedback,
@@ -23,7 +21,6 @@ from marking.contracts import (
     ResultAnswer,
     Results,
     ResultsMeta,
-    Theme,
     ThemeInfo,
     Tidiness,
     TidinessLevel,
@@ -32,40 +29,6 @@ from marking.contracts import (
 
 SAMPLE_SIZE = 3
 EXTRA_SAMPLE_SIZE = 2
-
-THEMES = [
-    ThemeInfo(code=code, name=name, plan=plan)
-    for code, name, plan in [
-        (Theme.SIGN, "Sign errors", "Write the sign in front of every number before you calculate."),
-        (Theme.SLIP, "Arithmetic slips", "Check your last line in a different way before you move on."),
-        (Theme.RATIO_PARTS, "Divides by each part of a ratio", "Find the total number of parts first."),
-        (
-            Theme.ADDITIVE,
-            "Adds where another method is needed",
-            "Write down the rule you need before you start to calculate.",
-        ),
-        (
-            Theme.STOPPED_EARLY,
-            "Stops one step early",
-            "Read the question again before you write your final answer.",
-        ),
-        (Theme.ANGLE_FACT, "Uses the wrong angle fact", "Write the angle fact next to the question first."),
-        (Theme.BLANK, "Leaves the question blank", "Write one thing you know, even if you cannot finish."),
-        (Theme.ORDER, "Works in the wrong order", "Underline the multiplication before you start."),
-        (Theme.UNLIKE_TERMS, "Combines unlike terms", "Collect the x terms and the numbers separately."),
-        (Theme.NO_WORKING, "Shows no working", "Write one line of working for each step."),
-        (Theme.IDEA, "Has a wrong science idea", "Write the correct idea in one sentence, then use it."),
-        (Theme.NO_REASON, "Gives no reason", "Add the word 'because' and finish the sentence."),
-        (
-            Theme.MISSING_IDEA,
-            "Leaves out an idea",
-            "Count the marks. Then check that you have one idea for each mark.",
-        ),
-        (Theme.FORMULA, "Uses the wrong formula", "Write the formula in words before you use the numbers."),
-        (Theme.UNIT, "Wrong or missing unit", "Write the unit next to every number in your working."),
-        (Theme.OTHER, "Other mistakes", "Check each step against the question."),
-    ]
-]
 
 
 def _plural(marks: int) -> str:
@@ -151,6 +114,61 @@ def _choose_sample(answers: list[ResultAnswer], handed_back: set[str], seed: int
         answer.extra_sample = index >= SAMPLE_SIZE
 
 
+def paper_faults(paper: MarkedPaper, assignment: Assignment, pupil_id: str, run: int) -> list[str]:
+    """What is wrong with a marked paper. An empty list means that the app can use it."""
+    faults = []
+    if paper.pupil_id != pupil_id:
+        faults.append(f"pupil_id is {paper.pupil_id!r}, expected {pupil_id!r}")
+    if paper.run != run:
+        faults.append(f"run is {paper.run}, expected {run}")
+
+    questions = {q.id: q for q in assignment.questions}
+    ids = [a.question_id for a in paper.answers]
+    if missing := [i for i in questions if i not in ids]:
+        faults.append(f"missing questions: {', '.join(missing)}")
+    if repeated := sorted({i for i in ids if ids.count(i) > 1}):
+        faults.append(f"questions marked more than once: {', '.join(repeated)}")
+    if unknown := sorted(set(ids) - set(questions)):
+        faults.append(f"unknown questions: {', '.join(unknown)}")
+
+    for answer in paper.answers:
+        question = questions.get(answer.question_id)
+        if question is None:
+            continue
+        where = answer.question_id
+        points = {p.code: p.marks for p in question.scheme}
+        if bad := [c for c in answer.awarded if c not in points]:
+            faults.append(f"{where}: codes not in the scheme: {', '.join(bad)}")
+        if len(set(answer.awarded)) != len(answer.awarded):
+            faults.append(f"{where}: a code is awarded more than once")
+        total = sum(points.get(c, 0) for c in set(answer.awarded))
+        if answer.marks != total:
+            faults.append(f"{where}: marks is {answer.marks}, but the awarded points give {total}")
+        if answer.error_line is not None and not 1 <= answer.error_line <= len(answer.transcription):
+            faults.append(
+                f"{where}: error_line {answer.error_line} is outside the "
+                f"{len(answer.transcription)} transcribed lines"
+            )
+        lines = range(1, len(answer.transcription) + 1)
+        if any(e.line not in lines for e in answer.evidence):
+            faults.append(f"{where}: evidence names a line that is not in the transcription")
+        if question.marks >= LONG_MARKS:
+            if sorted(e.code for e in answer.evidence) != sorted(answer.awarded):
+                faults.append(f"{where}: evidence needs one entry for each awarded point")
+        elif answer.evidence:
+            faults.append(f"{where}: evidence is only for a long written answer")
+        if not answer.readable and not answer.unreadable_note:
+            faults.append(f"{where}: readable is false but unreadable_note is empty")
+        if not answer.method_in_scheme and not answer.method_note:
+            faults.append(f"{where}: method_in_scheme is false but method_note is empty")
+
+    if pattern := paper.summary.pattern:
+        supporting = set(pattern.question_ids)
+        if len(supporting) < 3 or not supporting <= set(questions):
+            faults.append("summary.pattern needs at least 3 different question ids from the assignment")
+    return faults
+
+
 def build_results(
     assignment: Assignment,
     pupils: list[Pupil],
@@ -161,6 +179,7 @@ def build_results(
     tidy_example: TidyExample | None = None,
     tidiness: list[Tidiness] | None = None,
     crop_folder: str = "crops",
+    themes: list[ThemeInfo] | None = None,
 ) -> Results:
     """Run 1 gives the suggested marks. With crops_dir, a crop path is set only if the image is there."""
     if not runs:
@@ -220,7 +239,7 @@ def build_results(
     )
     return Results(
         assignment=assignment,
-        themes=THEMES,
+        themes=themes or [],
         pupils=summaries,
         answers=results,
         meta=meta,
@@ -241,40 +260,3 @@ def load_runs(runs_dir: Path) -> list[dict[str, MarkedPaper]]:
         papers = [MarkedPaper.model_validate_json(p.read_text()) for p in sorted(folder.glob("*.json"))]
         runs.append({paper.pupil_id: paper for paper in papers})
     return runs
-
-
-def main(argv: list[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(description="Build the app's results file from the marking runs.")
-    parser.add_argument("--assignment", type=Path, required=True)
-    parser.add_argument("--pupils", type=Path, required=True)
-    parser.add_argument("--runs-dir", type=Path, required=True)
-    parser.add_argument("--boxes", type=Path)
-    parser.add_argument("--crops", type=Path)
-    parser.add_argument("--tidiness", type=Path, help="the decisions of the check before marking")
-    parser.add_argument("--tidy-example", type=Path, help="the file that marking.tidy writes")
-    parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--seed", type=int, default=0)
-    parser.add_argument("--crop-folder", default="crops", help="the name of the image folder in the app")
-    args = parser.parse_args(argv)
-    results = build_results(
-        Assignment.model_validate_json(args.assignment.read_text()),
-        TypeAdapter(list[Pupil]).validate_json(args.pupils.read_text()),
-        load_runs(args.runs_dir),
-        TypeAdapter(list[AnswerBox]).validate_json(args.boxes.read_text()) if args.boxes else None,
-        args.crops,
-        args.seed,
-        TidyExample.model_validate_json(args.tidy_example.read_text()) if args.tidy_example else None,
-        TypeAdapter(list[Tidiness]).validate_json(args.tidiness.read_text()) if args.tidiness else None,
-        args.crop_folder,
-    )
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(results.model_dump_json(indent=1) + "\n")
-    flagged = sum(a.flag is not None for a in results.answers)
-    returned = sum(p.hand_back is not None for p in results.pupils)
-    print(
-        f"Wrote {args.out}: {len(results.answers)} answers, {flagged} flagged, {returned} papers to hand back"
-    )
-
-
-if __name__ == "__main__":
-    main()

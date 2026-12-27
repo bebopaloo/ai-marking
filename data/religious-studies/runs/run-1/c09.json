@@ -1,0 +1,169 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Christmas is the birth of Jesus. Easter",
+    "celebrates Jesus being baptised in the",
+    "river."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You matched Christmas to the right event in the life of Jesus.",
+   "what_changed": "The event you chose for Easter belongs to a different part of the life of Jesus.",
+   "hint": "What do Christians remember happening at the very end of the story, around the time of Good Friday?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Sawm is when you fast from dawn to",
+    "sunset. Zakah is when you give money to",
+    "needy people. Ramadan is when the Quran",
+    "was first revealed so they fast then."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both pillars clearly and gave a reason for the fast.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It begins Friday at sunset and ends",
+    "Saturday night. They keep it because of",
+    "the thing God did."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You gave both a day and a time for the start and the end.",
+   "what_changed": "The reason points to something God did, but does not say what it was.",
+   "hint": "Which event in the story of creation could you describe in your own words?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Guru Granth Sahib. Anyone can come",
+    "whatever their religion, and everyone sits",
+    "on the floor together."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the holy book and gave two different ways that show equality.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Atman. Karma means your deeds. If they",
+    "do bad things they could be reborn as",
+    "something worse, so they try to be good."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how belief about rebirth affects what Hindus do.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Many Buddhists dont eat meat. The First",
+    "Precept is not to kill living things, and it is",
+    "to do with that.",
+    "Many Christians think meat is ok because",
+    "God gave humans dominion over animals."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "A1",
+    "A2",
+    "A4",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You gave both views and a clear Christian reason.",
+   "what_changed": "The link between the First Precept and meat is not spelled out.",
+   "hint": "What has to happen before meat can be on a plate?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key beliefs and practices, and you often explain them clearly.",
+  "work_on": "Say exactly what you mean in place of general words, and check which event each festival remembers.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "abrasion scrapes the banks. attrition is the rocks",
+    "bashing together which makes them smooth."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched each process name to what happens and described the effect on the rocks.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Granite makes the headland and clay makes the",
+    "bay."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You matched each rock to the correct coastal feature.",
+   "what_changed": "You said which rock makes which feature, but not why this happens.",
+   "hint": "What is different about how the sea affects these two rocks?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "14 + 6 + 10 = 30",
+    "30 ÷ 3 = 10 mm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You showed clear steps for the mean and included the unit.",
+   "what_changed": "Your answer stops after the mean, and the question goes on to ask something else.",
+   "hint": "What does the last sentence of the question ask you to decide and explain?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "32 - 9 = 23 per 1000",
+    "Clean water. It has less germs in it so people dont",
+    "catch diseases like cholera."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how your change protects people, with a named disease as an example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Country X, because X has a GNI of 38000 and Y",
+    "only has 1200.",
+    "Literacy rate is the percent who can read and",
+    "write."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a clear meaning for a literacy rate.",
+   "what_changed": "The figures are attached to the wrong countries, which changed your choice.",
+   "hint": "Which figure does the question give for each country when you read it again?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The oceanic plate sinks under the continental plate.",
+    "It melts into magma. The magma rises and erupts to",
+    "make a volcano. People live there because the soil",
+    "is fertile and there are jobs in tourism."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "F1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You set out the route from the sinking plate to the volcano in order and gave two reasons for living there.",
+   "what_changed": "You said which plate sinks, but not why that one goes underneath.",
+   "hint": "What is different about the two plates that decides which one goes down?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use key words well and set out steps in a clear order.",
+  "work_on": "Check that you answer every part of a question, especially the parts that ask why. Re-read figures before you use them.",
+  "pattern": {
+   "text": "A requested part, often the reason why, is left out of the answer.",
+   "question_ids": [
+    "q2",
+    "q3",
+    "q6"
+   ]
+  }
+ }
+}

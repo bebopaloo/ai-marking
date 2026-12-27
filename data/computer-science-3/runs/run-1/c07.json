@@ -1,0 +1,189 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "each dot takes half a byte and there",
+    "are 200 dots so thats 100 bytes. if",
+    "each dot took a whole byte youd be",
+    "saving double the 0s and 1s for the",
+    "picture"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a neat shortcut by thinking about how much of a byte each dot takes, and explained why the file grows.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The parameters are cost and total. The",
+    "function gives back 24 and then the 1",
+    "is added on so it prints 25"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You followed the program through step by step and got the printed value right.",
+   "what_changed": "The names you gave as parameters are not the parameters of this function. The arguments are not named either.",
+   "hint": "Which names sit inside the brackets on the def line, and what is put into them when the function is called?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Yes the alarm gose off. it is armd and",
+    "the windo is open, you only need the",
+    "door or the window not both. if its not",
+    "armed it wont go of"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that only one of the door or the window is needed, as well as the system being armed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "output = 16",
+    "step 2 runs foar times",
+    "the shape is a dimond"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts clearly, one on each line.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "DOG = GRJ",
+    "its easy to brake becuase evry letter",
+    "moves the same ammount so if you",
+    "work out one letter you no the shift for",
+    "all of them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how finding one letter gives away the whole message.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "To stop problems a teacher should look",
+    "over a sample of what it marks, then",
+    "mistakes get noticed and put right",
+    "before pupils see them. The problem",
+    "would be wrong marks for unusual",
+    "answers because the old homework",
+    "might not have had any like that. The",
+    "good thing is teachers get their",
+    "evenings back. Also AI uses lots of",
+    "electricity."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 8
+    },
+    {
+     "code": "B2",
+     "line": 8
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "R2",
+     "line": 6
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why old homework might not prepare the AI for unusual answers.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your ideas clearly in your own words, especially the alarm logic, the cipher and the AI question.",
+  "work_on": "Practise the difference between parameters and arguments, and check your spelling when you read your work back.",
+  "pattern": null
+ }
+}

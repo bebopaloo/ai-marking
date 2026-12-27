@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "i shared 27 by -3, so the bracket has to",
+    "be -9. 4 more than -9 is -5, so x is -5. if",
+    "i take 4 off -5 and times by -3 i land on",
+    "27 again, thats the number we wanted",
+    "so it fits"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each step in words and said why landing on 27 shows that your value fits.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "8",
+    "-4",
+    "-4 x -4 x -4 = -64"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed why the cube root is negative by writing out all three factors.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "10% is 6 and 5% is 3 so 9 off, 60 - 9 = 51",
+    "multiplier 0.85",
+    "because 100 take away 15 is 85, that is",
+    "the share you keep"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built the percentage from 10% and 5%, and explained which share of the price you keep.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "nth term = -4n + 21",
+    "no becuse it gos -43, -47, -51 so it",
+    "jumps strait past -50"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You listed the terms on each side of -50 to back up your decision.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "P(blue) = 10/3 and P(not red) = 10/5",
+    "they add to 1 as it is blue or not blue,",
+    "nothing else"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained clearly that a counter is either blue or not blue, with no other choice.",
+   "what_changed": "In your first line, the two parts of each fraction are in the wrong places.",
+   "hint": "In a probability fraction, which number should go on the top and which on the bottom?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "8 and 6",
+    "64 + 36 = 100",
+    "root = 10",
+    "20 < 22 yes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "F1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the squares of both lengths and compared both distances in your decision.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You showed secure working and gave clear reasons for your decisions.",
+  "work_on": "Practise writing a probability as a fraction, and check whether its size makes sense.",
+  "pattern": null
+ }
+}

@@ -1,83 +1,97 @@
 import { useEffect, useRef } from 'react';
-import { href, useRoute } from '../shared/route';
-import { useStore } from '../shared/store';
+import { placeName } from '../shared/Evidence';
+import type { ClassModel } from '../shared/model';
+import { ALL, GROUPS, go, parts, teacherHref, useRoute } from '../shared/route';
+import { SubjectTabs } from '../shared/Choose';
+import { HomeworkProvider, useApp, useHomeworks } from '../shared/store';
+import type { Group } from '../shared/types';
 import { AnswerScreen, ReviewScreen } from './AnswerScreens';
 import { ClassScreen } from './ClassScreen';
-import { answerName, findAnswer, nextHref } from './common';
+import { Heading } from './common';
 import { HandBackScreen } from './HandBackScreen';
-import { PupilsScreen } from './PupilsScreen';
-import { QuestionsScreen } from './QuestionsScreen';
+import { PupilScreen } from './PupilScreen';
+import { QuestionScreen } from './QuestionScreen';
 import { ReleaseScreen } from './ReleaseScreen';
+import { SubjectScreen } from './SubjectScreen';
 import './teacher.css';
 
-export function TeacherApp() {
-  const { model } = useStore();
-  const [, section = '', first, second, from] = useRoute();
-  const path = [section, first, second].join('/');
-  const root = useRef<HTMLDivElement>(null);
-  const lastPath = useRef(path);
-  const cameFrom = useRef({ href: href('teacher'), label: 'Back to the class' });
+export interface Back { href: string; label: string }
+const TASKS = ['question', 'check', 'release'];
 
-  // Remember the list that the teacher was on, so that an answer can link back to it.
-  if (section === 'questions') cameFrom.current = { href: href('teacher', 'questions', ...(first ? [first] : [])), label: 'Back to the question' };
-  else if (section === 'pupils') cameFrom.current = { href: href('teacher', 'pupils', ...(first ? [first] : [])), label: 'Back to the pupil' };
-  else if (section !== 'answer') cameFrom.current = { href: href('teacher'), label: 'Back to the class' };
+/** Four views from two choices: all the subjects or one, and the whole class or one pupil. */
+export function TeacherApp() {
+  const [, inGroup, inSubject, third = '', homework = '', ...rest] = useRoute();
+  const { classes } = useApp();
+  const group: Group = inGroup === '9S' ? '9S' : '9T';
+  const view = classes[group];
+  const subject = view.subject(inSubject);
+  const pupil = view.pupil(third);
+  const open = subject && view.homework(homework) && parts(homework).subject === subject.id ? homework : null;
+  const task = open && (TASKS.includes(third) ? third : pupil && rest[0] ? 'answer' : null);
+
+  // An answer links back to the screen that it came from.
+  const here = window.location.hash;
+  const back = useRef<Back>({ href: teacherHref(group, subject?.id), label: 'Back to the class' });
+  if (!task) back.current = { href: here || teacherHref(group), label: pupil ? `Back to ${pupil.name}` : 'Back to the class' };
+  else if (task === 'question') back.current = { href: here, label: 'Back to the question' };
 
   // A new screen starts at the top. If the focused control went away, focus moves to the heading.
+  const root = useRef<HTMLDivElement>(null);
+  const last = useRef(here);
   useEffect(() => {
-    if (lastPath.current === path) return;
-    lastPath.current = path;
+    if (last.current === here) return;
+    last.current = here;
     document.documentElement.scrollTop = 0;
     if (document.activeElement === document.body) root.current?.querySelector('h1')?.focus({ preventScroll: true });
-  }, [path]);
-
-  const next = model.nextToCheck;
-  const left = model.queue.length - model.doneCount(model.queue) + model.openHandBacks.length;
-  const tabs = [
-    ['', 'Class', href('teacher')],
-    ['review', left ? `Review (${left})` : 'Review', nextHref(model)],
-    ['questions', 'Questions', href('teacher', 'questions')],
-    ['pupils', 'Pupils', href('teacher', 'pupils')],
-  ] as const;
-
-  let screen = <ClassScreen />;
-  let tab: string | null = '';
-  if (section === 'review') {
-    tab = 'review';
-    const asked = findAnswer(model, first, second);
-    const answer = asked && model.queue.includes(asked) ? asked : next ?? model.queue[0];
-    screen = answer ? <ReviewScreen answer={answer} /> : <ReleaseScreen />;
-  } else if (section === 'hand-back') {
-    tab = 'review';
-    const paper = model.suggestedHandBacks.find((s) => s.pupil.id === first);
-    screen = paper ? <HandBackScreen key={paper.pupil.id} paper={paper} /> : <ReleaseScreen />;
-  } else if (section === 'release') {
-    tab = 'review';
-    screen = <ReleaseScreen />;
-  } else if (section === 'questions') {
-    tab = 'questions';
-    screen = <QuestionsScreen questionId={first} />;
-  } else if (section === 'pupils') {
-    tab = 'pupils';
-    screen = <PupilsScreen pupilId={first} />;
-  } else if (section === 'answer') {
-    const answer = findAnswer(model, first, second);
-    const paper = answer && model.handBack(answer.pupil_id) ? model.suggestedHandBacks.find((s) => s.pupil.id === answer.pupil_id) : undefined;
-    if (paper) {
-      tab = 'review'; // A paper with no marks has one screen, not one for each answer.
-      screen = <HandBackScreen key={paper.pupil.id} paper={paper} />;
-    } else if (answer) {
-      tab = null; // One answer belongs to no tab.
-      screen = <AnswerScreen key={answerName(model, answer)} answer={answer} back={from === 'profile' && first ? { href: href('profile', first), label: 'Back to the profile' } : from === 'ten' && first ? { href: `#/ten/patterns/${first}`, label: 'Back to the patterns' } : cameFrom.current} />;
-    }
-  }
+  }, [here]);
 
   return (
     <div className="t-root" ref={root}>
-      <nav className="tabs" aria-label="Screens">
-        {tabs.map(([id, label, to]) => <a key={id} href={to} aria-current={tab === id ? 'page' : undefined}>{label}</a>)}
-      </nav>
-      {screen}
+      <div className="stack">
+        <div className="row choose-row">
+          <nav className="pills" aria-label="Class">
+            {GROUPS.map((g) => <a key={g} href={teacherHref(g, subject?.id)} aria-current={g === group ? 'page' : undefined}>Class {g}</a>)}
+          </nav>
+          <label className="choose">Pupil
+            <select value={pupil?.id ?? ''} onChange={(e) => go(teacherHref(group, subject?.id, e.target.value || undefined))}>
+              <option value="">Whole class</option>
+              {view.pupils.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+            </select>
+          </label>
+        </div>
+        <SubjectTabs view={view} subject={subject?.id ?? ALL} hrefOf={(s) => teacherHref(group, s, pupil?.id)} />
+      </div>
+      {task ? <Homework name={open} task={task} pupilId={task === 'answer' ? third : rest[0]} questionId={task === 'answer' ? rest[0] : task === 'question' ? rest[0] : rest[1]} back={back.current} />
+        : pupil ? <PupilScreen view={view} pupil={pupil} subject={subject} />
+          : subject ? <SubjectScreen view={view} subject={subject} /> : <ClassScreen view={view} />}
     </div>
   );
+}
+
+/** The screens that need the pages and the feedback of one homework. */
+function Homework({ name, ...rest }: { name: string; task: string; pupilId?: string; questionId?: string; back: Back }) {
+  const { models, error } = useHomeworks([name]);
+  if (error) return <Heading sub={`Reload the page. (${error})`}>The homework did not load</Heading>;
+  const model = models?.[0];
+  return model ? <HomeworkProvider model={model}><Task model={model} {...rest} /></HomeworkProvider> : <Heading>Homework</Heading>;
+}
+
+function Task({ model, task, pupilId, questionId, back }: { model: ClassModel; task: string; pupilId?: string; questionId?: string; back: Back }) {
+  const { classes } = useApp();
+  const place = placeName(classes[parts(model.name).group], model.name);
+  const answer = model.find(pupilId, questionId);
+  const paper = (id?: string) => model.suggestedHandBacks.find((s) => s.pupil.id === id);
+  if (task === 'question') return <QuestionScreen questionId={questionId} place={place} back={teacherHref(parts(model.name).group, parts(model.name).subject)} />;
+  if (task === 'answer') {
+    if (!answer) return <Heading>There is no such answer</Heading>;
+    const messy = model.handBack(answer.pupil_id) && paper(answer.pupil_id); // A paper with no marks has one screen, not one for each answer.
+    return messy ? <HandBackScreen paper={messy} place={place} /> : <AnswerScreen key={`${pupilId}/${questionId}`} answer={answer} place={place} back={back} />;
+  }
+  if (task === 'check') {
+    const messy = !questionId && (paper(pupilId) ?? (pupilId ? undefined : model.openHandBacks[0]));
+    if (messy) return <HandBackScreen key={messy.pupil.id} paper={messy} place={place} />;
+    const next = answer && model.queue.includes(answer) ? answer : model.nextToCheck;
+    if (next) return <ReviewScreen answer={next} place={place} />;
+  }
+  return <ReleaseScreen place={place} />;
 }

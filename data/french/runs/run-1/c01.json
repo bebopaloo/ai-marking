@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Léa is the oldest and the writer is the",
+    "youngest because Léa is 16 and the",
+    "writer is only 13."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both people and gave their ages as your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous avons un professeur",
+    "de maths sévère."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your whole sentence is accurate, including the accents.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Samedi je suis allé au cinéma.",
+    "It is an être verb, like the movement",
+    "verbs, so you say je suis."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "P1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right helping verb and linked it to movement verbs.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "They already went to Spain and they",
+    "will go to Italy. je suis allé is the",
+    "present and je vais aller is the past."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You understood which country comes first and which comes later.",
+   "what_changed": "The tense names you gave the two verbs do not fit the times you described in your first sentence.",
+   "hint": "When does each trip happen, and what does that tell you about each verb?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "J'aime le chocolat car c'est sucré.",
+    "Je n'aime pas le poisson."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "F1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Both sentences are accurate, with the negative around the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Le dimanche, je joue au football.",
+    "Le week-end dernier, j'ai regardé un",
+    "film.",
+    "Demain, je vais visiter ma grand-mère.",
+    "It is near future because it has vais",
+    "(from aller) and then an infinitive."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 4
+    },
+    {
+     "code": "N2",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You used all three tenses well and explained how the near future is made.",
+   "what_changed": "The day in your first French sentence is not the day in the English.",
+   "hint": "Which day does the English sentence name, and have you used the French for it?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your French translations are accurate and your accents are careful.",
+  "work_on": "Practise naming the tense of a verb from the time it shows, and check days against the English.",
+  "pattern": null
+ }
+}

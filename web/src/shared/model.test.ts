@@ -1,43 +1,72 @@
 import { describe, expect, it } from 'vitest';
-import { fixture } from './fixture';
-import { checkPractice, ClassModel, emptySession, keyOf } from './model';
+import { classes, results, view } from '../test/saved';
+import { spread } from './Evidence';
+import { checkPractice, ClassModel, emptySession, keyOf, percent, sessionOf, type Session } from './model';
 
-const start = new ClassModel(fixture, emptySession);
+const NAME = 'geography-3', MESSY = 'c12';
+const model = (change: Partial<Session> = {}) => new ClassModel(NAME, results, { ...emptySession, ...change });
+const start = model();
+/** Every answer to check gets a mark. One of them can get a different mark. */
 const decideAll = (m: ClassModel, change?: string) => Object.fromEntries(m.queue.map((a) => { const k = keyOf(a.pupil_id, a.question_id); return [k, k === change ? (a.suggested_marks === 0 ? 1 : 0) : a.suggested_marks]; }));
 
-describe('ClassModel', () => {
-  it('starts with the flagged answers and the sample open', () => {
-    expect([start.flagged.length, start.sample.length, start.readyToRelease]).toEqual([5, 3, false]);
-  });
-  it('is ready when every flagged and sample answer is decided', () => {
-    expect(new ClassModel(fixture, { ...emptySession, decisions: decideAll(start) }).readyToRelease).toBe(true);
+describe('one homework', () => {
+  it('waits for the untidy paper, the flagged answers and the sample', () => {
+    expect(start.openHandBacks.map((p) => p.pupil.id)).toEqual([MESSY]);
+    expect([start.sample.length, start.markedPupils.length, start.readyToRelease]).toEqual([3, 11, false]);
+    expect(start.flagged.some((a) => a.pupil_id === MESSY)).toBe(false);
+    expect(model({ decisions: decideAll(start) }).readyToRelease).toBe(false);
+    expect(model({ decisions: decideAll(start), handBacks: { [MESSY]: 'rewrite' } }).readyToRelease).toBe(true);
   });
   it('asks for more checks when the teacher changes a sample mark', () => {
     const s = start.baseSample[0]!;
-    const m = new ClassModel(fixture, { ...emptySession, decisions: decideAll(start, keyOf(s.pupil_id, s.question_id)) });
+    const m = model({ handBacks: { [MESSY]: 'rewrite' }, decisions: decideAll(start, keyOf(s.pupil_id, s.question_id)) });
     expect([m.sample.length, m.readyToRelease, m.changed.length]).toEqual([5, false, 1]);
   });
-  it('totals the marks and puts the most common theme first', () => {
-    expect(start.maxTotal).toBe(24);
-    expect(start.total('p01')).toBe(17);
-    const n = start.themes.map((t) => t.pupils.length);
-    expect(n).toEqual([...n].sort((a, b) => b - a));
+  it('uses the saved marks of the untidy paper only when the teacher asks for it', () => {
+    const m = model({ handBacks: { [MESSY]: 'mark' } });
+    expect(m.markedPupils.length).toBe(12);
+    expect(m.flagged.some((a) => a.pupil_id === MESSY)).toBe(true);
   });
-  it('uses the teacher\'s edited feedback', () => {
-    const a = start.answer('p01', 'q3');
-    expect(new ClassModel(fixture, { ...emptySession, edits: { 'p01/q3': { hint: 'New' } } }).feedback(a).hint).toBe('New');
-  });
-  it('gives a messy paper no marks until the teacher decides to mark it', () => {
-    const messy = { ...fixture, pupils: fixture.pupils.map((p) => (p.pupil.id === 'p01' ? { ...p, hand_back: { reason: 'The digits look the same.' } } : p)) };
-    const m = new ClassModel(messy, { ...emptySession, decisions: decideAll(start) });
-    expect([m.markedPupils.length, m.openHandBacks.length, m.readyToRelease, m.flagged.some((a) => a.pupil_id === 'p01')]).toEqual([29, 1, false, false]);
-    const again = new ClassModel(messy, { ...m.session, handBacks: { p01: 'rewrite' } });
-    expect([again.markedPupils.length, again.readyToRelease, again.themes.some((t) => t.pupils.some((p) => p.pupil.id === 'p01'))]).toEqual([29, true, false]);
-    const mark = new ClassModel(messy, { ...m.session, handBacks: { p01: 'mark' } });
-    expect([mark.markedPupils.length, mark.classAverage]).toEqual([30, start.classAverage]);
+  it("uses the teacher's words", () => {
+    expect(model({ edits: { 'c01/q3': { hint: 'New' } } }).feedback(start.answer('c01', 'q3')).hint).toBe('New');
   });
   it('checks practice answers in different forms', () => {
-    const q = start.question('q3');
-    expect([checkPractice(q, ' 5Y − 12 '), checkPractice(q, '5y+12'), checkPractice(q, ' ')]).toEqual(['correct', 'wrong', 'empty']);
+    const q = start.question('q2');
+    expect([checkPractice(q, ' Mixed Farming. '), checkPractice(q, 'arable'), checkPractice(q, ' ')]).toEqual(['correct', 'wrong', 'empty']);
+  });
+});
+
+describe('one class in all the subjects', () => {
+  const all = view();
+  it('starts with a few homeworks to check', () => {
+    expect(all.homeworks().filter((h) => !all.released(h.id)).map((h) => h.id)).toEqual(['maths-3', NAME]);
+    const other = view({}, '9S');
+    expect(other.homeworks().filter((h) => !other.released(h.id)).map((h) => h.id)).toEqual(['french-4']);
+  });
+  it('agrees with the homework file', () => {
+    const h = all.homework(NAME)!;
+    for (const p of start.markedPupils) expect(all.total(p.id, [h])).toEqual({ marks: start.total(p.id), of: start.maxTotal });
+    expect(all.total(MESSY, [h])).toEqual({ marks: 0, of: 0 });
+    expect(percent(all.total(MESSY, [h]))).toBeNull();
+  });
+  it("uses the teacher's decisions", () => {
+    const h = all.homework(NAME)!, before = all.cells('c01', [h])[0]!, mark = before.marks === before.of ? 0 : before.of;
+    const saved = { homeworks: { [NAME]: { ...sessionOf({ homeworks: {}, shared: {} }, NAME), decisions: { 'c01/q1': mark } } } };
+    expect(view(saved).cells('c01', [h])[0]!.marks).toBe(mark);
+    expect(view(saved).total('c01', [h]).marks).toBe(all.total('c01', [h]).marks + mark - before.marks);
+  });
+  it('shares a pattern only when the teacher does', () => {
+    expect(all.shared('c02-0')).toBeNull();
+    expect(all.shared('c01-0')).toEqual(all.pupil('c01')!.claims[0]!.for_pupil);
+    expect(view({ shared: { 'c01-0': null } }).shared('c01-0')).toBeNull();
+  });
+  it('counts each mistake once', () => {
+    const cells = all.pupils.flatMap((p) => all.cells(p.id, all.homeworks())).filter((c) => c.theme && !c.sentBack);
+    expect(all.mistakes(all.homeworks()).reduce((n, m) => n + m.answers, 0)).toBe(cells.length);
+  });
+  it('shows first examples from different homeworks and subjects', () => {
+    const evidence = classes['9T'].pupils[0]!.claims[0]!.evidence, top = spread(evidence, 4);
+    expect(new Set(top.map((e) => e.subject)).size).toBe(4);
+    expect(spread(evidence, 99).length).toBe(evidence.length);
   });
 });

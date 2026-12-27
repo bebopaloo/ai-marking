@@ -1,0 +1,142 @@
+{
+ "pupil_id": "c03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "each dot takes half a byte and there are",
+    "200 dots so thats 100 bytes. if each dot",
+    "took a whole byte youd be saving double",
+    "the 0s and 1s for the picture"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the size of one pixel in bytes in a neat way, and explained what changes with 8 bits.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "the paramaters are price and numbr and",
+    "the arguements are 4 and 6. it prints out",
+    "25"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched the parameters and the arguments to the correct names.",
+   "what_changed": null,
+   "hint": "Could you write the steps that show how you got the printed value?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Yes the alarm gose off. it is armd and the",
+    "windo is open, you only need the door or",
+    "the window not both. if its not armed it",
+    "wont go of"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how the OR part works and answered every part of the question.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "output = 16",
+    "step 2 runs foar times",
+    "the shape is a dimond"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts clearly, each on its own line.",
+   "what_changed": null,
+   "hint": "Could you show how the total and n change each time round the loop?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "GRJ. It is easy to break because the",
+    "password is too short, DOG is only 3",
+    "letters. Longer words cant be broken"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You encrypted the word correctly.",
+   "what_changed": "Your explanation looked at the length of this one word instead of at how the cipher itself works.",
+   "hint": "If you did not know how far the letters had moved, what could you try?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Who spends time on marking now, and what might change for them if a computer helped?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explained the image size and the alarm logic clearly, and traced the flowchart to the right results.",
+  "work_on": "Practise explaining why a cipher can be broken, and make a start on every part of long questions.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "you do 600 shared by 2 which is 300",
+    "newtons per square metre. after you flip it",
+    "its more pressure since your dividing the",
+    "600 by a littler number"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the unit in full and used your calculation to explain the change in pressure.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Sam must sit nearer to the pivot as a bigger",
+    "force needs a smaller distance to make an",
+    "equal moment. The moment is 600."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 3,
+   "went_well": "You explained clearly how force and distance work together to balance the seesaw.",
+   "what_changed": "The moment you gave at the end has no unit with it.",
+   "hint": "Which two quantities do you multiply to get a moment, and what is each one measured in?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The weight changes as the Moons gravity is",
+    "smaller, its 8 N up there (on Earth it would",
+    "be about 50 N). The mass doesnt change,",
+    "still 5 kg."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said which quantity changes, why it changes and which one stays the same.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "conduction, convection, less dense"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both ways the energy travels and used the idea of density.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Parallel is brighter. In series the other lamp",
+    "goes out and in parallel it stays on."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You described what happens to the other lamp in both circuits.",
+   "what_changed": "You said which circuit is brighter, but did not go on to explain why.",
+   "hint": "What is different about what each lamp gets from the battery in the two circuits?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "When it comes out it bends away from the",
+    "normal and ends up at 40 degrees. Going in",
+    "it bends towards the normal because it slows",
+    "down. The reflected ray is at 40 degrees",
+    "too since incidence = reflection. Some light",
+    "might also reflect inside the block."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 4
+    },
+    {
+     "code": "F2",
+     "line": 5
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered reflection, going into the glass and coming out, with a reason for the bending.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained pressure, weight on the Moon and the path of light through glass very well.",
+  "work_on": "Check that every quantity has its unit, and that you give a reason when a question asks for one.",
+  "pattern": null
+ }
+}

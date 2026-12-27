@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The water in the dish evaporates. On",
+    "the window it condenses, because the",
+    "glass is cold so the water vapour cools",
+    "and changes into liquid water."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both changes of state and explained what the cold glass does to the water vapour.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "She should filter the mixture and after",
+    "that evaporate the liquid. This is",
+    "because sand is insoluble and is left",
+    "behind on the paper."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both methods in order and used the word insoluble to explain the first one.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "X is the strong acid and Y is the",
+    "strong alkali. The pH of X goes up",
+    "towards 7 because the alkali",
+    "neutralises the acid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You identified both liquids and explained the change in pH using neutralisation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "magnesium + hydrochloric acid =",
+    "magnesium chloride + hydrogen",
+    "You test it with a thing and it makes a",
+    "noise."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "Your word equation has both reactants and both products in the right places.",
+   "what_changed": "In the test, general words take the place of the exact object and the exact sound.",
+   "hint": "What exactly would you hold near the gas, and how would you describe what you hear?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Rate goes up. In powder more of the",
+    "marble is touching the acid (larger",
+    "surface area) so there are more",
+    "collisions every second."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the larger surface area to more collisions every second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "mg: bubbles very fast",
+    "zinc: bubbles slowly",
+    "copper: no reaction",
+    "So magnesium, zinc, copper. The quicker",
+    "the fizzing the more reactive the metal",
+    "is.",
+    "Fair test: same mass of metal, same",
+    "amount of acid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 8,
+   "went_well": "Your results for the three metals are clearly set out, and you explained what the fizzing speed shows.",
+   "what_changed": "One of your fair test points uses a word that does not say exactly what to measure.",
+   "hint": "When you say amount of a liquid, what exactly would you measure?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain changes of state, separating mixtures, neutralisation and reaction rate clearly and in order.",
+  "work_on": "Swap general words for exact ones, especially when you describe a test or what to keep the same.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Los sábados juego tenis con Lucía.",
+    "Tocar is for instruments."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You translated the sentence accurately and said what the other verb is used for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Burgos. very cold, snowing. tomorrow sun",
+    "and wind. mañana = tomorrow"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "T1",
+    "M1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave every detail and pointed to the word that shows it is about the future.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza.",
+    "Its duelen becuase there is two feet so",
+    "its more then one thing."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the sentence correctly and explained clearly why the verb changes for feet.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Me gustaría comprar la camisa azul.",
+    "No becuase it is twenty five euros and I",
+    "only got twenty so I havnt got enuff."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your reason compares the price with the money you have, which makes your decision clear.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado fui a Málaga y comí paella.",
+    "Because comí is the present and como is",
+    "the past."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 2,
+   "went_well": "Your Spanish sentence has both verbs and their accents right.",
+   "what_changed": "The change is in your explanation, at the point where you name the tense of each verb form.",
+   "hint": "When you wrote your Spanish sentence, had the eating already happened, and which verb did you choose for it?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "She wants to be a nurs becuase she likes",
+    "to help poeple. Her brothor is twenty",
+    "and he is a fireman.",
+    "Voy a ser médica.",
+    "In Spanish you dont put un or una",
+    "infront of jobs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "V1",
+     "line": 4
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part of the question and linked the missing word to jobs.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You translated accurately, understood both reading texts and gave clear reasons about plurals, prices and jobs.",
+  "work_on": "Practise explaining which tense each form of a verb belongs to.",
+  "pattern": null
+ }
+}

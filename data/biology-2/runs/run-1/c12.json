@@ -1,0 +1,163 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "diaphragm goes down and there is more space in the",
+    "chest. this changes the pressure so the air has to come",
+    "in"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You said which way the diaphragm moves and what that does to the space in the chest.",
+   "what_changed": "When you got to the pressure, the sentence stopped short of saying what kind of change happens.",
+   "hint": "If the same air has more space to spread into, what happens to how hard it pushes?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The biceps is the one that contracts when you bend it.",
+    "Muscles need to be in pairs because each muscle pushes",
+    "the bone one way and pulls it the other."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You correctly named the muscle that contracts when the arm bends.",
+   "what_changed": "The second muscle the question asks about is not named, and the reason for pairs gives muscles an action they cannot do.",
+   "hint": "Which muscle on the other side of your upper arm goes soft, and can any muscle move a bone away from itself?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "pollination fertilisation seed"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both processes and what the ovule becomes, all in the right order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "It makes the messages going round your brain sluggish.",
+    "So if a kid runs into the road it is ages before your",
+    "foot hits the brake. Drinking for years can wreck your",
+    "heart."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your example of a child running into the road shows clearly why slow messages are dangerous.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "starch to sugar. its denatured"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both substances and used the correct scientific word for what boiling does to the enzyme.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Space and mates. The greys hunt and eat the red",
+    "squirrels so there are less reds and less are born. The",
+    "hawks will go down because they have lost their food."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F2",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave two different things that animals compete for, and explained what happens to the hawks and why.",
+   "what_changed": "The explanation of why the reds fall starts from a wrong idea about how the two kinds of squirrel affect each other.",
+   "hint": "What do both kinds of squirrel need from the wood, and which kind is better at using it?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know many key facts, and your driving example explains the danger really well.",
+  "work_on": "Say exactly how something changes, and practise how muscles move bones and how two species compete.",
+  "pattern": null
+ }
+}

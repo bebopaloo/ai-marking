@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "he likes Léa as she listens well to him.",
+    "Léa is shy so thats why shes quiet.",
+    "Karim talks loads, hes also her friend i",
+    "think"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts and explained clearly why Karim likes Léa.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "On Sunday it was raining in Lyon. Paul",
+    "prefers spring because summer is",
+    "warm."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You found the season that Paul prefers.",
+   "what_changed": "The weather you gave for Sunday belongs to a different day in the text. The reason about summer also misses how strong the French phrase is.",
+   "hint": "Which words in the French come straight after « dimanche », and what does the small word before « chaud » add?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "J'avais mal à la tête.",
+    "She cant play football because she has",
+    "broken her leg."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote the phrase for the headache correctly, with its accents.",
+   "what_changed": "The French verb moved to a different time from the English sentence. In part (b), the body part changed from the one in the text.",
+   "hint": "Is the headache happening now or in the past, and what does « le bras » mean?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Je veux un kilo de pommes et un litre de",
+    "lait, s'il vous plaît."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote both amounts correctly and added a polite ending.",
+   "what_changed": "The verb at the start says something different from « I would like ».",
+   "hint": "Which form of this verb do you use to ask for something politely?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Nous avons visité un château.",
+    "shop was shut"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You formed the past tense correctly and gave the right reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Sami wants to be a vet because he",
+    "loves animals. Inès finds offices boring.",
+    "Dans deux ans, je travaillerais dans",
+    "une hôpital."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 3,
+   "went_well": "You answered all the English parts accurately and began the French sentence well.",
+   "what_changed": "The verb ending changed the meaning from what will happen. The word before the place also does not match its gender.",
+   "hint": "How does the ending for « I will » differ from the one for « I would », and is « hôpital » masculine or feminine?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understood most of the French you read, and you wrote amounts and the past tense well.",
+  "work_on": "Check the tense and ending of each French verb against the English. When you read, look closely at which detail goes with which day or word.",
+  "pattern": {
+   "text": "In three French sentences the verb is in the wrong tense or mood.",
+   "question_ids": [
+    "q3",
+    "q4",
+    "q6"
+   ]
+  }
+ }
+}

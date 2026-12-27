@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The diafram contracts and goes flat. This",
+    "makes the volum of the chest bigger so the",
+    "presure inside gets lower and air comes in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the change in the chest's volume to the change in pressure, and then to the air coming in.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The bisep contracts and the trisep relaxs.",
+    "You need pairs becuase a mussle can only",
+    "pull it cant push the bone back."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both muscles and gave a clear reason why one muscle cannot do the job alone.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "pollination, fertilisation, seed"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both processes and what the ovule becomes, all in the right order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "It slows down the signals in your nerves so",
+    "you react slowly and brake late. Over",
+    "years it damages your lungs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You explained clearly how slower signals lead to braking late.",
+   "what_changed": "The last part, about the organ damaged over many years, is where the mark was missed.",
+   "hint": "Which organ has the job of breaking down alcohol after you drink it?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "starch to sugar. Its denatured"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both substances and used the correct scientific word for what boiling does to the enzyme.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Hawks would decrease as their food has",
+    "gone. Animals fight over shelter and also",
+    "mates. The reds numbers drop because the",
+    "greys beat them to the food, then the reds",
+    "are hungry and lots dont survive, and",
+    "fewer of them breed. Red squirrels have",
+    "tufty ears."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F6",
+     "line": 1
+    },
+    {
+     "code": "F1",
+     "line": 2
+    },
+    {
+     "code": "F2",
+     "line": 3
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built a clear chain from the greys getting the food to what then happens to the reds, and you said why the hawks are affected.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain cause and effect well, especially in breathing, driving and the squirrel question.",
+  "work_on": "Practise which organs are harmed by long-term heavy drinking.",
+  "pattern": null
+ }
+}

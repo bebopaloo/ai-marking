@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "the scraping one is abrasion and it leaves",
+    "scratches on the rock. the freezing one is",
+    "plucking. glaciers move very slowly too"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both erosion processes correctly and described what happens to the rock.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "drip tipps let the rain drip of the leaf so",
+    "bacterea dosnt grow on it. butress roots",
+    "keep the tall tree stedy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both features and gave a clear reason why drip tips help the leaf.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "A push factor is crop failure and a pull",
+    "factor is schools. Because they are young",
+    "adults the population grows even faster."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave a clear push factor and a clear pull factor.",
+   "what_changed": "The last part repeats what the question says but does not explain why it happens.",
+   "hint": "What might happen in the lives of young adults that would change the number of people in the city?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The town ground is all hard so rain cant",
+    "get in and just flows along the top. In the",
+    "forest the branches hold some of the",
+    "drops for a while so it arrives later. Its",
+    "caled infiltration."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how branches delay the rain and why it runs off hard ground.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "the four figure grid reference for the",
+    "church is 2467 because you go along first"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "E1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You found the grid reference and explained that you go along first.",
+   "what_changed": "The answer stops after the grid reference, so the distance part is missing.",
+   "hint": "How could you use the map scale to work out what the gap to the station means on the ground?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "When we burn coal and oil it lets out",
+    "carbon dioxid. This traps the heat coming",
+    "of the earth so it gets warmer. The sea",
+    "gets higher becuase water expands when",
+    "its hot. The goverment could put a tax on",
+    "carbon."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built a full chain of ideas, from burning fuels to rising seas and a government action.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained glaciers, flooding and climate change clearly, with good detail.",
+  "work_on": "Check that you have answered every part of a question. When it asks why, add the step that links cause and result.",
+  "pattern": null
+ }
+}

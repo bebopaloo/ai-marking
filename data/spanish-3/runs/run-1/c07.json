@@ -1,0 +1,172 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "El sábado juego al tenis con Lucía.",
+    "Jugar is the verb for doing anything",
+    "with a friend."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "V1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You used the right form of the verb for 'I play'.",
+   "what_changed": "The start of your sentence does not quite match the English, and your reason links the verb to who you are with.",
+   "hint": "What kind of activity is tennis, and how might that decide which verb you need?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "the town is Burgos where it is snowing",
+    "and proper cold right now. the next day",
+    "you get sunshine and a breeze thats",
+    "windy. the bit 'va a hacer' is like saying",
+    "its gonna be, so it hasnt happened yet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "T1",
+    "M1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You picked out the exact phrase that shows the second sentence is about the future and explained it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la garganta. Feet are plural so",
+    "it has to be duelen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained clearly why the verb changes for feet.",
+   "what_changed": "The word for the part of the body in your sentence does not mean the one in the English.",
+   "hint": "Can you find the Spanish word for this part of the body in the question itself?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Me gusta comprar la camisa azul. No,",
+    "its twenty five euros."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You described the shirt accurately and used the price in your reason.",
+   "what_changed": "The opening of your Spanish sentence says what you enjoy, not what you want to do now.",
+   "hint": "How is 'I would like' different from 'I like', and which phrases have you learnt for it?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado voy a Málaga y como paella.",
+    "You would use comí if it was going to",
+    "happen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote the day, the place and the food correctly.",
+   "what_changed": "The verbs in your sentence do not match the time of the English sentence, and your explanation mixes up when comí is used.",
+   "hint": "Does the English sentence talk about something before now or after now, and what must the verbs do to show that?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "She wants to be a nurse as she likes",
+    "helping people. Her brother is 20 and a",
+    "firefighter.",
+    "Voy estar un médico. You dont put a",
+    "because its a job."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 4,
+   "went_well": "You understood all of Nerea's message and linked the missing word to jobs.",
+   "what_changed": "The change is in your Spanish sentence, in the verb phrase and in the words before the job.",
+   "hint": "Which verb do you use to say what someone is as a job, and does your sentence follow your own explanation?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understood both Spanish reading texts very well and explained plurals and the future clearly.",
+  "work_on": "Practise choosing the verb and its form to match what the English says and when it happens.",
+  "pattern": {
+   "text": "The verb in the Spanish sentence does not match the English: the wrong form or the wrong verb.",
+   "question_ids": [
+    "q4",
+    "q5",
+    "q6"
+   ]
+  }
+ }
+}

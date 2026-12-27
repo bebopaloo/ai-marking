@@ -1,0 +1,176 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The particles move randomly and spread from high",
+    "concentration to low concentration. In the cold they",
+    "have less energy so they move slower."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You described how the particles move and linked the cold to their energy and speed.",
+   "what_changed": "The question asks for three things, and the name of the process is not in your answer.",
+   "hint": "Which part of the question have you not answered yet?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "X is pure, it has a sharp melting point. An impurity",
+    "changes the melting point to something different."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You chose a solid and gave a clear reason about its sharp melting point.",
+   "what_changed": "When you wrote about the impurity, the words did not say what kind of change happens.",
+   "hint": "Can you say which way the melting point moves?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The black ink has reacted with the water to make three",
+    "new colours. Pencil wont dissolve and blue is very",
+    "soluble."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You used the idea of dissolving to explain both the pencil line and the blue spot.",
+   "what_changed": "At the start, you described the colours as new things made by a reaction with the water.",
+   "hint": "Were the colours made during the experiment, or could they have been there before it started?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Copper and iron sulfate are made. This is because it is",
+    "more reactive than the other one."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You named both products of the reaction.",
+   "what_changed": "In your reason, the words \"it\" and \"the other one\" do not say which substances you mean.",
+   "hint": "Which substances are you comparing, and can you name them?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "It goes down because carbon dioxide is a gas and goes",
+    "into the air. Mass is never destroyed. The answer to the",
+    "sum is 4.4g."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly that a gas goes into the air, and you gave the mass with its unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Rain and ice smash little bits off the mountain. A stream",
+    "washes them away and drops them at the bottom of the",
+    "sea. More and more lands on top and presses the old",
+    "bits tight. Stuff called minerals acts like glue. Deep",
+    "down it gets cooked and squeezed into metamorphic",
+    "rock."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You took the rock through every step in order and gave a cause for each change.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained the rock cycle very well, in order and with causes. You also explained clearly why the mass in the tube goes down.",
+  "work_on": "Name the exact substance or change you mean. Check that you have answered every part of each question.",
+  "pattern": null
+ }
+}

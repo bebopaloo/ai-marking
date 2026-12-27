@@ -1,47 +1,32 @@
-import { expect, type Page } from '@playwright/test';
-import { flagged, messy, open, results, reviewAndRelease, sample, test } from './app';
+import { expect } from '@playwright/test';
+import { messy, NAME, open, test, title } from './app';
 
-const noSidewaysScroll = async (page: Page, route: string) => {
-  await open(page, route);
-  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-  await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), { message: route }).toBeLessThanOrEqual(0);
-};
-
-test('no main screen scrolls sideways on a narrow phone', async ({ page }) => {
-  await page.setViewportSize({ width: 375, height: 812 });
-  const a = flagged[0] ?? sample[0] ?? results.answers[0]!;
-  const id = results.pupils[0]!.pupil.id;
-  for (const route of ['teacher', `teacher/review/${a.pupil_id}/${a.question_id}`, `teacher/answer/${a.pupil_id}/${a.question_id}`, 'teacher/questions', 'teacher/pupils', 'teacher/release', `pupil/${id}/homework`, ...messy.map((p) => `teacher/hand-back/${p.id}`)]) {
-    await noSidewaysScroll(page, route);
-  }
-  await reviewAndRelease(page);
-  for (const route of ['teacher/release', `pupil/${id}/homework`, `pupil/${id}/plans`, ...messy.map((p) => `pupil/${p.id}/homework`)]) await noSidewaysScroll(page, route);
-});
-
-// Prefer an answer with a ring, so that the test covers the image and the ring together.
-// A messy paper has its own screen, with no ring.
-const marked = results.answers.filter((a) => a.crop && !messy.some((p) => p.id === a.pupil_id));
-const cropped = marked.find((a) => a.error_line && a.line_boxes[a.error_line - 1]) ?? marked[0];
-
-for (const width of [1360, 375]) {
-  test(`a page image loads and its ring stays inside it at ${width} px`, async ({ page }) => {
-    test.skip(!cropped, 'no answer has an image');
-    const a = cropped!;
+const ROUTES = [
+  'teacher/9T', 'teacher/9S', 'teacher/9T/geography', 'teacher/9S/french', 'teacher/9T/all/c01', 'teacher/9T/geography/c01', 'teacher/9T/physics/c04',
+  `teacher/9T/geography/question/${NAME}/q3`, `teacher/9T/geography/c01/${NAME}/q3`, `teacher/9T/geography/check/${NAME}/${messy.id}`,
+  'teacher/9T/maths/check/maths-3', `teacher/9T/geography/release/${NAME}`, 'pupil/c01', 'pupil/c04', 'pupil/c01/french', 'pupil/c04/physics', 'pupil/c13/french',
+];
+for (const width of [1360, 768, 375]) {
+  test(`no screen scrolls sideways at ${width} px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
-    await open(page, `teacher/answer/${a.pupil_id}/${a.question_id}`);
-    const image = page.getByRole('region', { name: "Pupil's page" }).locator('img');
-    await expect.poll(() => image.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
-    if (!a.error_line || !a.line_boxes[a.error_line - 1]) return;
-    // Measure both in one step: the page can move between two steps while the fonts load.
-    const { outer, ring } = await image.evaluate((el) => {
-      const box = (e: Element) => { const { x, y, width, height } = e.getBoundingClientRect(); return { x, y, width, height }; };
-      return { outer: box(el), ring: box(el.parentElement!.querySelector('[data-testid="error-ring"]')!) };
-    });
-    expect(ring.width).toBeGreaterThan(0);
-    expect(ring.height).toBeGreaterThan(0);
-    expect(ring.x).toBeGreaterThanOrEqual(outer.x - 0.5);
-    expect(ring.y).toBeGreaterThanOrEqual(outer.y - 0.5);
-    expect(ring.x + ring.width).toBeLessThanOrEqual(outer.x + outer.width + 0.5);
-    expect(ring.y + ring.height).toBeLessThanOrEqual(outer.y + outer.height + 0.5);
+    for (const route of ROUTES) {
+      await open(page, route);
+      await expect(title(page)).toBeVisible();
+      await page.waitForLoadState('networkidle');
+      await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), { message: route }).toBeLessThanOrEqual(0);
+    }
   });
 }
+
+test('the ring stays inside the page image', async ({ page }) => {
+  await open(page, 'pupil/c01/geography/geography-2/q1');
+  const image = page.getByRole('region', { name: 'My page' }).locator('img');
+  await expect.poll(() => image.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
+  // Measure both in one step: the page can move while the fonts load.
+  const [outer, ring] = await image.evaluate((el) => [el, el.parentElement!.querySelector('[data-testid="error-ring"]')!].map((e) => { const b = e.getBoundingClientRect(); return { l: b.left, t: b.top, r: b.right, b: b.bottom }; }));
+  expect(ring!.r - ring!.l).toBeGreaterThan(0);
+  expect(ring!.l).toBeGreaterThanOrEqual(outer!.l - 0.5);
+  expect(ring!.t).toBeGreaterThanOrEqual(outer!.t - 0.5);
+  expect(ring!.r).toBeLessThanOrEqual(outer!.r + 0.5);
+  expect(ring!.b).toBeLessThanOrEqual(outer!.b + 0.5);
+});

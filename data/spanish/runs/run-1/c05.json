@@ -1,0 +1,162 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Vivo en un pueblo pequeño y mi primo",
+    "vive en una ciudad grande."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You chose the right form of 'to live' for yourself and for your cousin.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Me levanto a las siete."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You used the reflexive pronoun and the right ending for yourself.",
+   "what_changed": "Your answer stops before the end of the English sentence.",
+   "hint": "Who else does the English sentence talk about?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ayer jugué al tenis y mis amigos jugaron",
+    "al fútbol."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the past tense for both people and included the accents.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Luis is the past and Ana is what",
+    "usually happens, because of how it",
+    "ends."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You matched both speakers to the right time.",
+   "what_changed": "Your reason points to an ending but does not say which word, which ending or what it shows.",
+   "hint": "Which word in the sentence about the past would you point to, and what is special about its ending?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "En verano vamos a viajar a España",
+    "porque hace mucho calor."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built the near future with all its parts and used the right weather phrase.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Last year Sofia went to Italy. This year",
+    "she is going to France. She chose how to",
+    "travel because it is cheaper. Voy a ir",
+    "means I am going to go."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "A1",
+    "A3",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave both countries, the reason for the choice and the meaning of the verb phrase.",
+   "what_changed": "Some details that the question asks for about each journey are not in your answer.",
+   "hint": "For each year, have you said both things that the question asks about the journey?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use verb forms well in the present, past and near future.",
+  "work_on": "Before you finish, check each part of the question against your answer, and name the exact word when you give a reason.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "cyclist = 6 m/s",
+    "runner = 5 m/s",
+    "The cyclist is faster."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You found both speeds and gave them with units.",
+   "what_changed": "You said who is faster, but the question also asks why, and no reason is written.",
+   "hint": "What could you write after 'because' to show how you decided?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "weight = mass x g = 70 x 1.6 = 112 newtons",
+    "mass is the same, 70 kg, as there is the same",
+    "amount of matter in them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the equation, showed your numbers and gave a clear reason about the mass.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "240/30 = 8 g/cm³",
+    "Sink. The density of the metal (8) is more",
+    "than the density of water (1)."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the unit and compared the two densities clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The gravitational potential store empties",
+    "and the kinetic store fills.",
+    "Some energy goes to the air as heat",
+    "because of air resistance."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both stores and explained where some of the energy goes and why.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "In circuit A the lamp goes out but in B it",
+    "stays lit. This is because series has one path",
+    "and taking a lamp out leaves a gap so the",
+    "current stops."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that there is one path, the gap breaks it and the current stops.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "170 + 170 = 340 m",
+    "340/1.0 = 340 m/s",
+    "longitudinal",
+    "particles oscillate in the same direction that",
+    "the sound is going",
+    "no air in space so the vibrations cant be",
+    "passed along"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the there-and-back distance and covered every part of the question.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are clearly set out, and your science explanations are precise.",
+  "work_on": "When a question asks for a reason, make sure you write it down, even if it feels obvious.",
+  "pattern": null
+ }
+}

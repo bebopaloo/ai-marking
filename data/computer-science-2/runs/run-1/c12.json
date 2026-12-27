@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "binary = 1010 0010",
+    "hex = A2",
+    "programers use hex becuase it is alot shorter so its",
+    "easyer to read"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your binary and hexadecimal values are correct, and you explained why programmers like the shorter form.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "you get fail. the sign means strictly over fifty and",
+    "fifty is only level with it so the test comes out false.",
+    "change it to greater than or equal to 50"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why the test comes out false, and your change works.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "first line: fish",
+    "second line: 4",
+    "cat is number zero and dog is number one, so dog is",
+    "the second thing and you would need pets[1] for it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both outputs in order and showed how the positions are counted.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "sorted = linear",
+    "one at a time = binary",
+    "because it splits it in half"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You remembered the names of two searches and that one of them cuts the list into parts.",
+   "what_changed": "The two search names went to the wrong descriptions, and the reason does not yet say why the order matters.",
+   "hint": "Which search could you still use if the items were all jumbled up, and why?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "calculations: ALU",
+    "controlling: control unit",
+    "its like a drum beating quicker, on each beat it can",
+    "do a step so in one second it gets more steps done"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your drum comparison shows very well why more gets done each second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Computer Missuse Act because Sam went on the files",
+    "without permision.",
+    "Copywrite law becuase Sam copyed the game and the",
+    "owner didnt say yes",
+    "The school must keep the data safe and must not keep",
+    "it longer then they need it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the right law for each act, explained why, and gave two different rules for the school.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your ideas well, especially about Python conditions, clock speed and the law.",
+  "work_on": "Revise how the two searches work and which is which, and take care to form each letter clearly.",
+  "pattern": null
+ }
+}

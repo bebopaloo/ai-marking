@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The cactus has a type of skin that",
+    "helps it. To get water it has long roots."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a clear way that the cactus collects water.",
+   "what_changed": "The first sentence does not say exactly what is special about the outside of the cactus, or what it does.",
+   "hint": "What exactly is different about this part of a cactus, and how does that change what happens to its water?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Arable farming is groing crops like",
+    "weat. Pastral farming is keeping",
+    "animals such as sheep. Flat land is",
+    "good becuase the machinary can drive",
+    "on it easily."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both types of farming with an example and linked flat land to using machines.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The push factor is that the village had",
+    "no jobs. The pull factor is the good",
+    "schools in Mumbai. This is internal",
+    "migration."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You clearly labelled both the push factor and the pull factor.",
+   "what_changed": "You named the type of migration but stopped before saying why it is that type.",
+   "hint": "What is it about this journey that tells you which type of migration it is?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The focus is where the earthquake",
+    "starts underground. The epicentre is",
+    "the point on the surface directly below",
+    "it. Its damaged most as the waves are",
+    "strongest there."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You said where an earthquake starts and gave a reason for the damage using the waves.",
+   "what_changed": "The direction between the two points got turned round when you described the epicentre.",
+   "hint": "If you picture the ground and a point deep under it, how are the two placed compared with each other?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "export cocoa, import tractors,",
+    "minimum price"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched the export and the import correctly and named a real Fairtrade benefit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Desalanation is geting the salt out of",
+    "sea water. A good thing about the",
+    "plant is the sea wont run out but it",
+    "uses loads of energey. The dam can",
+    "make hydroelectric power but people",
+    "have to move becuase there vilages get",
+    "flooded. Burning oil lets out carbon",
+    "dioxide wich makes climate change",
+    "wurse, and the plant needs lots of it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    },
+    {
+     "code": "F1",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and linked burning oil to climate change and to the plant.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give strong, detailed answers about farming, trade and water supply.",
+  "work_on": "Name exact features and give the reason when asked, and check direction words such as where one point is compared with another.",
+  "pattern": null
+ }
+}

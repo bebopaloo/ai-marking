@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The pressure will increase because the same",
+    "force is squashed onto a smaller area. Also",
+    "the crate still weighs 600 N. Before turning it",
+    "the pressure is 300 pascals."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the change in pressure to the same force acting on a different area.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "600 Nm",
+    "nearer, 600/500 = 1.2 m"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a unit for the moment and used a calculation to support where Sam sits.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "mass = 5 kg",
+    "wieght = 5 × 1.6 = 8 newtons",
+    "The wieght is diffrent becuase the moon has",
+    "weeker gravaty then earth."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your multiplication and compared the Moon's gravity with Earth's.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "through the pan = conduction",
+    "through the water = convection",
+    "when water warms up the bits in it spread out",
+    "so a cupful of warm water weighs less than a",
+    "cupful of cold and it floats to the top"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the same amount of warm and cold water to explain why warm water rises.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Parallel is brighter. In series the other lamp",
+    "goes out and in parallel it stays on."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You described what happens to the other lamp in both circuits.",
+   "what_changed": "You said which circuit is brighter, but did not go on to explain why.",
+   "hint": "What is different about what each lamp gets from the battery in the two circuits?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "40 degrees. It bends towards the normal",
+    "because light speeds up in glass. When it",
+    "leaves it bends away from the normal and is at",
+    "40 degrees."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F3",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You described the bending both as the light enters the glass and as it leaves.",
+   "what_changed": "The law you used for reflection is missing, and the reason for the bending in the glass needs another look.",
+   "hint": "What rule connects the ray that arrives with the ray that reflects?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed clear understanding of pressure, moments, weight on the Moon and how heat moves through a pan and water.",
+  "work_on": "Check that you answer every part, including reasons and laws. Revisit what happens to light when it goes into glass.",
+  "pattern": null
+ }
+}

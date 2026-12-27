@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Christmas is when Jesus was born.",
+    "Easter is about the thing that",
+    "happened to him at the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You said clearly which event Christmas celebrates.",
+   "what_changed": "For Easter, the words 'the thing that happened' do not name the event.",
+   "hint": "What exactly do Christians believe happened to Jesus that Easter celebrates?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Sawm is when you fast from dawn to",
+    "sunset. Zakah is when you give money",
+    "to needy people. Ramadan is when the",
+    "Quran was first revealed so they fast",
+    "then."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both pillars and linked the fast to the Quran.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Shabbat starts on Friday at sunset.",
+    "Jews keep it because God rested after",
+    "making the world."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave the start of Shabbat correctly, with both the day and the time, and a good reason.",
+   "what_changed": "One part of the question is missing: the answer does not say when Shabbat finishes.",
+   "hint": "Have you told the reader on which day and at what time Shabbat is over?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Guru Granth Sahib. Everyone sits",
+    "together on the floor so nobody is",
+    "higher than anyone else."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You named the holy book and explained how sitting together shows equality.",
+   "what_changed": "The question asks for two different ways, and the answer gives one.",
+   "hint": "Who is allowed to come to the langar, or what is served to them?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Atman. Karma means your deeds. If",
+    "they do bad things they could be reborn",
+    "as something worse, so they try to be",
+    "good."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how rebirth gives a reason to be good.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Many Buddhists dont eat meat. The",
+    "First Precept is not to kill living things,",
+    "and it is to do with that.",
+    "Many Christians think meat is ok",
+    "because God gave humans dominion over",
+    "animals."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "A1",
+    "A2",
+    "A4",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You gave the First Precept and a strong Christian reason using the idea of dominion.",
+   "what_changed": "The link between the precept and meat is left as 'it is to do with that', which does not explain it.",
+   "hint": "What has to happen to an animal before someone can eat it, and how does that fit the precept?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key terms well and often give clear reasons for beliefs.",
+  "work_on": "Name the exact event or link instead of using words like 'thing' or 'that', and check that you have answered every part of a question.",
+  "pattern": null
+ }
+}

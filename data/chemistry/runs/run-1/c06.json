@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "In the dish it is condensation and on the",
+    "window it is evaporation. The water",
+    "vapour cools on the cold window and turns",
+    "back into liquid."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained clearly what the water vapour does when it meets the cold window.",
+   "what_changed": "The mistake is in your first sentence, where you match the names of the changes to the places.",
+   "hint": "For each change of state name, what does the water start as and what does it end as?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Filtration, then crystallisation. The salt",
+    "has dissolved so it goes through the",
+    "paper but the sand does not dissolve so",
+    "it gets stuck."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both methods and compared what happens to the salt and the sand at the paper.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "X is the strong alkali and Y is the strong",
+    "acid. The pH of X goes up towards 7",
+    "because of neutralisation."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You said how the pH of X changes and named the reaction that causes it.",
+   "what_changed": "The mistake is in your first sentence, where you match each liquid to a type.",
+   "hint": "What does a red colour in universal indicator tell you about a liquid?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "magnesium + hydrochloric acid makes",
+    "magnesium chloride + hydrogen. Test: put",
+    "a burning splint in the tube. If it pops it",
+    "is hydrogen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote a complete word equation and described the test with its result.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The powder has a bigger surface area so",
+    "the acid particles collide with it more",
+    "often."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You linked the bigger surface area to particles colliding more often.",
+   "what_changed": "Your answer gives the reason, but leaves out one of the things the question asks you to say.",
+   "hint": "Which part of the question's first instruction have you not answered yet?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "With magnesium there are lots of bubbles.",
+    "Zinc has a few bubbles. Copper has no",
+    "bubbles.",
+    "Most reactive is magnesium then zinc then",
+    "copper, because more gas in the same",
+    "time means more reactive.",
+    "Same concentration of acid and same",
+    "temperature."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described all three metals, gave an order, explained it using the gas made and named two things to control.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain separating mixtures, the gas test and the metal experiment fully and clearly.",
+  "work_on": "Check that each science word is matched to the right thing, and that you answer every part of a question.",
+  "pattern": null
+ }
+}
