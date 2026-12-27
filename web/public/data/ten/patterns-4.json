@@ -1,0 +1,7249 @@
+{
+ "model": "Sonnet 5.6",
+ "checks": [
+  {
+   "label": "Class 9S",
+   "found": 7,
+   "planned": 8,
+   "others_with_claim": 1,
+   "others": 4,
+   "claims": 8,
+   "supported": 8,
+   "answers": 720,
+   "right": 709,
+   "flagged": 5,
+   "missed": 7
+  }
+ ],
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Maths",
+   "homeworks": [
+    {
+     "id": "maths-4",
+     "answers": 72,
+     "right": 70,
+     "flagged": 2,
+     "missed": 1
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "homeworks": [
+    {
+     "id": "physics-4",
+     "answers": 72,
+     "right": 72,
+     "flagged": 0,
+     "missed": 0
+    }
+   ]
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "homeworks": [
+    {
+     "id": "chemistry-4",
+     "answers": 72,
+     "right": 71,
+     "flagged": 0,
+     "missed": 1
+    }
+   ]
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "homeworks": [
+    {
+     "id": "biology-4",
+     "answers": 72,
+     "right": 72,
+     "flagged": 0,
+     "missed": 0
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "homeworks": [
+    {
+     "id": "history-4",
+     "answers": 72,
+     "right": 72,
+     "flagged": 0,
+     "missed": 0
+    }
+   ]
+  },
+  {
+   "id": "geography",
+   "name": "Geography",
+   "homeworks": [
+    {
+     "id": "geography-4",
+     "answers": 72,
+     "right": 71,
+     "flagged": 0,
+     "missed": 1
+    }
+   ]
+  },
+  {
+   "id": "religious-studies",
+   "name": "Religious studies",
+   "homeworks": [
+    {
+     "id": "religious-studies-4",
+     "answers": 72,
+     "right": 72,
+     "flagged": 0,
+     "missed": 0
+    }
+   ]
+  },
+  {
+   "id": "french",
+   "name": "French",
+   "homeworks": [
+    {
+     "id": "french-4",
+     "answers": 72,
+     "right": 70,
+     "flagged": 2,
+     "missed": 0
+    }
+   ]
+  },
+  {
+   "id": "spanish",
+   "name": "Spanish",
+   "homeworks": [
+    {
+     "id": "spanish-4",
+     "answers": 72,
+     "right": 67,
+     "flagged": 1,
+     "missed": 4
+    }
+   ]
+  },
+  {
+   "id": "computer-science",
+   "name": "Computer science",
+   "homeworks": [
+    {
+     "id": "computer-science-4",
+     "answers": 72,
+     "right": 72,
+     "flagged": 0,
+     "missed": 0
+    }
+   ]
+  }
+ ],
+ "names": {
+  "slip": "Small slips",
+  "swap": "Puts two things the wrong way round",
+  "no_reason": "Gives no reason",
+  "half_answer": "Answers half of the question",
+  "vague": "Uses vague words",
+  "blank": "Leaves the question blank",
+  "idea": "Has a wrong idea or fact",
+  "sign": "Sign errors",
+  "verb_form": "Wrong verb form",
+  "language": "Other language errors",
+  "no_working": "Shows no working",
+  "unit": "Wrong or missing unit",
+  "other": "Other mistakes"
+ },
+ "pupils": [
+  {
+   "id": "c13",
+   "name": "Nadia Karim",
+   "planned": "Leaves out the unit, or gives a wrong one",
+   "planned_kind": "unit",
+   "found": true,
+   "claims": [
+    {
+     "title": "Gives results with wrong or missing units",
+     "text": "In maths, physics, chemistry, biology and geography, the calculations often reach the right number, but the unit is missing, incomplete or wrong.",
+     "mistakes": [
+      "unit"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q3",
+       "note": "Ends with 25000 and no cm²."
+      },
+      {
+       "subject": "maths-4",
+       "question_id": "q6",
+       "note": "Ends at 300 litres when a mass in kg is asked."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q1",
+       "note": "Gives work done as 100 N."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q3",
+       "note": "Writes £225 for a cost of 225 pence."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q2",
+       "note": "Gives a concentration as 24g."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q6",
+       "note": "Gives the energy as 900 with no kJ."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q4",
+       "note": "Gives population density as 50 km2."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q6",
+       "note": "Gives discharge in m/s."
+      }
+     ],
+     "try_next": "Before each calculation, ask what is being measured and which unit the result needs.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "geography"
+     ],
+     "seen": 8,
+     "expected": 0.16
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 0,
+     "of": 6,
+     "theme": "blank",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 3,
+     "of": 6,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c13-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c13-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c13-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c13-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c13-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c13-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c13-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "name": "Owen Price",
+   "planned": "Gives the answer with no working",
+   "planned_kind": "no_working",
+   "found": true,
+   "claims": [
+    {
+     "title": "Gives calculation results without the working",
+     "text": "In maths, physics, chemistry, biology and computer science, the answers often state a result with none of the steps, even when the question asks for them. Some answers elsewhere do show steps.",
+     "mistakes": [
+      "no_working"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q3",
+       "note": "Writes only 25000 cm², although working is asked for."
+      },
+      {
+       "subject": "maths-4",
+       "question_id": "q6",
+       "note": "Writes 300 kg with no calculation steps."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q3",
+       "note": "Writes only £2.25."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q4",
+       "note": "Writes 3 m/s² with no subtraction or division."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q2",
+       "note": "Writes only 24 g/dm3."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q6",
+       "note": "Gives the rate 0.4 cm3/s with no division shown."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q1",
+       "note": "Writes only 60 micrometres."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q3",
+       "note": "Writes 500 photos with no conversion or division."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q6",
+       "note": "Writes Time = 2 seconds with no steps."
+      }
+     ],
+     "try_next": "Give one two-step calculation and ask for each step on its own line before the result.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 0.7
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 3,
+     "of": 6,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 1,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 3,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c14-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c14-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c14-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c14-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c14-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c14-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c14-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "name": "Priya Shah",
+   "planned": "Wrong gender, agreement or spelling in French and Spanish",
+   "planned_kind": "language",
+   "found": true,
+   "claims": [
+    {
+     "title": "Word endings and articles do not match nouns",
+     "text": "In French and Spanish, the answers lose marks where an article, adjective or plural ending does not match its noun. One answer states the French agreement rule correctly and then writes \"un voiture verte\".",
+     "mistakes": [
+      "language"
+     ],
+     "evidence": [
+      {
+       "subject": "french-4",
+       "question_id": "q1",
+       "note": "\"un voiture verte\", after saying that voiture is feminine."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q3",
+       "note": "\"un kilo de pomme\" has no plural ending."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q3",
+       "note": "\"La cocina es pequeño\": masculine ending with a feminine noun."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q6",
+       "note": "\"mi ciudad ... es tranquilo\": masculine ending with a feminine noun."
+      }
+     ],
+     "try_next": "Ask the pupil to underline each noun, mark its gender and number, then check the words that go with it.",
+     "subjects": [
+      "french",
+      "spanish"
+     ],
+     "seen": 6,
+     "expected": 0.15
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": null,
+     "flagged": true,
+     "crop": "ten/french-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 0,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c15-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c15-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c15-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c15-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c15-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c15-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c15-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "name": "Quinn Daly",
+   "planned": "Gives an example in place of the meaning or the rule",
+   "planned_kind": "example",
+   "found": true,
+   "claims": [
+    {
+     "title": "Gives examples in place of a meaning",
+     "text": "Across maths, the sciences, history, geography, religious studies, languages and computer science, the answers to 'what is' or 'what does it mean' give an example. They do not give the general meaning.",
+     "mistakes": [
+      "vague",
+      "half_answer"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q2",
+       "note": "Shows two similar rectangles but does not say what 'similar' means."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q1",
+       "note": "Work done is pushing a box or lifting a bag."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q3",
+       "note": "An alloy is 'something like bronze or steel'."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q2",
+       "note": "A drug is 'like caffeine, nicotine or paracetamol'."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q2",
+       "note": "A tithe is one case: a farmer's sack of wheat."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q3",
+       "note": "Weather and climate are given as rain on Tuesday and a hot Sahara."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q1",
+       "note": "A parable is 'like the Good Samaritan', with no general meaning."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q2",
+       "note": "A false friend is shown only by the examples 'sensible' and 'journée'."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q2",
+       "note": "Cognate and false friend are given only as example words."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q4",
+       "note": "A bug is forgetting a bracket or misspelling print."
+      }
+     ],
+     "try_next": "Ask for one sentence that starts 'A ... is ...' with no example, and then add the example.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 11,
+     "expected": 2.49
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": null,
+     "flagged": true,
+     "crop": "ten/spanish-4/crops/c16-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c16-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c16-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c16-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c16-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c16-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c16-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "name": "Ruby Stone",
+   "planned": "Says the question again in place of an answer",
+   "planned_kind": "echo",
+   "found": true,
+   "claims": [
+    {
+     "title": "Repeats the statement in place of a reason",
+     "text": "Across many subjects, where the question asks why, the answers often say the same thing again in other words and give no cause. The same circle appears in one maths definition.",
+     "mistakes": [
+      "no_reason"
+     ],
+     "evidence": [
+      {
+       "subject": "physics-4",
+       "question_id": "q5",
+       "note": "The wind farm cannot always supply because it cannot give electricity every time."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q1",
+       "note": "The catalyst lasts for months \"because it is long lasting\"."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q2",
+       "note": "Not every drug is a medicine \"because not every drug is a medicine\"."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q2",
+       "note": "People obeyed the Church because it was something people did obey."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q3",
+       "note": "A cold week does not show it because one cold week does not mean it."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q3",
+       "note": "Hindus visit the river because it is holy and holy rivers are holy."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q5",
+       "note": "Never eats crisps because she does not ever want to eat them."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q3",
+       "note": "White has that ending because that is the ending white has."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q5",
+       "note": "Lossy is not for program files because it is not for compressing them."
+      },
+      {
+       "subject": "maths-4",
+       "question_id": "q4",
+       "note": "Standard form is putting a number into the form that is standard form."
+      }
+     ],
+     "try_next": "Ask the pupil to finish \"because...\" without reusing any key word from the question.",
+     "subjects": [
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 1.15
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 0,
+     "of": 3,
+     "theme": "vague",
+     "flagged": true,
+     "crop": "ten/maths-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 1,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c17-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c17-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c17-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c17-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c17-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c17-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c17-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "name": "Samir Haddad",
+   "planned": "Says 'all', 'always' or 'never' where there is a limit",
+   "planned_kind": "always",
+   "found": true,
+   "claims": [
+    {
+     "title": "Stretches a point to all, every, always, never",
+     "text": "In many subjects, the answers turn something that is true only sometimes, or for some cases, into a rule with no exceptions. The marks are lost on that absolute claim.",
+     "mistakes": [
+      "idea"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q5",
+       "note": "Says all primes are odd."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q2",
+       "note": "Says all waves need particles."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q1",
+       "note": "Says a catalyst speeds up every single reaction."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q4",
+       "note": "Says all fast rabbits live and all slow ones are eaten."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q4",
+       "note": "Says all children had to stop working after the 1833 Act."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q5",
+       "note": "Says every tourism job is only in summer and tourists never come otherwise."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q5",
+       "note": "Says lesser jihad is always war against anyone not Muslim."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q4",
+       "note": "Says after ne pas the words always turn into de."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q5",
+       "note": "Reads 'normally not in bed' as never."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q4",
+       "note": "Says a bug always makes the whole program crash."
+      }
+     ],
+     "try_next": "When an answer says all, always or never, ask for one case where it is not true.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 2.48
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": null,
+     "flagged": true,
+     "crop": "ten/french-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c18-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c18-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c18-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c18-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c18-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c18-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c18-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "name": "Tessa Moore",
+   "planned": "Uses the everyday meaning of a subject word",
+   "planned_kind": "everyday",
+   "found": false,
+   "claims": [],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 3,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 3,
+     "of": 6,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c19-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c19-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c19-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c19-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c19-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c19-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c19-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "name": "Umar Khan",
+   "planned": "Is wrong by a power of ten",
+   "planned_kind": "power_of_ten",
+   "found": true,
+   "claims": [
+    {
+     "title": "Powers of ten go wrong in calculations",
+     "text": "In maths, physics, chemistry, biology, geography and computer science, answers come out with the wrong power of ten. This happens when changing units, multiplying, dividing or writing standard form, often after a correct method.",
+     "mistakes": [
+      "slip"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q4",
+       "note": "Writes 0.00047 as 4.7 x 10 to the -6, not -4."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q3",
+       "note": "Changes 2500 W into 0.25 kW, not 2.5 kW."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q6",
+       "note": "Works out 20 x 0.7 as 140, not 14."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q2",
+       "note": "Works out 0.024 x 1000 as 240, not 24."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q1",
+       "note": "Changes 24 mm into 2400 micrometres, not 24 000."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q4",
+       "note": "Works out 4 500 000 ÷ 90 000 as 500, not 50."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q5",
+       "note": "Works out 600 ÷ 1000 as 6, not 0.6."
+      }
+     ],
+     "try_next": "Before each calculation, ask for a rough estimate of the size of the answer, then compare the two.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "geography",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 0.46
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 0,
+     "of": 3,
+     "theme": "blank",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 1,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 0,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c20-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c20-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c20-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c20-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c20-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c20-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c20-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "name": "Violet Chan",
+   "planned": null,
+   "planned_kind": null,
+   "found": false,
+   "claims": [],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 0,
+     "of": 3,
+     "theme": "blank",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c21-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c21-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c21-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c21-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c21-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c21-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c21-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "name": "Will Baxter",
+   "planned": null,
+   "planned_kind": null,
+   "found": false,
+   "claims": [],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 0,
+     "of": 6,
+     "theme": "blank",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": "no_working",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 1,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 4,
+     "of": 6,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c22-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c22-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c22-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c22-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c22-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c22-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c22-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "name": "Yara Aziz",
+   "planned": null,
+   "planned_kind": null,
+   "found": false,
+   "claims": [],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": true,
+     "crop": "ten/maths-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "unit",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/french-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c23-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c23-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c23-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c23-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c23-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c23-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c23-q6.webp"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "name": "Zach Turner",
+   "planned": null,
+   "planned_kind": null,
+   "found": false,
+   "claims": [
+    {
+     "title": "Gives the everyday meaning of subject words",
+     "text": "In biology, religious studies and computer science, some answers give a word its everyday or media meaning instead of the subject meaning. This happens with 'drug', 'diffusion', 'miracle' and 'algorithm'.",
+     "mistakes": [
+      "idea",
+      "vague"
+     ],
+     "evidence": [
+      {
+       "subject": "biology-4",
+       "question_id": "q2",
+       "note": "A drug is described as an illegal thing that dealers sell."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q5",
+       "note": "Diffusion is described as calming down a situation, such as an argument."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q2",
+       "note": "A miracle is a brilliant surprise, such as a last-minute win."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q1",
+       "note": "An algorithm is the thing on video apps that picks videos."
+      }
+     ],
+     "try_next": "Give a word such as 'energy' or 'culture' and ask for both its everyday meaning and its subject meaning.",
+     "subjects": [
+      "biology",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 12,
+     "expected": 4.21
+    }
+   ],
+   "answers": [
+    {
+     "subject": "maths-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/maths-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "no_reason",
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/physics-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "marks": 1,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "half_answer",
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/chemistry-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q2",
+     "marks": 0,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/biology-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/history-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "history-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/history-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "geography-4",
+     "question_id": "q6",
+     "marks": 5,
+     "of": 6,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/geography-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q2",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "idea",
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "religious-studies-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/religious-studies-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q1",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "french-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/french-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q1",
+     "marks": 2,
+     "of": 3,
+     "theme": "slip",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q3",
+     "marks": 2,
+     "of": 3,
+     "theme": "language",
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q5",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "spanish-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/spanish-4/crops/c24-q6.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q1",
+     "marks": 1,
+     "of": 3,
+     "theme": "vague",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c24-q1.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q2",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c24-q2.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c24-q3.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q4",
+     "marks": 3,
+     "of": 3,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c24-q4.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q5",
+     "marks": 2,
+     "of": 3,
+     "theme": "swap",
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c24-q5.webp"
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "marks": 6,
+     "of": 6,
+     "theme": null,
+     "flagged": false,
+     "crop": "ten/computer-science-4/crops/c24-q6.webp"
+    }
+   ]
+  }
+ ]
+}
