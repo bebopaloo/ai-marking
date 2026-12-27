@@ -2,20 +2,20 @@
 
 The prototype was designed to (a) show an understanding of challenges faced by education professionals today, and (b) demonstrate the capability to build an AI-enabled prototype solution, leveraging Claude both in the build process and the working solution.
 
-The prototype uses purely synthetic data. The efficacy of the solution is tested on this data, measuring an AI grader against known patterns in the seeded data. This is not proof that the solution will work in practice - section 6 proposes practical next steps to get to a safe and sufficiently robust production version.
+The prototype uses purely synthetic data. The efficacy of the solution is tested on this data, measuring an AI grader against an answer key and known patterns in the seeded data. This is not proof that the solution will work in practice - section 6 proposes practical next steps to get to a safe and sufficiently robust production version.
 
 ## 1. The problem
 
-Marking (and associated narrative feedback) is an essential tool - for teachers to gauge a pupil's understanding and progress, and for pupils to understand where their understanding or expression needs to improve. It can also be time-consuming: in a Department for Education (DfE) survey (2026), [37% of teachers and middle leaders](https://assets.publishing.service.gov.uk/media/6afeda257139d256bd5d4f97/WLTL_Confidential_Wave_5_Summary_Report.pdf) reported spending too much time on marking/correcting pupils' work. In the equivalent 2025 report, this figure rises to 55% for English and history teachers at secondary level. 
+Marking (and associated narrative feedback) is an essential tool - for teachers to gauge a pupil's understanding and progress, and for pupils to understand where their understanding or expression needs to improve. It can also be time-consuming: in a Department for Education (DfE) survey (2026), [37% of teachers and middle leaders](https://assets.publishing.service.gov.uk/media/6afeda257139d256bd5d4f97/WLTL_Confidential_Wave_5_Summary_Report.pdf) reported spending too much time on marking/correcting pupils' work. In the 2025 survey, the figure was 38% overall, but [55% for secondary teachers of English and of history](https://assets.publishing.service.gov.uk/media/69f1fe220bb62e692c5d6e27/WLTL_Wave_4_research_report.pdf). 
 
-At the same time, we must value quality over quantity of feedback. This [government review group on marking](https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report) (2016) emphasises that marking should be meaningful, manageable and motivating. 
+At the same time, we must value quality over quantity of feedback. A [government review group on marking](https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report) (2016) emphasises that marking should be meaningful, manageable and motivating. 
 
 Our AI prototype aims to support teachers as follows:
 - Provide entirely automated marking, against a defined mark scheme, for the teacher
 - Every question receives short, focused written feedback: encouragement and (where applicable) specific suggestions for improvement
 - Where themes emerge across assessments (both within a single subject, and across different subjects) these are highlighted
 - The teacher can review all marking, and the noted themes, before releasing these to the pupil (editing as they wish)
-- If an assessment is too messy to be honestly marked, the child is asked to recomplete it
+- If an assessment is too messy to be honestly marked, the teacher can ask the pupil to redo it
 
 *This section, and section 6, were written by Tim. The remainder of the document was written by Claude, and reviewed/edited by Tim.*
 
@@ -27,7 +27,7 @@ A pupil's completed assessment is provided as an image of the completed work. AI
 
 **An unreadable assessment goes back.** Some pages are too untidy to mark fairly. The app shows these to the teacher first. The teacher can ask the pupil for a tidier copy, or choose to mark the page as it is. The pupil then reads a short request, with a tidy example answer to a different question.
 
-**The teacher remains in control.** If the AI cannot read part of the answer, or the pupil uses an unknown method, the answer may be flagged to the teacher, who must then choose the mark. The teacher also checks a small random sample of other answers, to build their confidence in the overall AI performance across the cohort. The teacher can edit all feedback, and no pupil sees feedback before the teacher's explicit choice to release it.
+**The teacher remains in control.** If the AI cannot read part of the answer, or the pupil uses an unknown method, the answer is flagged to the teacher, who must then choose the mark. The teacher also checks a small random sample of other answers, to build their confidence in the overall AI performance across the cohort. The teacher can edit all feedback, and no pupil sees feedback before the teacher's explicit choice to release it.
 
 **The AI finds patterns, and the teacher decides who sees them.** A pattern is a habit that repeats in one pupil's work more frequently than average. It can be in a single subject, or across multiple subjects. Any such pattern is described alongside its evidence: images of the pupil's answers. The teacher can edit the pattern description and proposed advice, and then choose to share with the pupil.
 
@@ -109,9 +109,9 @@ One assessment shows a mistake. Many assessments can show a habit. But everybody
 
 We deliberately avoid the complexity of production app architecture, favouring a static app that works with our canned synthetic data set. So there is no database, no server, and no live connection to the Anthropic API.
 
-For the LLM pre-processing of the synthetic data, we call `claude` on the command line in a Python subprocess - this allows us to leverage the token budget of an existing Pro license and avoid additional cost of calling the Anthropic API.
+For the LLM pre-processing of the synthetic data, Python prepares each job, and Claude agents in a Claude Code session do the work. This uses an existing Claude subscription, so there is no extra API cost.
 
-The app allows the visitor to take certain actions, but these data updates are held only in browser memory:
+The app allows the visitor to take certain actions, but these data updates are held only in the visitor's browser tab:
 - three assessments wait for a check, so that a visitor can do the teacher's part
 - the patterns in one subject wait for the visitor
 
@@ -238,7 +238,7 @@ The approach shows promise but needs real-world evidence - we propose the follow
 - Wrong marks released (% of released marks that a second, blind teacher disagrees with, in a random sample)
 - Later success without help (% of marks a pupil gets on a new question on the same skill, two to four weeks later, with no hint). This would be harder to measure, and may require additional feature development
 
-**Patterns over a school year.** Teachers prescribe the patterns that they want to find, and judge each AI claim of that discovered pattern. We check each claim against later pupil assessment.
+**Patterns over a school year.** Teachers prescribe the patterns that they want to find, and judge each pattern that the AI claims. We check each claim against later pupil assessment.
 
 **Integration with school systems.** SSO, integration with existing class details and other tracking systems. Any requirement for duplicate data entry will negatively impact teacher adoption.
 
