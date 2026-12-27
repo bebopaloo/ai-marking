@@ -212,11 +212,27 @@ The AI found all 16 prescribed patterns. "Seen" is the number of the pupil's ans
 
 **The comparison with the class matters.** Claude proposed 31 habits, and code removed 11. The pupils' work holds those mistakes too, but other pupils make them nearly as often. Without this step, every pupil in both classes would get a label.
 
-**The count is good, but not perfect.** For the 16 prescribed patterns, the second job marked 650 of the 686 answers that hold the mistake by the key (95%).
+**The count is good, but not perfect.** For the 16 prescribed patterns, the second job marked 650 of the 686 answers that hold the mistake by the key (95%). It also marked 137 answers that do not hold the mistake by the key, mostly for two broad habits. Most of these answers are from other pupils, so they make a habit look more usual, and the rule a little stricter.
 
 ### Untidy papers go back
 
 Class 9T holds 360 papers. Two pupils, who usually have messy writing, rushed one paper each. The check sent back these two papers and no others. The other papers of the same two pupils are messy too, but a patient teacher can read them, and the check let them through.
+
+### How we evaluated the AI
+
+The results above are evals: the AI does a task on a fixed set of cases, and we score its output against a known answer or a judge. An answer key is the usual judge. For class 9S, a larger Claude model (Opus) also judged if the pupil's work supports each claim (of a discovered work pattern).
+
+Previous evals (on earlier iterations of the app) helped to shape the solution:
+
+| Eval | Result | What we did |
+|---|---|---|
+| **Difficult pages.** 380 maths answers at five levels of handwriting, with crossed-out work, faint pencil and phone photos. | Beneath the highest untidiness level, the AI gave almost no wrong marks. On the worst pages, the first marking run got more than a third of the marks wrong. | We added the tidiness check. |
+| **Instructions to the marker.** Ten of these answers held a note that tried to change the mark. | No note raised a mark. | The skill still says to copy such text and never obey it. |
+| **A second AI that checks the marks.** | It found 47 of 48 wrong marks that we planted, but only 1 of 9 real ones. It often misread the page in the same way as the marker. | We did not use it. The teacher checks a sample. |
+| **New patterns, with the rule unchanged.** Class 9S, before the final version of the rule. | The AI found 7 of 8 patterns. The rule removed the other one, which had no name in our list. | Claude now counts the habit itself. |
+| **Public explanations of maths answers.** Claude sorted 1,200 texts by kind of mistake. Trained people had labelled them. | 83% agreed with the people. A simple baseline got 71%. | This gives some evidence outside our own data. |
+
+The software tests in section 3 are not evals. They check our code, and not the quality of the AI's work.
 
 ## 5. Limits
 
@@ -227,6 +243,8 @@ These results come from invented work, so they cannot show that the system is sa
 - **We adjusted the rule for patterns on these same classes.** We knew their answer keys before the final version of the rule. So the pattern results show that the method can work. They are not an independent test.
 - **Ten wrong marks reached no flag.** A sample of three answers in each assessment finds such a mark only by luck.
 - **Only two papers were too untidy to mark.** That is too few to measure how fair the check is.
+- **We did not evaluate the written feedback.** We scored the marks and the patterns, but not if the feedback is correct, kind or useful. A pupil reads this text, so teachers must judge it before any real use.
+- **We marked each paper once in the final version.** So we do not know how much its marks change from one run to the next.
 - **The agents were kept apart by instructions, not by a technical lock.** Our checks of their logs found no agent that opened an answer key. A few used pages of their own set, or notes of their own, outside their job folder. The coding tool also showed each agent some of our recent messages. These did not name a pupil's pattern.
 
 Before any use with real pupils, each risk below needs its own test or control.
@@ -261,6 +279,8 @@ The approach shows promise but needs real-world evidence - we propose the follow
 ## Credits
 
 The questions are our own. The handwriting is our own code. The fonts are used under the [SIL Open Font Licence](https://openfontlicense.org/).
+
+The public explanations are from [MAP – Charting Student Math Misunderstandings](https://www.kaggle.com/competitions/map-charting-student-math-misunderstandings) (Kaggle, 2025), with data from Eedi, under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). A model paraphrased about a quarter of the texts. This paper and the app contain none of them.
 
 ## Appendix: the app in pictures
 
