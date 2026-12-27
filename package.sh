@@ -62,9 +62,11 @@ def git(key):
 
 # Words that only the answer key, the planned answers, a run file or a source map hold.
 banned = ["expected_marks", "accepted_marks", "expected_points", "sourceMappingURL"]
-# Paths from this computer and personal details. The paper may use a first name.
+# Paths from this computer and personal details.
 banned += ["/Users/", "file://", str(Path.home()), str(root), git("user.name"), git("user.email")]
 banned = [word.lower().encode() for word in banned if word]
+# The paper names its author. No other file may.
+author = git("user.name").lower().encode()
 
 
 def contents(data, name):
@@ -81,7 +83,8 @@ def contents(data, name):
 for name, path in files.items():
     for part in contents(path.read_bytes(), name):
         lower = part.lower()
-        faults += [f"{name}: holds {word.decode()!r}" for word in banned if word in lower]
+        faults += [f"{name}: holds {word.decode()!r}" for word in banned if word in lower
+                   and not (word == author and name.startswith("whitepaper."))]
 
 
 class Links(HTMLParser):

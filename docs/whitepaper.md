@@ -1,50 +1,51 @@
-# AI marking with the teacher in charge
+# AI marking (with the teacher in charge)
 
-A short paper about a prototype. AI marks homework in ten subjects, and finds patterns in the mistakes of each pupil. The teacher decides what the pupil sees. The prototype illustrates a possible solution and a route to build it. It does not prove that the approach works in a school.
+The prototype was designed to (a) show an understanding of challenges faced by education professionals today, and (b) demonstrate the capability to build an AI-enabled prototype solution, leveraging Claude both in the build process and the working solution.
 
-The pupils, their answers and their handwriting are invented. No real pupil's work appears here.
+The prototype uses purely synthetic data. The efficacy of the solution is tested on this data, measuring an AI grader against known patterns in the seeded data. This is not proof that the solution will work in practice - section 6 proposes practical next steps to get to a safe and sufficiently robust production version.
 
 ## 1. The problem
 
-> DRAFT: Tim to rewrite in his own words.
+Marking (and associated narrative feedback) is an essential tool - for teachers to gauge a pupil's understanding and progress, and for pupils to understand where their understanding or expression needs to improve. It can also be time-consuming: in a Department for Education (DfE) survey (2026), [37% of teachers and middle leaders](https://assets.publishing.service.gov.uk/media/6afeda257139d256bd5d4f97/WLTL_Confidential_Wave_5_Summary_Report.pdf) reported spending too much time on marking/correcting pupils' work. In the equivalent 2025 report, this figure rises to 55% for English and history teachers at secondary level. 
 
-Marking takes teachers' time. In a Department for Education survey in 2026, full-time teachers in England reported a [working week of 49.9 hours on average](https://www.gov.uk/government/publications/working-lives-of-teachers-and-leaders-wave-5). That figure covers all their work, not only marking. In the same survey, [37% of teachers and middle leaders](https://www.gov.uk/government/publications/working-lives-of-teachers-and-leaders-wave-5) said they spent too much time on marking and correcting pupils' work.
+At the same time, we must value quality over quantity of feedback. This [government review group on marking](https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report) (2016) emphasises that marking should be meaningful, manageable and motivating. 
 
-Feedback can help pupils to learn, but not all feedback helps equally. A [review of 435 studies](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.03087/full) found a medium positive effect on average. It also found large differences between studies. Feedback that carried more information tended to work better. A [government review group on marking](https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report) said marking should be meaningful, manageable and motivating.
+Our AI prototype aims to support teachers as follows:
+- Provide entirely automated marking, against a defined mark scheme, for the teacher
+- Every question receives short, focused written feedback: encouragement and (where applicable) specific suggestions for improvement
+- Where themes emerge across assessments (both within a single subject, and across different subjects) these are highlighted
+- The teacher can review all marking, and the noted themes, before releasing these to the pupil (editing as they wish)
+- If an assessment is too messy to be honestly marked, the child is asked to recomplete it
 
-We think prompt and specific feedback is the most useful kind. It arrives while the pupil still remembers the work, and it says what to do next. It is also slow to write by hand for a whole class.
-
-A mark alone does not show a pattern. Two pupils can both score 15 out of 21. One says what happens, but never why. The other leaves the last question blank. They need different help, and a list of totals hides the difference.
-
-In a secondary school, the pattern can also hide between subjects. One missing reason in history is a small thing. The same gap in history, biology and geography in the same month is a habit. But three different teachers mark those three pages, and nobody sees them together.
+*This section, and section 6, were written by Tim. The remainder of the document was written by Claude, and reviewed/edited by Tim.*
 
 ## 2. The solution
 
-AI does the first mark. The teacher decides and releases. The pupil then gets help to think, not an answer to copy.
+A pupil's completed assessment is provided as an image of the completed work. AI (Claude Sonnet 5.6) performs the marking (against a predefined scheme) and writes feedback. The teacher reviews and releases these to the pupil. The pupil then gets help to think, not an answer to copy.
 
 **The AI marks every answer against the mark scheme.** For each answer, it copies out what the pupil wrote and awards the points of the scheme. Where the pupil lost marks, it says where the mistake starts and gives the mistake a name.
 
-**An untidy paper goes back.** Some pages are too untidy to mark fairly. The app shows these to the teacher first. The teacher can ask the pupil for a tidier copy, or choose to mark the page as it is. The pupil then reads a short request, with a tidy example answer to a different question. This choice stays with the teacher, because some pupils find handwriting hard for reasons that they cannot help.
+**An unreadable assessment goes back.** Some pages are too untidy to mark fairly. The app shows these to the teacher first. The teacher can ask the pupil for a tidier copy, or choose to mark the page as it is. The pupil then reads a short request, with a tidy example answer to a different question.
 
-**The teacher checks and releases.** Some answers carry a flag, and the teacher chooses the mark for each one. The teacher also checks a small random sample of the others. The teacher can edit the feedback. No pupil sees a homework before its release.
+**The teacher remains in control.** If the AI cannot read part of the answer, or the pupil uses an unknown method, the answer may be flagged to the teacher, who must then choose the mark. The teacher also checks a small random sample of other answers, to build their confidence in the overall AI performance across the cohort. The teacher can edit all feedback, and no pupil sees feedback before the teacher's explicit choice to release it.
 
-**The AI finds patterns, and the teacher decides who sees them.** A pattern is a habit that repeats in one pupil's work, and that is unusual for the class. It can be in one subject or in all ten. Each pattern shows its evidence: images of the pupil's own answers. The teacher can change the words, and then share the pattern with the pupil.
+**The AI finds patterns, and the teacher decides who sees them.** A pattern is a habit that repeats in one pupil's work more frequently than average. It can be in a single subject, or across multiple subjects. Any such pattern is described alongside its evidence: images of the pupil's answers. The teacher can edit the pattern description and proposed advice, and then choose to share with the pupil.
 
-**The pupil gets a next step.** For an answer that needs work, the pupil sees what went well, where the mistake starts, a hint and a similar question. The pupil screens do not show the correct answer. Fixed code checks the answer to the similar question.
+**The pupil gets a next step.** For an answer that needs work, the pupil sees what went well, where the mistake starts, a hint and a similar practice question to try. They do **not** simply get a correct answer. The app checks the answer to the practice question against a list of accepted answers (no AI marks it).
 
 The app has six views of the same work:
 
 | Who | All subjects | One subject |
 |---|---|---|
-| Teacher, whole class | Marks for each pupil and subject, homework that waits for a check, patterns, common mistakes | Every answer in the class, the homeworks side by side, the patterns that show in this subject |
-| Teacher, one pupil | The pupil's patterns with their evidence, and marks in each subject | Each homework, with what went well, what to work on, and every answer |
-| Pupil | Progress in each subject, and the patterns that a teacher shared | Each homework, with feedback, practice questions and a plan for each kind of mistake |
+| Teacher, whole class | Marks for each pupil and subject, assessments that wait for a check, patterns, common mistakes | Every answer in the class, the assessments side by side, the patterns that show in this subject |
+| Teacher, one pupil | The pupil's patterns with their evidence, and marks in each subject | Each assessment, with what went well, what to work on, and every answer |
+| Pupil | Progress in each subject, and the patterns that a teacher shared | Each assessment, with feedback, practice questions and a plan for each kind of mistake |
 
 ## 3. How it works
 
 ```mermaid
 flowchart TB
-    A[Homework pages] --> B[Tidiness check]
+    A[Assessment pages] --> B[Tidiness check]
     B --> R[Ask for a tidier copy]
     B --> C[Claude marks with the scheme]
     C --> F[Teacher checks flags and sample]
@@ -60,21 +61,21 @@ flowchart TB
     D -.-> M
 ```
 
-### The homework and the pupils
+### The assessment and the pupils
 
-The subjects are maths, physics, chemistry, biology, computer science, history, geography, religious studies, French and Spanish, for Year 9. Each homework has six questions, and most end with a longer answer worth six marks. Each question has a mark scheme.
+The subjects are maths, physics, chemistry, biology, computer science, history, geography, religious studies, French and Spanish, for Year 9. Each assessment has six questions, and most end with a longer answer worth six marks. Each question has a mark scheme.
 
-There are two invented classes of 12 pupils. Class 9T has three homeworks in each subject. Class 9S has one. That is 40 homeworks and 480 papers.
+There are two invented classes of 12 pupils. Class 9T has three assessments in each subject. Class 9S has one. That is 40 assessments and 480 papers.
 
 **Eight pupils in each class have a prescribed pattern.** For example, one pupil says what happens, but not why. Another loses minus signs, but only in maths. The other four pupils in each class have no prescribed pattern. Every pupil also makes ordinary mistakes, so a pattern is never the only thing on the page.
 
-**A separate answer key holds the expected marks and the planned mistakes.** Claude wrote the answers and the key. To check the key, a larger Claude model marked the typed answers without it. We compared the two and settled each difference by the text of the mark scheme. For seven answers, two marks are fair, and the key accepts both.
+**A separate answer "key" holds the expected marks and the planned mistakes.** Claude wrote the answers and the key. To check the key, a larger Claude model marked the typed answers without it. We compared the two and settled each difference by the text of the mark scheme. For seven answers, two marks are fair, and the key accepts both.
 
-**Code draws each page, one pen stroke at a time.** Each pupil has one handwriting, with its own letter shapes, slant, spacing and neatness. It changes a little from one homework to the next, as real writing does. Two pupils with messy writing also rush one paper each. These page images are the only thing that the marker sees of the pupil's work.
+**Code draws each page, one pen stroke at a time.** Each pupil has one handwriting, with its own letter shapes, slant, spacing and neatness. It changes a little from one assessment to the next, as real writing does. Two pupils with messy writing also rush one paper each. These page images are the only thing that the marker sees of the pupil's work.
 
 ### The marking
 
-**The instructions are a reusable skill.** A skill is a set of written instructions that Claude follows for a task. One skill marks all ten subjects. A new homework needs only its questions and its mark scheme.
+**The instructions are a reusable skill.** A skill is a set of written instructions that Claude follows for a task. One skill marks all ten subjects. A new assessment needs only its questions and its mark scheme.
 
 The skill makes the marker work in a fixed order:
 
@@ -88,13 +89,13 @@ The skill makes the marker work in a fixed order:
 
 **Two things send an answer to the teacher.** Either part of the page is unreadable, or the pupil used a method that is not in the scheme. We do not ask the model how confident it is, because a model can be confident and wrong. A teacher can look at both of these signals and check them.
 
-**Some mistakes raise no flag.** So the teacher also checks a random sample of three answers in each homework. If the teacher changes a mark in the sample, the app adds more answers to check.
+**Some mistakes raise no flag.** So the teacher also checks a random sample of three answers in each assessment. If the teacher changes a mark in the sample, the app adds more answers to check.
 
 **The jobs are isolated.** Claude Sonnet 5.6 marked every page once, with six papers in each job. A job folder holds the pages, the scheme and the instructions. It never holds the answer key.
 
 ### The patterns
 
-One homework shows a mistake. Many homeworks can show a habit. But everybody makes some mistakes of every kind, and a wrong claim can follow a child. So a pattern passes through three steps before a teacher sees it.
+One assessment shows a mistake. Many assessments can show a habit. But everybody makes some mistakes of every kind, and a wrong pattern claim may unfairly mislabel a pupil. So a pattern passes through three steps before a teacher sees it.
 
 1. **Claude proposes.** It reads all the marked work of one pupil and proposes at most two habits. It must cite the answers that show each one.
 2. **Claude counts.** A second job reads every answer in the class that has a mistake, and says which of the proposed habits it shows. It does not know who wrote the answer, or which pupil a habit is about.
@@ -104,9 +105,15 @@ One homework shows a mistake. Many homeworks can show a habit. But everybody mak
 
 **The pupil gets different words.** One more Claude job writes each pattern again for the pupil, in the words of a kind teacher. The pupil reads it only if the teacher shares it.
 
-### The app
+### The app 
 
-The results go into data files, and a web app reads them. It has no server and makes no live AI calls. The changes of a visitor stay in their own browser tab. Three homeworks wait for a check, so that a visitor can do the teacher's part. In the demo, the teacher has already shared each pattern that crosses subjects. The patterns in one subject wait for the visitor.
+We deliberately avoid the complexity of production app architecture, favouring a static app that works with our canned synthetic data set. So there is no database, no server, and no live connection to the Anthropic API.
+
+For the LLM pre-processing of the synthetic data, we call `claude` on the command line in a Python subprocess - this allows us to leverage the token budget of an existing Pro license and avoid additional cost of calling the Anthropic API.
+
+The app allows the visitor to take certain actions, but these data updates are held only in browser memory:
+- three assessments wait for a check, so that a visitor can do the teacher's part
+- the patterns in one subject wait for the visitor
 
 ## 4. Results
 
@@ -183,7 +190,7 @@ The AI found all 16 prescribed patterns. "Seen" is the number of the pupil's ans
 
 **The AI can find a pattern that has no name.** The marker's list of names does not contain the five patterns with a star (*). Claude saw what the answers had in common, and described it in its own words.
 
-**It works within one subject and across subjects.** The lost minus signs are only in maths. The verb forms are only in the two languages. The missing reasons are in all ten subjects, about once in each homework. So the teacher of one subject would see only a few of them.
+**It works within one subject and across subjects.** The lost minus signs are only in maths. The verb forms are only in the two languages. The missing reasons are in all ten subjects, about once in each assessment. So the teacher of one subject would see only a few of them.
 
 **The AI also finds patterns that we did not plan.** Four of the other eight pupils get a claim. For example, one pupil swapped paired items in 14 answers, in seven subjects. We did not prescribe this. Ordinary mistakes were given out by chance, and this pupil got many of one kind. The pupil's work supports all four claims, so a teacher would want to know. But three of the four rest on only four answers, and such a pattern may not come back.
 
@@ -202,7 +209,7 @@ These results come from invented work, so they cannot show that the system is sa
 - **The pupils and the answers are invented.** Claude wrote the answers and the key, and Claude also marked them. Real answers are less clear, and two teachers can fairly disagree about them.
 - **The handwriting is drawn by code.** Real pages have arrows, diagrams, poor photos and problems that we did not plan.
 - **We adjusted the rule for patterns on these same classes.** We knew their answer keys before the final version of the rule. So the pattern results show that the method can work. They are not an independent test.
-- **Ten wrong marks reached no flag.** A sample of three answers in each homework finds such a mark only by luck.
+- **Ten wrong marks reached no flag.** A sample of three answers in each assessment finds such a mark only by luck.
 - **Only two papers were too untidy to mark.** That is too few to measure how fair the check is.
 - **The agents were kept apart by instructions, not by a technical lock.** Our checks of their logs found no agent that opened an answer key. A few used pages of their own set, or notes of their own, outside their job folder. The coding tool also showed each agent some of our recent messages. These did not name a pupil's pattern.
 
@@ -212,32 +219,28 @@ Before any use with real pupils, each risk below needs its own test or control.
 |---|---|
 | The marks are wrong on real work. | Teachers who did not build the system mark the same real scripts blind. Compare teacher with teacher, and then the AI with the teachers. |
 | The marker reads what it expects, and hides a mistake. | Test a second reader that fails in a different way, such as another model or a person with an enlarged image. Send each mark that one letter or accent decides to the teacher. |
-| A pattern is only chance, or becomes a label. | Give each claim a date, and check it against later homework. Remove it if the habit does not come back. Limit who sees it, and let the pupil and the family question it. |
+| A pattern is only chance, or becomes a label. | Give each claim a date, and check it against later assessment. Remove it if the habit does not come back. Limit who sees it, and let the pupil and the family question it. |
 | Accuracy differs by handwriting, first language or special educational needs. | Compare the errors, the flags and the returned papers across these groups. Do not release where one group fares worse. Agree other ways to hand in work. |
 | Teachers accept suggestions without a check. | Put known wrong marks into trial batches, and count how many the teachers catch. Set the size of the sample from the result. |
 | The work is personal data about children. | Complete a data protection impact assessment first. Remove names before the marking, and set the retention and the deletion. |
 | A pupil writes something worrying. | Send a possible safeguarding concern to a named adult at once, outside the marking queue. |
 | A page contains text that tries to instruct the marker. | The skill says to copy such text and never obey it. Test stronger attempts, and flag each one to the teacher. |
 
-## 6. Route to a product
+## 6. Route to a productised solution
 
-> DRAFT: Tim to rewrite in his own words.
+The approach shows promise but needs real-world evidence - we propose the following ordered steps. In all cases, data protection and safeguarding controls must be in place first.
 
-The next step is evidence, not more features. Each stage below should start only when the one before it has passed.
+**A blind pilot.** A set of subject teachers mark the same assessments without seeing the AI marks. We compare their marks with each other and with the AI. We agree in advance the target level of agreement.
 
-**A blind pilot.** A few teachers mark the same scripts without seeing the AI marks. We compare their marks with each other and with the AI. We agree in advance what result would stop the work. Data protection and safeguarding controls must be in place first.
+**A supervised class trial.** Teachers use the app with their own classes, initially checking every AI answer. They reduce the checks only when the evidence supports it. We could measure:
+- Teacher time (minutes spent on each class set, from assessment upload to release of feedback. This includes checks, edits and returned papers)
+- Time to feedback (school days from assessment submission date to the feedback release)
+- Wrong marks released (% of released marks that a second, blind teacher disagrees with, in a random sample)
+- Later success without help (% of marks a pupil gets on a new question on the same skill, two to four weeks later, with no hint). This would be harder to measure, and may require additional feature development
 
-**A supervised class trial.** Teachers use the app with their own classes, and check every answer at first. They reduce the checks only where the evidence supports it. We measure the teacher's total time, and whether pupils can solve a later question without help.
+**Patterns over a school year.** Teachers prescribe the patterns that they want to find, and judge each AI claim of that discovered pattern. We check each claim against later pupil assessment.
 
-**Patterns over a school year.** Teachers prescribe the patterns that they want to find, and judge each claim. We check each claim against later homework. A habit that comes back is worth a teacher's time.
-
-**Links to school systems.** Class lists should come in, and released marks should go out, without retyping. This needs the school's agreement, secure sign-in and the least data that will do the job.
-
-## How Claude was used
-
-Claude helped with the design of the prototype. Claude agents wrote the code, the questions, the answers and the mark schemes. Claude Sonnet 5.6 did the marking, the search for patterns, the count and the words for the pupils. A larger model, Claude Opus, checked the answer key. It also judged the claims about class 9S, where some patterns have no name in our list. Claude wrote the drafts of this paper.
-
-A person made the decisions on the product and its rules. These include that the teacher releases the feedback, and that pupils do not get the answer.
+**Integration with school systems.** SSO, integration with existing class details and other tracking systems. Any requirement for duplicate data entry will negatively impact teacher adoption.
 
 ## Credits
 

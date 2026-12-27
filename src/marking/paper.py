@@ -52,7 +52,7 @@ class Node:
 
 # The drawing of the diagram: the marking on the left, the patterns on the right. It is readable on a phone.
 NODES = {
-    "A": Node(("Homework pages",), 90, 6, 150),
+    "A": Node(("Assessment pages",), 90, 6, 150),
     "B": Node(("Tidiness check",), 90, 78, 150),
     "R": Node(("Ask for a", "tidier copy"), 270, 69, 150),
     "C": Node(("Claude marks", "with the scheme"), 90, 158, 150),
@@ -132,7 +132,7 @@ def diagram(source: str) -> str:
     return (
         '<figure class="diagram"><svg viewBox="0 0 360 616" role="img" '
         'aria-labelledby="flow-title flow-desc">'
-        '<title id="flow-title">How a piece of homework moves through the prototype</title>'
+        '<title id="flow-title">How an assessment moves through the prototype</title>'
         f'<desc id="flow-desc">{html.escape(steps)}.</desc>'
         '<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" '
         'markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 Z"/></marker></defs>'
@@ -236,7 +236,8 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
   p, li { orphans: 3; widows: 3; }
   table { font-size: 9.5pt; }
   th, td { padding: 4px 7px; }
-  tr, .diagram, blockquote { break-inside: avoid; }
+  table, tr, .diagram, blockquote { break-inside: avoid; }
+  p:has(+ table) { break-after: avoid; }
   blockquote { break-after: avoid; }
   .diagram { max-width: 330px; margin: 12px auto; }
   a { color: var(--cover-dark); }
