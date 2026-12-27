@@ -1,3 +1,5 @@
+import shutil
+
 import pytest
 
 from marking import paper
@@ -30,6 +32,24 @@ def test_a_changed_diagram_fails_the_build(old, new):
         body(PAPER.replace(old, new))
 
 
+def test_an_image_and_the_italic_text_below_it_become_a_figure():
+    html = body(PAPER + "\n![A screen](images/a.png)\n\n*The **first** screen.*\n")
+    caption = "<figcaption>The <strong>first</strong> screen.</figcaption>"
+    assert f'<figure class="shot"><img src="images/a.png" alt="A screen" />{caption}</figure>' in html
+
+
+def test_the_images_are_copied_and_old_ones_are_removed(tmp_path):
+    (tmp_path / "docs/images").mkdir(parents=True)
+    (tmp_path / "docs/images/new.png").write_bytes(b"new")
+    (tmp_path / "out/images").mkdir(parents=True)
+    (tmp_path / "out/images/old.png").touch()
+    paper.copy_images('<img src="images/new.png" alt="" />', tmp_path / "docs", tmp_path / "out")
+    assert [p.name for p in (tmp_path / "out/images").iterdir()] == ["new.png"]
+    for name in ("images/missing.png", "../secret.png", "https://example.com/a.png"):
+        with pytest.raises(PaperError, match="cannot find this image"):
+            paper.copy_images(f'<img src="{name}" alt="" />', tmp_path / "docs", tmp_path / "out")
+
+
 def test_each_table_cell_names_its_column():
     table = "| Measure | Result |\n|---|---|\n| Model | Claude |\n"
     html = body(PAPER + "\n" + table)
@@ -46,11 +66,15 @@ def test_the_newest_chromium_wins_by_number(tmp_path):
 
 
 def test_the_build_writes_the_page_and_the_pdf(tmp_path):
-    paper.main(["--out", str(tmp_path)])
+    shutil.copytree(SOURCE.parent / "images", tmp_path / "docs/images")
+    source = tmp_path / "docs/whitepaper.md"
+    source.write_text(PAPER, encoding="utf-8")
+    paper.main(["--source", str(source), "--out", str(tmp_path)])
     web_page = (tmp_path / "whitepaper.html").read_text()
     assert web_page.count("@font-face") == 3 and "<svg" in web_page
     pdf = (tmp_path / "whitepaper.pdf").read_bytes()
     assert pdf.startswith(b"%PDF") and b"(D:20000101000000" in pdf
+    assert source.with_suffix(".pdf").read_bytes() == pdf
 
 
 @pytest.mark.parametrize(

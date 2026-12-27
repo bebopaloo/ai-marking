@@ -26,6 +26,7 @@ files = {p.relative_to(dist).as_posix(): p for p in dist.rglob("*") if not p.is_
 homeworks = sorted(p.name for p in (root / "data").iterdir() if (p / "assignment.json").is_file())
 needed = {"index.html", "favicon.svg", "whitepaper.html", "whitepaper.pdf", "data/class-9T.json", "data/class-9S.json"}
 needed |= {f"data/{name}.json" for name in homeworks}
+needed |= {f"images/{p.name}" for p in (root / "docs" / "images").glob("*.png")}
 faults += [f"missing: {name}" for name in sorted(needed - set(files))]
 if faults:
     sys.exit("\n".join(faults))
