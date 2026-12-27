@@ -1157,6 +1157,31 @@ breaks something. Only new work can show more.
 - **Margin:** the lowest score of a planned pattern is 7.6 (5.4 before). The highest score of a removed claim is 3.7.
 - **Limit:** we knew both classes before we changed the rule. A fair test needs new patterns in new work.
 
+## Fifth build: the final solution (mark-48), fixed before the final run
+
+Tim's decisions: the ten-subject solution is good enough. The paper describes only the way to this solution. The old data, documents, tests and skills go
+(tag `before-cleanup` keeps them). The app has a Teacher view and a Pupil view, each for all subjects and for one subject. One pupil has one handwriting.
+Papers that are too messy stay a part of the solution: the teacher sends them back, and the pupil writes them again.
+
+**Handwriting.** Each pupil of class 9T has one level of neatness for all the work. Each homework changes it a little: neatness (at most 0.25 of a level), slant,
+width, pen and slope, and one time in four another ink. Two pupils (c04 and c12) are usually messy. Each of them rushes one paper, at level 5: c04 in physics,
+homework 2, and c12 in geography, homework 3. The answers and the key do not change. The pages of class 9S do not change.
+
+**The final run.** Sonnet marks all 360 papers of class 9T, once, six papers in a job. In the same job, before it marks a paper, it decides with `check-tidiness` if
+the paper must go back. A paper that goes back gives no marks in the app, unless the teacher chooses to mark it. Its marks are not in the scores or the patterns.
+Then one new search for patterns over all three homeworks, one count of the habits, and the present rule with no change.
+
+**Pass rules:**
+
+1. At least 90% of the marks agree with the key, and at most 2% are wrong with no flag.
+2. The check sends back both rushed papers, and at most two others.
+3. At least 7 of the 8 planned patterns appear.
+4. At most one claim has no support in the work, by the key.
+
+**The app.** A choice of class, then these views. Teacher: class in all subjects, class in one subject, pupil in all subjects, pupil in one subject. Pupil: all subjects, one
+subject. One homework per class waits for the teacher (French), and the others are released. A pupil sees a pattern only after the teacher shares it. The app
+does not say what we planned.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
