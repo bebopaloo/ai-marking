@@ -109,7 +109,7 @@ One assessment shows a mistake. Many assessments can show a habit. But everybody
 
 We deliberately avoid the complexity of production app architecture, favouring a static app that works with our canned synthetic data set. So there is no database, no server, and no live connection to the Anthropic API.
 
-For the LLM pre-processing of the synthetic data, Python prepares each job, and Claude agents in a Claude Code session do the work. This uses an existing Claude subscription, so there is no extra API cost.
+For the LLM pre-processing of the synthetic data, Python prepares each job and passes these to a Claude Code session. This uses an existing Claude (Pro) subscription, so there is no extra API cost.
 
 The app allows the visitor to take certain actions, but these data updates are held only in the visitor's browser tab:
 - three assessments wait for a check, so that a visitor can do the teacher's part
