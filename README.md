@@ -11,7 +11,7 @@ The aim is to illustrate a possible solution and a route to build it. It does no
 - The class, the pupils and their work are invented. Code draws the handwriting.
 - The ten subjects have 12 pupils and three homeworks each. The larger class of 30 has two homeworks: maths and science.
 - We corrected the rule for patterns after homework 1. It held on homework 2 and 3, but only for the same class and the same patterns.
-- The marker misreads some handwriting. In homework 2 and 3, 10 of 1,440 marks are wrong and no flag shows it.
+- The marker misreads some handwriting. In homework 2 and 3, 10 of 1,440 marks are wrong and no flag shows it. In the class with new patterns, it is 7 of 720.
 - A claim in the profile of the larger class can be chance. In the class, 3 of 28 pupils get one, and 1.4 do after a shuffle. The rule also misses many habits.
 - One separate test uses real explanations from a public data set. That data is not in this repository.
 - No teacher or pupil has used it.
@@ -140,6 +140,14 @@ An agent follows `PROMPT.md` in each set folder. Then collect the claims and sco
 ```sh
 uv run python -m marking.habits collect --jobs <folder> --search homework-2
 uv run python -m marking.habits report
+```
+
+The second class, 9S, has homework 4 and the searches `new-1` and `new-2`. Some of its patterns have no name in the list, so two judges read the claims. An agent follows `PROMPT.md` in each job folder between the first two steps:
+
+```sh
+uv run python -m marking.new_class prepare --jobs <folder>
+uv run python -m marking.new_class collect --jobs <folder>
+uv run python -m marking.new_class report
 ```
 
 **Profiles.** Join both homeworks. Code picks the claims against the class, and an agent writes the words. The limit of the rule

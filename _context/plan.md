@@ -8,6 +8,7 @@ Do not add dates or time estimates.
 - Stage: the first build is complete and public. Stages 1 and 2 of the second build are complete on this computer, but not public (see "Second build").
 - Focus now: marks that follow the scheme, and prescribed patterns that the AI finds in one subject and across ten (see "Fourth build"). The statistical tests of mark-33 to mark-43 are finished.
 - Done (mark-45): homework 2 and 3 for the ten subjects. All three pass rules pass (see "Homework 2 and 3: results").
+- Done (mark-46): a new class with eight new patterns, five with no name in the list. All four pass rules pass (see "A new class with new patterns: results").
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -1081,6 +1082,29 @@ names list held every prescribed pattern.
 **Check of the key, before the marking.** Opus marked 411 different typed answers without the key. 409 marks agree. The two others are in `religious-studies-4`, and by
 the text of the scheme the key was wrong in both. We corrected them. For the one in question 6, the key accepts both marks. The files are in `data/ten/key-check-4/`.
 The first drafts for French and Spanish had too few `language` mistakes, because our brief asked for two. The two writers added four answers before the check.
+
+#### A new class with new patterns: results
+
+All four pass rules pass.
+
+| Pass rule | Result | Pass |
+|---|---|---|
+| 1. Marks | 709 of 720 agree (98%), 7 wrong with no flag (1%), 5 sent to the teacher | Yes |
+| 2. Patterns with a name | 3 of 3 (c13, c14, c15) | Yes |
+| 3. Patterns with no name | 4 of 5 (c16, c17, c18, c20) | Yes |
+| 4. Claims with no support | 0 of 8 | Yes |
+
+- Search 2 gives the same result: the same seven patterns, and 8 of 8 claims with support.
+- Before the rule, Claude proposes all eight patterns in both searches. The words judge picks the planned pattern for all eight.
+- **The rule removed c19** (everyday meaning). It counts the names `idea` and `vague`: 9 for this pupil, 6.1 usual in this class, score 1.8. Limit 4.6.
+- **The rule kept the same claim for c24**, who has nothing planned. Four answers show the habit. The rule counted 12 mistakes with those two names, score 6.6.
+  The claim is genuine, but the count is not of that habit. So the rule is the weak part when a habit has no name.
+- Scores of the seven kept patterns: 8.2 to 25.6. Highest score of the other claims that the rule removed: 2.9.
+- The evidence judge accepted every cited answer of all 28 claims, also of the claims that the rule removed. The key agrees: 57 of the 58 cited answers of the
+  seven patterns are planned examples (60 were planned).
+- All 11 wrong marks are reading errors. Four went to the teacher. In two of the other seven, the marker read the right answer in place of the pupil's wrong one.
+- A correction of older text: the app and the paper showed the count of names as "cited answers". Both now say what the number is.
+- Data: `docs/new-class-report.json`, `data/ten/habits/judges/`.
 
 ## Later
 

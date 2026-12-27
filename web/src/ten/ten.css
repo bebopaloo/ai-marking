@@ -1,6 +1,7 @@
 .ten-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 .ten-facts strong { display: block; font-size: 28px; }
 .ten-half { flex: 1 1 480px; display: flex; flex-direction: column; gap: 12px; }
+.ten-new p { margin-top: 8px; }
 .ten-scroll { overflow-x: auto; }
 .ten-scroll table { border-collapse: collapse; width: 100%; font-size: 15px; }
 .ten-scroll th, .ten-scroll td { text-align: left; vertical-align: top; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--line); }

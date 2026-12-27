@@ -72,7 +72,11 @@ test('the second class has its own results, pupils and homework', async ({ page 
     const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: p.name }) });
     await expect(row).toContainText(p.planned ?? 'Nothing');
     for (const c of p.claims) await expect(row).toContainText(c.title);
+    if (p.cut) await expect(row).toContainText(`Claude proposed “${p.cut}”`);
   }
+  const unnamed = second.pupils.filter((x) => x.listed === false);
+  await expect(page.getByText('(no name in the list)')).toHaveCount(unnamed.length);
+  await expect(page.getByText(`The AI found ${unnamed.filter((x) => x.found).length} of these ${unnamed.length}`)).toBeVisible();
   const p = second.pupils.find((x) => x.claims.length > 0)!, c = p.claims[0]!, e = c.evidence[0]!;
   await page.getByRole('link', { name: p.name }).click();
   await expect(page.getByRole('article', { name: c.title })).toContainText(c.text);

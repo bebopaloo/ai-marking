@@ -222,6 +222,11 @@ def report() -> dict:
             support = {search: {"claims": len(kept), "supported": out[search]["genuine"]}}
             model = next(iter(records.values())).model
             data = habits.app_data(homeworks, checked, {search: score}, support, model)
+            for p in data["pupils"]:
+                plan = plans.get(p["id"])
+                p["listed"] = plan.habit is None if plan else None
+                cut = [r["title"] for r in rows if r["pupil"] == p["id"] and r["planned"] and not r["kept"]]
+                p["cut"] = cut[0] if cut else None
             dump(APP / "patterns-4.json", data)
     dump(REPORT, out)
     return out
