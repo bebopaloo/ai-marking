@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "King John. The barons were fed up",
+    "because he lost wars in France and then",
+    "asked them for more money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave a clear and detailed reason for why the barons were fed up.",
+   "what_changed": "One part of the question, about the king and the law, is not answered.",
+   "hint": "What did Magna Carta say about whether the rules applied to the king?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The king was Richard [?] who was only 14.",
+    "Wat Tyler was in charge of the rebels.",
+    "People were angry as it was the third poll",
+    "tax in about four years and they kept",
+    "having to find more money."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the Roman numeral after 'Richard' is unclear. It may be II or IX, and this decides point B3.",
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise reason for the anger and named who was in charge of the rebels.",
+   "what_changed": "The number after the king's name is too unclear to read with certainty.",
+   "hint": "Can you write the king's number again so that each stroke is clear?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "1588. they cut their anchors and split up",
+    "so the english could attack"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what the Spanish ships did and why that mattered in very few words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "One reason was that Charles marched in to",
+    "arrest five MPs. The Roundheads were for",
+    "Parliament and the Cavaliers were for the",
+    "king. Parliament won in the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise reason for the quarrel and matched each name to its side.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "after 1807 you couldnt ship people across",
+    "to sell them. after 1833 you werent",
+    "allowed to own a person in most of the",
+    "empire. when enslaved people kept rising",
+    "up like in Jamaica it cost loads of money",
+    "and soldiers to stop them so keeping",
+    "slavery wasnt worth it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each Act in your own words and showed how risings made slavery costly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Suffragists used petitions and meetings.",
+    "suffragettes used violence like arson.",
+    "The 1918 Act let women over 30 vote and",
+    "women got the same vote as men in 1928.",
+    "One reason for the 1918 change was",
+    "womens work in the First World War."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You set out the two groups, both dates and a reason very clearly.",
+   "what_changed": "You named a reason for the 1918 change but did not explain how it led to the change.",
+   "hint": "What did that work make people think or find hard to do?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know a lot of precise detail and you explain causes well.",
+  "work_on": "Answer every part, including the 'explain' part, and leave space between letters and numbers so they are easy to read.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "p sqared is -3 x -3 = 9",
+    "9 x 2 = 18",
+    "-4 x -5 = 20",
+    "18 + 20 = 38",
+    "its positive becuase a negitive times a",
+    "negitive makes a posative"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You handled both negative numbers carefully and explained your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "3x(2x-5)",
+    "to chek you mutiply the brakets out",
+    "agen and you shoud get 6x² - 15x"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You factorised fully and explained exactly how to check it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "boys = 27",
+    "girls = 9",
+    "because 3/7 of 84 is 36 and a quarter",
+    "of that is 9. the other 48 members are",
+    "not juniors"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled the boys and girls clearly and showed where the numbers came from.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "5 - 2x > 11",
+    "-2x > 6",
+    "x < -3",
+    "-3 isnt a solution because when you try",
+    "it, it doesnt work"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 4,
+   "went_well": "You solved the inequality and turned the sign the right way.",
+   "what_changed": "Your explanation says it does not work, but not what happens when you try it.",
+   "hint": "When you put the value into the left side, what do you get and how does it compare with the right side?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "median = 12",
+    "range = 0",
+    "mode isnt typical because its just not a",
+    "good one"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": null,
+   "what_changed": "Your two results are under each other's names, and your reason does not say what is wrong with the mode.",
+   "hint": "Which of the two averaging words means the middle value, and which means how spread out the values are?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Sam was faster on the way home. It took",
+    "72 minutes but going took 90 minutes",
+    "and its the same 18km. Also Sam had a",
+    "20 min rest which doesnt count for",
+    "speed.",
+    "72 came from 18 ÷ 15 x 60",
+    "got home 12:17",
+    "going speed 18 ÷ 1.5 = 12 km/h"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "A1",
+    "M2",
+    "A2",
+    "A3",
+    "C1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 8
+    },
+    {
+     "code": "A1",
+     "line": 8
+    },
+    {
+     "code": "M2",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 7
+    },
+    {
+     "code": "C1",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the two journey times over the same distance very clearly.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You worked well with negative numbers, factorising and the whole cycling journey.",
+  "work_on": "Practise the meanings of median and range, and give the exact detail when you explain why.",
+  "pattern": null
+ }
+}

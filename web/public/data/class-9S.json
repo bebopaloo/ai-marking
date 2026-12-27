@@ -1,0 +1,5727 @@
+{
+ "class_name": "9S",
+ "themes": {
+  "slip": "Small slips",
+  "swap": "Puts two things the wrong way round",
+  "no_reason": "Gives no reason",
+  "half_answer": "Answers half of the question",
+  "vague": "Uses vague words",
+  "blank": "Leaves the question blank",
+  "idea": "Has a wrong idea or fact",
+  "sign": "Sign errors",
+  "verb_form": "Wrong verb form",
+  "language": "Other language errors",
+  "no_working": "Shows no working",
+  "unit": "Wrong or missing unit",
+  "other": "Other mistakes"
+ },
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Maths",
+   "teacher": "Ms Hart",
+   "homeworks": [
+    {
+     "id": "maths-4",
+     "title": "Homework: Data, shape, number and volume",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Quiz scores"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Similar shapes"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Changing area units"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Standard form"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Prime numbers"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Water tank mass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "teacher": "Mr Cole",
+   "homeworks": [
+    {
+     "id": "physics-4",
+     "title": "Homework: Energy and motion",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Work done"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Bell in vacuum"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Cost of heating"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Acceleration"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Renewable resources"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Stopping distance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "teacher": "Dr Amin",
+   "homeworks": [
+    {
+     "id": "chemistry-4",
+     "title": "Homework: Reactions and materials",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "What catalysts do"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Salt solution strength"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Why alloys are hard"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Polymers and landfill"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Making copper sulfate"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Marble chips rate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "teacher": "Mrs Leigh",
+   "homeworks": [
+    {
+     "id": "biology-4",
+     "title": "Homework: Cells, health and the body",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Cheek cell width"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Drugs and medicines"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Bacteria and antibiotics"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Faster rabbits"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Gases in lungs"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Snack and running"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "teacher": "Mr Doran",
+   "homeworks": [
+    {
+     "id": "history-4",
+     "title": "Homework: Evidence, Power and Change",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Primary sources"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Tithes and obedience"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Raw and manufactured"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Children in factories"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Support for Nazis"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "The Berlin Wall"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geography",
+   "name": "Geography",
+   "teacher": "Miss Frost",
+   "homeworks": [
+    {
+     "id": "geography-4",
+     "title": "Homework: maps, hazards, people and rivers",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Map scale distance"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Natural hazard meaning"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Weather and climate"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Population density"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Tourism and locals"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "River flood"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "religious-studies",
+   "name": "Religious studies",
+   "teacher": "Mrs Okoro",
+   "homeworks": [
+    {
+     "id": "religious-studies-4",
+     "title": "Homework: Stories, Belief and Choices",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Meaning of parable"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Meaning of miracle"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Pilgrimage to Varanasi"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Meditation and speech"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Meaning of jihad"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Death penalty debate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "french",
+   "name": "French",
+   "teacher": "Mme Petit",
+   "homeworks": [
+    {
+     "id": "french-4",
+     "title": "Homework: Food, shops and holidays",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Adjective rules"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Cognates and false friends"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Shops and quantities"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Du, de la, des"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Healthy eating text"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Holiday postcard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spanish",
+   "name": "Spanish",
+   "teacher": "Sr Vega",
+   "homeworks": [
+    {
+     "id": "spanish-4",
+     "title": "Homework: Spanish nouns, verbs and my town",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Gender of nouns"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Cognates, false friends"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Rooms and adjectives"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Using estar"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Phone reading"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Message about town"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "computer-science",
+   "name": "Computer science",
+   "teacher": "Mr Singh",
+   "homeworks": [
+    {
+     "id": "computer-science-4",
+     "title": "Homework: Algorithms, data and the web",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Meaning of algorithm"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Variables and values"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Photos on a card"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Bugs and errors"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Compressing files"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Loading a web page"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pupils": [
+  {
+   "id": "c13",
+   "name": "Nadia Karim",
+   "claims": [
+    {
+     "id": "c13-0",
+     "title": "Gives results with wrong or missing units",
+     "text": "In maths, physics, chemistry, biology and geography, the calculations often reach the right number, but the unit is missing, incomplete or wrong.",
+     "mistakes": [
+      "unit"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q3",
+       "note": "Ends with 25000 and no cm²."
+      },
+      {
+       "subject": "maths-4",
+       "question_id": "q6",
+       "note": "Ends at 300 litres when a mass in kg is asked."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q1",
+       "note": "Gives work done as 100 N."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q3",
+       "note": "Writes £225 for a cost of 225 pence."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q2",
+       "note": "Gives a concentration as 24g."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q6",
+       "note": "Gives the energy as 900 with no kJ."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q4",
+       "note": "Gives population density as 50 km2."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q6",
+       "note": "Gives discharge in m/s."
+      }
+     ],
+     "try_next": "Before each calculation, ask what is being measured and which unit the result needs.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "geography"
+     ],
+     "seen": 8,
+     "expected": 0.1,
+     "for_pupil": {
+      "text": "You often reach the right number, but the unit is missing, incomplete or wrong. A number without the correct unit can lose marks.",
+      "try_next": "Before you calculate, write down what is being measured and its unit. Check that your final line has that unit."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You gave clear reasons and set out your calculations in neat steps.",
+     "work_on": "Check the end of each answer: make sure it has a unit and that the unit fits what the question asks for.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "unit",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "unit",
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "Your working is well set out, and your explanations give clear reasons.",
+     "work_on": "Check that each unit fits the quantity and the number, and that every part of a question has an answer.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "unit",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "unit",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "Your explanations of catalysts, alloys, polymers and making a salt are clear and complete.",
+     "work_on": "Have a go at every question, and check that the unit after a calculated value fits the quantity.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "unit",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "blank",
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explained the science clearly and showed your thinking in the calculations.",
+     "work_on": "Check that every quantity you work out says what it is measured in.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "unit",
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes clearly, especially for sources, child workers and the rise of the Nazis.",
+     "work_on": "Check the key facts about the medieval Church, and make sure you explain why events happened as well as what happened.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": "no_reason",
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You explain causes and effects clearly, and your calculations are set out with the right numbers.",
+     "work_on": "Check the units on your calculations, and show your steps when a question asks for working.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "unit",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "unit",
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You answer every part of each question and explain religious ideas clearly in your own words.",
+     "work_on": "Practise using the key terms from your lessons, such as the names for the two kinds of jihad, and check your spelling.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "Your French postcard is detailed and accurate, and your shop words are correct.",
+     "work_on": "Check the gender of a noun from the word before it, and answer every part of a question.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You know the gender rule, the two kinds of word and the uses of estar, and you wrote a full message in Spanish.",
+     "work_on": "Check that you have done every part of a question, and read reasons in Spanish texts word by word.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explained every idea clearly, often with your own examples, and showed your working for each calculation.",
+     "work_on": "Check the spelling of key computing words so that your clear explanations read well.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c14",
+   "name": "Owen Price",
+   "claims": [
+    {
+     "id": "c14-0",
+     "title": "Gives calculation results without the working",
+     "text": "In maths, physics, chemistry, biology and computer science, the answers often state a result with none of the steps, even when the question asks for them. Some answers elsewhere do show steps.",
+     "mistakes": [
+      "no_working"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q3",
+       "note": "Writes only 25000 cm², although working is asked for."
+      },
+      {
+       "subject": "maths-4",
+       "question_id": "q6",
+       "note": "Writes 300 kg with no calculation steps."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q3",
+       "note": "Writes only £2.25."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q4",
+       "note": "Writes 3 m/s² with no subtraction or division."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q2",
+       "note": "Writes only 24 g/dm3."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q6",
+       "note": "Gives the rate 0.4 cm3/s with no division shown."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q1",
+       "note": "Writes only 60 micrometres."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q3",
+       "note": "Writes 500 photos with no conversion or division."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q6",
+       "note": "Writes Time = 2 seconds with no steps."
+      }
+     ],
+     "try_next": "Give one two-step calculation and ask for each step on its own line before the result.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 0.6,
+     "for_pupil": {
+      "text": "Some calculations show a result with no steps. When the question asks for working, those steps earn marks, and without them a small slip can lose everything.",
+      "try_next": "Check each calculation before you hand in. Make sure every step is written on its own line, above the result."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You reached correct answers and gave short, clear reasons and examples.",
+     "work_on": "When a question asks for working, write down each step that leads to your answer.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": "no_working",
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "You use units well, and your stopping distance working is clear.",
+     "work_on": "Show the steps of every calculation, and make sure each \"because\" gives a real cause.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You gave clear explanations about catalysts, atom layers, salts and particles.",
+     "work_on": "Show your working in calculations, and check that you have answered every part with a correct reason.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "no_working",
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explained bacteria, adaptation and why the heart beats faster clearly, and you knew which way the gases move.",
+     "work_on": "Practise giving the meaning of a science word as well as an example, and show your working in calculations.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You answer every part of the questions and use precise facts, especially about the Berlin Wall.",
+     "work_on": "Practise giving meanings in exact words instead of words like 'stuff' or 'thing'.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You answer every part, explain reasons clearly and link causes to their effects.",
+     "work_on": "Try adding a little more detail about why things happen, especially in short answers.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You gave strong answers about miracles, pilgrimage and the death penalty, with clear reasons.",
+     "work_on": "Practise giving a general meaning before examples, use the exact word for an aim, and check which description goes with which name.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You know the grammar rules and word meanings well and explain them clearly.",
+     "work_on": "Tick off each item in a task list before you finish writing.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "half_answer",
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You explain rules clearly, and your reading answer is short and accurate. Much of your Spanish has correct agreement.",
+     "work_on": "Practise how to say that something is in a place, and check each small linking word. In explanations, name the exact noun and what about it matters.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explained meanings and reasons clearly, especially for algorithms, variables and types of error.",
+     "work_on": "Write down each calculation when a question asks you to show your working.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "no_working",
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c15",
+   "name": "Priya Shah",
+   "claims": [
+    {
+     "id": "c15-0",
+     "title": "Word endings and articles do not match nouns",
+     "text": "In French and Spanish, the answers lose marks where an article, adjective or plural ending does not match its noun. One answer states the French agreement rule correctly and then writes \"un voiture verte\".",
+     "mistakes": [
+      "language"
+     ],
+     "evidence": [
+      {
+       "subject": "french-4",
+       "question_id": "q1",
+       "note": "\"un voiture verte\", after saying that voiture is feminine."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q3",
+       "note": "\"un kilo de pomme\" has no plural ending."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q3",
+       "note": "\"La cocina es pequeño\": masculine ending with a feminine noun."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q6",
+       "note": "\"mi ciudad ... es tranquilo\": masculine ending with a feminine noun."
+      }
+     ],
+     "try_next": "Ask the pupil to underline each noun, mark its gender and number, then check the words that go with it.",
+     "subjects": [
+      "french",
+      "spanish"
+     ],
+     "seen": 4,
+     "expected": 0.0,
+     "for_pupil": {
+      "text": "In French and Spanish, some articles, adjectives or plural endings do not match their noun. Each mismatch can lose marks for accuracy.",
+      "try_next": "Underline each noun and mark its gender and number. Then check every word that goes with it."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You use clear meanings and examples, and your calculations with units are well set out.",
+     "work_on": "Check that you have answered every part of a question, including any reason it asks for.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "You explain your reasoning clearly and in your own words, and your calculations are complete.",
+     "work_on": "Practise using the scientific names for ideas you already describe well, and check their spelling.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You showed your working in calculations and explained most of the science clearly.",
+     "work_on": "Practise explaining, with particle ideas, what changes when a reaction mixture is heated.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You show your working in calculations and give clear explanations that link cause to effect.",
+     "work_on": "Practise writing definitions with exact scientific words instead of general ones.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You know a lot about sources, the medieval Church, trade, child workers and the Berlin Wall.",
+     "work_on": "Check that you have answered every part of a question, and name exact actions and changes instead of 'things' or 'stuff'.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "vague",
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You give clear reasons and explain how causes lead to effects.",
+     "work_on": "Practise setting up population density calculations and checking that the size of your result makes sense.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You know the key ideas well and give clear reasons, especially in your answers about miracles, pilgrimage and the death penalty.",
+     "work_on": "Practise using the exact word for an aim or a belief instead of a general word like 'thing'.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You know the grammar rules well and understood the French text in detail.",
+     "work_on": "Proofread your French for gender, spelling and endings.",
+     "pattern": "Small accuracy errors in written French cost marks where the idea is right: the article in an example, the spelling of a French word and a missing plural ending.",
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "language",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "language",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "language",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": null,
+       "flagged": true
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You write full explanations in English and much of your Spanish message is accurate.",
+     "work_on": "Check the spelling and endings of Spanish words against their nouns. Practise which jobs ser and estar each do.",
+     "pattern": "Spanish words have a wrong letter or ending: the spelling of one noun, and the agreement of an adjective in two answers.",
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "language",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "language",
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "language",
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explained types of error and lossy compression clearly, and your calculations for file size and transfer time were well shown.",
+     "work_on": "Practise saying what a key word means in general, not only giving an example of it, and show your working every time it is asked for.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c16",
+   "name": "Quinn Daly",
+   "claims": [
+    {
+     "id": "c16-0",
+     "title": "Gives examples in place of a meaning",
+     "text": "Across maths, the sciences, history, geography, religious studies, languages and computer science, the answers to 'what is' or 'what does it mean' give an example. They do not give the general meaning.",
+     "mistakes": [
+      "vague",
+      "half_answer"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q2",
+       "note": "Shows two similar rectangles but does not say what 'similar' means."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q1",
+       "note": "Work done is pushing a box or lifting a bag."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q3",
+       "note": "An alloy is 'something like bronze or steel'."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q2",
+       "note": "A drug is 'like caffeine, nicotine or paracetamol'."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q2",
+       "note": "A tithe is one case: a farmer's sack of wheat."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q3",
+       "note": "Weather and climate are given as rain on Tuesday and a hot Sahara."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q1",
+       "note": "A parable is 'like the Good Samaritan', with no general meaning."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q2",
+       "note": "A false friend is shown only by the examples 'sensible' and 'journée'."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q2",
+       "note": "Cognate and false friend are given only as example words."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q4",
+       "note": "A bug is forgetting a bracket or misspelling print."
+      }
+     ],
+     "try_next": "Ask for one sentence that starts 'A ... is ...' with no example, and then add the example.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 0.4,
+     "for_pupil": {
+      "text": "When a question asks what something is or means, your answer sometimes gives only an example. This loses marks because it does not give the general meaning.",
+      "try_next": "First write one sentence starting 'A ... is ...' with no example in it. Then add your example after it."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "Your working with units and volume is clear, and you support answers with examples.",
+     "work_on": "Practise giving the meaning of a maths word in a sentence, and check which meaning goes with which word.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are set out clearly with units, and your explanations of sound, wind and grip are well linked.",
+     "work_on": "Practise giving the exact meaning of a science word, not only examples of it.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You showed clear calculations and strong explanations of catalysts and reaction rates.",
+     "work_on": "Practise giving exact meanings for key words such as alloy and polymer.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explain processes such as natural selection, diffusion and exercise clearly and with exact words.",
+     "work_on": "Practise writing what a key word means, rather than only giving examples of it.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes well in your own words, especially for the Berlin Wall and Empire trade.",
+     "work_on": "Practise giving exact amounts and details when a question asks what something was, rather than only an example.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You show clear working and explain causes and effects well, especially for flooding.",
+     "work_on": "Practise giving the meaning of a key word, not only an example, and think about what an average can and cannot tell you.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You know key words and ideas well, and your long answer about the death penalty was balanced and complete.",
+     "work_on": "Practise giving a general meaning before an example, and check who holds which view when you compare two people.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You explain the grammar rules well and write a full, accurate postcard in French.",
+     "work_on": "Check that every part of a question has an answer, including a meaning when you are asked what a term is.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You give accurate reasons in your explanations and understand the reading text well. Your Spanish message covers the things asked for.",
+     "work_on": "When a question asks what a word means, give the meaning as well as an example. Write your vowel endings so they are easy to tell apart.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": null,
+       "flagged": true
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You write short, exact answers, and your explanations of compression and web pages are clear.",
+     "work_on": "Show your working when a question asks for it, and say what a word means before giving examples.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c17",
+   "name": "Ruby Stone",
+   "claims": [
+    {
+     "id": "c17-0",
+     "title": "Repeats the statement in place of a reason",
+     "text": "Across many subjects, where the question asks why, the answers often say the same thing again in other words and give no cause. The same circle appears in one maths definition.",
+     "mistakes": [
+      "no_reason"
+     ],
+     "evidence": [
+      {
+       "subject": "physics-4",
+       "question_id": "q5",
+       "note": "The wind farm cannot always supply because it cannot give electricity every time."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q1",
+       "note": "The catalyst lasts for months \"because it is long lasting\"."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q2",
+       "note": "Not every drug is a medicine \"because not every drug is a medicine\"."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q2",
+       "note": "People obeyed the Church because it was something people did obey."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q3",
+       "note": "A cold week does not show it because one cold week does not mean it."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q3",
+       "note": "Hindus visit the river because it is holy and holy rivers are holy."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q5",
+       "note": "Never eats crisps because she does not ever want to eat them."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q3",
+       "note": "White has that ending because that is the ending white has."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q5",
+       "note": "Lossy is not for program files because it is not for compressing them."
+      },
+      {
+       "subject": "maths-4",
+       "question_id": "q4",
+       "note": "Standard form is putting a number into the form that is standard form."
+      }
+     ],
+     "try_next": "Ask the pupil to finish \"because...\" without reusing any key word from the question.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 9,
+     "expected": 0.5,
+     "for_pupil": {
+      "text": "When a question asks why, your answer sometimes says the same thing again in different words. This loses marks because no cause is given.",
+      "try_next": "Finish the sentence with 'because...' and do not reuse the key words from the question."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "Your calculations with volume and your explanation about prime numbers are clear.",
+     "work_on": "Answer every part of a question, and explain meanings in your own exact words. Check which unit belongs to each number.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "vague",
+       "flagged": true
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are accurate with units, and you explained light and sound in a vacuum well.",
+     "work_on": "Practise giving exact meanings and reasons, and think about what affects each part of a stopping distance.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas well in your own words, especially alloys and particles.",
+     "work_on": "Practise giving the reason when a question asks why, and check units and separating methods.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "unit",
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explain your ideas in your own words, with clear working and good detail about diffusion and exercise.",
+     "work_on": "Practise giving a real reason rather than repeating the question, and check which animal does what in a survival explanation.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes in clear chains and use good examples.",
+     "work_on": "When a question asks why, give the reason people had, not only what they did.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas clearly in your own words, especially about hazards, tourism and flooding.",
+     "work_on": "Show your working for calculations and check the results. Revise the river term discharge, and make sure that a 'why' answer gives a reason.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You can explain religious ideas clearly, and your long answer covered both sides with a teaching.",
+     "work_on": "Practise checking that you have answered every part of a question, and give reasons that go beyond calling something holy.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "Your French postcard is full and accurate, and you explained several rules in your own words.",
+     "work_on": "Check where adjectives go, and make sure each shop word matches what it sells.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You know the gender rule, the two kinds of word and the uses of estar, and you read the Spanish text well.",
+     "work_on": "When you explain an ending, say what causes it instead of repeating what it is.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas well with your own examples, especially variables, errors and how a web page travels. Your calculations are clear.",
+     "work_on": "Practise saying what a word means as well as giving an example, and giving a real reason when a question asks why.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c18",
+   "name": "Samir Haddad",
+   "claims": [
+    {
+     "id": "c18-0",
+     "title": "Stretches a point to all, every, always, never",
+     "text": "In many subjects, the answers turn something that is true only sometimes, or for some cases, into a rule with no exceptions. The marks are lost on that absolute claim.",
+     "mistakes": [
+      "idea"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q5",
+       "note": "Says all primes are odd."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q2",
+       "note": "Says all waves need particles."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q1",
+       "note": "Says a catalyst speeds up every single reaction."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q4",
+       "note": "Says all fast rabbits live and all slow ones are eaten."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q4",
+       "note": "Says all children had to stop working after the 1833 Act."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q5",
+       "note": "Says every tourism job is only in summer and tourists never come otherwise."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q5",
+       "note": "Says lesser jihad is always war against anyone not Muslim."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q4",
+       "note": "Says after ne pas the words always turn into de."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q5",
+       "note": "Reads 'normally not in bed' as never."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q4",
+       "note": "Says a bug always makes the whole program crash."
+      }
+     ],
+     "try_next": "When an answer says all, always or never, ask for one case where it is not true.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "french",
+      "spanish",
+      "computer-science"
+     ],
+     "seen": 10,
+     "expected": 0.3,
+     "for_pupil": {
+      "text": "Some answers say all, every, always or never when something is only true in some cases. The mark is lost because the claim is too strong.",
+      "try_next": "Find each all, every, always or never in your answers. Try to think of one case where it is not true."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You explain your reasons well and set out calculations with units clearly.",
+     "work_on": "Practise testing a statement about 'all' numbers by checking small examples, including their factors.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are set out step by step, and you remember to give units.",
+     "work_on": "Practise naming the exact quantity in a definition, and check any claim about all waves.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You set out your calculations clearly and explained alloys, polymers and collisions very well.",
+     "work_on": "Practise which reactions a single catalyst can work on.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You know your definitions of drugs and adaptation, and you explain how antibiotics work clearly.",
+     "work_on": "Name the exact substances and processes in your explanations, and show your steps in calculations.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "vague",
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes clearly and use precise details, especially about the Berlin Wall.",
+     "work_on": "Check what a law really changed, including who it applied to.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You explain key ideas accurately and link causes to their effects.",
+     "work_on": "Take care with words such as every and never when you give a reason.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas clearly in your own words, and your long answer covered both sides with a teaching.",
+     "work_on": "Check that you have answered every part of a question, and practise what the rules are for the lesser jihad.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You explained adjective rules and false friends clearly and wrote a full French postcard.",
+     "work_on": "Check whether a grammar rule has exceptions, and write each letter clearly.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": null,
+       "flagged": true
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You explain Spanish rules fully and clearly, and much of your Spanish is accurate.",
+     "work_on": "Look out for words that say how often something happens, and check which describing word goes with which thing.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "swap",
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explain how things work clearly and in order, and you show your calculations.",
+     "work_on": "Check words such as \"always\" and \"whole\" to make sure your statement is true in every case.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c19",
+   "name": "Tessa Moore",
+   "claims": [
+    {
+     "id": "c19-0",
+     "title": "Uses the everyday meaning of subject words",
+     "text": "In maths, science, history, geography, religious studies and computer science, the answers read a subject word in its everyday sense. Examples are 'vacuum', 'depression', 'climate' and 'miracle'.",
+     "mistakes": [
+      "idea",
+      "vague"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q4",
+       "note": "'Standard form' is read as the normal way of writing."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q2",
+       "note": "A vacuum is described as a thing that sucks, like a hoover."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q6",
+       "note": "Energy from the snack is read as feeling lively and excited."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q5",
+       "note": "Economic depression is read as people feeling very sad."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q3",
+       "note": "Climate is the mood or feeling of a place."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q2",
+       "note": "A miracle is a brilliant surprise, such as a late win."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q3",
+       "note": "A bit is 'just a small piece', so no number of bits is given."
+      }
+     ],
+     "try_next": "Ask for two meanings of one word, such as 'depression': the everyday one and the subject one.",
+     "subjects": [
+      "maths",
+      "physics",
+      "biology",
+      "history",
+      "geography",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 0.3,
+     "for_pupil": {
+      "text": "Some answers read a subject word in its everyday sense. This costs marks because the question is using the special meaning from that subject.",
+      "try_next": "Pick the key subject word in the question. Check in your notes what it means in this subject before you answer."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You showed your working clearly and often explained your ideas with your own examples.",
+     "work_on": "Practise giving the exact maths meaning of a term, and check that you have answered every part of a question.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "no_reason",
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "You explain your thinking in your own words, and your calculations are well reasoned with units.",
+     "work_on": "Practise the physics meaning of words that also have an everyday meaning.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You showed clear working in the calculations and explained particles, plastics and making a salt very well.",
+     "work_on": "Practise explaining how the properties of a material come from the way its atoms are arranged.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are accurate and your explanations of drugs, disease, natural selection and diffusion are clear.",
+     "work_on": "Practise explaining how the heart helps the muscles during exercise, step by step.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You know the key facts about sources, the medieval Church, child workers and why the Berlin Wall was built.",
+     "work_on": "Practise explaining why events happened, check what history words such as 'depression' mean, and read back over which way trade went.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": "no_reason",
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You give clear reasons and strong examples, especially about rivers and floods.",
+     "work_on": "Practise giving the meaning of key geography terms, and using a map scale.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "Your answers about parables, pilgrimage, meditation and the death penalty were clear and complete.",
+     "work_on": "Practise giving the religious meaning of a key word, and explain an idea before giving an example of it.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You explain French grammar rules fully and write clear sentences in your postcard.",
+     "work_on": "Check that each time word matches the tense of its sentence.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "slip",
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You explain grammar rules clearly and give reasons for your choices. Your reading answer is detailed and accurate.",
+     "work_on": "Check the small words in your Spanish sentences, especially the words that show who something belongs to.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "language",
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explained variables, types of error, compression and the journey of a web page clearly, and you showed your working.",
+     "work_on": "Practise giving the reason when a question asks why, and giving exact amounts instead of general words.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c20",
+   "name": "Umar Khan",
+   "claims": [
+    {
+     "id": "c20-0",
+     "title": "Powers of ten go wrong in calculations",
+     "text": "In maths, physics, chemistry, biology, geography and computer science, answers come out with the wrong power of ten. This happens when changing units, multiplying, dividing or writing standard form, often after a correct method.",
+     "mistakes": [
+      "slip"
+     ],
+     "evidence": [
+      {
+       "subject": "maths-4",
+       "question_id": "q4",
+       "note": "Writes 0.00047 as 4.7 x 10 to the -6, not -4."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q3",
+       "note": "Changes 2500 W into 0.25 kW, not 2.5 kW."
+      },
+      {
+       "subject": "physics-4",
+       "question_id": "q6",
+       "note": "Works out 20 x 0.7 as 140, not 14."
+      },
+      {
+       "subject": "chemistry-4",
+       "question_id": "q2",
+       "note": "Works out 0.024 x 1000 as 240, not 24."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q1",
+       "note": "Changes 24 mm into 2400 micrometres, not 24 000."
+      },
+      {
+       "subject": "geography-4",
+       "question_id": "q4",
+       "note": "Works out 4 500 000 ÷ 90 000 as 500, not 50."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q5",
+       "note": "Works out 600 ÷ 1000 as 6, not 0.6."
+      }
+     ],
+     "try_next": "Before each calculation, ask for a rough estimate of the size of the answer, then compare the two.",
+     "subjects": [
+      "maths",
+      "physics",
+      "chemistry",
+      "biology",
+      "geography",
+      "computer-science"
+     ],
+     "seen": 7,
+     "expected": 0.2,
+     "for_pupil": {
+      "text": "Your method is often correct, but the answer comes out ten, a hundred or more times too big or small. This happens with units, multiplying, dividing or standard form.",
+      "try_next": "Before you calculate, guess roughly how big the answer should be. Afterwards, compare your result with your guess."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You showed your working clearly and explained ideas in your own words.",
+     "work_on": "Check that you have answered every part of a question, and check the power of 10 when you write small numbers in standard form.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas clearly and you set out your calculation steps.",
+     "work_on": "Check the size of each number you calculate or convert, and have a go at every question.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "blank",
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "slip",
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You explained the science ideas clearly and answered each part of the written questions.",
+     "work_on": "Check your arithmetic in calculations, for example by estimating the size of the result.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You wrote clear explanations about drugs, bacteria and why the heart beats faster.",
+     "work_on": "Check unit changes carefully, and make sure you answer every part, including the reason why.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes in a clear chain and use precise details.",
+     "work_on": "Use exact history terms and names where you can, and keep to details that answer the question.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You show clear working and explain weather, climate and flooding well.",
+     "work_on": "Practise naming exact effects, check your division results and revise what makes a hazard natural.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You answer every part of each question and give precise reasons in your own words.",
+     "work_on": "Practise developing your short answers into full sentences, so that each link is clear to the reader.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You explained the grammar in your own words and wrote accurate French.",
+     "work_on": "Practise using grammar terms and writing answers in full sentences.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas in your own words, read the Spanish text closely and wrote a full message about your town.",
+     "work_on": "When you translate, check each part against the English sentence before you finish.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explained types of error and how a web page travels very clearly, and your transfer time working was well set out.",
+     "work_on": "Practise using exact words when you explain meanings and reasons, and check the size of your answer after changing units.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c21",
+   "name": "Violet Chan",
+   "claims": [
+    {
+     "id": "c21-1",
+     "title": "Reasons restate the point without explaining why",
+     "text": "In physics, history, French and Spanish, some explanations repeat the statement or point loosely at it. The deciding detail that says why is missing.",
+     "mistakes": [
+      "no_reason",
+      "vague"
+     ],
+     "evidence": [
+      {
+       "subject": "physics-4",
+       "question_id": "q2",
+       "note": "The bell is not heard because its sound cannot be heard there."
+      },
+      {
+       "subject": "history-4",
+       "question_id": "q1",
+       "note": "The diary is useful because it is a useful source."
+      },
+      {
+       "subject": "french-4",
+       "question_id": "q1",
+       "note": "States agreement, then 'so it is' verte, without saying voiture is feminine."
+      },
+      {
+       "subject": "spanish-4",
+       "question_id": "q3",
+       "note": "The ending 'has to go with the thing', with no noun, gender or number."
+      }
+     ],
+     "try_next": "After an explanation, ask 'What is it about this one that makes it happen?' and ban repeating the question.",
+     "subjects": [
+      "physics",
+      "history",
+      "french",
+      "spanish"
+     ],
+     "seen": 4,
+     "expected": 0.4,
+     "for_pupil": {
+      "text": "Some explanations repeat the point or only hint at it. The marks are for the key detail that says why it happens, and that detail is missing.",
+      "try_next": "Read your explanation and ask, 'What is special about this case that makes it happen?' Add that detail."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You gave clear reasons and examples, and set out the water tank problem in neat steps.",
+     "work_on": "Practise changing units of area, and check the power of 10 when you write small numbers in standard form.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are well set out with units, and your stopping distance answer is very clear.",
+     "work_on": "Check that you answer every part of a question, and say why as well as what.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You answered every part of each question and explained your science clearly in your own words.",
+     "work_on": "Practise using the scientific word 'particles' and checking the spelling of key words.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explained your calculations in words and described drugs, diffusion and the heart clearly.",
+     "work_on": "Read your answer back to check that each animal or thing named is the one you mean.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You know a lot about the medieval Church, Empire trade and why the Berlin Wall was built.",
+     "work_on": "Practise giving a real reason rather than repeating the question's words. Read back over comparisons and key words to check they say what you mean, and revise how the Berlin Wall came to fall.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You explain causes, effects and key terms clearly in your own words.",
+     "work_on": "Check that the numbers you use in a calculation match the ones in the question.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You explain religious ideas well in your own words, and your long answer was balanced and complete.",
+     "work_on": "Practise what kind of story a parable is and what it is meant to do.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "Your French postcard is full and accurate, and you explained the meaning of cognates and false friends well.",
+     "work_on": "Check that you answer every part of a question, especially when it asks why or what happens next.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You know the gender rule, the two kinds of word and the uses of estar, and you wrote a full message in Spanish.",
+     "work_on": "Name the exact noun and details when you explain an ending, and have a go at reading questions.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "blank",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explained ideas clearly with your own examples and showed your working for each calculation.",
+     "work_on": "When a question asks about two things, check that you have written about both before moving on.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c22",
+   "name": "Will Baxter",
+   "claims": [],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You give clear reasons and exact meanings, especially for shapes, standard form and prime numbers.",
+     "work_on": "Check your additions, and make a start on longer questions by writing down what you know.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "blank",
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "You know the key ideas well and set out your calculations step by step.",
+     "work_on": "Check each small calculation before you use its result in the next step.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are clearly set out, and you explained collisions and making a salt very well.",
+     "work_on": "Practise what kind of substance an alloy is, and which reactions a catalyst works on.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explained drugs, bacteria, diffusion and the heart clearly.",
+     "work_on": "When a question asks why, explain the cause, and show your working in calculations.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": "no_working",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes well, especially why the Berlin Wall was built and how the Crash affected Germany.",
+     "work_on": "Name exactly who did what, and check that you have answered every part of a question.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "vague",
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You explain your ideas clearly and link causes to their effects.",
+     "work_on": "Check that the unit on a calculation matches what you have worked out.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "unit",
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You know many key facts, and your answers on miracles and meditation were clear and complete.",
+     "work_on": "Practise naming the exact idea instead of general words, and check what a key religious term means before you explain it.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 4,
+       "theme": "vague",
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You explained the grammar rules clearly and wrote a full, accurate French postcard.",
+     "work_on": "Proofread your English spelling before you hand work in.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You know the gender rule, explain adjective agreement well and wrote a complete message about your town in Spanish.",
+     "work_on": "In reading questions with several parts, check that you have answered each one before you move on.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "You explain how things work clearly and in order, and you show your calculations.",
+     "work_on": "When asked what a word means, practise saying what it is before you give examples.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c23",
+   "name": "Yara Aziz",
+   "claims": [],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are clearly set out, and you explain ideas in your own words.",
+     "work_on": "Practise what 'similar' means for shapes, and test it on an enlarged picture.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": true
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "Your explanations of acceleration, renewable energy and stopping distance are clear and well reasoned.",
+     "work_on": "Practise how energy, power and time are linked, and which waves can cross empty space.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are clearly set out, and you explained reaction rates and making a salt well.",
+     "work_on": "When you compare two things or use two similar words, check that each description is with the right one.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explained drugs, bacteria, adaptation and the heart well, and showed your calculations.",
+     "work_on": "Learn the science meaning of key words that also have an everyday meaning.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes clearly and answer every part of each question.",
+     "work_on": "Check the spelling of key history words when you read your answers back.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You explain reasons clearly and use good examples to support your ideas.",
+     "work_on": "Check the meaning of key terms and how the ground affects where water goes. Check units on your final line.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "unit",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas clearly in your own words and cover the different parts of most questions.",
+     "work_on": "Practise swapping general words for exact details, especially when you explain a religious term.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You know your shop words and word meanings, and your postcard covers every point in clear French.",
+     "work_on": "Check that you have answered every part of a question with several parts.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "Your Spanish message is complete and accurate, and your reading answer is detailed.",
+     "work_on": "Name the exact idea in your explanations, and check the meaning of false friends.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "Your explanations of algorithms, compression and web pages are clear, and your calculations are shown.",
+     "work_on": "Practise using exact facts and key words in place of phrases such as \"a few\" or \"something is off\".",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c24",
+   "name": "Zach Turner",
+   "claims": [
+    {
+     "id": "c24-0",
+     "title": "Gives the everyday meaning of subject words",
+     "text": "In biology, religious studies and computer science, some answers give a word its everyday or media meaning instead of the subject meaning. This happens with 'drug', 'diffusion', 'miracle' and 'algorithm'.",
+     "mistakes": [
+      "idea",
+      "vague"
+     ],
+     "evidence": [
+      {
+       "subject": "biology-4",
+       "question_id": "q2",
+       "note": "A drug is described as an illegal thing that dealers sell."
+      },
+      {
+       "subject": "biology-4",
+       "question_id": "q5",
+       "note": "Diffusion is described as calming down a situation, such as an argument."
+      },
+      {
+       "subject": "religious-studies-4",
+       "question_id": "q2",
+       "note": "A miracle is a brilliant surprise, such as a last-minute win."
+      },
+      {
+       "subject": "computer-science-4",
+       "question_id": "q1",
+       "note": "An algorithm is the thing on video apps that picks videos."
+      }
+     ],
+     "try_next": "Give a word such as 'energy' or 'culture' and ask for both its everyday meaning and its subject meaning.",
+     "subjects": [
+      "biology",
+      "religious-studies",
+      "computer-science"
+     ],
+     "seen": 4,
+     "expected": 0.4,
+     "for_pupil": {
+      "text": "Some answers use the everyday or media meaning of a subject word. The marks are for the meaning used in that subject, which can be different.",
+      "try_next": "Circle the key subject word in the question. Look it up in your notes and check that your answer uses that meaning."
+     }
+    }
+   ],
+   "papers": {
+    "maths-4": {
+     "sent_back": false,
+     "did_well": "You showed your working clearly, supported your answers with examples and worked through the water tank problem step by step.",
+     "work_on": "Practise changing units of area, and use exact maths words when you explain what something means.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "physics-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are clear and you include units. You also explain ideas well in your own words.",
+     "work_on": "When a question asks why, check that you give the cause and name exactly what is needed.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "no_reason",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "chemistry-4": {
+     "sent_back": false,
+     "did_well": "You explained particle ideas, polymers and making a salt clearly.",
+     "work_on": "Check that you have answered every part of a question, and practise what concentration means before calculating it.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 1,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "half_answer",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "biology-4": {
+     "sent_back": false,
+     "did_well": "You explain disease, natural selection and exercise clearly, with good detail.",
+     "work_on": "Practise the scientific meanings of key words, which can differ from their everyday meanings.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 0,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "history-4": {
+     "sent_back": false,
+     "did_well": "You explain causes in a clear chain and use precise details.",
+     "work_on": "When a question asks what a word means, say what it is, not only an example.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "geography-4": {
+     "sent_back": false,
+     "did_well": "You explain key terms clearly, show your calculations with units and give reasons for your ideas.",
+     "work_on": "Practise thinking about how different kinds of ground change the way water moves to a river.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 5,
+       "theme": "idea",
+       "flagged": false
+      }
+     ]
+    },
+    "religious-studies-4": {
+     "sent_back": false,
+     "did_well": "You give thoughtful reasons in your own words, especially in the long answer about both sides of a debate.",
+     "work_on": "Practise learning the exact religious meanings of key terms and the names of important places and features.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "idea",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "french-4": {
+     "sent_back": false,
+     "did_well": "You explain the grammar rules well and write a full, accurate postcard in French.",
+     "work_on": "Try writing longer sentences in your English answers about French texts.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "spanish-4": {
+     "sent_back": false,
+     "did_well": "You explain ideas in your own words, read the Spanish text closely and wrote a full message about your town.",
+     "work_on": "Reread your rules for slips, and check that each describing word agrees with its noun.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 2,
+       "theme": "slip",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "language",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    },
+    "computer-science-4": {
+     "sent_back": false,
+     "did_well": "Your calculations are clear, and you explain errors in Python and how web pages travel well.",
+     "work_on": "Practise giving general meanings of key words, and check which type of compression is which.",
+     "pattern": null,
+     "answers": [
+      {
+       "marks": 1,
+       "theme": "vague",
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 3,
+       "theme": null,
+       "flagged": false
+      },
+      {
+       "marks": 2,
+       "theme": "swap",
+       "flagged": false
+      },
+      {
+       "marks": 6,
+       "theme": null,
+       "flagged": false
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "45",
+    "2 bytes",
+    "Computers use binary because the",
+    "transistors inside can only be on or off,",
+    "so 1 is on and 0 is off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the two digits to the two states of the transistors.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints 10 and after that 4. The range",
+    "goes up to but not including 5."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the end of the range very precisely.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "23 then 9. In order means everything",
+    "smaller is before the middle and bigger is",
+    "after, so you can throw away half each",
+    "time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why order lets you throw away half of the list each time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "saved part = on a USB stick, it doesnt",
+    "need power to keep the data",
+    "new line = in RAM, RAM loses it all when",
+    "power fails"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out the saved part and the new line side by side, with a reason for each.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "LAN = one building or site",
+    "WAN = large area, across countries",
+    "Reason: so all the computers can use the",
+    "same printer."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear size for each network and a real reason for a school to use one.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Its a phishing email. It might be fake if the",
+    "link goes to a strange website or the",
+    "sender is not the real school address. Jo",
+    "should not type the password in and",
+    "should ask a parent. The attacker wants",
+    "it to send messages pretending to be Jo."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave precise signs and actions, and a clear reason why the attacker wants the password.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your answers are clear and complete, with exact words such as transistors, RAM and phishing.",
+  "work_on": "Keep giving a reason with each fact, as you did for the saved story.",
+  "pattern": null
+ }
+}

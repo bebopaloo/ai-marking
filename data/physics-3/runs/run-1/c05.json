@@ -1,0 +1,173 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "1. push a bigger current through the",
+    "wire",
+    "2. do extra loops of wire round the",
+    "iron",
+    "when the driver cuts the power the",
+    "magnetism goes away so the car bits",
+    "come off where he wants them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two clear ways and explained that losing the magnetism lets the driver release the metal.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "speed = 255 ÷ 1.5 = 170 m/s. The",
+    "distance is 255 m to the wall, and the",
+    "echo is just the wall making a new",
+    "sound."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You divided a distance by a time and gave a unit for speed.",
+   "what_changed": "The change is in how you pictured the echo, which affected the distance you used.",
+   "hint": "Where does the sound that Priya hears start, and what path does it take to reach her ears?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "work = force ÷ distance = 200 ÷ 3 =",
+    "66.7 W",
+    "power = work ÷ time = 66.7 ÷ 5 = 13.3 J"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You wrote down the rule linking power, work and time.",
+   "what_changed": "The rule for work went a different way at the start, and the units of work and power need checking.",
+   "hint": "If you push with the same force for a longer distance, should the work done get bigger or smaller?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "solid particles are squashed up next",
+    "to eachother already so you cant get",
+    "them closer. In a gas there is loads of",
+    "space between the particles so they can",
+    "be pushed in. density = 2.7 g/cm³ (so it",
+    "would sink in water)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how the space between particles affects whether they can be pushed closer.",
+   "what_changed": null,
+   "hint": "Can you show the calculation that led to your density?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "our part of the world is more sunny",
+    "facing so it gets more heat. orbit 365",
+    "days, spin 42 hours"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave the time for one orbit correctly.",
+   "what_changed": "The explanation does not say exactly how the Earth is positioned or what happens to the sunlight, and one of your times needs checking.",
+   "hint": "What is different about the angle of the Earth's axis, and how does that change the sunlight we get in June?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The wind turbines are the renewable",
+    "choice. Wind gives off no carbon",
+    "dioxide, and carbon dioxide causes",
+    "global warming. But wind is unreliable",
+    "so on still days homes may have no",
+    "electricity."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "R2",
+    "A3",
+    "R3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 3
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "R3",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You linked carbon dioxide to global warming and explained what still days could mean for homes.",
+   "what_changed": "One part of the question, about the meaning of a key word, is not answered.",
+   "hint": "Have you said what makes a resource renewable?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain cause and effect well, especially for electromagnets, particles and energy resources.",
+  "work_on": "Practise picturing what happens before choosing a calculation, and check that the unit matches the quantity.",
+  "pattern": null
+ }
+}

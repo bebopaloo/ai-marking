@@ -1,0 +1,118 @@
+{
+ "record": "r369",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Uses general words where the detail is needed",
+   "text": "In religious studies, computer science, science, geography and French, explanations use words such as 'thing', 'stuff', 'it' or 'bits'. The exact name, reason or result is then missing.",
+   "mistakes": [
+    "vague",
+    "idea",
+    "swap"
+   ],
+   "evidence": [
+    {
+     "subject": "religious-studies",
+     "question_id": "q3",
+     "note": "Gives the reason for Shabbat as 'the thing God did'."
+    },
+    {
+     "subject": "religious-studies",
+     "question_id": "q6",
+     "note": "Links the First Precept to meat only as 'to do with that'."
+    },
+    {
+     "subject": "religious-studies-2",
+     "question_id": "q6",
+     "note": "Supports one side with 'bits that say you can', not a teaching."
+    },
+    {
+     "subject": "french-2",
+     "question_id": "q4",
+     "note": "Says 'the thing' instead of naming the noun 'chemise'."
+    },
+    {
+     "subject": "computer-science-2",
+     "question_id": "q1",
+     "note": "Explains hexadecimal as making 'the stuff nicer to do'."
+    },
+    {
+     "subject": "chemistry-3",
+     "question_id": "q4",
+     "note": "Says 'it' and 'the other one' instead of naming the metals."
+    },
+    {
+     "subject": "biology-3",
+     "question_id": "q2",
+     "note": "Says 'the stuff moves' without naming water."
+    },
+    {
+     "subject": "geography-3",
+     "question_id": "q2",
+     "note": "Explains farming on flat land as 'just better'."
+    },
+    {
+     "subject": "religious-studies-3",
+     "question_id": "q6",
+     "note": "Gives the reason as 'stuff that could happen'."
+    },
+    {
+     "subject": "computer-science-3",
+     "question_id": "q3",
+     "note": "Says it 'will be different' without saying what the alarm does."
+    },
+    {
+     "subject": "computer-science-3",
+     "question_id": "q4",
+     "note": "Calls the shape 'the pointy shape one' instead of naming it."
+    }
+   ],
+   "try_next": "Ask the pupil to circle each 'it', 'thing' or 'stuff' in one answer and write the exact word above it."
+  },
+  {
+   "title": "Swaps the two items in a pair",
+   "text": "Where a question has two terms, items or sides, the answers sometimes attach each one to the other's meaning or place. This shows in maths, chemistry, biology, geography, religious studies and French.",
+   "mistakes": [
+    "swap"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q2",
+     "note": "Gives the meaning of 'equation' to 'expression' and the reverse."
+    },
+    {
+     "subject": "chemistry",
+     "question_id": "q4",
+     "note": "Word equation has the products and reactants on the wrong sides."
+    },
+    {
+     "subject": "biology",
+     "question_id": "q2",
+     "note": "Matches amylase to protein and protease to starch."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q5",
+     "note": "Says amylase turns sugar into starch."
+    },
+    {
+     "subject": "geography-2",
+     "question_id": "q2",
+     "note": "Gives drip tips and buttress roots each other's jobs."
+    },
+    {
+     "subject": "religious-studies-3",
+     "question_id": "q6",
+     "note": "Swaps the meanings of stewardship and dominion."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q2",
+     "note": "Writes that Paul prefers summer because spring is too hot."
+    }
+   ],
+   "try_next": "Before a two-part answer, ask the pupil to write the two items as matched pairs and check each against the question."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The room is one floor up and right",
+    "beside where you have a bath, the",
+    "bathroom. The writer picks it over the",
+    "kitchen because there is not much",
+    "noise in there, it is peaceful."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts and explained the writer's reason clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Dans ma ville il y a une bibliothèque",
+    "mais il n'y a pas de piscine"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote both halves of the sentence correctly, including the negative and the accent.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je me lever à sept heures et puis mon",
+    "frère se douche"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote the time and the part about your brother correctly.",
+   "what_changed": "The first verb did not change to match the person doing it.",
+   "hint": "What ending does this kind of verb take after \"je\"?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "J'ai porté une blanche chemise. Its",
+    "blanche as chemise is feminine"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You explained clearly why the colour is spelt that way, naming the gender of the noun.",
+   "what_changed": "The verb moved into a different tense from the English, and the order of the words for the shirt changed too.",
+   "hint": "Is the English sentence about now or about the past, and where do colours usually go in French?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Samedi je suis allé au cinéma avec",
+    "Lucie et nous avons regardé un truc"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You formed both past tense verbs correctly, with their accents.",
+   "what_changed": "At the end, a general word stands where an exact one is needed.",
+   "hint": "What exactly does the English say you watched?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Sam will study science as they want to",
+    "be a doctor, and the sister will work in",
+    "a shop.",
+    "J'ai visité l'Espagne parce que j'aime",
+    "le soleil."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "F1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 4,
+   "went_well": "You understood all of Sam's message and gave your reason in good French.",
+   "what_changed": "The verb about your visit is in a different time from the English.",
+   "hint": "Has this visit happened yet, and how does French show a plan?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understood the reading passages very well, and you can explain a grammar rule clearly. Much of your French is accurate.",
+  "work_on": "Before you write a verb, check who is doing it and when it happens. Use the exact word for each thing.",
+  "pattern": {
+   "text": "The first verb is not in the form the English needs: an unchanged infinitive in question 3, and a past tense in questions 4 and 6.",
+   "question_ids": [
+    "q3",
+    "q4",
+    "q6"
+   ]
+  }
+ }
+}

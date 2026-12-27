@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Harold fought the King of Norway first",
+    "and then William the Conqueror. His men",
+    "were exhausted because they had only",
+    "just had a big battle."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both enemy leaders and explained why the men were worn out.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "They believed it was a punishment from",
+    "God. Scientists know now that rat fleas",
+    "carried it. In towns the houses were",
+    "squashed together and filthy."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You separated what people believed then from what we know now.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "He wanted to leave Catherine of Aragon",
+    "and marry Anne Boleyn. So he asked the",
+    "Pope to end his first marriage."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named both women correctly.",
+   "what_changed": "You said what Henry did next, but not why he wanted a new wife.",
+   "hint": "What did Henry hope a new wife could give him that mattered for the future of the crown?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "This is the Dissolution of the Monasteries.",
+    "It started in 1536. Henry did it because",
+    "he wanted their money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the event, the year and a clear reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Push was not enough farm work. Pull was",
+    "work in the mills. Disease spread as people",
+    "drank dirty water."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear push, a clear pull and a reason for disease.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Franz Ferdinand was shot in Belgrade,",
+    "which was the trigger. Long term causes",
+    "were militarism and imperialism.",
+    "Austria-Hungary blamed Serbia and",
+    "declared war. It got bigger because the",
+    "allies had promised to help each other so",
+    "they joined in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "F1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named two long-term causes and explained how the alliances widened the war.",
+   "what_changed": "The city you named for the shooting is not the right one.",
+   "hint": "Which city was the Archduke visiting on the day he was shot?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key people and causes, and you explain your reasons clearly.",
+  "work_on": "Check that you answer the 'why' part of each question, and revise the places where events happened.",
+  "pattern": null
+ }
+}

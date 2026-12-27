@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - 20 = -2",
+    "p squared is positive because -3 x -3 is a",
+    "minus times a minus which is a plus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You worked out the squared part correctly and explained why it is positive.",
+   "what_changed": "A minus sign got lost when you put your two parts together in the third line.",
+   "hint": "When you take away 4q, what sign does the number you are taking away have?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "-3x(2x - 5)",
+    "check: work it out again"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You spotted that both terms share a number and a letter.",
+   "what_changed": "The sign of the term outside your bracket does not match the expression. Your check does not say what to do.",
+   "hint": "If you multiply your outside term by each term inside, do the signs match the question?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "36 juniors",
+    "9 girls 27 boys"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found the number of juniors and labelled the girls and the boys clearly.",
+   "what_changed": null,
+   "hint": "Which calculations could you write down to show how you got each number?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "-2x > -6",
+    "x < 3",
+    "-3 isnt a solution as it is on the edge"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You turned the inequality sign round when you divided by a negative number.",
+   "what_changed": "A sign went wrong when you moved the number across in your first line. Your reason does not yet say what happens at -3.",
+   "hint": "When you take 5 from both sides, what is left on the right?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "-4, -4, -1, 0, 3, 5, 8",
+    "median = 0",
+    "range = 8 - 4 = 4",
+    "-4 is the coldest temperature so it isnt",
+    "typical"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You put the temperatures in order and gave a clear reason about the mode.",
+   "what_changed": "In your range line, the lowest temperature lost its sign.",
+   "hint": "Which number in your ordered list is the lowest, exactly as it is written?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "in half an hour Sam goes 6km because 90 mins",
+    "is 3 half hours and 18 ÷ 3 = 6, so 12 km every",
+    "hour. coming back 15km takes an hour and the",
+    "last 3km is a fifth of 15 so 12 more minutes.",
+    "altogether 90 + 20 + 72 = 182 mins which is",
+    "3 hours 2 mins, 9:15 goes to 12:17. going home",
+    "was quicker as Sam did 15 in an hour not 12"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "A1",
+    "M2",
+    "A2",
+    "A3",
+    "C1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "A2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "C1",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": false,
+   "method_note": "Builds up with proportion instead of dividing: 18 km in three half hours gives 6 km each, so 12 km/h. For home, 15 km takes 1 hour and the last 3 km is a fifth of 15 km, so 12 more minutes. The method is valid and complete.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "You broke the journeys into easy parts and explained every step, then compared the two speeds.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your reasoning about time, speed and fractions of amounts was strong and clear.",
+  "work_on": "Practise keeping track of plus and minus signs, especially when you take away or move a negative number.",
+  "pattern": {
+   "text": "Signs are lost or changed when working with negative numbers.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q4",
+    "q5"
+   ]
+  }
+ }
+}

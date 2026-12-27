@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "600 / 2 = 300 N/m2",
+    "The presure gets biger becuase all the wieght is",
+    "pushing on a smaller aera"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that all the weight pushes on a smaller area.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "400 x 1.5 = 600 newton meters. Sam has to sit",
+    "neerer the pivit becuase a bigger wieght only needs",
+    "a smaller distence to make the same momment."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the bigger weight to the distance needed for the same moment.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "5kg 8N",
+    "moon pulls less"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a unit for both values and linked the change to the Moon's pull.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Warm water rises because its particles move further",
+    "apart so it is less dense, and the colder water",
+    "sinks to take its place. That is convection. The",
+    "metal does conduction, metals are good at it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the particles moving apart to the water being less dense.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "If one lamp blows in parallel the other one carries",
+    "on, in series it goes off. Parallel ones are brighter",
+    "as more current goes through each lamp. My house",
+    "lights are parallel."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the brightness to the current through each lamp.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The angle of reflection is 40 degrees, angle of",
+    "incidence = angle of reflexion. It bends towards",
+    "the normal because glass is denser than air. Leaving",
+    "it bends away from the normal and is at 40",
+    "degrees."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You stated the law of reflection and described both bends correctly.",
+   "what_changed": "Your reason for the first bend describes the glass, but not what happens to the light inside it.",
+   "hint": "What changes about the light's journey when it moves from air into glass?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain pressure, moments, heat and circuits clearly, with units on your values.",
+  "work_on": "When you explain why light bends, practise saying what happens to the light itself.",
+  "pattern": null
+ }
+}

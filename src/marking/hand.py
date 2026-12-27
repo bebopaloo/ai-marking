@@ -473,25 +473,3 @@ def write_line(text: str, hand: Hand, height: float, rng: random.Random) -> Line
         x += advance(char, hand) + rng.gauss(0, mess.wobble * 0.5)
     small = mask.resize((round(width / SCALE), round(tall / SCALE)), Image.Resampling.LANCZOS)
     return Line(small, round(baseline / SCALE), boxes)
-
-
-def strike(line: Line, hand: Hand, height: float, rng: random.Random) -> Line:
-    """Cross out a written line, with one or two rough strokes. The writing stays readable under them."""
-    inked = [b for b in line.chars if b]
-    left, right = min(b[0] for b in inked), max(b[2] for b in inked)
-    middle = line.baseline - height * 0.45
-    mask = line.mask.copy()
-    draw = ImageDraw.Draw(mask)
-    for _ in range(rng.choice([1, 1, 2])):
-        y0, y1 = (middle + rng.uniform(-0.18, 0.18) * height for _ in range(2))
-        points = []
-        for i in range(13):
-            t = i / 12
-            points.append(
-                (
-                    left - 0.2 * height + t * (right - left + 0.4 * height),
-                    y0 + (y1 - y0) * t + rng.uniform(-0.05, 0.05) * height,
-                )
-            )
-        draw.line(points, fill=255, width=max(2, round(hand.pen * height * 1.05)), joint="curve")
-    return Line(mask, line.baseline, line.chars)

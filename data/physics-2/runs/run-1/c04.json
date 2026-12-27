@@ -1,0 +1,163 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "[?]00 Pa",
+    "goes up. same weight on less space"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the first digit of the pressure value is unclear, so the point for the value is not awarded. Please check it.",
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the same weight is on less space.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "[?]00 times 1.5 is [?]Nm. Sam has to move in",
+    "towards the middle, if S[?]m s[?]t at 1.5 too",
+    "that would be 750 wh[?] is too much [?]",
+    "so the distance has to shrink till both sides",
+    "are the same"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the moment value is unclear, so the point for the value is not awarded. Some words in lines 2 and 3 are also unclear. Please check line 1.",
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that Sam's distance has to shrink until both sides match.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "5 x 1.6 = 8 N. It weighs less than on earth",
+    "because the moons gravitational field strength",
+    "is smaller."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You linked the smaller weight to the Moon's gravitational field strength.",
+   "what_changed": "The question asks for two values on the Moon, and your answer gives only one of them.",
+   "hint": "What else did the question ask you to state about the rock on the Moon?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The base is c[?]tion and the water is",
+    "con[?]tion. The hot water goes up because it",
+    "expands and gets less [?] than the cold",
+    "water."
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 2: the two words for the ways energy moves are unclear, so those two points are not awarded. Please check them. A word in line 3 is also unclear.",
+   "marks": 1,
+   "awarded": [
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the hot water expands.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Ser[?] is brighter because the current does",
+    "not have to split up. In series the other lamp",
+    "goes out."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the first word is unclear. It seems to name the series circuit, and the mark assumes this. Please check it.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You said what happens to the other lamp in a series circuit.",
+   "what_changed": "Check your first choice of circuit and its reason. The effect of a broken lamp is also described for only one circuit.",
+   "hint": "In each circuit, how is the battery's push shared between the two lamps?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "It is [?] degrees. [?] in it bends towards",
+    "the normal as it tra[?] slower and leaving it",
+    "bends away from the normal. And comes out at",
+    "40 degrees."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the angle of reflection is unclear, so that point is not awarded. Please check it.",
+   "marks": 4,
+   "awarded": [
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F3",
+     "line": 1
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You described how the ray bends both going into the glass and coming out.",
+   "what_changed": "The question also asks for the law you used for reflection, and the answer does not state it.",
+   "hint": "What rule links the ray that arrives to the ray that bounces off?"
+  }
+ ],
+ "summary": {
+  "did_well": "You give reasons for pressure, moments and weight, and you follow the ray through the glass.",
+  "work_on": "Write each number and key word clearly, and check that you answer every part of a question.",
+  "pattern": null
+ }
+}

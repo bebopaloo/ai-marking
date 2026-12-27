@@ -1,0 +1,170 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The cactus has a type of skin that helps it.",
+    "To get water it has long roots."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a clear way that the cactus collects water.",
+   "what_changed": "The first sentence does not say exactly what is special about the outside of the cactus, or what it does.",
+   "hint": "What exactly is different about this part of a cactus, and how does that change what happens to its water?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Arable farming is groing crops like weat.",
+    "Pastral farming is keeping animals such as",
+    "sheep. Flat land is good becuase the",
+    "machinary can drive on it easily."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both types of farming with an example and linked flat land to using machines.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The push factor is that the village had no",
+    "jobs. The pull factor is the good schools in",
+    "Mumbai. This is internal migration."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You clearly labelled both the push factor and the pull factor.",
+   "what_changed": "You named the type of migration but stopped before saying why it is that type.",
+   "hint": "What is it about this journey that tells you which type of migration it is?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Damage is worst at the epicentre as the",
+    "shock waves havent lost much energy yet. The",
+    "epicentre is on the surface, right over the",
+    "focus, and the focus is the underground",
+    "point where the quake begins. A seismometer",
+    "measures it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the damage to the energy of the shock waves and explained both points clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "export cocoa, import tractors, minimum price"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched the export and the import correctly and named a real Fairtrade benefit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Desalination means adding chlorine to river",
+    "water to kill germs. The plant is good",
+    "because it doesnt need rain and bad",
+    "because it costs loads. The dam makes",
+    "hydroelectric power but people have to move.",
+    "Oil is bad."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "B1",
+    "C1",
+    "D1",
+    "E1"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave an advantage and a disadvantage for both the plant and the dam.",
+   "what_changed": "The meaning of desalination went wrong at the start, and the last line about oil does not say why it matters.",
+   "hint": "Which part of the word \"desalination\" gives you a clue about what is taken out, and from what kind of water?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know the two types of farming, the parts of an earthquake and the trade words, and you gave good points for and against the water schemes.",
+  "work_on": "Practise giving the exact detail and the reason: say what a feature is, what it does, and why something matters.",
+  "pattern": null
+ }
+}

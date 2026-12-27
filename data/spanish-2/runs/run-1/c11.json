@@ -1,0 +1,172 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Alta has an a because hermana is feminine",
+    "(for a brother it would be alto).",
+    "Mi hermana es alta y tiene quince años."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right verbs and explained the ending clearly by linking it to your sister.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "She likes it because its peacefull, even",
+    "though its little. Its on top of the kitchen.",
+    "She has a bedroom to herself I think."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts: where the room is, its size and why she likes it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me gusto las matemáticas porque son útiles.",
+    "It ends in o because it is me who does the",
+    "liking."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You wrote the words for maths, 'because' and 'useful' correctly.",
+   "what_changed": "The verb for 'like' was matched to you, and your explanation follows the same thought.",
+   "hint": "In this Spanish pattern, which thing in the sentence is doing the pleasing?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "white shirt",
+    "black tshirt",
+    "llevé ends in é"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both items with their colours and pointed to the ending of the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sabado jugué futbol y después mi amigo",
+    "Pablo comió una pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right past form for yourself and for Pablo.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene voy a estudio francés",
+    "porque quiero trabajar en Francia. Mi",
+    "hermano va a viajar.",
+    "brother = he so va. I = voy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 2
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You explained clearly why the verb changes for your brother.",
+   "what_changed": "In the first sentence, the word for 'study' after 'voy a' took an ending it should not have there.",
+   "hint": "What form does a second verb usually take when it follows 'a' in this kind of future sentence?"
+  }
+ ],
+ "summary": {
+  "did_well": "You understand what you read and can explain who a verb is about.",
+  "work_on": "Practise how verbs end with 'me gusta' type sentences, and which verb form follows 'voy a'.",
+  "pattern": null
+ }
+}

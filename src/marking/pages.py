@@ -6,7 +6,6 @@ the handwriting, so nothing from the answer key can reach a page.
 
 from __future__ import annotations
 
-import argparse
 import math
 import random
 from collections.abc import Iterator
@@ -16,12 +15,11 @@ from itertools import repeat
 from pathlib import Path
 
 from fontTools.ttLib import TTFont
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 from pydantic import TypeAdapter
 
 from marking.contracts import AnswerBox, Assignment, Box, Pupil, PupilAnswer, Question, Writer
-from marking.effects import pencil_ink, pencil_texture, photograph
-from marking.hand import line_width, make_hand, strike, write_line
+from marking.hand import line_width, make_hand, write_line
 
 FONT_DIR = Path(__file__).parents[2] / "assets" / "fonts"
 PRINT, BOLD = "atkinson-hyperlegible-400", "atkinson-hyperlegible-700"
@@ -181,35 +179,6 @@ def print_question(draw: ImageDraw.ImageDraw, question: Question, top: int) -> N
 # Handwriting
 
 
-def important_digit(text: str) -> int:
-    """The last full-size digit on the line. It is usually part of the result."""
-    digits = [i for i, char in enumerate(text) if char in "0123456789"]
-    return digits[-1] if digits else len(text.rstrip()) - 1
-
-
-def smudge(page: Image.Image, digit: tuple[int, int, int, int], limit, ink, rng: random.Random) -> None:
-    """Smear a blot over one digit, so that only its edges show. Nothing changes outside `limit`."""
-    left, top, right, bottom = digit
-    w, h = max(right - left, 10), bottom - top
-    cx, cy = (left + right) / 2, top + h * rng.uniform(0.55, 0.64)
-    blot = Image.new("L", page.size, 0)
-    draw = ImageDraw.Draw(blot)
-
-    def dab(x, y, rx, ry, alpha):
-        draw.ellipse([x - rx, y - ry, x + rx, y + ry], fill=alpha)
-
-    for i in range(5):  # The wet drag of a thumb, to the right and down.
-        dab(cx + w * 0.13 * i, cy + h * 0.04 * i, w * 0.45, h * 0.24, 110 - 18 * i)
-    dab(cx, cy, w * 0.64, h * 0.47, 250)
-    for _ in range(6):
-        dab(cx + rng.uniform(-0.3, 0.3) * w, cy + rng.uniform(-0.2, 0.2) * h, w * 0.3, h * 0.25, 248)
-    blot = blot.filter(ImageFilter.GaussianBlur(2))
-    inside = Image.new("L", page.size, 0)
-    ImageDraw.Draw(inside).rectangle(limit, fill=255)
-    # The blot is ink, so the strokes under it do not show through.
-    page.paste(Image.new("RGB", page.size, ink), (0, 0), ImageChops.multiply(blot, inside))
-
-
 def write_answer(
     page: Image.Image, answer: PupilAnswer, writer: Writer, top: int, bottom: int
 ) -> list[tuple[int, int, int, int]]:
@@ -219,8 +188,7 @@ def write_answer(
     hand = make_hand(writer.hand, writer.legibility, writer.day)
     line_height = min(MAX_LINE_HEIGHT, (bottom - top) / len(answer.lines))
     height = min(MAX_DIGIT_HEIGHT, line_height * 0.5) * random.Random(writer.hand).uniform(0.9, 1.05)
-    ink = pencil_ink(writer.hand) if writer.pencil else hand.ink
-    bounds, smudged = [], None
+    bounds = []
     for i, text in enumerate(answer.lines):
         # The seed leaves out the legibility, so that a messy page is the same page, written worse.
         seed = f"{writer.hand}:{answer.question_id}:{i}"
@@ -231,23 +199,13 @@ def write_answer(
         indent = rng.uniform(0, 45)
         size = min(size, (WRITE_RIGHT - WRITE_LEFT - indent) / (line_width(text, hand) * 1.15))
         line = write_line(text, hand, size, rng)
-        if i + 1 in answer.crossed_out:
-            line = strike(line, hand, size, rng)
         ink_box = line.mask.point(lambda v: 255 if v > 40 else 0).getbbox()
         baseline = top + (i + 0.72) * line_height
         x = min(round(WRITE_LEFT + indent - ink_box[0]), WRITE_RIGHT - ink_box[2])
         y = round(baseline - line.baseline)
         y = max(min(y, bottom - ink_box[3]), top - ink_box[1])
-        mask = pencil_texture(line.mask, seed) if writer.pencil else line.mask
-        page.paste(Image.new("RGB", mask.size, ink), (x, y), mask)
+        page.paste(Image.new("RGB", line.mask.size, hand.ink), (x, y), line.mask)
         bounds.append((x + ink_box[0], y + ink_box[1], x + ink_box[2], y + ink_box[3]))
-        if answer.smudge_line == i + 1:
-            digit = line.chars[important_digit(text)]
-            smudged = (x + digit[0], y + digit[1], x + digit[2], y + digit[3]), bounds[-1], seed
-    if smudged:  # Last, so that no later line writes over the blot.
-        digit, line_box, seed = smudged
-        limit = (line_box[0] - 4, line_box[1] - 4, line_box[2] + 14, line_box[3] + 6)
-        smudge(page, digit, limit, ink, random.Random(f"smudge:{seed}"))
     return bounds
 
 
@@ -293,8 +251,6 @@ def render_pupil(
                 )
             )
             top += height + GAP
-        if writer.photo:
-            page, on_page = photograph(page, on_page, f"{writer.hand}:{number}")
         boxes += on_page
         page.save(out_dir / f"{pupil.id}-{number}.png")
     return boxes
@@ -352,26 +308,3 @@ def crop_answers(
     with ProcessPoolExecutor() as pool:
         paths = (pages_dir / n for n in by_page)
         list(pool.map(crop_page, paths, by_page.values(), repeat(crops), repeat(width), repeat(quality)))
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Draw the worksheet pages.")
-    parser.add_argument("--answers", type=Path, required=True)
-    parser.add_argument("--assignment", type=Path, required=True)
-    parser.add_argument("--pupils", type=Path, required=True)
-    parser.add_argument("--writers", type=Path, required=True)
-    parser.add_argument("--out", type=Path, required=True, help="folder for the pages and boxes.json")
-    parser.add_argument("--crops", type=Path, help="also write <dir>/crops/<pupil>-<question>.webp")
-    args = parser.parse_args()
-    assignment = Assignment.model_validate_json(args.assignment.read_bytes())
-    pupils = TypeAdapter(list[Pupil]).validate_json(args.pupils.read_bytes())
-    answers = TypeAdapter(list[PupilAnswer]).validate_json(args.answers.read_bytes())
-    writers = TypeAdapter(list[Writer]).validate_json(args.writers.read_bytes())
-    boxes = render_pages(assignment, pupils, answers, writers, args.out)
-    if args.crops:
-        crop_answers(args.out, args.crops)
-    print(f"{len(pupils)} pupils, {len(boxes)} answers")
-
-
-if __name__ == "__main__":
-    main()

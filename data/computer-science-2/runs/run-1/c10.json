@@ -1,0 +1,158 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "109 + 53 = 162",
+    "162 in binary is 10100010",
+    "10 lots of 16 and 2 left so A2",
+    "one hex letter does the job of 4 bits so humans",
+    "have way less to type"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": false,
+   "method_note": "Changed both numbers to denary, added them, then changed the total to binary and to hexadecimal by counting lots of 16. The method is valid and complete.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your check through ordinary numbers works well, and you explained what one hex character stands for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It prints Fail because 50 is not greater than 50,",
+    "only equal to it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why the condition is not met.",
+   "what_changed": "Your answer stops after the explanation, so one part of the question has no response yet.",
+   "hint": "Have you done everything that the last sentence of the question asks for?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "4",
+    "fish",
+    "index starts at 0 so 2 means the third one"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained well how the index counts.",
+   "what_changed": "The order of your two outputs does not follow the order in which the program prints them.",
+   "hint": "Which print line does the program reach first?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The one by one one is linear search. The sorted one",
+    "is binary search, because after checking the middle",
+    "it can ignore the half that is too big or too small.",
+    "Linear is slow on long lists."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what binary search can ignore after checking the middle.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "the arithmatic logic unit does the sums and the",
+    "controll unit sends signals. higher clock speed means",
+    "more fetch exicute cycles every second"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both parts and linked clock speed to the number of cycles each second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "password = copyright act, its hacking",
+    "game = computer misuse act, its piracy",
+    "school has to keep it secure and keep it correct"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave two different rules that a school must follow with pupil data.",
+   "what_changed": "The laws went to the wrong acts, and each reason only gives a name for the act without saying why it is against the law.",
+   "hint": "What does the name of each law tell you about the kind of act it covers, and what was Sam not allowed to do?"
+  }
+ ],
+ "summary": {
+  "did_well": "You add binary numbers correctly, and you explain searching, the CPU and list positions precisely.",
+  "work_on": "Check that you answer every part in the order asked, and practise matching each law to an act with a reason why it is broken.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Stamford Bridge: Harald Hardrada",
+    "Hastings: William, Duke of Normandy",
+    "Weaker because he lost lots of soldiers in the",
+    "first battle."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each battle clearly and gave a good reason linked to the first fight.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Belief: bad air",
+    "Really: fleas that lived on rats",
+    "Towns were dirty with rubbish in the street so",
+    "there were loads of rats."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the rubbish in the streets to the number of rats.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Leave: Catherine of Aragon",
+    "Marry: Anne Boleyn",
+    "Why: Catherine had not had a boy and he",
+    "needed a male heir."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both women and explained the need for a male heir.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Event: Henry closing the monasteries",
+    "Year: 1536",
+    "Reason: the monks were loyal to the Pope and",
+    "not to him."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the event, the year and a clear reason about loyalty.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The push was jobs in the new factories. The",
+    "pull was farm machines taking jobs. Disease",
+    "spread because towns were overcrowded."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a clear reason why disease spread in the towns.",
+   "what_changed": "Your two factors are under each other's labels.",
+   "hint": "Does a push factor make someone want to leave a place, or draw them towards a new one?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "In 1914 Franz Ferdinand got shot in the city",
+    "of Sarajevo. Before that there was already an",
+    "arms race and countries fighting over empires.",
+    "Austria-Hungary said Serbia was to blame and",
+    "declared war. Russia backed Serbia and",
+    "Germany backed Austria because they had",
+    "promised support, so it spread."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "F1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used named countries to show how promises of support spread the war.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key people, events and reasons, and you set them out clearly.",
+  "work_on": "Check what terms such as push and pull mean before you match your ideas to them.",
+  "pattern": null
+ }
+}

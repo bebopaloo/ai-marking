@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "a) 45",
+    "b) 2",
+    "c) the electric circuits in it can only be in 2 states",
+    "which are on and off"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained binary using the two states of the circuits.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "10",
+    "4",
+    "range(1, 5) does not include the 5, it only goes 1 2 3 4."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the range rule and listed the values the loop goes through.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The first one is 23 (the middle) and the next is 9. The",
+    "list needs to be sorted so comparing with the middle",
+    "tells you which side to look."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that comparing with the middle tells you which side to search.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "When you save it goes to storage and that stays even",
+    "with no power. The lost line was still in the RAM and",
+    "RAM forgets everything when turned off. It could be on",
+    "a memory stick."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why storage keeps the work and RAM does not.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "LAN is local so its only a small place. WAN is wide so it",
+    "goes over a whole country. Schools use it so you can",
+    "log in on any computer and get your work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the meaning of each name to explain its size, and gave a useful reason for a school network.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "phishing. bad grammar and a strange link. report it and",
+    "dont click on it. they want to sign in as Jo and steal",
+    "Jo's data"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "A4",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part of the question in a few precise words.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You answered every part of each question and explained your reasons accurately.",
+  "work_on": "Take a little more time over your handwriting so that each letter and number is easy to read.",
+  "pattern": null
+ }
+}

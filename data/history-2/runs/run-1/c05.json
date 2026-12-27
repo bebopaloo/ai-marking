@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "it was king john. he kept locking people",
+    "up when they hadnt had a proper trial",
+    "so the barons had enough. after this he",
+    "couldnt just do whatever he wanted,",
+    "the rules counted for him too"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear, detailed reason for why the barons were angry.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "They were angry because it was not",
+    "fair on them. The leader was Wat Tyler",
+    "and they marched all the way to London."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named the leader of the rebels correctly.",
+   "what_changed": "You said the tax was not fair, but not what made it unfair. One of the people the question asks you to name is also missing.",
+   "hint": "What was it about the way the tax was charged that upset people, and who met the rebels?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It was 1588",
+    "the spanish paniced and scatered when",
+    "they saw the fire ships comming. this",
+    "broke there cresent shape so they",
+    "coudnt protect eachother"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked what the Spanish ships did to why it put them in danger.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Kings side = Royalists",
+    "Parliment side = Roundheds",
+    "they argued becuase Charles thought",
+    "God gave him the right to rule and he",
+    "didnt need to lisen to them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both sides and explained what Charles believed about his right to rule.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "1807 stopped that kind of thing with",
+    "ships and 1833 ended slavery.",
+    "Resistance by enslaved people helped as",
+    "well."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You said clearly what the 1833 Act ended.",
+   "what_changed": "For 1807 you used 'that kind of thing' instead of the exact words. You also said resistance helped, but not how.",
+   "hint": "What exactly were the ships being used for, and what did resistance make people in Britain see or worry about?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "suffragists were peaceful,",
+    "suffragettes smashed windows. 1918",
+    "women over 30. 1928. because of womens",
+    "war work which showed they could do",
+    "mens jobs"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part of the question and explained what war work showed.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know key people, dates and events, and you often explain why they mattered.",
+  "work_on": "Use exact words instead of general ones, and say how or why when the question asks for it.",
+  "pattern": null
+ }
+}

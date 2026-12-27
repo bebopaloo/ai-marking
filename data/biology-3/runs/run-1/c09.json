@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Red blood cells carry the oxygen (they have",
+    "no nucleus). The water one is a root hair",
+    "cell and the hair makes its surface area",
+    "larger so water can get in quicker."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the shape of the cell in the soil to how water gets in.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The stuff moves into the raisin by",
+    "diffusion. This is because the water",
+    "concentration is higher outside than in it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You compared the water concentration outside and inside to give your reason.",
+   "what_changed": "Your first line does not say exactly what is moving, and the process named is not the precise one for this case.",
+   "hint": "What exactly is moving into the raisin, and what is the special name for the movement of that substance through a membrane?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Hight is continous and blood group is",
+    "discontinus. This is becuase you can be any",
+    "hight, like 151.3 cm, it dosent jump."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your example of an exact measurement supports your reason well.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "If the real one gets in, antibodies get made",
+    "much quicker and more of them. That is",
+    "because of memory cells left from the jab.",
+    "The jab had antigens from the virus in it.",
+    "Some jabs need a booster."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what is in the jab and why the body responds faster later.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "oestrogen, testosterone, in the blood"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both hormones and said how they travel.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "First the grass does photosythesis and",
+    "takes carbon dioxide out the air and turns",
+    "it into suger. Then a rabit eats the grass.",
+    "The rabit does respiraton so carbon dioxide",
+    "goes back. When it dies fungi and bacteria",
+    "rot it and they respire aswell which lets out",
+    "more carbon dioxide."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    },
+    {
+     "code": "F1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You followed the carbon step by step and named the processes along the way.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain vaccines, variation and the carbon cycle clearly and in detail.",
+  "work_on": "Practise using the exact words for what is moving and for the process that moves it.",
+  "pattern": null
+ }
+}

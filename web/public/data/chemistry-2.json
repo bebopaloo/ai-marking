@@ -1,0 +1,4665 @@
+{
+ "assignment": {
+  "id": "ten-chemistry-2",
+  "title": "Homework 2: Atoms, Groups, Burning, Energy, Acids and Air",
+  "class_name": "9T Chemistry",
+  "teacher": "Dr Amin",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Element or compound",
+    "text": "Water is made from hydrogen and oxygen. Is water an element or a compound? Give a reason. Then say how many atoms are in one molecule of water.",
+    "topic": "atoms, elements and compounds",
+    "marks": 3,
+    "answer": "Compound, because two different elements are chemically joined. A molecule has 3 atoms.",
+    "worked": [
+     "Water contains hydrogen and oxygen.",
+     "They are different elements that are chemically bonded, so water is a compound.",
+     "One molecule has two hydrogen atoms and one oxygen atom: 3 atoms."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says water is a compound."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: it has two (or more) different elements or types of atom that are chemically joined or bonded. 'Joined' or 'bonded' is needed. 'Mixed', 'made of two things' or only 'it has hydrogen and oxygen in it' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "3 atoms (three)."
+     }
+    ],
+    "practice": {
+     "text": "How many atoms are in one molecule of carbon dioxide?",
+     "accepted": [
+      "3",
+      "three"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Group 1 and 7",
+    "text": "Lithium, sodium and potassium are in Group 1. Which of these three is the most reactive? Then say what happens to reactivity as you go down Group 7.",
+    "topic": "the periodic table groups",
+    "marks": 2,
+    "answer": "Potassium. In Group 7 reactivity decreases going down.",
+    "worked": [
+     "Group 1 gets more reactive going down, so potassium is the most reactive.",
+     "Group 7 gets less reactive going down."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Potassium (K). 'The bottom one' without the name is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Reactivity in Group 7 decreases / gets less reactive going down. 'It changes' or 'it is different' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which is more reactive, fluorine or iodine?",
+     "accepted": [
+      "fluorine"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Burning methane",
+    "text": "Methane burns completely in oxygen. Name the two products. Then explain why burning methane with too little oxygen is dangerous.",
+    "topic": "combustion",
+    "marks": 3,
+    "answer": "Carbon dioxide and water. With too little oxygen, carbon monoxide forms, which is toxic.",
+    "worked": [
+     "Complete combustion of methane gives carbon dioxide and water.",
+     "With too little oxygen, incomplete combustion makes carbon monoxide.",
+     "Carbon monoxide is toxic: it stops blood carrying oxygen."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Both products: carbon dioxide and water (water vapour or steam is fine). Both are needed. 'Carbon' or 'carbon oxide' is not carbon dioxide."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "Names carbon monoxide as the gas made. 'A harmful gas', 'fumes', 'carbon' or 'carbon dioxide' is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Says why that gas is dangerous: it is toxic or poisonous, or it stops blood carrying oxygen. Earned if said about carbon monoxide or about the gas made with too little oxygen, even if unnamed. 'Harmful', 'bad' or 'dangerous' alone is not enough. Not earned if said only about carbon dioxide or soot. Not earned if the pupil names carbon dioxide as the gas made with too little oxygen and calls that poisonous."
+     }
+    ],
+    "practice": {
+     "text": "Name the toxic gas made by incomplete combustion.",
+     "accepted": [
+      "carbon monoxide"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Temperature changes",
+    "text": "Ali mixes two solutions. The temperature goes from 21 °C to 15 °C. Is the reaction exothermic or endothermic? Give a reason. Then work out the temperature change.",
+    "topic": "exothermic and endothermic changes",
+    "marks": 3,
+    "answer": "Endothermic, because energy is taken in from the surroundings (the temperature falls). The change is a decrease of 6 °C.",
+    "worked": [
+     "The temperature falls.",
+     "So energy is taken in from the surroundings: endothermic.",
+     "21 - 15 = 6 °C."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Endothermic."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: the temperature went down (fell, got colder), or energy or heat is taken in from the surroundings. 'The temperature changed' is not enough. 'Heat is given out' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "6 (°C), with or without a minus sign or the word decrease. The unit is not needed. A stated wrong unit does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "A reaction goes from 18 °C to 25 °C. Is it exothermic or endothermic?",
+     "accepted": [
+      "exothermic"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Acid plus alkali",
+    "text": "Hydrochloric acid reacts with sodium hydroxide. Name the salt made. Then say what happens to the pH of the acid as the alkali is added, and explain why.",
+    "topic": "neutralisation",
+    "marks": 3,
+    "answer": "Sodium chloride. The pH goes up towards 7 because the alkali neutralises the acid (hydroxide ions react with hydrogen ions to make water).",
+    "worked": [
+     "The salt is sodium chloride.",
+     "The pH rises.",
+     "The alkali neutralises the acid: hydrogen ions and hydroxide ions make water."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Sodium chloride. 'Salt', 'sodium chlorine' or 'sodium hydrochloride' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "The pH goes up, increases or rises (towards or to 7, or beyond). 'It changes' or 'becomes neutral' with no direction is not enough, unless it says the pH goes to 7 (from acid, that is a rise)."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Reason: the alkali neutralises (cancels out) the acid, or hydroxide ions react with hydrogen ions to make water. 'Because you add alkali' or 'they react' is not enough. 'The acid neutralises the alkali' with a falling pH does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the pH of a neutral solution?",
+     "accepted": [
+      "7",
+      "seven"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Changing atmosphere",
+    "text": "The early atmosphere was mostly carbon dioxide, with little or no oxygen. Explain how oxygen increased and give two ways carbon dioxide decreased. Then name the most common gas in the air today and give its percentage.",
+    "topic": "the Earth's atmosphere",
+    "marks": 6,
+    "answer": "Algae and plants photosynthesised, releasing oxygen. Carbon dioxide was used in photosynthesis, dissolved in the oceans, and was locked in rocks and fossil fuels. Nitrogen is the most common gas, about 78%.",
+    "worked": [
+     "Algae and later plants appeared.",
+     "They photosynthesised and released oxygen.",
+     "Photosynthesis used up carbon dioxide.",
+     "Carbon dioxide also dissolved in the oceans and became locked in sedimentary rocks and fossil fuels.",
+     "Nitrogen is now the most common gas.",
+     "It is about 78% of the air."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Names algae, plants or (cyano)bacteria as the source of the oxygen. 'Trees' is fine. 'Living things' or 'organisms' is not enough."
+     },
+     {
+      "code": "R1",
+      "marks": 1,
+      "text": "Says they made or released oxygen by photosynthesis. The word photosynthesis, or taking in carbon dioxide with light to give out oxygen, is needed. 'Plants breathe out oxygen' or 'respiration' is not enough."
+     },
+     {
+      "code": "B2",
+      "marks": 1,
+      "text": "One way carbon dioxide decreased: used in photosynthesis; dissolved in oceans; locked in sedimentary rocks, carbonates, limestone or shells; locked in fossil fuels. 'It went into the ground' or 'it left' is not enough. Saying plants took in carbon dioxide counts."
+     },
+     {
+      "code": "B3",
+      "marks": 1,
+      "text": "A second, different way from the same list. Rocks, limestone and shells count as one way. Coal, oil and gas count as one way."
+     },
+     {
+      "code": "B4",
+      "marks": 1,
+      "text": "Nitrogen."
+     },
+     {
+      "code": "B5",
+      "marks": 1,
+      "text": "About 78% (accept 77 to 80, or 'about four fifths'). Earned only if given as the percentage of nitrogen, or of the gas the pupil names as most common when that gas is nitrogen. 78% given to another gas does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the percentage of oxygen in air today, to the nearest whole number?",
+     "accepted": [
+      "21",
+      "21%"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "You gave clear reasons, for example about bonding, the gas that harms your blood and neutralising an acid.",
+    "work_on": "Practise the names of the gases in the air today, and check whether each one is an element or a compound.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "You gave detailed reasons, for example about chemical bonds, red blood cells and heat being taken in.",
+    "work_on": "Practise how reactivity changes in different groups, and explain how something happens as well as what caused it.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "You give full reasons about compounds and explain how the atmosphere changed very clearly.",
+    "work_on": "Practise which way energy moves when the temperature changes, and try every question, including the one on acids and alkalis.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You know your compounds, combustion, neutralisation and how the atmosphere changed.",
+    "work_on": "Name the exact thing you mean in a reason, check your subtractions, and check that you answered every part.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You know combustion, neutralisation and how the atmosphere changed, and you explain them clearly.",
+    "work_on": "In reasons about substances, use the exact science words in place of everyday words such as \"things\".",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You gave detailed reasons about chemical bonds, carbon monoxide and heat being taken in.",
+    "work_on": "Practise the reactivity trends in the two groups, and check long questions so that you answer every part.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You gave detailed explanations, especially about the ions in neutralisation and how the atmosphere changed.",
+    "work_on": "Practise describing which way energy moves in reactions, and check your totals when you count atoms.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "You answered every part and often explained why, especially for energy changes, acids and the air.",
+    "work_on": "Practise writing full sentences with scientific words, such as naming pH and reactivity, so your meaning is very clear.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You gave clear reasons about bonding, temperature, neutralisation and the changing atmosphere.",
+    "work_on": "Practise what is made when a fuel burns in plenty of oxygen.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You explain combustion, energy changes and the atmosphere in clear detail.",
+    "work_on": "Practise how compounds differ from mixtures, and keep track of which solution is added to which in neutralisation.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You explain neutralisation, energy changes and reactivity trends clearly.",
+    "work_on": "Practise how compounds differ from mixtures and where the oxygen in the air came from. Check that you answer every part.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You know combustion, neutralisation and how the atmosphere changed, and you give good detail.",
+    "work_on": "Check that you answer every part, and practise linking a temperature change to the way energy moves.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "There are three atoms in it (2",
+    "hydrogen and 1 oxygen). Water is a",
+    "compound not an element because two",
+    "different elements have bonded. Water",
+    "is also a liquid at room temp."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained your choice by saying that different elements have bonded.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3283,
+     "w": 0.5277,
+     "h": 0.0863
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4672,
+     "w": 0.6286,
+     "h": 0.1088
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6004,
+     "w": 0.6732,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7355,
+     "w": 0.6884,
+     "h": 0.0901
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8762,
+     "w": 0.5357,
+     "h": 0.1051
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Potasium is the most reactiv. In group",
+    "7 they get less reactve as you go",
+    "down."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered both parts in clear sentences and kept the two groups separate.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4286,
+     "w": 0.6616,
+     "h": 0.1211
+    },
+    {
+     "x": 0.0661,
+     "y": 0.6005,
+     "w": 0.5839,
+     "h": 0.1356
+    },
+    {
+     "x": 0.1027,
+     "y": 0.7893,
+     "w": 0.0938,
+     "h": 0.0969
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you get steam and carbon dioxide",
+    "when its starved of air a different",
+    "gas comes off called carbon monoxide,",
+    "it can kill you because it takes the",
+    "place of oxygen in your blood"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what the dangerous gas does in your blood.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.3396,
+     "w": 0.6152,
+     "h": 0.0957
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4522,
+     "w": 0.6045,
+     "h": 0.0957
+    },
+    {
+     "x": 0.075,
+     "y": 0.6023,
+     "w": 0.7179,
+     "h": 0.1069
+    },
+    {
+     "x": 0.083,
+     "y": 0.7317,
+     "w": 0.6054,
+     "h": 0.1069
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8762,
+     "w": 0.5482,
+     "h": 0.1051
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "endo, gets colder. 6"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the change in temperature as your reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.4089,
+     "w": 0.3393,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "sodium chloride. pH goes up as the",
+    "alkali neutralises the acid"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the word neutralises to explain the change in pH.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.4089,
+     "w": 0.5982,
+     "h": 0.1262
+    },
+    {
+     "x": 0.1009,
+     "y": 0.5794,
+     "w": 0.4696,
+     "h": 0.1075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "Plants made oxygen by photosynthesis.",
+    "The CO2 was used by the plants and",
+    "some dissolved into the sea. Now the",
+    "main gas is nitrogen oxide, 78%."
+   ],
+   "theme": "idea",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You explained where the oxygen came from and gave two ways the carbon dioxide went down.",
+    "what_changed": "The last part, where you name the main gas in the air today, is where it went wrong.",
+    "hint": "What does the word oxide tell you a substance contains, and does that fit the gas you meant?"
+   },
+   "crop": "chemistry-2/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3408,
+     "w": 0.6589,
+     "h": 0.0884
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4678,
+     "w": 0.6455,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5707,
+     "w": 0.6491,
+     "h": 0.0804
+    },
+    {
+     "x": 0.1,
+     "y": 0.7026,
+     "w": 0.5518,
+     "h": 0.0868
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "compound",
+    "you've got 2 kinds of atom stuck to each",
+    "other by chemical bonds so it isnt just one",
+    "element",
+    "2 H and 1 O so thats three altogether"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the different atoms are held together by chemical bonds.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.3438,
+     "w": 0.1777,
+     "h": 0.1113
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4746,
+     "w": 0.6946,
+     "h": 0.1074
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6113,
+     "w": 0.6929,
+     "h": 0.1367
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7422,
+     "w": 0.125,
+     "h": 0.0879
+    },
+    {
+     "x": 0.0679,
+     "y": 0.877,
+     "w": 0.6179,
+     "h": 0.1016
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Potassium.",
+    "Reactivity in group 7 increases as you go",
+    "down, the same as group 1 because the",
+    "atoms get bigger."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the correct metal from the three in Group 1.",
+    "what_changed": "The thinking changed when you treated Group 7 as following the same pattern as Group 1.",
+    "hint": "What does an atom in Group 7 need to do when it reacts, and how might a bigger size affect that?"
+   },
+   "crop": "chemistry-2/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3736,
+     "w": 0.1714,
+     "h": 0.1187
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5473,
+     "w": 0.7161,
+     "h": 0.1363
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7011,
+     "w": 0.6893,
+     "h": 0.1429
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8747,
+     "w": 0.2741,
+     "h": 0.1121
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is dangerous because carbon monoxide",
+    "gets made, it stops your red blood cells",
+    "carrying oxygen and you cant even smell",
+    "it. The two products of complete burning",
+    "are water vapour and carbon dioxide."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what the gas does to your red blood cells.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3398,
+     "w": 0.6893,
+     "h": 0.1074
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4492,
+     "w": 0.6723,
+     "h": 0.127
+    },
+    {
+     "x": 0.0839,
+     "y": 0.625,
+     "w": 0.6795,
+     "h": 0.0977
+    },
+    {
+     "x": 0.0768,
+     "y": 0.7461,
+     "w": 0.7027,
+     "h": 0.125
+    },
+    {
+     "x": 0.0964,
+     "y": 0.8711,
+     "w": 0.633,
+     "h": 0.1094
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The change is -6 °C. This is an",
+    "endothermic reaction as heat energy is",
+    "taken in from the surroundings, like in a",
+    "sports ice pack."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason about heat energy and added a good everyday example.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3785,
+     "w": 0.5259,
+     "h": 0.1729
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5397,
+     "w": 0.6866,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6776,
+     "w": 0.6884,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8551,
+     "w": 0.2652,
+     "h": 0.1215
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sodium cloride",
+    "The ph increses becuase the alkali is",
+    "nutralising the acid."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the change in pH to what the alkali does to the acid.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.3925,
+     "w": 0.2437,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5537,
+     "w": 0.6366,
+     "h": 0.1589
+    },
+    {
+     "x": 0.0884,
+     "y": 0.764,
+     "w": 0.3366,
+     "h": 0.1098
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    },
+    {
+     "code": "B4",
+     "line": 4
+    },
+    {
+     "code": "B5",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The oxygen went up because of algae and",
+    "plants. Carbon dioxide went down as it",
+    "dissolved in the oceans and was locked",
+    "into rocks. Nitrogen is most common, 78%."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two different ways that carbon dioxide went down.",
+    "what_changed": "You said which living things were behind the rise in oxygen, but not how they caused it.",
+    "hint": "What process were the algae and plants carrying out that changed the gases around them?"
+   },
+   "crop": "chemistry-2/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3505,
+     "w": 0.7152,
+     "h": 0.0981
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4598,
+     "w": 0.6491,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5772,
+     "w": 0.6955,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0705,
+     "y": 0.7058,
+     "w": 0.6804,
+     "h": 0.0916
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Its a compund becuase the hydrogen and",
+    "oxygen atoms are chemicaly joined and",
+    "they are diffrent elements.",
+    "3 atoms"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your reason says both that the elements are different and that they are chemically joined.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3753,
+     "w": 0.6304,
+     "h": 0.1014
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5355,
+     "w": 0.5902,
+     "h": 0.0872
+    },
+    {
+     "x": 0.075,
+     "y": 0.6775,
+     "w": 0.4304,
+     "h": 0.0913
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8276,
+     "w": 0.1223,
+     "h": 0.069
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In group 7 it is the opposite to group 1, so",
+    "they get weaker at reacting lower down.",
+    "Potassium is the most reactive one out of",
+    "the three, it fizzes and has a lilac flame."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared Group 7 with Group 1 and added what you see when potassium reacts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3712,
+     "w": 0.6446,
+     "h": 0.1055
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5294,
+     "w": 0.6304,
+     "h": 0.0913
+    },
+    {
+     "x": 0.1,
+     "y": 0.6734,
+     "w": 0.65,
+     "h": 0.0892
+    },
+    {
+     "x": 0.0741,
+     "y": 0.8316,
+     "w": 0.6312,
+     "h": 0.0811
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "carbon dioxide and warter",
+    "if there isnt enuff oxygen you get carbon",
+    "monoxid and thats toxic"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the products and said why the gas from too little oxygen is a danger.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.3793,
+     "w": 0.4161,
+     "h": 0.0791
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5254,
+     "w": 0.6643,
+     "h": 0.0994
+    },
+    {
+     "x": 0.067,
+     "y": 0.6775,
+     "w": 0.3759,
+     "h": 0.0811
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Endothermic because the reaction gives",
+    "out its heat so there is less left in it. 6 °C"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You chose the right type of reaction and found the temperature change with its unit.",
+    "what_changed": "Your reason has the heat moving the wrong way for the type of reaction you named.",
+    "hint": "In this kind of reaction, which way does energy move between the reaction and its surroundings?"
+   },
+   "crop": "chemistry-2/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.4322,
+     "w": 0.6009,
+     "h": 0.1192
+    },
+    {
+     "x": 0.0893,
+     "y": 0.6145,
+     "w": 0.6536,
+     "h": 0.0958
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Which parts of the names of the acid and the alkali might end up in the name of the salt?"
+   },
+   "crop": "chemistry-2/crops/c03-q5.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 5
+    },
+    {
+     "code": "B4",
+     "line": 6
+    },
+    {
+     "code": "B5",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "tiny green algae in the sea used sunlight",
+    "and carbon dioxide to make food and let",
+    "out oxygen",
+    "the CO2 dropped because of that using it",
+    "up, and loads of it soaked into the oceans",
+    "now air is nearly four fifths nitrogen"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained in your own words how algae changed the air, and answered every part.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c03-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3633,
+     "w": 0.6562,
+     "h": 0.0836
+    },
+    {
+     "x": 0.083,
+     "y": 0.4711,
+     "w": 0.6295,
+     "h": 0.074
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5868,
+     "w": 0.1696,
+     "h": 0.0643
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6865,
+     "w": 0.6857,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8023,
+     "w": 0.658,
+     "h": 0.0675
+    },
+    {
+     "x": 0.1027,
+     "y": 0.91,
+     "w": 0.558,
+     "h": 0.0804
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "compound, diff elements bonded together. 3"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked your reason to the elements being bonded together.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.3353,
+     "w": 0.6661,
+     "h": 0.1124
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "potassium. 7 goes down"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered both parts of the question.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.1,
+     "y": 0.3758,
+     "w": 0.3321,
+     "h": 0.1208
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "CO2 and water. makes carbon monoxide",
+    "which is poisonous"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the products and said why the gas made with too little oxygen is a danger.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.3198,
+     "w": 0.558,
+     "h": 0.1027
+    },
+    {
+     "x": 0.075,
+     "y": 0.5,
+     "w": 0.267,
+     "h": 0.0969
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "endo because something went down in the",
+    "beaker.",
+    "21 - 15 = 5"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You chose the right type of reaction and showed your subtraction.",
+    "what_changed": "Your reason says \"something\" instead of naming what you measured. The result of your subtraction also needs a check.",
+    "hint": "What exactly did Ali measure in the beaker?"
+   },
+   "crop": "chemistry-2/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4019,
+     "w": 0.5866,
+     "h": 0.1121
+    },
+    {
+     "x": 0.0759,
+     "y": 0.6028,
+     "w": 0.1036,
+     "h": 0.0818
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7593,
+     "w": 0.1705,
+     "h": 0.1075
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you make sodium chloride",
+    "the number gets bigger, the alkali cancels",
+    "out the acid bit by bit so its less and less",
+    "acidic"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that the alkali cancels out the acid bit by bit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.4089,
+     "w": 0.3643,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5491,
+     "w": 0.6357,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7033,
+     "w": 0.6161,
+     "h": 0.1098
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8645,
+     "w": 0.0795,
+     "h": 0.0911
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    },
+    {
+     "code": "B4",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "plants photosynthesise and make oxygen.",
+    "CO2 dissolved in the oceans and was",
+    "trapped in limestone. The most common gas",
+    "is nitrogen."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained where the oxygen came from and gave two different ways carbon dioxide decreased.",
+    "what_changed": "One part of the last sentence of the question is not answered.",
+    "hint": "Have you given everything the question asks for about the most common gas?"
+   },
+   "crop": "chemistry-2/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.3424,
+     "w": 0.5759,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0714,
+     "y": 0.4743,
+     "w": 0.525,
+     "h": 0.0627
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5868,
+     "w": 0.6259,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0661,
+     "y": 0.709,
+     "w": 0.1616,
+     "h": 0.082
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "compound becuase it has two things in",
+    "it that go together",
+    "3 atoms"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You chose the type of substance and counted the atoms.",
+    "what_changed": "Your reason uses \"things\" and \"go together\" instead of the exact science words.",
+    "hint": "What kind of things are in water, and how are they held together?"
+   },
+   "crop": "chemistry-2/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3753,
+     "w": 0.6786,
+     "h": 0.1278
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5233,
+     "w": 0.3366,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0634,
+     "y": 0.6673,
+     "w": 0.142,
+     "h": 0.0832
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Potasium is the most reactiv. In group",
+    "7 they get less reactve as you go",
+    "down."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered both parts clearly, for Group 1 and for Group 7.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.4289,
+     "w": 0.6696,
+     "h": 0.1282
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5874,
+     "w": 0.6179,
+     "h": 0.1375
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7716,
+     "w": 0.0929,
+     "h": 0.0862
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you get steam and carbon dioxide",
+    "when its starved of air a different gas",
+    "comes off called carbon monoxide, it",
+    "can kill you because it takes the place",
+    "of oxygen in your blood"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what the gas does in your blood, which shows why it is dangerous.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.325,
+     "w": 0.6045,
+     "h": 0.0898
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4506,
+     "w": 0.7321,
+     "h": 0.1131
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5961,
+     "w": 0.6687,
+     "h": 0.1023
+    },
+    {
+     "x": 0.075,
+     "y": 0.7199,
+     "w": 0.7259,
+     "h": 0.1113
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8546,
+     "w": 0.4161,
+     "h": 0.0987
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "endo, gets colder. 6"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the change in temperature as your reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.4276,
+     "w": 0.3607,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "sodium chloride. pH goes up as the",
+    "alkali neutralises the acid"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the salt and linked the change in pH to neutralisation.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.4229,
+     "w": 0.6214,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5864,
+     "w": 0.4777,
+     "h": 0.1098
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    },
+    {
+     "code": "B4",
+     "line": 3
+    },
+    {
+     "code": "B5",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "algae did photosynthesis so made",
+    "oxygen. CO2 used in photosynthesis and",
+    "dissolved in sea. nitrogen 78%"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every part of the question in a short, clear answer.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3585,
+     "w": 0.5884,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4678,
+     "w": 0.7116,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5965,
+     "w": 0.55,
+     "h": 0.0836
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "compound",
+    "you've got 2 kinds of atom stuck to",
+    "each other by chemical bonds so it isnt",
+    "just one element",
+    "2 H and 1 O so thats three altogether"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the different atoms are held together by chemical bonds.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3718,
+     "w": 0.1688,
+     "h": 0.0924
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4958,
+     "w": 0.6464,
+     "h": 0.1155
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6092,
+     "w": 0.6902,
+     "h": 0.1282
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7437,
+     "w": 0.2848,
+     "h": 0.1092
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8655,
+     "w": 0.6571,
+     "h": 0.1218
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Lithium, sodium, potassium: the most",
+    "reactive is potassium.",
+    "For group 7 it goes more reactive down",
+    "the group, and group 1 is the one that",
+    "goes less reactive."
+   ],
+   "theme": "swap",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You chose the correct metal from the three in Group 1.",
+    "what_changed": "The trends for the two groups are where the thinking went wrong.",
+    "hint": "Which of your two group trends agrees with your choice of the most reactive metal?"
+   },
+   "crop": "chemistry-2/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.355,
+     "w": 0.6518,
+     "h": 0.1092
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4916,
+     "w": 0.3768,
+     "h": 0.1071
+    },
+    {
+     "x": 0.0938,
+     "y": 0.6218,
+     "w": 0.6714,
+     "h": 0.0987
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7437,
+     "w": 0.6813,
+     "h": 0.1155
+    },
+    {
+     "x": 0.0696,
+     "y": 0.8761,
+     "w": 0.3187,
+     "h": 0.105
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is dangerous because carbon monoxide",
+    "gets made, it stops your red blood cells",
+    "carrying oxygen and you cant even smell",
+    "it. The two products of complete",
+    "burning are water vapour and carbon",
+    "dioxide."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what the gas does to your red blood cells.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3283,
+     "w": 0.6884,
+     "h": 0.0835
+    },
+    {
+     "x": 0.0866,
+     "y": 0.4326,
+     "w": 0.7188,
+     "h": 0.1006
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5617,
+     "w": 0.7045,
+     "h": 0.0911
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6603,
+     "w": 0.5696,
+     "h": 0.0987
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7704,
+     "w": 0.6321,
+     "h": 0.1044
+    },
+    {
+     "x": 0.0946,
+     "y": 0.9051,
+     "w": 0.1232,
+     "h": 0.0607
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The change is -6 °C. This is an",
+    "endothermic reaction as heat energy is",
+    "taken in from the surroundings, like in a",
+    "sports ice pack."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason about heat energy and added a good everyday example.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3925,
+     "w": 0.5661,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5607,
+     "w": 0.7304,
+     "h": 0.1729
+    },
+    {
+     "x": 0.0732,
+     "y": 0.6916,
+     "w": 0.7652,
+     "h": 0.1519
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8458,
+     "w": 0.2955,
+     "h": 0.1402
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sodium cloride",
+    "The ph increses becuase the alkali is",
+    "nutralising the acid."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the change in pH to what the alkali does to the acid.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4089,
+     "w": 0.267,
+     "h": 0.1098
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5935,
+     "w": 0.6687,
+     "h": 0.1285
+    },
+    {
+     "x": 0.075,
+     "y": 0.7593,
+     "w": 0.3804,
+     "h": 0.1262
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "B4"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B4",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Plants breathed out oxygen.",
+    "Carbon dioxide dissolved in the sea.",
+    "The most common gas is nitrogen."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You named the most common gas in the air today.",
+    "what_changed": "The way you describe plants giving out oxygen is where the thinking went wrong, and some parts of the question are still missing.",
+    "hint": "What is the name of the process plants use to make food, and have you given everything the question asks for?"
+   },
+   "crop": "chemistry-2/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1,
+     "y": 0.3505,
+     "w": 0.5196,
+     "h": 0.0981
+    },
+    {
+     "x": 0.0661,
+     "y": 0.4711,
+     "w": 0.6464,
+     "h": 0.0707
+    },
+    {
+     "x": 0.0777,
+     "y": 0.5884,
+     "w": 0.5911,
+     "h": 0.1045
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "compound because hydrogen and",
+    "oxygen are two different elements",
+    "bonded together.",
+    "It has 2 hydrogen and 1 oxygen so that",
+    "is 4 atoms"
+   ],
+   "theme": "slip",
+   "error_line": 5,
+   "feedback": {
+    "went_well": "You gave a clear reason about two different elements being bonded together.",
+    "what_changed": "The total changed from what your own list of atoms shows.",
+    "hint": "If you draw each atom in your list and count them one at a time, what do you find?"
+   },
+   "crop": "chemistry-2/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3535,
+     "w": 0.6018,
+     "h": 0.0996
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4922,
+     "w": 0.6125,
+     "h": 0.0879
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6191,
+     "w": 0.3071,
+     "h": 0.0879
+    },
+    {
+     "x": 0.0866,
+     "y": 0.748,
+     "w": 0.7241,
+     "h": 0.1191
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8848,
+     "w": 0.2,
+     "h": 0.0781
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In group 7 it is the opposite to group",
+    "1, so they get weaker at reacting lower",
+    "down. Potassium is the most reactive",
+    "one out of the three, it fizzes and has",
+    "a lilac flame."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared Group 7 with Group 1 and said clearly what happens lower down.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3438,
+     "w": 0.7152,
+     "h": 0.1172
+    },
+    {
+     "x": 0.0875,
+     "y": 0.4785,
+     "w": 0.75,
+     "h": 0.1387
+    },
+    {
+     "x": 0.083,
+     "y": 0.6133,
+     "w": 0.6982,
+     "h": 0.084
+    },
+    {
+     "x": 0.0821,
+     "y": 0.7441,
+     "w": 0.7259,
+     "h": 0.0879
+    },
+    {
+     "x": 0.1027,
+     "y": 0.8906,
+     "w": 0.2393,
+     "h": 0.0723
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "carbon dioxide and warter",
+    "if there isnt enuff oxygen you get",
+    "carbon monoxid and thats toxic"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the gas made with too little oxygen and said why it matters.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.4,
+     "w": 0.4902,
+     "h": 0.0879
+    },
+    {
+     "x": 0.067,
+     "y": 0.5538,
+     "w": 0.6616,
+     "h": 0.1253
+    },
+    {
+     "x": 0.1,
+     "y": 0.7319,
+     "w": 0.5902,
+     "h": 0.0901
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Endothermic because the reaction gives",
+    "out its heat so there is less left in it.",
+    "6 °C"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You chose the type of reaction and gave the temperature change with its unit.",
+    "what_changed": "The reason describes which way the heat moves, and this is where the thinking went wrong.",
+    "hint": "In this type of reaction, where does the energy start and where does it end up?"
+   },
+   "crop": "chemistry-2/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4386,
+     "w": 0.7384,
+     "h": 0.1542
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6193,
+     "w": 0.7009,
+     "h": 0.094
+    },
+    {
+     "x": 0.0938,
+     "y": 0.788,
+     "w": 0.0714,
+     "h": 0.094
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The pH starts low like 1 and climbs to",
+    "7. This is because the OH ions join",
+    "with the H ions and make water. The",
+    "salt is sodium chloride which is table",
+    "salt."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the change using what happens to the ions.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3693,
+     "w": 0.6509,
+     "h": 0.108
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4903,
+     "w": 0.6295,
+     "h": 0.1317
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6328,
+     "w": 0.6134,
+     "h": 0.095
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7603,
+     "w": 0.6214,
+     "h": 0.0907
+    },
+    {
+     "x": 0.0634,
+     "y": 0.8877,
+     "w": 0.0768,
+     "h": 0.0734
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 5
+    },
+    {
+     "code": "B4",
+     "line": 7
+    },
+    {
+     "code": "B5",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "tiny green algae in the sea used",
+    "sunlight and carbon dioxide to make",
+    "food and let out oxygen",
+    "the CO2 dropped because of that",
+    "using it up, and loads of it soaked",
+    "into the oceans",
+    "now air is nearly four fifths nitrogen"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described how algae used sunlight and let out oxygen.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3627,
+     "w": 0.5429,
+     "h": 0.0632
+    },
+    {
+     "x": 0.0848,
+     "y": 0.4542,
+     "w": 0.583,
+     "h": 0.0699
+    },
+    {
+     "x": 0.092,
+     "y": 0.5441,
+     "w": 0.3893,
+     "h": 0.0815
+    },
+    {
+     "x": 0.0795,
+     "y": 0.6339,
+     "w": 0.5518,
+     "h": 0.0715
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7288,
+     "w": 0.5839,
+     "h": 0.0715
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8236,
+     "w": 0.258,
+     "h": 0.0549
+    },
+    {
+     "x": 0.0839,
+     "y": 0.9052,
+     "w": 0.642,
+     "h": 0.0799
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "compound, diff elements bonded together. 3"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked your choice to the elements being bonded together.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.3624,
+     "w": 0.7277,
+     "h": 0.1318
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "potassium. 7 goes down"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered both parts, one for each group.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.4049,
+     "w": 0.408,
+     "h": 0.1186
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "CO2 and water. makes carbon monoxide",
+    "which is poisonous"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the gas and also said why it is a danger.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3488,
+     "w": 0.658,
+     "h": 0.1047
+    },
+    {
+     "x": 0.067,
+     "y": 0.4884,
+     "w": 0.3054,
+     "h": 0.1027
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its endothermic",
+    "the reaction is sucking in heat from around",
+    "it so the thermometer drops",
+    "it dropped by six"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly where the heat goes and why the thermometer reading falls.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.4112,
+     "w": 0.2571,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0955,
+     "y": 0.5631,
+     "w": 0.7196,
+     "h": 0.1402
+    },
+    {
+     "x": 0.075,
+     "y": 0.7173,
+     "w": 0.467,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8435,
+     "w": 0.3036,
+     "h": 0.1425
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you make sodium chloride",
+    "the number gets bigger, the alkali cancels",
+    "out the acid bit by bit so its less and less",
+    "acidic"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the alkali cancels out the acid bit by bit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.4089,
+     "w": 0.4554,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5421,
+     "w": 0.7259,
+     "h": 0.1565
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7126,
+     "w": 0.7741,
+     "h": 0.1355
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8692,
+     "w": 0.1045,
+     "h": 0.0841
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 5
+    },
+    {
+     "code": "B4",
+     "line": 1
+    },
+    {
+     "code": "B5",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Nitrogen is the most common now at about",
+    "80%. Oxygen is only 21%. The oxygen came",
+    "from plants photosynthesising. Carbon",
+    "dioxide got locked up in fossil fuels like",
+    "coal, and also in limestone made from shells.",
+    "Volcanoes had put it there at the start."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave two clearly different places where the carbon dioxide ended up.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3505,
+     "w": 0.6955,
+     "h": 0.0804
+    },
+    {
+     "x": 0.0884,
+     "y": 0.4502,
+     "w": 0.7134,
+     "h": 0.119
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5643,
+     "w": 0.6661,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6833,
+     "w": 0.6902,
+     "h": 0.082
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7926,
+     "w": 0.7741,
+     "h": 0.082
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8971,
+     "w": 0.6991,
+     "h": 0.09
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "There are three atoms in it (2 hydrogen and",
+    "1 oxygen). Water is a compound not an",
+    "element because two different elements",
+    "have bonded. Water is also a liquid at",
+    "room temp."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained your choice by saying that different elements have bonded.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3142,
+     "w": 0.7125,
+     "h": 0.0844
+    },
+    {
+     "x": 0.0884,
+     "y": 0.4434,
+     "w": 0.6429,
+     "h": 0.0934
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5745,
+     "w": 0.6116,
+     "h": 0.0826
+    },
+    {
+     "x": 0.0705,
+     "y": 0.711,
+     "w": 0.6429,
+     "h": 0.0808
+    },
+    {
+     "x": 0.0938,
+     "y": 0.8671,
+     "w": 0.167,
+     "h": 0.0664
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Potasium is the most reactiv. In group 7",
+    "they get less reactve as you go down."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered both parts in clear sentences.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3939,
+     "w": 0.65,
+     "h": 0.1142
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5991,
+     "w": 0.6232,
+     "h": 0.1072
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Carbon dioxide and hydrogen.",
+    "Too little oxygen makes carbon monoxide",
+    "which is toxic."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You named the gas made with too little oxygen and said why it is dangerous.",
+    "what_changed": "The pair of products for complete burning is where it went wrong.",
+    "hint": "When the hydrogen in methane burns, what does it join with, and what does that make?"
+   },
+   "crop": "chemistry-2/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.3692,
+     "w": 0.4848,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5091,
+     "w": 0.6634,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6755,
+     "w": 0.2125,
+     "h": 0.0669
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "endo, gets colder. 6"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the change in temperature as your reason.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4065,
+     "w": 0.3205,
+     "h": 0.1238
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "sodium chloride. pH goes up as the alkali",
+    "neutralises the acid"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the word neutralises to explain the change in pH.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.4065,
+     "w": 0.6741,
+     "h": 0.1145
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5981,
+     "w": 0.317,
+     "h": 0.0841
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 2
+    },
+    {
+     "code": "B4",
+     "line": 3
+    },
+    {
+     "code": "B5",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "algae did photosynthesis so made oxygen.",
+    "CO2 used in photosynthesis and dissolved",
+    "in sea. nitrogen 78%"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the new oxygen to algae and photosynthesis in a short, clear sentence.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3521,
+     "w": 0.6446,
+     "h": 0.0788
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4759,
+     "w": 0.6554,
+     "h": 0.074
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5884,
+     "w": 0.3223,
+     "h": 0.0804
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Water is a compound because the hydrogen and",
+    "oxygen are mixed together. There is 2 hydrogen",
+    "and 1 oxygen so 4 atoms."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the right type of substance and listed the atoms of each element.",
+    "what_changed": "Your reason describes a mixture, which is not how a compound is held. The total at the end also needs a check.",
+    "hint": "What is the difference between substances that are mixed and the elements in a compound?"
+   },
+   "crop": "chemistry-2/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3529,
+     "w": 0.6482,
+     "h": 0.1176
+    },
+    {
+     "x": 0.075,
+     "y": 0.499,
+     "w": 0.6393,
+     "h": 0.1258
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6572,
+     "w": 0.342,
+     "h": 0.1176
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "K",
+    "The halogens at the top react way more than the",
+    "ones at the bottom so reactivity drops"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared the top and bottom of the halogens to explain the trend.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.4266,
+     "w": 0.0134,
+     "h": 0.0839
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5711,
+     "w": 0.6768,
+     "h": 0.1422
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7506,
+     "w": 0.5054,
+     "h": 0.1422
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is dangerous because carbon monoxide gets",
+    "made, it stops your red blood cells carrying oxygen",
+    "and you cant even smell it. The two products of",
+    "complete burning are water vapour and carbon",
+    "dioxide."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what the gas does to your red blood cells.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.2944,
+     "w": 0.6098,
+     "h": 0.1131
+    },
+    {
+     "x": 0.0902,
+     "y": 0.447,
+     "w": 0.7161,
+     "h": 0.1185
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5817,
+     "w": 0.6562,
+     "h": 0.0934
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7199,
+     "w": 0.6027,
+     "h": 0.1257
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8438,
+     "w": 0.0902,
+     "h": 0.0772
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The change is -6 °C. This is an endothermic",
+    "reaction as heat energy is taken in from the",
+    "surroundings, like in a sports ice pack."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained where the heat energy goes and gave a real example.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3995,
+     "w": 0.6107,
+     "h": 0.1379
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6028,
+     "w": 0.5839,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0786,
+     "y": 0.7547,
+     "w": 0.5348,
+     "h": 0.1355
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Sodium chloride. The pH goes down from 14 to 7",
+    "because the acid is neutralising the alkali that is",
+    "added."
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You named the salt correctly and used the idea of neutralising.",
+    "what_changed": "The roles of the two solutions changed places: check which one you start with and which one is added.",
+    "hint": "Which liquid is in the beaker at the start, and what would its pH be then?"
+   },
+   "crop": "chemistry-2/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3995,
+     "w": 0.658,
+     "h": 0.1449
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5981,
+     "w": 0.6348,
+     "h": 0.1449
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7336,
+     "w": 0.0839,
+     "h": 0.1192
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "B3",
+     "line": 4
+    },
+    {
+     "code": "B4",
+     "line": 6
+    },
+    {
+     "code": "B5",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Plants and algea came and they did fotosynthesis",
+    "which gives out oxygen.",
+    "The carbon dioxide went down becuase it disolved",
+    "in the oceans and also got trapped in sedimentry",
+    "rocks.",
+    "The most comon gas is nitrogen, 78 persent."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered every part, with two different ways carbon dioxide went down.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3392,
+     "w": 0.6598,
+     "h": 0.0981
+    },
+    {
+     "x": 0.0768,
+     "y": 0.455,
+     "w": 0.3098,
+     "h": 0.1045
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5707,
+     "w": 0.667,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0741,
+     "y": 0.672,
+     "w": 0.6804,
+     "h": 0.1093
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7781,
+     "w": 0.0759,
+     "h": 0.0756
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8875,
+     "w": 0.6179,
+     "h": 0.0884
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "B1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "Water is a compound because the hydrogen and",
+    "oxygen are mixed together. There is 2",
+    "hydrogen and 1 oxygen so 4 atoms."
+   ],
+   "theme": "idea",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the right type of substance and listed the atoms of each element.",
+    "what_changed": "Your reason describes a mixture, which is not how a compound is held. The total at the end also needs a check.",
+    "hint": "What is the difference between substances that are mixed and the elements in a compound?"
+   },
+   "crop": "chemistry-2/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.3529,
+     "w": 0.7277,
+     "h": 0.1318
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5112,
+     "w": 0.5768,
+     "h": 0.1034
+    },
+    {
+     "x": 0.0714,
+     "y": 0.6633,
+     "w": 0.5196,
+     "h": 0.1034
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "In group 7 it is the opposite to group 1, so",
+    "they get weaker at reacting lower down.",
+    "Potassium is the most reactive one out of the",
+    "three, it fizzes and has a lilac flame."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared Group 7 with Group 1 and added what you see when potassium reacts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3671,
+     "w": 0.6286,
+     "h": 0.0953
+    },
+    {
+     "x": 0.0938,
+     "y": 0.5172,
+     "w": 0.5955,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0634,
+     "y": 0.6613,
+     "w": 0.6955,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0679,
+     "y": 0.8174,
+     "w": 0.5804,
+     "h": 0.0832
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "carbon dioxide and warter",
+    "if there isnt enuff oxygen you get carbon",
+    "monoxid and thats toxic"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the products and said why the gas from too little oxygen is a danger.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3732,
+     "w": 0.3893,
+     "h": 0.073
+    },
+    {
+     "x": 0.0643,
+     "y": 0.5132,
+     "w": 0.642,
+     "h": 0.0933
+    },
+    {
+     "x": 0.067,
+     "y": 0.6673,
+     "w": 0.3491,
+     "h": 0.0811
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Endothermik because the temprature went down.",
+    "21-15 = 6 degrees"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason and showed your subtraction.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0857,
+     "y": 0.4206,
+     "w": 0.7223,
+     "h": 0.1215
+    },
+    {
+     "x": 0.0929,
+     "y": 0.5935,
+     "w": 0.2866,
+     "h": 0.0981
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The pH starts low like 1 and climbs to 7. This",
+    "is because the OH ions join with the H ions and",
+    "make water. The salt is sodium chloride which",
+    "is table salt."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained the change in pH using what the ions do.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.3949,
+     "w": 0.6598,
+     "h": 0.1192
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5257,
+     "w": 0.7268,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0813,
+     "y": 0.6986,
+     "w": 0.6598,
+     "h": 0.1028
+    },
+    {
+     "x": 0.092,
+     "y": 0.8715,
+     "w": 0.1705,
+     "h": 0.0771
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B2",
+     "B3",
+     "B4"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    },
+    {
+     "code": "B4",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Volcanoes erupted and gave out the oxygen.",
+    "Carbon dioxide dissolved into the oceans and",
+    "formed sedimentary rocks. The most common",
+    "gas is nitrogen."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave two different ways that carbon dioxide went down.",
+    "what_changed": "The source of the oxygen in your first sentence is not right. One part of the last sentence of the question is also not answered.",
+    "hint": "Which living things can put oxygen into the air, and what process do they use?"
+   },
+   "crop": "chemistry-2/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3585,
+     "w": 0.6438,
+     "h": 0.1029
+    },
+    {
+     "x": 0.0804,
+     "y": 0.463,
+     "w": 0.6518,
+     "h": 0.0675
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5788,
+     "w": 0.6464,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7235,
+     "w": 0.2107,
+     "h": 0.0659
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It is a compound because the hydrogen and the oxygen",
+    "are chemically bonded and they are different elements."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your reason says both that the elements are different and that they are chemically bonded.",
+    "what_changed": "One part of the question has no answer yet.",
+    "hint": "Have you answered the last sentence of the question, about one molecule?"
+   },
+   "crop": "chemistry-2/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3178,
+     "w": 0.7134,
+     "h": 0.1395
+    },
+    {
+     "x": 0.0714,
+     "y": 0.4903,
+     "w": 0.7348,
+     "h": 0.1589
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "potassium. 7 goes down"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You answered both parts of the question.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.4072,
+     "w": 0.2821,
+     "h": 0.1208
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "CO2 and water. makes carbon monoxide, which is",
+    "poisonous"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the products and said why the gas made with too little oxygen is a danger.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.3159,
+     "w": 0.6438,
+     "h": 0.1395
+    },
+    {
+     "x": 0.0964,
+     "y": 0.4942,
+     "w": 0.1259,
+     "h": 0.1027
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "R1",
+     "B2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Exothermic, because the temperature went down and exo",
+    "means the heat has exited. 21-15=6"
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You noticed that the temperature went down and worked out the change correctly.",
+    "what_changed": "The type of reaction you chose does not fit the change in temperature that you described.",
+    "hint": "If the solution gets colder, where is the energy moving from and to?"
+   },
+   "crop": "chemistry-2/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.4042,
+     "w": 0.7348,
+     "h": 0.1519
+    },
+    {
+     "x": 0.083,
+     "y": 0.5818,
+     "w": 0.4643,
+     "h": 0.1379
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "B2",
+     "R1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you make sodium chloride",
+    "the number gets bigger, the alkali cancels out the acid",
+    "bit by bit so its less and less acidic"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that the alkali cancels out the acid bit by bit.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3949,
+     "w": 0.3321,
+     "h": 0.1472
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5864,
+     "w": 0.7393,
+     "h": 0.1752
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7547,
+     "w": 0.4705,
+     "h": 0.1402
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "B1",
+     "R1",
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "B3",
+     "line": 4
+    },
+    {
+     "code": "B4",
+     "line": 1
+    },
+    {
+     "code": "B5",
+     "line": 1
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Nitrogen is the most common now at about 80%. oxygen",
+    "is only 21%. The oxygen came from plants",
+    "photosynthesising. Carbon dioxide got locked up in fossil",
+    "fuels like coal, and also in limestone made from shells.",
+    "Volcanoes had put it there at the start."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every part and gave two different places where carbon dioxide was locked away.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "chemistry-2/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3296,
+     "w": 0.7723,
+     "h": 0.1077
+    },
+    {
+     "x": 0.1018,
+     "y": 0.4534,
+     "w": 0.542,
+     "h": 0.1109
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5691,
+     "w": 0.7554,
+     "h": 0.1238
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6897,
+     "w": 0.7018,
+     "h": 0.1045
+    },
+    {
+     "x": 0.0946,
+     "y": 0.8071,
+     "w": 0.5473,
+     "h": 0.0997
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": {
+  "question": "A box has a mass of 6 kg. Gravity is 10 N/kg. Find its weight.",
+  "lines": [
+   "weight = mass × gravity",
+   "= 6 × 10",
+   "= 60 N"
+  ],
+  "tips": [
+   "Start each step on a new line.",
+   "Leave a gap between numbers, so that each digit is clear.",
+   "If you make a mistake, put one line through it and write it again."
+  ],
+  "image": "tidy-example.webp"
+ }
+}

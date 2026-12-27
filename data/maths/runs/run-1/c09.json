@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "4x + 9 = −11",
+    "4x = −20",
+    "x = −5"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You solved the equation in clear steps, one line at a time.",
+   "what_changed": "The work stops after solving, so the check that the question asks for is not there.",
+   "hint": "What could you do with both sides of the first equation to test your value?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "10x − 15 − 2x + 8",
+    "= 8x − 7",
+    "its an equation because it has no equals",
+    "sign. an expression is the one with an equals",
+    "sign"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You expanded both brackets with the correct signs and simplified them.",
+   "what_changed": "The change is in the last part, where you explain what the two maths words mean.",
+   "hint": "Which of the two words, 'equation' or 'expression', sounds most like 'equals'?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "2/8 − 4/8 = −2/8",
+    "because thirds and fifths are different",
+    "sizes so they need to be the same first"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained clearly that thirds and fifths are parts of different sizes.",
+   "what_changed": "The change is at the start, where you chose the new denominator for both fractions.",
+   "hint": "Which number can both 3 and 5 divide into exactly?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "total parts 8, one part 72 ÷ 8 = £9",
+    "Sam £45",
+    "Priya £27",
+    "check 45 + 27 = 72",
+    "Priya = 3/8"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found one part first and checked that the two shares make the total.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "−5 − 7 = −12",
+    "4 − 1 = 3",
+    "−12 ÷ 3 = −4",
+    "it goes down because the gradient is",
+    "negative"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both changes clearly and gave a reason for the direction.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "rectangle = 6(x + 2) = 6x + 12",
+    "triangle = 8(x + 7) ÷ 2 = 4x + 28",
+    "6x + 12 = 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "area = 6 × 10 = 60 cm²",
+    "half because a triangle is half of a",
+    "rectangle with the same base and height"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "E1",
+    "E2",
+    "M1",
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "A2",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You formed both areas, solved the equation, gave units and explained the half.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You set out your working very clearly, and your work on ratio, gradient and area is excellent.",
+  "work_on": "Practise choosing a common denominator, check the meanings of maths words, and answer every part of a question.",
+  "pattern": null
+ }
+}

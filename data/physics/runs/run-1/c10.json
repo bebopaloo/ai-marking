@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "speed = distance x time",
+    "cyclist 180 x 30 = 5400 m/s",
+    "runner 60 x 12 = 720 m/s",
+    "cyclist is faster because 5400 is more"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You wrote your formula first and compared your two results to choose who was faster.",
+   "what_changed": "The formula on your first line is not the one that links speed, distance and time, and the later lines follow it.",
+   "hint": "What does the unit m/s tell you to do with a distance and a time?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "weight = 70 ÷ 1.6 = 43.75 N",
+    "mass stays 70 kg because they have the same",
+    "amount of matter"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained clearly what happens to the mass and why.",
+   "what_changed": "The calculation on your first line used the wrong operation for finding weight.",
+   "hint": "Which equation links weight, mass and gravitational field strength?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "240 ÷ 30 = 8 g/cm³",
+    "it sinks because it is more than the water"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You found the density, gave its unit and decided what the block does.",
+   "what_changed": "Your reason does not say which property of the block is more than that of water.",
+   "hint": "What exactly about the block are you comparing with the water?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Empties = gravitational potential energy",
+    "Fills = kinetic energy",
+    "It is less because friction with the air warms up",
+    "the air and ball."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both stores and explained that friction with the air warms the air and ball.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A goes out and B stays on",
+    "A goes out because the first lamp used to make",
+    "the electricity for the second one."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You said correctly what happens in both circuits.",
+   "what_changed": "The explanation treats a lamp as if it makes the electricity for the other one.",
+   "hint": "Where does the current come from, and what path does it take round circuit A?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Speed = distance / time = 340 / 1.0 = 340 m/s",
+    "(340 m because to the wall and back).",
+    "Sound waves are longitudinal, the particles vibrate",
+    "parallel to the direction of the wave.",
+    "Sound needs particles and space doesnt have any."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the there-and-back distance and described the sound wave precisely.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your answers about energy stores and sound waves are clear and precise.",
+  "work_on": "Practise choosing the right equation by looking at the units, and revise what the battery does in a circuit.",
+  "pattern": null
+ }
+}

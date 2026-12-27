@@ -1,0 +1,176 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - 20 = -2",
+    "p squared is positive because -3 x -3 is a minus times a",
+    "minus which is a plus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 3,
+   "went_well": "You explained clearly what happens when a minus is multiplied by a minus.",
+   "what_changed": "A minus sign got lost when you put your two parts together.",
+   "hint": "What sign does the number you are taking away have?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "= 3x(2x + -5)",
+    "then I do 3x times 2x which is 6x² and 3x times -5",
+    "which is -15x, if thats what I started with then im right"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You factorised fully and showed exactly how to check it by multiplying out.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "3/7 of 84 = 36",
+    "36 ÷ 4 = 9",
+    "9 junior girls"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You found the number of juniors and labelled the girls clearly.",
+   "what_changed": "Your answer stops after one of the two groups the question asks for.",
+   "hint": "Which other group does the question ask you to count?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "x < -3",
+    "-3 gives 11 and 11 isnt more than 11"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You explained clearly why the value you tested is not a solution.",
+   "what_changed": null,
+   "hint": "Which steps did you take to get from the question to your first line?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "in order the middle one is 0 thats the median. from -4",
+    "up to 8 is 12 steps so range 12. the mode is right at",
+    "the bottom of the list. 5 of the 7 days were warmer",
+    "than it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the ordered list to explain where the mode sits among the other days.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "18 / 1.5 = 12km/h",
+    "18 / 15 = 1.2 so 72 minutes",
+    "home at 12:17",
+    "Sam was faster on the way back because the number",
+    "for it is bigger"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "M1",
+    "A1",
+    "M2",
+    "A2",
+    "A3"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 4,
+   "went_well": "You worked out the speed and the time Sam got home accurately.",
+   "what_changed": "Your reason talks about a number without saying which values you are comparing.",
+   "hint": "Which two values, with their units, show which journey was faster?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed strong work on factorising, averages and the journey times.",
+  "work_on": "Practise keeping minus signs when you subtract, and check that you have answered every part with exact details.",
+  "pattern": null
+ }
+}

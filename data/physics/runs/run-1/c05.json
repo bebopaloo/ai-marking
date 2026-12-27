@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "180/30 = 6",
+    "60/12 = 5",
+    "Cyclist is quicker because they go 6",
+    "metres every second and the runner only",
+    "goes 5."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both calculations and explained your choice using metres every second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "70 x 1.6 = 112 N",
+    "mass stays 70 kg because they still",
+    "have the same stuff"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You showed your weight calculation with its unit and said what happens to the mass.",
+   "what_changed": "The reason at the end uses an everyday word where a science word is needed.",
+   "hint": "What is the science name for what an astronaut is made of?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "240/30 = 8 g/cm³",
+    "Sink. The density of the metal (8) is",
+    "more than the density of water (1)."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the unit and compared the two densities clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "gravitational potential empties and",
+    "kinetic fills",
+    "It is less because energy gets used up",
+    "and destroyed when things fall."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You named the store that empties and the store that fills.",
+   "what_changed": "The explanation of the smaller kinetic energy says that energy stops existing, which is not how energy behaves.",
+   "hint": "If energy cannot be destroyed, what could the ball be passing some of it to as it falls?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "In circuit A the lamp goes out but in B",
+    "it stays lit. This is because series has",
+    "one path and taking a lamp out leaves a",
+    "gap so the current stops."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that there is one path, the gap breaks it and the current stops.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "170 + 170 = 340 m",
+    "340/1.0 = 340 m/s",
+    "longitudinal",
+    "particles oscillate in the same direction",
+    "that the sound is going",
+    "no air in space so the vibrations cant be",
+    "passed along"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the there-and-back distance and covered every part of the question.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are set out clearly, and your explanations of circuits and sound are precise.",
+  "work_on": "Use exact science words when you give a reason, and think about where energy goes when it leaves a store.",
+  "pattern": null
+ }
+}

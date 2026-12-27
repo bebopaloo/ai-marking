@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "cyclist 180 ÷ 30 = 6 m/s",
+    "runner 60 ÷ 12 = 5 m/s",
+    "the cyclist is faster because 6 m/s is",
+    "more than 5 m/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You worked out both speeds clearly and compared them to back up your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Their mass stays at 70 kg because they",
+    "are still made of the same amount of",
+    "matter."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly what happens to the mass and why.",
+   "what_changed": "One part of the question, the calculation, has not been answered.",
+   "hint": "Have you checked each thing the question asks you to do, including what it asks you to calculate?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "density = 30 ÷ 240 = 0.125 g/cm³",
+    "It will float because it is less dense than",
+    "water."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a unit and used your density to decide about floating by comparing it with water.",
+   "what_changed": "Look at the first line: the way the division was set up changed the result.",
+   "hint": "What does the unit g/cm³ tell you about which quantity is shared between which?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Empties = gravitational potential energy",
+    "Fills = kinetic energy",
+    "It is less because friction with the air",
+    "warms up the air and ball."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both stores and explained where some of the energy goes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A: the other lamp goes off",
+    "B: the other lamp stays on",
+    "In A there is only one loop so it is broken",
+    "and no current can flow."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the single loop to the current not being able to flow.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Speed = distance / time = 340 / 1.0 =",
+    "340 m/s (340 m because to the wall and",
+    "back).",
+    "Sound waves are longitudinal. the",
+    "particles vibrate parallel to the direction",
+    "of the wave.",
+    "Sound needs particles and space doesnt",
+    "have any."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 5
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the distance there and back and described the particle movement precisely.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your reasons clearly, especially about energy, circuits and sound.",
+  "work_on": "Check that you have done every part of a question, and check how you set up a calculation from its unit.",
+  "pattern": null
+ }
+}

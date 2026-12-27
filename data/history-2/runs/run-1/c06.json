@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "King John sealed it. The barons didnt",
+    "like him because of the stuff he was",
+    "doing to them. Magna Carta said the",
+    "king had to obey the law."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You named the king and said clearly what Magna Carta said about him and the law.",
+   "what_changed": "Your reason for the barons' anger uses 'stuff', so it does not say what the king did.",
+   "hint": "What is one particular thing the king did that upset the barons?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It made them angry because of how it",
+    "worked with the money and things. Wat",
+    "Tyler was the leader and Richard II met",
+    "them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You named both the leader of the rebels and the king who met them.",
+   "what_changed": "The reason for the anger uses 'how it worked' and 'things', so it does not say what the problem was.",
+   "hint": "Who had to pay the poll tax, and how did the amount affect different people?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "1588. they cut their anchors and split",
+    "up so the english could attack"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You said what the Spanish ships did and why that mattered in very few words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "One reason was that Charles marched in",
+    "to arrest five MPs. The Roundheads",
+    "were for Parliament and the Cavaliers",
+    "were for the king. Parliament won in the",
+    "end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise reason for the quarrel and matched each name to its side.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The 1807 Act ended slavery and the",
+    "1833 Act ended the slave trade. Revolts",
+    "made slavery expensive and dangerous",
+    "to keep going."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained clearly how revolts affected the people trying to keep slavery going.",
+   "what_changed": "What the two Acts ended has been put the wrong way round.",
+   "hint": "Which do you think would be stopped first: the carrying of people across the sea, or the owning of them?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The sufragists did petitons and",
+    "meetings but the sufragettes did vilent",
+    "things like setting fire to buildings. In",
+    "1918 women over 30 could vote and in",
+    "1928 it was the same as men. One",
+    "reason was the campains, they kept",
+    "putting presure on the goverment so it",
+    "had to do somthing."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 5
+    },
+    {
+     "code": "F5",
+     "line": 6
+    },
+    {
+     "code": "F6",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the two groups with examples and explained how the campaigns led to change.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key names and events, and your longer answer is well organised.",
+  "work_on": "Swap words such as 'stuff' and 'things' for exact details, and check which date goes with which change.",
+  "pattern": null
+ }
+}

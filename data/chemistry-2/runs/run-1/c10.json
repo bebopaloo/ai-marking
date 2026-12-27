@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Water is a compound because the hydrogen and",
+    "oxygen are mixed together. There is 2 hydrogen",
+    "and 1 oxygen so 4 atoms."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You chose the right type of substance and listed the atoms of each element.",
+   "what_changed": "Your reason describes a mixture, which is not how a compound is held. The total at the end also needs a check.",
+   "hint": "What is the difference between substances that are mixed and the elements in a compound?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "K",
+    "The halogens at the top react way more than the",
+    "ones at the bottom so reactivity drops"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the top and bottom of the halogens to explain the trend.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It is dangerous because carbon monoxide gets",
+    "made, it stops your red blood cells carrying oxygen",
+    "and you cant even smell it. The two products of",
+    "complete burning are water vapour and carbon",
+    "dioxide."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what the gas does to your red blood cells.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The change is -6 °C. This is an endothermic",
+    "reaction as heat energy is taken in from the",
+    "surroundings, like in a sports ice pack."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained where the heat energy goes and gave a real example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Sodium chloride. The pH goes down from 14 to 7",
+    "because the acid is neutralising the alkali that is",
+    "added."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You named the salt correctly and used the idea of neutralising.",
+   "what_changed": "The roles of the two solutions changed places: check which one you start with and which one is added.",
+   "hint": "Which liquid is in the beaker at the start, and what would its pH be then?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Plants and algea came and they did fotosynthesis",
+    "which gives out oxygen.",
+    "The carbon dioxide went down becuase it disolved",
+    "in the oceans and also got trapped in sedimentry",
+    "rocks.",
+    "The most comon gas is nitrogen, 78 persent."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "B3",
+     "line": 4
+    },
+    {
+     "code": "B4",
+     "line": 6
+    },
+    {
+     "code": "B5",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part, with two different ways carbon dioxide went down.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain combustion, energy changes and the atmosphere in clear detail.",
+  "work_on": "Practise how compounds differ from mixtures, and keep track of which solution is added to which in neutralisation.",
+  "pattern": null
+ }
+}

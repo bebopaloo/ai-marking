@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "4x + 9 = -11",
+    "4x = -11 - 9",
+    "4x = -20",
+    "x = -5",
+    "check",
+    "-35 + 9 = -26",
+    "-15 - 11 = -26",
+    "both -26"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step and checked that both sides give the same value.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "10x - 15 - 2x + 8",
+    "= 8x - 7"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You expanded both brackets and collected the terms correctly.",
+   "what_changed": "The second part of the question, about what kind of thing your answer is and why, has no answer yet.",
+   "hint": "What do you look for to tell an expression from an equation?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "20/30 - 24/30 = -4/30",
+    "the bottom number is the size of each part.",
+    "it has to be the same size part for both",
+    "before you subtract"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained well that the bottom number tells you the size of each part.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "72 ÷ 8 = 9",
+    "9 × 5 = 45",
+    "9 × 3 = 27",
+    "so Sam has £45, Priya has £27",
+    "Priya has 3/8 of it"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You found one part first and named who gets each amount.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "y goes down 12 when x goes along 3",
+    "-12 ÷ 3 = -4",
+    "so the line slopes down as the gradient is",
+    "a minus number"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described both changes in words and gave a clear reason for the direction.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "6x + 12 = 4x + 28",
+    "2x = 16",
+    "x = 8",
+    "a triangle is half of a rectangle with the",
+    "same base and height"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "E1",
+    "E2",
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "E1",
+     "line": 1
+    },
+    {
+     "code": "E2",
+     "line": 1
+    },
+    {
+     "code": "M1",
+     "line": 2
+    },
+    {
+     "code": "A1",
+     "line": 3
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You formed the equation, solved it and explained the half clearly.",
+   "what_changed": "One part of the question, the area of the rectangle, has no answer yet.",
+   "hint": "Which part of the question have you not answered after finding x?"
+  }
+ ],
+ "summary": {
+  "did_well": "You show strong algebra, ratio and gradient work, and your explanations are clear.",
+  "work_on": "Read to the end of each question and check that you answer every part.",
+  "pattern": null
+ }
+}

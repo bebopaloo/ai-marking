@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Oxygen = red cell. Water = root hair cell.",
+    "The thin finger shaped part pokes into the",
+    "soil so loads more of the cell is touching",
+    "the water and more can go in at once."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained well how the shape puts more of the cell in contact with water.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "This is osmosis. The raisin pulls the water in",
+    "using energy from respiration, because it is",
+    "thirsty after being dried."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named the process and said which way the water goes.",
+   "what_changed": "Your reason treats the raisin as doing work to get water, which is not how this process happens.",
+   "hint": "How does the amount of water inside the raisin compare with the amount around it?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Weight is continuous and blood group is",
+    "discontinuous, because blood group can only",
+    "be one of four groups with nothing in",
+    "between."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You gave a clear reason about blood groups having nothing in between.",
+   "what_changed": "In your first line, one of the features you wrote about is not one the question asks about.",
+   "hint": "Can you check the question again for the two things it asks you to compare?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Your white blood cells make memory cells. If",
+    "the real pathogen gets in they make the",
+    "right antibodies very quickly, so it is",
+    "destroyed before you feel ill."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly how memory cells protect you later.",
+   "what_changed": "You explained the protection, but left out the first part of the question.",
+   "hint": "What does the first sentence of the question ask you to say?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "for girls its oestrogen and for boys its",
+    "testosterone.",
+    "The gland lets it out into your veins and",
+    "arteries and it gets pumped round till it",
+    "reaches the right place."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both hormones and described clearly how they travel.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "A dandelion soaks in CO2 from the air and",
+    "uses light to build it into starch and things",
+    "like protein (photosynthesis). The bunny",
+    "munches the leaves so now the carbon is in",
+    "the bunny. Its cells do respiration and it",
+    "puffs out carbon dioxide. After it dies tiny",
+    "microbes feed on it and rot it away, and",
+    "their respiration puts carbon dioxide back in",
+    "the sky."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 4
+    },
+    {
+     "code": "D1",
+     "line": 5
+    },
+    {
+     "code": "E1",
+     "line": 7
+    },
+    {
+     "code": "F1",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You followed the carbon through every stage and named both key processes.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain processes in detail and in a clear order, especially the carbon cycle.",
+  "work_on": "Read each question again at the end, and check that you have answered each part about the right things.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c02",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "00101101 = 32+8+4+1 = 45. 16 bits is 2",
+    "bytes. The circuits only have two states,",
+    "on and off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed which place values you added to change the binary number.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "first = 10 (1+2+3+4), second = 4. This is",
+    "because the end number in a range is not",
+    "included."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the adding the loop does and gave the rule for the end of a range.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "first 23",
+    "second 9",
+    "Because if the middle number is bigger",
+    "than what you want you know it must be",
+    "on the left, which only works if sorted"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how comparing with the middle tells you which side to search.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The saved part is still there and the new",
+    "line is lost. It could be on a hard drive."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named a suitable device that could hold the saved part.",
+   "what_changed": "Your first sentence says what happened to each part, but the question also asks why.",
+   "hint": "Where is a line kept while you are typing it, before you save, and what happens there when the power goes?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A LAN covers a small area like one",
+    "school. A WAN covers a big area like the",
+    "whole world. A school has a network so",
+    "people can share files."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear example of the size for each kind of network.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Phishing",
+    "Sign 1: it says do it now or your account",
+    "will be deleted",
+    "Sign 2: it says Dear student not Jo",
+    "Do: delete it, report it to IT",
+    "Why: to get into Jo's account and take",
+    "personal information"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set your answer out with labels, so every part of the question is covered.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained binary, loops and searching well, and your answer about the fake email was very well organised.",
+  "work_on": "When a question asks you to explain why something happens, give the cause as well as what happens.",
+  "pattern": null
+ }
+}

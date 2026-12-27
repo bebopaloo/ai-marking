@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "-3x + 12 = 27",
+    "-3x = 15",
+    "x = -5",
+    "check: -5 - 4 = -9 and -3 times -9 is 27 so",
+    "its write becuse both sids are the same"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step and then checked your value in the left side of the equation.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "8 x 8 = 64 so square root is 6",
+    "cube rout is -4",
+    "-4 x -4 x -4 = -64"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You showed why the cube root is negative by writing out all three factors.",
+   "what_changed": "In your first line, the number you gave as the square root does not match the multiplication you wrote just before it.",
+   "hint": "Which number did you multiply by itself to make 64?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "0.85",
+    "£51",
+    "0.15 is just the bit taken off"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what 0.15 of the price stands for.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "differrence is -4, zero term is 21",
+    "nth term = 21 - 4n"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You used the difference and the zero term to build your expression for the nth term.",
+   "what_changed": "Your work stops after the nth term, and the second part of the question has no answer yet.",
+   "hint": "How could you use your expression to test whether a number appears in the sequence?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "P(blue) = 0.3",
+    "P(not red) = 0.5",
+    "becuse evry countr is eether blue or it",
+    "isnt so togethr thats all of them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that every counter is in one group or the other, so together they cover them all.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "acros = 8",
+    "down = 6",
+    "8 squared + 6 squared = 100",
+    "squar root is 10km",
+    "there and bak is 20km",
+    "yes becuse 20 is less then 22 so it has",
+    "enuff"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 3
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    },
+    {
+     "code": "F1",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out every step and finished with a decision that compares both distances.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You showed your working and gave reasons, especially in the boat question and the probability question.",
+  "work_on": "Read each question again at the end to check every part has an answer, and check each value you write against your working.",
+  "pattern": null
+ }
+}

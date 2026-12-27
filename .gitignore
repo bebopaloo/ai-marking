@@ -12,5 +12,5 @@ web/playwright-report/
 .idea/
 .env*
 
-# Code makes these pages again: uv run python -m marking.ten_subjects build
-data/ten/*/pages/*.png
+# Code makes these pages again: uv run python -m marking.classes build
+data/*/pages/*.png

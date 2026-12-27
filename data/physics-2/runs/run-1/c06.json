@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "600 / 2 = 300 N/m2",
+    "The presure gets biger becuase all the",
+    "wieght is pushing on a smaller aera."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that all the weight pushes on a smaller area.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "600 Nm. Sam must sit further away",
+    "because the heavier person needs the",
+    "longer distance and the lighter person",
+    "the shorter one to balance."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave Priya's moment with its unit.",
+   "what_changed": "The change is where you link each person's weight to a distance from the pivot.",
+   "hint": "If Sam and Priya sat at the same distance, whose side would turn more, and what would fix that?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The mass stays 5 kg and the weight is 8",
+    "N. Weight is different because the",
+    "gravity on the Moon is not the same as",
+    "ours."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 3,
+   "went_well": "You gave the mass and the weight, each with its unit.",
+   "what_changed": "Your reason says that gravity changes, but not in what way.",
+   "hint": "How does the Moon's pull on each kilogram compare with the Earth's pull?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Warm water rises because its particles",
+    "move further apart so it is less dense,",
+    "and the colder water sinks to take its",
+    "place. That is convection. The metal",
+    "does conduction, metals are good at it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the particles moving apart to the water being less dense.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "If one lamp blows in parallel the other",
+    "one carries on, in series it goes off.",
+    "Parallel ones are brighter as more",
+    "current goes through each lamp. My",
+    "house lights are parallel."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the brightness to the current through each lamp.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Angle of reflecshun is 40 degres",
+    "because the angle of incidance equals",
+    "the angle of reflecsion. In the glass it",
+    "bends towards the normel as light gos",
+    "slower in glass. Comming out it bends",
+    "away from the normel and is at 40",
+    "degres again."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You stated the law of reflection in full and explained why the ray bends in glass.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain pressure, heat, circuits and light in clear detail.",
+  "work_on": "Practise how weight and distance work together on a seesaw, and say exactly how a quantity changes.",
+  "pattern": null
+ }
+}

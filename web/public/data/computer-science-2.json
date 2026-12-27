@@ -1,0 +1,5175 @@
+{
+ "assignment": {
+  "id": "ten-computer-science-2",
+  "title": "Homework 2: Binary, Python, the CPU and the law",
+  "class_name": "9T",
+  "teacher": "Mr Singh",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Adding in binary",
+    "text": "Add the binary numbers 01101101 and 00110101. Write the answer in binary and then in hexadecimal. Explain why programmers often write binary numbers in hexadecimal.",
+    "topic": "hexadecimal and binary addition",
+    "marks": 3,
+    "answer": "10100010, which is A2. Hexadecimal is shorter, so people can read it more easily.",
+    "worked": [
+     "Add from the right and carry 1 when a column makes 2 or 3.",
+     "01101101 + 00110101 = 10100010.",
+     "Split into 1010 and 0010, which are A and 2.",
+     "Hexadecimal uses fewer digits, so it is easier for people to read."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The binary sum is 10100010. Spaces between the bits do not matter. Any wrong bit loses this mark."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "The hexadecimal is A2. Also earned if the pupil's own wrong binary sum is converted correctly to hexadecimal. 2A or 162 does not earn it."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that hexadecimal is shorter or uses fewer digits or characters than binary (so is easier for people to read, or gives fewer copying mistakes). 'Easier to read' also earns it if hexadecimal or 'it' is clearly what is easier for people. 'It is better', 'it is simpler for the computer' or 'it saves memory' does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What is the binary number 1111 in hexadecimal?",
+     "accepted": [
+      "F",
+      "f"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Pass or fail",
+    "text": "A program sets score = 50. The line if score > 50: then prints \"Pass\", and the else part prints \"Fail\". What does the program print? Explain why. Then write a new if line so that a score of 50 prints Pass.",
+    "topic": "Python if and else",
+    "marks": 3,
+    "answer": "Fail, because 50 is not greater than 50. New line: if score >= 50:",
+    "worked": [
+     "The condition asks if 50 is greater than 50.",
+     "It is equal, not greater, so the condition is False.",
+     "The else part runs and prints Fail.",
+     "Use if score >= 50:"
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says that the program prints Fail."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says that 50 is not greater than 50 (it is equal to 50, not more than 50), so the condition is False. '50 is not enough', 'the score is too low' or 'it goes to else' alone does not earn it. A wrong number (such as 60 for 50) loses this mark."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "A new condition that is true for 50 and above: score >= 50 or score > 49. The word if and the colon are not needed. =>, = or == 50 does not earn it. The sign may be said in words only if it says 'greater than or equal to 50'."
+     }
+    ],
+    "practice": {
+     "text": "What symbol does Python use to test if two values are equal?",
+     "accepted": [
+      "=="
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "A list of pets",
+    "text": "A program makes pets = [\"cat\", \"dog\", \"fish\"], then runs pets.append(\"rat\"), then print(pets[2]), then print(len(pets)). Write the two things that it prints, in order. Explain why pets[2] is not the second item.",
+    "topic": "Python lists",
+    "marks": 3,
+    "answer": "fish then 4. The index starts at 0, so pets[2] is the third item.",
+    "worked": [
+     "append adds rat to the end of the list.",
+     "pets[2] is fish.",
+     "len(pets) is 4.",
+     "Python counts positions from 0."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "The first output is fish (given first, or clearly linked to pets[2]). If the two outputs are in the wrong order with no link to their lines, this is not earned."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "The second output is 4 (given second, or clearly linked to len). If the two outputs are in the wrong order with no link to their lines, this is not earned."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that list positions (indexes) start at 0, or that cat is item 0, so 2 is the third item. 'Python counts differently' or 'because 2 is the third one' with no mention of 0 does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "In the list [7, 8, 9], what is the index of the number 7?",
+     "accepted": [
+      "0",
+      "zero"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Two searches",
+    "text": "Name the search that only works on a sorted list. Name the search that checks each item one at a time from the start. Explain why the first search needs the list to be sorted.",
+    "topic": "searching and sorting",
+    "marks": 3,
+    "answer": "Binary search; linear search. Binary search uses the order to know which half the item is in.",
+    "worked": [
+     "Binary search looks at the middle item.",
+     "Because the list is in order, it knows which half can hold the target.",
+     "It throws away the other half.",
+     "Linear search checks items one by one."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names binary search for the sorted list."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Names linear (or serial or sequential) search for one item at a time."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that the order lets the search know which half (or side) the item must be in, or which half it can throw away, after checking the middle. 'It splits the list in half' alone, 'it is faster' or 'it would not work' does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "Which sort swaps neighbouring items that are in the wrong order?",
+     "accepted": [
+      "bubble sort",
+      "bubble",
+      "a bubble sort"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Inside the CPU",
+    "text": "Name the part of the CPU that does calculations. Name the part that sends signals to control the other parts. Explain why a CPU with a higher clock speed can run a program faster.",
+    "topic": "the CPU",
+    "marks": 3,
+    "answer": "The ALU; the control unit. A higher clock speed means more instructions each second.",
+    "worked": [
+     "The arithmetic logic unit does calculations.",
+     "The control unit sends control signals.",
+     "Clock speed is the number of cycles each second.",
+     "More cycles each second means more instructions run each second."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the ALU (arithmetic logic unit) as the part that does calculations."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Names the control unit (CU) as the part that sends control signals."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Says that more instructions or fetch-execute cycles happen each second (or in the same time). 'It is faster', 'it has more GHz', 'it does more instructions' with no idea of time, or 'it has more cores' does not earn it."
+     }
+    ],
+    "practice": {
+     "text": "What unit is used for clock speed: hertz or bytes?",
+     "accepted": [
+      "hertz",
+      "Hz"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Breaking the law",
+    "text": "Sam guesses a teacher's password and reads their files. Sam also copies a paid game for friends. For each act, name the law that Sam breaks and explain why the act breaks it. Then give two rules that data protection law puts on a school that holds pupil data.",
+    "topic": "computers and the law",
+    "marks": 6,
+    "answer": "Computer Misuse Act: access without permission. Copyright law: copying without the owner's permission. The school must keep data secure and accurate.",
+    "worked": [
+     "Reading the files is access without permission, so it breaks the Computer Misuse Act.",
+     "Copying the game without the owner's permission breaks the Copyright, Designs and Patents Act.",
+     "A school must keep pupil data secure.",
+     "A school must keep pupil data accurate and up to date."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Names the Computer Misuse Act for the password act. The year is not needed. 'The hacking law' or 'Data Protection Act' does not earn it."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says that Sam got into the account or files without permission (not allowed, unauthorised). Earned even if the law is named wrongly. 'It is hacking', 'the files are private' or 'it is wrong' alone does not earn it."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Names copyright law (the Copyright, Designs and Patents Act) for the game. 'Copyright' is enough. 'The piracy law' or 'the copying law' does not earn it."
+     },
+     {
+      "code": "A4",
+      "marks": 1,
+      "text": "Says that the game is copied or shared without the permission (or licence) of the owner or maker. Earned even if the law is named wrongly. 'It is piracy', 'it is stealing' or 'the game costs money' alone does not earn it."
+     },
+     {
+      "code": "A5",
+      "marks": 1,
+      "text": "One correct rule: use data fairly and lawfully; use it only for the stated reason; collect only what is needed; keep it accurate and up to date; do not keep it longer than needed; keep it secure; let people see the data held about them. 'Look after it' or 'be careful with it' does not earn it."
+     },
+     {
+      "code": "A6",
+      "marks": 1,
+      "text": "A second, different correct rule from the same list. 'Keep it safe', 'keep it private' and 'do not let other people see it' are all the one rule about security and count once."
+     }
+    ],
+    "practice": {
+     "text": "Which Act makes hacking a crime: the Computer ... Act?",
+     "accepted": [
+      "Misuse",
+      "misuse"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c01",
+    "name": "Aisha Bello"
+   },
+   "summary": {
+    "did_well": "You give clear reasons, and you explain how binary numbers, lists and searching work.",
+    "work_on": "Practise using the exact names of searches and laws, and check each word in them.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c02",
+    "name": "Callum Reid"
+   },
+   "summary": {
+    "did_well": "You answer briefly and accurately, especially on binary, Python and the law.",
+    "work_on": "In explanations, say why something happens as well as what happens, and leave more space between letters and digits.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c03",
+    "name": "Daisy Fenn"
+   },
+   "summary": {
+    "did_well": "Your explanations are precise, and you know the laws, searches and list positions well.",
+    "work_on": "Try every question, and revise the parts of the CPU and clock speed.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c04",
+    "name": "Ethan Obi"
+   },
+   "summary": {
+    "did_well": "You explain your ideas clearly, especially about list positions, clock speed and the law.",
+    "work_on": "Practise writing digits and letters so they are easy to read, and check that you answer every part of a question.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c05",
+    "name": "Freya Lang"
+   },
+   "summary": {
+    "did_well": "You explain your reasons well, and your search example and law answer are very clear.",
+    "work_on": "Practise the proper names of the parts of the CPU.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c06",
+    "name": "Gabriel Costa"
+   },
+   "summary": {
+    "did_well": "You know the key terms and give short, exact reasons.",
+    "work_on": "When a question asks for things in order, follow the program one line at a time.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c07",
+    "name": "Holly Marsh"
+   },
+   "summary": {
+    "did_well": "You explain Python code and clock speed precisely, and your answer about the law is complete and well organised.",
+    "work_on": "Practise turning binary into hexadecimal in the right order, and revise what binary search does at each step.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c08",
+    "name": "Isaac Green"
+   },
+   "summary": {
+    "did_well": "You give full reasons in your own words and answer every part of each question.",
+    "work_on": "Practise the spelling of key words, such as the names of laws.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c09",
+    "name": "Jaya Patel"
+   },
+   "summary": {
+    "did_well": "You add in binary accurately, read Python code well and explain searching with a clear example.",
+    "work_on": "Practise giving the exact reason in your explanations, and check which law covers which kind of act.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c10",
+    "name": "Kieran Walsh"
+   },
+   "summary": {
+    "did_well": "You add binary numbers correctly, and you explain searching, the CPU and list positions precisely.",
+    "work_on": "Check that you answer every part in the order asked, and practise matching each law to an act with a reason why it is broken.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c11",
+    "name": "Lola Nowak"
+   },
+   "summary": {
+    "did_well": "You give precise explanations and answer every part of each question.",
+    "work_on": "Practise the spelling of the names of the two searches.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c12",
+    "name": "Marcus Hill"
+   },
+   "summary": {
+    "did_well": "You explain your ideas well, especially about Python conditions, clock speed and the law.",
+    "work_on": "Revise how the two searches work and which is which, and take care to form each letter clearly.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c01",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Hex is used because there are less",
+    "digits so you dont make as many",
+    "mistakes copying it.",
+    "The answer is A2, in binary 10100010.",
+    "(in normal numbers thats 162)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason for using hex, linked to making fewer copying mistakes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c01-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3419,
+     "w": 0.6393,
+     "h": 0.0915
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4732,
+     "w": 0.5786,
+     "h": 0.1093
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6123,
+     "w": 0.3384,
+     "h": 0.1054
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7416,
+     "w": 0.6741,
+     "h": 0.1034
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8767,
+     "w": 0.5321,
+     "h": 0.0895
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it prints Fail becuase 50 is not bigger",
+    "then 50 its the same",
+    "if score >= 50:"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the condition is not met when the two numbers are the same.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c01-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4447,
+     "w": 0.6643,
+     "h": 0.1086
+    },
+    {
+     "x": 0.067,
+     "y": 0.5881,
+     "w": 0.3696,
+     "h": 0.0943
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7459,
+     "w": 0.2661,
+     "h": 0.0922
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "fish then 4",
+    "becuase pyhton starts counting at 0 so",
+    "pets[2] is the thrid one"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked your answer to where Python starts counting.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c01-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.4426,
+     "w": 0.1821,
+     "h": 0.0881
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5963,
+     "w": 0.6875,
+     "h": 0.1086
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7418,
+     "w": 0.4286,
+     "h": 0.1168
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the half one",
+    "linear search",
+    "because the order shows which side the",
+    "item is on so the other side can go"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained well how the order lets the search drop one side.",
+    "what_changed": "For the first search, you described what it does but did not give its proper name.",
+    "hint": "What is the proper name for the search that you described in your first line?"
+   },
+   "crop": "computer-science-2/crops/c01-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.3925,
+     "w": 0.217,
+     "h": 0.1075
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5444,
+     "w": 0.2313,
+     "h": 0.1098
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7009,
+     "w": 0.6714,
+     "h": 0.1051
+    },
+    {
+     "x": 0.0938,
+     "y": 0.8411,
+     "w": 0.6402,
+     "h": 0.1308
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "ALU",
+    "CU",
+    "more instructions per second"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You included time in your reason about clock speed.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c01-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.4229,
+     "w": 0.067,
+     "h": 0.0864
+    },
+    {
+     "x": 0.0804,
+     "y": 0.5935,
+     "w": 0.0411,
+     "h": 0.0888
+    },
+    {
+     "x": 0.0911,
+     "y": 0.75,
+     "w": 0.4902,
+     "h": 0.1262
+    }
+   ]
+  },
+  {
+   "pupil_id": "c01",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "Sam breaks the Computer Mouse Act",
+    "because they got in without",
+    "permission. Copying the game breaks",
+    "copyright law because the owner did",
+    "not allow it. The school must keep",
+    "data secure and keep it up to date."
+   ],
+   "theme": "slip",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained why each act breaks the law and gave two different rules for the school.",
+    "what_changed": "The name of the first law has a wrong word in it.",
+    "hint": "Can you check each word in the name of the first law against your notes?"
+   },
+   "crop": "computer-science-2/crops/c01-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3441,
+     "w": 0.6179,
+     "h": 0.082
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4502,
+     "w": 0.4723,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5514,
+     "w": 0.6339,
+     "h": 0.0997
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6736,
+     "w": 0.6509,
+     "h": 0.09
+    },
+    {
+     "x": 0.067,
+     "y": 0.783,
+     "w": 0.6152,
+     "h": 0.0916
+    },
+    {
+     "x": 0.075,
+     "y": 0.8859,
+     "w": 0.6161,
+     "h": 0.09
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "method_not_in_scheme",
+    "detail": "The method is not in the mark scheme: Changed both numbers to denary, added them, then changed the total to binary and to hexadecimal by counting lots of 16. The method is valid and complete."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "109 + 53 = 162",
+    "162 in binary is 10100010",
+    "10 lots of 16 and 2 left so A2",
+    "one hex letter does the job of 4 bits so",
+    "humans have way less to type"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your check through ordinary numbers works well, and you explained what one hex character stands for.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c02-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.336,
+     "w": 0.2446,
+     "h": 0.0954
+    },
+    {
+     "x": 0.0911,
+     "y": 0.4612,
+     "w": 0.3982,
+     "h": 0.1193
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5984,
+     "w": 0.508,
+     "h": 0.0974
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7117,
+     "w": 0.6518,
+     "h": 0.1173
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8588,
+     "w": 0.5464,
+     "h": 0.1292
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Fail",
+    "50 isnt more than 50",
+    "if score >= 50:"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, exact reason and a new line that works.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c02-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.4262,
+     "w": 0.0759,
+     "h": 0.1045
+    },
+    {
+     "x": 0.0625,
+     "y": 0.6025,
+     "w": 0.3455,
+     "h": 0.0943
+    },
+    {
+     "x": 0.0795,
+     "y": 0.75,
+     "w": 0.2625,
+     "h": 0.1025
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "fish",
+    "4",
+    "starts at 0"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both outputs in order and the key fact about where counting begins.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c02-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4529,
+     "w": 0.0723,
+     "h": 0.0779
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6148,
+     "w": 0.0161,
+     "h": 0.0594
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7541,
+     "w": 0.1795,
+     "h": 0.084
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binary search",
+    "linear search",
+    "it needs to be sorted because it splits the",
+    "list in half"
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both searches correctly.",
+    "what_changed": "Your explanation says what the search does to the list, but not yet why the order matters for that.",
+    "hint": "After the list is split, how does the search decide what to do next?"
+   },
+   "crop": "computer-science-2/crops/c02-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.4159,
+     "w": 0.2357,
+     "h": 0.1145
+    },
+    {
+     "x": 0.0732,
+     "y": 0.5584,
+     "w": 0.2241,
+     "h": 0.0935
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7079,
+     "w": 0.7232,
+     "h": 0.1495
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8458,
+     "w": 0.1857,
+     "h": 0.1215
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the arithmatic logic unit does the sums",
+    "and the control unit sends signals. higher",
+    "clock speed means more fetch exicute",
+    "cycles every second"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts and linked clock speed to the number of cycles each second.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c02-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3902,
+     "w": 0.6911,
+     "h": 0.1355
+    },
+    {
+     "x": 0.0866,
+     "y": 0.535,
+     "w": 0.708,
+     "h": 0.1449
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6869,
+     "w": 0.6821,
+     "h": 0.1425
+    },
+    {
+     "x": 0.092,
+     "y": 0.8458,
+     "w": 0.3429,
+     "h": 0.1402
+    }
+   ]
+  },
+  {
+   "pupil_id": "c02",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "password: computer misuse act, not",
+    "allowed in there",
+    "game: copyright, no permission from the",
+    "maker",
+    "school: keep data secure, keep it",
+    "accurate"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the right law for each act, gave a reason for each, and gave two different rules for the school.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c02-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.3392,
+     "w": 0.6366,
+     "h": 0.09
+    },
+    {
+     "x": 0.0741,
+     "y": 0.4453,
+     "w": 0.2777,
+     "h": 0.0772
+    },
+    {
+     "x": 0.067,
+     "y": 0.5788,
+     "w": 0.6643,
+     "h": 0.0836
+    },
+    {
+     "x": 0.083,
+     "y": 0.6624,
+     "w": 0.1027,
+     "h": 0.0884
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7814,
+     "w": 0.5634,
+     "h": 0.1029
+    },
+    {
+     "x": 0.0786,
+     "y": 0.9051,
+     "w": 0.1518,
+     "h": 0.0659
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10100010",
+    "A2",
+    "shorter to write"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, correct reason for using hexadecimal.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c03-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3906,
+     "w": 0.1429,
+     "h": 0.088
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5515,
+     "w": 0.0402,
+     "h": 0.0751
+    },
+    {
+     "x": 0.1,
+     "y": 0.721,
+     "w": 0.2491,
+     "h": 0.073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "new line is if score > 49:",
+    "it printed Fail before as 50 > 50 is False",
+    "(they are equal). else is what runs when",
+    "its False"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the condition is False and when else runs.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c03-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.4447,
+     "w": 0.3911,
+     "h": 0.0731
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5968,
+     "w": 0.667,
+     "h": 0.0889
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7273,
+     "w": 0.6402,
+     "h": 0.1265
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8814,
+     "w": 0.1375,
+     "h": 0.0692
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4 is what len gives and fish is what",
+    "pets[2] gives.",
+    "the index goes 0,1,2,3 so number 2 is",
+    "third. rat gets put on the end"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked each output to its line and showed how the index is counted.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c03-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.083,
+     "y": 0.4427,
+     "w": 0.5813,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0634,
+     "y": 0.587,
+     "w": 0.2232,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0625,
+     "y": 0.7391,
+     "w": 0.6018,
+     "h": 0.1028
+    },
+    {
+     "x": 0.0741,
+     "y": 0.8913,
+     "w": 0.4607,
+     "h": 0.083
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binery search and liner search",
+    "it looks in the midle and becuase its in",
+    "order it knows if the thing is in the top",
+    "half or bottom half"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that looking in the middle of an ordered list shows which half to search.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c03-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.4313,
+     "w": 0.458,
+     "h": 0.094
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5735,
+     "w": 0.6054,
+     "h": 0.0964
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7205,
+     "w": 0.6223,
+     "h": 0.1084
+    },
+    {
+     "x": 0.092,
+     "y": 0.8771,
+     "w": 0.292,
+     "h": 0.094
+    }
+   ]
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q5",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [],
+   "theme": "blank",
+   "error_line": null,
+   "feedback": {
+    "went_well": null,
+    "what_changed": null,
+    "hint": "Which parts of the CPU can you remember, and what job does each one do?"
+   },
+   "crop": "computer-science-2/crops/c03-q5.webp",
+   "line_boxes": []
+  },
+  {
+   "pupil_id": "c03",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 7
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A school has to only collect what it needs",
+    "and let you see what it has on you.",
+    "The game one is the Copyright, Designs",
+    "and Patents Act as Sam has no right",
+    "from the company to make copies.",
+    "The password one is Computer Misuse Act",
+    "1990, it is unauthorised access even if",
+    "nothing gets changed."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both laws in full, gave a reason for each and two different data rules.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c03-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3313,
+     "w": 0.5795,
+     "h": 0.0663
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4222,
+     "w": 0.4705,
+     "h": 0.0678
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5054,
+     "w": 0.5143,
+     "h": 0.0724
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5871,
+     "w": 0.5071,
+     "h": 0.0755
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6764,
+     "w": 0.4518,
+     "h": 0.0647
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7565,
+     "w": 0.5866,
+     "h": 0.074
+    },
+    {
+     "x": 0.0839,
+     "y": 0.832,
+     "w": 0.5473,
+     "h": 0.0601
+    },
+    {
+     "x": 0.0661,
+     "y": 0.9291,
+     "w": 0.2875,
+     "h": 0.0616
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "unreadable",
+    "detail": "Part of the answer is unreadable: Line 1: the first four bits of the binary answer are formed from crossed and slanting strokes and cannot be read with certainty. They may be 1010. A1 is not awarded until the teacher checks them."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binary = [?] 0010",
+    "hex = A2",
+    "programers use hex becuas it is alot",
+    "shorter so its easyer to read"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your hexadecimal value is correct, and you explained clearly why programmers like using it.",
+    "what_changed": "Some of the bits in your binary answer are hard to make out, so your teacher needs to check them.",
+    "hint": "How could you write each bit so that nobody can mistake it for another?"
+   },
+   "crop": "computer-science-2/crops/c04-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.3929,
+     "w": 0.2696,
+     "h": 0.1049
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5603,
+     "w": 0.1295,
+     "h": 0.0781
+    },
+    {
+     "x": 0.1,
+     "y": 0.6987,
+     "w": 0.5455,
+     "h": 0.1094
+    },
+    {
+     "x": 0.0857,
+     "y": 0.846,
+     "w": 0.4402,
+     "h": 0.1205
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It prints Fail becaluse 50 is not greater than",
+    "50, only equal to it."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the condition is not met.",
+    "what_changed": "Your answer stops after the explanation, so one part of the question has no response yet.",
+    "hint": "Have you done everything that the last sentence of the question asks for?"
+   },
+   "crop": "computer-science-2/crops/c04-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.4303,
+     "w": 0.675,
+     "h": 0.123
+    },
+    {
+     "x": 0.0848,
+     "y": 0.5943,
+     "w": 0.308,
+     "h": 0.1107
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "first line: fish",
+    "second line: 4",
+    "cat is number zero and dog is number one.",
+    "so dog is the second thing and you would",
+    "need pets[1] for it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both outputs in order and showed how the positions are counted.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c04-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3867,
+     "w": 0.2,
+     "h": 0.0847
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5341,
+     "w": 0.2018,
+     "h": 0.0645
+    },
+    {
+     "x": 0.1,
+     "y": 0.6298,
+     "w": 0.642,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7624,
+     "w": 0.6036,
+     "h": 0.0994
+    },
+    {
+     "x": 0.0643,
+     "y": 0.9024,
+     "w": 0.2679,
+     "h": 0.0755
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binary, linear",
+    "order tells it which half to bin"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both searches and explained in a few words what the order tells the search.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c04-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0821,
+     "y": 0.453,
+     "w": 0.1741,
+     "h": 0.0843
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5855,
+     "w": 0.4777,
+     "h": 0.1229
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "calculations: ALU",
+    "controlling: control unit",
+    "its like a drum beating quicker, on each",
+    "beat it can do a step so in one second it",
+    "gets more steps done"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your drum comparison shows very well why more gets done each second.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c04-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.3629,
+     "w": 0.2214,
+     "h": 0.0842
+    },
+    {
+     "x": 0.0777,
+     "y": 0.5097,
+     "w": 0.3063,
+     "h": 0.0864
+    },
+    {
+     "x": 0.0688,
+     "y": 0.622,
+     "w": 0.55,
+     "h": 0.108
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7279,
+     "w": 0.575,
+     "h": 0.1037
+    },
+    {
+     "x": 0.0696,
+     "y": 0.8812,
+     "w": 0.2955,
+     "h": 0.1037
+    }
+   ]
+  },
+  {
+   "pupil_id": "c04",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Computer Misuse Act becuase Sam went on",
+    "the files without permision.",
+    "Copywrite law becuase Sam copyed the game",
+    "and the owner didnt say yes",
+    "The school must keep the data safe and",
+    "must not keep it longer then they need it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the right law for each act, explained why, and gave two different rules for the school.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c04-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3361,
+     "w": 0.6545,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4493,
+     "w": 0.3741,
+     "h": 0.0882
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5707,
+     "w": 0.6286,
+     "h": 0.0799
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6822,
+     "w": 0.4098,
+     "h": 0.0782
+    },
+    {
+     "x": 0.0973,
+     "y": 0.7637,
+     "w": 0.5866,
+     "h": 0.1032
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8952,
+     "w": 0.6179,
+     "h": 0.0948
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Hex is used because there are less",
+    "digits so you dont make as many",
+    "mistakes copying it.",
+    "The answer is A2, in binary 10100010. (in",
+    "normal numbers thats 162)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason for using hex, linked to making fewer copying mistakes.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c05-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3559,
+     "w": 0.6598,
+     "h": 0.0994
+    },
+    {
+     "x": 0.0714,
+     "y": 0.4891,
+     "w": 0.5902,
+     "h": 0.1213
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6203,
+     "w": 0.3696,
+     "h": 0.1173
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7495,
+     "w": 0.7214,
+     "h": 0.1292
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8907,
+     "w": 0.4652,
+     "h": 0.0974
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it prints Fail becuase 50 is not bigger",
+    "then 50 its the same",
+    "if score >= 50:"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the condition is not met when the two numbers are the same.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c05-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.1,
+     "y": 0.4611,
+     "w": 0.6768,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6004,
+     "w": 0.3723,
+     "h": 0.1107
+    },
+    {
+     "x": 0.1,
+     "y": 0.7541,
+     "w": 0.2518,
+     "h": 0.0902
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "fish then 4",
+    "becuase pyhton starts counting at 0",
+    "so pets[2] is the thrid one"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked your answer to where Python starts counting.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c05-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.457,
+     "w": 0.1875,
+     "h": 0.0861
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6004,
+     "w": 0.7,
+     "h": 0.1393
+    },
+    {
+     "x": 0.0643,
+     "y": 0.752,
+     "w": 0.4759,
+     "h": 0.1066
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "1. binary",
+    "2. sequential",
+    "say you want 70 and the middle is 40,",
+    "everything before 40 is smaller so you",
+    "know 70 has to be after it. if it was",
+    "jumbled you couldnt tell"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your example with 70 and 40 shows very clearly why the order matters.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c05-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3627,
+     "w": 0.1187,
+     "h": 0.0944
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4785,
+     "w": 0.1839,
+     "h": 0.088
+    },
+    {
+     "x": 0.092,
+     "y": 0.6009,
+     "w": 0.5312,
+     "h": 0.0923
+    },
+    {
+     "x": 0.0732,
+     "y": 0.691,
+     "w": 0.5545,
+     "h": 0.1159
+    },
+    {
+     "x": 0.0813,
+     "y": 0.7876,
+     "w": 0.5402,
+     "h": 0.1073
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8948,
+     "w": 0.342,
+     "h": 0.0923
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the maths bit",
+    "control unit",
+    "more instructions get done each",
+    "second"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clock speed well by saying what happens each second.",
+    "what_changed": "For the first part, you described the job but did not name the part of the CPU.",
+    "hint": "What is the proper name of the part that you called the maths bit?"
+   },
+   "crop": "computer-science-2/crops/c05-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.4476,
+     "w": 0.1955,
+     "h": 0.0942
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5969,
+     "w": 0.1812,
+     "h": 0.0812
+    },
+    {
+     "x": 0.0723,
+     "y": 0.7461,
+     "w": 0.475,
+     "h": 0.1073
+    },
+    {
+     "x": 0.067,
+     "y": 0.8848,
+     "w": 0.1018,
+     "h": 0.0759
+    }
+   ]
+  },
+  {
+   "pupil_id": "c05",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 7
+    },
+    {
+     "code": "A6",
+     "line": 8
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "1) Computer Misuse Act. Sam went into",
+    "a teachers stuff when nobody had",
+    "said Sam could.",
+    "2) Copyright. The people who made the",
+    "game never agreed to Sam handing out",
+    "copies of it.",
+    "School rules: details have to be",
+    "correct and up to date, and only used",
+    "for the reason they were collected for."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each law with its reason and gave two different rules for the school.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c05-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3323,
+     "w": 0.5411,
+     "h": 0.068
+    },
+    {
+     "x": 0.0813,
+     "y": 0.4114,
+     "w": 0.45,
+     "h": 0.0759
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4858,
+     "w": 0.2054,
+     "h": 0.0506
+    },
+    {
+     "x": 0.1027,
+     "y": 0.557,
+     "w": 0.5161,
+     "h": 0.0712
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6456,
+     "w": 0.5089,
+     "h": 0.0712
+    },
+    {
+     "x": 0.0884,
+     "y": 0.712,
+     "w": 0.1545,
+     "h": 0.0506
+    },
+    {
+     "x": 0.0991,
+     "y": 0.7769,
+     "w": 0.4196,
+     "h": 0.0633
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8608,
+     "w": 0.5205,
+     "h": 0.068
+    },
+    {
+     "x": 0.0625,
+     "y": 0.9146,
+     "w": 0.5348,
+     "h": 0.0759
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "method_not_in_scheme",
+    "detail": "The method is not in the mark scheme: Changed both numbers to denary, added them, then changed the total to binary and to hexadecimal, instead of adding in binary columns. The method is valid and the results are correct."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "109 + 53 = 162",
+    "162 in binary is 10100010",
+    "10 lots of 16 and 2 left so A2",
+    "one hex letter does the job of 4 bits so",
+    "humans have way less to type"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed each step and explained how one hex digit stands for four bits.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c06-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.338,
+     "w": 0.2705,
+     "h": 0.0994
+    },
+    {
+     "x": 0.0625,
+     "y": 0.4811,
+     "w": 0.45,
+     "h": 0.1193
+    },
+    {
+     "x": 0.1,
+     "y": 0.6123,
+     "w": 0.558,
+     "h": 0.1014
+    },
+    {
+     "x": 0.0714,
+     "y": 0.7356,
+     "w": 0.7723,
+     "h": 0.1352
+    },
+    {
+     "x": 0.0821,
+     "y": 0.8569,
+     "w": 0.5536,
+     "h": 0.1312
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Fail",
+    "50 isnt more than 50",
+    "if score >= 50:"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, exact reason about comparing 50 with 50.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c06-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.4426,
+     "w": 0.0643,
+     "h": 0.0922
+    },
+    {
+     "x": 0.1,
+     "y": 0.5943,
+     "w": 0.4089,
+     "h": 0.1025
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7439,
+     "w": 0.2679,
+     "h": 0.0922
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4",
+    "fish",
+    "index starts at 0 so 2 means the third",
+    "one"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly that the index starts at 0.",
+    "what_changed": "The two outputs are not in the order that the program prints them, and they are not linked to their lines.",
+    "hint": "Which print line does the program run first?"
+   },
+   "crop": "computer-science-2/crops/c06-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.4549,
+     "w": 0.0223,
+     "h": 0.0615
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5799,
+     "w": 0.0679,
+     "h": 0.0881
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7357,
+     "w": 0.7545,
+     "h": 0.1168
+    },
+    {
+     "x": 0.0714,
+     "y": 0.9016,
+     "w": 0.0589,
+     "h": 0.0615
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The one by one one is linear search. The",
+    "sorted one is binary search, because",
+    "after checking the middle it can ignore",
+    "the half that is too big or too small.",
+    "Linear is slow on long lists."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that checking the middle lets the search ignore one half.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c06-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3629,
+     "w": 0.6875,
+     "h": 0.1361
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4903,
+     "w": 0.6196,
+     "h": 0.1015
+    },
+    {
+     "x": 0.0634,
+     "y": 0.6199,
+     "w": 0.6696,
+     "h": 0.1188
+    },
+    {
+     "x": 0.092,
+     "y": 0.7387,
+     "w": 0.6152,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8661,
+     "w": 0.4777,
+     "h": 0.121
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the arithmatic logic unit does the sums",
+    "and the controll unit sends signals.",
+    "higher clock speed means more fetch",
+    "exicute cycles every second"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts and linked clock speed to cycles every second.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c06-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.4072,
+     "w": 0.6857,
+     "h": 0.1301
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5663,
+     "w": 0.6054,
+     "h": 0.1446
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6892,
+     "w": 0.6554,
+     "h": 0.1398
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8651,
+     "w": 0.4938,
+     "h": 0.1205
+    }
+   ]
+  },
+  {
+   "pupil_id": "c06",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "password: computer misuse act, not",
+    "allowed in there",
+    "game: copyright, no permission from the",
+    "maker",
+    "school: keep data secure, keep it",
+    "accurate"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You set out each law, its reason and two different rules in a clear way.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c06-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3611,
+     "w": 0.6625,
+     "h": 0.0815
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4542,
+     "w": 0.2759,
+     "h": 0.0815
+    },
+    {
+     "x": 0.092,
+     "y": 0.574,
+     "w": 0.7393,
+     "h": 0.0849
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6822,
+     "w": 0.1143,
+     "h": 0.0732
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7804,
+     "w": 0.6232,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0964,
+     "y": 0.9018,
+     "w": 0.1688,
+     "h": 0.0715
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binary: 10100010",
+    "hexadecimal: 2A",
+    "because it saves memory in the",
+    "computer"
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "Your binary sum is correct.",
+    "what_changed": "The order went wrong when you turned your binary into hexadecimal, and your reason is about the computer rather than the people reading it.",
+    "hint": "Which group of four bits should give the first hexadecimal character you write?"
+   },
+   "crop": "computer-science-2/crops/c07-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.3884,
+     "w": 0.3348,
+     "h": 0.103
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5472,
+     "w": 0.3036,
+     "h": 0.0901
+    },
+    {
+     "x": 0.067,
+     "y": 0.7082,
+     "w": 0.5946,
+     "h": 0.118
+    },
+    {
+     "x": 0.0652,
+     "y": 0.8863,
+     "w": 0.1616,
+     "h": 0.0815
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "new line is if score > 49:",
+    "it printed Fail before as 50 > 50 is",
+    "False (they are equal). else is what",
+    "runs when its False"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the condition is False and when the else part runs.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c07-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.1,
+     "y": 0.4427,
+     "w": 0.4679,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5791,
+     "w": 0.6607,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0777,
+     "y": 0.7253,
+     "w": 0.6375,
+     "h": 0.1126
+    },
+    {
+     "x": 0.083,
+     "y": 0.8755,
+     "w": 0.3411,
+     "h": 0.0791
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4 is what len gives and fish is what",
+    "pets[2] gives.",
+    "the index goes 0,1,2,3 so number 2 is",
+    "third. rat gets put on the end"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked each output to its line and showed how the index counts.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c07-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.4308,
+     "w": 0.6616,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5791,
+     "w": 0.2491,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7253,
+     "w": 0.6768,
+     "h": 0.0909
+    },
+    {
+     "x": 0.0982,
+     "y": 0.8794,
+     "w": 0.5679,
+     "h": 0.1008
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binary search",
+    "linear search",
+    "binary search sorts the list as it goes",
+    "so if its already sorted it doesnt",
+    "crash"
+   ],
+   "theme": "idea",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You named both searches correctly.",
+    "what_changed": "The explanation changed direction when you described what binary search does to the list while it runs.",
+    "hint": "When binary search looks at one item, what can the order of the list tell it about where to look next?"
+   },
+   "crop": "computer-science-2/crops/c07-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.4237,
+     "w": 0.1946,
+     "h": 0.0823
+    },
+    {
+     "x": 0.0696,
+     "y": 0.5303,
+     "w": 0.1893,
+     "h": 0.0775
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6538,
+     "w": 0.5723,
+     "h": 0.1017
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7748,
+     "w": 0.4955,
+     "h": 0.0944
+    },
+    {
+     "x": 0.0875,
+     "y": 0.8959,
+     "w": 0.0741,
+     "h": 0.0678
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "clock speed is how many cycles happen",
+    "in a second so a higher one gets",
+    "through more instructions in the same",
+    "time.",
+    "control unit = signals",
+    "ALU = maths (it does logic too)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked clock speed to the number of instructions done in the same time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c07-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3797,
+     "w": 0.5464,
+     "h": 0.0861
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4812,
+     "w": 0.4723,
+     "h": 0.0795
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5872,
+     "w": 0.5518,
+     "h": 0.0795
+    },
+    {
+     "x": 0.0813,
+     "y": 0.6976,
+     "w": 0.0661,
+     "h": 0.0552
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8013,
+     "w": 0.3018,
+     "h": 0.0839
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8918,
+     "w": 0.4214,
+     "h": 0.0949
+    }
+   ]
+  },
+  {
+   "pupil_id": "c07",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 7
+    },
+    {
+     "code": "A2",
+     "line": 8
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A school has to only collect what it",
+    "needs and let you see what it has on",
+    "you.",
+    "The game one is the Copyright, Designs",
+    "and Patents Act as Sam has no right",
+    "from the company to make copies.",
+    "The password one is Computer Misuse",
+    "Act 1990, it is unauthorised access",
+    "even if nothing gets changed."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the right law for each act, explained why, and gave two different rules for the school.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c07-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3409,
+     "w": 0.4634,
+     "h": 0.0636
+    },
+    {
+     "x": 0.1,
+     "y": 0.4209,
+     "w": 0.4786,
+     "h": 0.0587
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5008,
+     "w": 0.0536,
+     "h": 0.044
+    },
+    {
+     "x": 0.0946,
+     "y": 0.5579,
+     "w": 0.5125,
+     "h": 0.0669
+    },
+    {
+     "x": 0.0982,
+     "y": 0.6378,
+     "w": 0.475,
+     "h": 0.062
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7113,
+     "w": 0.4366,
+     "h": 0.0555
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7765,
+     "w": 0.5089,
+     "h": 0.0685
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8581,
+     "w": 0.4652,
+     "h": 0.0506
+    },
+    {
+     "x": 0.0786,
+     "y": 0.9299,
+     "w": 0.3839,
+     "h": 0.0604
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binary = 1010 0010",
+    "hex = A2",
+    "programers use hex becuase it is alot",
+    "shorter so its easyer to read"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear reason why programmers use hex: it is shorter and easier to read.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c08-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3929,
+     "w": 0.3054,
+     "h": 0.1138
+    },
+    {
+     "x": 0.0938,
+     "y": 0.5446,
+     "w": 0.1536,
+     "h": 0.0982
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7076,
+     "w": 0.6446,
+     "h": 0.1138
+    },
+    {
+     "x": 0.0723,
+     "y": 0.8549,
+     "w": 0.5143,
+     "h": 0.1317
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you get Fail. the sign means strictly over",
+    "fifty and fifty is only level with it so the",
+    "test comes out False.",
+    "change it to greater than or equal to 50"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained exactly why the test comes out False.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c08-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4365,
+     "w": 0.7161,
+     "h": 0.1311
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5861,
+     "w": 0.6732,
+     "h": 0.1107
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7336,
+     "w": 0.3634,
+     "h": 0.084
+    },
+    {
+     "x": 0.0723,
+     "y": 0.8545,
+     "w": 0.7063,
+     "h": 0.123
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first line: fish",
+    "second line: 4",
+    "cat is number zero and dog is number one,",
+    "so dog is the second thing and you would",
+    "need pets[1] for it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You used the numbers of the first items to explain how the list is counted.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c08-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3941,
+     "w": 0.2357,
+     "h": 0.0866
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5249,
+     "w": 0.2161,
+     "h": 0.0829
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6335,
+     "w": 0.7482,
+     "h": 0.0958
+    },
+    {
+     "x": 0.0741,
+     "y": 0.768,
+     "w": 0.6777,
+     "h": 0.1031
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8748,
+     "w": 0.3027,
+     "h": 0.1031
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binary, linear",
+    "order tells it which half to bin"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that the order shows which half can be thrown away.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c08-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4313,
+     "w": 0.2188,
+     "h": 0.1301
+    },
+    {
+     "x": 0.0964,
+     "y": 0.612,
+     "w": 0.5286,
+     "h": 0.1157
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "calculations: ALU",
+    "controlling: control unit",
+    "its like a drum beating quicker, on each beat",
+    "it can do a step so in one second it gets",
+    "more steps done"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your drum beat picture shows clearly why more gets done in one second.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c08-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3715,
+     "w": 0.2562,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0893,
+     "y": 0.4838,
+     "w": 0.3795,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0679,
+     "y": 0.6263,
+     "w": 0.725,
+     "h": 0.121
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7646,
+     "w": 0.6554,
+     "h": 0.1188
+    },
+    {
+     "x": 0.0795,
+     "y": 0.8834,
+     "w": 0.2402,
+     "h": 0.0994
+    }
+   ]
+  },
+  {
+   "pupil_id": "c08",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Computer Missuse Act becuase Sam went on",
+    "the files without permision.",
+    "Copywrite law becuase Sam copyed the game",
+    "and the owner didnt say yes.",
+    "The school must keep the data safe and must",
+    "not keep it longer then they need it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named a law for each act, said why it was broken and gave two different rules.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c08-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3478,
+     "w": 0.7393,
+     "h": 0.0849
+    },
+    {
+     "x": 0.0902,
+     "y": 0.4642,
+     "w": 0.442,
+     "h": 0.0849
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5757,
+     "w": 0.7152,
+     "h": 0.1098
+    },
+    {
+     "x": 0.092,
+     "y": 0.6822,
+     "w": 0.4688,
+     "h": 0.0948
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7804,
+     "w": 0.7348,
+     "h": 0.0882
+    },
+    {
+     "x": 0.1,
+     "y": 0.8819,
+     "w": 0.5911,
+     "h": 0.1082
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "10100010",
+    "A2",
+    "because it makes the stuff nicer to do"
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "Your binary sum and your hexadecimal value are both correct.",
+    "what_changed": "Your explanation uses general words, so it does not say what exactly is better about hexadecimal.",
+    "hint": "If you compare the two ways you wrote your number, what difference do you notice between them?"
+   },
+   "crop": "computer-science-2/crops/c09-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.382,
+     "w": 0.1598,
+     "h": 0.0815
+    },
+    {
+     "x": 0.075,
+     "y": 0.5472,
+     "w": 0.042,
+     "h": 0.0815
+    },
+    {
+     "x": 0.0839,
+     "y": 0.7146,
+     "w": 0.608,
+     "h": 0.0708
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "it prints Fail becuase 50 is not bigger then",
+    "50 its the same",
+    "if score >= 50:"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that the two values are the same, and your new line works.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c09-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0723,
+     "y": 0.4368,
+     "w": 0.6839,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0893,
+     "y": 0.585,
+     "w": 0.2375,
+     "h": 0.0692
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7332,
+     "w": 0.2313,
+     "h": 0.0692
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "fish",
+    "4",
+    "because pets[2] means skip 2 letters and",
+    "lists start at 1"
+   ],
+   "theme": "idea",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You gave both printed values in the correct order.",
+    "what_changed": "The explanation changed direction when you described what the number in the brackets counts and where a list begins.",
+    "hint": "If you ask Python for each item in a short list one by one, which number do you need to get the very first one?"
+   },
+   "crop": "computer-science-2/crops/c09-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.4427,
+     "w": 0.0536,
+     "h": 0.0672
+    },
+    {
+     "x": 0.0661,
+     "y": 0.5929,
+     "w": 0.0179,
+     "h": 0.0613
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7134,
+     "w": 0.6732,
+     "h": 0.1047
+    },
+    {
+     "x": 0.067,
+     "y": 0.8656,
+     "w": 0.2527,
+     "h": 0.085
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "1. binary",
+    "2. sequential",
+    "say you want 70 and the middle is 40,",
+    "everything before 40 is smaller so you know",
+    "70 has to be after it. if it was jumbled you",
+    "couldnt tell"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your example with 70 and 40 shows very clearly why the order matters.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c09-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3515,
+     "w": 0.1161,
+     "h": 0.0727
+    },
+    {
+     "x": 0.083,
+     "y": 0.4545,
+     "w": 0.1732,
+     "h": 0.0828
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5434,
+     "w": 0.5223,
+     "h": 0.101
+    },
+    {
+     "x": 0.0768,
+     "y": 0.6707,
+     "w": 0.5786,
+     "h": 0.0869
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7778,
+     "w": 0.6152,
+     "h": 0.0768
+    },
+    {
+     "x": 0.0884,
+     "y": 0.9091,
+     "w": 0.1518,
+     "h": 0.0525
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "ALU does calculations and the control unit",
+    "sends signals. A higher clock speed makes",
+    "the computer run faster."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts of the CPU correctly.",
+    "what_changed": "The last sentence repeats what the question says, but does not yet explain why it happens.",
+    "hint": "What does clock speed actually count, and how does that affect the work the CPU gets through?"
+   },
+   "crop": "computer-science-2/crops/c09-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.4442,
+     "w": 0.683,
+     "h": 0.0968
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6352,
+     "w": 0.6562,
+     "h": 0.1141
+    },
+    {
+     "x": 0.0786,
+     "y": 0.8164,
+     "w": 0.3973,
+     "h": 0.1042
+    }
+   ]
+  },
+  {
+   "pupil_id": "c09",
+   "question_id": "q6",
+   "run_marks": [
+    4
+   ],
+   "suggested_marks": 4,
+   "run_awarded": [
+    [
+     "A2",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Both of the things Sam did break the Data",
+    "Protection Act because the files and the",
+    "game are both data and Sam had no",
+    "permission to open the files or to copy the",
+    "game from its owner. A school must keep",
+    "data secure and must keep it accurate."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained that Sam had no permission for either act, and you gave two different rules for the school.",
+    "what_changed": "At the start you put both acts under one law, although they are different kinds of act.",
+    "hint": "Is there a separate law for getting into a computer account, and another for copying something a person has made?"
+   },
+   "crop": "computer-science-2/crops/c09-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1009,
+     "y": 0.3718,
+     "w": 0.6607,
+     "h": 0.0775
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4699,
+     "w": 0.6518,
+     "h": 0.0654
+    },
+    {
+     "x": 0.0759,
+     "y": 0.5852,
+     "w": 0.592,
+     "h": 0.0775
+    },
+    {
+     "x": 0.0866,
+     "y": 0.6902,
+     "w": 0.6679,
+     "h": 0.0757
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7969,
+     "w": 0.6339,
+     "h": 0.0775
+    },
+    {
+     "x": 0.0634,
+     "y": 0.9122,
+     "w": 0.6277,
+     "h": 0.0654
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": {
+    "reason": "method_not_in_scheme",
+    "detail": "The method is not in the mark scheme: Changed both numbers to denary, added them, then changed the total to binary and to hexadecimal by counting lots of 16. The method is valid and complete."
+   },
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "109 + 53 = 162",
+    "162 in binary is 10100010",
+    "10 lots of 16 and 2 left so A2",
+    "one hex letter does the job of 4 bits so humans",
+    "have way less to type"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your check through ordinary numbers works well, and you explained what one hex character stands for.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c10-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3479,
+     "w": 0.2045,
+     "h": 0.0875
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4771,
+     "w": 0.3125,
+     "h": 0.1014
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6044,
+     "w": 0.4009,
+     "h": 0.0895
+    },
+    {
+     "x": 0.067,
+     "y": 0.7097,
+     "w": 0.6562,
+     "h": 0.1193
+    },
+    {
+     "x": 0.067,
+     "y": 0.8668,
+     "w": 0.2982,
+     "h": 0.1133
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "It prints Fail because 50 is not greater than 50,",
+    "only equal to it."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the condition is not met.",
+    "what_changed": "Your answer stops after the explanation, so one part of the question has no response yet.",
+    "hint": "Have you done everything that the last sentence of the question asks for?"
+   },
+   "crop": "computer-science-2/crops/c10-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.1,
+     "y": 0.416,
+     "w": 0.6634,
+     "h": 0.1393
+    },
+    {
+     "x": 0.0643,
+     "y": 0.5943,
+     "w": 0.2054,
+     "h": 0.1311
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q3",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4",
+    "fish",
+    "index starts at 0 so 2 means the third one"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained well how the index counts.",
+    "what_changed": "The order of your two outputs does not follow the order in which the program prints them.",
+    "hint": "Which print line does the program reach first?"
+   },
+   "crop": "computer-science-2/crops/c10-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.459,
+     "w": 0.017,
+     "h": 0.0717
+    },
+    {
+     "x": 0.0634,
+     "y": 0.5984,
+     "w": 0.0509,
+     "h": 0.082
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7439,
+     "w": 0.5955,
+     "h": 0.1066
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The one by one one is linear search. The sorted one",
+    "is binary search, because after checking the middle",
+    "it can ignore the half that is too big or too small.",
+    "Linear is slow on long lists."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what binary search can ignore after checking the middle.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c10-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3949,
+     "w": 0.6813,
+     "h": 0.1262
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5491,
+     "w": 0.6455,
+     "h": 0.1425
+    },
+    {
+     "x": 0.1009,
+     "y": 0.6846,
+     "w": 0.6884,
+     "h": 0.1495
+    },
+    {
+     "x": 0.0795,
+     "y": 0.8435,
+     "w": 0.3598,
+     "h": 0.1425
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "the arithmatic logic unit does the sums and the",
+    "controll unit sends signals. higher clock speed means",
+    "more fetch exicute cycles every second"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both parts and linked clock speed to the number of cycles each second.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c10-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3995,
+     "w": 0.6348,
+     "h": 0.1355
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5888,
+     "w": 0.6589,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0813,
+     "y": 0.7477,
+     "w": 0.4839,
+     "h": 0.1332
+    }
+   ]
+  },
+  {
+   "pupil_id": "c10",
+   "question_id": "q6",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A5",
+     "line": 3
+    },
+    {
+     "code": "A6",
+     "line": 3
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "password = copyright act, its hacking",
+    "game = computer misuse act, its piracy",
+    "school has to keep it secure and keep it correct"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You gave two different rules that a school must follow with pupil data.",
+    "what_changed": "The laws went to the wrong acts, and each reason only gives a name for the act without saying why it is against the law.",
+    "hint": "What does the name of each law tell you about the kind of act it covers, and what was Sam not allowed to do?"
+   },
+   "crop": "computer-science-2/crops/c10-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.3392,
+     "w": 0.4839,
+     "h": 0.1093
+    },
+    {
+     "x": 0.0643,
+     "y": 0.4743,
+     "w": 0.5277,
+     "h": 0.0852
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5675,
+     "w": 0.658,
+     "h": 0.1013
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "10100010",
+    "A2",
+    "shorter to write"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a short, correct reason for using hexadecimal.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c11-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0714,
+     "y": 0.3884,
+     "w": 0.1446,
+     "h": 0.0773
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5494,
+     "w": 0.0402,
+     "h": 0.0815
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7082,
+     "w": 0.2268,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "new line is if score > 49:",
+    "it printed Fail before as 50 > 50 is False",
+    "(they are equal). else is what runs when its",
+    "False"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the condition is False and when else runs.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c11-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.4368,
+     "w": 0.3786,
+     "h": 0.0771
+    },
+    {
+     "x": 0.0911,
+     "y": 0.581,
+     "w": 0.6402,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0786,
+     "y": 0.7134,
+     "w": 0.6759,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8735,
+     "w": 0.0705,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "4 is what len gives and fish is what pets[2]",
+    "gives.",
+    "the index goes 0,1,2,3 so number 2 is third. rat",
+    "gets put on the end"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked each output to its line and showed how the index is counted.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c11-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0866,
+     "y": 0.4249,
+     "w": 0.6455,
+     "h": 0.1107
+    },
+    {
+     "x": 0.0821,
+     "y": 0.6028,
+     "w": 0.0759,
+     "h": 0.0692
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7075,
+     "w": 0.6991,
+     "h": 0.1067
+    },
+    {
+     "x": 0.0991,
+     "y": 0.8755,
+     "w": 0.2902,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "binery search and liner search",
+    "it looks in the midle and becuase its in order",
+    "it knows if the thing is in the top half or",
+    "bottom half"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that looking in the middle of an ordered list shows which half to search.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c11-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.4218,
+     "w": 0.4071,
+     "h": 0.1166
+    },
+    {
+     "x": 0.0866,
+     "y": 0.5633,
+     "w": 0.6438,
+     "h": 0.1017
+    },
+    {
+     "x": 0.0759,
+     "y": 0.7047,
+     "w": 0.5437,
+     "h": 0.1092
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8685,
+     "w": 0.1437,
+     "h": 0.0868
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "clock speed is how many cycles happen in a",
+    "second so a higher one gets through more",
+    "instructions in the same time.",
+    "control unit = signals",
+    "ALU = maths (it does logic too)"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what clock speed means and linked it to the time taken.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c11-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.1018,
+     "y": 0.3898,
+     "w": 0.5348,
+     "h": 0.0846
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5011,
+     "w": 0.5196,
+     "h": 0.0891
+    },
+    {
+     "x": 0.092,
+     "y": 0.6414,
+     "w": 0.3857,
+     "h": 0.0802
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7728,
+     "w": 0.2616,
+     "h": 0.0802
+    },
+    {
+     "x": 0.0938,
+     "y": 0.8686,
+     "w": 0.3973,
+     "h": 0.1047
+    }
+   ]
+  },
+  {
+   "pupil_id": "c11",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 7
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A school has to only collect what it needs and",
+    "let you see what it has on you.",
+    "The game one is the Copyright, Designs and",
+    "Patents Act as Sam has no right from the",
+    "company to make copies.",
+    "The password one is Computer Misuse Act",
+    "1990, it is unauthorised access even if nothing",
+    "gets changed."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named both laws in full, gave a reason for each and two different data rules.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c11-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0643,
+     "y": 0.3445,
+     "w": 0.5741,
+     "h": 0.0606
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4274,
+     "w": 0.3688,
+     "h": 0.0558
+    },
+    {
+     "x": 0.0991,
+     "y": 0.496,
+     "w": 0.5152,
+     "h": 0.0654
+    },
+    {
+     "x": 0.0902,
+     "y": 0.5901,
+     "w": 0.4982,
+     "h": 0.059
+    },
+    {
+     "x": 0.1,
+     "y": 0.6746,
+     "w": 0.2884,
+     "h": 0.059
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7512,
+     "w": 0.5062,
+     "h": 0.0654
+    },
+    {
+     "x": 0.083,
+     "y": 0.8293,
+     "w": 0.5741,
+     "h": 0.0622
+    },
+    {
+     "x": 0.0821,
+     "y": 0.9314,
+     "w": 0.1634,
+     "h": 0.0526
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "binary = 1010 0010",
+    "hex = A2",
+    "programers use hex becuase it is alot shorter so its",
+    "easyer to read"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your binary and hexadecimal values are correct, and you explained why programmers like the shorter form.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c12-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.3712,
+     "w": 0.2384,
+     "h": 0.1416
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5322,
+     "w": 0.1134,
+     "h": 0.1009
+    },
+    {
+     "x": 0.0911,
+     "y": 0.706,
+     "w": 0.7125,
+     "h": 0.1288
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8777,
+     "w": 0.2,
+     "h": 0.1073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "you get fail. the sign means strictly over fifty and",
+    "fifty is only level with it so the test comes out false.",
+    "change it to greater than or equal to 50"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why the test comes out false, and your change works.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c12-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.4032,
+     "w": 0.7,
+     "h": 0.1482
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5593,
+     "w": 0.7161,
+     "h": 0.1462
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7213,
+     "w": 0.5911,
+     "h": 0.1304
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first line: fish",
+    "second line: 4",
+    "cat is number zero and dog is number one, so dog is",
+    "the second thing and you would need pets[1] for it"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both outputs in order and showed how the positions are counted.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c12-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.4111,
+     "w": 0.1848,
+     "h": 0.1087
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5553,
+     "w": 0.1795,
+     "h": 0.1047
+    },
+    {
+     "x": 0.0893,
+     "y": 0.7095,
+     "w": 0.7098,
+     "h": 0.1443
+    },
+    {
+     "x": 0.0759,
+     "y": 0.8538,
+     "w": 0.7036,
+     "h": 0.1344
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q4",
+   "run_marks": [
+    0
+   ],
+   "suggested_marks": 0,
+   "run_awarded": [
+    []
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "sorted = linear",
+    "one at a time = binary",
+    "because it splits it in half"
+   ],
+   "theme": "swap",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You remembered the names of two searches and that one of them cuts the list into parts.",
+    "what_changed": "The two search names went to the wrong descriptions, and the reason does not yet say why the order matters.",
+    "hint": "Which search could you still use if the items were all jumbled up, and why?"
+   },
+   "crop": "computer-science-2/crops/c12-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3902,
+     "w": 0.2116,
+     "h": 0.1402
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5794,
+     "w": 0.2911,
+     "h": 0.1565
+    },
+    {
+     "x": 0.075,
+     "y": 0.7734,
+     "w": 0.3518,
+     "h": 0.1285
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "calculations: ALU",
+    "controlling: control unit",
+    "its like a drum beating quicker, on each beat it can",
+    "do a step so in one second it gets more steps done"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your drum comparison shows very well why more gets done each second.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c12-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.4042,
+     "w": 0.2411,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0857,
+     "y": 0.535,
+     "w": 0.3321,
+     "h": 0.1472
+    },
+    {
+     "x": 0.067,
+     "y": 0.6893,
+     "w": 0.7179,
+     "h": 0.1542
+    },
+    {
+     "x": 0.0884,
+     "y": 0.8271,
+     "w": 0.6643,
+     "h": 0.1589
+    }
+   ]
+  },
+  {
+   "pupil_id": "c12",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "A6"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Computer Missuse Act because Sam went on the files",
+    "without permision.",
+    "Copywrite law becuase Sam copyed the game and the",
+    "owner didnt say yes",
+    "The school must keep the data safe and must not keep",
+    "it longer then they need it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You named the right law for each act, explained why, and gave two different rules for the school.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "computer-science-2/crops/c12-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.3424,
+     "w": 0.733,
+     "h": 0.1029
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4534,
+     "w": 0.225,
+     "h": 0.0997
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5595,
+     "w": 0.6857,
+     "h": 0.1061
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6865,
+     "w": 0.2768,
+     "h": 0.0997
+    },
+    {
+     "x": 0.0982,
+     "y": 0.7701,
+     "w": 0.7643,
+     "h": 0.1125
+    },
+    {
+     "x": 0.0848,
+     "y": 0.8714,
+     "w": 0.3804,
+     "h": 0.119
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": {
+  "question": "A box has a mass of 6 kg. Gravity is 10 N/kg. Find its weight.",
+  "lines": [
+   "weight = mass × gravity",
+   "= 6 × 10",
+   "= 60 N"
+  ],
+  "tips": [
+   "Start each step on a new line.",
+   "Leave a gap between numbers, so that each digit is clear.",
+   "If you make a mistake, put one line through it and write it again."
+  ],
+  "image": "tidy-example.webp"
+ }
+}

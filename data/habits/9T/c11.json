@@ -1,0 +1,11 @@
+{"record":"r109","model":"claude-sonnet-5-6","habits":[{
+"title":"Minus signs change or get lost in maths",
+"text":"In all three maths homeworks, the method is largely right, but a minus sign is lost or changed during the working. The answers that show this are all in maths.",
+"mistakes":["sign"],
+"evidence":[
+{"subject":"maths","question_id":"q1","note":"Moving +9 across gives 4x = 20 instead of -20."},
+{"subject":"maths-2","question_id":"q2","note":"-4 x -4 is written as -16."},
+{"subject":"maths-2","question_id":"q4","note":"4n = 71 becomes -4n = 71, so n is negative."},
+{"subject":"maths-3","question_id":"q1","note":"18 - 4q with q = -5 is worked as 18 - 20."}
+],
+"try_next":"Ask the pupil to circle each sign and say what happens to it at every line of working."}]}

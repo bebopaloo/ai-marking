@@ -1,0 +1,190 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "-3x + 12 = 27",
+    "-3x = 15",
+    "x = -4",
+    "check -3(-4 - 4) = -3 x -8 = 24 which",
+    "isnt 27"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 3,
+   "went_well": "You checked your value in the left side and said honestly that it did not give 27.",
+   "what_changed": "Something went wrong in the step where you divided to find x.",
+   "hint": "What do you get if you do that division again, taking care with both numbers?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "root of 64 is 8 as 8 8s are 64. other",
+    "one is minus 4. the first two minus",
+    "fours cancel to plus 16 but theres",
+    "still one minus four left over to flip",
+    "it back to minus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how the three minus fours change the sign one step at a time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "multiplyer is 0.85",
+    "60 x 0.85 = 51 pounds",
+    "becuse you still hav 85% of the price",
+    "left to pay after the 15 is gone"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the multiplier shows the part of the price you still pay.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "no its not.",
+    "-50 = 21 - 4n",
+    "4n = 71",
+    "n = 17.75 which isnt a whole number",
+    "nth term is 21 - 4n (the difference is",
+    "-4)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You solved an equation and used the value of n to give a clear reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "3/10",
+    "5/10",
+    "it has to be blue or not blue"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both probabilities as fractions and explained that one of the two outcomes has to happen.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "yes it can and it has 2 km of fuel",
+    "spare.",
+    "it goes 10 there and 10 back = 20.",
+    "10 is from 6² + 8² = 100 then root it.",
+    "6 is how far down (2 to -4) and 8 is",
+    "across (-3 to 5). its a right angle",
+    "triangle"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "B1",
+     "line": 5
+    },
+    {
+     "code": "C1",
+     "line": 4
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "F1",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed where both side lengths came from and used the spare fuel to support your decision.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your reasons clearly, and your work on roots, percentages, sequences, probability and Pythagoras is complete.",
+  "work_on": "Practise the last step when solving an equation, where you divide by a negative number.",
+  "pattern": null
+ }
+}

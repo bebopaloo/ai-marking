@@ -1,0 +1,167 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Llamo en un pueblo pequeño y mi primo vive en una",
+    "ciudad grande."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You described both places with the right articles and adjectives, and used the right form for your cousin.",
+   "what_changed": "The first verb does not carry the meaning that the English sentence asks for.",
+   "hint": "What does your first word mean in English, and is that what the sentence says?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Yo me levanto a las siete y mi hermana se levanta a",
+    "las ocho."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed both the pronoun and the verb ending when you moved from yourself to your sister.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Ayer jug[?]ó al tenis.",
+    "Mis amigos jugaron al fútbol."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the middle letters of the verb after 'Ayer' are unclear. It ends in what looks like 'ó', and I read it as 'jugó', not 'jugué'.",
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "verb_form",
+   "error_line": 1,
+   "went_well": "You used the right past form for your friends and the right phrase for both sports.",
+   "what_changed": "The verb about yourself has an ending that does not match the person who is speaking.",
+   "hint": "Who does the action in the first sentence, and which past ending goes with that person?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Past: Luis. Usual: Ana.",
+    "Comí is the past tense of comer."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both speakers and named the verb and its tense in your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "En el verano vamos a viajar a España, porque allí",
+    "hace calor."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built the near future with all its parts and used the right weather phrase.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Last year Sofia went to Iceland by plane. This year",
+    "she is going to France by train because it is cheaper.",
+    "Voy a ir means I am going to go."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 2
+    },
+    {
+     "code": "A6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You gave the reason for the train and explained what the verb phrase means.",
+   "what_changed": "One country name in your first sentence does not match the Spanish text.",
+   "hint": "Which country does Sofia name in the first sentence, if you read it again letter by letter?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use the near future and the reflexive verb well, and you gave clear reasons in your English answers.",
+  "work_on": "Practise choosing the right verb and ending for 'I', and check names against the text before you finish.",
+  "pattern": null
+ }
+}

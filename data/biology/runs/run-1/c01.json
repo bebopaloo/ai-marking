@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "mitochondria",
+    "nucleus",
+    "Muscles need a lot of energy so they",
+    "can contract, and mitochondria",
+    "release it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both parts and linked the energy a muscle needs to what mitochondria do.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Amylase breaks down starch and",
+    "protease breaks down protein. Big",
+    "molecules are too big to get into the",
+    "blood so they are made small."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched each enzyme to its food and explained why size matters for reaching the blood.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The producer is the rabbit and the",
+    "primary consumer is the grass. If",
+    "foxes die less rabbits get eaten so",
+    "there are more."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained clearly that fewer rabbits get eaten if foxes die.",
+   "what_changed": "The two roles in the first sentence are attached to the wrong living things.",
+   "hint": "Which of the living things in this field makes its own food, and which one eats?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A sperm has 23 and the fertilised egg",
+    "has 48. The sperm has half so when it",
+    "joins the egg the number doesnt",
+    "double."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You gave the sperm number correctly and explained why it must not double on joining.",
+   "what_changed": "The number for the fertilised egg does not match the rest of your explanation.",
+   "hint": "Can you check your number for the fertilised egg against the number given in the question?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "Which names do you know for the tubes that carry blood around your body?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The process that needs light is",
+    "photosynthesis. It takes in carbon",
+    "dioxide and makes glucose.",
+    "Respiration happens all the time and",
+    "takes in oxygen. At night there is no",
+    "light so photosynthesis stops and no",
+    "new oxygen is made, but respiration",
+    "still uses it up."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out both processes in order and explained the night-time fall in oxygen fully.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain reasons well, especially for muscle cells, digestion and pondweed at night.",
+  "work_on": "Practise the names of the roles in a food chain, and check numbers against the question before you finish.",
+  "pattern": null
+ }
+}

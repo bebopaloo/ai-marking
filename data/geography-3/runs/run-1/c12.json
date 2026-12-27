@@ -1,0 +1,139 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "It has a [?] [?] skin [?] [?] so the [?]",
+    "cant [?] [?]. Its roots are [?] long to get [?]",
+    "from [?] [?]."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the words describing the skin and what it does are unclear. Lines 2 and 3: several words are unclear.",
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote about long roots for getting water.",
+   "what_changed": "Some of the words about the skin could not be read.",
+   "hint": "Could you write out the part about saving water again, with a space between each word?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "[?] = [?]",
+    "[?] = [?]",
+    "flat [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Lines 1 and 2: the words on both sides of each equals sign are unclear. Line 3: only the first word can be read.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": null,
+   "what_changed": "Most of this answer could not be read.",
+   "hint": "Could you write each farming type and your reason again, with each letter formed separately?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "[?] = no jobs in the village. [?] = good [?] in [?]",
+    "[?] migration [?] [?] [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the labels, the word after 'good' and the place name are unclear. Line 2: the type of migration and the reason are unclear.",
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You picked out the lack of jobs in the village.",
+   "what_changed": "Much of the rest of the answer could not be read.",
+   "hint": "Could you write the pull factor and your reason again more slowly?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The [?] is [?] [?] [?] deep in the [?]. The",
+    "[?] is the [?] on the ground [?] above [?]. [?]",
+    "[?] [?] because [?] to the [?]."
+   ],
+   "readable": false,
+   "unreadable_note": "All three lines: the key words, including the names of the two points and the reason, are unclear.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": null,
+   "what_changed": "The key words in this answer could not be read.",
+   "hint": "Could you write each of the two points and your reason on separate lines, clearly?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The cocoa is the [?] and [?] the import.",
+    "Fairtrade helps because it [?] the farmers [?] [?]",
+    "they [?] [?] [?]."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 1: the word after 'cocoa is the' and the goods named as the import are unclear. Lines 2 and 3: what Fairtrade gives the farmers is unclear.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": null,
+   "what_changed": "The words that carry the answer could not be read.",
+   "hint": "Could you write the two goods and the Fairtrade point again, one on each line?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "[?] [?] salt [?] of [?] water. plant: good -",
+    "[?] [?] rain [?], [?] [?] good - [?] water",
+    "bad - [?] [?] oil [?] [?] [?] plant [?] [?]"
+   ],
+   "readable": false,
+   "unreadable_note": "All three lines are mostly unclear: the meaning of desalination, each advantage and disadvantage, and the point about oil cannot be read with certainty.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": null,
+   "what_changed": "Most of this answer could not be read.",
+   "hint": "Could you write each part of the question as its own clear sentence?"
+  }
+ ],
+ "summary": {
+  "did_well": "You had a go at every question, and some ideas about roots and jobs can be read.",
+  "work_on": "Write more slowly, leave a space between words and form each letter so your ideas can be read.",
+  "pattern": {
+   "text": "The handwriting cannot be read with certainty in most places, so these marks are very uncertain. The pupil should write the work again.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ]
+  }
+ }
+}

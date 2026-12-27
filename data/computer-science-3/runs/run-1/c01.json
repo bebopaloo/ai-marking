@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "it would be bigger as each pixel",
+    "needs twice the bits so twice the data.",
+    "you also get more colours. the size",
+    "now is 800 bits = 100 bytes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what happens to the amount of data for each pixel, and you gave units with your size.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "para: price, number",
+    "arg: 4, 6",
+    "25"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You sorted the parameters and the arguments into two clearly labelled lists.",
+   "what_changed": null,
+   "hint": "Could you write the steps that show how you got the printed value?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "If it isnt armed nothing happens, no",
+    "noise even with everything open. But",
+    "here it is armed, and the window being",
+    "open makes the OR bit true even",
+    "though the door is shut, so yes it",
+    "rings"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the armed system to the OR part and explained both cases clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "It keeps going while n is less than 8",
+    "and also does one more when n is 9,",
+    "so total is 25 and step 2 runs 5",
+    "times. Diamond."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named the shape for step 4 correctly.",
+   "what_changed": "The trace changed when you thought about what happens once n is no longer less than 8.",
+   "hint": "When the check in step 4 is false, which step does the flowchart go to next?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "G R J. there arent many ways it could",
+    "be done, just 25 different moves",
+    "along the alphabet, so someone could",
+    "go through each one till a real word",
+    "pops out"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You encrypted the word correctly and explained how someone could work through the possible shifts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "A benefit is quicker marking which",
+    "helps parents because they have less",
+    "marking to do. A risk is unfair marks",
+    "because it copies bias in the old",
+    "marks. Teachers should check a sample",
+    "so they can find unfair marks and fix",
+    "them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "B1",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 5
+    },
+    {
+     "code": "M2",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You explained how the old marks could lead to unfairness, and why your check would help.",
+   "what_changed": "The link slipped when you chose who gains from your benefit.",
+   "hint": "Whose job is it to do the marking that you say there would be less of?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear reasons in your written answers, especially about the alarm logic, the cipher and the risk of AI marking.",
+  "work_on": "Practise tracing a loop one step at a time, checking the condition each time to decide what happens next. Also check that the people you name fit the benefit you describe.",
+  "pattern": null
+ }
+}

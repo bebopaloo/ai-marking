@@ -1,0 +1,169 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Léa is oldest, she is 16 years old.",
+    "The writer is youngest, they are 13 years old."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both people and gave each of their ages to back it up.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Au collège, nous avons un truc de maths sévère."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "J1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "Your verb matches 'nous', and you put the adjective after the noun group with its accents.",
+   "what_changed": "One word in the middle of your sentence means 'thing', so it does not say who the school has.",
+   "hint": "Which exact French word names a person whose job is to teach?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Je suis allée au cinéma samedi.",
+    "aller takes être in the past not avoir"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "P1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right helping verb in your sentence and explained it clearly in English.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Spain already, Italy next. The first verb suis",
+    "allé is perfect tense so it happened, vais aller",
+    "is near future so it has not yet."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the tense of both verbs and said what each one tells us about time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "J'aime le chocolat, car c'est sucré, et je n'aime",
+    "pas le poisson."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "F1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You put 'le' before both foods and wrapped the negative correctly around the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Le samedi, je joue au football.",
+    "Le week-end dernier, j'ai regardé un film.",
+    "Demain, je vais visiter ma grand-mère.",
+    "It is near future because it happens tomorrow."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "V1",
+    "V2",
+    "V3",
+    "N1",
+    "N2"
+   ],
+   "evidence": [
+    {
+     "code": "V1",
+     "line": 1
+    },
+    {
+     "code": "V2",
+     "line": 2
+    },
+    {
+     "code": "V3",
+     "line": 3
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "N2",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "All three of your French sentences use the right tense.",
+   "what_changed": "Your explanation talks about when it happens, but not about how the verb is built.",
+   "hint": "Which words make up the verb in your third sentence, and what job does each one do?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use the present, perfect and near future accurately, and your accents are careful.",
+  "work_on": "Use the exact French noun for a person or thing. When you explain a tense, describe how the verb is made.",
+  "pattern": null
+ }
+}

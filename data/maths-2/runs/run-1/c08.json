@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "x - 4 = -9",
+    "x = 5",
+    "check: -3(5 - 4) = -3 x 1 = -3",
+    "thats not 27"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You checked your value carefully and noticed that the result did not match 27.",
+   "what_changed": "A sign went wrong when you moved from your first line to your value of x.",
+   "hint": "When you add 4 to a negative number, which side of zero do you end up on?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "-4 is the cube root because -4 x -4 = 16",
+    "then 16 x -4 = -64.",
+    "square root of 64 is 8 (or -8 as well)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the multiplication one step at a time to explain the negative result.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "multiplier = 1 - 0.15 = -0.85",
+    "60 x 0.85 = £51",
+    "0.15 is only the discount"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You explained clearly what 0.15 of the price stands for.",
+   "what_changed": "In your first line, a sign appeared in your multiplier that does not belong to that subtraction.",
+   "hint": "Is the result of your subtraction above or below zero?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "nth term = 4n + 21",
+    "-50 = 4n + 21",
+    "4n = -71",
+    "n = -17.75",
+    "no because n has to be a positive whole",
+    "number"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 1,
+   "went_well": "You tested -50 with your expression and gave a clear reason about what n has to be.",
+   "what_changed": "In your nth term, the sign in front of the n part does not match the way the sequence moves.",
+   "hint": "What happens to the value of your expression as n gets bigger, and does the sequence do the same?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "P(blue) = 0.3",
+    "P(not red) = 0.5",
+    "because evry countr is eether blue or it isnt",
+    "so togethr thats all of them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that every counter is in one group or the other, so together they cover them all.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "8 across, 6 down",
+    "8² = 64, (-6)² = -36",
+    "64 + -36 = 28",
+    "√28 = 5.3",
+    "x 2 = 10.6 km, less than 22 so yes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "B1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 5
+    },
+    {
+     "code": "F1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "sign",
+   "error_line": 2,
+   "went_well": "You found both lengths, and you doubled your distance for the trip there and back.",
+   "what_changed": "In your second line, a sign went wrong when you squared one of the lengths.",
+   "hint": "What sign do you get when you multiply a negative number by itself?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed your working, checked results and gave clear reasons.",
+  "work_on": "Practise keeping track of plus and minus signs, especially when you add to, or multiply, negative numbers.",
+  "pattern": {
+   "text": "Signs go wrong: a value of x, a multiplier, the n part of an nth term and a squared negative.",
+   "question_ids": [
+    "q1",
+    "q3",
+    "q4",
+    "q6"
+   ]
+  }
+ }
+}

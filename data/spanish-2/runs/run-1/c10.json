@@ -1,0 +1,173 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Mi hermana es quince años y tiene alta.",
+    "Alta ends in a because hermana is feminine."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained clearly why the describing word for your sister ends as it does.",
+   "what_changed": "In the Spanish sentence, the two verbs ended up in each other's places.",
+   "hint": "Which verb does Spanish use for someone's age, and which for what they look like?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "It is on top of the kitchen. It is small but she",
+    "likes it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You said exactly where the bedroom is and how big it is.",
+   "what_changed": "You said that she likes the room, but the question also asks why.",
+   "hint": "Which words in Lucía's sentence come after 'porque'?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me son las matemáticas porque gustan útiles.",
+    "gustan because maths is plural"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You knew that the verb for 'like' is plural here because of maths.",
+   "what_changed": "In the Spanish sentence, the two verbs ended up in each other's places.",
+   "hint": "Which part of your sentence says 'I like', and which says 'they are'?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Normaly a wite shirt but yesterday a blak t-shirt.",
+    "The verb has an acent on the e insted of a o on",
+    "the end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both items with their colours and described the change in the verb ending precisely.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado yo jugué al fútbol y entonces Pablo, mi",
+    "amigo, comió una pizza."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right past form for yourself and for Pablo, with their accents.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "El año que viene voy a estudiar francés porque",
+    "quiero trabajar en Francia. Mi hermano va a",
+    "viajar.",
+    "va is for he, voy is for I"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the whole future sentence accurately and explained who each verb is for.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your future and past verb forms are accurate, and your explanations are clear.",
+  "work_on": "Check which verb belongs in each place in a sentence, and answer every part of a question.",
+  "pattern": null
+ }
+}

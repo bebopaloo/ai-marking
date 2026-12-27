@@ -1,0 +1,170 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "There are three atoms in it (2",
+    "hydrogen and 1 oxygen). Water is a",
+    "compound not an element because two",
+    "different elements have bonded. Water",
+    "is also a liquid at room temp."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained your choice by saying that different elements have bonded.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Potasium is the most reactiv. In group",
+    "7 they get less reactve as you go",
+    "down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered both parts in clear sentences and kept the two groups separate.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "you get steam and carbon dioxide",
+    "when its starved of air a different",
+    "gas comes off called carbon monoxide,",
+    "it can kill you because it takes the",
+    "place of oxygen in your blood"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what the dangerous gas does in your blood.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "endo, gets colder. 6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the change in temperature as your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "sodium chloride. pH goes up as the",
+    "alkali neutralises the acid"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the word neutralises to explain the change in pH.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Plants made oxygen by photosynthesis.",
+    "The CO2 was used by the plants and",
+    "some dissolved into the sea. Now the",
+    "main gas is nitrogen oxide, 78%."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 4,
+   "went_well": "You explained where the oxygen came from and gave two ways the carbon dioxide went down.",
+   "what_changed": "The last part, where you name the main gas in the air today, is where it went wrong.",
+   "hint": "What does the word oxide tell you a substance contains, and does that fit the gas you meant?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear reasons, for example about bonding, the gas that harms your blood and neutralising an acid.",
+  "work_on": "Practise the names of the gases in the air today, and check whether each one is an element or a compound.",
+  "pattern": null
+ }
+}

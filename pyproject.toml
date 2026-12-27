@@ -1,7 +1,7 @@
 [project]
 name = "marking"
 version = "0.1.0"
-description = "AI marking prototype: mock class, worksheet pages, marking runs and evals"
+description = "AI marking prototype: marks handwritten homework in ten subjects and finds the patterns of each pupil"
 requires-python = ">=3.12"
 dependencies = [
     "brotli>=1.2.1",
@@ -9,7 +9,6 @@ dependencies = [
     "markdown-it-py>=4.4.0",
     "pillow>=13.0.0",
     "pydantic>=2.14.4",
-    "sympy>=1.14.0",
 ]
 
 [build-system]

@@ -1,0 +1,164 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The water one is the root cell and the oxygen",
+    "one is a red blood cell. Its long so it can",
+    "reach further down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You correctly named the cell that carries oxygen.",
+   "what_changed": "The name for the soil cell is too general, and the shape is not yet linked to how much water can get in.",
+   "hint": "What part of the outside of this cell does its shape change, and why would that matter for water?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "osmosis, water goes in. higher water",
+    "concentration outside"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the process, the direction and the reason in a few words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "height continuous, blood discontinuous. blood",
+    "only has set groups"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both examples and gave a reason about the groups.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "In it is a harmless version of the germ that",
+    "cant make you poorly. Your immune system",
+    "learns what it looks like and keeps that in",
+    "mind, so the second time it pumps out way",
+    "more antibodies and kills it before you feel",
+    "anything."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how the body remembers the germ and responds the second time.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The ovarys make eostrogen and the testies",
+    "make testosteron. They get there in the blood",
+    "stream."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both hormones and said how they travel.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Photosynthesis takes carbon dioxide into plants",
+    "which make glucose. The rabbit eats the plant.",
+    "It gets rid of the carbon by breathing.",
+    "Decomposers decompose it and it goes back."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "C1",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You traced the carbon well from the air, into the plant and on to the rabbit.",
+   "what_changed": "When the carbon leaves the rabbit and the decomposers, the processes that release it are not named correctly or fully.",
+   "hint": "Which process happens inside living cells and releases a gas, both in the rabbit and in decomposers?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your answers on osmosis, vaccines and hormones are clear and complete.",
+  "work_on": "Use the exact names of cells and processes, and say what each one does.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "incresed the curent and put more terns on the",
+    "coil.",
+    "its an electromagnet so you can switch it of",
+    "and the scrap falls of"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two clear ways to make the magnet stronger and linked switching it off to the scrap falling.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "255 x 2 = 510",
+    "510 devided by 1.5 = 340 meters per secound",
+    "becuase the sound has to go to the wall and",
+    "come back agen"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step and explained why the sound makes a journey there and back.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "every metre it lifts takes 200 J so 3 metres",
+    "is 600 J.",
+    "in one second it does a fifth of that which is",
+    "120 watts"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": false,
+   "method_note": "Reasons by unit amounts instead of quoting the formulas: the energy for each metre, scaled to 3 m, then a fifth of the total for each second. It is valid and complete.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "You reasoned clearly, one metre and then one second at a time, and gave both units.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "54 ÷ 20 = 2.7 g/cm3",
+    "Gas particles are soft so they squash down",
+    "smaller. Solid particles are hard so they keep",
+    "their size."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You showed your density calculation and gave the unit.",
+   "what_changed": "The explanation turned to what each particle is like, instead of how the particles are arranged.",
+   "hint": "If the particles themselves never change size, what else could change when you squash a gas?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "spin is 24 hours and going round the sun is 12",
+    "months. Its warmer because our half of the",
+    "earth leans to the sun then, so we get more",
+    "hours of daylight. In December it leans away.",
+    "(We are actually nearer the sun in January!)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "R1",
+    "R2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the lean of our half of the Earth to more hours of daylight, and gave both times.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The wind turbines are the renewable choice.",
+    "Wind gives off no carbon dioxide, and carbon",
+    "dioxide causes global warming. But wind is",
+    "unreliable so on still days homes may have no",
+    "electricity."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "R2",
+    "A3",
+    "R3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "R3",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You linked carbon dioxide to global warming and explained what still days could mean for homes.",
+   "what_changed": "One part of the question, about the meaning of a key word, is not answered.",
+   "hint": "Have you said what makes a resource renewable?"
+  }
+ ],
+ "summary": {
+  "did_well": "You reason through calculations step by step and explain causes clearly.",
+  "work_on": "Practise describing how particles are arranged, and check that you have answered every part of a question.",
+  "pattern": null
+ }
+}

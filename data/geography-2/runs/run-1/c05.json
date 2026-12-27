@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "plucking is the first. the second is",
+    "attrition where the rocks scrape the",
+    "valley and it goes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named the freezing and pulling process correctly.",
+   "what_changed": "The name for the second process belongs to a different kind of erosion, and the end does not say what the rock surface is like.",
+   "hint": "Which process name did you learn for rocks in ice rubbing like sandpaper, and how would the surface feel afterwards?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "the pointy end lets rain pour away so",
+    "the leaf can get more sunlight to make",
+    "its food. the roots at the bottom act",
+    "like props so the tree doesnt fall"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what both parts do, and comparing the roots to props makes their job very clear.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "push drought, pull jobs, young people",
+    "have babies"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear push factor, pull factor and reason for faster growth.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The town ground is different so the",
+    "water acts differently on it. Trees",
+    "take in water through their roots. It is",
+    "called soaking."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained that tree roots take in water.",
+   "what_changed": "The sentence about the town does not say how its ground differs, and the last line uses an everyday word instead of the geography term.",
+   "hint": "What is a town's ground made of, and what can rain do when it lands on it?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "500m is half a km, half of 6 = 3",
+    "and the church square is 2467"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": false,
+   "method_note": "The pupil treats each centimetre as half a kilometre and halves 6, without working in metres. This is valid.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used half a kilometre in a neat way to find the distance, and your grid reference is in the right order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Burning fuels gives out carbon dioxide",
+    "which traps heat from the Earth. The",
+    "sea level rising makes the glaciers melt.",
+    "The government could plant more trees."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You explained clearly which gas is given out and what it does to heat from the Earth.",
+   "what_changed": "In the sentence about the sea, the cause and the effect changed places.",
+   "hint": "Which of the two has to happen first, and what does it then do to the other?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain how things work well, such as the jobs of drip tips and roots and how heat is trapped.",
+  "work_on": "Use the exact geography terms, and check which event causes which when you explain a change.",
+  "pattern": null
+ }
+}

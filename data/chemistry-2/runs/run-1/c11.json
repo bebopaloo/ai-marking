@@ -1,0 +1,163 @@
+{
+ "pupil_id": "c11",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Water is a compound because the hydrogen and",
+    "oxygen are mixed together. There is 2",
+    "hydrogen and 1 oxygen so 4 atoms."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You chose the right type of substance and listed the atoms of each element.",
+   "what_changed": "Your reason describes a mixture, which is not how a compound is held. The total at the end also needs a check.",
+   "hint": "What is the difference between substances that are mixed and the elements in a compound?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "In group 7 it is the opposite to group 1, so",
+    "they get weaker at reacting lower down.",
+    "Potassium is the most reactive one out of the",
+    "three, it fizzes and has a lilac flame."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared Group 7 with Group 1 and added what you see when potassium reacts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "carbon dioxide and warter",
+    "if there isnt enuff oxygen you get carbon",
+    "monoxid and thats toxic"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the products and said why the gas from too little oxygen is a danger.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Endothermik because the temprature went down.",
+    "21-15 = 6 degrees"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear reason and showed your subtraction.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The pH starts low like 1 and climbs to 7. This",
+    "is because the OH ions join with the H ions and",
+    "make water. The salt is sodium chloride which",
+    "is table salt."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the change in pH using what the ions do.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Volcanoes erupted and gave out the oxygen.",
+    "Carbon dioxide dissolved into the oceans and",
+    "formed sedimentary rocks. The most common",
+    "gas is nitrogen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "evidence": [
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 3
+    },
+    {
+     "code": "B4",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave two different ways that carbon dioxide went down.",
+   "what_changed": "The source of the oxygen in your first sentence is not right. One part of the last sentence of the question is also not answered.",
+   "hint": "Which living things can put oxygen into the air, and what process do they use?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explain neutralisation, energy changes and reactivity trends clearly.",
+  "work_on": "Practise how compounds differ from mixtures and where the oxygen in the air came from. Check that you answer every part.",
+  "pattern": null
+ }
+}

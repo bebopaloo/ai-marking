@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "This is diffusion",
+    "the bits of perfume zoom about any way",
+    "they like until some end up by Mia",
+    "When its chilly they dont have as much",
+    "energy to zoom"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the perfume bits have less energy when it is chilly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "X is pure, it has a sharp melting point. An",
+    "impurity changes the melting point to",
+    "something different."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You used the idea of a sharp melting point to choose the pure solid.",
+   "what_changed": "Your last sentence says there is a change, but not what kind of change.",
+   "hint": "In which direction does the melting point move when something else is mixed in?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "its a mixture. Pencil wont dissolve. blue is",
+    "most soluble"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts briefly and accurately.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Iron is more reactive than copper so it",
+    "takes its place and copper gets made on",
+    "the nail."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained why the reaction happens by comparing the reactivity of the two metals.",
+   "what_changed": "The question asks for two products, and your answer names only one.",
+   "hint": "After the iron takes the copper's place, what new substance is in the solution?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Carbon dioxide = 5.6 g and the calcium",
+    "oxide left is 4.4 g. The carbon dioxide is",
+    "a gas so it leaves the tube."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained that carbon dioxide is a gas, so it leaves the tube.",
+   "what_changed": "Look at the step where you matched each mass to a substance.",
+   "hint": "Which substance does the question describe as being left in the tube?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Rain and ice smash little bits off the",
+    "mountain. A stream washes them away and",
+    "drops them at the bottom of the sea. More",
+    "and more lands on top and presses the old",
+    "bits tight. Stuff called minerals acts like",
+    "glue. Deep down it gets cooked and",
+    "squeezed into metamorphic rock"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You took the rock through every stage in order, in your own words, with a cause for each.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You have a strong grasp of the rock cycle, diffusion and chromatography.",
+  "work_on": "Check that you answer every part of a question, and match each number to the right substance.",
+  "pattern": null
+ }
+}

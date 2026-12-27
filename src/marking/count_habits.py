@@ -1,16 +1,17 @@
-"""Counts a proposed habit itself across the class, in place of the names of mistakes.
+"""Counts each proposed habit across the class, and decides which ones the teacher sees.
 
 Claude proposes habits from the work of one pupil (`habits.py`). Here a second job, the counter, reads
 each answer of the class that has a mistake, and says which of the proposed habits it shows. It does not see
 the pupil, the names of mistakes, or who a habit is about. Code then compares the pupil with the class.
 
-Run: uv run python -m marking.count_habits prepare|collect ...   (then marking.count_report)
+Run: uv run python -m marking.count_habits prepare|collect ...   (then marking.report)
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import math
 import random
 import sys
 from collections import Counter
@@ -19,12 +20,13 @@ from pathlib import Path
 from pydantic import Field, TypeAdapter, ValidationError
 
 from marking import habits
-from marking.class_rule import MIN_EVIDENCE, surprise
+from marking.classes import DATA, SEED, dump
 from marking.contracts import Model
-from marking.habits import Checked, Homeworks
-from marking.ten_subjects import DATA, SEED, dump
+from marking.habits import CLASSES, MIN_EVIDENCE, Homeworks
 
 OUT = DATA / "habits" / "counts"
+CHANCE = 0.01  # A pattern must be this rare for a pupil who is like the class.
+LIMIT = -math.log(CHANCE)
 
 Answer = tuple[str, str, str]  # The homework, the question and the pupil.
 Proposal = tuple[str, int]  # The pupil, and the place of the habit in the record.
@@ -33,6 +35,25 @@ Proposal = tuple[str, int]  # The pupil, and the place of the habit in the recor
 class Shows(Model):
     answer: str
     shows: list[str] = Field(description="The codes of the habits that this answer shows. Often empty")
+
+
+class Counted(Model):
+    """The answers of the class that show one proposed habit."""
+
+    pupil: str
+    habit: int = Field(description="The place of the habit in the record of the pupil")
+    shown: list[Answer]
+
+
+class Checked(Model):
+    """One proposed habit after the comparison with the class. The teacher sees it if there are no faults."""
+
+    habit: habits.Habit
+    subjects: list[str]
+    seen: int
+    expected: float
+    score: float
+    faults: list[str]
 
 
 PROMPT = """\
@@ -68,29 +89,29 @@ def read(homeworks: Homeworks) -> list[Answer]:
     ]
 
 
-def answer_codes(homeworks: Homeworks, search: str) -> dict[str, Answer]:
+def answer_codes(homeworks: Homeworks, group: str) -> dict[str, Answer]:
     keys = sorted(read(homeworks))
-    random.Random(f"{SEED}-count-answers-{search}").shuffle(keys)
+    random.Random(f"{SEED}-count-answers-{group}").shuffle(keys)
     return {f"a{n:03}": k for n, k in enumerate(keys, 1)}
 
 
-def habit_codes(records: dict[str, habits.HabitRecord], search: str) -> dict[str, Proposal]:
+def habit_codes(records: dict[str, habits.HabitRecord], group: str) -> dict[str, Proposal]:
     keys = sorted((p, n) for p, r in records.items() for n in range(len(r.habits)))
-    random.Random(f"{SEED}-count-habits-{search}").shuffle(keys)
+    random.Random(f"{SEED}-count-habits-{group}").shuffle(keys)
     return {f"h{n:02}": k for n, k in enumerate(keys, 1)}
 
 
-def prepare(jobs: Path, search: str, size: int = 60) -> int:
+def prepare(jobs: Path, group: str, size: int = 60) -> int:
     if jobs.exists() and any(jobs.iterdir()):
         raise ValueError(f"{jobs} is not empty")
-    homeworks, records = habits.load_homeworks(habits.SEARCHES[search]), habits.load_records(search)
+    homeworks, records = habits.load_homeworks(group), habits.load_records(group)
     listed = [
         {"habit": c, "title": records[p].habits[n].title, "text": records[p].habits[n].text}
-        for c, (p, n) in habit_codes(records, search).items()
+        for c, (p, n) in habit_codes(records, group).items()
     ]
     answers = {(s, a.question_id, a.pupil_id): a for s, r in homeworks.items() for a in r.answers}
     groups = []
-    codes = answer_codes(homeworks, search).items()
+    codes = answer_codes(homeworks, group).items()
     for s, r in homeworks.items():
         for q in r.assignment.questions:
             mine = [(c, answers[k]) for c, k in codes if k[:2] == (s, q.id)]
@@ -126,10 +147,10 @@ def prepare(jobs: Path, search: str, size: int = 60) -> int:
     return len(parts)
 
 
-def collect(jobs: Path, search: str) -> list[str]:
+def collect(jobs: Path, group: str) -> list[str]:
     """Saves the counts if every answer has a decision and every code exists."""
-    homeworks, records = habits.load_homeworks(habits.SEARCHES[search]), habits.load_records(search)
-    known, faults, rows = habit_codes(records, search), [], []
+    homeworks, records = habits.load_homeworks(group), habits.load_records(group)
+    known, faults, rows = habit_codes(records, group), [], []
     for job in sorted(jobs.glob("set-*")):
         asked = [a["answer"] for g in json.loads((job / "answers.json").read_text()) for a in g["answers"]]
         try:
@@ -141,55 +162,59 @@ def collect(jobs: Path, search: str) -> list[str]:
             faults.append(f"{job.name}: the answers do not match")
         faults += [f"{job.name}: {g.answer}: no habit {h}" for g in got for h in g.shows if h not in known]
         rows += got
-    if not faults and {r.answer for r in rows} != set(answer_codes(homeworks, search)):
+    if not faults and {r.answer for r in rows} != set(answer_codes(homeworks, group)):
         faults.append("an answer is missing")
     if not faults:
-        dump(OUT / f"{search}.json", [r.model_dump() for r in sorted(rows, key=lambda r: r.answer)])
+        answers = answer_codes(homeworks, group)
+        shown = {h: sorted(answers[r.answer] for r in rows if h in r.shows) for h in known}
+        dump(
+            OUT / f"{group}.json",
+            [{"pupil": p, "habit": n, "shown": shown[h]} for h, (p, n) in known.items()],
+        )
     return faults
 
 
-def load_shown(search: str) -> dict[Proposal, set[Answer]]:
+def load_shown(group: str) -> dict[Proposal, set[Answer]]:
     """The answers of the class that show each proposed habit."""
-    homeworks, records = habits.load_homeworks(habits.SEARCHES[search]), habits.load_records(search)
-    answers, known = answer_codes(homeworks, search), habit_codes(records, search)
-    shown: dict[Proposal, set[Answer]] = {p: set() for p in known.values()}
-    for row in TypeAdapter(list[Shows]).validate_json((OUT / f"{search}.json").read_bytes()):
-        for h in row.shows:
-            shown[known[h]].add(answers[row.answer])
-    return shown
+    rows = TypeAdapter(list[Counted]).validate_json((OUT / f"{group}.json").read_bytes())
+    return {(r.pupil, r.habit): set(r.shown) for r in rows}
 
 
-def against_class(
-    shown: set[Answer], mistakes: list[Answer], pupil: str, leave_one: bool = False
-) -> tuple[int, float]:
-    """How often the pupil shows the habit, and how often the others do, for as many other mistakes.
+def surprise(seen: int, expected: float) -> float:
+    """Minus the log of the chance to see this many or more, if the pupil is like the class."""
+    if seen == 0 or expected <= 0:
+        return 0.0
+    below = sum(math.exp(-expected) * expected**k / math.factorial(k) for k in range(seen))
+    return -math.log(max(1e-12, 1 - below))
 
-    The formula is the one in `habits.against_class`. Only the count is different. `leave_one` leaves out
-    the one other pupil who shows the habit most: two pupils with the same habit can hide each other.
+
+def against_class(shown: set[Answer], mistakes: list[Answer], pupil: str) -> tuple[int, float]:
+    """How often the pupil shows the habit, and how often a usual pupil with as many mistakes does.
+
+    The class leaves out the one other pupil who shows the habit most. Two pupils with the same habit must not
+    hide each other.
     """
     everybody = {p for _, _, p in mistakes} | {pupil}
     wanted = Counter(p for _, _, p in shown)
     rest = Counter(p for _, _, p in mistakes)
     rest.subtract(wanted)
     others = sorted(everybody - {pupil}, key=lambda p: (wanted[p], p))
-    counted = others[:-1] if leave_one else others
+    counted = others[:-1]
     usual = sum(wanted[p] for p in counted) / len(counted)
     level = (rest[pupil] + 3) / (sum(rest[p] for p in others) / len(others) + 3)
     return wanted[pupil], usual * level
 
 
-def check(
-    habit: habits.Habit, homeworks: Homeworks, shown: set[Answer], pupil: str, leave_one: bool = False
-) -> Checked:
+def check(habit: habits.Habit, homeworks: Homeworks, shown: set[Answer], pupil: str) -> Checked:
     faults = habits.faults_of(habit, habits.answers_of(homeworks, pupil))
     agreed = [
         (c.subject, c.question_id) for c in habit.evidence if (c.subject, c.question_id, pupil) in shown
     ]
     if len(agreed) < MIN_EVIDENCE and not faults:
         faults.append("the count confirms fewer than three cited answers")
-    seen, expected = against_class(shown, read(homeworks), pupil, leave_one)
+    seen, expected = against_class(shown, read(homeworks), pupil)
     score = surprise(seen, max(expected, 0.05)) if seen > expected else 0.0
-    if score <= habits.LIMIT and not faults:
+    if score <= LIMIT and not faults:
         faults.append("does not stand out from the class")
     return Checked(
         habit=habit,
@@ -201,11 +226,11 @@ def check(
     )
 
 
-def check_all(search: str, homeworks: Homeworks, leave_one: bool = True) -> dict[str, list[Checked]]:
-    shown = load_shown(search)
+def check_all(group: str, homeworks: Homeworks) -> dict[str, list[Checked]]:
+    shown = load_shown(group)
     return {
-        p: [check(h, homeworks, shown[p, n], p, leave_one) for n, h in enumerate(r.habits)]
-        for p, r in habits.load_records(search).items()
+        p: [check(h, homeworks, shown[p, n], p) for n, h in enumerate(r.habits)]
+        for p, r in habits.load_records(group).items()
     }
 
 
@@ -215,12 +240,12 @@ def main(argv: list[str] | None = None) -> int:
     for name in ("prepare", "collect"):
         sub = commands.add_parser(name)
         sub.add_argument("--jobs", type=Path, required=True)
-        sub.add_argument("--search", choices=habits.SEARCHES, required=True)
+        sub.add_argument("--class", dest="group", choices=CLASSES, required=True)
     args = parser.parse_args(argv)
     if args.command == "prepare":
-        print(f"{prepare(args.jobs, args.search)} job folders")
+        print(f"{prepare(args.jobs, args.group)} job folders")
     else:
-        faults = collect(args.jobs, args.search)
+        faults = collect(args.jobs, args.group)
         print("\n".join(faults) or "Saved the counts")
         return 1 if faults else 0
     return 0

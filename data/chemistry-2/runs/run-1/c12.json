@@ -1,0 +1,173 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "It is a compound because the hydrogen and the oxygen",
+    "are chemically bonded and they are different elements."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "Your reason says both that the elements are different and that they are chemically bonded.",
+   "what_changed": "One part of the question has no answer yet.",
+   "hint": "Have you answered the last sentence of the question, about one molecule?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "potassium. 7 goes down"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered both parts of the question.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "CO2 and water. makes carbon monoxide, which is",
+    "poisonous"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the products and said why the gas made with too little oxygen is a danger.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Exothermic, because the temperature went down and exo",
+    "means the heat has exited. 21-15=6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You noticed that the temperature went down and worked out the change correctly.",
+   "what_changed": "The type of reaction you chose does not fit the change in temperature that you described.",
+   "hint": "If the solution gets colder, where is the energy moving from and to?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "you make sodium chloride",
+    "the number gets bigger, the alkali cancels out the acid",
+    "bit by bit so its less and less acidic"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly that the alkali cancels out the acid bit by bit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Nitrogen is the most common now at about 80%. oxygen",
+    "is only 21%. The oxygen came from plants",
+    "photosynthesising. Carbon dioxide got locked up in fossil",
+    "fuels like coal, and also in limestone made from shells.",
+    "Volcanoes had put it there at the start."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "B3",
+     "line": 4
+    },
+    {
+     "code": "B4",
+     "line": 1
+    },
+    {
+     "code": "B5",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and gave two different places where carbon dioxide was locked away.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know combustion, neutralisation and how the atmosphere changed, and you give good detail.",
+  "work_on": "Check that you answer every part, and practise linking a temperature change to the way energy moves.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Becuase a baby dosent have faith yet and cant",
+    "make the promisses. They do beleivers baptism",
+    "where the persons whole body is dunked in a pool."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained your reason clearly and described exactly how the water is used.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The mornign one is called suhoor and the one at",
+    "night is iftaar. They fast becuase it is one of the",
+    "5 pillers of Islam."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both meals and linked the fast to an important part of Islam.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The cupboard is the Ark and the platform is the",
+    "bimah. The reader points along the words with the",
+    "yad which is normally silver with a little hand on the",
+    "end."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You named both places correctly and described what a yad looks like.",
+   "what_changed": "You said what the yad is like and how it is used, but not why it is needed.",
+   "hint": "What might happen to the scroll if there were no pointer?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The braclet is the Kara and the sord is the Kirpan.",
+    "They wear the braclet to remind them to do good",
+    "things with there hands."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both items and gave a thoughtful reason for wearing the bracelet.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Because all of the different gods and goddesses",
+    "are really just different forms of the same one",
+    "God, so it isnt lots of separate ones."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why many gods can still mean one God.",
+   "what_changed": "Your explanation is there, but one thing the question asks you to name is missing.",
+   "hint": "What do Hindus call the one supreme spirit?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Fighting back protects people and the Quran lets",
+    "Muslims fight if they are attacked. But war kills",
+    "innocent people and the Bible says do not kill. In my",
+    "opinion the country should not fight back."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave both sides and supported each one with a religious teaching.",
+   "what_changed": "You gave your own view, but stopped before saying why you hold it.",
+   "hint": "What is it that makes you think this about the country?"
+  }
+ ],
+ "summary": {
+  "did_well": "You know key words and beliefs from several religions, and you explain them clearly.",
+  "work_on": "Before you move on, check that you have answered each part of the question, including any why.",
+  "pattern": {
+   "text": "One required part of a multi-part question is left out: a reason in two answers and a name in one.",
+   "question_ids": [
+    "q3",
+    "q5",
+    "q6"
+   ]
+  }
+ }
+}

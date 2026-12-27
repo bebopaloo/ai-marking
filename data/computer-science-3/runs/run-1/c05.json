@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "it would be bigger as each pixel needs",
+    "twice the bits so twice the data. you",
+    "also get more colours. the size now is",
+    "800 bits = 100 bytes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the extra bits for each pixel to more data, and gave your sizes with their units.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "para: price, number",
+    "arg: 4, 6",
+    "25"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You sorted the parameters from the arguments correctly and clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "If it isnt armed nothing happens, no",
+    "noise even with everything open. But",
+    "here it is armed, and the window being",
+    "open makes the OR bit true even though",
+    "the door is shut, so yes it rings"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how the OR part and the armed part work together.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "it outputs 16. step 2 runs a few times",
+    "until n is too big. the shape is a square"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "F1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "Your output is correct, and you saw that the loop stops because of the value of n.",
+   "what_changed": "The question asks how many times step 2 runs, but your words do not give an exact count. Check the shape for step 4 too, as it asks a yes or no question.",
+   "hint": "If you write down n and total each time round the loop, what can you count?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "G R J. there arent many ways it could",
+    "be done, just 25 different moves along",
+    "the alphabet, so someone could go",
+    "through each one till a real word pops",
+    "out"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both why the cipher is weak and how someone would use that weakness.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "benifit - saves techers time so they can",
+    "plan lessons",
+    "risk - it could mark some pupils",
+    "unfarely becuase if the old marking was",
+    "unfair the AI lerns to do the same",
+    "reduce - train it on loads of diffrent",
+    "work from all sorts of pupils so it lerns",
+    "more kinds of answer and doesnt just",
+    "know one style"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 3
+    },
+    {
+     "code": "R2",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "M2",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the risk to the old marking and explained why your way of reducing it would help.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear reasons and link causes to results, especially in the logic, cipher and AI questions.",
+  "work_on": "Practise giving exact counts and exact names when a question asks for them, for example when you trace a flowchart.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "record": "r166",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Minus signs change or get lost in maths",
+   "text": "In all three maths homeworks, a minus sign is lost, added or not changed during the working. The method around it is often right.",
+   "mistakes": [
+    "sign"
+   ],
+   "evidence": [
+    {
+     "subject": "maths",
+     "question_id": "q1",
+     "note": "4x = 20 should be −20; moving the 9 changed the sign."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q3",
+     "note": "10/15 − 12/15 is given as 2/15, without the minus."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q5",
+     "note": "−5 − 7 is given as 12, so the gradient and direction are wrong."
+    },
+    {
+     "subject": "maths",
+     "question_id": "q6",
+     "note": "2x = 28 + 12: the 12 kept the wrong sign across the equals sign."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q1",
+     "note": "From x − 4 = −9 the answer is x = 5, not −5."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q3",
+     "note": "Multiplier written as −0.85 for 1 − 0.15."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q4",
+     "note": "nth term written as 4n + 21 for a falling sequence."
+    },
+    {
+     "subject": "maths-2",
+     "question_id": "q6",
+     "note": "(−6)² written as −36."
+    },
+    {
+     "subject": "maths-3",
+     "question_id": "q1",
+     "note": "18 − (−20) worked as 18 − 20."
+    },
+    {
+     "subject": "maths-3",
+     "question_id": "q2",
+     "note": "Factor written as −3x, not 3x."
+    },
+    {
+     "subject": "maths-3",
+     "question_id": "q4",
+     "note": "−2x > −6 should be −2x > 6."
+    },
+    {
+     "subject": "maths-3",
+     "question_id": "q5",
+     "note": "Range worked as 8 − 4; the minus on −4 is lost."
+    }
+   ],
+   "try_next": "Ask the pupil to say aloud what happens to each sign, line by line, while solving one equation with negatives."
+  }
+ ]
+}

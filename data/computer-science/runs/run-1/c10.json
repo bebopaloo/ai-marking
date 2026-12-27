@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "45. Computers use binary because their switches",
+    "only have two states, on and off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained binary by saying that the switches have only two states.",
+   "what_changed": "The question asks for three things, and one of them has no answer here.",
+   "hint": "Which part of the question have you not answered yet?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "first = 10 (1+2+3+4), second = 4. This is because",
+    "the end number in a range is not included."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed how the total builds up and gave a clear rule about the end of a range.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It checks 9 first and 23 second. Its sorted so you",
+    "know which half to throw away."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained well that a sorted list tells you which half to throw away.",
+   "what_changed": "The order of the two checks went wrong in your first sentence.",
+   "hint": "Where in the list does a binary search look before it knows anything about the target?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "RAM is volatile so the unsaved line is lost. Saving",
+    "puts it in secondary storage which is non-volatile.",
+    "Device: SSD"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the words volatile and non-volatile correctly to explain both parts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A LAN covers a small area like one school. A WAN",
+    "covers a big area like the whole world. A school",
+    "has a network so people can share files."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave an example for each size of network and a good reason for a school to have one.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Phishing",
+    "Sign 1: it says do it now or your account will be",
+    "deleted",
+    "Sign 2: it says Dear student not Jo",
+    "Do: delete it, report it to IT",
+    "Why: to get into Jo's account and take personal",
+    "information"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out every part clearly and said exactly what the attacker would do.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas with accurate words, especially about ranges, memory and staying safe online.",
+  "work_on": "Check that every part of a question has an answer, and practise tracing the order in which a binary search checks numbers.",
+  "pattern": null
+ }
+}

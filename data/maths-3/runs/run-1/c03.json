@@ -1,0 +1,163 @@
+{
+ "pupil_id": "c03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "It is positive because when you times two",
+    "negative numbers you get a positive, and",
+    "-3 x -3 is that. Also q is negative too.",
+    "2 x 9 = 18",
+    "4 x -5 = -20",
+    "18 - -20 = 38"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You handled taking away a negative number well and explained your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "3x(2x - 5)",
+    "expand it, the brackets I mean"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You factorised fully and said to expand the brackets as a check.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "juniors = 84 ÷ 3 x 7 = 196",
+    "girls = 196 ÷ 4 = 49",
+    "boys = 147"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You labelled both groups and took a quarter of your juniors correctly.",
+   "what_changed": "The two numbers in the fraction changed jobs when you worked out the juniors.",
+   "hint": "Should the number of juniors be bigger or smaller than the whole club, and what does the bottom of a fraction tell you to do?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "-2x > 6",
+    "x < -3",
+    "-3 is not a soloution becuase x has to be",
+    "less then -3 and -3 isnt less than itsself,",
+    "it is equel"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You turned the sign round and explained why the boundary value is not included.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "What could you do to the list of temperatures first to help you find the middle one?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "speed going = 18 x 1.5 = 27 km/h",
+    "time back = 18 ÷ 15 = 1.2 hours = 72 min",
+    "90 + 20 + 72 = 182 mins so home at 12:17",
+    "going was faster because 27 km/h is",
+    "more than 15 km/h"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "M2",
+    "A2",
+    "A3",
+    "C1"
+   ],
+   "evidence": [
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "C1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You worked out the time back and the time Sam got home correctly.",
+   "what_changed": "The way you combined the distance and the time for the speed going does not give a speed.",
+   "hint": "What does km/h tell you to do with the kilometres and the hours?"
+  }
+ ],
+ "summary": {
+  "did_well": "You did well with negative numbers, factorising, the inequality and the journey times.",
+  "work_on": "Practise what each part of a fraction means and how to find a speed, and have a go at every question.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Karim is very talkitive, Lea dosnt say much becuase she",
+    "is shy and he likes her becos she is a good lisener."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three questions accurately.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Sunny on sunday. Paul likes spring more because of how",
+    "summer is, he doesnt like the weather then."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave Sunday's weather and Paul's favourite season correctly.",
+   "what_changed": "Your reason became general and does not say what it is about summer that Paul dislikes.",
+   "hint": "What do the last words of the French text tell you about the weather in summer?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "J'ai mal à la gorge.",
+    "She can't play because she broke something."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You started the French sentence with the correct subject and verb.",
+   "what_changed": "The body part in your French sentence is not the one in the English. In part (b), the answer does not say exactly what is broken.",
+   "hint": "Which French word names the part of the body that hurts in a headache, and what does « le bras » mean?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Je voudrais un kilo de pommes et un litre de lait."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a polite verb and wrote both amounts correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Nous avons visité un musée.",
+    "The writer was disappointed because it was not open."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You formed the past tense correctly.",
+   "what_changed": "The place in your French sentence is a different one from the English. In part (b), the word « it » does not say what was not open.",
+   "hint": "Which French word means the building in the English sentence, and what does « la boutique » mean?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Sami would like a job as an animal doctor, a vet, since",
+    "animals are something he really loves. For Inès, sitting",
+    "in an office sounds dull and she would be bored there.",
+    "Je vais travailler dans un hopital dans deux ans."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "F1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both people's reasons fully and wrote a clear French sentence about the future.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You wrote the market order and the future sentence well, and you explained Sami's and Inès's reasons fully.",
+  "work_on": "Name the exact thing in your English answers, and practise the French words for parts of the body and places.",
+  "pattern": {
+   "text": "Some English answers are too general and do not name the exact detail from the French.",
+   "question_ids": [
+    "q2",
+    "q3",
+    "q5"
+   ]
+  }
+ }
+}

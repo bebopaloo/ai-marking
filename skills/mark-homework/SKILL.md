@@ -69,32 +69,36 @@ Otherwise (also for blank answers) `method_in_scheme` is `true` and `method_note
 
 ### 5. Name the mistake
 
-`theme` is one code, or `null` when there is nothing to report. Choose the code for the **first** mistake.
-Lines that do not try to answer the question (a note or a drawing) are not `blank`: use `other`, line 1.
+`theme` is one code, or `null` when there is nothing to report. Choose the code for the mistake that cost the
+**first** mark. The same names serve every subject. Name what the pupil **did**, not the topic of the question.
 
 | Code | Meaning |
 |---|---|
-| `sign` | A plus or minus sign is wrong or gets lost. |
-| `slip` | The method is right, but a calculation, copy or recall is wrong once. |
-| `ratio_parts` | Divides the total by each part of a ratio, not by the total number of parts. |
-| `additive` | Adds or subtracts where the task needs another method, such as multiplying or squaring. |
-| `stopped_early` | The work is right so far, but the last step is missing. |
-| `angle_fact` | Uses the wrong angle fact, such as the wrong total for a shape. |
+| `slip` | Knows what to do, but one small thing goes wrong: a calculation, or a copied number, date, name or word. |
+| `swap` | Puts two things the wrong way round, such as cause and effect, two names, two roles, or the parts of a fraction. |
+| `no_reason` | Says what, but the question also needs why or how, and the answer does not say it. |
+| `half_answer` | Answers one part well, and leaves out another part or item that the question asks for. |
+| `vague` | Uses words such as "it", "stuff" or "things" where the mark needs the exact word or detail. |
 | `blank` | No answer. |
-| `order` | Does operations in the wrong order. |
-| `unlike_terms` | Combines terms of different kinds, such as an x term and a number. |
+| `idea` | States or uses a wrong idea, fact, meaning or method. |
+| `sign` | A plus or minus sign is wrong or gets lost. |
+| `verb_form` | In another language: the right verb, but the wrong person, the wrong tense, or not changed at all. |
+| `language` | In another language: any other error, such as gender, agreement, an accent, word order or spelling. |
 | `no_working` | The answer has no working that shows how the pupil got it. |
-| `idea` | States a wrong scientific idea or fact. |
-| `no_reason` | Says what happens, but does not say why. |
-| `missing_idea` | Everything there is right, but a needed idea or step is left out, and it is not only the last step. |
-| `formula` | Uses the wrong formula, or puts the numbers in the wrong places. |
 | `unit` | The number is right, but the unit is wrong or missing. |
 | `other` | A real mistake that no code above fits. |
 
+If two codes fit, take the narrower one: `sign` and `swap` before `slip`, `swap` before `idea`, `verb_form` before
+`language`. If the missing part is a reason, use `no_reason`. If it is anything else, use `half_answer`.
+
+Lines that do not try to answer the question (a note or a drawing) are not `blank`: use `other`, line 1.
+
 `error_line` is the 1-based position in `transcription` of the line where the mistake starts: the first
-wrong line, not the wrong final answer. For `stopped_early` it is the last line. For `no_working` it is 1.
-For `blank`, `no_reason` and `missing_idea`, and when `theme` is `null`, it is `null`.
+wrong or vague line, not the wrong final answer. For `no_working` it is 1.
+For `blank`, `no_reason` and `half_answer`, and when `theme` is `null`, it is `null`.
 A fully correct answer with working has `theme` `null`.
+
+In French and Spanish, copy each accent as written, also when it is wrong or missing. Write the feedback in English.
 
 ### 6. Long written answers
 

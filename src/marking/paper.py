@@ -18,7 +18,8 @@ from pathlib import Path
 
 from markdown_it import MarkdownIt
 
-ROOT = Path(__file__).resolve().parents[2]
+from marking.contracts import ROOT
+
 SOURCE = ROOT / "docs" / "whitepaper.md"
 OUT = ROOT / "web" / "public"
 FONTS = ROOT / "web" / "node_modules" / "@fontsource"

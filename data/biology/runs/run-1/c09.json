@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "mitochondria",
+    "nucleus",
+    "Muscles need a lot of energy so they can",
+    "contract, and mitochondria release it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both parts and linked the energy a muscle needs to what mitochondria do.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Amylase breaks down protein and protease",
+    "breaks down starch. Big molecules are too",
+    "big to get into the blood."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained clearly why big molecules are a problem for getting into the blood.",
+   "what_changed": "The two enzymes are matched to each other's foods in the first sentence.",
+   "hint": "Is there a clue in the name of each enzyme about which food it works on?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The producer is grass and the primary",
+    "consumer is the rabbit. If lots of foxes die",
+    "the number of rabbits goes up."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You correctly named the producer and the primary consumer.",
+   "what_changed": "The last sentence repeats what happens to the rabbits but does not say why.",
+   "hint": "What did the foxes do to the rabbits, and how does that change when there are fewer foxes?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "23 in the sperm and 46 in the fertilised egg.",
+    "The egg gives 23 and the sperm gives 23 so",
+    "the baby gets 46 altogether."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both numbers and showed how the sperm and egg add up to the full set.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Arteries carry blood away and veins carry",
+    "it back. Arteries have thick walls to keep",
+    "the blood warm."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You correctly said which vessels carry blood away and which carry it back.",
+   "what_changed": "The reason given for the thick wall is about temperature, which is not what the wall is for.",
+   "hint": "What is the blood like just after the heart has pumped it out?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The process that needs light is",
+    "photosynthesis. It takes in carbon dioxide",
+    "and makes glucose. Respiration happens all",
+    "the time and takes in oxygen. At night there",
+    "is no light so photosynthesis stops and no",
+    "new oxygen is made, but respiration still",
+    "uses it up."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 4
+    },
+    {
+     "code": "A6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and explained clearly why oxygen falls at night.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the parts of cells, chromosome numbers and the processes in pondweed very well.",
+  "work_on": "Practise matching each enzyme to its food, and check that every why question has a reason.",
+  "pattern": null
+ }
+}

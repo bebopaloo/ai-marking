@@ -1,0 +1,86 @@
+{
+ "record": "r458",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Puts paired items the wrong way round",
+   "text": "In several subjects, mainly Spanish, geography and computer science, the answers bring in the right items but exchange their places, order or roles. Other kinds of mistake also appear.",
+   "mistakes": [
+    "swap"
+   ],
+   "evidence": [
+    {
+     "subject": "geography",
+     "question_id": "q5",
+     "note": "The income figures are given to the wrong countries."
+    },
+    {
+     "subject": "spanish",
+     "question_id": "q4",
+     "note": "Past and usual are given to the wrong speakers."
+    },
+    {
+     "subject": "computer-science",
+     "question_id": "q3",
+     "note": "The first and second numbers checked are in the wrong order."
+    },
+    {
+     "subject": "chemistry-2",
+     "question_id": "q5",
+     "note": "Acid and alkali swap roles in the pH change."
+    },
+    {
+     "subject": "biology-2",
+     "question_id": "q4",
+     "note": "Slow reactions and a slowed nervous system are reversed as cause and effect."
+    },
+    {
+     "subject": "history-2",
+     "question_id": "q3",
+     "note": "The Spanish and English sides are exchanged in the fire ship account."
+    },
+    {
+     "subject": "geography-2",
+     "question_id": "q4",
+     "note": "The town and forest reasons are given to the wrong places."
+    },
+    {
+     "subject": "geography-2",
+     "question_id": "q5",
+     "note": "The two halves of the grid reference are in the wrong order."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q1",
+     "note": "The verbs 'es' and 'tiene' are in each other's places."
+    },
+    {
+     "subject": "spanish-2",
+     "question_id": "q3",
+     "note": "The verbs 'son' and 'gustan' are in each other's places."
+    },
+    {
+     "subject": "computer-science-2",
+     "question_id": "q3",
+     "note": "The two printed outputs are in the wrong order."
+    },
+    {
+     "subject": "computer-science-2",
+     "question_id": "q6",
+     "note": "The two laws are given to the wrong acts."
+    },
+    {
+     "subject": "spanish-3",
+     "question_id": "q2",
+     "note": "The weather for today and tomorrow is exchanged."
+    },
+    {
+     "subject": "french-3",
+     "question_id": "q3",
+     "note": "Cause and result are exchanged around 'because'."
+    }
+   ],
+   "try_next": "For a two-part answer, ask the pupil to label which item goes with which before writing, then check against the question."
+  }
+ ]
+}

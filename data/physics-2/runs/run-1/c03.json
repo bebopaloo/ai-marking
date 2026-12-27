@@ -1,0 +1,171 @@
+{
+ "pupil_id": "c03",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The pressure will increase because the",
+    "same force is squashed onto a smaller",
+    "area. Also the crate still weighs 600 N.",
+    "Before turning it the pressure is 300",
+    "pascals."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that the same force is squashed onto a smaller area.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "400 x 1.5 = 600 Nm",
+    "Sam has to sit nearer because Sam weighs",
+    "more than Priya."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You showed your working for Priya's moment and gave its unit.",
+   "what_changed": "Your explanation compares the weights but does not link them to the turning effect on each side.",
+   "hint": "What has to be true about the two moments for the seesaw to balance?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "mass = 5 kg",
+    "wieght = 5 x 1.6 = 8 newtons",
+    "The wieght is diffrent becuase the moon",
+    "has weeker gravaty then earth."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed how you worked out the weight and explained why it changes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The base uses radiation and the water",
+    "uses convection. Hot water rises because",
+    "it is more dense than cold."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named how energy spreads through the water.",
+   "what_changed": "The way you named for the metal base does not fit a solid, and the density idea in your reason needs another look.",
+   "hint": "How do the particles in a solid pass energy on to their neighbours?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "blank",
+   "error_line": null,
+   "went_well": null,
+   "what_changed": null,
+   "hint": "In each circuit, how many paths can the current take from one side of the battery to the other?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "40, angle in = angle out",
+    "towards normal, light slows",
+    "leaves: away from normal, 40"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered each stage of the ray's path in short, clear points.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You work well with pressure, weight and the path of light through glass.",
+  "work_on": "Practise how energy moves through solids and liquids, and try every question, including circuits.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "pupil_id": "c08",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "More current in the wire, and a bigger",
+    "coil. You use an electromagnet because you",
+    "can control it."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You said that more current in the wire makes the magnet stronger.",
+   "what_changed": "The second way and the reason are too general to show exactly what you mean.",
+   "hint": "What exactly would you change about the coil, and what can the crane do with the scrap because of this kind of magnet?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its not 265 because the clap goes to the",
+    "wall and then returns to her, so it goes",
+    "double. Echos are just reflected sound.",
+    "speed = 340 m/s (510 m in 1.5 s)"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the journey to the wall and back, and gave the speed with its unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Power first needs the work. work is force",
+    "times distance so 600 Nm. Then 600 shared",
+    "over 5 seconds is 120 J/s. The box gains",
+    "gravitational energy too."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each step in order and gave a unit with both answers.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "2.7 g/cm3",
+    "gas particles far apart, solid ones already",
+    "touching"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "R1",
+    "R2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared how the particles are spaced in a gas and in a solid.",
+   "what_changed": null,
+   "hint": "Can you show the calculation that led to your density?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "in june the northen hemisfere is tilted",
+    "twoards the sun so the sunlight hits us",
+    "more strait on.",
+    "orbit = 365 days",
+    "spin = 24 howers"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "R1",
+    "R2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the tilt to how the sunlight reaches us, and gave both times.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Bad thing first: if its a calm day the",
+    "blades dont turn so the village could have",
+    "a power cut.",
+    "The renewable one is wind because more",
+    "wind keeps coming however much we use.",
+    "Gas is a fossil fuel made over millions of",
+    "years.",
+    "Wind lets out no greenhouse gases when its",
+    "running, and those gases trap heat round",
+    "the Earth."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "R1",
+    "A2",
+    "R2",
+    "A3",
+    "R3"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 4
+    },
+    {
+     "code": "A2",
+     "line": 8
+    },
+    {
+     "code": "R2",
+     "line": 9
+    },
+    {
+     "code": "A3",
+     "line": 1
+    },
+    {
+     "code": "R3",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every part and explained clearly what a calm day would mean for the village.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your explanations of echoes, seasons and wind power are clear and complete.",
+  "work_on": "Practise naming the exact thing you would change and the exact result, instead of a general phrase.",
+  "pattern": null
+ }
+}

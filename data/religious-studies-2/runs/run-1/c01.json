@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Babies cant choose to believe.",
+    "Adult baptism, they go right under the",
+    "water."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear reason and described how the water is used.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "suhur, iftar.",
+    "to learn self control"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both meals and gave a good reason for fasting.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The scrolls get read on the bimah in",
+    "the middle of the synagogue. A yad is",
+    "used so that the reader does not",
+    "touch the holy writing."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You named the platform and explained clearly why a yad is used.",
+   "what_changed": "One of the things the question asks you to name is missing.",
+   "hint": "Have you named both the place where the scrolls are read and the place where they are stored?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Kara is the bracelet, kirpan is the",
+    "sword. The circle shows that God has",
+    "a beginning and an end that goes",
+    "round."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named both the bracelet and the sword correctly.",
+   "what_changed": "Your idea about the circle is a good start, but what you say it shows about God is not right.",
+   "hint": "If you trace your finger around a circle, what do you notice about where it starts and stops?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The one supreme spirit is Brahma and",
+    "Brahman is just the creator god. Shiva",
+    "and Vishnu and the others are all",
+    "forms of the one spirit."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained well that the different gods are forms of one spirit.",
+   "what_changed": "Two names that look alike have been given each other's roles.",
+   "hint": "How could you check which of the two similar names goes with which role?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "My view is that its only right as a last",
+    "resort, as that way nobody dies who",
+    "didnt have to. Against fighting: killing",
+    "is wrong, one of the Ten",
+    "Commandments is do not kill. For",
+    "fighting: it stops an evil enemy taking",
+    "over, and Sikhs believe in a just war",
+    "when everything else has failed. Some",
+    "countries have no army."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 7
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both sides with a teaching for each, and a view with a reason.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear reasons and you support both sides of an argument with religious teachings.",
+  "work_on": "Check that you have answered every part of a question, and take care with names that look alike.",
+  "pattern": null
+ }
+}

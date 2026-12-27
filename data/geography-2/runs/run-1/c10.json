@@ -1,0 +1,173 @@
+{
+ "pupil_id": "c10",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "the scraping one is abrasion and it leaves",
+    "scratches on the rock. the freezing one is",
+    "plucking. glaciers move very slowly too"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both erosion processes correctly and described what happens to the rock.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "drip tipps let the rain drip of the leaf so",
+    "bacterea dosnt grow on it. butress roots keep",
+    "the tall tree stedy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both features and gave a clear reason why drip tips help the leaf.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Push: drought. Pull: jobs. Young adults live for",
+    "longer so hardly anyone dies and it fills up."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave a clear push factor and a clear pull factor.",
+   "what_changed": "The explanation about young adults turns to how long people live, which is not what makes this group add to the city so quickly.",
+   "hint": "What big family events often happen to people when they are young adults?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "in town the roots drink the water and in the",
+    "forest the concrete stops it soaking in. its called",
+    "soaking"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You had ideas about both roots and concrete affecting where water goes.",
+   "what_changed": "From the first line, the two places are attached to the wrong reasons. The last part uses an everyday word instead of the geography term.",
+   "hint": "If you picture a town street and then a woodland floor, what would you find under your feet in each one?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6724",
+    "6x500=3000",
+    "3000x1000=3000000 km"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You used the map scale correctly to multiply by the number of centimetres.",
+   "what_changed": "The two parts of the grid reference are in the wrong order. The last step changes the units in the wrong direction.",
+   "hint": "On a map, do you read along the bottom or up the side first?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "When we burn coal and oil it lets out carbon",
+    "dioxid. This traps the heat coming of the earth",
+    "so it gets warmer. The sea gets higher becuase",
+    "water expands when its hot. The goverment could",
+    "put a tax on carbon."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built a full chain of ideas, from burning fuels to rising seas and a government action.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained climate change very clearly and showed good knowledge of glaciers and rainforests.",
+  "work_on": "Check which way round paired things go, such as places and their reasons. Practise changing between units of distance.",
+  "pattern": null
+ }
+}

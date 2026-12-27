@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c07",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "compound because hydrogen and",
+    "oxygen are two different elements",
+    "bonded together.",
+    "It has 2 hydrogen and 1 oxygen so that",
+    "is 4 atoms"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 5,
+   "went_well": "You gave a clear reason about two different elements being bonded together.",
+   "what_changed": "The total changed from what your own list of atoms shows.",
+   "hint": "If you draw each atom in your list and count them one at a time, what do you find?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "In group 7 it is the opposite to group",
+    "1, so they get weaker at reacting lower",
+    "down. Potassium is the most reactive",
+    "one out of the three, it fizzes and has",
+    "a lilac flame."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared Group 7 with Group 1 and said clearly what happens lower down.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "carbon dioxide and warter",
+    "if there isnt enuff oxygen you get",
+    "carbon monoxid and thats toxic"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the gas made with too little oxygen and said why it matters.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Endothermic because the reaction gives",
+    "out its heat so there is less left in it.",
+    "6 °C"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You chose the type of reaction and gave the temperature change with its unit.",
+   "what_changed": "The reason describes which way the heat moves, and this is where the thinking went wrong.",
+   "hint": "In this type of reaction, where does the energy start and where does it end up?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "The pH starts low like 1 and climbs to",
+    "7. This is because the OH ions join",
+    "with the H ions and make water. The",
+    "salt is sodium chloride which is table",
+    "salt."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the change using what happens to the ions.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "tiny green algae in the sea used",
+    "sunlight and carbon dioxide to make",
+    "food and let out oxygen",
+    "the CO2 dropped because of that",
+    "using it up, and loads of it soaked",
+    "into the oceans",
+    "now air is nearly four fifths nitrogen"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 4
+    },
+    {
+     "code": "B3",
+     "line": 5
+    },
+    {
+     "code": "B4",
+     "line": 7
+    },
+    {
+     "code": "B5",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described how algae used sunlight and let out oxygen.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You gave detailed explanations, especially about the ions in neutralisation and how the atmosphere changed.",
+  "work_on": "Practise describing which way energy moves in reactions, and check your totals when you count atoms.",
+  "pattern": null
+ }
+}

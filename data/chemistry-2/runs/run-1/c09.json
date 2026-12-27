@@ -1,0 +1,175 @@
+{
+ "pupil_id": "c09",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "There are three atoms in it (2 hydrogen and",
+    "1 oxygen). Water is a compound not an",
+    "element because two different elements",
+    "have bonded. Water is also a liquid at",
+    "room temp."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained your choice by saying that different elements have bonded.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Potasium is the most reactiv. In group 7",
+    "they get less reactve as you go down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered both parts in clear sentences.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Carbon dioxide and hydrogen.",
+    "Too little oxygen makes carbon monoxide",
+    "which is toxic."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You named the gas made with too little oxygen and said why it is dangerous.",
+   "what_changed": "The pair of products for complete burning is where it went wrong.",
+   "hint": "When the hydrogen in methane burns, what does it join with, and what does that make?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "endo, gets colder. 6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the change in temperature as your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "sodium chloride. pH goes up as the alkali",
+    "neutralises the acid"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the word neutralises to explain the change in pH.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "algae did photosynthesis so made oxygen.",
+    "CO2 used in photosynthesis and dissolved",
+    "in sea. nitrogen 78%"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "R1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 2
+    },
+    {
+     "code": "B4",
+     "line": 3
+    },
+    {
+     "code": "B5",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the new oxygen to algae and photosynthesis in a short, clear sentence.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear reasons about bonding, temperature, neutralisation and the changing atmosphere.",
+  "work_on": "Practise what is made when a fuel burns in plenty of oxygen.",
+  "pattern": null
+ }
+}

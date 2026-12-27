@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "100 bytes. 8 bits means more bits for every",
+    "pixel so more data"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly why more bits for each pixel means more data.",
+   "what_changed": null,
+   "hint": "Could you write the steps that show how you worked out the size?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "price and number are the parameters (the",
+    "empty boxes in the def line). 4 and 6 are",
+    "the arguments that get put in them. On",
+    "the screen you see twenty five"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the difference between parameters and arguments in your own words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "yes it sounds. The system is armed and the",
+    "window is open, and OR means you only",
+    "need one of the door or window."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave a clear reason that covers both the armed system and how OR works.",
+   "what_changed": "Your answer stopped before the last part of the question.",
+   "hint": "Which other situation does the final sentence of the question ask you about?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "step 4 is a decision box. n goes 1 3 5 7",
+    "and then 9 which stops it. step 2 happens",
+    "4 times and the total at the end is 16.",
+    "the start and end are ovals"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You tracked the values of n and saw exactly when the loop stops.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "There are only 25 possible keys, so an",
+    "attacker can use brute force and test",
+    "each one until the message makes sense."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You named a real weakness and explained how an attacker would use it.",
+   "what_changed": "You went straight to the explanation and left out the first task in the question.",
+   "hint": "What does the question ask you to do with the word before you explain?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Marks come back faster so pupils get",
+    "feedback sooner. Risk: unfair marks as it",
+    "copies any bias teachers had in the old",
+    "marking. Teachers check some marks",
+    "because a person can spot unfair ones and",
+    "change them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1",
+    "R2",
+    "M1",
+    "M2"
+   ],
+   "evidence": [
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "B2",
+     "line": 1
+    },
+    {
+     "code": "R1",
+     "line": 2
+    },
+    {
+     "code": "R2",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "M2",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered the benefit, the risk, its cause and a way to reduce it, each with a clear link.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your reasons clearly, and you traced the flowchart carefully.",
+  "work_on": "Before you finish, check each part of the question and tick it off once you have answered it.",
+  "pattern": null
+ }
+}

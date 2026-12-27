@@ -1,0 +1,170 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "christmas is the birth of jesus",
+    "easter is the resurrection of jesus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the right event for both festivals.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Sawm is when you fast from dawn to",
+    "sunset. Zakah is when you give money",
+    "to needy people. Ramadan is when the",
+    "Quran was first revealed so they fast",
+    "then."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both pillars and linked the fast to the Quran.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It begins on Thursday at sunset and",
+    "ends on Saturday at nightfall. God",
+    "rested on the seventh day."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave the end of Shabbat correctly and a clear reason for keeping it.",
+   "what_changed": "The mistake is in the day on which Shabbat begins.",
+   "hint": "If Shabbat lasts about one day and you know when it ends, on which evening must it start?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Guru Granth Sahib. Anyone can come",
+    "whatever their religion, and everyone",
+    "sits on the floor together."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two different ways the langar shows equality.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Karma is your actions. Hindus try to",
+    "do good so that they are reborn into a",
+    "better life."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained well why belief in karma leads Hindus to do good.",
+   "what_changed": "The first part of the question, about the name for the eternal soul, has no answer.",
+   "hint": "Which Hindu word have you learnt for the soul that lives on from one life to the next?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Many Buddhists dont eat meat. The",
+    "First Precept is not to kill or harm",
+    "living things. Eating meat means",
+    "animals are killed.",
+    "Many Christians think it is fine to eat",
+    "meat."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You explained the Buddhist view fully and linked the First Precept to meat.",
+   "what_changed": "The Christian view is stated, but not why Christians hold it.",
+   "hint": "What in the Bible or Christian belief might lead someone to think this?"
+  }
+ ],
+ "summary": {
+  "did_well": "You write clear answers and explain how beliefs affect what people do.",
+  "work_on": "Check each part of a question has an answer, including reasons, and practise when Shabbat begins.",
+  "pattern": null
+ }
+}

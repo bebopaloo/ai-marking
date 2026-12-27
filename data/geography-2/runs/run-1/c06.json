@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "the scraping one is abrasion and it leaves",
+    "scratches on the rock. the freezing one",
+    "is plucking. glaciers move very slowly too"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You matched both erosion processes correctly and described what happens to the rock.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "drip tipps let the rain drip of the leaf so",
+    "bacterea dosnt grow on it. butress roots",
+    "keep the tall tree stedy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both features and gave a clear reason why drip tips help the leaf.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Push is drought. Pull is all the stuff they",
+    "have in cities. Young adults will have",
+    "children."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You gave a clear push factor and linked young adults to having children.",
+   "what_changed": "The pull factor uses a general word instead of naming something exact.",
+   "hint": "Which one particular thing in a city might make someone want to move there?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The town has tarmac so water cant soak",
+    "in. Trees stop some rain reaching the",
+    "ground, which is infiltration. Soaking into",
+    "the ground is interception."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You explained clearly why water cannot get into the ground in a town.",
+   "what_changed": "Near the end, two process names ended up attached to the wrong descriptions.",
+   "hint": "Which of your two process words describes rain being caught before it lands, and which describes what happens at the ground?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "2467. 3000m = 3km"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the grid reference and showed the change from metres to kilometres with units.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "When we burn coal and oil it lets out",
+    "carbon dioxid. This traps the heat coming",
+    "of the earth so it gets warmer. The sea",
+    "gets higher becuase water expands when",
+    "its hot. The goverment could put a tax",
+    "on carbon."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built a full chain of ideas, from burning fuels to rising seas and a government action.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained climate change in a clear, linked way and showed good knowledge of glaciers and rainforests.",
+  "work_on": "Use exact words instead of general ones, and check that each process name matches its description.",
+  "pattern": null
+ }
+}

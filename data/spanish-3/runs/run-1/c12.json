@@ -1,0 +1,172 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Los sábados juego al tenis con Lucía.",
+    "Its jugar because tocar is only for things you do on",
+    "your own."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "T1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "Your Spanish sentence is accurate, including the accent on sábados.",
+   "what_changed": "The change is in your explanation, where you say what tocar is used for.",
+   "hint": "What kinds of things have you seen people use tocar with?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Burgos, its very cold and snowing. Tomorrow will be",
+    "sunny and windy. It is the future"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "T1",
+    "M1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You picked out the town and all the weather details for both days.",
+   "what_changed": "You said that it is about the future, but not how you can tell.",
+   "hint": "Which Spanish words in the second sentence told you when this would happen?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza. Feet are plural"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the Spanish sentence correctly and noticed what is different about feet.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "No I cant. I am 5 euros short. Quisiera comprar la",
+    "camisa azul. I would have to save up"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish sentence is correct and you used the price to explain your answer.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El sábado fui a Málaga y comí paella. You use comí",
+    "because paella is a feminine word"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "Your translation is accurate, with the accents on sábado and comí.",
+   "what_changed": "Your explanation links the form of the verb to the food, not to the verb's own job in the sentence.",
+   "hint": "When did the eating happen, and how does a Spanish verb show that?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Nurse. because she likes helping people.",
+    "Voy a ser médico. spanish doesnt use un with jobs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "J1",
+    "W1",
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "V1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 2
+    },
+    {
+     "code": "R1",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You wrote the Spanish sentence well and explained clearly why there is no word for 'a'.",
+   "what_changed": "One part of the question about Nerea's message has no answer.",
+   "hint": "Have you answered everything the question asks about each person in the message?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your Spanish translations are accurate, and you understood the reading passages well.",
+  "work_on": "Practise explaining why a Spanish verb or phrase is used, and check that you have answered every part of a question.",
+  "pattern": {
+   "text": "The Spanish and the meaning are right, but the explanation of why a form is used is wrong or missing.",
+   "question_ids": [
+    "q1",
+    "q2",
+    "q5"
+   ]
+  }
+ }
+}

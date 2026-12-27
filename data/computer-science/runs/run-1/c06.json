@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "00101101 = 32+8+4+1 = 45. 16 bits is 2",
+    "bytes. The circuits only have two",
+    "states, on and off."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the place values you added and explained the two states of the circuits.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "First it prints 0 because total = 0 at",
+    "the start, then 4. range stops before 5."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained the rule about where a range stops.",
+   "what_changed": "For the first output, you used the starting value of total without following what the loop does before the print.",
+   "hint": "What happens to total each time the loop runs, before anything is printed?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "first 23",
+    "second 9",
+    "Because if the middle number is bigger",
+    "than what you want you know it must be",
+    "on the left, which only works if sorted."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how comparing with the middle tells you which side to search.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The new line was in RAM which loses data",
+    "with no power. The saved part is in",
+    "storage which keeps it. It could be on",
+    "the CPU."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 4,
+   "went_well": "You explained clearly why RAM loses the new line and storage keeps the saved part.",
+   "what_changed": "The part you named at the end has a different job from keeping files.",
+   "hint": "Which piece of hardware could you save a file on and find it there next week?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A LAN covers a whole country or the",
+    "world and a WAN covers one building.",
+    "Schools network so they can share",
+    "printers."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a good reason for a school to use a network: sharing printers.",
+   "what_changed": "The two network names got attached to the wrong descriptions.",
+   "hint": "What does the first letter of each name stand for?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Phishing",
+    "Sign 1: it says do it now or your account",
+    "will be deleted",
+    "Sign 2: it says Dear student not Jo",
+    "Do: delete it, report it to IT",
+    "Why: to get into Jo's account and take",
+    "personal information"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out every part clearly and said exactly what the attacker would do.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained binary, binary search and staying safe online clearly and in detail.",
+  "work_on": "Trace code line by line, keeping track of each value, and check what the letters in network and hardware names stand for.",
+  "pattern": null
+ }
+}

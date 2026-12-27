@@ -1,0 +1,174 @@
+{
+ "pupil_id": "c05",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Los sábados juego al tenis con Lucía.",
+    "You use jugar becuase tennis is a",
+    "sport, its not an insturment."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You translated accurately and linked your choice of verb to tennis being a sport.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "In Burgos today its freezing and",
+    "snowwing. Tommorow it will be suny and",
+    "windy. I know because va a means going",
+    "to."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "T1",
+    "M1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave all the weather details and explained which words show the future.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Me duele la cabeza. For the feet you",
+    "have to change it to duelen."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "N1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You wrote the Spanish sentence accurately.",
+   "what_changed": "You say that the verb changes for the feet, but not why it changes.",
+   "hint": "What is different about the number of things hurting when it is your feet?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Quiero comprar la camisa azul. No, its",
+    "25."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote the Spanish sentence accurately and used the price in your answer.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "como means I eat so thats no good here.",
+    "El sábado fui a Málaga y comí paella.",
+    "como can also mean like."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used both past tense verbs correctly and explained why the other form does not fit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "She wants to be a nurse as she likes",
+    "helping with things. Her brother is 20",
+    "and a firefighter.",
+    "Voy a ser doctora. No una because it",
+    "is a job."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "J1",
+    "B1",
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "V1",
+     "line": 4
+    },
+    {
+     "code": "D1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 2,
+   "went_well": "You wrote the Spanish sentence accurately and explained why there is no word for 'a'.",
+   "what_changed": "Your reason for her choice of job stops short of saying exactly what she likes to do.",
+   "hint": "Which words come after «ayudar» in Nerea's message, and what do they tell you?"
+  }
+ ],
+ "summary": {
+  "did_well": "Your Spanish translations are accurate, and you explain tenses and verb choices clearly.",
+  "work_on": "Give the reason as well as the change, and include the exact detail from a Spanish text.",
+  "pattern": null
+ }
+}

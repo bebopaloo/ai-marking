@@ -1,0 +1,165 @@
+{
+ "pupil_id": "c04",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The diafram contracts and goes flat. This",
+    "makes the volum of the chest bigger so the",
+    "presure inside gets lower and air comes in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the change in the chest's volume to the change in pressure, and then to the air coming in.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "The bisep contracts and the trisep relaxs.",
+    "You need pairs becuase a mussle can only",
+    "pull it cant push the bone back."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both muscles and gave a clear reason why one muscle cannot do the job alone.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "pollination, fertilisation, seed"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both processes and what the ovule becomes, all in the right order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "It slows the brain and nerves down so you",
+    "take longer to react to things on the road",
+    "like a red light."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained clearly why a slower brain is a danger on the road, and gave a good example.",
+   "what_changed": "The question has three parts, and the last part about long-term damage is not answered.",
+   "hint": "Which part of the body does the last sentence of the question ask you to name?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "starch to sugar. its denatured"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both substances and used the correct scientific word for what boiling does to the enzyme.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Space and mates. The greys hunt and eat",
+    "the red squirrels so there are less reds",
+    "and less are born. The hawks will go down",
+    "because they have lost their food."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 4,
+   "awarded": [
+    "F1",
+    "F2",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave two different things that animals compete for, and explained what happens to the hawks and why.",
+   "what_changed": "The explanation of why the reds fall starts from a wrong idea about how the two kinds of squirrel affect each other.",
+   "hint": "What do both kinds of squirrel need from the wood, and which kind is better at using it?"
+  }
+ ],
+ "summary": {
+  "did_well": "You use key science words well and explain breathing, muscles and enzymes clearly.",
+  "work_on": "Check that you have answered every part of a question, and practise how two species compete with each other.",
+  "pattern": null
+ }
+}

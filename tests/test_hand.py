@@ -3,7 +3,7 @@ import random
 import pytest
 from PIL import ImageChops, ImageStat
 
-from marking.hand import LEVELS, RAISED, SHAPES, line_width, make_hand, strike, write_line
+from marking.hand import LEVELS, RAISED, SHAPES, line_width, make_hand, write_line
 
 LINE = "75 × 10 = 705"
 
@@ -56,14 +56,6 @@ def test_character_boxes_hold_the_ink_of_the_line():
     assert min(b[1] for b in boxes) <= top + 2 and max(b[3] for b in boxes) >= bottom - 2
 
 
-def test_a_struck_line_keeps_its_writing_and_gets_more_ink():
-    hand = make_hand("a", 2)
-    line = write_line(LINE, hand, 30, random.Random(1))
-    struck = strike(line, hand, 30, random.Random(2))
-    assert ink(struck.mask) > ink(line.mask)
-    assert ink(ImageChops.subtract(line.mask, struck.mask)) == 0
-
-
 def test_a_longer_line_is_wider():
     hand = make_hand("a", 2)
     assert line_width("84 = 2 × 42", hand) > line_width("84", hand) > 0
@@ -84,3 +76,9 @@ def test_a_decimal_point_does_not_get_crowded():
         ]
         assert widths == pytest.approx([widths[0]] * 5, abs=0.02)
         assert widths[0] > 0.1
+
+
+def test_a_pupil_keeps_the_same_letters_from_one_day_to_the_next():
+    monday, friday = (make_hand("a", 2, day) for day in ("maths", "history"))
+    assert monday != friday
+    assert monday.slant == pytest.approx(friday.slant, abs=0.12)

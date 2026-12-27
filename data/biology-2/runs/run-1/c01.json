@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The sheet of muscle under your lungs",
+    "squeezes tight and pulls downwards.",
+    "Your chest has more room in it then, so",
+    "the air outside is pushing harder than",
+    "the air inside and it gets shoved in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in your own words how more room in the chest leads to air being pushed in from outside.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "My biceps gets short and fat and my",
+    "triceps goes loose. A muscle is able to",
+    "tug on a bone but it can never shove it,",
+    "so there has to be a second one to",
+    "drag the arm straight again."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both muscles and explained very clearly why a second muscle is needed.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The bee does pollination. When the",
+    "nuclei join it is called fertiliser. Then",
+    "the ovule turns into a baby plant."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You correctly named what the bee does when it carries pollen.",
+   "what_changed": "The word for the joining of the nuclei became the name of a different thing, and the last step is not what an ovule turns into.",
+   "hint": "When you open up a fruit, what do you find inside that each ovule has turned into?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "slows it down. slower reactions. liver"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts briefly and correctly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Amylase breaks down starch into",
+    "saliva. When you boil it the amylase is",
+    "denatured so it cant work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You named what amylase breaks down and used the correct scientific word for what boiling does to it.",
+   "what_changed": "The substance that is made got mixed up with the liquid that amylase is found in.",
+   "hint": "What kind of substance would you taste if you chewed bread for a long time?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "1 somewhere to nest 2 a partner. The",
+    "big greys hog the acorns and nuts. That",
+    "leaves hardly anything for the reds so",
+    "they get weak and die over winter, and",
+    "a weak squirrel cant have many kittens.",
+    "If every squirrel is gone the hawks go",
+    "hungry and there will be less of them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 6
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built a full chain from the greys taking the food to weaker reds and fewer young, and you said why the hawks are affected.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain how one thing leads to another very clearly, especially in breathing, muscles and the squirrel question.",
+  "work_on": "Practise the exact science words and substances in plant reproduction and digestion.",
+  "pattern": null
+ }
+}

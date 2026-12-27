@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c06",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "109 + 53 = 162",
+    "162 in binary is 10100010",
+    "10 lots of 16 and 2 left so A2",
+    "one hex letter does the job of 4 bits so",
+    "humans have way less to type"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": false,
+   "method_note": "Changed both numbers to denary, added them, then changed the total to binary and to hexadecimal, instead of adding in binary columns. The method is valid and the results are correct.",
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed each step and explained how one hex digit stands for four bits.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Fail",
+    "50 isnt more than 50",
+    "if score >= 50:"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a short, exact reason about comparing 50 with 50.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "4",
+    "fish",
+    "index starts at 0 so 2 means the third",
+    "one"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You explained clearly that the index starts at 0.",
+   "what_changed": "The two outputs are not in the order that the program prints them, and they are not linked to their lines.",
+   "hint": "Which print line does the program run first?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The one by one one is linear search. The",
+    "sorted one is binary search, because",
+    "after checking the middle it can ignore",
+    "the half that is too big or too small.",
+    "Linear is slow on long lists."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that checking the middle lets the search ignore one half.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "the arithmatic logic unit does the sums",
+    "and the controll unit sends signals.",
+    "higher clock speed means more fetch",
+    "exicute cycles every second"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named both parts and linked clock speed to cycles every second.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "password: computer misuse act, not",
+    "allowed in there",
+    "game: copyright, no permission from the",
+    "maker",
+    "school: keep data secure, keep it",
+    "accurate"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    },
+    {
+     "code": "A6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each law, its reason and two different rules in a clear way.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key terms and give short, exact reasons.",
+  "work_on": "When a question asks for things in order, follow the program one line at a time.",
+  "pattern": null
+ }
+}

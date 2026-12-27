@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "diffusion. particles move randomly.",
+    "cold = less energy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the cold room to the particles having less energy.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "X is the pure one cos Y takes from 72",
+    "to 77 to go so its got other bits in.",
+    "Extra bits make stuff melt when its",
+    "less hot than normal."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the way Y melts over several degrees to decide which solid is pure.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Black ink is not pure. A pen line would",
+    "get soaked up and split into colours",
+    "as well. The blue one doesnt cling to",
+    "the paper as much as the others."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what would go wrong with a line drawn in pen.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "The products are copper and iron",
+    "sulfide. It happens because iron is",
+    "more reactive than copper."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You explained the reaction by comparing how reactive iron and copper are.",
+   "what_changed": "The name of one product changed from the kind of compound you started with in the solution.",
+   "hint": "Which part of the name of the starting solution should stay the same when the metals swap?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "4.4g, the gas escapes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the mass with its unit and said that a gas escapes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Frist wethering brakes the rock up.",
+    "Then rivers transprot the peices to the",
+    "sea were they are deposted. The layers",
+    "on top squash the ones at the botom.",
+    "Salts stick them togther. Then heat and",
+    "presure turn it metamorfic."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 3
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 5
+    },
+    {
+     "code": "F6",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described each step of the rock cycle in order and gave its cause.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You showed strong knowledge of particles, chromatography, mass changes and the rock cycle.",
+  "work_on": "Practise writing the names of compounds carefully, as one small change makes a different substance.",
+  "pattern": null
+ }
+}

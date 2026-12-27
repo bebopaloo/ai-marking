@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c01",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Los sábados juego al tenis con Lucía.",
+    "You use jugar becuase tennis is a",
+    "sport, its not an insturment."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "T1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your translation is accurate and your reason for the choice of verb is clear.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "In Burgos today its freezing and",
+    "snowwing. Tommorow it will be suny",
+    "and windy. I know because va a means",
+    "going to."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "T1",
+    "M1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave all the weather details and named the Spanish phrase that shows the future.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Pies means more than one so you need",
+    "duelen, cabeza is only one so duele.",
+    "Me duele la cabeza. Also pies is",
+    "masculine."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "N1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly how the number of body parts changes the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Quiero comprar la camisa azul. No, its",
+    "25."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "V1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Spanish sentence is correct and you used the price in your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "El domingo fui a Málaga y comí",
+    "paella. Comí is the past tense."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "V1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "Both of your past verbs are correct and you named the tense.",
+   "what_changed": "One word at the start of your Spanish does not match the English sentence.",
+   "hint": "Which day does the English sentence name, and does your first phrase say the same?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Nurse, she likes helping people. He is",
+    "20, firefighter. Voy a ser médico. No",
+    "'a' because its a job."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "J1",
+    "W1",
+    "B1",
+    "V1",
+    "D1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "J1",
+     "line": 1
+    },
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 1
+    },
+    {
+     "code": "V1",
+     "line": 2
+    },
+    {
+     "code": "D1",
+     "line": 2
+    },
+    {
+     "code": "R1",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part briefly and accurately, including the reason about jobs.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your Spanish verbs are accurate and your explanations are clear.",
+  "work_on": "Check each word of a translation against the English before you finish.",
+  "pattern": null
+ }
+}

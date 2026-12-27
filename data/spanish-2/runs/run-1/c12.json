@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c12",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Mi hermana tiene cinco años y es alta",
+    "alta ends with a because a sister is female"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 1,
+   "went_well": "You chose the right verbs and explained why your word for 'tall' ends as it does.",
+   "what_changed": "The number in your sentence is not the number in the English one.",
+   "hint": "Which age does the English sentence give, and does your number word match it?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Over the kitchen, small, its quiet"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You picked out all three details about the bedroom.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Gustan has an n because las matematicas counts as",
+    "lots of things. Me gustan las mates porque son útiles.",
+    "History would be me gusta."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your sentence is accurate and you explained why the verb for 'like' is different for maths and history.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Yesterday it was a black T-shirt, not the usual white",
+    "shirt. You can tell as llevé is in the preterite. Llevo",
+    "means I wear."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave both items with their colours and named the past tense of the verb.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Luego mi amigo Pablo comió una pizza but first: el",
+    "sábado jugué al fútbol.",
+    "(so in order) El sábado jugué al fútbol, luego mi amigo",
+    "Pablo comió una pizza."
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3 is cramped. Please check the direction of the accent on 'jugué', which affects E1, and the word 'fútbol', which affects E3. They have been read as correct.",
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used the right past tense form for yourself and for Pablo, and put your sentence in order.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Voy goes to va because my brother is a he. Voy is only",
+    "when its me.",
+    "El próximo año voy a estudiar francés porque quiero",
+    "trabajar en Francia. Mi hermano va a viajar. It is",
+    "irregular, you just have to learn it"
+   ],
+   "readable": false,
+   "unreadable_note": "In line 3 the mark above the word for 'year' is badly formed, so it is not certain that it is an ñ. This affects point F4. It has been read as 'año'.",
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 3
+    },
+    {
+     "code": "F2",
+     "line": 3
+    },
+    {
+     "code": "F3",
+     "line": 4
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your future plans are accurate and you explained clearly why the verb changes for your brother.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You use verb forms accurately in the present, past and future, and you explain your choices.",
+  "work_on": "Check numbers against the English sentence, and form your letters and marks clearly so that every word can be read.",
+  "pattern": null
+ }
+}
