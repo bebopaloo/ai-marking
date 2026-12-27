@@ -1106,6 +1106,37 @@ All four pass rules pass.
 - A correction of older text: the app and the paper showed the count of names as "cited answers". Both now say what the number is.
 - Data: `docs/new-class-report.json`, `data/ten/habits/judges/`.
 
+### Count the habit itself (mark-47), fixed before the first run
+
+Tim chose: "Fix the rule. Claude counts the habit itself across the class. I test it on both classes' saved marks."
+
+**Why.** The rule compares the pupil with the class by the names in the list. A habit with no name has only a near name, and that name also holds other mistakes.
+So the rule removed a correct claim about c19, and it kept one about c24 for a partly wrong reason.
+
+**The new step.** Claude proposes the habits as before (saved searches, no new run). Then a second Claude job, the counter, reads each answer of the class that has
+a mistake, and says which of the proposed habits it shows. Code then compares the pupil with the class by these counts.
+
+- **What the counter sees:** the question, the mark scheme, the lines as the marker read them, the marks, and the title and text of each proposed habit. Answers and
+  habits have codes that say nothing, in a mixed order. It does not see the pupil, the names of mistakes, who a habit is about, the key or the plan.
+- **What it reads:** every answer with a mistake that no flag sent to the teacher, as in the present rule. Sonnet, one run.
+- **The rule in code:** the same formula, the same limit (4.6) and the same three examples. Only the count changes: answers that show the habit, not names. A claim
+  also needs three cited answers that the counter confirms. The names no longer matter for the rule.
+- **Searches:** `all` and `new-1` count. `run-1`, `homework-2`, `homework-3` and `new-2` show if the result holds with less work or other words.
+- **A second version (`leave-one`)** leaves out the one other pupil who shows the habit most, before it calculates the usual number. Reason: two pupils with the same
+  habit can hide each other. We decide now: the plain version is the new rule. The second one replaces it only if it also passes every pass rule and keeps more
+  claims that the work supports.
+
+**Pass rules:**
+
+1. Class 9S (`new-1`): 8 of 8 planned patterns, also the everyday meaning.
+2. Class 9T: 8 of 8 from all three homeworks (`all`), and at least 7 of 8 from each homework alone.
+3. In `all` and `new-1` together, at most one claim that the rule keeps has no support in the work (by the key for 9T, by the saved evidence judge for 9S).
+4. The counter is right: for the claims about planned patterns, it marks at least 80% of the class's answers that hold that mistake by the key. We also report how many
+   of the answers that it marks hold it by the key. Some kinds overlap, such as `echo` and `no_reason`, so this second number has no limit.
+
+**This is not a fair test of the new rule.** We made the rule because of these results, and we know the key of both classes. It shows if the correction works and if it
+breaks something. Only new work can show more.
+
 ## Later
 
 - A limit from *3 times as often as shuffled pairs*, when there are more homeworks. See mark-31.
