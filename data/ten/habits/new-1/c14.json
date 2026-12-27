@@ -1,0 +1,23 @@
+{
+ "record": "r924",
+ "model": "Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Gives calculation results without the working",
+   "text": "In maths, physics, chemistry, biology and computer science, the answers often state a result with none of the steps, even when the question asks for them. Some answers elsewhere do show steps.",
+   "mistakes": ["no_working"],
+   "evidence": [
+    {"subject": "maths-4", "question_id": "q3", "note": "Writes only 25000 cm², although working is asked for."},
+    {"subject": "maths-4", "question_id": "q6", "note": "Writes 300 kg with no calculation steps."},
+    {"subject": "physics-4", "question_id": "q3", "note": "Writes only £2.25."},
+    {"subject": "physics-4", "question_id": "q4", "note": "Writes 3 m/s² with no subtraction or division."},
+    {"subject": "chemistry-4", "question_id": "q2", "note": "Writes only 24 g/dm3."},
+    {"subject": "chemistry-4", "question_id": "q6", "note": "Gives the rate 0.4 cm3/s with no division shown."},
+    {"subject": "biology-4", "question_id": "q1", "note": "Writes only 60 micrometres."},
+    {"subject": "computer-science-4", "question_id": "q3", "note": "Writes 500 photos with no conversion or division."},
+    {"subject": "computer-science-4", "question_id": "q6", "note": "Writes Time = 2 seconds with no steps."}
+   ],
+   "try_next": "Give one two-step calculation and ask for each step on its own line before the result."
+  }
+ ]
+}

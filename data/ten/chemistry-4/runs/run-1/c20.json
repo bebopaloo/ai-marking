@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c20",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Each one only works on particular reactions, not",
+    "any old one. It lasts for months as it is still",
+    "there, unchanged at the end. It means something",
+    "that increases the rate. Factories like them",
+    "because they save money."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered all the parts of the question, including which reactions a catalyst works on.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "6 ÷ 250 = 0.024",
+    "0.024 x 1000 = 240",
+    "240 g/dm3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "W1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You chose a correct method and gave a unit with your answer.",
+   "what_changed": "The arithmetic slipped when you multiplied by 1000.",
+   "hint": "Can you check your multiplication by estimating how big the result should be?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "It is harder because the layers cannot move",
+    "past each other easily. That is because some",
+    "atoms are bigger and bend the rows. An alloy is",
+    "a metal mixed with another element, like steel",
+    "which is used for bridges."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the different sized atoms to the layers not moving past each other easily.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Mostly true, but some new biodegradable bags",
+    "do rot. The reason is decomposers cannot",
+    "digest normal plastic. A polymer is a chain of",
+    "many monomers. Some plastic ends up in the sea",
+    "too."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the limit by saying it is mostly true and gave a clear reason about decomposers.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "copper sulfate, so all acid is used up. filter"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts clearly and briefly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "48 / 120 = 0.4 cm3/s",
+    "particles move faster, hit more often and more",
+    "hits have enough energy"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 1
+    },
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed your working with a unit and explained the particle ideas step by step.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained the science ideas clearly and answered each part of the written questions.",
+  "work_on": "Check your arithmetic in calculations, for example by estimating the size of the result.",
+  "pattern": null
+ }
+}

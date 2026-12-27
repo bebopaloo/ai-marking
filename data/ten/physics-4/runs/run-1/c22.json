@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c22",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "40 x 2.5 = 100 Nm",
+    "because 250 cm is 2.5 metres.",
+    "Work done means force times the distance it moves",
+    "the way the force pushes. A joule is a small amount."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed centimetres to metres before you multiplied, and you said why.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A vaccum is where there is no particals at all. Sound",
+    "is vibrashons that need particles to pass them on so",
+    "you cant hear it. Light can travel threw a vacuum."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what a vacuum is and why sound and light behave differently.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "2500 wats = 2.5 kW",
+    "2.5 x 3 = 7.5 kilowat hours",
+    "7.5 x 30 = 225 pense"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each step of your working, starting by changing watts to kilowatts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Acceleration is the change in velocity each second.",
+    "15 - 3 = 13",
+    "13 / 4 = 3.25 m/s²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You gave a clear meaning of acceleration and chose the right method.",
+   "what_changed": "A small calculation error came in at the subtraction step.",
+   "hint": "Can you check your first subtraction by counting up from the smaller number?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Wont run out. Tidal. Wind isnt always blowing."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts of the question in a short, clear way.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "20 x 0.7 = 14",
+    "14 + 38 = 52 m",
+    "braking distance, less friction"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps of the calculation and gave a reason for the effect of ice.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You know the key ideas well and set out your calculations step by step.",
+  "work_on": "Check each small calculation before you use its result in the next step.",
+  "pattern": null
+ }
+}

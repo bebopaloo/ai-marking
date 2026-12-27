@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c24",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Most nouns ending in o are masculine and take",
+    "el. Most nouns ending in o are feminine and take",
+    "la. The hand is la mano."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You paired each gender with its word for 'the' and wrote 'the hand' correctly.",
+   "what_changed": "In your second rule, the ending you wrote gives the same ending two different genders.",
+   "hint": "If you read your two rules side by side, which ending is each one meant to be about?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Cognates are words you can guess because they",
+    "are nearly the same as ours and you'd be right.",
+    "False friends are nearly the same as ours too",
+    "but if you guess you'd be wrong because the",
+    "meaning isnt that. éxito is when you succeed."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what happens when you guess each kind of word.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "La cocina es pequeño y los dormitorios son",
+    "blancos. blancos bc dormitorios is masculine",
+    "plural"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You explained the ending of blancos using both the gender and the number of dormitorios.",
+   "what_changed": "In the kitchen part, the ending of the describing word does not agree with its noun.",
+   "hint": "What gender is the word you used for kitchen, and does your word for small match it?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "está. Hes not going to be ill forever.",
+    "estar is for places (even Madrid, which never",
+    "moves) and for moods and things that can",
+    "change. ser is for stuff like jobs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Madrid example shows that estar is used for places even when they never move.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "In bed they usually dont use it because then",
+    "they cant sleep, but not never. They use it for",
+    "messaging their mates. It says móvil which is a",
+    "mobile."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts and saw that 'usually not' is different from 'never'.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "¡Hola! Me gusta mi pueblo porque es tranquilo.",
+    "Hay muchas tiendas y un parque grande. No hay",
+    "cine, que pena. También hay un museo antiguo.",
+    "Adiós"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every point, and tranquilo agrees with pueblo.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas in your own words, read the Spanish text closely and wrote a full message about your town.",
+  "work_on": "Reread your rules for slips, and check that each describing word agrees with its noun.",
+  "pattern": null
+ }
+}

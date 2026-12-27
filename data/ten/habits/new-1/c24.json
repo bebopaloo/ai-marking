@@ -1,0 +1,18 @@
+{
+ "record": "r281",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Gives the everyday meaning of subject words",
+   "text": "In biology, religious studies and computer science, some answers give a word its everyday or media meaning instead of the subject meaning. This happens with 'drug', 'diffusion', 'miracle' and 'algorithm'.",
+   "mistakes": ["idea", "vague"],
+   "evidence": [
+    {"subject": "biology-4", "question_id": "q2", "note": "A drug is described as an illegal thing that dealers sell."},
+    {"subject": "biology-4", "question_id": "q5", "note": "Diffusion is described as calming down a situation, such as an argument."},
+    {"subject": "religious-studies-4", "question_id": "q2", "note": "A miracle is a brilliant surprise, such as a last-minute win."},
+    {"subject": "computer-science-4", "question_id": "q1", "note": "An algorithm is the thing on video apps that picks videos."}
+   ],
+   "try_next": "Give a word such as 'energy' or 'culture' and ask for both its everyday meaning and its subject meaning."
+  }
+ ]
+}

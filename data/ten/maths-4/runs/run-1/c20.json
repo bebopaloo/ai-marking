@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c20",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "40 divided by 5 = 8 so the meen is 8",
+    "10 - 6 = 4 so the rang is 4",
+    "sam is more consistant becuase his range is",
+    "smaller then amys"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed how you found both the mean and the range, and you compared Sam's range with Amy's.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "its when you could zoom in or out on one and",
+    "get exactly the other one",
+    "only some rectangles do that, if you zoom a 5",
+    "by 4 one it stays fat so it never turns into a",
+    "skinny 5 by 1 one"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "S1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the idea in your own words with zooming, and gave two rectangles that show your point.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "100 x 100 = 10000",
+    "2.5 x 10000 = 25000 cm²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps clearly and gave your answer with its unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "a x 10 to the n where a is from 1 up to 10",
+    "4.7 x 10 to the -6"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You described both parts of standard form using letters.",
+   "what_changed": "The change is in the power of 10 that you wrote for the small number.",
+   "hint": "How can you check, place by place, that your standard form gives back the number you started with?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A prime number is a number with exactly two",
+    "factors, 1 and itself."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You gave a clear and exact meaning of a prime number.",
+   "what_changed": "You answered the first question but stopped before the other part.",
+   "hint": "Have you answered every question printed above your answer space?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "2 metres is 200 cm becuse all the lenghts have",
+    "to be in the same units or the timesing is rong",
+    "40 ÷ 4 x 3 = 30cm",
+    "200x50x30 = 300 000cm3",
+    "thats 300 liters so 300 kilogrammes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "U1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 3
+    },
+    {
+     "code": "M3",
+     "line": 4
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "U1",
+     "line": 5
+    },
+    {
+     "code": "R1",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out every step and explained why the lengths need the same unit.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You showed your working clearly and explained ideas in your own words.",
+  "work_on": "Check that you have answered every part of a question, and check the power of 10 when you write small numbers in standard form.",
+  "pattern": null
+ }
+}

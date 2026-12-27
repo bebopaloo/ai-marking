@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c24",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Real width = 60 um",
+    "because 24 mm = 24000 um and 24000 / 400",
+    "= 60.",
+    "Cheek cells are animal cells so they have no cell",
+    "wall."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed the units first and showed the division clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A drug is an illegal thing that dealers sell and",
+    "people get addicted to",
+    "Medicines come from a chemist so they are not",
+    "the same."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You had a go at both parts of the question.",
+   "what_changed": "You used the everyday meaning of 'drug' from the news, which is narrower than the meaning in biology, and the second part builds on it.",
+   "hint": "Think about caffeine or a painkiller: what do they do inside you that could make scientists call them drugs?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Its partly true. A few kinds give you diseases",
+    "but loads of them do no harm or even help us",
+    "make yoghurt. The medicine is made to destroy",
+    "bacteria, and a cold comes from a virus which it",
+    "cant touch."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You weighed up the claim and used yoghurt to show that some bacteria are useful.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A feature that helps it survive. Fast ones are",
+    "more likely to live, breed and pass on the fast",
+    "genes."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "N1",
+    "N2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked survival, breeding and passing on genes in a clear chain.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Diffusion means calming a situation down, like",
+    "stopping an argument.",
+    "Oxygen goes from the air sacs to the blood and",
+    "carbon dioxide goes the other way."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You gave the direction that each gas moves between the air sacs and the blood.",
+   "what_changed": "For the meaning of diffusion you used an everyday idea about people, not the one about particles.",
+   "hint": "When a smell spreads across a room, what is happening to the tiny particles?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The heart speeds up to shift the waste carbon",
+    "dioxide out of the muscles quicker, and to",
+    "deliver extra glucose and oxygen, because the",
+    "muscles are respiring faster. Sam also breathes",
+    "faster.",
+    "Bar = 900 kilojoules, so Sam runs for a quarter",
+    "of an hour."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "C2",
+     "line": 6
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "E2",
+     "line": 2
+    },
+    {
+     "code": "E3",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained what the blood delivers and removes, and linked it to faster respiration.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain disease, natural selection and exercise clearly, with good detail.",
+  "work_on": "Practise the scientific meanings of key words, which can differ from their everyday meanings.",
+  "pattern": null
+ }
+}

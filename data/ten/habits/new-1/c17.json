@@ -1,0 +1,24 @@
+{
+  "record": "r915",
+  "model": "Claude Sonnet 5.6",
+  "habits": [
+    {
+      "title": "Repeats the statement in place of a reason",
+      "text": "Across many subjects, where the question asks why, the answers often say the same thing again in other words and give no cause. The same circle appears in one maths definition.",
+      "mistakes": ["no_reason"],
+      "evidence": [
+        {"subject": "physics-4", "question_id": "q5", "note": "The wind farm cannot always supply because it cannot give electricity every time."},
+        {"subject": "chemistry-4", "question_id": "q1", "note": "The catalyst lasts for months \"because it is long lasting\"."},
+        {"subject": "biology-4", "question_id": "q2", "note": "Not every drug is a medicine \"because not every drug is a medicine\"."},
+        {"subject": "history-4", "question_id": "q2", "note": "People obeyed the Church because it was something people did obey."},
+        {"subject": "geography-4", "question_id": "q3", "note": "A cold week does not show it because one cold week does not mean it."},
+        {"subject": "religious-studies-4", "question_id": "q3", "note": "Hindus visit the river because it is holy and holy rivers are holy."},
+        {"subject": "french-4", "question_id": "q5", "note": "Never eats crisps because she does not ever want to eat them."},
+        {"subject": "spanish-4", "question_id": "q3", "note": "White has that ending because that is the ending white has."},
+        {"subject": "computer-science-4", "question_id": "q5", "note": "Lossy is not for program files because it is not for compressing them."},
+        {"subject": "maths-4", "question_id": "q4", "note": "Standard form is putting a number into the form that is standard form."}
+      ],
+      "try_next": "Ask the pupil to finish \"because...\" without reusing any key word from the question."
+    }
+  ]
+}

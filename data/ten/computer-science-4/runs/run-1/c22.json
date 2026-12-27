@@ -1,0 +1,183 @@
+{
+ "pupil_id": "c22",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Order matters because if you swap steps you could",
+    "get a diffrent result. An algorithm is a sequence of",
+    "steps that solves a problem. You can draw them as",
+    "flowcharts too."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear meaning and explained what could happen if steps are swapped.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its when you give a name to a bit of memory so it",
+    "remembers a number or word for you, and you are",
+    "allowed to swap it for a new one later. here the name",
+    "is score and it ends up as 15"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained in your own words that a variable has a name, stores something and can be given something new.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "8",
+    "2000 / 4 = 500"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed the division you used to find the number of photos.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A bug is like when you forget a bracket or spell print",
+    "wrong. A syntax error breaks Pythons rules so it cant",
+    "run. A logic error is still allowed code so it runs and",
+    "Python doesnt know your plan."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained clearly why a logic error still runs.",
+   "what_changed": "For the meaning of a bug, you gave examples but did not say what a bug is in general.",
+   "hint": "What do your examples of bugs do to the way a program works?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6000/10=600, 600/1000=0.6MB",
+    "Lossy deletes data forever so the program wont work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the permanent loss of data to what happens to the program.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "You type the adress and your computor sends a",
+    "requst to the web server. The server chops the page",
+    "into packits and sends them. They mite go diffrent",
+    "routes across the internet. When they arive they get",
+    "put back in the right order.",
+    "3 x 8 = 24 megabits",
+    "24 / 12 = 2 secconds"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "A5",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained each stage of the journey in order and set out both steps of the calculation.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain how things work clearly and in order, and you show your calculations.",
+  "work_on": "When asked what a word means, practise saying what it is before you give examples.",
+  "pattern": null
+ }
+}

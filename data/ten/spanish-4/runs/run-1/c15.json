@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c15",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Most nouns ending in o are masculine and take",
+    "el. Most ending in a are feminine and take la.",
+    "The hand is la manno."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 3,
+   "went_well": "You gave a full and careful rule for both endings and the word for 'the' that goes with each.",
+   "what_changed": "The spelling slipped when you wrote the Spanish word for hand.",
+   "hint": "Can you say the Spanish word for hand slowly and check each letter you wrote?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "éxito means success not exit!",
+    "Thats a false friend. a word that seems like",
+    "an English one but actually means another",
+    "thing. A cognate is one that seems like an",
+    "English one and really does mean that, like",
+    "hospital."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both terms clearly and added an example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "La cocina es pequeño y los dormitorios son",
+    "blancos. Its blancos because dormitorios is",
+    "masculine and plural."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 1,
+   "went_well": "You explained the ending of your word for white using both gender and number.",
+   "what_changed": "In the part about the kitchen, the ending of the describing word does not match its noun.",
+   "hint": "Is the word for kitchen masculine or feminine, and what does that mean for the word that describes it?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Estar is for what someone is always like, such",
+    "as their job, and ser is for where things are",
+    "and feelings. So it is es enfermo because",
+    "being ill is a feeling."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You saw that being ill is to do with how someone feels.",
+   "what_changed": "From the first line, the jobs of the two verbs are the wrong way round.",
+   "hint": "Which of the two verbs have you seen used to ask someone how they are today?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "They use it to chat with their family. Usually",
+    "they dont use it in bed because they cant",
+    "sleep."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You noticed the word for 'usually' and gave the writer's reason.",
+   "what_changed": "The people you named in the first line are not the ones the text mentions.",
+   "hint": "What does the word after 'con mis' mean?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Hola! Hay un parque grande, un museo antiguo",
+    "y muchas tiendas. No hay cine. Me gusta mi",
+    "ciudad porque es tranquilo. Adios"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "language",
+   "error_line": 3,
+   "went_well": "You described the places in your town accurately and said that you like it.",
+   "what_changed": "In your reason, the ending of the describing word does not match the noun it describes.",
+   "hint": "Is the word you used for your town masculine or feminine?"
+  }
+ ],
+ "summary": {
+  "did_well": "You write full explanations in English and much of your Spanish message is accurate.",
+  "work_on": "Check the spelling and endings of Spanish words against their nouns. Practise which jobs ser and estar each do.",
+  "pattern": {
+   "text": "Spanish words have a wrong letter or ending: the spelling of one noun, and the agreement of an adjective in two answers.",
+   "question_ids": [
+    "q1",
+    "q3",
+    "q6"
+   ]
+  }
+ }
+}

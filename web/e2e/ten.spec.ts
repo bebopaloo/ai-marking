@@ -6,6 +6,7 @@ import { open, test } from './app';
 
 const read = <T,>(file: string) => JSON.parse(readFileSync(new URL(`../public/data/ten/${file}.json`, import.meta.url), 'utf8')) as T;
 const data = read<TenData>('patterns');
+const second = read<TenData>('patterns-4');
 const claimed = data.pupils.filter((p) => p.claims.length > 0);
 const quiet = data.pupils.find((p) => p.claims.length === 0);
 
@@ -16,7 +17,7 @@ test('the results say what we planned and what the AI found', async ({ page }) =
   await expect(page.getByText(/^Marks come from 1 saved run of/)).toBeVisible();
   for (const p of data.pupils) {
     const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: p.name }) });
-    await expect(row).toContainText(p.planned ?? 'No pattern');
+    await expect(row).toContainText(p.planned ?? 'Nothing');
     for (const c of p.claims) await expect(row).toContainText(c.title);
   }
   const checks = page.getByRole('region', { name: 'Three homeworks, from easy to hard' });
@@ -63,10 +64,34 @@ test('a subject has links to its three homeworks', async ({ page }) => {
   await expect(page.getByRole('navigation', { name: 'Homework' }).getByRole('link', { name: 'Homework 3' })).toHaveAttribute('aria-current', 'page');
 });
 
+test('the second class has its own results, pupils and homework', async ({ page }) => {
+  await open(page, 'ten');
+  await page.getByRole('link', { name: 'Class 9S, new patterns' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('New patterns, in a new class');
+  for (const p of second.pupils) {
+    const row = page.getByRole('row').filter({ has: page.getByRole('link', { name: p.name }) });
+    await expect(row).toContainText(p.planned ?? 'Nothing');
+    for (const c of p.claims) await expect(row).toContainText(c.title);
+    if (p.cut) await expect(row).toContainText(`Claude proposed “${p.cut}”`);
+  }
+  const unnamed = second.pupils.filter((x) => x.listed === false);
+  await expect(page.getByText('(no name in the list)')).toHaveCount(unnamed.length);
+  await expect(page.getByText(`The AI found ${unnamed.filter((x) => x.found).length} of these ${unnamed.length}`)).toBeVisible();
+  const p = second.pupils.find((x) => x.claims.length > 0)!, c = p.claims[0]!, e = c.evidence[0]!;
+  await page.getByRole('link', { name: p.name }).click();
+  await expect(page.getByRole('article', { name: c.title })).toContainText(c.text);
+  await expect(page.locator('.ten-grid td')).toHaveCount(60);
+  await page.getByRole('article', { name: c.title }).getByRole('link', { name: new RegExp(`^${tenLabel(e.subject)}, Q${e.question_id.slice(1)}:`) }).first().click();
+  await expect(page).toHaveURL(new RegExp(`ten/${e.subject}/teacher/answer/${p.id}/${e.question_id}`));
+  // The other class has other pupils, so the link opens the class.
+  await page.getByRole('navigation', { name: 'Homework' }).getByRole('link', { name: 'Homework 1' }).click();
+  await expect(page).toHaveURL(new RegExp(`ten/${tenParts(e.subject)!.subject}/teacher$`));
+});
+
 for (const width of [375, 1360]) {
   test(`no screen of the ten subjects scrolls sideways at ${width} px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 850 });
-    for (const route of ['ten', `ten/patterns/${claimed[0]!.id}`, 'ten/french/teacher', 'ten/religious-studies-3/teacher', 'ten/computer-science/teacher/questions/q6', 'ten/spanish/pupil/c07/homework']) {
+    for (const route of ['ten', 'ten/class-9s', `ten/patterns/${second.pupils[0]!.id}`, 'ten/maths-4/teacher', `ten/patterns/${claimed[0]!.id}`, 'ten/french/teacher', 'ten/religious-studies-3/teacher', 'ten/computer-science/teacher/questions/q6', 'ten/spanish/pupil/c07/homework']) {
       await open(page, route);
       await expect(page.getByRole('heading', { level: 1 }).first()).toBeVisible();
       await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), { message: route }).toBeLessThanOrEqual(0);

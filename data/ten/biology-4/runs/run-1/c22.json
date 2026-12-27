@@ -1,0 +1,180 @@
+{
+ "pupil_id": "c22",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "60 micrometres"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You gave your answer in the unit the question asked for.",
+   "what_changed": null,
+   "hint": "Which calculation could you write down to show how you got your value?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A chemical that changes how your body works. Some",
+    "drugs don't treat any illness."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a short, clear meaning and a reason why not all drugs are medicines.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Antibiotics wont work on a cold as it is a virus, and",
+    "they only attack bacteria.",
+    "About the pupil: some bacteria do make you ill but",
+    "others are good, like the ones in your gut. Also",
+    "washing hands helps stop colds."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why antibiotics do not work on a cold and gave an example of helpful bacteria.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "An adaptation is a feature that helps a living thing",
+    "survive.",
+    "More rabbits are fast after many generations because",
+    "the group of rabbits gets faster over the generations."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave a clear meaning of adaptation.",
+   "what_changed": "Your explanation about the rabbits says again what happens, but not what causes it.",
+   "hint": "What happens to a rabbit when a fox chases it, and how could that affect the next generation?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "It's where stuff like gas particles drift from a",
+    "crowded place to a less crowded place. In the lungs",
+    "the blood picks up oxygen from the little air bags and",
+    "dumps its carbon dioxide into them."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained diffusion in your own words and gave the direction of both gases.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "900 kJ",
+    "15 minutes",
+    "Muscles need more energy so the heart gets more",
+    "oxygen to them and takes carbon dioxide away",
+    "quicker."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "C2",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "E2",
+     "line": 3
+    },
+    {
+     "code": "E3",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the muscles needing energy to what the blood carries to and from them.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained drugs, bacteria, diffusion and the heart clearly.",
+  "work_on": "When a question asks why, explain the cause, and show your working in calculations.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "pupil_id": "c17",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "mean 8 range 4",
+    "Sam. smaller range"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled the mean and the range, and gave a short reason for your choice.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Similar shapes have the same angles and all",
+    "the sides are multiplied by the same scale",
+    "factor."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "S1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained what similar means, including the angles and the scale factor.",
+   "what_changed": "Your answer stops after the meaning, so the question about rectangles is not answered yet.",
+   "hint": "If you draw a few rectangles of different shapes, does your meaning work for every pair?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "2.5 x 10000 = 25000",
+    "so 2.5 cm² = 25000 m²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 2,
+   "went_well": "You showed the multiplication you used to change the area.",
+   "what_changed": "In your last line, the units changed places.",
+   "hint": "Which unit did the question start with, and which unit did it ask you to change into?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "standard form is when you put the number",
+    "into the form that is standard form",
+    "4.7 x 10 to the [?]4"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 3: it is not clear whether there is a minus sign joined to the 4 in the power, or only a 4. A1 is not awarded; please check the page.",
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You wrote your number as a multiplication with 10.",
+   "what_changed": "Your meaning repeats the words 'standard form' without saying what such a number looks like.",
+   "hint": "What must be true about each part of a number written in this form?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "No they arent, 2 is the odd one out",
+    "because its even. 1 isnt prime either.",
+    "A prime has two factors exactly"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You backed up your answer with a particular number and gave the meaning of a prime.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "2m = 200cm",
+    "3/4 of 40 = 30",
+    "200 x 50 x 30 = 300000",
+    "300000 / 1000 = 300 kg",
+    "lengths need the same unit to times them"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "U1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "M3",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 4
+    },
+    {
+     "code": "U1",
+     "line": 4
+    },
+    {
+     "code": "R1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out every step in order and explained why the units had to match.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations with volume and your explanation about prime numbers are clear.",
+  "work_on": "Answer every part of a question, and explain meanings in your own exact words. Check which unit belongs to each number.",
+  "pattern": null
+ }
+}

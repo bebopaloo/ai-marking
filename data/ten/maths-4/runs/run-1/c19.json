@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c19",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "mean: 6+9+7+10+8 is 40, shared 5 ways is 8",
+    "each",
+    "range: biggest take smallest is 4",
+    "sam. his marks are bunched closer together",
+    "than amys, hers are spread over 9"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled the mean and the range, and compared how spread out the two sets of scores are.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "No. Because 1x2 and 1x7 rectangles are",
+    "different ratios even though they both have 4",
+    "right angles.",
+    "similar means same angles and the sides are in",
+    "the same ratio"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "S1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave two rectangles to show your point and explained why equal angles are not the whole story.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "a metre squared is 100 by 100 wich is 10000",
+    "10000 + 10000 + 5000 = 25000",
+    "so its 25000 squer cm"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You started from the size of one square metre and built up the area in clear steps.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "it means writing it the normal standard way",
+    "that everyone uses, not a weird way",
+    "4.7 x 10 to the -4"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You wrote the small number correctly in standard form.",
+   "what_changed": "Your explanation treats 'standard' as meaning usual, but in maths this form has its own rules.",
+   "hint": "Look at the number you wrote: what two parts is it made of, and what must be true about each part?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "its a number you cant make into a rectangle of",
+    "dots except one long line, so only 1 x itself",
+    "not all of them. two is prime and its in the 2",
+    "times table"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You used a picture of dots to explain what makes a number prime, and gave an example to answer the second part.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "2m = 200cm",
+    "40 x 3/4 = 30cm",
+    "200 x 50 x 30 = 300000 cm³",
+    "= 300 litres",
+    "mass = 300 kg"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "U1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 2
+    },
+    {
+     "code": "M3",
+     "line": 3
+    },
+    {
+     "code": "A1",
+     "line": 5
+    },
+    {
+     "code": "U1",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "Every step of your calculation is clear, from the change of unit to the mass at the end.",
+   "what_changed": "You changed a unit but did not explain why, which the question also asks for.",
+   "hint": "What would go wrong if you multiplied the lengths just as the question gives them?"
+  }
+ ],
+ "summary": {
+  "did_well": "You showed your working clearly and often explained your ideas with your own examples.",
+  "work_on": "Practise giving the exact maths meaning of a term, and check that you have answered every part of a question.",
+  "pattern": null
+ }
+}

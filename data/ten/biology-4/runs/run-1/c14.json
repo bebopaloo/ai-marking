@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c14",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "60 micrometres"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You gave your answer in the unit the question asked for.",
+   "what_changed": null,
+   "hint": "Which calculation could you write down to show how you got your value?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A drug is a chemical that changes how your",
+    "body works.",
+    "Medicines help illness but all the other drugs",
+    "are illegal and harm you."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You clearly explained what a drug is and what it does to the body.",
+   "what_changed": "When you described the drugs that are not medicines, you made a claim about all of them that is not true.",
+   "hint": "Can you think of a drug that is allowed by law but is not used to treat an illness?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Antibiotics wont work on a cold as it is a virus,",
+    "and they only attack bacteria.",
+    "About the pupil: some bacteria do make you ill",
+    "but others are good, like the ones in your gut.",
+    "Also washing hands helps stop colds."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why antibiotics do not work on a cold and gave an example of helpful bacteria.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Adaptation: something about a creature's body",
+    "or behaviour that suits it to where it lives so",
+    "it can stay alive. Slow bunnies get caught more",
+    "often so it is mostly speedy ones left to be",
+    "mums and dads, and their kits get the speedy",
+    "genes."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "N1",
+    "N2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked survival to having young and to passing on genes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Diffusion is like when you spray deodorant and",
+    "can smell it across the room.",
+    "Oxygen goes into the blood and carbon dioxide",
+    "goes into the alveoli."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You said correctly which way each of the two gases moves.",
+   "what_changed": "For the meaning of diffusion, you gave an example but did not say what is happening in it.",
+   "hint": "What are the tiny bits of the spray doing, and between what kinds of places?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "900 kJ",
+    "15 minutes",
+    "Muscles need more energy so the heart gets",
+    "more oxygen to them and takes carbon dioxide",
+    "away quicker."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "C2",
+     "line": 2
+    },
+    {
+     "code": "E1",
+     "line": 3
+    },
+    {
+     "code": "E2",
+     "line": 3
+    },
+    {
+     "code": "E3",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You linked the muscles needing energy to what the blood carries to and from them.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained bacteria, adaptation and why the heart beats faster clearly, and you knew which way the gases move.",
+  "work_on": "Practise giving the meaning of a science word as well as an example, and show your working in calculations.",
+  "pattern": null
+ }
+}

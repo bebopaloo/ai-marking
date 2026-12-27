@@ -8,6 +8,7 @@ Do not add dates or time estimates.
 - Stage: the first build is complete and public. Stages 1 and 2 of the second build are complete on this computer, but not public (see "Second build").
 - Focus now: marks that follow the scheme, and prescribed patterns that the AI finds in one subject and across ten (see "Fourth build"). The statistical tests of mark-33 to mark-43 are finished.
 - Done (mark-45): homework 2 and 3 for the ten subjects. All three pass rules pass (see "Homework 2 and 3: results").
+- Done (mark-46): a new class with eight new patterns, five with no name in the list. All four pass rules pass (see "A new class with new patterns: results").
 - Ask Tim before each upload to Netlify.
 - Left for Tim: rewrite sections 1 and 6 of `docs/whitepaper.md`, remove the two DRAFT lines, run `./package.sh`, then upload `dist/` again.
 - Public site: https://ai-marking.netlify.app (Netlify project `ai-marking`, free plan). The whitepaper there still shows the two DRAFT lines.
@@ -1033,10 +1034,77 @@ In the fifth (`maths-3` question 6) two marks are fair, so the key accepts both.
 | Other pupils with a claim | 1 of 4 (c10) | 0 of 4 | 1 of 4 (c10) |
 
 - All 18 wrong marks are reading errors. In three of the ten with no flag, the marker read the word that it expected. Six of the other seven are in French and Spanish.
-- c10 got nine "wrong way round" mistakes by chance in homework 2. The claim fits the answers, but the pupil has no such habit.
+- c10 got nine "wrong way round" mistakes by chance in homework 2. The claim is genuine (14 of the 15 cited answers hold the mistake), but we did not plan it. Tim corrected our first text, which called it false.
 - Margins: the weakest prescribed pattern scores 5.42 (c01, homework 2). The strongest claim that the rule removed scores 4.39 (c12, all three). The limit is 4.6.
 - The claims cite 217 of 230 planned examples, and four other answers.
 - Agents: 40 markers and 14 searches, all Sonnet. No agent opened a key. About half saved cuts or text views outside their folder.
+
+### A new class with new patterns (mark-46), fixed before the first run
+
+Tim chose: "New class with other patterns, some not in our list of names. The rule stays fixed." This tests the largest gap: until now, the
+names list held every prescribed pattern.
+
+- **A second class, 9S:** 12 new pupils (c13 to c24), ten subjects, one new homework in each (`french-4` and so on). Six questions, untidy writing (level 3),
+  and less clear answers, as in homework 2.
+- **Eight new patterns.** No pattern comes from the first class. Three have a name in the list. Five have none, so the marker must use a near name, or `other`.
+
+| Pupil | Pattern | Name in the list | Where | Examples |
+|---|---|---|---|---|
+| c13 | Leaves out the unit, or gives a wrong one | `unit` | maths, physics, chemistry, biology, geography | 8 |
+| c14 | Gives the answer with no working | `no_working` | maths, physics, chemistry, computer science | 8 |
+| c15 | Wrong gender, agreement or spelling | `language` | French, Spanish | 6 |
+| c16 | Gives an example in place of the meaning or the rule | none | all ten | 10 |
+| c17 | Says the question again in place of an answer | none | all ten | 10 |
+| c18 | Says "all", "always" or "never" where there is a limit | none | all ten | 10 |
+| c19 | Uses the everyday meaning of a subject word | none | the eight that are not languages | 8 |
+| c20 | Is wrong by a power of ten | none | maths, physics, chemistry, biology, geography, computer science | 8 |
+| c21 to c24 | Nothing planned | - | - | 0 |
+
+- Everybody also makes ordinary mistakes by chance, of the old and the new kinds. So a pupil with nothing planned can get a real pattern.
+- **The key** holds the nearest name in the list and, for the five, a private name for the habit. No agent that marks or searches sees it.
+- **Writers, key check and marking** as for homework 2: Sonnet writes, Opus marks the typed answers without the key, Sonnet marks the pages in one run.
+- **The search** does not change: same instructions, same names, same rule (`everywhere`) and limit (4.6). Two runs. Run 1 counts.
+- **A pattern is found** if a claim that the rule keeps cites at least three planned examples, these are at least half of its cited answers, the subjects are right,
+  **and** the words say the planned pattern. An Opus judge decides the last part. It sees the words of each claim, with no pupil and no evidence, and a list of
+  16 patterns (these eight, and the eight of the first class). It picks one, or none.
+  The subjects are right if there are at least three, for a pattern in more than three subjects. For the languages, they must be French and Spanish only.
+- **A claim is genuine** if the pupil's work supports it, planned or not. A second Opus judge reads each cited answer as the pupil wrote it, and says if it shows
+  the claim. A claim needs three such answers, and three quarters of all that it cites.
+- We also report what Claude proposes before the rule. The difference shows what the rule loses when a habit has no name.
+- **Pass rules:**
+  1. Marks: at least 90% agree with the key, and at most 2% are wrong with no flag.
+  2. Patterns with a name: 3 of 3 found.
+  3. Patterns with no name: at least 4 of 5 found.
+  4. Claims: at most one claim that the rule keeps has no support in the pupil's work.
+- **Known limits:** one homework in each subject. Claude writes the answers, and the writers know the kinds of mistake (not the pupils or the plan). The app copies Tim's last
+  message into each agent. It says that patterns can be planned or not, and it names none of the new ones.
+
+**Check of the key, before the marking.** Opus marked 411 different typed answers without the key. 409 marks agree. The two others are in `religious-studies-4`, and by
+the text of the scheme the key was wrong in both. We corrected them. For the one in question 6, the key accepts both marks. The files are in `data/ten/key-check-4/`.
+The first drafts for French and Spanish had too few `language` mistakes, because our brief asked for two. The two writers added four answers before the check.
+
+#### A new class with new patterns: results
+
+All four pass rules pass.
+
+| Pass rule | Result | Pass |
+|---|---|---|
+| 1. Marks | 709 of 720 agree (98%), 7 wrong with no flag (1%), 5 sent to the teacher | Yes |
+| 2. Patterns with a name | 3 of 3 (c13, c14, c15) | Yes |
+| 3. Patterns with no name | 4 of 5 (c16, c17, c18, c20) | Yes |
+| 4. Claims with no support | 0 of 8 | Yes |
+
+- Search 2 gives the same result: the same seven patterns, and 8 of 8 claims with support.
+- Before the rule, Claude proposes all eight patterns in both searches. The words judge picks the planned pattern for all eight.
+- **The rule removed c19** (everyday meaning). It counts the names `idea` and `vague`: 9 for this pupil, 6.1 usual in this class, score 1.8. Limit 4.6.
+- **The rule kept the same claim for c24**, who has nothing planned. Four answers show the habit. The rule counted 12 mistakes with those two names, score 6.6.
+  The claim is genuine, but the count is not of that habit. So the rule is the weak part when a habit has no name.
+- Scores of the seven kept patterns: 8.2 to 25.6. Highest score of the other claims that the rule removed: 2.9.
+- The evidence judge accepted every cited answer of all 28 claims, also of the claims that the rule removed. The key agrees: 57 of the 58 cited answers of the
+  seven patterns are planned examples (60 were planned).
+- All 11 wrong marks are reading errors. Four went to the teacher. In two of the other seven, the marker read the right answer in place of the pupil's wrong one.
+- A correction of older text: the app and the paper showed the count of names as "cited answers". Both now say what the number is.
+- Data: `docs/new-class-report.json`, `data/ten/habits/judges/`.
 
 ## Later
 

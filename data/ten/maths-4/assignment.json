@@ -1,0 +1,265 @@
+{
+ "id": "ten-maths-4",
+ "title": "Homework: Data, shape, number and volume",
+ "class_name": "9S Maths",
+ "teacher": "Ms Hart",
+ "credit": "The questions are our own. No real pupil wrote these answers.",
+ "questions": [
+  {
+   "id": "q1",
+   "number": 1,
+   "title": "Quiz scores",
+   "text": "Sam's quiz scores are 6, 9, 7, 10 and 8. Amy's quiz scores have a mean of 8 and a range of 9. Work out the mean and the range of Sam's scores. Who is more consistent? Give a reason.",
+   "topic": "the mean and the range of data",
+   "marks": 3,
+   "answer": "Mean 8, range 4. Sam is more consistent because Sam's range is smaller.",
+   "worked": [
+    "Add Sam's scores: 6 + 9 + 7 + 10 + 8 = 40.",
+    "Divide by 5: the mean is 8.",
+    "Subtract the smallest score from the largest: 10 - 6 = 4.",
+    "4 is less than 9, so Sam's scores are less spread out."
+   ],
+   "scheme": [
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "Mean of Sam's scores is 8, given as the mean. An 8 that is called the range, or a list of scores, is not enough. An 8 found as the middle value (the median method) is not enough."
+    },
+    {
+     "code": "B2",
+     "marks": 1,
+     "text": "Range of Sam's scores is 4, given as the range. It must be one number: '6 to 10', '6-10' or a list of scores is not enough."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Says Sam AND says that Sam's range (or spread) is smaller than Amy's. 'Sam' alone, a comparison of the means, or 'his scores are more consistent' is not enough. A wrong range for Sam that is compared correctly with 9 still earns this mark."
+    }
+   ],
+   "practice": {
+    "text": "What is the range of 3, 11, 5 and 8?",
+    "accepted": [
+     "8",
+     "eight"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q2",
+   "number": 2,
+   "title": "Similar shapes",
+   "text": "In maths, what does it mean to say that two shapes are similar? Are all rectangles similar? Give a reason.",
+   "topic": "similar shapes and scale factors",
+   "marks": 3,
+   "answer": "One shape is an enlargement of the other. Not all rectangles are similar, because their sides can be in different ratios.",
+   "worked": [
+    "Similar shapes have equal angles and all their lengths are multiplied by the same scale factor.",
+    "No, not all rectangles are similar.",
+    "A 1 cm by 2 cm rectangle and a 1 cm by 5 cm rectangle have different ratios of sides."
+   ],
+   "scheme": [
+    {
+     "code": "S1",
+     "marks": 1,
+     "text": "Meaning: one shape is an enlargement of the other (it can be the same size), or all matching lengths are multiplied by the same scale factor, or equal angles with sides in the same ratio. 'Same shape', 'look alike', 'nearly the same', 'equal angles' alone, or only an example pair is not enough."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Says no: not all rectangles are similar, or only some are (only when the sides are in the same ratio). 'All rectangles are similar' and 'no rectangles are similar' do not earn it. 'No' still earns it when the reason is wrong."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Reason: the sides of two rectangles can be in different ratios (different scale factors for length and width), or a correct pair of rectangles that are not similar, with their sizes or a clear description such as a square and a long thin one. 'Because they are not the same' or 'they are different sizes' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "A shape is enlarged by scale factor 3. One side was 4 cm. How many cm is it now?",
+    "accepted": [
+     "12",
+     "12 cm",
+     "twelve"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q3",
+   "number": 3,
+   "title": "Changing area units",
+   "text": "A table top has an area of 2.5 m². Change this area into cm². Show your working.",
+   "topic": "metric units of area and volume",
+   "marks": 3,
+   "answer": "25 000 cm²",
+   "worked": [
+    "1 m = 100 cm.",
+    "1 m² = 100 x 100 = 10 000 cm².",
+    "2.5 x 10 000 = 25 000 cm²."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Working: shows x 10 000, or x 100 x 100, or 1 m² = 10 000 cm², or changes both sides of a rectangle of area 2.5 m² into cm and multiplies. x 100 once is not enough, and a false statement such as 1 cm² = 10 000 m² is not enough on its own (a correct x 10 000 written beside it still earns the mark). Still earned if 2.5 is copied wrongly or the final product is wrong."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "The number 25 000 (any unit or none)."
+    },
+    {
+     "code": "U1",
+     "marks": 1,
+     "text": "Unit of the final answer is cm² (accept cm^2, cm2, sq cm, square cm). cm, m² or no unit is not enough. Earned with a wrong number if the unit of the answer is cm²."
+    }
+   ],
+   "practice": {
+    "text": "How many mm² are in 1 cm²?",
+    "accepted": [
+     "100",
+     "one hundred"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q4",
+   "number": 4,
+   "title": "Standard form",
+   "text": "What does it mean to write a number in standard form? Write 0.00047 in standard form.",
+   "topic": "standard form",
+   "marks": 3,
+   "answer": "A number at least 1 and less than 10, multiplied by a power of 10. 0.00047 = 4.7 x 10⁻⁴.",
+   "worked": [
+    "Standard form is a x 10ⁿ.",
+    "a is at least 1 and less than 10, and n is a whole number.",
+    "0.00047 = 4.7 x 10⁻⁴."
+   ],
+   "scheme": [
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "Meaning, first part: the first number is at least 1 and less than 10 (accept 'between 1 and 10', 'from 1 up to 10' or 'at least 1 and under 10'). 'A small number', 'a number', 'a whole number from 1 to 9' or only an example is not enough."
+    },
+    {
+     "code": "B2",
+     "marks": 1,
+     "text": "Meaning, second part: that number is multiplied by a power of 10 (accept '10 to the power of something', 'x 10ⁿ'). Only an example is not enough."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "4.7 x 10⁻⁴ (accept 4.7 x 10^-4, or 4.7 x 10 to the -4 or to the power of -4). 4.7 x 10-4 with no sign that -4 is a power is not enough."
+    }
+   ],
+   "practice": {
+    "text": "Write 3000 in standard form.",
+    "accepted": [
+     "3 x 10³",
+     "3 x 10^3",
+     "3x10^3",
+     "3×10³"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q5",
+   "number": 5,
+   "title": "Prime numbers",
+   "text": "What is a prime number? Are all prime numbers odd? Give a reason.",
+   "topic": "prime numbers and factors",
+   "marks": 3,
+   "answer": "A number with exactly two factors, 1 and itself. No: 2 is prime and even.",
+   "worked": [
+    "A prime number has exactly two factors: 1 and itself.",
+    "Not all primes are odd.",
+    "2 is a prime number and it is even."
+   ],
+   "scheme": [
+    {
+     "code": "B1",
+     "marks": 1,
+     "text": "Meaning: a number with exactly two (different) factors, or one that can only be divided by 1 and itself. 'Can be divided by 1 and itself' without 'only' is not enough, and only examples of primes are not enough."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "Says no: not all prime numbers are odd (or: all except 2)."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Reason: 2 is a prime number and it is even. '2 is even', given as the reason for 'no', is enough. 'Because some are even' without naming 2 is not enough."
+    }
+   ],
+   "practice": {
+    "text": "What is the only even prime number?",
+    "accepted": [
+     "2",
+     "two"
+    ]
+   },
+   "oak": null
+  },
+  {
+   "id": "q6",
+   "number": 6,
+   "title": "Water tank mass",
+   "text": "A tank is a cuboid 2 m long, 50 cm wide and 40 cm high inside. Water fills three quarters of its height. 1 litre = 1000 cm³, and 1 litre of water has a mass of 1 kg. Work out the mass of the water. Show your working. Explain why you must change one of the units first.",
+   "topic": "the volume and mass of a water tank",
+   "marks": 6,
+   "answer": "300 kg. All the lengths must be in the same unit before you multiply them.",
+   "worked": [
+    "2 m = 200 cm.",
+    "Height of water = 3/4 of 40 = 30 cm.",
+    "Volume = 200 x 50 x 30 = 300 000 cm³.",
+    "300 000 / 1000 = 300 litres, so the mass is 300 kg.",
+    "The lengths must be in the same unit, or the product is not a volume in cm³."
+   ],
+   "scheme": [
+    {
+     "code": "M1",
+     "marks": 1,
+     "text": "Working: changes 2 m into 200 cm, or changes 50 cm and the height into metres. Must be seen in the working; a final answer or the reason alone does not earn it."
+    },
+    {
+     "code": "M2",
+     "marks": 1,
+     "text": "Working: finds the water height 30 cm (0.3 m), or takes three quarters of the full volume. Using 40 cm with no three quarters is not enough."
+    },
+    {
+     "code": "M3",
+     "marks": 1,
+     "text": "Working: multiplies length, width and a height to get a volume. Earned with wrong values from an earlier mistake (follow through). Adding the lengths is not enough."
+    },
+    {
+     "code": "A1",
+     "marks": 1,
+     "text": "The number 300 for the mass in kg (also accept 0.3 tonnes). Earned for 300 even if the unit is wrong or missing. 300 000, 30 or 400 is not enough. No follow through."
+    },
+    {
+     "code": "U1",
+     "marks": 1,
+     "text": "The final answer is a mass with the unit kg (accept kilograms, or 0.3 tonnes). Litres, g, cm³ or no unit is not enough. Earned with a wrong number if it is given in kg."
+    },
+    {
+     "code": "R1",
+     "marks": 1,
+     "text": "Reason: all the lengths must be in the same unit before you multiply them. 'Because the question says', 'so you get it right' or 'because you have to change it' is not enough."
+    }
+   ],
+   "practice": {
+    "text": "What is the mass, in kg, of 25 litres of water?",
+    "accepted": [
+     "25",
+     "25 kg",
+     "twenty five"
+    ]
+   },
+   "oak": null
+  }
+ ]
+}

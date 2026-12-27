@@ -1,0 +1,182 @@
+{
+ "pupil_id": "c24",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "An algorithm is the thing on TikTok and YouTube",
+    "that picks what videos you see next. It has to",
+    "do its steps in order or it could show you the",
+    "wrong stuff."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You said what could happen if the steps are not done in order.",
+   "what_changed": "At the start you called it a thing on certain apps, which does not say what an algorithm is in general.",
+   "hint": "What is an algorithm made of, and what is it used to do, even away from video apps?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A named store for a value that can change.",
+    "score, 15"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your meaning of a variable is short, exact and complete.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "500 photos because 1 GB holds 1000 / 4 = 250",
+    "and there are 2 GB so 250 x 2 = 500. Also a",
+    "byte is 8 bits. A byte can store one letter."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You worked out the photos for one GB first and then used that for the whole card.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A mistake in code. Syntax breaks Python's rules",
+    "so it can't run. Logic errors still obey the rules",
+    "so it runs, Python doesn't know what you",
+    "wanted."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You compared the two types of error clearly, using Python's rules.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6000 / 10 = 600 KB = 0.6 MB",
+    "Lossless deletes data for good and lossy keeps",
+    "it all so a program has to use lossy or it won't",
+    "work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 2,
+   "went_well": "Your working for the new file size is clear and correct.",
+   "what_changed": "In the explanation, the descriptions of the two types of compression are the wrong way round.",
+   "hint": "What do the word parts \"loss\" and \"less\" tell you about each type of compression?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "12 megabits is 12 / 8 = 1.5 MB every second, so",
+    "3 / 1.5 = 2 seconds.",
+    "The packets get put back in order by the",
+    "computer at the end. Before that the server",
+    "splits the page into packets, which may not all",
+    "use the same path. It does this after your",
+    "browser sends a request. HTTPS keeps it secret."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 7
+    },
+    {
+     "code": "A2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 5
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You included every stage of the journey and showed a neat calculation for the time.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are clear, and you explain errors in Python and how web pages travel well.",
+  "work_on": "Practise giving general meanings of key words, and check which type of compression is which.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "record": "r644",
+ "model": "claude-sonnet-5-6",
+ "habits": [
+  {
+   "title": "Writes a wrong word or number in passing",
+   "text": "In maths, biology, history and geography, one word or number comes out wrong, sometimes reversing the meaning, while the rest of the answer points the right way.",
+   "mistakes": ["slip", "swap"],
+   "evidence": [
+    {"subject": "maths-4", "question_id": "q4", "note": "The method is right but the power is -3 instead of -4."},
+    {"subject": "biology-4", "question_id": "q4", "note": "Writes faster foxes where the answer is about faster rabbits."},
+    {"subject": "history-4", "question_id": "q4", "note": "Writes that children could be paid more, not less."},
+    {"subject": "history-4", "question_id": "q5", "note": "Writes employed where unemployed is meant."},
+    {"subject": "geography-4", "question_id": "q1", "note": "Uses 12 cm although the question gives 14 cm."}
+   ],
+   "try_next": "Before handing in, ask for each number and key name to be checked against the question, then see what gets corrected."
+  }
+ ]
+}

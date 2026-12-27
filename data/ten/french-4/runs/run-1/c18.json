@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c18",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Its verte because voiture is a une word",
+    "which means feminine.",
+    "The ending has to match if the noun is",
+    "masculine or feminine and if there is one",
+    "or lots.",
+    "Most of them go after the noun but petit",
+    "goes before. Also vert means green."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a clear reason for the ending and explained both gender and number.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A congate is a word that looks like an",
+    "english one and means the same thing. A",
+    "false freind looks like one but it meens",
+    "something else. Librairie looks like libary",
+    "but its really a book shop."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both terms clearly and showed why librairie can trick you.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "a) boulangerie b) boucherie c) un kilo de",
+    "p[?]mmes"
+   ],
+   "readable": false,
+   "unreadable_note": "Line 2: the second letter of the last word is open at the top and could be 'o' or 'u'. It decides point C3. C3 is not awarded until the teacher checks it.",
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You spelled both shop names correctly in French.",
+   "what_changed": "One letter in your last word is hard to read, so your teacher will check it.",
+   "hint": "Can you check each letter of your last word and make every one clear?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "du is masculine, de la is feminine, des is",
+    "plural. After ne pas they always turn into",
+    "de."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You matched du, de la and des to the right kinds of noun.",
+   "what_changed": "Your rule about negative sentences is stated as if it has no exceptions.",
+   "hint": "Can you think of a verb where the change after ne ... pas does not happen?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "She eats vegatables and drinks warter.",
+    "She has cake somtimes. She dosent eat",
+    "crisps becuase they are to greasy."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You picked out every detail the question asked for from the French text.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Salut Mum!",
+    "Je suis en Italie. Il y a du soleil. Je reste",
+    "dans un hôtel. Hier j'ai mangé une pizza.",
+    "Demain je vais visiter un musée. J'adore",
+    "l'Italie parce que la nourriture est",
+    "délicieuse.",
+    "sorry for the messy writting, see you soon"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 2
+    },
+    {
+     "code": "F2",
+     "line": 2
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 4
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You included all six points and used the past and future correctly.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explained adjective rules and false friends clearly and wrote a full French postcard.",
+  "work_on": "Check whether a grammar rule has exceptions, and write each letter clearly.",
+  "pattern": null
+ }
+}

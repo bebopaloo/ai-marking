@@ -1,0 +1,178 @@
+{
+ "pupil_id": "c14",
+ "run": 1,
+ "model": "Claude Sonnet 5.6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Order matters because if you swap steps you",
+    "could get a diffrent result. An algorithm is a",
+    "sequence of steps that solves a problem. You",
+    "can draw them as flowcharts too."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a precise meaning of algorithm and a clear reason why order matters.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "its when you give a name to a bit of memory",
+    "so it remembers a number or word for you and",
+    "you are allowed to swap it for a new one",
+    "later. here the name is score and it ends up",
+    "as 15"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained that a variable has a name, stores something and can be changed, all in your own words.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Both of the results you gave are correct.",
+   "what_changed": "The question asked for working, and your answer goes straight to the result.",
+   "hint": "Which calculations did you do to get from the size of the card to the number of photos?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A bug is a falt in a progam that makes it go",
+    "rong. With sintax you have broke the rules of",
+    "the langauge so python dosnt understand it.",
+    "With logic the code is alowed so it just runs, it",
+    "cant read your mind."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained very clearly why Python can spot one kind of error but not the other.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6000/10=600, 600/1000=0.6MB",
+    "Lossy deletes data forever so the program",
+    "wont work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps of your working and linked the lost data to the program not working.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "The browser sends a request to the server.",
+    "The server sends the page back in packets",
+    "that may go different routes. The computer",
+    "puts them in order.",
+    "Time = 2 seconds"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You described every stage of how the page reaches your computer, and your time is correct.",
+   "what_changed": "For the time, the question asked for working and only the result is written.",
+   "hint": "What did you have to do to the page size before you could use the speed?"
+  }
+ ],
+ "summary": {
+  "did_well": "You explained meanings and reasons clearly, especially for algorithms, variables and types of error.",
+  "work_on": "Write down each calculation when a question asks you to show your working.",
+  "pattern": null
+ }
+}

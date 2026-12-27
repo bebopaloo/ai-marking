@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c18",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "40 x 2.5 = 100 Nm",
+    "because 250 cm is 2.5 metres.",
+    "Work done means force times the distance",
+    "it moves the way the force pushes. A joule",
+    "is a small amount."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed centimetres to metres before you multiplied, and you said why.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A Vacuum is a space with no particles.",
+    "Sound needs particles to vibrate so you",
+    "cant hear it. All waves need particles, but",
+    "you see the bell because the glass is clear."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 3,
+   "went_well": "You explained clearly what a vacuum is and why you cannot hear the bell.",
+   "what_changed": "The idea changed when you made a claim about all waves, and then explained seeing the bell using the glass.",
+   "hint": "Is there any wave you know of that reaches us across empty space?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "2500 wats = 2.5 kW",
+    "2.5 x 3 = 7.5 kilowat hours",
+    "7.5 x 30 = 225 pense"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You set out each step of your working, starting by changing watts to kilowatts.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "Acceleration is how much it changes each",
+    "second.",
+    "(15 - 3) / 4 = 3 m/s²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "Your calculation shows the working clearly and has the right unit.",
+   "what_changed": "In your meaning, the word \"it\" does not say what is changing.",
+   "hint": "What exactly is it that changes each second?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Wont run out. Tidal. Wind isnt always",
+    "blowing."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts of the question in a short, clear way.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "20 x 0.7 = 14",
+    "14 + 38 = 52 m",
+    "braking distance, less friction"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps of the calculation and gave a reason for the effect of ice.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are set out step by step, and you remember to give units.",
+  "work_on": "Practise naming the exact quantity in a definition, and check any claim about all waves.",
+  "pattern": null
+ }
+}

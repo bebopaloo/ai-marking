@@ -1,0 +1,186 @@
+{
+ "pupil_id": "c21",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "scale is 1:25000 so times it",
+    "12 x 25000 = 300000 cm",
+    "300000 cm = 3 km"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "slip",
+   "error_line": 2,
+   "went_well": "You knew to multiply by the scale and you wrote a unit on your final length.",
+   "what_changed": "One of the numbers in your multiplication does not match the question.",
+   "hint": "Can you check each number in your working against the numbers printed in the question?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Its when the earth or the sky does something by",
+    "itself that puts lives or homes in danger. Out in the",
+    "middle of nowhere there are no lives or homes for it",
+    "to put in danger."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained the meaning in your own words and linked it clearly to the empty place.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Wether is the tempreture and rain at one time like",
+    "today. Climit is the avarage wether over about 30",
+    "years. A cold week is just wether. you need loads",
+    "of years to see the climate change."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You made the difference in time between weather and climate clear and used it in your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "50 people per km2. Its just an average."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the population density with its unit and said what kind of number it is.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "People who live there can make a living selling stuff",
+    "and guiding visitors which is a plus. The minus is",
+    "their town gets rammed and rubbish gets left.",
+    "Visitors mostly turn up at certain times of year, so",
+    "the rest of the year there is less to do for work."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave clear good and bad effects and explained why work changes during the year.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "discharge is area times speed so 80 m³/s.",
+    "If people have chopped down the woods there is",
+    "nothing to drink up the rain and it pours off the",
+    "land into the river.",
+    "A massive storm can drop more water than the",
+    "channel can carry.",
+    "They could let the fields upstream flood on",
+    "purpouse, so water sits there instead of arriving at",
+    "the town."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 5
+    },
+    {
+     "code": "F5",
+     "line": 7
+    },
+    {
+     "code": "F6",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part and explained clearly how flooding fields upstream helps the town.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain causes, effects and key terms clearly in your own words.",
+  "work_on": "Check that the numbers you use in a calculation match the ones in the question.",
+  "pattern": null
+ }
+}

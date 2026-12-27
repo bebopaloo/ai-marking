@@ -1,0 +1,5179 @@
+{
+ "assignment": {
+  "id": "ten-computer-science-4",
+  "title": "Homework: Algorithms, data and the web",
+  "class_name": "9S",
+  "teacher": "Mr Singh",
+  "credit": "The questions are our own. No real pupil wrote these answers.",
+  "questions": [
+   {
+    "id": "q1",
+    "number": 1,
+    "title": "Meaning of algorithm",
+    "text": "What does the word algorithm mean? Explain why the order of the steps in an algorithm matters.",
+    "topic": "What an algorithm is",
+    "marks": 3,
+    "answer": "A set of steps to solve a problem or do a task. A different order can give the wrong result.",
+    "worked": [
+     "An algorithm is a set of steps or instructions.",
+     "The steps solve a problem or complete a task.",
+     "The steps run in order, so changing the order can give a wrong result."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says it is a set, list or sequence of steps, instructions or rules. 'A program', 'a code', one instruction or an example alone is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the steps are for solving a problem, doing a task or reaching a goal. A named task given only as an example, or 'for the computer', is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Reason: a different order can (may, might) give a wrong result or stop the task working. 'Because they must be in order' or 'the order is important' is not enough. A claim that any change of order always breaks it is not enough, because some steps can swap."
+     }
+    ],
+    "practice": {
+     "text": "In an algorithm, what word means repeating some steps again and again?",
+     "accepted": [
+      "iteration",
+      "loop",
+      "looping"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q2",
+    "number": 2,
+    "title": "Variables and values",
+    "text": "What does the word variable mean in programming? Then give the name of the variable, and its value after the line score = 10 and then the line score = score + 5 have run.",
+    "topic": "Variables",
+    "marks": 3,
+    "answer": "A named place in memory that stores a value, which can change. Name: score. Value: 15.",
+    "worked": [
+     "A variable is a named store for a value.",
+     "The value can change while the program runs.",
+     "The name is score.",
+     "10 + 5 = 15, so the value is 15."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says it is a named (or labelled) place, box or store that holds a value or data. It must have both the idea of a name and of storing. An example alone is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Says the value can change (may change, is able to be changed) while the program runs. 'It always changes' or 'it must change' is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Gives both: the name is score AND the value is 15. Either one alone, or the two the wrong way round, is not enough."
+     }
+    ],
+    "practice": {
+     "text": "After x = 3 and then x = x * 4, what is the value of x?",
+     "accepted": [
+      "12",
+      "twelve"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q3",
+    "number": 3,
+    "title": "Photos on a card",
+    "text": "How many bits are in one byte? A memory card holds 2 GB. Each photo is 4 MB. How many photos fit on the card? Use 1 GB = 1000 MB. Show your working.",
+    "topic": "Units of storage",
+    "marks": 3,
+    "answer": "8 bits. 2 GB = 2000 MB, and 2000 / 4 = 500 photos.",
+    "worked": [
+     "There are 8 bits in one byte.",
+     "2 GB = 2 x 1000 = 2000 MB.",
+     "2000 / 4 = 500 photos."
+    ],
+    "scheme": [
+     {
+      "code": "B1",
+      "marks": 1,
+      "text": "Says there are 8 bits in one byte. '8 bytes in a bit' is not enough."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working that divides the card size in MB by 4 (or an equal method, such as 250 photos for each GB, then doubled). It still earns this mark if only the change from GB to MB is wrong. A result with no working is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "500 (photos). A result 10, 100 or 1000 times too big or too small is not enough."
+     }
+    ],
+    "practice": {
+     "text": "How many MB are in 3 GB, if 1 GB = 1000 MB?",
+     "accepted": [
+      "3000",
+      "3,000",
+      "3000 MB"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q4",
+    "number": 4,
+    "title": "Bugs and errors",
+    "text": "What is a bug in a program? Explain why Python can tell you about a syntax error, but cannot tell you about a logic error.",
+    "topic": "Bugs and types of error",
+    "marks": 3,
+    "answer": "A bug is a mistake that stops a program working as intended. A syntax error breaks Python's rules, so Python spots it. A logic error follows the rules, so it runs but does the wrong thing.",
+    "worked": [
+     "A bug is a mistake in a program that makes it not work as intended.",
+     "A syntax error breaks the rules of the language, so Python cannot read the line.",
+     "A logic error is allowed by the rules, so Python runs it and does not know what you meant."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Says a bug is a mistake, fault or problem in a program that makes it go wrong or not do what was meant. An example alone is not enough. A claim that every bug crashes the program is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "A syntax error breaks the rules (grammar) of Python, so Python cannot understand or run the code. 'It is an error in the syntax' is not enough."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "A logic error still follows the rules, so the code runs, and Python does not know what you meant it to do. 'Python cannot find it' with no reason is not enough."
+     }
+    ],
+    "practice": {
+     "text": "print(\"Hi\" has a bracket missing. What type of error is this?",
+     "accepted": [
+      "syntax",
+      "syntax error",
+      "a syntax error"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q5",
+    "number": 5,
+    "title": "Compressing files",
+    "text": "A file of 6000 KB is compressed to one tenth of its size. What is the new size in MB? Use 1 MB = 1000 KB. Show your working. Then explain why lossy compression must not be used on a program file.",
+    "topic": "Compression of files",
+    "marks": 3,
+    "answer": "6000 / 10 = 600 KB = 0.6 MB. Lossy compression removes data for good, so the program may not work.",
+    "worked": [
+     "6000 / 10 = 600 KB.",
+     "600 / 1000 = 0.6 MB.",
+     "Lossy compression permanently removes some data.",
+     "A program with missing code may not run correctly."
+    ],
+    "scheme": [
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working that divides by 10 and changes KB to MB by dividing by 1000, in either order. It still earns this mark if only the arithmetic is wrong. A result with no working is not enough."
+     },
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "0.6 MB. '600 KB' alone, or a result 10, 100 or 1000 times wrong, is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "Reason: lossy compression removes data permanently (it cannot be got back), so the program may not work. Both the loss of data and its effect (or that all of a program's code is needed) are needed. 'It loses stuff', 'it ruins it' or 'all compression deletes data' is not enough."
+     }
+    ],
+    "practice": {
+     "text": "Which type of compression lets you get back the exact original file: lossy or lossless?",
+     "accepted": [
+      "lossless",
+      "lossless compression"
+     ]
+    },
+    "oak": null
+   },
+   {
+    "id": "q6",
+    "number": 6,
+    "title": "Loading a web page",
+    "text": "Explain how a web page gets from a web server to your computer. Use the words request and packets. Then work out the time to transfer a 3 MB page at 12 megabits per second. Use 1 byte = 8 bits. Show your working.",
+    "topic": "How a web page reaches a computer",
+    "marks": 6,
+    "answer": "The browser sends a request to the server. The server sends the page back in packets, which can take different routes. The computer puts them in order. 3 x 8 = 24 megabits, 24 / 12 = 2 seconds.",
+    "worked": [
+     "The browser sends a request for the page to the web server.",
+     "The server splits the page into packets and sends them back.",
+     "The packets can travel by different routes.",
+     "The computer puts the packets back in order and the browser shows the page.",
+     "3 MB x 8 = 24 megabits.",
+     "24 / 12 = 2 seconds."
+    ],
+    "scheme": [
+     {
+      "code": "A1",
+      "marks": 1,
+      "text": "Your computer or browser sends a request to the server for the page. The server sending the request is not enough."
+     },
+     {
+      "code": "A2",
+      "marks": 1,
+      "text": "The server sends the page (data) back split into packets (small parts). 'It sends the page' with no splitting is not enough. The server is a computer or a program: a server described as a person is not enough (A1 can still be earned)."
+     },
+     {
+      "code": "A3",
+      "marks": 1,
+      "text": "Packets can (may, might) take different routes. 'They all go the same way', 'they always take different routes' or nothing about routes is not enough."
+     },
+     {
+      "code": "A4",
+      "marks": 1,
+      "text": "The computer or browser puts the packets back together in the right order. 'The page shows up' alone is not enough."
+     },
+     {
+      "code": "M1",
+      "marks": 1,
+      "text": "Working that changes MB to megabits with x 8 and divides by 12, or changes 12 megabits to 1.5 MB per second and divides 3 by it. It still earns this mark if only the arithmetic is wrong. 3 / 12 with no 8, or a result with no working, is not enough."
+     },
+     {
+      "code": "A5",
+      "marks": 1,
+      "text": "2 seconds. A result 10, 100 or 1000 times wrong is not enough. A later result from a wrong method does not earn this mark."
+     }
+    ],
+    "practice": {
+     "text": "How many megabits are in 5 megabytes?",
+     "accepted": [
+      "40",
+      "40 megabits",
+      "forty"
+     ]
+    },
+    "oak": null
+   }
+  ]
+ },
+ "themes": [
+  {
+   "code": "slip",
+   "name": "Small slips",
+   "plan": "Check each number, name and date against the question before you finish."
+  },
+  {
+   "code": "swap",
+   "name": "Puts two things the wrong way round",
+   "plan": "Say aloud which is which before you write."
+  },
+  {
+   "code": "no_reason",
+   "name": "Gives no reason",
+   "plan": "Add the word 'because' and finish the sentence."
+  },
+  {
+   "code": "half_answer",
+   "name": "Answers half of the question",
+   "plan": "Underline each thing that the question asks for."
+  },
+  {
+   "code": "vague",
+   "name": "Uses vague words",
+   "plan": "Change 'it', 'stuff' and 'things' into the exact word."
+  },
+  {
+   "code": "blank",
+   "name": "Leaves the question blank",
+   "plan": "Write one thing you know, even if you cannot finish."
+  },
+  {
+   "code": "idea",
+   "name": "Has a wrong idea or fact",
+   "plan": "Write the correct idea in one sentence, then use it."
+  },
+  {
+   "code": "sign",
+   "name": "Sign errors",
+   "plan": "Write the sign in front of every number before you calculate."
+  },
+  {
+   "code": "verb_form",
+   "name": "Wrong verb form",
+   "plan": "Find who does the action, then check the ending of the verb."
+  },
+  {
+   "code": "language",
+   "name": "Other language errors",
+   "plan": "Check the gender, the accents and the spelling."
+  },
+  {
+   "code": "no_working",
+   "name": "Shows no working",
+   "plan": "Write one line of working for each step."
+  },
+  {
+   "code": "unit",
+   "name": "Wrong or missing unit",
+   "plan": "Write the unit next to every number in your working."
+  },
+  {
+   "code": "other",
+   "name": "Other mistakes",
+   "plan": "Check each step against the question."
+  }
+ ],
+ "pupils": [
+  {
+   "pupil": {
+    "id": "c13",
+    "name": "Nadia Karim"
+   },
+   "summary": {
+    "did_well": "You explained every idea clearly, often with your own examples, and showed your working for each calculation.",
+    "work_on": "Check the spelling of key computing words so that your clear explanations read well.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c14",
+    "name": "Owen Price"
+   },
+   "summary": {
+    "did_well": "You explained meanings and reasons clearly, especially for algorithms, variables and types of error.",
+    "work_on": "Write down each calculation when a question asks you to show your working.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c15",
+    "name": "Priya Shah"
+   },
+   "summary": {
+    "did_well": "You explained types of error and lossy compression clearly, and your calculations for file size and transfer time were well shown.",
+    "work_on": "Practise saying what a key word means in general, not only giving an example of it, and show your working every time it is asked for.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c16",
+    "name": "Quinn Daly"
+   },
+   "summary": {
+    "did_well": "You write short, exact answers, and your explanations of compression and web pages are clear.",
+    "work_on": "Show your working when a question asks for it, and say what a word means before giving examples.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c17",
+    "name": "Ruby Stone"
+   },
+   "summary": {
+    "did_well": "You explain ideas well with your own examples, especially variables, errors and how a web page travels. Your calculations are clear.",
+    "work_on": "Practise saying what a word means as well as giving an example, and giving a real reason when a question asks why.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c18",
+    "name": "Samir Haddad"
+   },
+   "summary": {
+    "did_well": "You explain how things work clearly and in order, and you show your calculations.",
+    "work_on": "Check words such as \"always\" and \"whole\" to make sure your statement is true in every case.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c19",
+    "name": "Tessa Moore"
+   },
+   "summary": {
+    "did_well": "You explained variables, types of error, compression and the journey of a web page clearly, and you showed your working.",
+    "work_on": "Practise giving the reason when a question asks why, and giving exact amounts instead of general words.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c20",
+    "name": "Umar Khan"
+   },
+   "summary": {
+    "did_well": "You explained types of error and how a web page travels very clearly, and your transfer time working was well set out.",
+    "work_on": "Practise using exact words when you explain meanings and reasons, and check the size of your answer after changing units.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c21",
+    "name": "Violet Chan"
+   },
+   "summary": {
+    "did_well": "You explained ideas clearly with your own examples and showed your working for each calculation.",
+    "work_on": "When a question asks about two things, check that you have written about both before moving on.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c22",
+    "name": "Will Baxter"
+   },
+   "summary": {
+    "did_well": "You explain how things work clearly and in order, and you show your calculations.",
+    "work_on": "When asked what a word means, practise saying what it is before you give examples.",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c23",
+    "name": "Yara Aziz"
+   },
+   "summary": {
+    "did_well": "Your explanations of algorithms, compression and web pages are clear, and your calculations are shown.",
+    "work_on": "Practise using exact facts and key words in place of phrases such as \"a few\" or \"something is off\".",
+    "pattern": null
+   },
+   "hand_back": null
+  },
+  {
+   "pupil": {
+    "id": "c24",
+    "name": "Zach Turner"
+   },
+   "summary": {
+    "did_well": "Your calculations are clear, and you explain errors in Python and how web pages travel well.",
+    "work_on": "Practise giving general meanings of key words, and check which type of compression is which.",
+    "pattern": null
+   },
+   "hand_back": null
+  }
+ ],
+ "answers": [
+  {
+   "pupil_id": "c13",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An algoritham is a list of instrucsions for doing a",
+    "task. If you mix up the order it might not werk,",
+    "like you cant drink the tea before you make it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear meaning and used the tea example to back up your reason about order.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c13-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3011,
+     "w": 0.7429,
+     "h": 0.1573
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4742,
+     "w": 0.6625,
+     "h": 0.164
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6247,
+     "w": 0.6679,
+     "h": 0.1483
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A varible is a box in the memery with a name on",
+    "it that holds some data and you can chnage what",
+    "is in it.",
+    "name = score",
+    "value = 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your picture of a named box whose contents can change explains a variable well.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c13-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3285,
+     "w": 0.6946,
+     "h": 0.104
+    },
+    {
+     "x": 0.0741,
+     "y": 0.458,
+     "w": 0.7411,
+     "h": 0.1223
+    },
+    {
+     "x": 0.0705,
+     "y": 0.6077,
+     "w": 0.1045,
+     "h": 0.0584
+    },
+    {
+     "x": 0.0955,
+     "y": 0.7573,
+     "w": 0.1875,
+     "h": 0.0511
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8467,
+     "w": 0.1652,
+     "h": 0.0985
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "each byte is made of eight 1s and 0s. i counted",
+    "up: 100 photos is 400 MB, 5 lots of that is 2000",
+    "MB which is the whole card. so 5 x 100 = 500"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You built up to the whole card in clear steps and checked that it matched the card size.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c13-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3546,
+     "w": 0.7393,
+     "h": 0.1361
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5134,
+     "w": 0.7179,
+     "h": 0.1258
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6412,
+     "w": 0.6821,
+     "h": 0.1155
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "bug = you messed up so the program dont do what",
+    "you planned. if you write it so python cant read",
+    "it, like a missing colon, it complains. but minus",
+    "instead of plus is still proper code so it just does",
+    "the minus & cant guess you wanted plus"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your missing colon and minus sign examples show clearly why Python spots one error and not the other.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c13-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3283,
+     "w": 0.6161,
+     "h": 0.1263
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4823,
+     "w": 0.5946,
+     "h": 0.1162
+    },
+    {
+     "x": 0.0946,
+     "y": 0.601,
+     "w": 0.5741,
+     "h": 0.1162
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7298,
+     "w": 0.6402,
+     "h": 0.1338
+    },
+    {
+     "x": 0.1,
+     "y": 0.8611,
+     "w": 0.4955,
+     "h": 0.1237
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Lossy throws away bits of the file that you cant",
+    "get back, so bits of the code would be missing",
+    "and it could crash. Lossy is fine for photos",
+    "though.",
+    "working: 6000 KB = 6 MB, 6 / 10 = 0.6 MB"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the lost data to missing code and a possible crash, and showed your working.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c13-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.4391,
+     "w": 0.5964,
+     "h": 0.1029
+    },
+    {
+     "x": 0.075,
+     "y": 0.5567,
+     "w": 0.575,
+     "h": 0.1408
+    },
+    {
+     "x": 0.0884,
+     "y": 0.666,
+     "w": 0.5295,
+     "h": 0.1282
+    },
+    {
+     "x": 0.0741,
+     "y": 0.7773,
+     "w": 0.0813,
+     "h": 0.0945
+    },
+    {
+     "x": 0.1009,
+     "y": 0.8761,
+     "w": 0.508,
+     "h": 0.1113
+    }
+   ]
+  },
+  {
+   "pupil_id": "c13",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "A5",
+     "line": 8
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "first your laptop asks the server for the page,",
+    "thats the request. the server cuts it into little",
+    "packets and posts them off. some might go one",
+    "way round and some another. your laptop sticks",
+    "them together in the correct order and you see",
+    "it.",
+    "3 MB is 24 megabits and it gets 12 each second",
+    "so 2 seconds"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained every stage of the journey in your own words and showed how you found the time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c13-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.3421,
+     "w": 0.5554,
+     "h": 0.0872
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4194,
+     "w": 0.5625,
+     "h": 0.0724
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5115,
+     "w": 0.525,
+     "h": 0.0905
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5954,
+     "w": 0.5446,
+     "h": 0.0757
+    },
+    {
+     "x": 0.0902,
+     "y": 0.6727,
+     "w": 0.5616,
+     "h": 0.102
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7648,
+     "w": 0.0241,
+     "h": 0.0477
+    },
+    {
+     "x": 0.0625,
+     "y": 0.8339,
+     "w": 0.5643,
+     "h": 0.0757
+    },
+    {
+     "x": 0.0634,
+     "y": 0.9178,
+     "w": 0.1482,
+     "h": 0.0609
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Order matters because if you swap steps you",
+    "could get a diffrent result. An algorithm is a",
+    "sequence of steps that solves a problem. You",
+    "can draw them as flowcharts too."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a precise meaning of algorithm and a clear reason why order matters.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c14-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0991,
+     "y": 0.2921,
+     "w": 0.7223,
+     "h": 0.1213
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4539,
+     "w": 0.6848,
+     "h": 0.1371
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5955,
+     "w": 0.7241,
+     "h": 0.173
+    },
+    {
+     "x": 0.0848,
+     "y": 0.7933,
+     "w": 0.5348,
+     "h": 0.1124
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its when you give a name to a bit of memory",
+    "so it remembers a number or word for you and",
+    "you are allowed to swap it for a new one",
+    "later. here the name is score and it ends up",
+    "as 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained that a variable has a name, stores something and can be changed, all in your own words.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c14-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0946,
+     "y": 0.3066,
+     "w": 0.6929,
+     "h": 0.1131
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4124,
+     "w": 0.7089,
+     "h": 0.1186
+    },
+    {
+     "x": 0.092,
+     "y": 0.5967,
+     "w": 0.625,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7226,
+     "w": 0.7205,
+     "h": 0.0858
+    },
+    {
+     "x": 0.0714,
+     "y": 0.865,
+     "w": 0.083,
+     "h": 0.0748
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Both of the results you gave are correct.",
+    "what_changed": "The question asked for working, and your answer goes straight to the result.",
+    "hint": "Which calculations did you do to get from the size of the card to the number of photos?"
+   },
+   "crop": "ten/computer-science-4/crops/c14-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.3505,
+     "w": 0.2857,
+     "h": 0.1196
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A bug is a falt in a progam that makes it go",
+    "rong. With sintax you have broke the rules of",
+    "the langauge so python dosnt understand it.",
+    "With logic the code is alowed so it just runs, it",
+    "cant read your mind."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained very clearly why Python can spot one kind of error but not the other.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c14-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.2884,
+     "w": 0.6509,
+     "h": 0.1513
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4255,
+     "w": 0.6714,
+     "h": 0.1348
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5366,
+     "w": 0.6509,
+     "h": 0.1537
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7069,
+     "w": 0.6893,
+     "h": 0.13
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8582,
+     "w": 0.3063,
+     "h": 0.1087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6000/10=600, 600/1000=0.6MB",
+    "Lossy deletes data forever so the program",
+    "wont work."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed both steps of your working and linked the lost data to the program not working.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c14-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.4615,
+     "w": 0.4866,
+     "h": 0.1099
+    },
+    {
+     "x": 0.0955,
+     "y": 0.611,
+     "w": 0.708,
+     "h": 0.1319
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8132,
+     "w": 0.1589,
+     "h": 0.0769
+    }
+   ]
+  },
+  {
+   "pupil_id": "c14",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "A5",
+     "line": 5
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The browser sends a request to the server.",
+    "The server sends the page back in packets",
+    "that may go different routes. The computer",
+    "puts them in order.",
+    "Time = 2 seconds"
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You described every stage of how the page reaches your computer, and your time is correct.",
+    "what_changed": "For the time, the question asked for working and only the result is written.",
+    "hint": "What did you have to do to the page size before you could use the speed?"
+   },
+   "crop": "ten/computer-science-4/crops/c14-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3577,
+     "w": 0.7098,
+     "h": 0.0849
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4842,
+     "w": 0.6893,
+     "h": 0.1015
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6023,
+     "w": 0.7098,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7121,
+     "w": 0.3,
+     "h": 0.1015
+    },
+    {
+     "x": 0.0929,
+     "y": 0.8552,
+     "w": 0.2661,
+     "h": 0.0749
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An algorithm is the thing on TikTok and",
+    "YouTube that picks what videos you see next.",
+    "It has to do its steps in order or it could show",
+    "you the wrong stuff."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained what could go wrong if the steps were not done in order.",
+    "what_changed": "Your meaning describes one place where you meet an algorithm, not what the word means in general.",
+    "hint": "What do a recipe, a set of directions and a video picker all have in common?"
+   },
+   "crop": "ten/computer-science-4/crops/c15-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.2704,
+     "w": 0.5911,
+     "h": 0.118
+    },
+    {
+     "x": 0.092,
+     "y": 0.4442,
+     "w": 0.6705,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5579,
+     "w": 0.7188,
+     "h": 0.1438
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7446,
+     "w": 0.3143,
+     "h": 0.1266
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q2",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A variable is like score = 10 or name = \"Sam\".",
+    "The name here is score and after the lines it",
+    "is 15."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both the name of the variable and its value correctly.",
+    "what_changed": "For the meaning, you gave examples but did not say what a variable is or does.",
+    "hint": "In your two examples, what job is the word on the left doing for the thing on the right, and does it have to stay the same?"
+   },
+   "crop": "ten/computer-science-4/crops/c15-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.3202,
+     "w": 0.692,
+     "h": 0.1146
+    },
+    {
+     "x": 0.0732,
+     "y": 0.4723,
+     "w": 0.6768,
+     "h": 0.1067
+    },
+    {
+     "x": 0.1,
+     "y": 0.6403,
+     "w": 0.0759,
+     "h": 0.087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Both of the results you gave are correct.",
+    "what_changed": "The question asked for working, and your answer goes straight to the result.",
+    "hint": "Which calculations did you do to get from the size of the card to the number of photos?"
+   },
+   "crop": "ten/computer-science-4/crops/c15-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3419,
+     "w": 0.2821,
+     "h": 0.1047
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Logic errors are sneaky, the code is correct",
+    "Python so it runs and the computer has no",
+    "idea what you meant. Syntax errors break the",
+    "grammar rules so Python stops. A bug is any",
+    "problem that makes a program not do what it",
+    "should. The first one was a moth!"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why a logic error still runs while a syntax error makes Python stop.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c15-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0705,
+     "y": 0.2981,
+     "w": 0.5054,
+     "h": 0.0962
+    },
+    {
+     "x": 0.0741,
+     "y": 0.3944,
+     "w": 0.4839,
+     "h": 0.1103
+    },
+    {
+     "x": 0.0688,
+     "y": 0.5516,
+     "w": 0.5509,
+     "h": 0.0939
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6291,
+     "w": 0.4929,
+     "h": 0.115
+    },
+    {
+     "x": 0.0866,
+     "y": 0.7465,
+     "w": 0.5107,
+     "h": 0.1056
+    },
+    {
+     "x": 0.0661,
+     "y": 0.8732,
+     "w": 0.4009,
+     "h": 0.0939
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6 MB to start with cos 6000 / 1000. a tenth",
+    "of that is 0.6 MB",
+    "if you chop out parts of a program to make it",
+    "small you never get them back and the",
+    "instructions have holes in so it probably wont",
+    "do its job"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed both steps of the size change and explained well why losing parts of a program matters.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c15-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4012,
+     "w": 0.533,
+     "h": 0.081
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5158,
+     "w": 0.2027,
+     "h": 0.0593
+    },
+    {
+     "x": 0.0643,
+     "y": 0.6067,
+     "w": 0.5295,
+     "h": 0.0771
+    },
+    {
+     "x": 0.0911,
+     "y": 0.7016,
+     "w": 0.4554,
+     "h": 0.0791
+    },
+    {
+     "x": 0.1027,
+     "y": 0.8024,
+     "w": 0.5402,
+     "h": 0.0751
+    },
+    {
+     "x": 0.0705,
+     "y": 0.9012,
+     "w": 0.1054,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c15",
+   "question_id": "q6",
+   "run_marks": [
+    5
+   ],
+   "suggested_marks": 5,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "A5",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Your browser sends a request to the server.",
+    "The server sends the page back in packets",
+    "which can take different routes, and they",
+    "always arrive in the right order so nothing has",
+    "to sort them.",
+    "3 x 8 = 24",
+    "24 / 12 = 2 seconds"
+   ],
+   "theme": "idea",
+   "error_line": 4,
+   "feedback": {
+    "went_well": "You described the request and the packets clearly, and your time working is well set out.",
+    "what_changed": "The idea about how the packets arrive at your computer is where it went off track.",
+    "hint": "If packets travel by different routes, will they all take the same time to get there?"
+   },
+   "crop": "ten/computer-science-4/crops/c15-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0848,
+     "y": 0.3869,
+     "w": 0.5107,
+     "h": 0.0693
+    },
+    {
+     "x": 0.083,
+     "y": 0.4489,
+     "w": 0.4821,
+     "h": 0.0858
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5292,
+     "w": 0.4688,
+     "h": 0.0821
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6496,
+     "w": 0.542,
+     "h": 0.0766
+    },
+    {
+     "x": 0.075,
+     "y": 0.7336,
+     "w": 0.1455,
+     "h": 0.0584
+    },
+    {
+     "x": 0.0991,
+     "y": 0.823,
+     "w": 0.1357,
+     "h": 0.0602
+    },
+    {
+     "x": 0.0705,
+     "y": 0.9033,
+     "w": 0.2464,
+     "h": 0.073
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Steps to solve a problem. Wrong order can",
+    "give the wrong answer."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave both the meaning and the reason in very few words.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c16-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.2811,
+     "w": 0.6893,
+     "h": 0.1245
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4592,
+     "w": 0.3741,
+     "h": 0.1116
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A named store for a value that can change.",
+    "score, 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your meaning of a variable is short, exact and complete.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c16-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.332,
+     "w": 0.7152,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0679,
+     "y": 0.5158,
+     "w": 0.1527,
+     "h": 0.087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You answered both parts of the question correctly.",
+    "what_changed": null,
+    "hint": "The question says to show your working, so which steps did you do to get your number of photos?"
+   },
+   "crop": "ten/computer-science-4/crops/c16-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0661,
+     "y": 0.336,
+     "w": 0.3232,
+     "h": 0.1146
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A bug is like when you forget a bracket or",
+    "spell print wrong. A syntax error breaks",
+    "Python's rules so it cant run. A logic error",
+    "is still allowed code so it runs and Python",
+    "doesnt know your plan."
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly why a logic error still runs.",
+    "what_changed": "For the meaning of a bug, you gave examples but did not say what a bug is in general.",
+    "hint": "What do your examples of bugs do to the way a program works?"
+   },
+   "crop": "ten/computer-science-4/crops/c16-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0732,
+     "y": 0.3207,
+     "w": 0.6027,
+     "h": 0.1288
+    },
+    {
+     "x": 0.0759,
+     "y": 0.4343,
+     "w": 0.5804,
+     "h": 0.1414
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5859,
+     "w": 0.5839,
+     "h": 0.1364
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7222,
+     "w": 0.6116,
+     "h": 0.1465
+    },
+    {
+     "x": 0.0652,
+     "y": 0.846,
+     "w": 0.3348,
+     "h": 0.1389
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6000 devided by 10 is 600 KB and then",
+    "devide by 1000 = 0.6 MB.",
+    "Lossy compresion gets rid of some of the",
+    "data permanantly and a program needs all",
+    "its code or it mite not run."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed each step of the calculation and linked the lost data to the program not running.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c16-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0804,
+     "y": 0.4244,
+     "w": 0.5839,
+     "h": 0.1324
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5441,
+     "w": 0.3545,
+     "h": 0.0945
+    },
+    {
+     "x": 0.0821,
+     "y": 0.6723,
+     "w": 0.575,
+     "h": 0.1008
+    },
+    {
+     "x": 0.0679,
+     "y": 0.7689,
+     "w": 0.6045,
+     "h": 0.105
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8887,
+     "w": 0.3688,
+     "h": 0.0819
+    }
+   ]
+  },
+  {
+   "pupil_id": "c16",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 7
+    },
+    {
+     "code": "A2",
+     "line": 5
+    },
+    {
+     "code": "A3",
+     "line": 6
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "12 megabits is 12 / 8 = 1.5 MB every",
+    "second, so 3 / 1.5 = 2 seconds.",
+    "The packets get put back in order by the",
+    "computer at the end. Before that the",
+    "server splits the page into packets, which",
+    "may not all use the same path. It does this",
+    "after your browser sends a request.",
+    "HTTPS keeps it secret."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You included every stage of the journey and showed a neat calculation for the time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c16-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.1027,
+     "y": 0.3454,
+     "w": 0.4991,
+     "h": 0.0773
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4211,
+     "w": 0.4357,
+     "h": 0.0592
+    },
+    {
+     "x": 0.0723,
+     "y": 0.5,
+     "w": 0.5402,
+     "h": 0.0806
+    },
+    {
+     "x": 0.1018,
+     "y": 0.5872,
+     "w": 0.4821,
+     "h": 0.074
+    },
+    {
+     "x": 0.0705,
+     "y": 0.6727,
+     "w": 0.5455,
+     "h": 0.0773
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7418,
+     "w": 0.5973,
+     "h": 0.0855
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8306,
+     "w": 0.4964,
+     "h": 0.0773
+    },
+    {
+     "x": 0.0857,
+     "y": 0.9095,
+     "w": 0.3098,
+     "h": 0.0789
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An algorithm is like a recipe for a cake or",
+    "the directions to school. You need the",
+    "order right or it can come out wrong like",
+    "icing before baking."
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained that a wrong order can make things come out wrong, with a clear example.",
+    "what_changed": "At the start you compared an algorithm with other things, but did not say what it is or what it is for.",
+    "hint": "What do a recipe and a set of directions have in common?"
+   },
+   "crop": "ten/computer-science-4/crops/c17-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.2899,
+     "w": 0.6964,
+     "h": 0.1461
+    },
+    {
+     "x": 0.1018,
+     "y": 0.4494,
+     "w": 0.6018,
+     "h": 0.1236
+    },
+    {
+     "x": 0.0804,
+     "y": 0.6292,
+     "w": 0.6821,
+     "h": 0.1438
+    },
+    {
+     "x": 0.0875,
+     "y": 0.791,
+     "w": 0.3107,
+     "h": 0.1303
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A varible is a box in the memory with a",
+    "name on it that holds some data and you",
+    "can change what is in it.",
+    "name = score",
+    "value = 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your picture of a named box that holds data you can change is very clear.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c17-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.3175,
+     "w": 0.6509,
+     "h": 0.1022
+    },
+    {
+     "x": 0.0804,
+     "y": 0.4416,
+     "w": 0.6696,
+     "h": 0.104
+    },
+    {
+     "x": 0.1027,
+     "y": 0.5894,
+     "w": 0.4071,
+     "h": 0.1113
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7591,
+     "w": 0.2018,
+     "h": 0.0547
+    },
+    {
+     "x": 0.0732,
+     "y": 0.8759,
+     "w": 0.1652,
+     "h": 0.0675
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "each byte is made of eight 1s and 0s. i",
+    "counted up: 100 photos is 400 MB, 5 lots",
+    "of that is 2000 MB which is the whole",
+    "card, so 5 x 100 = 500"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You built up to the whole card in clear steps and showed each one.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c17-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0938,
+     "y": 0.334,
+     "w": 0.6634,
+     "h": 0.1443
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4948,
+     "w": 0.6813,
+     "h": 0.134
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6371,
+     "w": 0.6107,
+     "h": 0.1155
+    },
+    {
+     "x": 0.075,
+     "y": 0.8227,
+     "w": 0.4107,
+     "h": 0.1072
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "bug = you messed up so the program dont",
+    "do what you planned. if you write it so",
+    "python cant read it, like a missing colon, it",
+    "complains. but minus instead of plus is still",
+    "proper code so it just does the minus, it",
+    "cant guess you wanted plus"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your minus and plus example shows clearly why Python cannot spot a logic error.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c17-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0696,
+     "y": 0.2773,
+     "w": 0.5527,
+     "h": 0.1227
+    },
+    {
+     "x": 0.0768,
+     "y": 0.3955,
+     "w": 0.517,
+     "h": 0.1068
+    },
+    {
+     "x": 0.0982,
+     "y": 0.4977,
+     "w": 0.5455,
+     "h": 0.1273
+    },
+    {
+     "x": 0.0973,
+     "y": 0.6273,
+     "w": 0.5875,
+     "h": 0.125
+    },
+    {
+     "x": 0.0813,
+     "y": 0.7545,
+     "w": 0.5616,
+     "h": 0.1114
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8727,
+     "w": 0.3589,
+     "h": 0.1136
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6000 / 10 = 600. 600 / 1000 = 0.6 MB",
+    "You cant use lossy on a program file",
+    "because lossy compression is not for",
+    "compressing program files."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your two division steps to find the new size in MB are clear and correct.",
+    "what_changed": "In the explanation, your reason repeats the statement and does not say why.",
+    "hint": "What happens to the data in a file when lossy compression is used on it?"
+   },
+   "crop": "ten/computer-science-4/crops/c17-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0625,
+     "y": 0.4676,
+     "w": 0.5991,
+     "h": 0.1157
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5856,
+     "w": 0.5312,
+     "h": 0.1227
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7083,
+     "w": 0.5375,
+     "h": 0.125
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8889,
+     "w": 0.3768,
+     "h": 0.0972
+    }
+   ]
+  },
+  {
+   "pupil_id": "c17",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "A5",
+     "line": 8
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first your laptop asks the server for the",
+    "page, thats the request. the server cuts",
+    "it into little packets and posts them off,",
+    "some might go one way round and some",
+    "another. your laptop sticks them together",
+    "in the correct order and you see it.",
+    "3MB is 24 megabits and it gets 12 each",
+    "second so 2 seconds"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described the whole journey in order, from the request to putting the packets together, and showed your working.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c17-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0688,
+     "y": 0.3487,
+     "w": 0.5205,
+     "h": 0.0691
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4128,
+     "w": 0.5464,
+     "h": 0.0806
+    },
+    {
+     "x": 0.0768,
+     "y": 0.4836,
+     "w": 0.5,
+     "h": 0.0888
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5773,
+     "w": 0.5027,
+     "h": 0.0724
+    },
+    {
+     "x": 0.0625,
+     "y": 0.653,
+     "w": 0.5295,
+     "h": 0.0855
+    },
+    {
+     "x": 0.0857,
+     "y": 0.7516,
+     "w": 0.4482,
+     "h": 0.0707
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8158,
+     "w": 0.542,
+     "h": 0.0888
+    },
+    {
+     "x": 0.0634,
+     "y": 0.9194,
+     "w": 0.2589,
+     "h": 0.0625
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Order matters because if you swap steps",
+    "you could get a diffrent result. An",
+    "algorithm is a sequence of steps that",
+    "solves a problem. You can draw them as",
+    "flowcharts too."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear meaning and explained what could happen if steps are swapped.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c18-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.284,
+     "w": 0.6473,
+     "h": 0.1317
+    },
+    {
+     "x": 0.0946,
+     "y": 0.4095,
+     "w": 0.5357,
+     "h": 0.1235
+    },
+    {
+     "x": 0.0893,
+     "y": 0.5947,
+     "w": 0.5687,
+     "h": 0.1235
+    },
+    {
+     "x": 0.0795,
+     "y": 0.7407,
+     "w": 0.6071,
+     "h": 0.0967
+    },
+    {
+     "x": 0.0902,
+     "y": 0.8807,
+     "w": 0.2384,
+     "h": 0.0802
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its when you give a name to a bit of",
+    "memory so it remembers a number or word",
+    "for you, and you are allowed to swap it",
+    "for a new one later. here the name is score",
+    "and it ends up as 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained in your own words that a variable has a name, stores something and can be given something new.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c18-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.3479,
+     "w": 0.5402,
+     "h": 0.0932
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4848,
+     "w": 0.6527,
+     "h": 0.0894
+    },
+    {
+     "x": 0.0955,
+     "y": 0.616,
+     "w": 0.6295,
+     "h": 0.1141
+    },
+    {
+     "x": 0.0982,
+     "y": 0.749,
+     "w": 0.692,
+     "h": 0.1122
+    },
+    {
+     "x": 0.0723,
+     "y": 0.8916,
+     "w": 0.3179,
+     "h": 0.0951
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "8",
+    "2000 / 4 = 500"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed the division you used to find the number of photos.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c18-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.364,
+     "w": 0.0214,
+     "h": 0.1049
+    },
+    {
+     "x": 0.0705,
+     "y": 0.5482,
+     "w": 0.2321,
+     "h": 0.0921
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A bug is a mistake in the code that always",
+    "makes the whole program crash. Syntax",
+    "errors break the rules so Python cant read",
+    "it. Logic errors follow the rules so Python",
+    "runs them and cant tell what you meant."
+   ],
+   "theme": "idea",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly why Python runs code with a logic error.",
+    "what_changed": "In the meaning of a bug, you made a claim about what every bug does to a program, and that claim is too strong.",
+    "hint": "Can you think of a mistake where the program keeps running to the end?"
+   },
+   "crop": "ten/computer-science-4/crops/c18-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3154,
+     "w": 0.583,
+     "h": 0.1638
+    },
+    {
+     "x": 0.0759,
+     "y": 0.4572,
+     "w": 0.5589,
+     "h": 0.1418
+    },
+    {
+     "x": 0.0964,
+     "y": 0.6186,
+     "w": 0.5786,
+     "h": 0.1149
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7237,
+     "w": 0.5929,
+     "h": 0.176
+    },
+    {
+     "x": 0.0688,
+     "y": 0.8606,
+     "w": 0.5455,
+     "h": 0.1247
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6000/10=600, 600/1000=0.6MB",
+    "Lossy deletes data forever so the program",
+    "wont work."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the permanent loss of data to what happens to the program.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c18-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.4786,
+     "w": 0.4786,
+     "h": 0.1332
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6682,
+     "w": 0.6616,
+     "h": 0.1445
+    },
+    {
+     "x": 0.075,
+     "y": 0.8465,
+     "w": 0.167,
+     "h": 0.0813
+    }
+   ]
+  },
+  {
+   "pupil_id": "c18",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "A5",
+     "line": 8
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "You type the adress and your computor",
+    "sends a requst to the web server. The",
+    "server chops the page into packits and",
+    "sends them They mite go diffrent routes",
+    "across the internet. When they arive they",
+    "get put back in the right order.",
+    "3 x 8 = 24 mega bits",
+    "24 / 12 = 2 secconds"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained each stage of the journey in order and set out both steps of the calculation.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c18-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3397,
+     "w": 0.5277,
+     "h": 0.0941
+    },
+    {
+     "x": 0.0768,
+     "y": 0.4211,
+     "w": 0.475,
+     "h": 0.0766
+    },
+    {
+     "x": 0.1,
+     "y": 0.5072,
+     "w": 0.4955,
+     "h": 0.0734
+    },
+    {
+     "x": 0.0768,
+     "y": 0.5869,
+     "w": 0.5357,
+     "h": 0.0734
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6746,
+     "w": 0.5473,
+     "h": 0.0957
+    },
+    {
+     "x": 0.0929,
+     "y": 0.7608,
+     "w": 0.3893,
+     "h": 0.0766
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8373,
+     "w": 0.2634,
+     "h": 0.0638
+    },
+    {
+     "x": 0.0714,
+     "y": 0.9203,
+     "w": 0.2804,
+     "h": 0.0558
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An algorithm is a set of instructions that you",
+    "follow to complete a task. The order of the",
+    "steps is really important and they have to be",
+    "in the right order."
+   ],
+   "theme": "no_reason",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly what an algorithm is and what it is used for.",
+    "what_changed": "For the second part, you said that order is important but did not yet say why.",
+    "hint": "What might happen to the task if two of the steps swapped places?"
+   },
+   "crop": "ten/computer-science-4/crops/c19-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3047,
+     "w": 0.633,
+     "h": 0.103
+    },
+    {
+     "x": 0.0821,
+     "y": 0.4721,
+     "w": 0.5821,
+     "h": 0.1052
+    },
+    {
+     "x": 0.0875,
+     "y": 0.6159,
+     "w": 0.6277,
+     "h": 0.1073
+    },
+    {
+     "x": 0.0884,
+     "y": 0.7811,
+     "w": 0.2473,
+     "h": 0.1009
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "The value is 15 and the variable is called",
+    "score. A variable is a labelled place that",
+    "keeps a value, and the value is able to",
+    "change. Python makes it when you first use =."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a precise meaning of a variable and included both the name and the value.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c19-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3577,
+     "w": 0.6107,
+     "h": 0.0889
+    },
+    {
+     "x": 0.0723,
+     "y": 0.4941,
+     "w": 0.5679,
+     "h": 0.083
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6502,
+     "w": 0.5527,
+     "h": 0.087
+    },
+    {
+     "x": 0.0661,
+     "y": 0.7964,
+     "w": 0.6438,
+     "h": 0.1008
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A byte has only a few bits in it, because a bit",
+    "just means a small piece.",
+    "2000 / 4 = 500 photos"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You showed your division and found the number of photos correctly.",
+    "what_changed": "In the first part, the question asked how many, and your words do not give an exact amount.",
+    "hint": "Can you remember the exact count of bits that make up one byte?"
+   },
+   "crop": "ten/computer-science-4/crops/c19-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3498,
+     "w": 0.6848,
+     "h": 0.1087
+    },
+    {
+     "x": 0.0911,
+     "y": 0.5059,
+     "w": 0.3366,
+     "h": 0.0889
+    },
+    {
+     "x": 0.083,
+     "y": 0.6443,
+     "w": 0.3321,
+     "h": 0.0968
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Logic errors are sneaky, the code is correct",
+    "Python so it runs and the computer has no idea",
+    "what you meant. Syntax errors break the",
+    "grammar rules so Python stops. A bug is any",
+    "problem that makes a program not do what it",
+    "should. The first one was a moth!"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why a logic error still runs while a syntax error makes Python stop.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c19-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3052,
+     "w": 0.4589,
+     "h": 0.0869
+    },
+    {
+     "x": 0.092,
+     "y": 0.4131,
+     "w": 0.5241,
+     "h": 0.0962
+    },
+    {
+     "x": 0.0714,
+     "y": 0.5352,
+     "w": 0.4304,
+     "h": 0.0939
+    },
+    {
+     "x": 0.0946,
+     "y": 0.6761,
+     "w": 0.4634,
+     "h": 0.0986
+    },
+    {
+     "x": 0.0652,
+     "y": 0.7793,
+     "w": 0.475,
+     "h": 0.0869
+    },
+    {
+     "x": 0.0714,
+     "y": 0.8897,
+     "w": 0.3589,
+     "h": 0.0751
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6 MB to start with cos 6000 / 1000. a tenth of",
+    "that is 0.6 MB",
+    "if you chop out parts of a program to make it",
+    "small you never get them back and the",
+    "instructions have holes in so it probably wont",
+    "do its job"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed both steps of the size change and explained well why losing parts of a program matters.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c19-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3992,
+     "w": 0.5366,
+     "h": 0.0771
+    },
+    {
+     "x": 0.0741,
+     "y": 0.5059,
+     "w": 0.1545,
+     "h": 0.0652
+    },
+    {
+     "x": 0.0688,
+     "y": 0.6146,
+     "w": 0.5027,
+     "h": 0.0751
+    },
+    {
+     "x": 0.0991,
+     "y": 0.6877,
+     "w": 0.4143,
+     "h": 0.0949
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8004,
+     "w": 0.5,
+     "h": 0.0711
+    },
+    {
+     "x": 0.0795,
+     "y": 0.9051,
+     "w": 0.108,
+     "h": 0.0692
+    }
+   ]
+  },
+  {
+   "pupil_id": "c19",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Browser sends a request to the server. Server",
+    "sends it back in packets, they can go different",
+    "ways, then your computer puts them in order.",
+    "3x8=24, 24/12=2 s"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You described each stage of the page's journey in order and showed your working for the time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c19-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0795,
+     "y": 0.3996,
+     "w": 0.6625,
+     "h": 0.0894
+    },
+    {
+     "x": 0.0723,
+     "y": 0.542,
+     "w": 0.6464,
+     "h": 0.0876
+    },
+    {
+     "x": 0.0732,
+     "y": 0.646,
+     "w": 0.625,
+     "h": 0.1131
+    },
+    {
+     "x": 0.1009,
+     "y": 0.7993,
+     "w": 0.2464,
+     "h": 0.0858
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q1",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An algorithm is a set of steps to solve a",
+    "problem. The order matters because if you move",
+    "them then it goes funny."
+   ],
+   "theme": "vague",
+   "error_line": 3,
+   "feedback": {
+    "went_well": "You explained clearly what an algorithm is made of and what it is for.",
+    "what_changed": "When you explained why order matters, the wording became too loose to show what actually happens.",
+    "hint": "If two steps in a recipe swapped places, what exactly might happen to the thing you were making?"
+   },
+   "crop": "ten/computer-science-4/crops/c20-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.2811,
+     "w": 0.6384,
+     "h": 0.1202
+    },
+    {
+     "x": 0.1027,
+     "y": 0.4335,
+     "w": 0.7616,
+     "h": 0.1373
+    },
+    {
+     "x": 0.075,
+     "y": 0.6094,
+     "w": 0.3696,
+     "h": 0.1009
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q2",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A variable is a thing that has stuff in it and",
+    "the stuff can change. The name is score and",
+    "the value is 15."
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You said that what is inside can change, and you gave both the name and the value correctly.",
+    "what_changed": "The start of your meaning uses general words, so it does not show exactly what a variable is.",
+    "hint": "How does a program know which variable you are talking about, and what is the variable doing with the data?"
+   },
+   "crop": "ten/computer-science-4/crops/c20-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0741,
+     "y": 0.3202,
+     "w": 0.7241,
+     "h": 0.1383
+    },
+    {
+     "x": 0.0813,
+     "y": 0.4842,
+     "w": 0.6777,
+     "h": 0.1067
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6403,
+     "w": 0.2357,
+     "h": 0.087
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "B1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": true,
+   "extra_sample": false,
+   "transcription": [
+    "8 bits. 500 photos."
+   ],
+   "theme": "no_working",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Both of the results you gave are correct.",
+    "what_changed": "The question asked for working, and your answer goes straight to the result.",
+    "hint": "Which calculations did you do to get from the size of the card to the number of photos?"
+   },
+   "crop": "ten/computer-science-4/crops/c20-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.067,
+     "y": 0.3518,
+     "w": 0.2893,
+     "h": 0.0909
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A mistake in code. Syntax breaks Python's rules",
+    "so it can't run. Logic errors still obey the rules",
+    "so it runs, Python doesnt know what you wanted."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly why Python can spot one kind of error but not the other.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c20-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0786,
+     "y": 0.3627,
+     "w": 0.7321,
+     "h": 0.1387
+    },
+    {
+     "x": 0.0821,
+     "y": 0.5307,
+     "w": 0.7339,
+     "h": 0.1493
+    },
+    {
+     "x": 0.083,
+     "y": 0.688,
+     "w": 0.7286,
+     "h": 0.192
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6000 / 10 = 600 KB",
+    "600 / 1000 = 6 MB",
+    "Lossy takes data away for ever so the program",
+    "could fail to run."
+   ],
+   "theme": "slip",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You chose the right steps and explained well what lossy compression does to a program.",
+    "what_changed": "Your method was right, but the arithmetic went wrong when you divided by 1000.",
+    "hint": "If 1000 KB make 1 MB, is your number of KB more or less than one whole MB?"
+   },
+   "crop": "ten/computer-science-4/crops/c20-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0679,
+     "y": 0.4549,
+     "w": 0.2812,
+     "h": 0.0923
+    },
+    {
+     "x": 0.1009,
+     "y": 0.578,
+     "w": 0.2759,
+     "h": 0.1011
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7209,
+     "w": 0.7107,
+     "h": 0.1187
+    },
+    {
+     "x": 0.0955,
+     "y": 0.8615,
+     "w": 0.2455,
+     "h": 0.0945
+    }
+   ]
+  },
+  {
+   "pupil_id": "c20",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "A2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 5
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "12 megabits is 12 / 8 = 1.5 MB every second, so",
+    "3 / 1.5 = 2 seconds.",
+    "The packets get put back in order by the",
+    "computer at the end. Before that the server",
+    "splits the page into packets, which may not all",
+    "use the same path. It does this after your",
+    "browser sends a request. HTTPS keeps it",
+    "secret."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every stage of the journey and showed your working for the time clearly.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c20-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0777,
+     "y": 0.3112,
+     "w": 0.6482,
+     "h": 0.0786
+    },
+    {
+     "x": 0.0813,
+     "y": 0.4068,
+     "w": 0.2536,
+     "h": 0.057
+    },
+    {
+     "x": 0.0839,
+     "y": 0.4823,
+     "w": 0.5339,
+     "h": 0.074
+    },
+    {
+     "x": 0.0884,
+     "y": 0.5855,
+     "w": 0.5884,
+     "h": 0.0632
+    },
+    {
+     "x": 0.092,
+     "y": 0.6687,
+     "w": 0.5982,
+     "h": 0.0647
+    },
+    {
+     "x": 0.1027,
+     "y": 0.7381,
+     "w": 0.5946,
+     "h": 0.0847
+    },
+    {
+     "x": 0.0866,
+     "y": 0.8197,
+     "w": 0.5652,
+     "h": 0.077
+    },
+    {
+     "x": 0.0955,
+     "y": 0.9199,
+     "w": 0.0893,
+     "h": 0.0524
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An algoritham is a list of instrucsions for doing a",
+    "task. If you mix up the order it might not work, like",
+    "you cant drink the tea before you make it."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear meaning and used the tea example to back up your reason about order.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c21-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.075,
+     "y": 0.2944,
+     "w": 0.6312,
+     "h": 0.1258
+    },
+    {
+     "x": 0.0857,
+     "y": 0.4472,
+     "w": 0.6527,
+     "h": 0.1528
+    },
+    {
+     "x": 0.0661,
+     "y": 0.6315,
+     "w": 0.5509,
+     "h": 0.1326
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A varible is a box in the memery with a name on it",
+    "that holds some data and you can chnage what is in",
+    "it.",
+    "name = score",
+    "value = 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your picture of a named box whose contents can change explains a variable well.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c21-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3139,
+     "w": 0.6607,
+     "h": 0.1186
+    },
+    {
+     "x": 0.0652,
+     "y": 0.4398,
+     "w": 0.6741,
+     "h": 0.1058
+    },
+    {
+     "x": 0.092,
+     "y": 0.6058,
+     "w": 0.0232,
+     "h": 0.0639
+    },
+    {
+     "x": 0.0732,
+     "y": 0.7482,
+     "w": 0.1777,
+     "h": 0.0584
+    },
+    {
+     "x": 0.0911,
+     "y": 0.8577,
+     "w": 0.1393,
+     "h": 0.0821
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "each byte is made of eight 1s and 0s. i counted up:",
+    "100 photos is 400 MB, 5 lots of that is 2000 MB",
+    "which is the whole card, so 5 x 100 = 500"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You built up to the whole card in clear steps and checked that it matched the card size.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c21-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0884,
+     "y": 0.3629,
+     "w": 0.6687,
+     "h": 0.1175
+    },
+    {
+     "x": 0.0679,
+     "y": 0.501,
+     "w": 0.6687,
+     "h": 0.1278
+    },
+    {
+     "x": 0.0813,
+     "y": 0.666,
+     "w": 0.558,
+     "h": 0.1258
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A bug is a problem in the code that makes it work",
+    "wrong. Python can tell you a syntax error because",
+    "you have broken the rules of the language so it cant",
+    "understand the line."
+   ],
+   "theme": "half_answer",
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained what a bug is and why Python can spot a syntax error.",
+    "what_changed": "The question asked about two kinds of error, and your explanation covers only one of them.",
+    "hint": "What happens when you run code that follows all the rules but does not do what you meant?"
+   },
+   "crop": "ten/computer-science-4/crops/c21-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0929,
+     "y": 0.3376,
+     "w": 0.6723,
+     "h": 0.1392
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4845,
+     "w": 0.6607,
+     "h": 0.1727
+    },
+    {
+     "x": 0.0777,
+     "y": 0.6418,
+     "w": 0.65,
+     "h": 0.1753
+    },
+    {
+     "x": 0.083,
+     "y": 0.8479,
+     "w": 0.2455,
+     "h": 0.1057
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Lossy throws away bits of the file that you cant get",
+    "back, so bits of the code would be missing and it",
+    "could crash. Lossy is fine for photos though.",
+    "working: 6000 KB = 6 MB. 6 / 10 = 0.6 MB"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the lost data to missing code and a possible crash, and showed your working.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c21-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.4444,
+     "w": 0.6786,
+     "h": 0.1282
+    },
+    {
+     "x": 0.0875,
+     "y": 0.5726,
+     "w": 0.6143,
+     "h": 0.1175
+    },
+    {
+     "x": 0.0875,
+     "y": 0.7009,
+     "w": 0.558,
+     "h": 0.1303
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8632,
+     "w": 0.5795,
+     "h": 0.1218
+    }
+   ]
+  },
+  {
+   "pupil_id": "c21",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "A5",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "first your laptop asks the server for the page,",
+    "thats the request. the server cuts it into little",
+    "packets and posts them off, some might go one way",
+    "round and some another. your laptop sticks them",
+    "together in the correct order and you see it.",
+    "3MB is 24 megabits and it gets 12 each second so",
+    "2 seconds"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained every stage of the journey in your own words and showed how you found the time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c21-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.336,
+     "w": 0.5723,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0929,
+     "y": 0.4325,
+     "w": 0.5634,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0786,
+     "y": 0.5113,
+     "w": 0.6304,
+     "h": 0.1013
+    },
+    {
+     "x": 0.0884,
+     "y": 0.619,
+     "w": 0.5625,
+     "h": 0.0965
+    },
+    {
+     "x": 0.0964,
+     "y": 0.7026,
+     "w": 0.5054,
+     "h": 0.09
+    },
+    {
+     "x": 0.083,
+     "y": 0.7958,
+     "w": 0.6205,
+     "h": 0.0965
+    },
+    {
+     "x": 0.1,
+     "y": 0.9116,
+     "w": 0.1223,
+     "h": 0.0627
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Order matters because if you swap steps you could",
+    "get a diffrent result. An algorithm is a sequence of",
+    "steps that solves a problem. You can draw them as",
+    "flowcharts too."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You gave a clear meaning and explained what could happen if steps are swapped.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c22-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0893,
+     "y": 0.279,
+     "w": 0.7188,
+     "h": 0.1245
+    },
+    {
+     "x": 0.0634,
+     "y": 0.4206,
+     "w": 0.7179,
+     "h": 0.1416
+    },
+    {
+     "x": 0.0973,
+     "y": 0.5837,
+     "w": 0.7107,
+     "h": 0.1352
+    },
+    {
+     "x": 0.0643,
+     "y": 0.7704,
+     "w": 0.1955,
+     "h": 0.0923
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Its when you give a name to a bit of memory so it",
+    "remembers a number or word for you, and you are",
+    "allowed to swap it for a new one later. here the name",
+    "is score and it ends up as 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained in your own words that a variable has a name, stores something and can be given something new.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c22-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.3221,
+     "w": 0.6813,
+     "h": 0.1206
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4862,
+     "w": 0.6875,
+     "h": 0.1166
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6126,
+     "w": 0.7152,
+     "h": 0.1265
+    },
+    {
+     "x": 0.0973,
+     "y": 0.8004,
+     "w": 0.4134,
+     "h": 0.1067
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "8",
+    "2000 / 4 = 500"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You showed the division you used to find the number of photos.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c22-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0652,
+     "y": 0.3577,
+     "w": 0.0143,
+     "h": 0.0613
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4704,
+     "w": 0.2411,
+     "h": 0.1166
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A bug is like when you forget a bracket or spell print",
+    "wrong. A syntax error breaks Pythons rules so it cant",
+    "run. A logic error is still allowed code so it runs and",
+    "Python doesnt know your plan."
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You explained clearly why a logic error still runs.",
+    "what_changed": "For the meaning of a bug, you gave examples but did not say what a bug is in general.",
+    "hint": "What do your examples of bugs do to the way a program works?"
+   },
+   "crop": "ten/computer-science-4/crops/c22-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.092,
+     "y": 0.3144,
+     "w": 0.7232,
+     "h": 0.1959
+    },
+    {
+     "x": 0.0705,
+     "y": 0.4485,
+     "w": 0.7607,
+     "h": 0.1907
+    },
+    {
+     "x": 0.0643,
+     "y": 0.634,
+     "w": 0.7402,
+     "h": 0.1753
+    },
+    {
+     "x": 0.1018,
+     "y": 0.8351,
+     "w": 0.3839,
+     "h": 0.1495
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6000/10=600, 600/1000=0.6MB",
+    "Lossy deletes data forever so the program wont work."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You linked the permanent loss of data to what happens to the program.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c22-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0973,
+     "y": 0.4423,
+     "w": 0.4071,
+     "h": 0.1175
+    },
+    {
+     "x": 0.0884,
+     "y": 0.6068,
+     "w": 0.7527,
+     "h": 0.1239
+    }
+   ]
+  },
+  {
+   "pupil_id": "c22",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 3
+    },
+    {
+     "code": "A4",
+     "line": 4
+    },
+    {
+     "code": "M1",
+     "line": 6
+    },
+    {
+     "code": "A5",
+     "line": 7
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "You type the adress and your computor sends a",
+    "requst to the web server. The server chops the page",
+    "into packits and sends them. They mite go diffrent",
+    "routes across the internet. When they arive they get",
+    "put back in the right order.",
+    "3 x 8 = 24 megabits",
+    "24 / 12 = 2 secconds"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained each stage of the journey in order and set out both steps of the calculation.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c22-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0813,
+     "y": 0.3248,
+     "w": 0.6196,
+     "h": 0.09
+    },
+    {
+     "x": 0.0679,
+     "y": 0.4196,
+     "w": 0.6589,
+     "h": 0.0949
+    },
+    {
+     "x": 0.0804,
+     "y": 0.508,
+     "w": 0.6339,
+     "h": 0.0981
+    },
+    {
+     "x": 0.0982,
+     "y": 0.5981,
+     "w": 0.6446,
+     "h": 0.0916
+    },
+    {
+     "x": 0.0634,
+     "y": 0.7154,
+     "w": 0.3357,
+     "h": 0.082
+    },
+    {
+     "x": 0.0705,
+     "y": 0.8103,
+     "w": 0.2554,
+     "h": 0.0756
+    },
+    {
+     "x": 0.075,
+     "y": 0.8955,
+     "w": 0.2857,
+     "h": 0.0788
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q1",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "its like a plan of what to do one thing after",
+    "another so you can get a job done. if you do a",
+    "later bit first it may come out wrong because",
+    "that bit needed the one before"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained clearly that a later part can depend on the one before it.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c23-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0634,
+     "y": 0.2618,
+     "w": 0.7125,
+     "h": 0.1502
+    },
+    {
+     "x": 0.0938,
+     "y": 0.4163,
+     "w": 0.7196,
+     "h": 0.1459
+    },
+    {
+     "x": 0.0786,
+     "y": 0.6052,
+     "w": 0.7161,
+     "h": 0.1116
+    },
+    {
+     "x": 0.0688,
+     "y": 0.7361,
+     "w": 0.4661,
+     "h": 0.1245
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "The value is 15 and the variable is called",
+    "score. A variable is a labelled place that keeps",
+    "a value, and the value is able to change.",
+    "Python makes it when you first use =."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your meaning of a variable is clear and complete.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c23-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.3202,
+     "w": 0.6321,
+     "h": 0.1285
+    },
+    {
+     "x": 0.0955,
+     "y": 0.4466,
+     "w": 0.7661,
+     "h": 0.1462
+    },
+    {
+     "x": 0.0652,
+     "y": 0.6166,
+     "w": 0.6813,
+     "h": 0.1225
+    },
+    {
+     "x": 0.0804,
+     "y": 0.7708,
+     "w": 0.6152,
+     "h": 0.1166
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q3",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": true,
+   "transcription": [
+    "A byte has only a few bits in it, because a bit",
+    "just means a small piece.",
+    "2000 / 4 = 500 photos"
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "Your working for the number of photos is clear and correct.",
+    "what_changed": "For the first part, you did not give an exact number of bits.",
+    "hint": "The question asks \"how many\", so what exact number of bits have you learned for one byte?"
+   },
+   "crop": "ten/computer-science-4/crops/c23-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0768,
+     "y": 0.3202,
+     "w": 0.7598,
+     "h": 0.1621
+    },
+    {
+     "x": 0.0991,
+     "y": 0.4901,
+     "w": 0.4018,
+     "h": 0.1285
+    },
+    {
+     "x": 0.1018,
+     "y": 0.6245,
+     "w": 0.3616,
+     "h": 0.1126
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q4",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "A1",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A bug is a mistake in a program. A syntax",
+    "error is when something is off so it wont go. A",
+    "logic error follows the rules so it runs, and",
+    "Python cant know what you meant."
+   ],
+   "theme": "vague",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "You explained well why Python runs code that has a logic error.",
+    "what_changed": "For the syntax error, the words \"something is off\" do not say exactly what is wrong with the code.",
+    "hint": "What does a syntax error break, so that Python cannot understand the line?"
+   },
+   "crop": "ten/computer-science-4/crops/c23-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0955,
+     "y": 0.3444,
+     "w": 0.6161,
+     "h": 0.1653
+    },
+    {
+     "x": 0.1009,
+     "y": 0.4711,
+     "w": 0.6616,
+     "h": 0.1543
+    },
+    {
+     "x": 0.0839,
+     "y": 0.6584,
+     "w": 0.6438,
+     "h": 0.1708
+    },
+    {
+     "x": 0.083,
+     "y": 0.8072,
+     "w": 0.4973,
+     "h": 0.1708
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q5",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "M1",
+     "A1",
+     "A2"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6 MB to start with cos 6000 / 1000. a tenth of",
+    "that is 0.6 MB",
+    "if you chop out parts of a program to make it",
+    "small you never get them back and the",
+    "instructions have holes in so it probably wont",
+    "do its job"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You explained in your own words why losing parts for good stops a program working.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c23-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3776,
+     "w": 0.625,
+     "h": 0.0879
+    },
+    {
+     "x": 0.067,
+     "y": 0.4729,
+     "w": 0.1982,
+     "h": 0.0841
+    },
+    {
+     "x": 0.083,
+     "y": 0.5776,
+     "w": 0.6018,
+     "h": 0.1009
+    },
+    {
+     "x": 0.0911,
+     "y": 0.6523,
+     "w": 0.5429,
+     "h": 0.1196
+    },
+    {
+     "x": 0.0938,
+     "y": 0.7794,
+     "w": 0.6152,
+     "h": 0.0991
+    },
+    {
+     "x": 0.0893,
+     "y": 0.8953,
+     "w": 0.1259,
+     "h": 0.0897
+    }
+   ]
+  },
+  {
+   "pupil_id": "c23",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 1
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 4
+    },
+    {
+     "code": "A5",
+     "line": 4
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "Browser sends a request to the server. Server",
+    "sends it back in packets, they can go different",
+    "ways, then your computer puts them in order.",
+    "3x8=24, 24/12=2 s"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You covered every stage of the journey briefly and clearly, and showed your working.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c23-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0875,
+     "y": 0.3477,
+     "w": 0.7375,
+     "h": 0.1205
+    },
+    {
+     "x": 0.0973,
+     "y": 0.4785,
+     "w": 0.7482,
+     "h": 0.1067
+    },
+    {
+     "x": 0.0839,
+     "y": 0.5921,
+     "w": 0.708,
+     "h": 0.1308
+    },
+    {
+     "x": 0.0696,
+     "y": 0.7229,
+     "w": 0.3107,
+     "h": 0.1084
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q1",
+   "run_marks": [
+    1
+   ],
+   "suggested_marks": 1,
+   "run_awarded": [
+    [
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "An algorithm is the thing on TikTok and YouTube",
+    "that picks what videos you see next. It has to",
+    "do its steps in order or it could show you the",
+    "wrong stuff."
+   ],
+   "theme": "vague",
+   "error_line": 1,
+   "feedback": {
+    "went_well": "You said what could happen if the steps are not done in order.",
+    "what_changed": "At the start you called it a thing on certain apps, which does not say what an algorithm is in general.",
+    "hint": "What is an algorithm made of, and what is it used to do, even away from video apps?"
+   },
+   "crop": "ten/computer-science-4/crops/c24-q1.webp",
+   "line_boxes": [
+    {
+     "x": 0.0982,
+     "y": 0.2704,
+     "w": 0.7045,
+     "h": 0.1416
+    },
+    {
+     "x": 0.083,
+     "y": 0.4528,
+     "w": 0.6741,
+     "h": 0.1266
+    },
+    {
+     "x": 0.0902,
+     "y": 0.618,
+     "w": 0.6179,
+     "h": 0.118
+    },
+    {
+     "x": 0.0902,
+     "y": 0.7747,
+     "w": 0.1625,
+     "h": 0.1159
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q2",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A named store for a value that can change.",
+    "score, 15"
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "Your meaning of a variable is short, exact and complete.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c24-q2.webp",
+   "line_boxes": [
+    {
+     "x": 0.0964,
+     "y": 0.3439,
+     "w": 0.6054,
+     "h": 0.1245
+    },
+    {
+     "x": 0.0652,
+     "y": 0.5099,
+     "w": 0.1098,
+     "h": 0.0731
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q3",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "B1",
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "500 photos because 1 GB holds 1000 / 4 = 250",
+    "and there are 2 GB so 250 x 2 = 500. Also a",
+    "byte is 8 bits. A byte can store one letter."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You worked out the photos for one GB first and then used that for the whole card.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c24-q3.webp",
+   "line_boxes": [
+    {
+     "x": 0.0839,
+     "y": 0.3478,
+     "w": 0.6777,
+     "h": 0.1146
+    },
+    {
+     "x": 0.0777,
+     "y": 0.4941,
+     "w": 0.6393,
+     "h": 0.0929
+    },
+    {
+     "x": 0.0732,
+     "y": 0.6126,
+     "w": 0.5857,
+     "h": 0.1364
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q4",
+   "run_marks": [
+    3
+   ],
+   "suggested_marks": 3,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "A mistake in code. Syntax breaks Python's rules",
+    "so it can't run. Logic errors still obey the rules",
+    "so it runs, Python doesn't know what you",
+    "wanted."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You compared the two types of error clearly, using Python's rules.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c24-q4.webp",
+   "line_boxes": [
+    {
+     "x": 0.0902,
+     "y": 0.3351,
+     "w": 0.6714,
+     "h": 0.1495
+    },
+    {
+     "x": 0.0902,
+     "y": 0.4974,
+     "w": 0.6777,
+     "h": 0.1649
+    },
+    {
+     "x": 0.0848,
+     "y": 0.6675,
+     "w": 0.5696,
+     "h": 0.1314
+    },
+    {
+     "x": 0.0777,
+     "y": 0.8505,
+     "w": 0.108,
+     "h": 0.1108
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q5",
+   "run_marks": [
+    2
+   ],
+   "suggested_marks": 2,
+   "run_awarded": [
+    [
+     "M1",
+     "A1"
+    ]
+   ],
+   "evidence": [],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "6000 / 10 = 600 KB = 0.6 MB",
+    "Lossless deletes data for good and lossy keeps",
+    "it all so a program has to use lossy or it won't",
+    "work."
+   ],
+   "theme": "swap",
+   "error_line": 2,
+   "feedback": {
+    "went_well": "Your working for the new file size is clear and correct.",
+    "what_changed": "In the explanation, the descriptions of the two types of compression are the wrong way round.",
+    "hint": "What do the word parts \"loss\" and \"less\" tell you about each type of compression?"
+   },
+   "crop": "ten/computer-science-4/crops/c24-q5.webp",
+   "line_boxes": [
+    {
+     "x": 0.0759,
+     "y": 0.4423,
+     "w": 0.4205,
+     "h": 0.109
+    },
+    {
+     "x": 0.0795,
+     "y": 0.5598,
+     "w": 0.6696,
+     "h": 0.1282
+    },
+    {
+     "x": 0.1018,
+     "y": 0.7201,
+     "w": 0.6643,
+     "h": 0.1218
+    },
+    {
+     "x": 0.0857,
+     "y": 0.8504,
+     "w": 0.0714,
+     "h": 0.1068
+    }
+   ]
+  },
+  {
+   "pupil_id": "c24",
+   "question_id": "q6",
+   "run_marks": [
+    6
+   ],
+   "suggested_marks": 6,
+   "run_awarded": [
+    [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "M1",
+     "A5"
+    ]
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 7
+    },
+    {
+     "code": "A2",
+     "line": 4
+    },
+    {
+     "code": "A3",
+     "line": 5
+    },
+    {
+     "code": "A4",
+     "line": 3
+    },
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "A5",
+     "line": 2
+    }
+   ],
+   "flag": null,
+   "sample": false,
+   "extra_sample": false,
+   "transcription": [
+    "12 megabits is 12 / 8 = 1.5 MB every second, so",
+    "3 / 1.5 = 2 seconds.",
+    "The packets get put back in order by the",
+    "computer at the end. Before that the server",
+    "splits the page into packets, which may not all",
+    "use the same path. It does this after your",
+    "browser sends a request. HTTPS keeps it secret."
+   ],
+   "theme": null,
+   "error_line": null,
+   "feedback": {
+    "went_well": "You included every stage of the journey and showed a neat calculation for the time.",
+    "what_changed": null,
+    "hint": null
+   },
+   "crop": "ten/computer-science-4/crops/c24-q6.webp",
+   "line_boxes": [
+    {
+     "x": 0.0911,
+     "y": 0.3248,
+     "w": 0.5938,
+     "h": 0.0868
+    },
+    {
+     "x": 0.0786,
+     "y": 0.4244,
+     "w": 0.2518,
+     "h": 0.0707
+    },
+    {
+     "x": 0.0991,
+     "y": 0.5096,
+     "w": 0.5339,
+     "h": 0.0981
+    },
+    {
+     "x": 0.0955,
+     "y": 0.6141,
+     "w": 0.5893,
+     "h": 0.09
+    },
+    {
+     "x": 0.0705,
+     "y": 0.6865,
+     "w": 0.6107,
+     "h": 0.1077
+    },
+    {
+     "x": 0.0813,
+     "y": 0.8103,
+     "w": 0.5571,
+     "h": 0.0852
+    },
+    {
+     "x": 0.1,
+     "y": 0.9035,
+     "w": 0.6179,
+     "h": 0.0804
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "model": "Claude Sonnet 5.6, claude-sonnet-5-6",
+  "runs": 1,
+  "source": "claude"
+ },
+ "tidy_example": null
+}

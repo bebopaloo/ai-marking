@@ -1,0 +1,177 @@
+{
+ "pupil_id": "c14",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "40 x 2.5 = 100 Nm",
+    "because 250 cm is 2.5 metres.",
+    "Work done means force times the distance it",
+    "moves the way the force pushes. A joule is a",
+    "small amount."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You changed centimetres to metres before you multiplied, and you said why.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A vacuum is a space with no gravity in it.",
+    "Sound needs particles to carry the vibrations",
+    "and there are none. Light can travel without",
+    "particles."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You explained well why the bell can be seen but not heard.",
+   "what_changed": "Your meaning of a vacuum is about the wrong thing.",
+   "hint": "When the air is pumped out of the jar, what is being taken away?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "£2.25"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You gave your answer with a money unit that fits it.",
+   "what_changed": "You wrote only the result, so the steps that led to it are missing.",
+   "hint": "Which calculations did you do to get your answer, and can you write each one down?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "3 m/s²",
+    "acceleration means the change in velocity",
+    "every second"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C1",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "You explained clearly what acceleration means.",
+   "what_changed": "For the calculation, you gave only the result and no steps.",
+   "hint": "Which numbers from the question did you use, and what did you do with them?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "It is one that wil not run out. Tidal.",
+    "A wind farm cant supply it all the time",
+    "because it is not able to give electricity at",
+    "every time."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "E1",
+    "E2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You gave a clear meaning and named a good example.",
+   "what_changed": "In the last part, your \"because\" repeats the question instead of giving a cause.",
+   "hint": "What does a wind turbine need from outside before it can turn?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "20 x 0.7 = 14",
+    "14 + 38 = 52 m",
+    "braking distance, less friction"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed both steps of the calculation and gave a reason for the effect of ice.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You use units well, and your stopping distance working is clear.",
+  "work_on": "Show the steps of every calculation, and make sure each \"because\" gives a real cause.",
+  "pattern": null
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c22",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "A catalyst speeds up a reaction and is not used up.",
+    "One catalyst can speed up any reaction you put it in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You explained clearly what a catalyst does and why the same one lasts.",
+   "what_changed": "The part about which reactions one catalyst works on is where the idea went wrong.",
+   "hint": "Why might a factory need to choose its catalyst carefully for the job it is doing?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "250cm3 = 0.25 dm3",
+    "6 devided by 0.25 = 24",
+    "consentration is 24 g/dm3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You converted the volume first, showed your division and gave the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "An alloy is a compound made when two metals react.",
+    "The atoms are different sizes so the layers cant slide",
+    "over each other."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 1,
+   "went_well": "You used atom size and layers to explain why an alloy is hard.",
+   "what_changed": "The description of what an alloy is, at the start, is where it went wrong.",
+   "hint": "When two metals are melted together, do their atoms chemically bond into a new substance in fixed amounts?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A polimer is a big long molicule made of monomers",
+    "joined up.",
+    "Most plastics dont rot becuase microbs cant brake",
+    "them down."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described a polymer well and gave a clear reason about microbes.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "coper sulphate",
+    "so that all of the acid gets used up",
+    "then you filtre it with filter paper"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts: the salt, the reason for the extra and how to remove it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "When its warm more collisions have enough energy to",
+    "react. Also they colide more frequently because the",
+    "particles are zooming about faster. The gas is carbon",
+    "dioxide.",
+    "Rate: 48 / 2 = 24, 24 / 60 = 0.4 cm3/s"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "W1",
+    "N1",
+    "U1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "W1",
+     "line": 5
+    },
+    {
+     "code": "N1",
+     "line": 5
+    },
+    {
+     "code": "U1",
+     "line": 5
+    },
+    {
+     "code": "B1",
+     "line": 3
+    },
+    {
+     "code": "B2",
+     "line": 2
+    },
+    {
+     "code": "B3",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave all the particle ideas and showed each step of your rate calculation.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your calculations are clearly set out, and you explained collisions and making a salt very well.",
+  "work_on": "Practise what kind of substance an alloy is, and which reactions a catalyst works on.",
+  "pattern": null
+ }
+}

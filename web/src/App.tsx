@@ -1,7 +1,7 @@
 import { CatchScreen } from './catch/CatchScreen';
 import { HardScreen } from './hard/HardScreen';
 import { ProfileScreen } from './profile/ProfileScreen';
-import { href, hrefIn, TEN, TEN_SUBJECTS, tenName, tenParts, useRoute, useSubject } from './shared/route';
+import { href, hrefIn, inNewClass, TEN, TEN_SUBJECTS, tenName, tenParts, useRoute, useSubject } from './shared/route';
 import { useStore } from './shared/store';
 import type { Results } from './shared/types';
 import { PupilApp } from './pupil/PupilApp';
@@ -28,6 +28,8 @@ export function App({ homeworks }: { homeworks: TwoHomeworks }) {
   const ten = overview || inTen;
   const open = tenParts(subject.slice(4));
   const tenPupil = pupil ? rest[0] : rest[0] === 'pupils' || rest[0] === 'answer' || rest[0] === 'patterns' ? rest[1] : undefined;
+  // Class 9S has other pupils, so a link to the other class does not keep the pupil.
+  const newClass = open?.homework === 4 || (overview && (rest[0] === 'class-9s' || inNewClass(tenPupil)));
   const tenRest = pupil && tenPupil ? ['pupil', tenPupil, 'homework'] : tenPupil ? ['teacher', 'pupils', tenPupil] : ['teacher'];
   const first = (model.markedPupils[0] ?? model.pupils[0])?.id ?? '';
   // The other homework opens for the same pupil, because both homeworks have the same class.
@@ -57,14 +59,20 @@ export function App({ homeworks }: { homeworks: TwoHomeworks }) {
       <main className="wrap">
         {ten && (
           <nav className="tabs" aria-label="Ten subjects">
-            <a href="#/ten" aria-current={overview && rest[0] !== 'patterns' ? 'page' : undefined}>Results</a>
-            <a href={`#/ten/patterns${tenPupil ? `/${tenPupil}` : ''}`} aria-current={rest[0] === 'patterns' && overview ? 'page' : undefined}>Patterns</a>
-            {TEN_SUBJECTS.map((s) => <a key={s} href={hrefIn(`ten/${tenName(s, open?.homework ?? 1)}`, ...tenRest)} aria-current={inTen && open?.subject === s ? 'page' : undefined}>{TEN[s]}</a>)}
+            <a href={newClass ? '#/ten/class-9s' : '#/ten'} aria-current={overview && rest[0] !== 'patterns' ? 'page' : undefined}>Results</a>
+            <a href={`#/ten/patterns${tenPupil ? `/${tenPupil}` : newClass ? '/c13' : ''}`} aria-current={rest[0] === 'patterns' && overview ? 'page' : undefined}>Patterns</a>
+            {TEN_SUBJECTS.map((s) => <a key={s} href={hrefIn(`ten/${tenName(s, open?.homework ?? (newClass ? 4 : 1))}`, ...tenRest)} aria-current={inTen && open?.subject === s ? 'page' : undefined}>{TEN[s]}</a>)}
+          </nav>
+        )}
+        {overview && (
+          <nav className="tabs" aria-label="Class">
+            <a href={rest[0] === 'patterns' ? '#/ten/patterns' : '#/ten'} aria-current={newClass ? undefined : 'page'}>Class 9T</a>
+            <a href={rest[0] === 'patterns' ? '#/ten/patterns/c13' : '#/ten/class-9s'} aria-current={newClass ? 'page' : undefined}>Class 9S, new patterns</a>
           </nav>
         )}
         {inTen && open && (
           <nav className="tabs" aria-label="Homework">
-            {([1, 2, 3] as const).map((n) => <a key={n} href={hrefIn(`ten/${tenName(open.subject, n)}`, ...tenRest)} aria-current={open.homework === n ? 'page' : undefined}>Homework {n}</a>)}
+            {([1, 2, 3, 4] as const).map((n) => <a key={n} href={hrefIn(`ten/${tenName(open.subject, n)}`, ...((n === 4) === newClass ? tenRest : ['teacher']))} aria-current={open.homework === n ? 'page' : undefined}>{n === 4 ? 'Class 9S' : `Homework ${n}`}</a>)}
           </nav>
         )}
         {overview ? <TenScreen /> : profile ? <ProfileScreen homeworks={homeworks} /> : exercise ? <CatchScreen questions={model.questions} /> : test ? <HardScreen questions={model.questions} /> : pupil ? <PupilApp /> : <TeacherApp />}

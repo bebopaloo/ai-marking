@@ -1,0 +1,187 @@
+{
+ "pupil_id": "c17",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "The picture is 400 times bigger than the",
+    "real thing so I shrink it back. 24 split into",
+    "400 parts is 0.06 of a mm, which is 60 of",
+    "the tiny micro ones (micrometres)."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why the image has to be shrunk back before you worked it out.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A drug is a chemical that changes the way",
+    "the body works.",
+    "It is wrong to call them all medicines",
+    "because not every drug is a medicine, some",
+    "drugs are just drugs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "Your definition of a drug is precise and complete.",
+   "what_changed": "The second part says again that not all drugs are medicines, but does not yet say what makes the difference.",
+   "hint": "What does something have to do for people before it counts as a medicine?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Only some do. A cold is a virus and",
+    "antibiotics dont kill viruses."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered both parts clearly and briefly, naming what causes a cold.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "An adaptation is a feature that helps",
+    "something survive.",
+    "The slower rabbits are more likely to",
+    "escape and the fast ones get eaten. The",
+    "survivors breed and pass their genes to",
+    "their babies."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "D1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 3,
+   "went_well": "You defined adaptation well and knew that survivors pass genes on to their young.",
+   "what_changed": "When you described the chase, the two kinds of rabbit ended up in each other's places.",
+   "hint": "If a fox is chasing, which rabbit has the better chance of getting away, and why?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Particles going from high to low",
+    "concentration. Oxygen into the blood,",
+    "carbon dioxide out of the blood into the",
+    "air sacs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "D1",
+    "W1",
+    "W2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You defined diffusion using concentration and gave a direction for both gases.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "One gram is 18 kJ so 50 grams is 50 x 18",
+    "= 900 kJ. 60 goes into 900 fifteen times",
+    "so 15 min.",
+    "Sam's legs are working hard and have to",
+    "get more energy out of food. So the blood",
+    "has to go round faster, dropping off more",
+    "oxygen at the legs and collecting more of",
+    "the carbon dioxide they make."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "C1",
+    "U1",
+    "C2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "evidence": [
+    {
+     "code": "C1",
+     "line": 2
+    },
+    {
+     "code": "U1",
+     "line": 2
+    },
+    {
+     "code": "C2",
+     "line": 3
+    },
+    {
+     "code": "E1",
+     "line": 4
+    },
+    {
+     "code": "E2",
+     "line": 6
+    },
+    {
+     "code": "E3",
+     "line": 7
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You worked through the energy sum step by step and explained what the blood drops off and collects at the legs.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain your ideas in your own words, with clear working and good detail about diffusion and exercise.",
+  "work_on": "Practise giving a real reason rather than repeating the question, and check which animal does what in a survival explanation.",
+  "pattern": null
+ }
+}

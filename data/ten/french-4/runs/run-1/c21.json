@@ -1,0 +1,181 @@
+{
+ "pupil_id": "c21",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Most adjectives go after the noun. They have to",
+    "agree with the noun in gender and number, so it is",
+    "une voiture verte."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "You explained that adjectives agree with the noun in both gender and number.",
+   "what_changed": "You gave the phrase at the end, but did not say what it is about this noun that changes the ending.",
+   "hint": "What do you know about the word voiture that matters for the adjective?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Librairie is one because you think it's library but it is",
+    "where you buy books. A false friend is a word that",
+    "seems like English but has another meaning and a",
+    "cognate seems like English and does mean that.",
+    "Library is bibliothèque."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both terms clearly and used librairie as your example of a false friend.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "bred: la boulangerie",
+    "meet from the butchers: la boucherie",
+    "the aples: un kilo de pommes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You wrote all three French answers accurately, including the words in the quantity phrase.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "du is for masculine, de la is for feminine and des is",
+    "for plural words."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You matched du, de la and des to the right kinds of noun.",
+   "what_changed": "Your answer stops before the second part of the question, about negative sentences.",
+   "hint": "What happens to these words when a sentence has ne ... pas, and does it happen with every verb?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "She never has crisps as there is too much fat in",
+    "them. cake is only now and then. The healthy bits",
+    "are that she often has vegetables and she drinks",
+    "water. Her name is Léa"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part of the question, including the reason about crisps.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "Bonjour ! Je suis en Espagne. Il fait très chaud.",
+    "Notre appartement est super, je loge dans cet",
+    "appartement. Nous avons visité un château. Ce soir",
+    "nous allons danser. Pour moi c'est génial car il y a",
+    "beaucoup de choses à faire."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 3
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered all six points and used both a past tense and a future plan.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your French postcard is full and accurate, and you explained the meaning of cognates and false friends well.",
+  "work_on": "Check that you answer every part of a question, especially when it asks why or what happens next.",
+  "pattern": null
+ }
+}

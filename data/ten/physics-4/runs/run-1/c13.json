@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c13",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "it is the energy transferred when a force moves",
+    "something",
+    "40 x 2.5 = 100 N"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 3,
+   "went_well": "You gave a clear meaning of work done in terms of energy.",
+   "what_changed": "Your number is fine, but the unit after it does not fit work done.",
+   "hint": "Which unit do we use to measure energy?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "You can see it because light can go through a",
+    "vacuum, thats how sunlight gets to us. You cant",
+    "hear it as sound has to have a medium and there",
+    "isnt one. A vacuum is a space with no matter in."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained both seeing and hearing, and used sunlight as a helpful example.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "2500 / 1000 = 2.5",
+    "2.5 x 3 = 7.5",
+    "7.5 x 30 = £225"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D1",
+    "D2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "unit",
+   "error_line": 3,
+   "went_well": "You changed watts to kilowatts and showed each step clearly.",
+   "what_changed": "In the last line, the money unit does not match the size of your number.",
+   "hint": "Was the price for each kilowatt-hour given in pounds or in a smaller unit?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "15 - 3 = 12",
+    "12 / 4 = 3 m/s²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "Your working is clear and you gave the right kind of unit.",
+   "what_changed": "You did the calculation, but one part of the question has no answer yet.",
+   "hint": "Have you said in words what acceleration means?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "A wind farm only works when there is wind, and on",
+    "still days there is none. Biofuel doesnt depend on",
+    "the weather. Renewable = it will not run out. Wind",
+    "turbines are very tall."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts and explained what happens on still days.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "thinking distanse = 20 x 0.7 = 14m",
+    "stoping distance = 14 + 38 = 52 metres",
+    "The ice makes the braking distanse longer",
+    "becuase there is less friction between the tyres",
+    "and road."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 1
+    },
+    {
+     "code": "F2",
+     "line": 1
+    },
+    {
+     "code": "F3",
+     "line": 2
+    },
+    {
+     "code": "F4",
+     "line": 2
+    },
+    {
+     "code": "F5",
+     "line": 3
+    },
+    {
+     "code": "F6",
+     "line": 4
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You labelled each step of your calculation and explained the effect of ice fully.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your working is well set out, and your explanations give clear reasons.",
+  "work_on": "Check that each unit fits the quantity and the number, and that every part of a question has an answer.",
+  "pattern": null
+ }
+}

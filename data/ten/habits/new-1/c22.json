@@ -1,0 +1,17 @@
+{
+  "record": "r898",
+  "model": "Claude Sonnet 5.6",
+  "habits": [
+    {
+      "title": "Writes \"stuff\" or \"things\" in place of the point",
+      "text": "In history and religious studies, the answers turn to words such as \"stuff\" or \"the thing about\" just where the mark needs the exact event, action or reason.",
+      "mistakes": ["vague"],
+      "evidence": [
+        {"subject": "history-4", "question_id": "q6", "note": "For 1989: \"things changed in Russia and people did stuff\"."},
+        {"subject": "religious-studies-4", "question_id": "q5", "note": "Lesser jihad is described only as \"doing stuff for Islam\"."},
+        {"subject": "religious-studies-4", "question_id": "q6", "note": "Reasons against are \"the thing about life and also other stuff\"."}
+      ],
+      "try_next": "Ask the pupil to circle \"stuff\" and \"thing\" in one answer, then say aloud what each one stands for."
+    }
+  ]
+}

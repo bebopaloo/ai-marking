@@ -1,0 +1,179 @@
+{
+ "pupil_id": "c20",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Usually -o is masculine (el) and -a is feminine",
+    "(la). la mano"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the rule briefly and remembered to say that it is usually true, not always.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Cognates are words you can guess because they",
+    "are nearly the same as ours and you'd be right.",
+    "False friends are nearly the same as ours too",
+    "but if you guess you'd be wrong because the",
+    "meaning isnt that. éxito is when you succeed."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained clearly what happens when you guess each kind of word.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "La cocina es blanca y los dormitorios son",
+    "pequeños. White ends in a because cocina is",
+    "feminine."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 0,
+   "awarded": [],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "Your describing words agree with the nouns you put them with, and you spelled pequeños with the ñ.",
+   "what_changed": "The two describing words changed places, so each one is with the wrong room.",
+   "hint": "In the English sentence, which room is each describing word about?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "está. Hes not going to be ill forever.",
+    "estar is for places (even Madrid, which never",
+    "moves) and for moods and things that can",
+    "change. ser is for stuff like jobs."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your Madrid example shows that estar is used for places even when they never move.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "In bed they usually dont use it because then",
+    "they cant sleep, but not never. They use it for",
+    "messaging their mates. It says móvil which is a",
+    "mobile."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts and saw that 'usually not' is different from 'never'.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "¡Hola! Me gusta mi pueblo porque es tranquilo.",
+    "Hay muchas tiendas y un parque grande. No hay",
+    "cine, que pena. También hay un museo antiguo.",
+    "Adiós"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 2
+    },
+    {
+     "code": "A2",
+     "line": 3
+    },
+    {
+     "code": "A3",
+     "line": 2
+    },
+    {
+     "code": "A4",
+     "line": 2
+    },
+    {
+     "code": "A5",
+     "line": 1
+    },
+    {
+     "code": "A6",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You covered every point, and tranquilo agrees with pueblo.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas in your own words, read the Spanish text closely and wrote a full message about your town.",
+  "work_on": "When you translate, check each part against the English sentence before you finish.",
+  "pattern": null
+ }
+}

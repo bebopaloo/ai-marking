@@ -1,0 +1,189 @@
+{
+ "pupil_id": "c17",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "An algorithm is like a recipe for a cake or",
+    "the directions to school. You need the",
+    "order right or it can come out wrong like",
+    "icing before baking."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 1,
+   "awarded": [
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "vague",
+   "error_line": 1,
+   "went_well": "You explained that a wrong order can make things come out wrong, with a clear example.",
+   "what_changed": "At the start you compared an algorithm with other things, but did not say what it is or what it is for.",
+   "hint": "What do a recipe and a set of directions have in common?"
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "A varible is a box in the memory with a",
+    "name on it that holds some data and you",
+    "can change what is in it.",
+    "name = score",
+    "value = 15"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your picture of a named box that holds data you can change is very clear.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "each byte is made of eight 1s and 0s. i",
+    "counted up: 100 photos is 400 MB, 5 lots",
+    "of that is 2000 MB which is the whole",
+    "card, so 5 x 100 = 500"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You built up to the whole card in clear steps and showed each one.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "bug = you messed up so the program dont",
+    "do what you planned. if you write it so",
+    "python cant read it, like a missing colon, it",
+    "complains. but minus instead of plus is still",
+    "proper code so it just does the minus, it",
+    "cant guess you wanted plus"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "Your minus and plus example shows clearly why Python cannot spot a logic error.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "6000 / 10 = 600. 600 / 1000 = 0.6 MB",
+    "You cant use lossy on a program file",
+    "because lossy compression is not for",
+    "compressing program files."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "M1",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_reason",
+   "error_line": null,
+   "went_well": "Your two division steps to find the new size in MB are clear and correct.",
+   "what_changed": "In the explanation, your reason repeats the statement and does not say why.",
+   "hint": "What happens to the data in a file when lossy compression is used on it?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "first your laptop asks the server for the",
+    "page, thats the request. the server cuts",
+    "it into little packets and posts them off,",
+    "some might go one way round and some",
+    "another. your laptop sticks them together",
+    "in the correct order and you see it.",
+    "3MB is 24 megabits and it gets 12 each",
+    "second so 2 seconds"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "M1",
+    "A5"
+   ],
+   "evidence": [
+    {
+     "code": "A1",
+     "line": 1
+    },
+    {
+     "code": "A2",
+     "line": 2
+    },
+    {
+     "code": "A3",
+     "line": 4
+    },
+    {
+     "code": "A4",
+     "line": 5
+    },
+    {
+     "code": "M1",
+     "line": 7
+    },
+    {
+     "code": "A5",
+     "line": 8
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You described the whole journey in order, from the request to putting the packets together, and showed your working.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You explain ideas well with your own examples, especially variables, errors and how a web page travels. Your calculations are clear.",
+  "work_on": "Practise saying what a word means as well as giving an example, and giving a real reason when a question asks why.",
+  "pattern": null
+ }
+}

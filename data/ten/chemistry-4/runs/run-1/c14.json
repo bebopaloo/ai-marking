@@ -1,0 +1,169 @@
+{
+ "pupil_id": "c14",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "makes a reaction faster. not used up. only",
+    "some reactions"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered all three parts briefly and clearly.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "24 g/dm3"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "N1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Your value is correct and you gave its unit.",
+   "what_changed": null,
+   "hint": "What steps could you write down to show how you got from the mass and volume to your result?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "The atoms in an alloy are different sizes, which",
+    "distorts the layers so they cannot slide over",
+    "each other easily."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "B1",
+    "B2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You explained the hardness well using atom sizes and layers.",
+   "what_changed": "One part of the question, about what an alloy is, was left out.",
+   "hint": "Have you answered the first question as well as the one about hardness?"
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "A polymer is a long chain made of monomers.",
+    "Most plastics dont rot, because there is no",
+    "sunlight to melt them under the soil."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "A2"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "idea",
+   "error_line": 2,
+   "went_well": "You described a polymer well and said that this is true of most plastics.",
+   "what_changed": "The reason you gave for plastics not rotting is where it went wrong.",
+   "hint": "What living things usually make dead material rot in the ground?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "coper sulphate",
+    "so that all of the acid gets used up",
+    "then you filtre it with filter paper"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "B1",
+    "C1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You named the salt, explained the extra and described how to remove it.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "0.4 cm3/s",
+    "Particles move faster when warm so they",
+    "collide more often and more of the collisions",
+    "have enough energy."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 5,
+   "awarded": [
+    "N1",
+    "U1",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "evidence": [
+    {
+     "code": "N1",
+     "line": 1
+    },
+    {
+     "code": "U1",
+     "line": 1
+    },
+    {
+     "code": "B1",
+     "line": 2
+    },
+    {
+     "code": "B2",
+     "line": 3
+    },
+    {
+     "code": "B3",
+     "line": 3
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "no_working",
+   "error_line": 1,
+   "went_well": "Your particle explanation is complete and in a sensible order.",
+   "what_changed": "The rate is given without the steps that show where it came from.",
+   "hint": "What did you do with the volume and the time to find the rate?"
+  }
+ ],
+ "summary": {
+  "did_well": "You gave clear explanations about catalysts, atom layers, salts and particles.",
+  "work_on": "Show your working in calculations, and check that you have answered every part with a correct reason.",
+  "pattern": null
+ }
+}

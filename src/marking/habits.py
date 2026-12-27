@@ -4,7 +4,9 @@
 2. Rule in the app now: code picks. One name of a mistake must stand out in two subjects, each alone.
 3. Joined: Claude picks a claim and the names that belong to it. Code compares the pupil with the class.
 
-The finding part reads only the marks. Only `score` reads the prescribed patterns and the key.
+The finding part reads only the marks. Only the score reads the prescribed patterns and the key.
+For the second class, two judges also read the claims. One says which pattern the words describe. The other
+says if each cited answer shows the claim.
 
 Run: uv run python -m marking.habits prepare|collect|report ...
 """
@@ -28,11 +30,10 @@ from marking.class_rule import MIN_EVIDENCE, surprise
 from marking.contracts import KeyEntry, Model, ResultAnswer, Results, Theme
 from marking.mock_class import ROOT
 from marking.ten_subjects import (
-    ACROSS,
     APP,
     DATA,
     NAMES,
-    PRESCRIBED,
+    NEW,
     ROUNDS,
     SEED,
     SUBJECTS,
@@ -41,6 +42,7 @@ from marking.ten_subjects import (
     dump,
     key_of,
     names_in,
+    prescribed_in,
     pupils,
     split_name,
 )
@@ -60,11 +62,21 @@ Place = tuple[str, str]  # A homework and a question.
 Homeworks = dict[str, Results]  # By the name of the homework, such as `french-2`.
 
 # Each search reads the homeworks of these rounds. Homework 1 had two searches.
-SEARCHES = {"run-1": (1,), "run-2": (1,), "homework-2": (2,), "homework-3": (3,), "all": (1, 2, 3)}
+# The second class has two searches too.
+SEARCHES = {
+    "run-1": (1,), "run-2": (1,), "homework-2": (2,), "homework-3": (3,), "all": (1, 2, 3),
+    "new-1": (NEW,), "new-2": (NEW,),
+}  # fmt: skip
+NEW_SEARCHES = ("new-1", "new-2")
 
 
 def subject_of(name: str) -> str:
     return split_name(name)[0]
+
+
+def class_of(homeworks: Iterable[str]) -> list[str]:
+    """The pupils of the class that did these homeworks."""
+    return [p.id for p in pupils(split_name(next(iter(homeworks)))[1])]
 
 
 class CitedAnswer(Model):
@@ -98,10 +110,10 @@ class Checked(Model):
     faults: list[str]
 
 
-def codes() -> dict[str, str]:
+def codes(homework: int = 1) -> dict[str, str]:
     """A code for each pupil that says nothing."""
-    ids = [p.id for p in pupils()]
-    numbers = random.Random(f"{SEED}-codes").sample(range(100, 1000), len(ids))
+    ids, new = [p.id for p in pupils(homework)], homework == NEW
+    numbers = random.Random(f"{SEED}-codes{'-new' if new else ''}").sample(range(100, 1000), len(ids))
     return {i: f"r{n}" for i, n in zip(ids, numbers, strict=True)}
 
 
@@ -123,7 +135,7 @@ def view(homeworks: Homeworks, pupil_id: str) -> dict:
                 "note": a.feedback.what_changed,
             }
         shown[subject].append(entry)
-    return {"record": codes()[pupil_id], "answers": shown}
+    return {"record": codes(split_name(next(iter(homeworks)))[1])[pupil_id], "answers": shown}
 
 
 SET_PROMPT = """\
@@ -146,12 +158,17 @@ MORE = """\
 """
 
 
+MORE_NEW = """\
+6. Each subject has one homework. Its name ends in `-4`, such as `french-4`. Copy these names exactly into
+   `evidence`.
+"""
+
+
 def prepare(homeworks: Homeworks, jobs: Path, search: str, size: int = 3) -> list[Path]:
     if jobs.exists() and any(jobs.iterdir()):
         raise ValueError(f"{jobs} is not empty")
-    ids = random.Random(f"{SEED}-habits-{search.removeprefix('run-')}").sample(
-        [p.id for p in pupils()], len(pupils())
-    )
+    everybody, code = class_of(homeworks), codes(SEARCHES[search][0])
+    ids = random.Random(f"{SEED}-habits-{search.removeprefix('run-')}").sample(everybody, len(everybody))
     keep = {"id", "number", "title", "text", "topic", "marks", "answer", "scheme"}
     questions = [
         {"subject": s, "questions": [q.model_dump(mode="json", include=keep) for q in r.assignment.questions]}
@@ -160,6 +177,8 @@ def prepare(homeworks: Homeworks, jobs: Path, search: str, size: int = 3) -> lis
     names = NAMES.read_text(encoding="utf-8")
     table = names[names.index("| Code") : names.index("Lines that do not try")]
     more = MORE if any(split_name(s)[1] > 1 for s in homeworks) else ""
+    if search in NEW_SEARCHES:
+        more = MORE_NEW
     out = []
     for n, start in enumerate(range(0, len(ids), size), 1):
         group, job = ids[start : start + size], jobs / f"set-{n}"
@@ -169,10 +188,10 @@ def prepare(homeworks: Homeworks, jobs: Path, search: str, size: int = 3) -> lis
         (job / "homeworks.json").write_text(json.dumps(questions, indent=1, ensure_ascii=False))
         (job / "schema.json").write_text(json.dumps(HabitRecord.model_json_schema(), indent=1))
         (job / "PROMPT.md").write_text(
-            SET_PROMPT.format(count=len(group), codes=", ".join(codes()[p] for p in group), more=more)
+            SET_PROMPT.format(count=len(group), codes=", ".join(code[p] for p in group), more=more)
         )
         for p in group:
-            (job / "records" / f"{codes()[p]}.json").write_text(
+            (job / "records" / f"{code[p]}.json").write_text(
                 json.dumps(view(homeworks, p), indent=1, ensure_ascii=False)
             )
         out.append(job)
@@ -180,7 +199,7 @@ def prepare(homeworks: Homeworks, jobs: Path, search: str, size: int = 3) -> lis
 
 
 def collect(jobs: Path, search: str) -> list[str]:
-    faults, who = [], {c: p for p, c in codes().items()}
+    faults, who = [], {c: p for p, c in codes(SEARCHES[search][0]).items()}
     found = {p.stem: p for p in jobs.glob("set-*/habits/*.json")}
     for code, pupil in who.items():
         if code not in found:
@@ -208,7 +227,7 @@ Counts = dict[str, dict[str, Counter]]  # Pupil, subject, and the number of each
 
 def counts_of(homeworks: Homeworks) -> Counts:
     """Mistakes that the teacher has settled or does not need to check."""
-    counts: Counts = {p.id: {s: Counter() for s in homeworks} for p in pupils()}
+    counts: Counts = {p: {s: Counter() for s in homeworks} for p in class_of(homeworks)}
     for subject, r in homeworks.items():
         for a in r.answers:
             if a.flag is None and a.theme:
@@ -330,13 +349,13 @@ def joined(checked: dict[str, list[Checked]]) -> dict[str, list[Claim]]:
 
 
 def place_is_right(pattern: Prescribed, subjects: list[str]) -> bool:
-    if pattern.kind in ACROSS:
+    if len(pattern.subjects) > MANY:
         return len(subjects) >= MANY
     return set(subjects) <= set(pattern.subjects)
 
 
 def is_planned(pattern: Prescribed, name: str, entry: KeyEntry) -> bool:
-    return subject_of(name) in pattern.subjects and pattern.kind in (entry.theme, entry.second)
+    return subject_of(name) in pattern.subjects and pattern.what in (entry.habit or entry.theme, entry.second)
 
 
 def matches(pattern: Prescribed, claim: Claim, key: dict[Place, KeyEntry]) -> bool:
@@ -350,14 +369,24 @@ def matches(pattern: Prescribed, claim: Claim, key: dict[Place, KeyEntry]) -> bo
     )
 
 
+def is_supported(habit: Habit, key: dict[Place, KeyEntry]) -> bool:
+    """The pupil's work holds the habit, planned or not. By the key, three quarters of the cited answers
+    have a mistake that the claim names, and at least three do."""
+    entries = [key[c.subject, c.question_id] for c in habit.evidence]
+    good = sum(bool({e.theme, e.second} & set(habit.mistakes)) for e in entries)
+    return good >= MIN_EVIDENCE and 4 * good >= 3 * len(entries)
+
+
 class WayScore(Model):
     found: list[str] = Field(description="Pupils whose prescribed pattern the way finds")
     others_with_claim: list[str] = Field(description="Pupils with no prescribed pattern who get a claim")
     extra: int = Field(description="Further claims about pupils with a prescribed pattern")
 
 
-def score_way(claims: dict[str, list[Claim]], keys: dict[str, dict[Place, KeyEntry]]) -> WayScore:
-    prescribed = {p.pupil_id: p for p in PRESCRIBED}
+def score_way(
+    claims: dict[str, list[Claim]], keys: dict[str, dict[Place, KeyEntry]], homework: int = 1
+) -> WayScore:
+    prescribed = {p.pupil_id: p for p in prescribed_in(homework)}
     found, extra = [], 0
     for pupil, pattern in prescribed.items():
         hits = [matches(pattern, c, keys[pupil]) for c in claims[pupil]]
@@ -372,8 +401,9 @@ def score_way(claims: dict[str, list[Claim]], keys: dict[str, dict[Place, KeyEnt
 
 
 def keys_by_pupil(rounds: Iterable[int] = (1,)) -> dict[str, dict[Place, KeyEntry]]:
-    out: dict[str, dict[Place, KeyEntry]] = {p.id: {} for p in pupils()}
-    for name in names_in(rounds):
+    names = names_in(rounds)
+    out: dict[str, dict[Place, KeyEntry]] = {p: {} for p in class_of(names)}
+    for name in names:
         for (pupil, question), entry in key_of(name).items():
             out[pupil][name, question] = entry
     return out
@@ -385,7 +415,8 @@ def load_homeworks(rounds: Iterable[int] = (1,)) -> Homeworks:
 
 def load_records(search: str) -> dict[str, HabitRecord]:
     folder = DATA / "habits" / search
-    return {p.id: HabitRecord.model_validate_json((folder / f"{p.id}.json").read_bytes()) for p in pupils()}
+    ids = [p.id for p in pupils(SEARCHES[search][0])]
+    return {p: HabitRecord.model_validate_json((folder / f"{p}.json").read_bytes()) for p in ids}
 
 
 def check_all(
@@ -398,7 +429,7 @@ def check_all(
 def single_homework(homeworks: Homeworks, keys: dict[str, dict[Place, KeyEntry]]) -> list[str]:
     """Pupils whose prescribed pattern the marker reports from one homework alone."""
     out = []
-    for p in PRESCRIBED:
+    for p in prescribed_in(split_name(next(iter(homeworks)))[1]):
         for subject, r in homeworks.items():
             pattern = next(x for x in r.pupils if x.pupil.id == p.pupil_id).summary.pattern
             if not pattern or subject_of(subject) not in p.subjects:
@@ -434,23 +465,42 @@ def total_row(rows: Iterable[dict[str, int]]) -> dict[str, int]:
     return dict(out)
 
 
+def support(checked: dict[str, list[Checked]], keys: dict[str, dict[Place, KeyEntry]]) -> dict[str, int]:
+    """How many of the claims that code keeps have the support of the pupil's work."""
+    kept = [(p, c.habit) for p, cs in checked.items() for c in cs if not c.faults]
+    return {"claims": len(kept), "supported": sum(is_supported(h, keys[p]) for p, h in kept)}
+
+
 def app_data(
-    homeworks: Homeworks, checked: dict[str, list[Checked]], scores: dict[str, WayScore], model: str
+    homeworks: Homeworks,
+    checked: dict[str, list[Checked]],
+    scores: dict[str, WayScore],
+    supports: dict[str, dict[str, int]],
+    model: str,
 ) -> dict:
     """What the app shows. The class is invented, so the app may also say what we planned."""
-    prescribed, rows = {p.pupil_id: p for p in PRESCRIBED}, mark_rows(homeworks)
+    number = split_name(next(iter(homeworks)))[1]
+    prescribed, rows = {p.pupil_id: p for p in prescribed_in(number)}, mark_rows(homeworks)
     full = {(s, q.id): q.marks for s, r in homeworks.items() for q in r.assignment.questions}
+    last = [*scores][-1]
     shown = ("answers", "right", "flagged", "missed")
-    labels = {"run-1": "Homework 1", "homework-2": "Homework 2", "homework-3": "Homework 3"}
+    labels = {
+        "run-1": "Homework 1",
+        "homework-2": "Homework 2",
+        "homework-3": "Homework 3",
+        "all": "All three together",
+        "new-1": "Class 9S",
+    }
     return {
         "model": model,
         "checks": [
             {
-                "label": labels.get(search, "All three together"),
+                "label": labels[search],
                 "found": len(score.found),
-                "planned": len(PRESCRIBED),
+                "planned": len(prescribed),
                 "others_with_claim": len(score.others_with_claim),
-                "others": len(pupils()) - len(PRESCRIBED),
+                "others": len(pupils(number)) - len(prescribed),
+                **supports[search],
                 **{k: total_row(rows[s] for s in names_in(SEARCHES[search]))[k] for k in shown},
             }
             for search, score in scores.items()
@@ -471,8 +521,8 @@ def app_data(
                 "id": p.id,
                 "name": p.name,
                 "planned": prescribed[p.id].text if p.id in prescribed else None,
-                "planned_kind": prescribed[p.id].kind if p.id in prescribed else None,
-                "found": p.id in scores["all"].found,
+                "planned_kind": prescribed[p.id].what if p.id in prescribed else None,
+                "found": p.id in scores[last].found,
                 "claims": [
                     {
                         **c.habit.model_dump(mode="json"),
@@ -496,19 +546,21 @@ def app_data(
                     for (s, q), a in answers_of(homeworks, p.id).items()
                 ],
             }
-            for p in pupils()
+            for p in pupils(number)
         ],
     }
 
 
 def write_results() -> dict:
     """Scores each search. The first rule (`joined`) and the way of the first version stay for comparison."""
-    every, ways, claims, scores = load_homeworks(ROUNDS), {}, {}, {}
+    every, ways, claims, scores, supports = load_homeworks(ROUNDS), {}, {}, {}, {}
     alone = {}
     for n in ROUNDS:
         keys, homeworks = keys_by_pupil((n,)), load_homeworks((n,))
         alone[f"homework-{n}"] = single_homework(homeworks, keys)
     for search, rounds in SEARCHES.items():
+        if search in NEW_SEARCHES:
+            continue
         keys, homeworks = keys_by_pupil(rounds), load_homeworks(rounds)
         records = load_records(search)
         ways[f"app-{search}"] = score_way(app_rule(homeworks), keys).model_dump()
@@ -520,13 +572,15 @@ def write_results() -> dict:
             claims[f"{way}-{search}"] = {
                 p: [c.model_dump(mode="json") for c in cs] for p, cs in checked.items()
             }
+        supports[search] = support(checked, keys)
         if search != "run-2":
             scores[search] = score
-    dump(APP / "patterns.json", app_data(every, checked, scores, records["c01"].model))
+    dump(APP / "patterns.json", app_data(every, checked, scores, supports, records["c01"].model))
     out = {
         "marks": mark_rows(every),
         "single_homework": alone,
         "ways": ways,
+        "support": supports,
         "claims": claims,
     }
     dump(ROOT / "docs" / "ten-subjects-report.json", out)
@@ -552,7 +606,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if faults else 0
     else:
         out = write_results()
-        print(json.dumps({k: out[k] for k in ("marks", "single_homework", "ways")}, indent=1))
+        print(json.dumps({k: out[k] for k in ("marks", "single_homework", "ways", "support")}, indent=1))
     return 0
 
 

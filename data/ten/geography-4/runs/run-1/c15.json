@@ -1,0 +1,185 @@
+{
+ "pupil_id": "c15",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "Answer is 3.5 km.",
+    "I got it by 14 x 25 000 = 350 000 cm then",
+    "divided by 100 000. Thats about an hours",
+    "walk."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "A1",
+    "A2",
+    "A3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained how you got your answer and included the unit.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "Natural event that could hurt people. No people",
+    "there so nobody can get hurt."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave a short, clear meaning and a reason that links to the empty place.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "Weather is what its like day to day. Climate is",
+    "the average over lots of years. One week is",
+    "too short to tell."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You made the difference in time between weather and climate clear and used it in your reason.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "90000 ÷ 4500000 = 0.02 people per km2",
+    "Its an average so some places have more",
+    "people than others."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "D2",
+    "D3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You gave a unit and explained clearly that the number is an average.",
+   "what_changed": "The thinking changed when you set up the division, in the order of the two numbers.",
+   "hint": "The unit says people for each square kilometre, so which quantity needs to be shared out?"
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "Lots of the jobs stop in the off season as",
+    "most visitors come in the warm months.",
+    "Bad thing is house prices go up so young locals",
+    "cant buy. Good thing is shops earn more. Some",
+    "places also get new roads."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave clear effects on local people and explained why some jobs stop for part of the year.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "To protect the town you could have a dam",
+    "higher up which holds the water back and lets",
+    "it out a bit at a time.",
+    "Snow melting fast in spring would send a huge",
+    "amount of water down.",
+    "Steep valley sides make rain rush down into",
+    "the river before it can sink in.",
+    "Discharge = 80 cubic metres per second."
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "evidence": [
+    {
+     "code": "F1",
+     "line": 8
+    },
+    {
+     "code": "F2",
+     "line": 8
+    },
+    {
+     "code": "F3",
+     "line": 6
+    },
+    {
+     "code": "F4",
+     "line": 4
+    },
+    {
+     "code": "F5",
+     "line": 1
+    },
+    {
+     "code": "F6",
+     "line": 2
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You answered every part, with clear causes and a good explanation of how a dam helps.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "You give clear reasons and explain how causes lead to effects.",
+  "work_on": "Practise setting up population density calculations and checking that the size of your result makes sense.",
+  "pattern": null
+ }
+}

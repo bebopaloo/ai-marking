@@ -163,6 +163,9 @@ class KeyEntry(Model):
     second: Theme | None = Field(
         None, exclude_if=lambda v: v is None, description="Another kind of mistake in the same answer"
     )
+    habit: str | None = Field(
+        None, exclude_if=lambda v: v is None, description="Our own name for a mistake that the list lacks"
+    )
     error_line: int | None = Field(None, description="1-based line where the mistake starts")
     expected_flag: FlagReason | None = None
     accepted_marks: list[int] = Field(

@@ -1,0 +1,184 @@
+{
+ "pupil_id": "c16",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "answers": [
+  {
+   "question_id": "q1",
+   "transcription": [
+    "40 divided by 5 = 8 so the mean is 8",
+    "10 - 6 = 4 so the rang is 4",
+    "sam is more consistant because his range is",
+    "smaller then amys"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You showed how you found the mean and the range, and compared the range with Amy's.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q2",
+   "transcription": [
+    "like a 3 by 4 rectangle and a 6 by 8 one",
+    "those are similar",
+    "no because a 3 by 4 and a 3 by 20 have",
+    "different ratios"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "half_answer",
+   "error_line": null,
+   "went_well": "You chose two rectangles with sizes to support your answer about all rectangles.",
+   "what_changed": "For the first part you gave an example, but not what the word means.",
+   "hint": "What has happened to each side of your first rectangle to make your second one?"
+  },
+  {
+   "question_id": "q3",
+   "transcription": [
+    "i pretended the table is 2.5m by 1m",
+    "thats 250cm by 100cm",
+    "250 x 100 = 25000 cm²"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "M1",
+    "A1",
+    "U1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You pictured the table as a rectangle and changed both sides before multiplying.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q4",
+   "transcription": [
+    "4.7 x 10 to the -4",
+    "standard form is a x 10 to the n where a is",
+    "at least 1 but under 10. scientists use it",
+    "for really tiny or huge things"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 3,
+   "awarded": [
+    "B1",
+    "B2",
+    "A1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You gave the limits for the first number clearly and used the form.",
+   "what_changed": null,
+   "hint": null
+  },
+  {
+   "question_id": "q5",
+   "transcription": [
+    "a prime number has more than two factors.",
+    "its the composite ones that only have 1 and",
+    "itself",
+    "no because 2 is even"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 2,
+   "awarded": [
+    "A1",
+    "R1"
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": "swap",
+   "error_line": 1,
+   "went_well": "You used a particular number as your reason in the second part.",
+   "what_changed": "In your first lines, the descriptions of two kinds of number changed places.",
+   "hint": "If you list all the factors of 7 and of 8, which of the two is prime?"
+  },
+  {
+   "question_id": "q6",
+   "transcription": [
+    "2 metres is 200 cm because all the lenghts",
+    "have to be in the same units or the timesing",
+    "is rong",
+    "40 ÷ 4 x 3 = 30cm",
+    "200x50x30 = 300 000cm3",
+    "thats 300 liters so 300 kilogrammes"
+   ],
+   "readable": true,
+   "unreadable_note": null,
+   "marks": 6,
+   "awarded": [
+    "M1",
+    "M2",
+    "M3",
+    "A1",
+    "U1",
+    "R1"
+   ],
+   "evidence": [
+    {
+     "code": "M1",
+     "line": 1
+    },
+    {
+     "code": "M2",
+     "line": 4
+    },
+    {
+     "code": "M3",
+     "line": 5
+    },
+    {
+     "code": "A1",
+     "line": 6
+    },
+    {
+     "code": "U1",
+     "line": 6
+    },
+    {
+     "code": "R1",
+     "line": 1
+    }
+   ],
+   "method_in_scheme": true,
+   "method_note": null,
+   "theme": null,
+   "error_line": null,
+   "went_well": "You explained why the units must match and showed every step of your working.",
+   "what_changed": null,
+   "hint": null
+  }
+ ],
+ "summary": {
+  "did_well": "Your working with units and volume is clear, and you support answers with examples.",
+  "work_on": "Practise giving the meaning of a maths word in a sentence, and check which meaning goes with which word.",
+  "pattern": null
+ }
+}

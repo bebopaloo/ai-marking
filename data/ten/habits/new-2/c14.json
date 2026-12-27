@@ -1,0 +1,61 @@
+{
+ "record": "r924",
+ "model": "Claude Sonnet 5.6",
+ "habits": [
+  {
+   "title": "Writes calculation results without the working",
+   "text": "In maths, physics, chemistry, biology and computer science, many calculation answers give only the result, often where the question asks for working. Some other answers, such as physics q1 and q6, do show the steps.",
+   "mistakes": [
+    "no_working"
+   ],
+   "evidence": [
+    {
+     "subject": "maths-4",
+     "question_id": "q3",
+     "note": "Gives 25000 cm² with no conversion step, although working was asked for."
+    },
+    {
+     "subject": "maths-4",
+     "question_id": "q6",
+     "note": "Gives 300 kg with no volume or mass steps."
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q3",
+     "note": "Gives only £2.25 for the heater cost."
+    },
+    {
+     "subject": "physics-4",
+     "question_id": "q4",
+     "note": "Gives 3 m/s² with no calculation."
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q2",
+     "note": "Gives only 24 g/dm3."
+    },
+    {
+     "subject": "chemistry-4",
+     "question_id": "q6",
+     "note": "Gives 0.4 cm3/s with no division shown."
+    },
+    {
+     "subject": "biology-4",
+     "question_id": "q1",
+     "note": "Gives only 60 micrometres; full marks, but no steps."
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q3",
+     "note": "Goes straight to 500 photos with no working."
+    },
+    {
+     "subject": "computer-science-4",
+     "question_id": "q6",
+     "note": "Writes 'Time = 2 seconds' with no calculation."
+    }
+   ],
+   "try_next": "Before the next calculation, ask for one written line showing the numbers used, then the result."
+  }
+ ]
+}
