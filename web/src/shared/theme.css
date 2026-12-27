@@ -64,7 +64,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 14px; 
 .pills a { min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border: 1px solid var(--cover); border-radius: 8px; color: var(--cover); background: var(--white); font-weight: 700; text-decoration: none; }
 .pills a[aria-current] { background: var(--cover); color: var(--white); }
 .choose { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
-.choose select { min-height: 44px; max-width: 100%; padding: 0 8px; border: 1px solid var(--cover); border-radius: 8px; background: var(--white); font: inherit; font-weight: 400; }
+.choose select { min-height: 44px; max-width: 100%; padding: 0 40px 0 14px; border: 1px solid var(--cover); border-radius: 8px; font: inherit; font-weight: 400; color: var(--ink); appearance: none;
+  background: var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%2316203a' stroke-width='1.8'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center / 12px 8px; }
 .choose-row { gap: 12px 24px; }
 .subjects { border-bottom: 1px solid var(--line); }
 .subjects a { padding: 0 11px; }

@@ -62,7 +62,7 @@ flowchart TB
 
 ### The homework and the pupils
 
-The subjects are maths, physics, chemistry, biology, history, geography, religious studies, French, Spanish and computer science, for Year 9. Each homework has six questions, and most end with a longer answer worth six marks. Each question has a mark scheme.
+The subjects are maths, physics, chemistry, biology, computer science, history, geography, religious studies, French and Spanish, for Year 9. Each homework has six questions, and most end with a longer answer worth six marks. Each question has a mark scheme.
 
 There are two invented classes of 12 pupils. Class 9T has three homeworks in each subject. Class 9S has one. That is 40 homeworks and 480 papers.
 
@@ -106,7 +106,7 @@ One homework shows a mistake. Many homeworks can show a habit. But everybody mak
 
 ### The app
 
-The results go into data files, and a web app reads them. It has no server and makes no live AI calls. The changes of a visitor stay in their own browser tab. Three homeworks wait for a check, so that a visitor can do the teacher's part.
+The results go into data files, and a web app reads them. It has no server and makes no live AI calls. The changes of a visitor stay in their own browser tab. Three homeworks wait for a check, so that a visitor can do the teacher's part. In the demo, the teacher has already shared each pattern that crosses subjects. The patterns in one subject wait for the visitor.
 
 ## 4. Results
 
@@ -140,12 +140,12 @@ The table leaves out the two papers that went back to the pupil.
 | Physics | 282 of 282 | 0 |
 | Chemistry | 286 of 288 | 2 |
 | Biology | 288 of 288 | 0 |
+| Computer science | 287 of 288 | 0 |
 | History | 286 of 288 | 0 |
 | Geography | 280 of 282 | 1 |
 | Religious studies | 287 of 288 | 1 |
 | French | 285 of 288 | 1 |
 | Spanish | 282 of 288 | 4 |
-| Computer science | 287 of 288 | 0 |
 
 **Half of the wrong marks carry a flag.** There are 20 wrong marks, and 10 of them went to the teacher. The teacher looks at 26 flagged answers in place of 2,868.
 

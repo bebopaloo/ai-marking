@@ -19,8 +19,6 @@ export interface Saved {
 export const emptySession: Session = { decisions: {}, edits: {}, practice: {}, handBacks: {}, released: false };
 /** The demo starts with a few homeworks for the visitor to check. The teacher already released the others. */
 export const TO_CHECK = ['maths-3', 'geography-3', 'french-4'];
-/** The demo also starts with one shared pattern in each class. */
-export const FIRST_SHARED = ['c01-0', 'c13-0'];
 export const sessionOf = (saved: Saved, homework: string): Session => saved.homeworks[homework] ?? { ...emptySession, released: !TO_CHECK.includes(homework) };
 export const keyOf = (pupilId: string, questionId: string) => `${pupilId}/${questionId}`;
 
@@ -144,7 +142,9 @@ export class ClassView {
   /** The words that the pupil reads, or null while the teacher keeps the pattern. */
   shared(claimId: string): PupilText | null {
     if (claimId in this.saved.shared) return this.saved.shared[claimId]!;
-    return FIRST_SHARED.includes(claimId) ? this.pupils.flatMap((p) => p.claims).find((c) => c.id === claimId)?.for_pupil ?? null : null;
+    // In the demo, the teacher already shared each pattern that crosses subjects. The others wait for the visitor.
+    const claim = this.pupils.flatMap((p) => p.claims).find((c) => c.id === claimId);
+    return claim && claim.subjects.length > 1 ? claim.for_pupil : null;
   }
 }
 

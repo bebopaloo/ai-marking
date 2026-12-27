@@ -477,6 +477,121 @@
    ]
   },
   {
+   "id": "computer-science",
+   "name": "Computer science",
+   "teacher": "Mr Singh",
+   "homeworks": [
+    {
+     "id": "computer-science",
+     "title": "Homework 1: Binary, code and staying safe",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Binary and bytes"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Loop and total"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Binary search"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "RAM and storage"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "LAN and WAN"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "A fake email"
+      }
+     ]
+    },
+    {
+     "id": "computer-science-2",
+     "title": "Homework 2: Binary, Python, the CPU and the law",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Adding in binary"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Pass or fail"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "A list of pets"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Two searches"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Inside the CPU"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "Breaking the law"
+      }
+     ]
+    },
+    {
+     "id": "computer-science-3",
+     "title": "Homework 3: Data, functions, logic, security and AI",
+     "questions": [
+      {
+       "id": "q1",
+       "marks": 3,
+       "title": "Image file size"
+      },
+      {
+       "id": "q2",
+       "marks": 3,
+       "title": "Function call"
+      },
+      {
+       "id": "q3",
+       "marks": 3,
+       "title": "Alarm logic"
+      },
+      {
+       "id": "q4",
+       "marks": 3,
+       "title": "Trace the flowchart"
+      },
+      {
+       "id": "q5",
+       "marks": 3,
+       "title": "Caesar cipher"
+      },
+      {
+       "id": "q6",
+       "marks": 6,
+       "title": "AI marking homework"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "history",
    "name": "History",
    "teacher": "Mr Doran",
@@ -1050,121 +1165,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "computer-science",
-   "name": "Computer science",
-   "teacher": "Mr Singh",
-   "homeworks": [
-    {
-     "id": "computer-science",
-     "title": "Homework 1: Binary, code and staying safe",
-     "questions": [
-      {
-       "id": "q1",
-       "marks": 3,
-       "title": "Binary and bytes"
-      },
-      {
-       "id": "q2",
-       "marks": 3,
-       "title": "Loop and total"
-      },
-      {
-       "id": "q3",
-       "marks": 3,
-       "title": "Binary search"
-      },
-      {
-       "id": "q4",
-       "marks": 3,
-       "title": "RAM and storage"
-      },
-      {
-       "id": "q5",
-       "marks": 3,
-       "title": "LAN and WAN"
-      },
-      {
-       "id": "q6",
-       "marks": 6,
-       "title": "A fake email"
-      }
-     ]
-    },
-    {
-     "id": "computer-science-2",
-     "title": "Homework 2: Binary, Python, the CPU and the law",
-     "questions": [
-      {
-       "id": "q1",
-       "marks": 3,
-       "title": "Adding in binary"
-      },
-      {
-       "id": "q2",
-       "marks": 3,
-       "title": "Pass or fail"
-      },
-      {
-       "id": "q3",
-       "marks": 3,
-       "title": "A list of pets"
-      },
-      {
-       "id": "q4",
-       "marks": 3,
-       "title": "Two searches"
-      },
-      {
-       "id": "q5",
-       "marks": 3,
-       "title": "Inside the CPU"
-      },
-      {
-       "id": "q6",
-       "marks": 6,
-       "title": "Breaking the law"
-      }
-     ]
-    },
-    {
-     "id": "computer-science-3",
-     "title": "Homework 3: Data, functions, logic, security and AI",
-     "questions": [
-      {
-       "id": "q1",
-       "marks": 3,
-       "title": "Image file size"
-      },
-      {
-       "id": "q2",
-       "marks": 3,
-       "title": "Function call"
-      },
-      {
-       "id": "q3",
-       "marks": 3,
-       "title": "Alarm logic"
-      },
-      {
-       "id": "q4",
-       "marks": 3,
-       "title": "Trace the flowchart"
-      },
-      {
-       "id": "q5",
-       "marks": 3,
-       "title": "Caesar cipher"
-      },
-      {
-       "id": "q6",
-       "marks": 6,
-       "title": "AI marking homework"
-      }
-     ]
-    }
-   ]
   }
  ],
  "pupils": [
@@ -1324,12 +1324,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 35,
      "expected": 5.2,
@@ -2662,12 +2662,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 32,
      "expected": 2.8,
@@ -3989,12 +3989,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 30,
      "expected": 0.4,
@@ -5342,12 +5342,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 34,
      "expected": 4.5,
@@ -6685,12 +6685,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 30,
      "expected": 4.5,
@@ -8022,12 +8022,12 @@
       "physics",
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "religious-studies",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 32,
      "expected": 2.8,
@@ -12902,11 +12902,11 @@
      "subjects": [
       "chemistry",
       "biology",
+      "computer-science",
       "history",
       "geography",
       "french",
-      "spanish",
-      "computer-science"
+      "spanish"
      ],
      "seen": 14,
      "expected": 3.9,

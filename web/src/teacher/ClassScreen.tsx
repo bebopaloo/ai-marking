@@ -49,7 +49,7 @@ export function ClassScreen({ view }: { view: ClassView }) {
           {patterns.map(({ pupil, claim }) => (
             <li key={claim.id}>
               <a href={teacherHref(view.group, 'all', pupil.id)}><strong>{pupil.name}</strong><span className="t-grow">{claim.title}</span></a>
-              <span className="muted">{count(claim.seen, 'answer')} in {where(view, claim.subjects)}{view.shared(claim.id) && '. Shared with the pupil'}</span>
+              <span className="muted">{count(claim.seen, 'answer')} in {where(view, claim.subjects)}{view.shared(claim.id) ? '. Shared with the pupil' : '. Not shared yet'}</span>
             </li>
           ))}
         </ul>

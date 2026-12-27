@@ -120,7 +120,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <h2>3. How it works</h2>
 <figure class="diagram"><svg viewBox="0 0 360 616" role="img" aria-labelledby="flow-title flow-desc"><title id="flow-title">How a piece of homework moves through the prototype</title><desc id="flow-desc">Homework pages leads to Tidiness check. Tidiness check leads to Ask for a tidier copy. Tidiness check leads to Claude marks with the scheme. Claude marks with the scheme leads to Teacher checks flags and sample. Teacher checks flags and sample leads to Release. Release leads to Pupil: feedback and a next step. Claude marks with the scheme leads to Claude proposes habits. Claude proposes habits leads to Claude counts them in the class. Claude counts them in the class leads to Code compares with the class. Code compares with the class leads to Teacher shares a pattern. Teacher shares a pattern leads to Pupil: feedback and a next step. Answer key leads to Evaluation only (evaluation only). Claude marks with the scheme leads to Evaluation only (evaluation only). Code compares with the class leads to Evaluation only (evaluation only).</desc><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 Z"/></marker></defs><path class="edge" d="M90 48 V76" marker-end="url(#arrow)"/><path class="edge" d="M165 99 H193" marker-end="url(#arrow)"/><path class="edge" d="M90 120 V156" marker-end="url(#arrow)"/><path class="edge" d="M90 218 V252" marker-end="url(#arrow)"/><path class="edge" d="M90 314 V352" marker-end="url(#arrow)"/><path class="edge" d="M90 396 V438" marker-end="url(#arrow)"/><path class="edge" d="M165 188 H193" marker-end="url(#arrow)"/><path class="edge" d="M270 218 V252" marker-end="url(#arrow)"/><path class="edge" d="M270 314 V345" marker-end="url(#arrow)"/><path class="edge" d="M270 407 V438" marker-end="url(#arrow)"/><path class="edge" d="M195 470 H167" marker-end="url(#arrow)"/><path class="edge dotted" d="M165 565 H193" marker-end="url(#arrow)"/><path class="edge dotted" d="M15 188 H6 V608 H270 V597" marker-end="url(#arrow)"/><path class="edge dotted" d="M345 377 H354 V565 H347" marker-end="url(#arrow)"/><rect class="box" x="15" y="6" width="150" height="42" rx="8"/><text x="90" y="32">Homework pages</text><rect class="box" x="15" y="78" width="150" height="42" rx="8"/><text x="90" y="104">Tidiness check</text><rect class="box" x="195" y="69" width="150" height="60" rx="8"/><text x="270" y="95">Ask for a</text><text x="270" y="113">tidier copy</text><rect class="box" x="15" y="158" width="150" height="60" rx="8"/><text x="90" y="184">Claude marks</text><text x="90" y="202">with the scheme</text><rect class="box" x="15" y="254" width="150" height="60" rx="8"/><text x="90" y="280">Teacher checks</text><text x="90" y="298">flags and sample</text><rect class="box" x="15" y="354" width="150" height="42" rx="8"/><text x="90" y="380">Release</text><rect class="box" x="15" y="440" width="150" height="60" rx="8"/><text x="90" y="466">Pupil: feedback</text><text x="90" y="484">and a next step</text><rect class="box" x="195" y="158" width="150" height="60" rx="8"/><text x="270" y="184">Claude proposes</text><text x="270" y="202">habits</text><rect class="box" x="195" y="254" width="150" height="60" rx="8"/><text x="270" y="280">Claude counts them</text><text x="270" y="298">in the class</text><rect class="box" x="195" y="347" width="150" height="60" rx="8"/><text x="270" y="373">Code compares</text><text x="270" y="391">with the class</text><rect class="box" x="195" y="440" width="150" height="60" rx="8"/><text x="270" y="466">Teacher shares</text><text x="270" y="484">a pattern</text><rect class="box side" x="15" y="544" width="150" height="42" rx="8"/><text x="90" y="570">Answer key</text><rect class="box side" x="195" y="535" width="150" height="60" rx="8"/><text x="270" y="561">Evaluation</text><text x="270" y="579">only</text></svg><figcaption>Solid lines show the solution. Dotted lines show the evaluation only.</figcaption></figure>
 <h3>The homework and the pupils</h3>
-<p>The subjects are maths, physics, chemistry, biology, history, geography, religious studies, French, Spanish and computer science, for Year 9. Each homework has six questions, and most end with a longer answer worth six marks. Each question has a mark scheme.</p>
+<p>The subjects are maths, physics, chemistry, biology, computer science, history, geography, religious studies, French and Spanish, for Year 9. Each homework has six questions, and most end with a longer answer worth six marks. Each question has a mark scheme.</p>
 <p>There are two invented classes of 12 pupils. Class 9T has three homeworks in each subject. Class 9S has one. That is 40 homeworks and 480 papers.</p>
 <p><strong>Eight pupils in each class have a prescribed pattern.</strong> For example, one pupil says what happens, but not why. Another loses minus signs, but only in maths. The other four pupils in each class have no prescribed pattern. Every pupil also makes ordinary mistakes, so a pattern is never the only thing on the page.</p>
 <p><strong>A separate answer key holds the expected marks and the planned mistakes.</strong> Claude wrote the answers and the key. To check the key, a larger Claude model marked the typed answers without it. We compared the two and settled each difference by the text of the mark scheme. For seven answers, two marks are fair, and the key accepts both.</p>
@@ -149,7 +149,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p><strong>Claude and code do different jobs here.</strong> Claude can describe a habit in its own words, also when our list has no name for it. That is hard for code. But Claude sees one pupil at a time, and cannot tell what is usual for the class. Counting and comparing is simple for code, and it gives the same answer each time.</p>
 <p><strong>The pupil gets different words.</strong> One more Claude job writes each pattern again for the pupil, in the words of a kind teacher. The pupil reads it only if the teacher shares it.</p>
 <h3>The app</h3>
-<p>The results go into data files, and a web app reads them. It has no server and makes no live AI calls. The changes of a visitor stay in their own browser tab. Three homeworks wait for a check, so that a visitor can do the teacher's part.</p>
+<p>The results go into data files, and a web app reads them. It has no server and makes no live AI calls. The changes of a visitor stay in their own browser tab. Three homeworks wait for a check, so that a visitor can do the teacher's part. In the demo, the teacher has already shared each pattern that crosses subjects. The patterns in one subject wait for the visitor.</p>
 <h2>4. Results</h2>
 <p>We fixed four pass rules for class 9T before its final run.</p>
 <table>
@@ -248,6 +248,11 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <td data-label="Wrong, with no flag">0</td>
 </tr>
 <tr>
+<td data-label="Subject">Computer science</td>
+<td data-label="Marks that agree with the key">287 of 288</td>
+<td data-label="Wrong, with no flag">0</td>
+</tr>
+<tr>
 <td data-label="Subject">History</td>
 <td data-label="Marks that agree with the key">286 of 288</td>
 <td data-label="Wrong, with no flag">0</td>
@@ -271,11 +276,6 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <td data-label="Subject">Spanish</td>
 <td data-label="Marks that agree with the key">282 of 288</td>
 <td data-label="Wrong, with no flag">4</td>
-</tr>
-<tr>
-<td data-label="Subject">Computer science</td>
-<td data-label="Marks that agree with the key">287 of 288</td>
-<td data-label="Wrong, with no flag">0</td>
 </tr>
 </tbody>
 </table>

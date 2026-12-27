@@ -31,6 +31,12 @@ test('the pupil has a view of all subjects and a view of one', async ({ page }) 
   await expect(title(page)).toContainText(classes['9S'].pupils[0]!.name.split(' ')[0]!);
 });
 
+test('the pupil finds the name of a pattern that crosses subjects in the view of all subjects', async ({ page }) => {
+  const freya = classes['9T'].pupils.find((p) => p.id === 'c05')!;
+  await open(page, `pupil/${freya.id}`);
+  await expect(page.getByRole('article', { name: freya.claims[0]!.title })).toContainText('Seen in all ten subjects.');
+});
+
 test('each claim leads from the class to the evidence, and back from an answer', async ({ page }) => {
   await open(page, 'teacher/9T');
   const claim = aisha!.claims[0]!;
@@ -46,7 +52,7 @@ test('each claim leads from the class to the evidence, and back from an answer',
 });
 
 test('the pupil sees a pattern only after the teacher shares it', async ({ page }) => {
-  const pupil = classes['9T'].pupils[1]!, claim = pupil.claims[0]!, words = 'Say why it happens. Use the word because.';
+  const pupil = classes['9T'].pupils.find((p) => p.claims[0]?.subjects.length === 1)!, claim = pupil.claims[0]!, words = 'Say why it happens. Use the word because.';
   await open(page, `pupil/${pupil.id}`);
   await expect(page.getByRole('heading', { name: 'Your subjects', exact: true })).toBeVisible();
   await expect(page.getByText(claim.title)).toHaveCount(0);

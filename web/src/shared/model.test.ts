@@ -55,8 +55,9 @@ describe('one class in all the subjects', () => {
     expect(view(saved).cells('c01', [h])[0]!.marks).toBe(mark);
     expect(view(saved).total('c01', [h]).marks).toBe(all.total('c01', [h]).marks + mark - before.marks);
   });
-  it('shares a pattern only when the teacher does', () => {
-    expect(all.shared('c02-0')).toBeNull();
+  it('starts with the patterns that cross subjects as shared, and the teacher can change that', () => {
+    expect(all.shared('c08-0')).toBeNull(); // Only in maths.
+    expect(view({ shared: { 'c08-0': all.pupil('c08')!.claims[0]!.for_pupil } }).shared('c08-0')).not.toBeNull();
     expect(all.shared('c01-0')).toEqual(all.pupil('c01')!.claims[0]!.for_pupil);
     expect(view({ shared: { 'c01-0': null } }).shared('c01-0')).toBeNull();
   });
