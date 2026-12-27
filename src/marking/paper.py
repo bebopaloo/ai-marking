@@ -253,6 +253,7 @@ def page(markdown: str, fonts: str) -> str:
         '<!doctype html>\n<html lang="en-GB">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         '<meta name="robots" content="noindex">\n'
+        '<link rel="icon" type="image/svg+xml" href="./favicon.svg">\n'
         f"<title>{html.escape(title[1])}</title>\n<style>{fonts}{STYLE}</style>\n</head>\n<body>\n"
         '<nav aria-label="Paper"><a href="./index.html">Back to the app</a>'
         '<a href="./whitepaper.pdf" download>Download the PDF</a></nav>\n'

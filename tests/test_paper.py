@@ -11,6 +11,7 @@ def test_the_real_paper_builds_with_its_diagram_drafts_and_links():
     assert "<svg" in html and "mermaid" not in html
     # Each draft note in the paper shows as a note. The author removes the notes when the text is final.
     assert html.count('class="draft"') == PAPER.count("> DRAFT:")
+    assert 'rel="icon" type="image/svg+xml" href="./favicon.svg"' in html
     assert 'href="./index.html"' in html and 'href="./whitepaper.pdf"' in html
 
 

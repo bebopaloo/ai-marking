@@ -24,7 +24,7 @@ faults = []
 
 files = {p.relative_to(dist).as_posix(): p for p in dist.rglob("*") if not p.is_dir()}
 homeworks = sorted(p.name for p in (root / "data").iterdir() if (p / "assignment.json").is_file())
-needed = {"index.html", "whitepaper.html", "whitepaper.pdf", "data/class-9T.json", "data/class-9S.json"}
+needed = {"index.html", "favicon.svg", "whitepaper.html", "whitepaper.pdf", "data/class-9T.json", "data/class-9S.json"}
 needed |= {f"data/{name}.json" for name in homeworks}
 faults += [f"missing: {name}" for name in sorted(needed - set(files))]
 if faults:
