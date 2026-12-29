@@ -80,14 +80,15 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <nav aria-label="Paper"><a href="./index.html">Back to the app</a><a href="./whitepaper.pdf" download>Download the PDF</a></nav>
 <main>
 <h1>AI marking (with the teacher in charge)</h1>
-<p>The prototype was designed to (a) show an understanding of challenges faced by education professionals today, and (b) demonstrate the capability to build an AI-enabled prototype solution, leveraging Claude both in the build process and the working solution.</p>
-<p>The prototype uses purely synthetic data. The efficacy of the solution is tested on this data, measuring an AI grader against an answer key and known patterns in the seeded data. This is not proof that the solution will work in practice - section 6 proposes practical next steps to get to a safe and sufficiently robust production version.</p>
+<p><em>Tim Closs, December 2026</em></p>
+<p>This prototype was designed to (a) show an understanding of challenges faced by education professionals today, and (b) demonstrate the capability to build an AI-enabled prototype solution, leveraging Claude both in the build process and the working solution.</p>
+<p>The prototype uses purely synthetic data. The efficacy of the solution is tested on this data, measuring an AI grader against a predefined answer &quot;key&quot; and known patterns in the seeded data. This is not proof that the solution will work in practice - section 6 proposes practical next steps to get to a safe and sufficiently robust production version.</p>
 <h2>1. The problem</h2>
 <p>Marking (and associated narrative feedback) is an essential tool - for teachers to gauge a pupil's understanding and progress, and for pupils to understand where their understanding or expression needs to improve. It can also be time-consuming: in a Department for Education (DfE) survey (2026), <a href="https://assets.publishing.service.gov.uk/media/6afeda257139d256bd5d4f97/WLTL_Confidential_Wave_5_Summary_Report.pdf">37% of teachers and middle leaders</a> reported spending too much time on marking/correcting pupils' work. In the 2025 survey, the figure was 38% overall, but <a href="https://assets.publishing.service.gov.uk/media/69f1fe220bb62e692c5d6e27/WLTL_Wave_4_research_report.pdf">55% for secondary teachers of English and of history</a>.</p>
-<p>At the same time, we must value quality over quantity of feedback. A <a href="https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report">government review group on marking</a> (2016) emphasises that marking should be meaningful, manageable and motivating.</p>
+<p>At the same time, we must value quality over quantity of feedback. A <a href="https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report">government review group on marking</a> (2016) emphasises that marking should be meaningful, manageable and motivating. Our goal is not to remove the teacher entirely from the marking process - rather we aim to reduce teacher time on the mechanical aspects, whilst increasing teacher understanding of each child's unique learning position.</p>
 <p>Our AI prototype aims to support teachers as follows:</p>
 <ul>
-<li>Provide entirely automated marking, against a defined mark scheme, for the teacher</li>
+<li>Provide the teacher with automated assessment scoring, against a defined mark scheme</li>
 <li>Every question receives short, focused written feedback: encouragement and (where applicable) specific suggestions for improvement</li>
 <li>Where themes emerge across assessments (both within a single subject, and across different subjects) these are highlighted</li>
 <li>The teacher can review all marking, and the noted themes, before releasing these to the pupil (editing as they wish)</li>
@@ -98,9 +99,9 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <p>A pupil's completed assessment is provided as an image of the completed work. AI (Claude Sonnet 5.6) performs the marking (against a predefined scheme) and writes feedback. The teacher reviews and releases these to the pupil. The pupil then gets help to think, not an answer to copy.</p>
 <p><strong>The AI marks every answer against the mark scheme.</strong> For each answer, it copies out what the pupil wrote and awards the points of the scheme. Where the pupil lost marks, it says where the mistake starts and gives the mistake a name.</p>
 <p><strong>An unreadable assessment goes back.</strong> Some pages are too untidy to mark fairly. The app shows these to the teacher first. The teacher can ask the pupil for a tidier copy, or choose to mark the page as it is. The pupil then reads a short request, with a tidy example answer to a different question.</p>
-<p><strong>The teacher remains in control.</strong> If the AI cannot read part of the answer, or the pupil uses an unknown method, the answer is flagged to the teacher, who must then choose the mark. The teacher also checks a small random sample of other answers, to build their confidence in the overall AI performance across the cohort. The teacher can edit all feedback, and no pupil sees feedback before the teacher's explicit choice to release it.</p>
-<p><strong>The AI finds patterns, and the teacher decides who sees them.</strong> A pattern is a habit that repeats in one pupil's work more frequently than average. It can be in a single subject, or across multiple subjects. Any such pattern is described alongside its evidence: images of the pupil's answers. The teacher can edit the pattern description and proposed advice, and then choose to share with the pupil.</p>
-<p><strong>The pupil gets a next step.</strong> For an answer that needs work, the pupil sees what went well, where the mistake starts, a hint and a similar practice question to try. They do <strong>not</strong> simply get a correct answer. The app checks the answer to the practice question against a list of accepted answers (no AI marks it).</p>
+<p><strong>The teacher remains in control.</strong> If the AI cannot read part of the answer or the pupil uses an unknown method, the answer is flagged to the teacher, who must then choose the mark. The teacher also checks a small random sample of other answers, to build their confidence in the overall AI performance across the cohort. The teacher can edit all feedback, and no pupil sees feedback before the teacher's explicit choice to release it.</p>
+<p><strong>The AI looks for pupil work patterns, and the teacher reviews them.</strong> A pattern is a habit that repeats in one pupil's work more frequently than average. It can be in a single subject, or across multiple subjects. Any such pattern is described alongside its evidence: images of the pupil's answers. The teacher can edit the pattern description and proposed advice, and then choose to share with the pupil.</p>
+<p><strong>The pupil gets a suggested next step.</strong> For an answer that needs work, the pupil sees what went well, where the mistake starts, a hint and a similar practice question to try. They do <strong>not</strong> simply get a correct answer. The app checks the answer to the practice question against a list of accepted answers (no AI marks it).</p>
 <p>The app has six views of the same work:</p>
 <table>
 <thead>
@@ -146,10 +147,10 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <li>Name the first mistake, from one list of names for all the subjects.</li>
 <li>Write feedback that does not give the answer away.</li>
 </ol>
-<p><strong>A name says what the pupil did, not the topic.</strong> &quot;Gives no reason&quot; is the same mistake in history and in physics. This is what lets the work of ten subjects join up.</p>
-<p><strong>Two things send an answer to the teacher.</strong> Either part of the page is unreadable, or the pupil used a method that is not in the scheme. We do not ask the model how confident it is, because a model can be confident and wrong. A teacher can look at both of these signals and check them.</p>
+<p><strong>Mistake classification is subject-agnostic.</strong> e.g. classification &quot;Gives no reason&quot; is the same mistake in history and in physics. This is what lets the work of ten subjects join up.</p>
+<p><strong>Two things are held for teacher review.</strong> Either part of the page is unreadable, or the pupil used a method that is not in the scheme. We do not ask the model how confident it is, because a model can be confident and wrong. A teacher can look at both of these signals and check them.</p>
 <p><strong>Some mistakes raise no flag.</strong> So the teacher also checks a random sample of three answers in each assessment. If the teacher changes a mark in the sample, the app adds more answers to check.</p>
-<p><strong>The jobs are isolated.</strong> Claude Sonnet 5.6 marked every page once, with six papers in each job. A job folder holds the pages, the scheme and the instructions. It never holds the answer key.</p>
+<p><strong>The marking jobs are isolated.</strong> Claude Sonnet 5.6 marked every page once, with six papers in each job. A job folder holds the pages, the scheme and the instructions. It never holds the answer key.</p>
 <h3>The patterns</h3>
 <p>One assessment shows a mistake. Many assessments can show a habit. But everybody makes some mistakes of every kind, and a wrong pattern claim may unfairly mislabel a pupil. So a pattern passes through three steps before a teacher sees it.</p>
 <ol>
@@ -162,7 +163,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <h3>The app</h3>
 <p><em>This part is technical. Other readers can go straight to section 4.</em></p>
 <p>We deliberately avoid the complexity of a production app architecture, favouring a static app that works with our canned synthetic data set and can be hosted free of charge (on Netlify). So there is no database, no server, and no live connection to the Anthropic API.</p>
-<p>For the LLM pre-processing of the synthetic data, Python prepares each job and passes these to a Claude Code session. This uses an existing Claude (Pro) subscription, so there is no extra API cost.</p>
+<p>For the LLM pre-processing of the synthetic data, Python prepares each job and passes these to a Claude Code session. This uses an existing Claude subscription, so there is no extra API cost.</p>
 <p>The app allows the visitor to take certain actions, but these data updates are held only in the visitor's browser tab:</p>
 <ul>
 <li>three assessments wait for a check, so that a visitor can do the teacher's part</li>
@@ -266,7 +267,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tbody>
 </table>
 <p>The table leaves out the two papers that went back to the pupil.</p>
-<p><strong>It works in every subject.</strong> The lowest result is 98% and the highest is 100%.</p>
+<p><strong>Agreement is high in every subject.</strong> The lowest result is 98% and the highest is 100%.</p>
 <table>
 <thead>
 <tr>
@@ -328,7 +329,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 </tbody>
 </table>
-<p><strong>Half of the wrong marks carry a flag.</strong> There are 20 wrong marks, and 10 of them went to the teacher. The teacher looks at 26 flagged answers in place of 2,868.</p>
+<p><strong>Half of the wrong marks carry a flag.</strong> There are 20 wrong marks, and 10 of them went to the teacher. The teacher checks 146 answers in place of 2,868 (5%): the 26 flagged answers and a random sample of 120. The teacher also decides what to do with the two untidy papers.</p>
 <p><strong>The other ten are mostly reading errors.</strong> In eight of them, the marker misread one small thing, such as an accent, a letter or a decimal point. Then it applied the scheme correctly to the wrong text. Five of the eight are in French and Spanish, where one letter can cost a mark. In two of the eight, the marker read the right answer where the pupil wrote a wrong one. This is the more serious kind, because it hides the pupil's mistake. In the last two of the ten, the marker read the page correctly but judged one point of the scheme differently from the key.</p>
 <h3>The prescribed patterns appear</h3>
 <p>The AI found all 16 prescribed patterns. &quot;Seen&quot; is the number of the pupil's answers that show the habit. &quot;Usual&quot; is the number that we expect from a pupil who is like the class.</p>
@@ -480,7 +481,7 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 <h3>Untidy papers go back</h3>
 <p>Class 9T holds 360 papers. Two pupils, who usually have messy writing, rushed one paper each. The check sent back these two papers and no others. The other papers of the same two pupils are messy too, but a patient teacher can read them, and the check let them through.</p>
 <h3>How we evaluated the AI</h3>
-<p>The results above are evals: the AI does a task on a fixed set of cases, and we score its output against a known answer or a judge. An answer key is the usual judge. For class 9S, a larger Claude model (Opus) also judged if the pupil's work supports each claim (of a discovered work pattern).</p>
+<p>The results above are &quot;evals&quot;: the AI does a task on a fixed set of cases, and we score its output against a known answer or a judge. An answer key is the usual judge. For class 9S, a larger Claude model (Opus) also judged if the pupil's work supports each claim (of a discovered work pattern).</p>
 <p>Previous evals (on earlier iterations of the app) helped to shape the solution:</p>
 <table>
 <thead>
@@ -518,7 +519,6 @@ figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-to
 </tr>
 </tbody>
 </table>
-<p>The software tests in section 3 are not evals. They check our code, and not the quality of the AI's work.</p>
 <h2>5. Limits</h2>
 <p>These results come from invented work, so they cannot show that the system is safe or useful in a school. These are the most important limits.</p>
 <ul>

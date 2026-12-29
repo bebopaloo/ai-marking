@@ -1,17 +1,18 @@
 # AI marking (with the teacher in charge)
+*Tim Closs, December 2026*
 
-The prototype was designed to (a) show an understanding of challenges faced by education professionals today, and (b) demonstrate the capability to build an AI-enabled prototype solution, leveraging Claude both in the build process and the working solution.
+This prototype was designed to (a) show an understanding of challenges faced by education professionals today, and (b) demonstrate the capability to build an AI-enabled prototype solution, leveraging Claude both in the build process and the working solution.
 
-The prototype uses purely synthetic data. The efficacy of the solution is tested on this data, measuring an AI grader against an answer key and known patterns in the seeded data. This is not proof that the solution will work in practice - section 6 proposes practical next steps to get to a safe and sufficiently robust production version.
+The prototype uses purely synthetic data. The efficacy of the solution is tested on this data, measuring an AI grader against a predefined answer "key" and known patterns in the seeded data. This is not proof that the solution will work in practice - section 6 proposes practical next steps to get to a safe and sufficiently robust production version.
 
 ## 1. The problem
 
 Marking (and associated narrative feedback) is an essential tool - for teachers to gauge a pupil's understanding and progress, and for pupils to understand where their understanding or expression needs to improve. It can also be time-consuming: in a Department for Education (DfE) survey (2026), [37% of teachers and middle leaders](https://assets.publishing.service.gov.uk/media/6afeda257139d256bd5d4f97/WLTL_Confidential_Wave_5_Summary_Report.pdf) reported spending too much time on marking/correcting pupils' work. In the 2025 survey, the figure was 38% overall, but [55% for secondary teachers of English and of history](https://assets.publishing.service.gov.uk/media/69f1fe220bb62e692c5d6e27/WLTL_Wave_4_research_report.pdf). 
 
-At the same time, we must value quality over quantity of feedback. A [government review group on marking](https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report) (2016) emphasises that marking should be meaningful, manageable and motivating. 
+At the same time, we must value quality over quantity of feedback. A [government review group on marking](https://www.gov.uk/government/publications/reducing-teacher-workload-marking-policy-review-group-report) (2016) emphasises that marking should be meaningful, manageable and motivating. Our goal is not to remove the teacher entirely from the marking process - rather we aim to reduce teacher time on the mechanical aspects, whilst increasing teacher understanding of each child's unique learning position.
 
 Our AI prototype aims to support teachers as follows:
-- Provide entirely automated marking, against a defined mark scheme, for the teacher
+- Provide the teacher with automated assessment scoring, against a defined mark scheme
 - Every question receives short, focused written feedback: encouragement and (where applicable) specific suggestions for improvement
 - Where themes emerge across assessments (both within a single subject, and across different subjects) these are highlighted
 - The teacher can review all marking, and the noted themes, before releasing these to the pupil (editing as they wish)
@@ -27,11 +28,11 @@ A pupil's completed assessment is provided as an image of the completed work. AI
 
 **An unreadable assessment goes back.** Some pages are too untidy to mark fairly. The app shows these to the teacher first. The teacher can ask the pupil for a tidier copy, or choose to mark the page as it is. The pupil then reads a short request, with a tidy example answer to a different question.
 
-**The teacher remains in control.** If the AI cannot read part of the answer, or the pupil uses an unknown method, the answer is flagged to the teacher, who must then choose the mark. The teacher also checks a small random sample of other answers, to build their confidence in the overall AI performance across the cohort. The teacher can edit all feedback, and no pupil sees feedback before the teacher's explicit choice to release it.
+**The teacher remains in control.** If the AI cannot read part of the answer or the pupil uses an unknown method, the answer is flagged to the teacher, who must then choose the mark. The teacher also checks a small random sample of other answers, to build their confidence in the overall AI performance across the cohort. The teacher can edit all feedback, and no pupil sees feedback before the teacher's explicit choice to release it.
 
-**The AI finds patterns, and the teacher decides who sees them.** A pattern is a habit that repeats in one pupil's work more frequently than average. It can be in a single subject, or across multiple subjects. Any such pattern is described alongside its evidence: images of the pupil's answers. The teacher can edit the pattern description and proposed advice, and then choose to share with the pupil.
+**The AI looks for pupil work patterns, and the teacher reviews them.** A pattern is a habit that repeats in one pupil's work more frequently than average. It can be in a single subject, or across multiple subjects. Any such pattern is described alongside its evidence: images of the pupil's answers. The teacher can edit the pattern description and proposed advice, and then choose to share with the pupil.
 
-**The pupil gets a next step.** For an answer that needs work, the pupil sees what went well, where the mistake starts, a hint and a similar practice question to try. They do **not** simply get a correct answer. The app checks the answer to the practice question against a list of accepted answers (no AI marks it).
+**The pupil gets a suggested next step.** For an answer that needs work, the pupil sees what went well, where the mistake starts, a hint and a similar practice question to try. They do **not** simply get a correct answer. The app checks the answer to the practice question against a list of accepted answers (no AI marks it).
 
 The app has six views of the same work:
 
@@ -85,13 +86,13 @@ The skill makes the marker work in a fixed order:
 4. Name the first mistake, from one list of names for all the subjects.
 5. Write feedback that does not give the answer away.
 
-**A name says what the pupil did, not the topic.** "Gives no reason" is the same mistake in history and in physics. This is what lets the work of ten subjects join up.
+**Mistake classification is subject-agnostic.** e.g. classification "Gives no reason" is the same mistake in history and in physics. This is what lets the work of ten subjects join up.
 
-**Two things send an answer to the teacher.** Either part of the page is unreadable, or the pupil used a method that is not in the scheme. We do not ask the model how confident it is, because a model can be confident and wrong. A teacher can look at both of these signals and check them.
+**Two things are held for teacher review.** Either part of the page is unreadable, or the pupil used a method that is not in the scheme. We do not ask the model how confident it is, because a model can be confident and wrong. A teacher can look at both of these signals and check them.
 
 **Some mistakes raise no flag.** So the teacher also checks a random sample of three answers in each assessment. If the teacher changes a mark in the sample, the app adds more answers to check.
 
-**The jobs are isolated.** Claude Sonnet 5.6 marked every page once, with six papers in each job. A job folder holds the pages, the scheme and the instructions. It never holds the answer key.
+**The marking jobs are isolated.** Claude Sonnet 5.6 marked every page once, with six papers in each job. A job folder holds the pages, the scheme and the instructions. It never holds the answer key.
 
 ### The patterns
 
@@ -111,7 +112,7 @@ One assessment shows a mistake. Many assessments can show a habit. But everybody
 
 We deliberately avoid the complexity of a production app architecture, favouring a static app that works with our canned synthetic data set and can be hosted free of charge (on Netlify). So there is no database, no server, and no live connection to the Anthropic API.
 
-For the LLM pre-processing of the synthetic data, Python prepares each job and passes these to a Claude Code session. This uses an existing Claude (Pro) subscription, so there is no extra API cost.
+For the LLM pre-processing of the synthetic data, Python prepares each job and passes these to a Claude Code session. This uses an existing Claude subscription, so there is no extra API cost.
 
 The app allows the visitor to take certain actions, but these data updates are held only in the visitor's browser tab:
 - three assessments wait for a check, so that a visitor can do the teacher's part
@@ -155,7 +156,7 @@ All four pass. Class 9S has other pupils, other questions and eight other patter
 
 The table leaves out the two papers that went back to the pupil.
 
-**It works in every subject.** The lowest result is 98% and the highest is 100%.
+**Agreement is high in every subject.** The lowest result is 98% and the highest is 100%.
 
 | Subject | Marks that agree with the key | Wrong, with no flag |
 |---|---|---|
@@ -170,7 +171,7 @@ The table leaves out the two papers that went back to the pupil.
 | French | 285 of 288 | 1 |
 | Spanish | 282 of 288 | 4 |
 
-**Half of the wrong marks carry a flag.** There are 20 wrong marks, and 10 of them went to the teacher. The teacher looks at 26 flagged answers in place of 2,868.
+**Half of the wrong marks carry a flag.** There are 20 wrong marks, and 10 of them went to the teacher. The teacher checks 146 answers in place of 2,868 (5%): the 26 flagged answers and a random sample of 120. The teacher also decides what to do with the two untidy papers.
 
 **The other ten are mostly reading errors.** In eight of them, the marker misread one small thing, such as an accent, a letter or a decimal point. Then it applied the scheme correctly to the wrong text. Five of the eight are in French and Spanish, where one letter can cost a mark. In two of the eight, the marker read the right answer where the pupil wrote a wrong one. This is the more serious kind, because it hides the pupil's mistake. In the last two of the ten, the marker read the page correctly but judged one point of the scheme differently from the key.
 
@@ -220,7 +221,7 @@ Class 9T holds 360 papers. Two pupils, who usually have messy writing, rushed on
 
 ### How we evaluated the AI
 
-The results above are evals: the AI does a task on a fixed set of cases, and we score its output against a known answer or a judge. An answer key is the usual judge. For class 9S, a larger Claude model (Opus) also judged if the pupil's work supports each claim (of a discovered work pattern).
+The results above are "evals": the AI does a task on a fixed set of cases, and we score its output against a known answer or a judge. An answer key is the usual judge. For class 9S, a larger Claude model (Opus) also judged if the pupil's work supports each claim (of a discovered work pattern).
 
 Previous evals (on earlier iterations of the app) helped to shape the solution:
 
@@ -231,8 +232,6 @@ Previous evals (on earlier iterations of the app) helped to shape the solution:
 | **A second AI that checks the marks.** | It found 47 of 48 wrong marks that we planted, but only 1 of 9 real ones. It often misread the page in the same way as the marker. | We did not use it. The teacher checks a sample. |
 | **New patterns, with the rule unchanged.** Class 9S, before the final version of the rule. | The AI found 7 of 8 patterns. The rule removed the other one, which had no name in our list. | Claude now counts the habit itself. |
 | **Public explanations of maths answers.** Claude sorted 1,200 texts by kind of mistake. Trained people had labelled them. | 83% agreed with the people. A simple baseline got 71%. | This gives some evidence outside our own data. |
-
-The software tests in section 3 are not evals. They check our code, and not the quality of the AI's work.
 
 ## 5. Limits
 
